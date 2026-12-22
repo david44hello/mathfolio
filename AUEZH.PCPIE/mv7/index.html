@@ -67,7 +67,7 @@
         <h1>Grand Riemann Hypothesis Proven for Elliptic Curves over Totally Real and CM Fields</h1>
 
         <div class="tag-row">
-          <span class="tag tag-gold">MV7 (Latest)</span>
+          <span class="tag tag-gold">MV7 (Archived Version)</span>
 <a class="tag" href="../../u/davegoel/?subject=math.NT">math.NT — Number Theory</a>
 <span class="pill pill-lean"><span class="pill-dot" aria-hidden="true"></span>Lean 4 (partial)</span>
         </div>
@@ -88,7 +88,7 @@
             </nav>
             <div class="pdf-viewer-panel" id="pdf-viewer-mv7" hidden><div class="pdf-viewer-toolbar"><span>MathPreprints Hosted PDF · AUEZH.PCPIE (MV7)</span><a href="../v7.pdf" target="_blank" rel="noopener noreferrer">Open in new tab ↗</a></div><iframe class="pdf-viewer-frame" title="Inline PDF preview for AUEZH.PCPIE MV7"></iframe></div>
             <h2>Abstract</h2>
-            <p class="abstract-full">Over number fields other than Q, Hasse-Weil holomorphy and the Grand Riemann Hypothesis for elliptic curves and their symmetric powers have remained open. We prove both conjectures for every elliptic curve, symmetric power, and admissible multi-curve tensor product over a totally real or complex-multiplication (CM) field, and over cyclic-tower and mixed-signature fields (with non-CM curves base-changed from a totally real or CM subfield) with finite Artin twists. We also cover all CM curves, arbitrary CM products over any number field, and isogenous or mixed pairs, where we fix exact endpoint pole orders from Galois invariants. Over every imaginary quadratic field, we realize all unitary Hecke characters through CM elliptic lines and prove holomorphy away from shifted poles, vertical-strip bounds, and the Grand Riemann Hypothesis for all unitary Hecke twists of Artin representations and elliptic symmetric powers. From the GL_2 and GL_3 converse theorems, we prove the strong Artin conjecture in dimensions two and three over every imaginary quadratic field.</p>
+            <p class="abstract-full">Over number fields other than Q, Hasse-Weil holomorphy and the Grand Riemann Hypothesis for elliptic curves and their symmetric powers have remained open. We prove both conjectures for every elliptic curve, symmetric power, and admissible multi-curve tensor product over a totally real or complex-multiplication (CM) field, and over cyclic-tower and mixed-signature fields (with non-CM curves base-changed from a totally real or CM subfield) with finite Artin twists. We also cover all CM curves, arbitrary CM products over any number field, and isogenous or mixed pairs, where we fix exact endpoint pole orders from Galois invariants. Over every imaginary quadratic field, we realize all unitary Hecke characters through CM elliptic lines and prove holomorphy away from shifted poles, vertical-strip bounds, and the Grand Riemann Hypothesis for all unitary Hecke twists of Artin representations and elliptic symmetric powers. From the GL_2 and GL_3 converse theorems, we prove the strong Artin conjecture in dimensions two and three over every imaginary quadratic field. This work was done with the assistance of AI tools under the author&#x27;s supervision and steer; the author takes full responsibility for all contents (with machine-checked Lean 4 proofs linked where applicable).</p>
           </section>
 
           <section class="paper-card" id="verify">
@@ -97,9 +97,16 @@
               <span class="card-heading-note">Self-contained verification artifacts for MV7</span>
             </div>
             <div class="sha256-panel"><div><div class="proof-strip-label">PDF SHA-256 (v7.pdf · 700,792 bytes (684 KB))</div><div class="sha256-code">18e774c892821e258968c7a64d4c28e6ee88dea31880e3ec51823fb54ae2c455</div></div><button class="btn btn-sm" type="button" data-copy-text="18e774c892821e258968c7a64d4c28e6ee88dea31880e3ec51823fb54ae2c455">Copy SHA-256</button></div>
+<div class="proof-downloads-grid"><a class="btn btn-sm" href="../proofs/v7/grh_elliptic_curves_totally_real_cm_v7.pdf.tsr" download>Download RFC 3161 (.tsr)</a><a class="btn btn-sm" href="../proofs/v7/SHA256SUMS.txt.tsr" download>Download SHA256SUMS.tsr</a><a class="btn btn-sm" href="../proofs/v7/grh_elliptic_curves_totally_real_cm_v7.pdf.ots" download>Download Bitcoin OTS (.ots)</a><a class="btn btn-sm" href="../proofs/v7/SHA256SUMS.txt.ots" download>Download SHA256SUMS.ots</a><a class="btn btn-sm" href="../proofs/v7/SHA256SUMS.txt" target="_blank" rel="noopener noreferrer">View SHA256SUMS.txt</a><a class="btn btn-sm" href="../proofs/v7/TIMESTAMP_PROOF.md" target="_blank" rel="noopener noreferrer">Read TIMESTAMP_PROOF.txt</a><a class="btn btn-sm" href="https://github.com/david44hello/paper_grh-elliptic-curves-totally-real-cm/tree/main/timestamps/v7" target="_blank" rel="noopener noreferrer">GitHub timestamps/ ↗</a></div>
 <p class="verify-heading">Offline Verification Commands</p>
 <pre class="citation-box" id="verify-cmds"># 1. Verify PDF SHA-256 digest (v7.pdf)
-echo &quot;18e774c892821e258968c7a64d4c28e6ee88dea31880e3ec51823fb54ae2c455  v7.pdf&quot; | sha256sum -c -</pre>
+sha256sum -c SHA256SUMS.txt
+
+# 2. Verify RFC 3161 trusted timestamp token (DigiCert / FreeTSA CA bundle)
+openssl ts -verify -in grh_elliptic_curves_totally_real_cm_v7.pdf.tsr -data v7.pdf -CAfile /etc/ssl/certs/ca-certificates.crt
+
+# 3. Verify Bitcoin OpenTimestamps anchor (requires opentimestamps-client)
+ots verify grh_elliptic_curves_totally_real_cm_v7.pdf.ots</pre>
 <button class="btn btn-sm" type="button" data-copy-target="verify-cmds">Copy verification commands</button>
           </section>
 
@@ -143,7 +150,7 @@ echo &quot;18e774c892821e258968c7a64d4c28e6ee88dea31880e3ec51823fb54ae2c455  v7.
             </div>
           </section>
 
-          <section class="side-card"><h2>All Versions</h2><ul class="other-versions-list"><li class="is-current-ver"><span>MV7 (current page)</span><span>2026-12-22 10:27</span></li><li><a href="../mv6/">MV6</a><span>2026-12-21 12:43</span></li><li><a href="../mv5/">MV5</a><span>2026-12-21 02:38</span></li><li><a href="../mv4/">MV4</a><span>2026-12-21 01:06</span></li><li><a href="../mv3/">MV3</a><span>2026-12-20 16:06</span></li><li><a href="../mv2/">MV2</a><span>2026-12-20 14:23</span></li><li><a href="../mv1/">MV1</a><span>2026-12-20 13:50</span></li></ul></section>
+          <section class="side-card"><h2>All Versions</h2><ul class="other-versions-list"><li><a href="../mv8/">MV8 · Latest</a><span>2026-12-22 11:39</span></li><li class="is-current-ver"><span>MV7 (current page)</span><span>2026-12-22 10:27</span></li><li><a href="../mv6/">MV6</a><span>2026-12-21 12:43</span></li><li><a href="../mv5/">MV5</a><span>2026-12-21 02:38</span></li><li><a href="../mv4/">MV4</a><span>2026-12-21 01:06</span></li><li><a href="../mv3/">MV3</a><span>2026-12-20 16:06</span></li><li><a href="../mv2/">MV2</a><span>2026-12-20 14:23</span></li><li><a href="../mv1/">MV1</a><span>2026-12-20 13:50</span></li></ul></section>
         </aside>
       </div>
     </div>
