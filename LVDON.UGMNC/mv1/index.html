@@ -10,6 +10,7 @@
   <meta name="citation_author" content="Dave Goel">
   <meta name="citation_publication_date" content="2026/12/07">
   <meta name="citation_abstract_html_url" content="https://mathpreprints.org/LVDON.UGMNC/mv1/">
+  <meta name="citation_pdf_url" content="https://mathpreprints.org/LVDON.UGMNC/v1.12.pdf">
   <meta property="og:site_name" content="MathPreprints">
   <meta property="og:type" content="article">
   <meta property="og:title" content="Andruskiewitsch&#x27;s (2023) trivial-cocycle Nichols algebra problem has a negative answer (LVDON.UGMNC/MV1) · MathPreprints">
@@ -18,7 +19,7 @@
   <meta name="twitter:card" content="summary">
   <meta name="twitter:title" content="Andruskiewitsch&#x27;s (2023) trivial-cocycle Nichols algebra problem has a negative answer (LVDON.UGMNC/MV1) · MathPreprints">
   <meta name="twitter:description" content="Frozen version MV1 and cryptographic timestamp proofs for LVDON.UGMNC: In the classification of pointed Hopf algebras over non-abelian groups, Andruskiewitsch&#x27;s (2023) Question 25 on rack Nichols algebras with trivial constant…">
-  <script type="application/ld+json">{"@context":"https://schema.org","@type":"ScholarlyArticle","headline":"Andruskiewitsch's (2023) trivial-cocycle Nichols algebra problem has a negative answer","name":"Andruskiewitsch's (2023) trivial-cocycle Nichols algebra problem has a negative answer (MV1)","identifier":"LVDON.UGMNC/MV1","version":"MV1","url":"https://mathpreprints.org/LVDON.UGMNC/mv1/","author":[{"@type":"Person","name":"Dave Goel","sameAs":"https://orcid.org/0009-0008-7568-1943"}],"isPartOf":{"@type":"ScholarlyArticle","name":"Andruskiewitsch's (2023) trivial-cocycle Nichols algebra problem has a negative answer","url":"https://mathpreprints.org/LVDON.UGMNC/"},"datePublished":"2026-12-07"}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"ScholarlyArticle","headline":"Andruskiewitsch's (2023) trivial-cocycle Nichols algebra problem has a negative answer","name":"Andruskiewitsch's (2023) trivial-cocycle Nichols algebra problem has a negative answer (MV1)","identifier":"LVDON.UGMNC/MV1","version":"MV1","url":"https://mathpreprints.org/LVDON.UGMNC/mv1/","author":[{"@type":"Person","name":"Dave Goel","sameAs":"https://orcid.org/0009-0008-7568-1943"}],"isPartOf":{"@type":"ScholarlyArticle","name":"Andruskiewitsch's (2023) trivial-cocycle Nichols algebra problem has a negative answer","url":"https://mathpreprints.org/LVDON.UGMNC/"},"datePublished":"2026-12-07","encoding":{"@type":"MediaObject","encodingFormat":"application/pdf","contentUrl":"https://mathpreprints.org/LVDON.UGMNC/v1.12.pdf","sha256":"d9ade6c62aad369fcd45a62107fa9260f2fd74bc9c562edab77f31689d634014"}}</script>
   <link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="../../assets/style.css?v=c3463a38">
 </head>
@@ -78,11 +79,13 @@
         <div class="record-primary">
           <section class="paper-card" id="overview">
             <nav class="action-bar" aria-label="Version document actions">
-              <a class="btn" href="#verify">Cryptographic Proofs ↓</a>
+              <a class="btn btn-pdf-primary" href="../v1.12.pdf" target="_blank" rel="noopener noreferrer">Read PDF (MV1)</a>
+<button class="btn btn-pdf-preview" type="button" data-pdf-toggle data-pdf-src="../v1.12.pdf" data-pdf-target="pdf-viewer-mv1" aria-expanded="false" aria-controls="pdf-viewer-mv1">Preview PDF</button>
+<a class="btn" href="#verify">Cryptographic Proofs ↓</a>
 <a class="btn" href="../#versions">All Versions</a>
 <button class="btn" type="button" data-copy-text="https://mathpreprints.org/LVDON.UGMNC/mv1/">Copy Version URL</button>
             </nav>
-            
+            <div class="pdf-viewer-panel" id="pdf-viewer-mv1" hidden><div class="pdf-viewer-toolbar"><span>MathPreprints Hosted PDF · LVDON.UGMNC (MV1)</span><a href="../v1.12.pdf" target="_blank" rel="noopener noreferrer">Open in new tab ↗</a></div><iframe class="pdf-viewer-frame" title="Inline PDF preview for LVDON.UGMNC MV1"></iframe></div>
             <h2>Abstract</h2>
             <p class="abstract-full">In the classification of pointed Hopf algebras over non-abelian groups, Andruskiewitsch&#x27;s (2023) Question 25 on rack Nichols algebras with trivial constant cocycle has a negative answer. Over any field of characteristic zero, the Nichols algebra B(X, 1) of a finite rack X with constant cocycle 1 has finite Gelfand–Kirillov dimension if and only if X is trivial, in which case it is a polynomial ring. While GKdim = ∞ was known for non-root-of-unity constant cocycles λ, the case λ = 1 remained open even for the three-element dihedral quandle D3. Quantitatively, dim Bn(X, 1) ≥ q(n) (distinct-part partitions) for every finite non-quandle rack, and uniformly ≥ exp((1/(2 log 2) − o(1))(log n)2) for every non-trivial finite indecomposable quandle. The proof is short and computer-free, using right skew derivations, a 2D diagonal bound, and Baer–Suzuki. These results are verified in Lean. Lean 4 verification &amp; Palomar registration: These results are verified in Lean 4 using only Lean&#x27;s three standard axioms, checked with lake comparator using nanoda 0.4.32 (10 statements on tag v2.01: https://github.com/david44hello/paper_andruskiewitsch-2023-trivial-cocycle-nichols-algebra/tree/v2.01/lean ), and registered on Palomar at https://palomar-registry.org/entry?id=PALOMAR-2026-12-09-000038&amp;version=1 for three selected statements (Theorem 1.1, Corollary 1.2, and Theorem 4.2; kept distinct from the full 10-statement comparison). The dichotomy concerns nonempty finite racks over a field of characteristic zero; the partition bound applies to all finite racks that are not quandles; Theorem 4.2 gives the recursion for quandles with the specified pair of elements, and Lemma 4.1 supplies such a pair for every finite indecomposable quandle with more than one element.</p>
           </section>
@@ -92,10 +95,10 @@
               <h2>Cryptographic Proof &amp; Offline Verification</h2>
               <span class="card-heading-note">Self-contained verification artifacts for MV1</span>
             </div>
-            <p class="mirror-note" style="margin:0 0 12px">No standalone RFC 3161 / OpenTimestamps bundle is attached for this historical version; priority is established by the verified external mirror timestamps below.</p>
+            <div class="sha256-panel"><div><div class="proof-strip-label">PDF SHA-256 (v1.12.pdf · 721,284 bytes (704 KB))</div><div class="sha256-code">d9ade6c62aad369fcd45a62107fa9260f2fd74bc9c562edab77f31689d634014</div></div><button class="btn btn-sm" type="button" data-copy-text="d9ade6c62aad369fcd45a62107fa9260f2fd74bc9c562edab77f31689d634014">Copy SHA-256</button></div>
 <p class="verify-heading">Offline Verification Commands</p>
-<pre class="citation-box" id="verify-cmds"># 1. Verify PDF SHA-256 digest (mv1.pdf)
-sha256sum mv1.pdf</pre>
+<pre class="citation-box" id="verify-cmds"># 1. Verify PDF SHA-256 digest (v1.12.pdf)
+echo &quot;d9ade6c62aad369fcd45a62107fa9260f2fd74bc9c562edab77f31689d634014  v1.12.pdf&quot; | sha256sum -c -</pre>
 <button class="btn btn-sm" type="button" data-copy-target="verify-cmds">Copy verification commands</button>
           </section>
 
@@ -118,6 +121,7 @@ sha256sum mv1.pdf</pre>
 <div class="identifier-row"><dt>Permanent Version URL</dt><dd><a href="https://mathpreprints.org/LVDON.UGMNC/mv1/">https://mathpreprints.org/LVDON.UGMNC/mv1/</a></dd></div>
 <div class="identifier-row"><dt>Master Record</dt><dd><a href="../">https://mathpreprints.org/LVDON.UGMNC</a></dd></div>
 <div class="identifier-row"><dt>Priority UTC</dt><dd>2026-12-07 02:31 UTC (from Zenodo)</dd></div>
+<div class="identifier-row"><dt>PDF SHA-256</dt><dd>d9ade6c62aad369fcd45a62107fa9260f2fd74bc9c562edab77f31689d634014</dd></div>
 <div class="identifier-row"><dt>Zenodo Version DOI</dt><dd><a href="https://zenodo.org/records/24912621" target="_blank" rel="noopener noreferrer">10.5281/zenodo.24912621</a></dd></div>
 <div class="identifier-row"><dt>GitHub Tag</dt><dd><a href="https://github.com/david44hello/paper_andruskiewitsch-2023-trivial-cocycle-nichols-algebra/tree/v1.12" target="_blank" rel="noopener noreferrer">v1.12</a></dd></div>
 <div class="identifier-row"><dt>HexagonMath</dt><dd><a href="https://hexagonmath.org/2612.00639v1" target="_blank" rel="noopener noreferrer">2612.00639</a></dd></div>
@@ -129,7 +133,7 @@ sha256sum mv1.pdf</pre>
   year = {2026},
   howpublished = {MathPreprints LVDON.UGMNC (MV1)},
   doi = {10.5281/zenodo.24912621},
-  note = {Priority timestamp: 2026-12-07 02:31 UTC (from Zenodo)},
+  note = {Priority timestamp: 2026-12-07 02:31 UTC (from Zenodo); PDF SHA-256: d9ade6c62aad369fcd45a62107fa9260f2fd74bc9c562edab77f31689d634014},
   url = {https://mathpreprints.org/LVDON.UGMNC/mv1/}
 }</pre>
             <div class="citation-actions">
