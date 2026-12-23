@@ -10,6 +10,7 @@
   <meta name="citation_author" content="Dave Goel">
   <meta name="citation_publication_date" content="2026/11/19">
   <meta name="citation_abstract_html_url" content="https://mathpreprints.org/CWSMR.CAPNH/mv3/">
+  <meta name="citation_pdf_url" content="https://mathpreprints.org/CWSMR.CAPNH/v4.50.pdf">
   <meta property="og:site_name" content="MathPreprints">
   <meta property="og:type" content="article">
   <meta property="og:title" content="The Černý (1969) conjecture holds for quasi-Eulerian automata of degree one (CWSMR.CAPNH/MV3) · MathPreprints">
@@ -18,7 +19,7 @@
   <meta name="twitter:card" content="summary">
   <meta name="twitter:title" content="The Černý (1969) conjecture holds for quasi-Eulerian automata of degree one (CWSMR.CAPNH/MV3) · MathPreprints">
   <meta name="twitter:description" content="Frozen version MV3 and cryptographic timestamp proofs for CWSMR.CAPNH: An automaton with n states is quasi-Eulerian of degree d if there are positive letter weights summing to one, a set X of d exceptional states and a further…">
-  <script type="application/ld+json">{"@context":"https://schema.org","@type":"ScholarlyArticle","headline":"The Černý (1969) conjecture holds for quasi-Eulerian automata of degree one","name":"The Černý (1969) conjecture holds for quasi-Eulerian automata of degree one (MV3)","identifier":"CWSMR.CAPNH/MV3","version":"MV3","url":"https://mathpreprints.org/CWSMR.CAPNH/mv3/","author":[{"@type":"Person","name":"Dave Goel","sameAs":"https://orcid.org/0009-0008-7568-1943"}],"isPartOf":{"@type":"ScholarlyArticle","name":"The Černý (1969) conjecture holds for quasi-Eulerian automata of degree one","url":"https://mathpreprints.org/CWSMR.CAPNH/"},"datePublished":"2026-11-19"}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"ScholarlyArticle","headline":"The Černý (1969) conjecture holds for quasi-Eulerian automata of degree one","name":"The Černý (1969) conjecture holds for quasi-Eulerian automata of degree one (MV3)","identifier":"CWSMR.CAPNH/MV3","version":"MV3","url":"https://mathpreprints.org/CWSMR.CAPNH/mv3/","author":[{"@type":"Person","name":"Dave Goel","sameAs":"https://orcid.org/0009-0008-7568-1943"}],"isPartOf":{"@type":"ScholarlyArticle","name":"The Černý (1969) conjecture holds for quasi-Eulerian automata of degree one","url":"https://mathpreprints.org/CWSMR.CAPNH/"},"datePublished":"2026-11-19","encoding":{"@type":"MediaObject","encodingFormat":"application/pdf","contentUrl":"https://mathpreprints.org/CWSMR.CAPNH/v4.50.pdf","sha256":"88e79fd5a3a949a00260f7ffb7e9fc851d4abc9b67b8d8142cfa2c641eb28fa5"}}</script>
   <link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="../../assets/style.css?v=c3463a38">
 </head>
@@ -78,11 +79,13 @@
         <div class="record-primary">
           <section class="paper-card" id="overview">
             <nav class="action-bar" aria-label="Version document actions">
-              <a class="btn" href="#verify">Cryptographic Proofs ↓</a>
+              <a class="btn btn-pdf-primary" href="../v4.50.pdf" target="_blank" rel="noopener noreferrer">Read PDF (MV3)</a>
+<button class="btn btn-pdf-preview" type="button" data-pdf-toggle data-pdf-src="../v4.50.pdf" data-pdf-target="pdf-viewer-mv3" aria-expanded="false" aria-controls="pdf-viewer-mv3">Preview PDF</button>
+<a class="btn" href="#verify">Cryptographic Proofs ↓</a>
 <a class="btn" href="../#versions">All Versions</a>
 <button class="btn" type="button" data-copy-text="https://mathpreprints.org/CWSMR.CAPNH/mv3/">Copy Version URL</button>
             </nav>
-            
+            <div class="pdf-viewer-panel" id="pdf-viewer-mv3" hidden><div class="pdf-viewer-toolbar"><span>MathPreprints Hosted PDF · CWSMR.CAPNH (MV3)</span><a href="../v4.50.pdf" target="_blank" rel="noopener noreferrer">Open in new tab ↗</a></div><iframe class="pdf-viewer-frame" title="Inline PDF preview for CWSMR.CAPNH MV3"></iframe></div>
             <h2>Abstract</h2>
             <p class="abstract-full">An automaton with n states is quasi-Eulerian of degree d if there are positive letter weights summing to one, a set X of d exceptional states and a further state s such that every state outside X ∪ {s} receives total weight one and every edge that starts in X ends in X ∪ {s}. We prove that every synchronizing quasi-Eulerian automaton of degree one has a reset word of length at most (n − 1)², so the Černý (1969) conjecture holds for this family (attained by the Černý automata). The same bound holds for every synchronizing automaton whose transition matrix, for some positive letter weights summing to one, has a positive stationary vector constant off one state, and for synchronizing quasi-Eulerian automata of degree two whenever the automaton is not strongly connected, whenever its two exceptional states form a block of a congruence, and, for binary strongly connected automata, in 46 of the 49 configurations (covering 12 of 14 classes). The general Černý conjecture remains open. These results are verified in Lean. Lean 4 verification &amp; Palomar registration: These results are verified in Lean 4 using only Lean&#x27;s three standard axioms, checked with lake comparator using nanoda 0.4.32 (167 declarations on tag v4.50: https://github.com/david44hello/paper_cerny-1969-conjecture-quasi-eulerian/tree/v4.50/lean ), and registered on Palomar for nine selected statements on tag v4.51 (https://palomar-registry.org/entry?id=PALOMAR-2026-11-29-000015&amp;version=1 ; https://github.com/david44hello/paper_cerny-1969-conjecture-quasi-eulerian/tree/v4.51/lean ): Theorems 3.1, 4.1 (including attainment), 5.1, and 5.9, both bounds of Proposition 5.6, and the counts of 46 out of 49 configurations and 12 out of 14 classes. The finite cases of Proposition 5.14 are proved directly in Lean.</p>
           </section>
@@ -92,10 +95,10 @@
               <h2>Cryptographic Proof &amp; Offline Verification</h2>
               <span class="card-heading-note">Self-contained verification artifacts for MV3</span>
             </div>
-            <p class="mirror-note" style="margin:0 0 12px">No standalone RFC 3161 / OpenTimestamps bundle is attached for this historical version; priority is established by the verified external mirror timestamps below.</p>
+            <div class="sha256-panel"><div><div class="proof-strip-label">PDF SHA-256 (v4.50.pdf · 520,074 bytes (508 KB))</div><div class="sha256-code">88e79fd5a3a949a00260f7ffb7e9fc851d4abc9b67b8d8142cfa2c641eb28fa5</div></div><button class="btn btn-sm" type="button" data-copy-text="88e79fd5a3a949a00260f7ffb7e9fc851d4abc9b67b8d8142cfa2c641eb28fa5">Copy SHA-256</button></div>
 <p class="verify-heading">Offline Verification Commands</p>
-<pre class="citation-box" id="verify-cmds"># 1. Verify PDF SHA-256 digest (mv3.pdf)
-sha256sum mv3.pdf</pre>
+<pre class="citation-box" id="verify-cmds"># 1. Verify PDF SHA-256 digest (v4.50.pdf)
+echo &quot;88e79fd5a3a949a00260f7ffb7e9fc851d4abc9b67b8d8142cfa2c641eb28fa5  v4.50.pdf&quot; | sha256sum -c -</pre>
 <button class="btn btn-sm" type="button" data-copy-target="verify-cmds">Copy verification commands</button>
           </section>
 
@@ -118,6 +121,7 @@ sha256sum mv3.pdf</pre>
 <div class="identifier-row"><dt>Permanent Version URL</dt><dd><a href="https://mathpreprints.org/CWSMR.CAPNH/mv3/">https://mathpreprints.org/CWSMR.CAPNH/mv3/</a></dd></div>
 <div class="identifier-row"><dt>Master Record</dt><dd><a href="../">https://mathpreprints.org/CWSMR.CAPNH</a></dd></div>
 <div class="identifier-row"><dt>Priority UTC</dt><dd>2026-11-19 02:12 UTC (from Zenodo)</dd></div>
+<div class="identifier-row"><dt>PDF SHA-256</dt><dd>88e79fd5a3a949a00260f7ffb7e9fc851d4abc9b67b8d8142cfa2c641eb28fa5</dd></div>
 <div class="identifier-row"><dt>Zenodo Version DOI</dt><dd><a href="https://zenodo.org/records/23956693" target="_blank" rel="noopener noreferrer">10.5281/zenodo.23956693</a></dd></div>
 <div class="identifier-row"><dt>GitHub Tag</dt><dd><a href="https://github.com/david44hello/paper_cerny-1969-conjecture-quasi-eulerian/tree/v4.50" target="_blank" rel="noopener noreferrer">v4.50</a></dd></div>
 <div class="identifier-row"><dt>ORCID</dt><dd><a href="https://orcid.org/0009-0008-7568-1943" target="_blank" rel="noopener noreferrer">0009-0008-7568-1943</a></dd></div>
@@ -128,7 +132,7 @@ sha256sum mv3.pdf</pre>
   year = {2026},
   howpublished = {MathPreprints CWSMR.CAPNH (MV3)},
   doi = {10.5281/zenodo.23956693},
-  note = {Priority timestamp: 2026-11-19 02:12 UTC (from Zenodo)},
+  note = {Priority timestamp: 2026-11-19 02:12 UTC (from Zenodo); PDF SHA-256: 88e79fd5a3a949a00260f7ffb7e9fc851d4abc9b67b8d8142cfa2c641eb28fa5},
   url = {https://mathpreprints.org/CWSMR.CAPNH/mv3/}
 }</pre>
             <div class="citation-actions">
