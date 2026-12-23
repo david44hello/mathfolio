@@ -97,9 +97,16 @@
               <span class="card-heading-note">Self-contained verification artifacts for MV3</span>
             </div>
             <div class="sha256-panel"><div><div class="proof-strip-label">PDF SHA-256 (v3.pdf · 986,681 bytes (964 KB))</div><div class="sha256-code">e926c054071d23c61791f11fd5d5f69a99b286097de7f8fd2d6fe756a423dbbf</div></div><button class="btn btn-sm" type="button" data-copy-text="e926c054071d23c61791f11fd5d5f69a99b286097de7f8fd2d6fe756a423dbbf">Copy SHA-256</button></div>
+<div class="proof-downloads-grid"><a class="btn btn-sm" href="../proofs/v3/optical_cavity_chemistry_paradox_v3.pdf.tsr" download>Download RFC 3161 (.tsr)</a><a class="btn btn-sm" href="../proofs/v3/SHA256SUMS.txt.tsr" download>Download SHA256SUMS.tsr</a><a class="btn btn-sm" href="../proofs/v3/optical_cavity_chemistry_paradox_v3.pdf.ots" download>Download Bitcoin OTS (.ots)</a><a class="btn btn-sm" href="../proofs/v3/SHA256SUMS.txt.ots" download>Download SHA256SUMS.ots</a><a class="btn btn-sm" href="../proofs/v3/SHA256SUMS.txt" target="_blank" rel="noopener noreferrer">View SHA256SUMS.txt</a><a class="btn btn-sm" href="../proofs/v3/TIMESTAMP_PROOF.md" target="_blank" rel="noopener noreferrer">Read TIMESTAMP_PROOF.txt</a><a class="btn btn-sm" href="https://github.com/david44hello/paper_optical-cavity-chemistry-paradox/tree/main/timestamps/v3" target="_blank" rel="noopener noreferrer">GitHub timestamps/ ↗</a></div>
 <p class="verify-heading">Offline Verification Commands</p>
 <pre class="citation-box" id="verify-cmds"># 1. Verify PDF SHA-256 digest (v3.pdf)
-echo &quot;e926c054071d23c61791f11fd5d5f69a99b286097de7f8fd2d6fe756a423dbbf  v3.pdf&quot; | sha256sum -c -</pre>
+sha256sum -c SHA256SUMS.txt
+
+# 2. Verify RFC 3161 trusted timestamp token (DigiCert / FreeTSA CA bundle)
+openssl ts -verify -in optical_cavity_chemistry_paradox_v3.pdf.tsr -data v3.pdf -CAfile /etc/ssl/certs/ca-certificates.crt
+
+# 3. Verify Bitcoin OpenTimestamps anchor (requires opentimestamps-client)
+ots verify optical_cavity_chemistry_paradox_v3.pdf.ots</pre>
 <button class="btn btn-sm" type="button" data-copy-target="verify-cmds">Copy verification commands</button>
           </section>
 
