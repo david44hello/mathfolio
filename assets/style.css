@@ -458,6 +458,88 @@ main {
   color: #d7e2f4;
 }
 
+.user-card-placeholder {
+  background: linear-gradient(180deg, #fcfdff 0%, #f5f7fb 100%);
+  border: 2px dashed #8fa3c2;
+  padding: 20px 28px;
+  box-shadow: none;
+}
+
+.user-card-placeholder:hover {
+  border-color: var(--navy);
+  background: #ffffff;
+  box-shadow: 0 4px 14px rgba(19, 34, 66, 0.06);
+}
+
+.user-card-placeholder .user-card-info {
+  gap: 10px;
+}
+
+.user-monogram-placeholder {
+  background: #eef2f8;
+  border: 2px dashed #7f95b8;
+  border-bottom: 2px dashed var(--crimson);
+  color: var(--navy);
+  font-family: var(--font-mono);
+  font-size: 26px;
+  font-weight: 700;
+}
+
+.placeholder-email-link {
+  font-family: var(--font-mono);
+  font-weight: 600;
+  color: var(--crimson);
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+.placeholder-email-link:hover {
+  color: var(--navy);
+}
+
+.compendium-cta-placeholder {
+  min-height: 118px;
+  padding: 18px 22px;
+  background: #ffffff;
+  border: 2px dashed var(--navy-mid);
+  border-left: 5px solid var(--crimson);
+  color: var(--navy);
+  box-shadow: 0 2px 8px rgba(19, 34, 66, 0.06);
+}
+
+.compendium-cta-placeholder .compendium-cta-eyebrow {
+  color: var(--crimson);
+}
+
+.compendium-cta-placeholder .compendium-cta-title {
+  font-size: 21px;
+  color: var(--navy);
+}
+
+.compendium-cta-placeholder .compendium-cta-sub {
+  color: var(--ink-soft);
+}
+
+.compendium-cta-placeholder:hover {
+  background: linear-gradient(135deg, var(--navy-mid) 0%, var(--navy-dark) 100%);
+  border-style: solid;
+  border-color: var(--navy-dark);
+  border-left-color: var(--crimson-bright);
+  color: #ffffff;
+}
+
+.compendium-cta-placeholder:hover .compendium-cta-eyebrow {
+  color: #f6b3c2;
+}
+
+.compendium-cta-placeholder:hover .compendium-cta-title {
+  color: #ffffff;
+}
+
+.compendium-cta-placeholder:hover .compendium-cta-sub {
+  color: #d7e2f4;
+}
+
 .id-jump-panel {
   margin-top: 28px;
   background: var(--paper);
