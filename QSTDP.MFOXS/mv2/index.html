@@ -97,9 +97,16 @@
               <span class="card-heading-note">Self-contained verification artifacts for MV2</span>
             </div>
             <div class="sha256-panel"><div><div class="proof-strip-label">PDF SHA-256 (v2.pdf · 619,038 bytes (605 KB))</div><div class="sha256-code">401f8039b12c29b9861c56f651fc099d3872a3df22bb4efac3b2f31a02c2738c</div></div><button class="btn btn-sm" type="button" data-copy-text="401f8039b12c29b9861c56f651fc099d3872a3df22bb4efac3b2f31a02c2738c">Copy SHA-256</button></div>
+<div class="proof-downloads-grid"><a class="btn btn-sm" href="../proofs/v2/part_a_ranks_three_to_six_v2_frozen.pdf.tsr" download>Download RFC 3161 (.tsr)</a><a class="btn btn-sm" href="../proofs/v2/SHA256SUMS.txt.tsr" download>Download SHA256SUMS.tsr</a><a class="btn btn-sm" href="../proofs/v2/part_a_ranks_three_to_six_v2_frozen.pdf.ots" download>Download Bitcoin OTS (.ots)</a><a class="btn btn-sm" href="../proofs/v2/SHA256SUMS.txt.ots" download>Download SHA256SUMS.ots</a><a class="btn btn-sm" href="../proofs/v2/SHA256SUMS.txt" target="_blank" rel="noopener noreferrer">View SHA256SUMS.txt</a><a class="btn btn-sm" href="../proofs/v2/TIMESTAMP_PROOF.md" target="_blank" rel="noopener noreferrer">Read TIMESTAMP_PROOF.txt</a><a class="btn btn-sm" href="https://github.com/david44hello/paper_classical-spin-big-image/tree/main/timestamps/v2" target="_blank" rel="noopener noreferrer">GitHub timestamps/ ↗</a></div>
 <p class="verify-heading">Offline Verification Commands</p>
 <pre class="citation-box" id="verify-cmds"># 1. Verify PDF SHA-256 digest (v2.pdf)
-echo &quot;401f8039b12c29b9861c56f651fc099d3872a3df22bb4efac3b2f31a02c2738c  v2.pdf&quot; | sha256sum -c -</pre>
+sha256sum -c SHA256SUMS.txt
+
+# 2. Verify RFC 3161 trusted timestamp token (DigiCert / FreeTSA CA bundle)
+openssl ts -verify -in part_a_ranks_three_to_six_v2_frozen.pdf.tsr -data v2.pdf -CAfile /etc/ssl/certs/ca-certificates.crt
+
+# 3. Verify Bitcoin OpenTimestamps anchor (requires opentimestamps-client)
+ots verify part_a_ranks_three_to_six_v2_frozen.pdf.ots</pre>
 <button class="btn btn-sm" type="button" data-copy-target="verify-cmds">Copy verification commands</button>
           </section>
 
