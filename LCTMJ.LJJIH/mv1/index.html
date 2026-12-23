@@ -10,6 +10,7 @@
   <meta name="citation_author" content="Dave Goel">
   <meta name="citation_publication_date" content="2026/10/30">
   <meta name="citation_abstract_html_url" content="https://mathpreprints.org/LCTMJ.LJJIH/mv1/">
+  <meta name="citation_pdf_url" content="https://mathpreprints.org/LCTMJ.LJJIH/v5.82.pdf">
   <meta property="og:site_name" content="MathPreprints">
   <meta property="og:type" content="article">
   <meta property="og:title" content="The Hollenbeck–Verbitsky (2010) conjecture is false (LCTMJ.LJJIH/MV1) · MathPreprints">
@@ -18,7 +19,7 @@
   <meta name="twitter:card" content="summary">
   <meta name="twitter:title" content="The Hollenbeck–Verbitsky (2010) conjecture is false (LCTMJ.LJJIH/MV1) · MathPreprints">
   <meta name="twitter:description" content="Frozen version MV1 and cryptographic timestamp proofs for LCTMJ.LJJIH: Let P₊ and P₋ be the analytic and co-analytic projections on the unit circle. Hollenbeck and Verbitsky (2010) conjectured that for 1 4/3, and Jaguzović fou…">
-  <script type="application/ld+json">{"@context":"https://schema.org","@type":"ScholarlyArticle","headline":"The Hollenbeck–Verbitsky (2010) conjecture is false","name":"The Hollenbeck–Verbitsky (2010) conjecture is false (MV1)","identifier":"LCTMJ.LJJIH/MV1","version":"MV1","url":"https://mathpreprints.org/LCTMJ.LJJIH/mv1/","author":[{"@type":"Person","name":"Dave Goel","sameAs":"https://orcid.org/0009-0008-7568-1943"}],"isPartOf":{"@type":"ScholarlyArticle","name":"The Hollenbeck–Verbitsky (2010) conjecture is false","url":"https://mathpreprints.org/LCTMJ.LJJIH/"},"datePublished":"2026-10-30"}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"ScholarlyArticle","headline":"The Hollenbeck–Verbitsky (2010) conjecture is false","name":"The Hollenbeck–Verbitsky (2010) conjecture is false (MV1)","identifier":"LCTMJ.LJJIH/MV1","version":"MV1","url":"https://mathpreprints.org/LCTMJ.LJJIH/mv1/","author":[{"@type":"Person","name":"Dave Goel","sameAs":"https://orcid.org/0009-0008-7568-1943"}],"isPartOf":{"@type":"ScholarlyArticle","name":"The Hollenbeck–Verbitsky (2010) conjecture is false","url":"https://mathpreprints.org/LCTMJ.LJJIH/"},"datePublished":"2026-10-30","encoding":{"@type":"MediaObject","encodingFormat":"application/pdf","contentUrl":"https://mathpreprints.org/LCTMJ.LJJIH/v5.82.pdf","sha256":"928a92095f65a0666dc4dc6382cfefe1a7cfe131af6f46054bc456f4a6a8ad70"}}</script>
   <link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="../../assets/style.css?v=c3463a38">
 </head>
@@ -78,11 +79,13 @@
         <div class="record-primary">
           <section class="paper-card" id="overview">
             <nav class="action-bar" aria-label="Version document actions">
-              <a class="btn" href="#verify">Cryptographic Proofs ↓</a>
+              <a class="btn btn-pdf-primary" href="../v5.82.pdf" target="_blank" rel="noopener noreferrer">Read PDF (MV1)</a>
+<button class="btn btn-pdf-preview" type="button" data-pdf-toggle data-pdf-src="../v5.82.pdf" data-pdf-target="pdf-viewer-mv1" aria-expanded="false" aria-controls="pdf-viewer-mv1">Preview PDF</button>
+<a class="btn" href="#verify">Cryptographic Proofs ↓</a>
 <a class="btn" href="../#versions">All Versions</a>
 <button class="btn" type="button" data-copy-text="https://mathpreprints.org/LCTMJ.LJJIH/mv1/">Copy Version URL</button>
             </nav>
-            
+            <div class="pdf-viewer-panel" id="pdf-viewer-mv1" hidden><div class="pdf-viewer-toolbar"><span>MathPreprints Hosted PDF · LCTMJ.LJJIH (MV1)</span><a href="../v5.82.pdf" target="_blank" rel="noopener noreferrer">Open in new tab ↗</a></div><iframe class="pdf-viewer-frame" title="Inline PDF preview for LCTMJ.LJJIH MV1"></iframe></div>
             <h2>Abstract</h2>
             <p class="abstract-full">Let P₊ and P₋ be the analytic and co-analytic projections on the unit circle. Hollenbeck and Verbitsky (2010) conjectured that for 1 4/3, and Jaguzović found a point where it fails at p = 3/2, s = 4. We prove that for s ≤ sec²(π/(2p)) every failure of this pointwise inequality yields a function f that violates the conjectured bound, so that the conjectured constant is the best one if and only if s ≤ s0(p), the largest s for which the pointwise inequality holds. We give an explicit counterexample and certified bounds for s0(p) at six values of p. The main results are verified in Lean. (Verified in Lean 4 given the stated hypotheses, checked with lake comparator using nanoda 0.4.32, and registered on Palomar at https://palomar-registry.org/entry?id=PALOMAR-2026-12-06-000060&amp;version=1 covering 9 selected targets on tag v5.73 with their stated inputs: Theorems A and B, Lemma 2, Propositions 4, 5, 7, and 14, Corollary 9, and the violation implication of Proposition 8 (given the computer enclosure condition), from Lean&#x27;s three standard axioms plus five cited results---Cole&#x27;s theorem as in Hollenbeck-Kalton-Verbitsky, the Riesz projection bound, Melentijevic (37), Jaguzovic (2), and the Melentijevic-Markovic lower bound. The companion library also proves the upper failure points of Proposition 10 and reductions for Propositions 11 and 13. The explicit numerical quadrature enclosure for Proposition 8, the six certified numerical lower bounds for s_0(p) in Proposition 10, and exploratory linear-programming computations are computer checks recorded in the companion programs archive and lie outside independent Lean certification. Lean source: https://github.com/david44hello/paper_hollenbeck-verbitsky-2010-conjecture/tree/v5.73/lean)</p>
           </section>
@@ -92,10 +95,10 @@
               <h2>Cryptographic Proof &amp; Offline Verification</h2>
               <span class="card-heading-note">Self-contained verification artifacts for MV1</span>
             </div>
-            <p class="mirror-note" style="margin:0 0 12px">No standalone RFC 3161 / OpenTimestamps bundle is attached for this historical version; priority is established by the verified external mirror timestamps below.</p>
+            <div class="sha256-panel"><div><div class="proof-strip-label">PDF SHA-256 (v5.82.pdf · 396,113 bytes (387 KB))</div><div class="sha256-code">928a92095f65a0666dc4dc6382cfefe1a7cfe131af6f46054bc456f4a6a8ad70</div></div><button class="btn btn-sm" type="button" data-copy-text="928a92095f65a0666dc4dc6382cfefe1a7cfe131af6f46054bc456f4a6a8ad70">Copy SHA-256</button></div>
 <p class="verify-heading">Offline Verification Commands</p>
-<pre class="citation-box" id="verify-cmds"># 1. Verify PDF SHA-256 digest (mv1.pdf)
-sha256sum mv1.pdf</pre>
+<pre class="citation-box" id="verify-cmds"># 1. Verify PDF SHA-256 digest (v5.82.pdf)
+echo &quot;928a92095f65a0666dc4dc6382cfefe1a7cfe131af6f46054bc456f4a6a8ad70  v5.82.pdf&quot; | sha256sum -c -</pre>
 <button class="btn btn-sm" type="button" data-copy-target="verify-cmds">Copy verification commands</button>
           </section>
 
@@ -118,6 +121,7 @@ sha256sum mv1.pdf</pre>
 <div class="identifier-row"><dt>Permanent Version URL</dt><dd><a href="https://mathpreprints.org/LCTMJ.LJJIH/mv1/">https://mathpreprints.org/LCTMJ.LJJIH/mv1/</a></dd></div>
 <div class="identifier-row"><dt>Master Record</dt><dd><a href="../">https://mathpreprints.org/LCTMJ.LJJIH</a></dd></div>
 <div class="identifier-row"><dt>Priority UTC</dt><dd>2026-10-30 13:37 UTC (from Zenodo)</dd></div>
+<div class="identifier-row"><dt>PDF SHA-256</dt><dd>928a92095f65a0666dc4dc6382cfefe1a7cfe131af6f46054bc456f4a6a8ad70</dd></div>
 <div class="identifier-row"><dt>Zenodo Version DOI</dt><dd><a href="https://zenodo.org/records/23728903" target="_blank" rel="noopener noreferrer">10.5281/zenodo.23728903</a></dd></div>
 <div class="identifier-row"><dt>ORCID</dt><dd><a href="https://orcid.org/0009-0008-7568-1943" target="_blank" rel="noopener noreferrer">0009-0008-7568-1943</a></dd></div>
             </dl>
@@ -127,7 +131,7 @@ sha256sum mv1.pdf</pre>
   year = {2026},
   howpublished = {MathPreprints LCTMJ.LJJIH (MV1)},
   doi = {10.5281/zenodo.23728903},
-  note = {Priority timestamp: 2026-10-30 13:37 UTC (from Zenodo)},
+  note = {Priority timestamp: 2026-10-30 13:37 UTC (from Zenodo); PDF SHA-256: 928a92095f65a0666dc4dc6382cfefe1a7cfe131af6f46054bc456f4a6a8ad70},
   url = {https://mathpreprints.org/LCTMJ.LJJIH/mv1/}
 }</pre>
             <div class="citation-actions">
