@@ -97,9 +97,16 @@
               <span class="card-heading-note">Self-contained verification artifacts for MV2</span>
             </div>
             <div class="sha256-panel"><div><div class="proof-strip-label">PDF SHA-256 (v2.pdf · 533,920 bytes (521 KB))</div><div class="sha256-code">f595d3115348212d33535c86893f82c66c9321db8d5153ce3a7c1336001bd872</div></div><button class="btn btn-sm" type="button" data-copy-text="f595d3115348212d33535c86893f82c66c9321db8d5153ce3a7c1336001bd872">Copy SHA-256</button></div>
+<div class="proof-downloads-grid"><a class="btn btn-sm" href="../proofs/v2/geometric_morton_silverman_rational_maps_v2_frozen.pdf.tsr" download>Download RFC 3161 (.tsr)</a><a class="btn btn-sm" href="../proofs/v2/SHA256SUMS.txt.tsr" download>Download SHA256SUMS.tsr</a><a class="btn btn-sm" href="../proofs/v2/geometric_morton_silverman_rational_maps_v2_frozen.pdf.ots" download>Download Bitcoin OTS (.ots)</a><a class="btn btn-sm" href="../proofs/v2/SHA256SUMS.txt.ots" download>Download SHA256SUMS.ots</a><a class="btn btn-sm" href="../proofs/v2/SHA256SUMS.txt" target="_blank" rel="noopener noreferrer">View SHA256SUMS.txt</a><a class="btn btn-sm" href="../proofs/v2/TIMESTAMP_PROOF.md" target="_blank" rel="noopener noreferrer">Read TIMESTAMP_PROOF.txt</a><a class="btn btn-sm" href="https://github.com/david44hello/paper_geometric-morton-silverman-rational-maps/tree/main/timestamps/v2" target="_blank" rel="noopener noreferrer">GitHub timestamps/ ↗</a></div>
 <p class="verify-heading">Offline Verification Commands</p>
 <pre class="citation-box" id="verify-cmds"># 1. Verify PDF SHA-256 digest (v2.pdf)
-echo &quot;f595d3115348212d33535c86893f82c66c9321db8d5153ce3a7c1336001bd872  v2.pdf&quot; | sha256sum -c -</pre>
+sha256sum -c SHA256SUMS.txt
+
+# 2. Verify RFC 3161 trusted timestamp token (DigiCert / FreeTSA CA bundle)
+openssl ts -verify -in geometric_morton_silverman_rational_maps_v2_frozen.pdf.tsr -data v2.pdf -CAfile /etc/ssl/certs/ca-certificates.crt
+
+# 3. Verify Bitcoin OpenTimestamps anchor (requires opentimestamps-client)
+ots verify geometric_morton_silverman_rational_maps_v2_frozen.pdf.ots</pre>
 <button class="btn btn-sm" type="button" data-copy-target="verify-cmds">Copy verification commands</button>
           </section>
 
