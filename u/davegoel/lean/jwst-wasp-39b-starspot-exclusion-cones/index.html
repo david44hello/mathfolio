@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Lean 4 Proof of All Seven Theorems, and of the Exclusion Certificate for One Spectrum, in Dave Goel&#x27;s (2026) Starspots Alone Cannot Explain Two JWST Spectra of WASP-39b · Lean Blog · MathPreprints</title>
+  <meta name="description" content="We have proved all seven theorems (Theorems 1, 2A, 2B, 3A, 3B, 3C, and 4) and the Appendix F exclusion certificate for one of the two WASP-39b spectra in Dave Goel&#x27;s (2026) JWST starspot paper in Lean 4 (50 compared statements, no outside results, Palomar verified).">
+  <link rel="canonical" href="https://mathpreprints.org/u/davegoel/lean/jwst-wasp-39b-starspot-exclusion-cones/">
+  <link rel="alternate" type="application/rss+xml" title="Dave Goel — Lean Blog RSS" href="https://mathpreprints.org/u/davegoel/lean/feed.xml">
+  <meta property="og:site_name" content="MathPreprints">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Lean 4 Proof of All Seven Theorems, and of the Exclusion Certificate for One Spectrum, in Dave Goel&#x27;s (2026) Starspots Alone Cannot Explain Two JWST Spectra of WASP-39b · Lean Blog · MathPreprints">
+  <meta property="og:description" content="We have proved all seven theorems (Theorems 1, 2A, 2B, 3A, 3B, 3C, and 4) and the Appendix F exclusion certificate for one of the two WASP-39b spectra in Dave Goel&#x27;s (2026) JWST starspot paper in Lean 4 (50 compared statements, no outside results, Palomar verified).">
+  <meta property="og:url" content="https://mathpreprints.org/u/davegoel/lean/jwst-wasp-39b-starspot-exclusion-cones/">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Lean 4 Proof of All Seven Theorems, and of the Exclusion Certificate for One Spectrum, in Dave Goel&#x27;s (2026) Starspots Alone Cannot Explain Two JWST Spectra of WASP-39b · Lean Blog · MathPreprints">
+  <meta name="twitter:description" content="We have proved all seven theorems (Theorems 1, 2A, 2B, 3A, 3B, 3C, and 4) and the Appendix F exclusion certificate for one of the two WASP-39b spectra in Dave Goel&#x27;s (2026) JWST starspot paper in Lean 4 (50 compared statements, no outside results, Palomar verified).">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","headline":"Lean 4 Proof of All Seven Theorems, and of the Exclusion Certificate for One Spectrum, in Dave Goel's (2026) Starspots Alone Cannot Explain Two JWST Spectra of WASP-39b","description":"We have proved all seven theorems (Theorems 1, 2A, 2B, 3A, 3B, 3C, and 4) and the Appendix F exclusion certificate for one of the two WASP-39b spectra in Dave Goel's (2026) JWST starspot paper in Lean 4 (50 compared statements, no outside results, Palomar verified).","datePublished":"2026-12-24","dateModified":"2026-12-24","url":"https://mathpreprints.org/u/davegoel/lean/jwst-wasp-39b-starspot-exclusion-cones/","mainEntityOfPage":{"@type":"WebPage","@id":"https://mathpreprints.org/u/davegoel/lean/jwst-wasp-39b-starspot-exclusion-cones/"},"author":{"@type":"Person","name":"Dave Goel","url":"https://mathpreprints.org/u/davegoel/"},"publisher":{"@type":"Organization","name":"MathPreprints","url":"https://mathpreprints.org/"},"keywords":"Astrophysics, Exoplanets, JWST, Linear Programming, Lean 4, Dave Goel","about":{"@type":"ScholarlyArticle","name":"Starspots Alone Cannot Explain Two JWST Spectra of WASP-39b","url":"https://mathpreprints.org/FALBW.SLTHA/"}}</script>
+  <link rel="icon" href="../../../../assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../../../../assets/style.css?v=7e88de52">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="shell site-header-inner">
+      <a class="wordmark" href="../../../../" aria-label="MathPreprints home">
+        <span>MATHPREPRINTS</span><span class="wordmark-accent">.org</span>
+      </a>
+      <nav class="site-nav" aria-label="Primary navigation">
+        <a href="../../../../">Researchers</a>
+        <a href="../../../../u/davegoel/">Dave Goel</a>
+        <a href="../../../../u/davegoel/lean/" aria-current="page">Lean Blog</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="record-page" id="main-content" tabindex="-1">
+    <div class="shell">
+      <div class="up-nav-row">
+        <a class="btn-up" href="../../../../u/davegoel/lean/">↑ Back to Lean Blog</a>
+        <nav class="breadcrumbs" aria-label="Breadcrumb">
+          <a href="../../../../">MathPreprints</a>
+          <span class="sep">/</span>
+          <a href="../../../../u/davegoel/">Dave Goel</a>
+          <span class="sep">/</span>
+          <a href="../../../../u/davegoel/lean/">Lean Blog</a>
+          <span class="sep">/</span>
+          <span>jwst-wasp-39b-starspot-exclusion-cones</span>
+        </nav>
+      </div>
+
+      <article class="lean-article-shell">
+        <header class="record-header-card">
+          <div class="master-id-bar">
+            <div class="lean-post-badges">
+              <span class="pill pill-live"><span class="pill-dot" aria-hidden="true"></span>Verified Proof</span><span class="pill pill-lean">50 Statements Verified (All 7 Theorems + 1 Spectrum Certificate, No Outside Results)</span>
+            </div>
+            <div class="master-id-actions">
+              <button class="btn btn-sm" type="button" data-copy-text="https://mathpreprints.org/u/davegoel/lean/jwst-wasp-39b-starspot-exclusion-cones/">Copy Post URL</button>
+              <a class="btn btn-sm" href="../../../../u/davegoel/lean/feed.xml">RSS</a>
+            </div>
+          </div>
+
+          <h1>Lean 4 Proof of All Seven Theorems, and of the Exclusion Certificate for One Spectrum, in Dave Goel&#x27;s (2026) Starspots Alone Cannot Explain Two JWST Spectra of WASP-39b</h1>
+
+          <div class="tag-row">
+            <span class="tag">Astrophysics</span><span class="tag">Exoplanets</span><span class="tag">JWST</span><span class="tag">Linear Programming</span><span class="tag">Lean 4</span><span class="tag">Dave Goel</span>
+          </div>
+
+          <p class="record-meta-line">Published <strong>Dec 24, 2026</strong> <span aria-hidden="true">·</span> Paper by Dave Goel <span aria-hidden="true">·</span> Lean 4 + nanoda + con-ron + lake comparator · 50 compared statements · Lean&#x27;s 3 standard axioms only · Palomar verified</p>
+        </header>
+
+        <div class="record-layout">
+          <div class="record-primary">
+            <section class="paper-card lean-article-card">
+              <nav class="action-bar" aria-label="Proof and paper links">
+                <a class="btn btn-primary" href="../../../../FALBW.SLTHA/">MathPreprints Paper (FALBW.SLTHA)</a>
+<a class="btn" href="https://github.com/david44hello/paper_jwst-transmission-exclusion-cones/tree/main/lean" target="_blank" rel="noopener noreferrer">Lean 4 Repository ↗</a>
+<a class="btn" href="https://palomar-registry.org/entry?id=PALOMAR-2026-12-24-000084&amp;version=1" target="_blank" rel="noopener noreferrer">Palomar Registry ↗</a>
+              </nav>
+
+              <div class="lean-article-body">
+                <p>We have <strong>proved Theorems 1, 2A, 2B, 3A, 3B, 3C, and 4 and the exclusion certificate of Appendix F for one of the two WASP-39b spectra</strong> in Dave Goel&#x27;s (2026) paper <a href="https://mathpreprints.org/FALBW.SLTHA/" target="_blank" rel="noopener noreferrer">*Starspots Alone Cannot Explain Two JWST Spectra of WASP-39b*</a> in Lean 4 (<strong>50 compared statements</strong> in <code>RegistryChallenge.lean</code>). The proof assumes no outside result and uses only Lean&#x27;s three standard axioms (<code>propext</code>, <code>Classical.choice</code>, and <code>Quot.sound</code>): finite linear programming strong duality (<code>lpStrongDuality</code>), 20 digits of Euler&#x27;s constant (<code>gamma_enclosure</code>), and the Borell–TIS Gaussian concentration inequality (<code>gaussian_concentration</code>, needed for display (15) of Theorem 4) are all proved inside the Lean build (drawing on Mathlib and open-source Lean 4 libraries PaperLib and Tau Ceti). Checked independently by three proof checkers (<code>Lean 4</code>, <code>nanoda</code>, and <code>con-ron</code>), <code>lake comparator</code>, and the Palomar registry (<a href="https://palomar-registry.org/entry?id=PALOMAR-2026-12-24-000084&amp;version=1" target="_blank" rel="noopener noreferrer"> TOK11 , version 1</a>).</p>
+<p>In exoplanet transmission spectroscopy, unocculted starspots and faculae on the host star can mimic planetary atmospheric absorption features (the transit light source effect). Dave Goel&#x27;s (2026) paper recasts the question of whether any nonnegative mixture of stellar photosphere spectra can explain an observed transit spectrum as an exact linear program with Farkas dual exclusion certificates, deriving sharp bounds for cloudy and multi-sector atmospheres and certifying that no mixture of 87 stellar spectra explains the JWST WASP-39b spectrum within 5 error bars even under detector offsets up to 150 ppm.</p>
+<h2>What the Lean proof establishes</h2>
+<p>All <strong>50 compared statements</strong> in <code>RegistryChallenge.lean</code> are proved using only Lean&#x27;s three standard axioms (<code>propext</code>, <code>Classical.choice</code>, and <code>Quot.sound</code>) and <strong>zero outside hypotheses</strong>:</p>
+<ul><li><strong>Theorem 1:</strong> Linear-program reformulation of the $t$-error-bar mixture question, feasibility, attainment, finite linear programming strong duality, and Farkas dual exclusion multipliers.</li><li><strong>Theorems 2A and 2B:</strong> Exact symmetry of the isothermal log-opacity model and linear-system equivalence for bounded radius offsets between detectors.</li><li><strong>Theorems 3A, 3B, and 3C:</strong> Exact identities and sharp bounds for the exponential integral $\mathrm{Ein}(\tau)$ (including the unique knee maximum and strict convexity of $e^{\mathrm{Ein}}$), bounds for varying scale height and multi-sector or distributional limbs, and linear exclusion certificates for cloudy atmospheres.</li><li><strong>Theorem 4:</strong> Non-expansion of convex-cone distance under cone shifts and Gaussian-noise concentration bounds via an in-Lean proof of Borell–TIS concentration.</li><li><strong>Appendix F WASP-39b certificate (<code>appendixF_wasp39b_certificate</code>):</strong> Kernel-checked proof that for all values rounding to the printed brightness table of 87 stellar spectra across 5 bins, depths, and error bars — and any NRS2 detector shift up to 150 ppm — no stellar mixture stays within 5 error bars in all 5 bins.</li></ul>
+<h2>Exact scope note</h2>
+<p>Lean checks the printed Appendix F numbers, including their rounding, directly in the kernel; it does not check how those printed numbers were extracted from the raw JWST observations and SPHINX stellar models. Also outside Lean: the 6.1-error-bar bound without shifts, conditions on the share of cool material, the second transit of WASP-39b, WASP-107b, the Appendix F remark on a common shift of all five depths, and all fits and simulations. See <code>WHAT_TO_READ.md</code> and <code>CLAIM_MAP.tsv</code> in the repository for the full statement map.</p>
+<h2>Links</h2>
+<ul><li><strong>Preprint &amp; Permanent Record:</strong> <a href="https://mathpreprints.org/FALBW.SLTHA/" target="_blank" rel="noopener noreferrer">Dave Goel (2026) — MathPreprints  TOK0 </a></li><li><strong>Lean Source (<code>main</code>):</strong> <a href="https://github.com/david44hello/paper_jwst-transmission-exclusion-cones/tree/main/lean" target="_blank" rel="noopener noreferrer">github.com/david44hello/paper_jwst-transmission-exclusion-cones/tree/main/lean</a></li><li><strong>Palomar Registry Entry:</strong> <a href="https://palomar-registry.org/entry?id=PALOMAR-2026-12-24-000084&amp;version=1" target="_blank" rel="noopener noreferrer">PALOMAR-2026-12-24-000084 (version 1)</a></li></ul>
+              </div>
+            </section>
+          </div>
+
+          <aside class="record-sidebar">
+            <section class="side-card">
+              <h2>Verification Details</h2>
+              <dl class="identifier-list">
+                <div class="identifier-row"><dt>Published</dt><dd>Dec 24, 2026 (2026-12-24)</dd></div>
+<div class="identifier-row"><dt>Scope</dt><dd><strong>50 Statements Verified (All 7 Theorems + 1 Spectrum Certificate, No Outside Results)</strong></dd></div>
+<div class="identifier-row"><dt>Paper</dt><dd><a href="../../../../FALBW.SLTHA/">Starspots Alone Cannot Explain Two JWST Spectra of WASP-39b</a></dd></div>
+<div class="identifier-row"><dt>Master ID</dt><dd><a href="../../../../FALBW.SLTHA/">FALBW.SLTHA</a></dd></div>
+<div class="identifier-row"><dt>Paper Authors</dt><dd>Dave Goel</dd></div>
+<div class="identifier-row"><dt>Lean 4 Code</dt><dd><a href="https://github.com/david44hello/paper_jwst-transmission-exclusion-cones/tree/main/lean" target="_blank" rel="noopener noreferrer">david44hello/paper_jwst-transmission-exclusion-cones ↗</a></dd></div>
+<div class="identifier-row"><dt>Palomar Registry</dt><dd><a href="https://palomar-registry.org/entry?id=PALOMAR-2026-12-24-000084&amp;version=1" target="_blank" rel="noopener noreferrer">PALOMAR-2026-12-24-000084 ↗</a></dd></div>
+<div class="identifier-row"><dt>Verification</dt><dd>Lean 4 + nanoda + con-ron + lake comparator · 50 compared statements · Lean&#x27;s 3 standard axioms only · Palomar verified</dd></div>
+              </dl>
+              <div class="citation-actions">
+                <button class="btn btn-primary btn-sm" type="button" data-copy-text="https://mathpreprints.org/u/davegoel/lean/jwst-wasp-39b-starspot-exclusion-cones/">Copy Post URL</button>
+                <a class="btn btn-sm" href="../../../../u/davegoel/lean/">All Lean Posts</a>
+              </div>
+            </section>
+          </aside>
+        </div>
+      </article>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="shell site-footer-inner">
+      <span>Permanent URL: <a href="https://mathpreprints.org/u/davegoel/lean/jwst-wasp-39b-starspot-exclusion-cones/">https://mathpreprints.org/u/davegoel/lean/jwst-wasp-39b-starspot-exclusion-cones/</a></span>
+      <span><a href="../../../../u/davegoel/lean/feed.xml">RSS Feed</a> · Updated Dec 24, 2026</span>
+    </div>
+  </footer>
+
+  <script src="../../../../assets/app.js?v=56f8e504" defer></script>
+</body>
+</html>

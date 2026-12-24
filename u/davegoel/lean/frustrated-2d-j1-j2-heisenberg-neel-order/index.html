@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Lean 4 Proof, Given Two Explicit Computer Checks: Dave Goel&#x27;s (2026) Néel Long-Range Order and Uniqueness in the Frustrated 2D Spin-1/2 J1–J2 Heisenberg Antiferromagnet · Lean Blog · MathPreprints</title>
+  <meta name="description" content="Given two explicit finite-data computer checks (strip tensors and an outer dual witness), we have proved Theorems 1.1–1.4, energy ceilings, and patch lower bounds of Dave Goel&#x27;s (2026) frustrated 2D J1–J2 Heisenberg antiferromagnet paper in Lean 4 (20 compared theorems: 17 free, 3 given computer checks; Palomar verified).">
+  <link rel="canonical" href="https://mathpreprints.org/u/davegoel/lean/frustrated-2d-j1-j2-heisenberg-neel-order/">
+  <link rel="alternate" type="application/rss+xml" title="Dave Goel — Lean Blog RSS" href="https://mathpreprints.org/u/davegoel/lean/feed.xml">
+  <meta property="og:site_name" content="MathPreprints">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Lean 4 Proof, Given Two Explicit Computer Checks: Dave Goel&#x27;s (2026) Néel Long-Range Order and Uniqueness in the Frustrated 2D Spin-1/2 J1–J2 Heisenberg Antiferromagnet · Lean Blog · MathPreprints">
+  <meta property="og:description" content="Given two explicit finite-data computer checks (strip tensors and an outer dual witness), we have proved Theorems 1.1–1.4, energy ceilings, and patch lower bounds of Dave Goel&#x27;s (2026) frustrated 2D J1–J2 Heisenberg antiferromagnet paper in Lean 4 (20 compared theorems: 17 free, 3 given computer checks; Palomar verified).">
+  <meta property="og:url" content="https://mathpreprints.org/u/davegoel/lean/frustrated-2d-j1-j2-heisenberg-neel-order/">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Lean 4 Proof, Given Two Explicit Computer Checks: Dave Goel&#x27;s (2026) Néel Long-Range Order and Uniqueness in the Frustrated 2D Spin-1/2 J1–J2 Heisenberg Antiferromagnet · Lean Blog · MathPreprints">
+  <meta name="twitter:description" content="Given two explicit finite-data computer checks (strip tensors and an outer dual witness), we have proved Theorems 1.1–1.4, energy ceilings, and patch lower bounds of Dave Goel&#x27;s (2026) frustrated 2D J1–J2 Heisenberg antiferromagnet paper in Lean 4 (20 compared theorems: 17 free, 3 given computer checks; Palomar verified).">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","headline":"Lean 4 Proof, Given Two Explicit Computer Checks: Dave Goel's (2026) Néel Long-Range Order and Uniqueness in the Frustrated 2D Spin-1/2 J1–J2 Heisenberg Antiferromagnet","description":"Given two explicit finite-data computer checks (strip tensors and an outer dual witness), we have proved Theorems 1.1–1.4, energy ceilings, and patch lower bounds of Dave Goel's (2026) frustrated 2D J1–J2 Heisenberg antiferromagnet paper in Lean 4 (20 compared theorems: 17 free, 3 given computer checks; Palomar verified).","datePublished":"2026-12-24","dateModified":"2026-12-24","url":"https://mathpreprints.org/u/davegoel/lean/frustrated-2d-j1-j2-heisenberg-neel-order/","mainEntityOfPage":{"@type":"WebPage","@id":"https://mathpreprints.org/u/davegoel/lean/frustrated-2d-j1-j2-heisenberg-neel-order/"},"author":{"@type":"Person","name":"Dave Goel","url":"https://mathpreprints.org/u/davegoel/"},"publisher":{"@type":"Organization","name":"MathPreprints","url":"https://mathpreprints.org/"},"keywords":"Quantum Magnetism, Mathematical Physics, Heisenberg Model, Lean 4, Dave Goel","about":{"@type":"ScholarlyArticle","name":"Néel Long-Range Order and Uniqueness in the Frustrated 2D Spin-1/2 J1–J2 Heisenberg Antiferromagnet","url":"https://mathpreprints.org/GMILA.TNVWB/"}}</script>
+  <link rel="icon" href="../../../../assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../../../../assets/style.css?v=7e88de52">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="shell site-header-inner">
+      <a class="wordmark" href="../../../../" aria-label="MathPreprints home">
+        <span>MATHPREPRINTS</span><span class="wordmark-accent">.org</span>
+      </a>
+      <nav class="site-nav" aria-label="Primary navigation">
+        <a href="../../../../">Researchers</a>
+        <a href="../../../../u/davegoel/">Dave Goel</a>
+        <a href="../../../../u/davegoel/lean/" aria-current="page">Lean Blog</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="record-page" id="main-content" tabindex="-1">
+    <div class="shell">
+      <div class="up-nav-row">
+        <a class="btn-up" href="../../../../u/davegoel/lean/">↑ Back to Lean Blog</a>
+        <nav class="breadcrumbs" aria-label="Breadcrumb">
+          <a href="../../../../">MathPreprints</a>
+          <span class="sep">/</span>
+          <a href="../../../../u/davegoel/">Dave Goel</a>
+          <span class="sep">/</span>
+          <a href="../../../../u/davegoel/lean/">Lean Blog</a>
+          <span class="sep">/</span>
+          <span>frustrated-2d-j1-j2-heisenberg-neel-order</span>
+        </nav>
+      </div>
+
+      <article class="lean-article-shell">
+        <header class="record-header-card">
+          <div class="master-id-bar">
+            <div class="lean-post-badges">
+              <span class="pill pill-live"><span class="pill-dot" aria-hidden="true"></span>Verified Proof</span><span class="pill pill-lean">20 Theorems Verified (17 Free, 3 Given 2 Computer Checks)</span>
+            </div>
+            <div class="master-id-actions">
+              <button class="btn btn-sm" type="button" data-copy-text="https://mathpreprints.org/u/davegoel/lean/frustrated-2d-j1-j2-heisenberg-neel-order/">Copy Post URL</button>
+              <a class="btn btn-sm" href="../../../../u/davegoel/lean/feed.xml">RSS</a>
+            </div>
+          </div>
+
+          <h1>Lean 4 Proof, Given Two Explicit Computer Checks: Dave Goel&#x27;s (2026) Néel Long-Range Order and Uniqueness in the Frustrated 2D Spin-1/2 J1–J2 Heisenberg Antiferromagnet</h1>
+
+          <div class="tag-row">
+            <span class="tag">Quantum Magnetism</span><span class="tag">Mathematical Physics</span><span class="tag">Heisenberg Model</span><span class="tag">Lean 4</span><span class="tag">Dave Goel</span>
+          </div>
+
+          <p class="record-meta-line">Published <strong>Dec 24, 2026</strong> <span aria-hidden="true">·</span> Paper by Dave Goel <span aria-hidden="true">·</span> lake comparator · 20 compared theorems (17 free, 3 given 2 finite-data computer checks) · Lean&#x27;s 3 standard axioms · Palomar verified</p>
+        </header>
+
+        <div class="record-layout">
+          <div class="record-primary">
+            <section class="paper-card lean-article-card">
+              <nav class="action-bar" aria-label="Proof and paper links">
+                <a class="btn btn-primary" href="../../../../GMILA.TNVWB/">MathPreprints Paper (GMILA.TNVWB)</a>
+<a class="btn" href="https://github.com/david44hello/paper_j1-j2-heisenberg-neel-lro/tree/v4/lean" target="_blank" rel="noopener noreferrer">Lean 4 Repository ↗</a>
+<a class="btn" href="https://palomar-registry.org/entry?id=PALOMAR-2026-12-18-000022&amp;version=2" target="_blank" rel="noopener noreferrer">Palomar Registry ↗</a>
+              </nav>
+
+              <div class="lean-article-body">
+                <p><strong>Given</strong> two explicit finite-data computer checks passed as hypotheses — matrix-product strip tensors of bond dimensions 512 and 3072 (<code>NarrowStrip</code>, <code>RotatedStrip</code>, <code>AveragedStrip</code>) and an outer table with a dual witness (<code>CoupledWitness</code>), documented in <code>checks/COMPUTER_CHECKS.md</code> — we have proved <strong>Theorems 1.1, 1.2, 1.3, and 1.4</strong> (together with the Section 5.1 ground-state energy ceilings and the Section 4.2 $3 \times 3$ patch lower bound) of Dave Goel&#x27;s (2026) paper <a href="https://mathpreprints.org/GMILA.TNVWB/" target="_blank" rel="noopener noreferrer">*Néel Long-Range Order and Uniqueness in the Frustrated 2D Spin-1/2 J1–J2 Heisenberg Antiferromagnet*</a> in Lean 4 (<strong>20 compared theorems</strong> in <code>RegistryChallenge.lean</code>, verified via <code>lake comparator</code>, using only Lean&#x27;s three standard axioms: <code>propext</code>, <code>Classical.choice</code>, and <code>Quot.sound</code>). <strong>17 of 20 theorems</strong> are proved free of any outside hypothesis; only the energy ceilings, Theorem 1.3(3), and Theorem 1.4 use the two named finite-data computer checks. Zero published results and zero mathematical steps of the paper are assumed. The Palomar registry checked all 20 compared theorems in its own run (<a href="https://palomar-registry.org/entry?id=PALOMAR-2026-12-18-000022&amp;version=2" target="_blank" rel="noopener noreferrer"> TOK10 , version 2</a>).</p>
+<p>Whether the two-dimensional frustrated spin-$1/2$ $J_1$–$J_2$ Heisenberg antiferromagnet on the square lattice retains Néel long-range order and a unique spin-singlet ground state at positive frustrating coupling $g = J_2/J_1 &gt; 0$ is a classic problem in quantum magnetism. Dave Goel&#x27;s (2026) paper proves bond reflection positivity, Gaussian domination, the zero-temperature infrared bound, and ground-state uniqueness for $0 \le g \le 1/2$, together with explicit positive lower bounds on the staggered magnetization and Néel order parameter for small frustration.</p>
+<h2>What the Lean proof establishes</h2>
+<p>All <strong>20 compared theorems</strong> in <code>RegistryChallenge.lean</code> are verified via <code>lake comparator</code> using only Lean&#x27;s three standard axioms (<code>propext</code>, <code>Classical.choice</code>, and <code>Quot.sound</code>), with zero published results and zero steps of the paper&#x27;s proofs assumed:</p>
+<ul><li><strong>Free of any outside hypothesis (17 of 20 compared theorems):</strong></li><li><strong>Theorem 1.1:</strong> For $0 \le g \le 1/2$, bond reflection positivity at every temperature, Gaussian domination, the zero-temperature infrared bound for momenta with $E_g(k) &gt; 0$, and a unique spin-singlet ground state with strict reflection positivity.</li><li><strong>Theorem 1.2:</strong> Reflection positivity in imaginary time for $0 \le g \le 1/2$, the outer-certificate lower bound on $(s + \alpha_0) m_x^2(g; L)$ and its thermodynamic-limit form, hat averages, cubic interpolation constants $1/1536$ and $5/3$, Bernstein box enclosure, and the inverse-energy polynomial expansion.</li><li><strong>Theorem 1.3(1)–(2) and Section 4.2:</strong> Balanced-flip lower bounds in the Marshall gauge, strict positivity of translate-averaged reduced density matrix elements for low-energy states and small-$g$ ground states (including explicit coupling thresholds $g \le 10^{-18}$, $10^{-70}$, and $10^{-112}$), and the $-0.531764$ lower bound on the $3 \times 3$ patch operator.</li><li><strong>Given the two named finite-data computer checks (3 of 20 compared theorems):</strong></li><li><strong>Section 5.1 energy ceilings</strong> and <strong>Theorem 1.3(3)</strong> (diagonal-neighbor $S^x$ correlation $&gt; 1/1500$ for $0 \le g \le 1/3$ and $&gt; 1/30$ for $0 \le g \le 0.1045$) take the strip-tensor check (<code>NarrowStrip</code>, <code>RotatedStrip</code>, <code>AveragedStrip</code>).</li><li><strong>Theorem 1.4</strong> ($\liminf m_x^2(g; L) &gt; 9.476 \times 10^{-6}$ for $0 \le g \le 1/20000$ and $&gt; 5.29 \times 10^{-7}$ for $0 \le g \le 54/1000000$, plus Table 3 intervals and full Néel order parameter $&gt; 3$ times these bounds) takes both finite-data checks (<code>CoupledWitness</code> plus strip tensors).</li></ul>
+<h2>Computer checks &amp; exact scope note</h2>
+<p>Lean does not rerun the two large finite-data computer checks (matrix-product tensors of bond dimensions 512 and 3072, and the outer table with dual witness); their logs live in <code>checks/logs</code>, and two paper-level bridging arguments documented in <code>checks/COMPUTER_CHECKS.md</code> (an error estimate for rounded tensors and a lemma on normal forms of Pauli words) connect the program outputs to the Lean hypotheses. See <code>WHAT_TO_READ.md</code>, <code>CLAIM_MAP.tsv</code>, and <code>AUDIT_NOTES.md</code> in the repository for the statement-by-statement map.</p>
+<h2>Links</h2>
+<ul><li><strong>Preprint &amp; Permanent Record:</strong> <a href="https://mathpreprints.org/GMILA.TNVWB/" target="_blank" rel="noopener noreferrer">Dave Goel (2026) — MathPreprints  TOK0 </a></li><li><strong>Lean Source (<code>v4</code>):</strong> <a href="https://github.com/david44hello/paper_j1-j2-heisenberg-neel-lro/tree/v4/lean" target="_blank" rel="noopener noreferrer">github.com/david44hello/paper_j1-j2-heisenberg-neel-lro/tree/v4/lean</a></li><li><strong>Palomar Registry Entry:</strong> <a href="https://palomar-registry.org/entry?id=PALOMAR-2026-12-18-000022&amp;version=2" target="_blank" rel="noopener noreferrer">PALOMAR-2026-12-18-000022 (version 2)</a></li></ul>
+              </div>
+            </section>
+          </div>
+
+          <aside class="record-sidebar">
+            <section class="side-card">
+              <h2>Verification Details</h2>
+              <dl class="identifier-list">
+                <div class="identifier-row"><dt>Published</dt><dd>Dec 24, 2026 (2026-12-24)</dd></div>
+<div class="identifier-row"><dt>Scope</dt><dd><strong>20 Theorems Verified (17 Free, 3 Given 2 Computer Checks)</strong></dd></div>
+<div class="identifier-row"><dt>Paper</dt><dd><a href="../../../../GMILA.TNVWB/">Néel Long-Range Order and Uniqueness in the Frustrated 2D Spin-1/2 J1–J2 Heisenberg Antiferromagnet</a></dd></div>
+<div class="identifier-row"><dt>Master ID</dt><dd><a href="../../../../GMILA.TNVWB/">GMILA.TNVWB</a></dd></div>
+<div class="identifier-row"><dt>Paper Authors</dt><dd>Dave Goel</dd></div>
+<div class="identifier-row"><dt>Lean 4 Code</dt><dd><a href="https://github.com/david44hello/paper_j1-j2-heisenberg-neel-lro/tree/v4/lean" target="_blank" rel="noopener noreferrer">david44hello/paper_j1-j2-heisenberg-neel-lro ↗</a></dd></div>
+<div class="identifier-row"><dt>Palomar Registry</dt><dd><a href="https://palomar-registry.org/entry?id=PALOMAR-2026-12-18-000022&amp;version=2" target="_blank" rel="noopener noreferrer">PALOMAR-2026-12-18-000022 ↗</a></dd></div>
+<div class="identifier-row"><dt>Verification</dt><dd>lake comparator · 20 compared theorems (17 free, 3 given 2 finite-data computer checks) · Lean&#x27;s 3 standard axioms · Palomar verified</dd></div>
+              </dl>
+              <div class="citation-actions">
+                <button class="btn btn-primary btn-sm" type="button" data-copy-text="https://mathpreprints.org/u/davegoel/lean/frustrated-2d-j1-j2-heisenberg-neel-order/">Copy Post URL</button>
+                <a class="btn btn-sm" href="../../../../u/davegoel/lean/">All Lean Posts</a>
+              </div>
+            </section>
+          </aside>
+        </div>
+      </article>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="shell site-footer-inner">
+      <span>Permanent URL: <a href="https://mathpreprints.org/u/davegoel/lean/frustrated-2d-j1-j2-heisenberg-neel-order/">https://mathpreprints.org/u/davegoel/lean/frustrated-2d-j1-j2-heisenberg-neel-order/</a></span>
+      <span><a href="../../../../u/davegoel/lean/feed.xml">RSS Feed</a> · Updated Dec 24, 2026</span>
+    </div>
+  </footer>
+
+  <script src="../../../../assets/app.js?v=56f8e504" defer></script>
+</body>
+</html>
