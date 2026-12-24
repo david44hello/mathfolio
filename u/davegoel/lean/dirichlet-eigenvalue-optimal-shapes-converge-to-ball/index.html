@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Lean 4 Proof, Given Cited Results: Dave Goel&#x27;s (2026) Fixed-Volume Shapes Minimizing the Sum of the First N Dirichlet Eigenvalues Converge to a Ball as N Grows · Lean Blog · MathPreprints</title>
+  <meta name="description" content="Given four published theorems passed as explicit theorem hypotheses (De Giorgi 1955, De Giorgi 1958, Frank-Larson 2020/2025 for the ball, and Laptev-Weidl 2000), we have proved all four main theorems and Proposition 4.1 (5 compared statements; Theorem 1.1 with no outside result) of Dave Goel&#x27;s (2026) Dirichlet eigenvalue shape-optimization paper in Lean 4.">
+  <link rel="canonical" href="https://mathpreprints.org/u/davegoel/lean/dirichlet-eigenvalue-optimal-shapes-converge-to-ball/">
+  <link rel="alternate" type="application/rss+xml" title="Dave Goel — Lean Blog RSS" href="https://mathpreprints.org/u/davegoel/lean/feed.xml">
+  <meta property="og:site_name" content="MathPreprints">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Lean 4 Proof, Given Cited Results: Dave Goel&#x27;s (2026) Fixed-Volume Shapes Minimizing the Sum of the First N Dirichlet Eigenvalues Converge to a Ball as N Grows · Lean Blog · MathPreprints">
+  <meta property="og:description" content="Given four published theorems passed as explicit theorem hypotheses (De Giorgi 1955, De Giorgi 1958, Frank-Larson 2020/2025 for the ball, and Laptev-Weidl 2000), we have proved all four main theorems and Proposition 4.1 (5 compared statements; Theorem 1.1 with no outside result) of Dave Goel&#x27;s (2026) Dirichlet eigenvalue shape-optimization paper in Lean 4.">
+  <meta property="og:url" content="https://mathpreprints.org/u/davegoel/lean/dirichlet-eigenvalue-optimal-shapes-converge-to-ball/">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Lean 4 Proof, Given Cited Results: Dave Goel&#x27;s (2026) Fixed-Volume Shapes Minimizing the Sum of the First N Dirichlet Eigenvalues Converge to a Ball as N Grows · Lean Blog · MathPreprints">
+  <meta name="twitter:description" content="Given four published theorems passed as explicit theorem hypotheses (De Giorgi 1955, De Giorgi 1958, Frank-Larson 2020/2025 for the ball, and Laptev-Weidl 2000), we have proved all four main theorems and Proposition 4.1 (5 compared statements; Theorem 1.1 with no outside result) of Dave Goel&#x27;s (2026) Dirichlet eigenvalue shape-optimization paper in Lean 4.">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","headline":"Lean 4 Proof, Given Cited Results: Dave Goel's (2026) Fixed-Volume Shapes Minimizing the Sum of the First N Dirichlet Eigenvalues Converge to a Ball as N Grows","description":"Given four published theorems passed as explicit theorem hypotheses (De Giorgi 1955, De Giorgi 1958, Frank-Larson 2020/2025 for the ball, and Laptev-Weidl 2000), we have proved all four main theorems and Proposition 4.1 (5 compared statements; Theorem 1.1 with no outside result) of Dave Goel's (2026) Dirichlet eigenvalue shape-optimization paper in Lean 4.","datePublished":"2026-12-24","dateModified":"2026-12-24","url":"https://mathpreprints.org/u/davegoel/lean/dirichlet-eigenvalue-optimal-shapes-converge-to-ball/","mainEntityOfPage":{"@type":"WebPage","@id":"https://mathpreprints.org/u/davegoel/lean/dirichlet-eigenvalue-optimal-shapes-converge-to-ball/"},"author":{"@type":"Person","name":"Dave Goel","url":"https://mathpreprints.org/u/davegoel/"},"publisher":{"@type":"Organization","name":"MathPreprints","url":"https://mathpreprints.org/"},"keywords":"Spectral Geometry, Partial Differential Equations, Shape Optimization, Lean 4, Dave Goel","about":{"@type":"ScholarlyArticle","name":"Fixed-Volume Shapes Minimizing the Sum of the First N Dirichlet Eigenvalues Converge to a Ball as N Grows","url":"https://mathpreprints.org/ZJPLC.FHQNB/"}}</script>
+  <link rel="icon" href="../../../../assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../../../../assets/style.css?v=9baf43dd">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="shell site-header-inner">
+      <a class="wordmark" href="../../../../" aria-label="MathPreprints home">
+        <span>MATHPREPRINTS</span><span class="wordmark-accent">.org</span>
+      </a>
+      <nav class="site-nav" aria-label="Primary navigation">
+        <a href="../../../../">Researchers</a>
+        <a href="../../../../u/davegoel/">Dave Goel</a>
+        <a href="../../../../u/davegoel/lean/" aria-current="page">Lean Blog</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="record-page" id="main-content" tabindex="-1">
+    <div class="shell">
+      <div class="up-nav-row">
+        <a class="btn-up" href="../../../../u/davegoel/lean/">↑ Back to Lean Blog</a>
+        <nav class="breadcrumbs" aria-label="Breadcrumb">
+          <a href="../../../../">MathPreprints</a>
+          <span class="sep">/</span>
+          <a href="../../../../u/davegoel/">Dave Goel</a>
+          <span class="sep">/</span>
+          <a href="../../../../u/davegoel/lean/">Lean Blog</a>
+          <span class="sep">/</span>
+          <span>dirichlet-eigenvalue-optimal-shapes-converge-to-ball</span>
+        </nav>
+      </div>
+
+      <article class="lean-article-shell">
+        <header class="record-header-card">
+          <div class="master-id-bar">
+            <div class="lean-post-badges">
+              <span class="pill pill-live"><span class="pill-dot" aria-hidden="true"></span>Verified Proof</span><span class="pill pill-lean">5 Main Statements Verified (Given Cited Results)</span>
+            </div>
+            <div class="master-id-actions">
+              <button class="btn btn-sm" type="button" data-copy-text="https://mathpreprints.org/u/davegoel/lean/dirichlet-eigenvalue-optimal-shapes-converge-to-ball/">Copy Post URL</button>
+              <a class="btn btn-sm" href="../../../../u/davegoel/lean/feed.xml">RSS</a>
+            </div>
+          </div>
+
+          <h1>Lean 4 Proof, Given Cited Results: Dave Goel&#x27;s (2026) Fixed-Volume Shapes Minimizing the Sum of the First N Dirichlet Eigenvalues Converge to a Ball as N Grows</h1>
+
+          <div class="tag-row">
+            <span class="tag">Spectral Geometry</span><span class="tag">Partial Differential Equations</span><span class="tag">Shape Optimization</span><span class="tag">Lean 4</span><span class="tag">Dave Goel</span>
+          </div>
+
+          <p class="record-meta-line">Published <strong>Dec 24, 2026</strong> <span aria-hidden="true">·</span> Paper by Dave Goel <span aria-hidden="true">·</span> lake comparator (nanoda 0.4.32) · 5 compared statements · Lean&#x27;s 3 standard axioms only</p>
+        </header>
+
+        <div class="record-layout">
+          <div class="record-primary">
+            <section class="paper-card lean-article-card">
+              <nav class="action-bar" aria-label="Proof and paper links">
+                <a class="btn btn-primary" href="../../../../ZJPLC.FHQNB/">MathPreprints Paper (ZJPLC.FHQNB)</a>
+<a class="btn" href="https://github.com/david44hello/paper_dirichlet-optimal-shapes-converge-to-ball/tree/v2/lean" target="_blank" rel="noopener noreferrer">Lean 4 Repository ↗</a>
+              </nav>
+
+              <div class="lean-article-body">
+                <p>Given four published theorems passed as explicit theorem hypotheses — De Giorgi&#x27;s structure theorem for sets of finite perimeter (1955), De Giorgi&#x27;s isoperimetric inequality with its equality case (1958), the two-term asymptotics of Frank and Larson (2020, 2025) for the ball, and the eigenvalue inequality of Laptev and Weidl (2000) — we have proved all four main theorems (Theorems 1.1–1.4) and Proposition 4.1 (<strong>5 compared statements</strong> in total, with Theorem 1.1 proved using no outside result at all) of Dave Goel&#x27;s (2026) paper <a href="https://mathpreprints.org/ZJPLC.FHQNB/" target="_blank" rel="noopener noreferrer">*Fixed-Volume Shapes Minimizing the Sum of the First N Dirichlet Eigenvalues Converge to a Ball as N Grows*</a> in Lean 4. No step of this paper&#x27;s own arguments is assumed, all proofs use only Lean&#x27;s three standard axioms (<code>propext</code>, <code>Classical.choice</code>, and <code>Quot.sound</code>), and all 5 compared statements were checked independently with <code>lake comparator</code> and the Rust kernel <code>nanoda 0.4.32</code>.</p>
+<p>Which shape of unit volume in $\mathbb{R}^d$ ($d \ge 2$) maximizes the Riesz mean of Dirichlet Laplacian eigenvalues $\mathrm{Tr}(-\Delta_\Omega - \lambda)_-^\gamma$ as $\lambda \to \infty$, or minimizes the sum of the first $j$ Dirichlet eigenvalues as $j \to \infty$? Convergence to a ball was previously known for convex sets and disjoint unions of convex sets, but remained open for general open sets of unit volume; similarly, a remainder of the optimal order in the Berezin–Li–Yau inequality was known for $\gamma \ge 3/2$ and open for $1 \le \gamma &lt; 3/2$. Dave Goel&#x27;s (2026) paper resolves both questions for all $d \ge 2$ and $\gamma \ge 1$.</p>
+<h2>What the Lean proof establishes</h2>
+<p>All <strong>5 compared statements</strong> (<code>1</code> without any outside result and <code>4</code> given the named published inputs below) are verified directly against <code>RegistryChallenge.lean</code> (<code>v1.01</code>, commit <code>352255de</code>):</p>
+<ul><li><strong>Theorem 1.1 (no outside result):</strong> Proved with no published input: for all nonempty open sets of finite measure, all $d \ge 2$ and $\gamma \ge 1$, the Berezin–Li–Yau inequality with a remainder of the order of the surface, $\lambda^{\gamma+(d-1)/2}|\Omega|^{1-1/d}$ for $\lambda \ge |\Omega|^{-2/d}$, and the same for the sum of the first $j$ eigenvalues. That no larger order is possible is a remark of the paper and not in Lean.</li><li><strong>Theorems 1.2 and 1.3 (two-term asymptotics and convergence to the ball):</strong> Given De Giorgi&#x27;s structure theorem and isoperimetric inequality (plus Frank–Larson for the ball and Laptev–Weidl for $\gamma \ge 3/2$ in part (iii) of Theorem 1.2), proves the two-term asymptotics of the supremum of the Riesz mean and of the infimum of the sum of the first $j$ eigenvalues over all open sets of volume one, with a surface constant $s_{\gamma,d} &gt; 0$ (it is $L_{\gamma,d-1}/4$, as in Weyl&#x27;s law, for $\gamma \ge 3/2$, and is given by a cell problem for $1 \le \gamma &lt; 3/2$), and proves that unit-volume open sets optimal up to $o(\lambda^{\gamma+(d-1)/2})$ — or $o(j^{1+1/d})$ for eigenvalue sums — converge to a ball in measure and up to translations.</li><li><strong>Theorem 1.4 and Proposition 4.1:</strong> Theorem 1.4 is the lower semicontinuity of the second term: along every sequence of open sets with bounded volumes that converges locally to a set $E$, the second term is in the limit at most $-s_{\gamma,d}$ times the perimeter of $E$ (using De Giorgi&#x27;s structure theorem). For $\gamma \ge 3/2$ and one open set of finite measure the constant is $L_{\gamma,d-1}/4$ (using Laptev–Weidl as well). Proposition 4.1 is the lower bound of the total excess by $s_{\gamma,d}$ times the perimeter of the limit set. In addition, the library proves Lemmas 2.1, 3.2, 3.3, and 5.1 (and Lemmas 2.2, 3.1, 3.4 and formula (4.4) in the form used by the proofs).</li></ul>
+<h2>Exact scope note</h2>
+<p>Four published results are passed as explicit theorem hypotheses (not custom Lean axioms): <code>DeGiorgiStructure</code> (De Giorgi 1955, used in Theorems 1.2–1.4 and Proposition 4.1), <code>IsoperimetricInequality</code> (De Giorgi 1958, used in Theorems 1.2 and 1.3), <code>FrankLarsonBall</code> (Frank and Larson, <em>J. Reine Angew. Math.</em> 766, 2020 and <em>Invent. Math.</em> 241, 2025, only for the ball, used for $s_{\gamma,d} \le L_{\gamma,d-1}/4$ and Theorem 1.2(iii)), and <code>LaptevWeidl</code> (Laptev and Weidl, <em>Acta Math.</em> 184, 2000, Theorem 3.1, for $\gamma \ge 3/2$, used in Theorem 1.2(iii) and the second part of Theorem 1.4). The cells defining $s_{\gamma,d}$ in Lean have a smooth wall and finite-rank states (the paper uses Lipschitz walls and general states); Lean does not compare the two directly, while in print both agree because both satisfy Theorem 1.2(i). Not formalized in Lean: the last two sentences of the abstract on vague limits of rescaled measures (Lean proves the total-mass inequality, Proposition 4.1) and the remarks of Section 1 (optimal remainder order, quasi-open sets, fixed sets when $s_{\gamma,d} &lt; L_{\gamma,d-1}/4$, Hausdorff distance, and earlier results).</p>
+<h2>Links</h2>
+<ul><li><strong>Preprint &amp; Permanent Record:</strong> <a href="https://mathpreprints.org/ZJPLC.FHQNB/" target="_blank" rel="noopener noreferrer">Dave Goel (2026) — MathPreprints  TOK0 </a></li><li><strong>Lean Source (<code>v2</code> / <code>main</code>):</strong> <a href="https://github.com/david44hello/paper_dirichlet-optimal-shapes-converge-to-ball/tree/v2/lean" target="_blank" rel="noopener noreferrer">github.com/david44hello/paper_dirichlet-optimal-shapes-converge-to-ball/tree/v2/lean</a></li></ul>
+              </div>
+            </section>
+          </div>
+
+          <aside class="record-sidebar">
+            <section class="side-card">
+              <h2>Verification Details</h2>
+              <dl class="identifier-list">
+                <div class="identifier-row"><dt>Published</dt><dd>Dec 24, 2026 (2026-12-24)</dd></div>
+<div class="identifier-row"><dt>Scope</dt><dd><strong>5 Main Statements Verified (Given Cited Results)</strong></dd></div>
+<div class="identifier-row"><dt>Paper</dt><dd><a href="../../../../ZJPLC.FHQNB/">Fixed-Volume Shapes Minimizing the Sum of the First N Dirichlet Eigenvalues Converge to a Ball as N Grows</a></dd></div>
+<div class="identifier-row"><dt>Master ID</dt><dd><a href="../../../../ZJPLC.FHQNB/">ZJPLC.FHQNB</a></dd></div>
+<div class="identifier-row"><dt>Paper Authors</dt><dd>Dave Goel</dd></div>
+<div class="identifier-row"><dt>Lean 4 Code</dt><dd><a href="https://github.com/david44hello/paper_dirichlet-optimal-shapes-converge-to-ball/tree/v2/lean" target="_blank" rel="noopener noreferrer">david44hello/paper_dirichlet-optimal-shapes-converge-to-ball ↗</a></dd></div>
+<div class="identifier-row"><dt>Verification</dt><dd>lake comparator (nanoda 0.4.32) · 5 compared statements · Lean&#x27;s 3 standard axioms only</dd></div>
+              </dl>
+              <div class="citation-actions">
+                <button class="btn btn-primary btn-sm" type="button" data-copy-text="https://mathpreprints.org/u/davegoel/lean/dirichlet-eigenvalue-optimal-shapes-converge-to-ball/">Copy Post URL</button>
+                <a class="btn btn-sm" href="../../../../u/davegoel/lean/">All Lean Posts</a>
+              </div>
+            </section>
+          </aside>
+        </div>
+      </article>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="shell site-footer-inner">
+      <span>Permanent URL: <a href="https://mathpreprints.org/u/davegoel/lean/dirichlet-eigenvalue-optimal-shapes-converge-to-ball/">https://mathpreprints.org/u/davegoel/lean/dirichlet-eigenvalue-optimal-shapes-converge-to-ball/</a></span>
+      <span><a href="../../../../u/davegoel/lean/feed.xml">RSS Feed</a> · Updated Dec 24, 2026</span>
+    </div>
+  </footer>
+
+  <script src="../../../../assets/app.js?v=56f8e504" defer></script>
+</body>
+</html>
