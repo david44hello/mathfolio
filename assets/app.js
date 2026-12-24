@@ -151,23 +151,89 @@
     return pages;
   }
 
-  /* ─── Private Owner Stats Mode (?stats=1 -> localStorage only) ───────── */
+  /* ─── Private Owner Stats Mode (?stats=1 or triple-click wordmark -> localStorage only) ─ */
+
+  function isOwnerStatsUnlocked() {
+    try {
+      var params = new URLSearchParams(window.location.search);
+      if (params.get("stats") === "reset") {
+        window.localStorage.removeItem("mp_owner_stats");
+        window.localStorage.removeItem("mp_owner_stats_unlocked");
+        return false;
+      }
+      if (params.get("stats") === "1") {
+        window.localStorage.setItem("mp_owner_stats_unlocked", "1");
+        window.localStorage.setItem("mp_owner_stats", "1");
+      } else if (params.get("stats") === "0") {
+        window.localStorage.setItem("mp_owner_stats_unlocked", "1");
+        window.localStorage.setItem("mp_owner_stats", "0");
+      }
+      return window.localStorage.getItem("mp_owner_stats_unlocked") === "1" ||
+             window.localStorage.getItem("mp_owner_stats") === "1";
+    } catch (e) {
+      return false;
+    }
+  }
 
   function isOwnerStatsEnabled() {
     try {
-      var params = new URLSearchParams(window.location.search);
-      if (params.get("stats") === "1") {
-        window.localStorage.setItem("mp_owner_stats", "1");
-      } else if (params.get("stats") === "0") {
-        window.localStorage.removeItem("mp_owner_stats");
-      }
+      isOwnerStatsUnlocked();
       return window.localStorage.getItem("mp_owner_stats") === "1";
     } catch (e) {
       return false;
     }
   }
 
+  function toggleOwnerStats() {
+    try {
+      var next = isOwnerStatsEnabled() ? "0" : "1";
+      window.localStorage.setItem("mp_owner_stats_unlocked", "1");
+      window.localStorage.setItem("mp_owner_stats", next);
+      var url = new URL(window.location.href);
+      url.searchParams.delete("stats");
+      window.location.href = url.toString();
+    } catch (e) {}
+  }
+
+  function initOwnerStatsToggleTriggers() {
+    // 1. Stealth trigger for Dave on any fresh browser: triple-click MATHPREPRINTS.org logo
+    var wordmark = document.querySelector(".wordmark");
+    if (wordmark) {
+      var clicks = 0;
+      var clickTimer = null;
+      wordmark.addEventListener("click", function (ev) {
+        clicks += 1;
+        window.clearTimeout(clickTimer);
+        if (clicks >= 3) {
+          ev.preventDefault();
+          clicks = 0;
+          toggleOwnerStats();
+          return;
+        }
+        clickTimer = window.setTimeout(function () { clicks = 0; }, 550);
+      });
+    }
+    // 2. Once unlocked on Dave's browser ONLY, show a tiny discreet 1-click toggle in the footer
+    if (isOwnerStatsUnlocked()) {
+      var footerInner = document.querySelector(".site-footer-inner");
+      if (footerInner && !document.getElementById("owner-stats-footer-toggle")) {
+        var on = isOwnerStatsEnabled();
+        var btn = document.createElement("button");
+        btn.id = "owner-stats-footer-toggle";
+        btn.type = "button";
+        btn.textContent = on ? "Counts: On" : "Counts: Off";
+        btn.title = "Private to this browser only (localStorage)";
+        btn.style.cssText = "margin-left:10px;padding:2px 8px;border-radius:4px;border:1px solid var(--line-strong);background:var(--paper);color:var(--muted);font-family:var(--font-mono);font-size:11px;cursor:pointer;";
+        btn.addEventListener("click", toggleOwnerStats);
+        var lastSpan = footerInner.querySelector("span:last-child");
+        if (lastSpan) lastSpan.appendChild(btn);
+        else footerInner.appendChild(btn);
+      }
+    }
+  }
+
   function initOwnerStatsOverlay() {
+    initOwnerStatsToggleTriggers();
     if (!isOwnerStatsEnabled()) return;
     var slots = document.querySelectorAll("[data-owner-stats-handle]");
     if (!slots.length) return;
@@ -193,7 +259,9 @@
           target.hidden = false;
           target.style.cssText = "display:inline-flex;flex-wrap:wrap;gap:6px;align-items:center;margin-top:8px;padding:6px 10px;border-radius:6px;background:var(--navy-pale);border:1px dashed var(--navy-line);font-family:var(--font-mono);font-size:11.5px;color:var(--navy);";
           target.innerHTML = parts.map(function (p) { return '<span>' + p + '</span>'; }).join('<span aria-hidden="true">·</span>') +
-            ' <a href="?stats=0" style="margin-left:6px;text-decoration:underline;font-weight:700;color:var(--crimson);">Hide</a>';
+            ' <button type="button" id="owner-stats-hide-inline" style="margin-left:6px;padding:0 4px;border:0;background:none;text-decoration:underline;font-weight:700;color:var(--crimson);cursor:pointer;font-family:inherit;font-size:inherit;">Hide</button>';
+          var hideBtn = target.querySelector("#owner-stats-hide-inline");
+          if (hideBtn) hideBtn.addEventListener("click", toggleOwnerStats);
         });
       })
       .catch(function () {});
