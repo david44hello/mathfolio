@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Lean 4 Proof, Given Cited Results: Dave Goel&#x27;s (2026) Parisi&#x27;s Replica Symmetry Breaking Holds for Nearest-Neighbor Edwards-Anderson (1975) Spin Glasses in High Dimension · Lean Blog · MathPreprints</title>
+  <meta name="description" content="Given results from seven papers (Aronow–Lopatto, Lopatto, Panchenko, an earlier paper by the same author, Chen–Ho–Issa, and Chen–Xia), we have proved Theorems 1.1, 2.1, and 3.1 and Propositions 3.2 and 5.1 of Dave Goel&#x27;s (2026) Edwards–Anderson spin-glass paper in Lean 4 (18 compared theorems: 2 free, 16 given cited results).">
+  <link rel="canonical" href="https://mathpreprints.org/u/davegoel/lean/edwards-anderson-parisi-rsb-high-dimension/">
+  <link rel="alternate" type="application/rss+xml" title="Dave Goel — Lean Blog RSS" href="https://mathpreprints.org/u/davegoel/lean/feed.xml">
+  <meta property="og:site_name" content="MathPreprints">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Lean 4 Proof, Given Cited Results: Dave Goel&#x27;s (2026) Parisi&#x27;s Replica Symmetry Breaking Holds for Nearest-Neighbor Edwards-Anderson (1975) Spin Glasses in High Dimension · Lean Blog · MathPreprints">
+  <meta property="og:description" content="Given results from seven papers (Aronow–Lopatto, Lopatto, Panchenko, an earlier paper by the same author, Chen–Ho–Issa, and Chen–Xia), we have proved Theorems 1.1, 2.1, and 3.1 and Propositions 3.2 and 5.1 of Dave Goel&#x27;s (2026) Edwards–Anderson spin-glass paper in Lean 4 (18 compared theorems: 2 free, 16 given cited results).">
+  <meta property="og:url" content="https://mathpreprints.org/u/davegoel/lean/edwards-anderson-parisi-rsb-high-dimension/">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Lean 4 Proof, Given Cited Results: Dave Goel&#x27;s (2026) Parisi&#x27;s Replica Symmetry Breaking Holds for Nearest-Neighbor Edwards-Anderson (1975) Spin Glasses in High Dimension · Lean Blog · MathPreprints">
+  <meta name="twitter:description" content="Given results from seven papers (Aronow–Lopatto, Lopatto, Panchenko, an earlier paper by the same author, Chen–Ho–Issa, and Chen–Xia), we have proved Theorems 1.1, 2.1, and 3.1 and Propositions 3.2 and 5.1 of Dave Goel&#x27;s (2026) Edwards–Anderson spin-glass paper in Lean 4 (18 compared theorems: 2 free, 16 given cited results).">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","headline":"Lean 4 Proof, Given Cited Results: Dave Goel's (2026) Parisi's Replica Symmetry Breaking Holds for Nearest-Neighbor Edwards-Anderson (1975) Spin Glasses in High Dimension","description":"Given results from seven papers (Aronow–Lopatto, Lopatto, Panchenko, an earlier paper by the same author, Chen–Ho–Issa, and Chen–Xia), we have proved Theorems 1.1, 2.1, and 3.1 and Propositions 3.2 and 5.1 of Dave Goel's (2026) Edwards–Anderson spin-glass paper in Lean 4 (18 compared theorems: 2 free, 16 given cited results).","datePublished":"2026-12-24","dateModified":"2026-12-24","url":"https://mathpreprints.org/u/davegoel/lean/edwards-anderson-parisi-rsb-high-dimension/","mainEntityOfPage":{"@type":"WebPage","@id":"https://mathpreprints.org/u/davegoel/lean/edwards-anderson-parisi-rsb-high-dimension/"},"author":{"@type":"Person","name":"Dave Goel","url":"https://mathpreprints.org/u/davegoel/"},"publisher":{"@type":"Organization","name":"MathPreprints","url":"https://mathpreprints.org/"},"keywords":"Statistical Mechanics, Spin Glasses, Parisi RSB, Edwards-Anderson Model, Lean 4, Dave Goel","about":{"@type":"ScholarlyArticle","name":"Parisi's Replica Symmetry Breaking Holds for Nearest-Neighbor Edwards-Anderson (1975) Spin Glasses in High Dimension","url":"https://mathpreprints.org/JSNEZ.IQYWH/"}}</script>
+  <link rel="icon" href="../../../../assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../../../../assets/style.css?v=9baf43dd">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="shell site-header-inner">
+      <a class="wordmark" href="../../../../" aria-label="MathPreprints home">
+        <span>MATHPREPRINTS</span><span class="wordmark-accent">.org</span>
+      </a>
+      <nav class="site-nav" aria-label="Primary navigation">
+        <a href="../../../../">Researchers</a>
+        <a href="../../../../u/davegoel/">Dave Goel</a>
+        <a href="../../../../u/davegoel/lean/" aria-current="page">Lean Blog</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="record-page" id="main-content" tabindex="-1">
+    <div class="shell">
+      <div class="up-nav-row">
+        <a class="btn-up" href="../../../../u/davegoel/lean/">↑ Back to Lean Blog</a>
+        <nav class="breadcrumbs" aria-label="Breadcrumb">
+          <a href="../../../../">MathPreprints</a>
+          <span class="sep">/</span>
+          <a href="../../../../u/davegoel/">Dave Goel</a>
+          <span class="sep">/</span>
+          <a href="../../../../u/davegoel/lean/">Lean Blog</a>
+          <span class="sep">/</span>
+          <span>edwards-anderson-parisi-rsb-high-dimension</span>
+        </nav>
+      </div>
+
+      <article class="lean-article-shell">
+        <header class="record-header-card">
+          <div class="master-id-bar">
+            <div class="lean-post-badges">
+              <span class="pill pill-live"><span class="pill-dot" aria-hidden="true"></span>Verified Proof</span><span class="pill pill-lean">18 Theorems Verified (2 Free, 16 Given Cited Results)</span>
+            </div>
+            <div class="master-id-actions">
+              <button class="btn btn-sm" type="button" data-copy-text="https://mathpreprints.org/u/davegoel/lean/edwards-anderson-parisi-rsb-high-dimension/">Copy Post URL</button>
+              <a class="btn btn-sm" href="../../../../u/davegoel/lean/feed.xml">RSS</a>
+            </div>
+          </div>
+
+          <h1>Lean 4 Proof, Given Cited Results: Dave Goel&#x27;s (2026) Parisi&#x27;s Replica Symmetry Breaking Holds for Nearest-Neighbor Edwards-Anderson (1975) Spin Glasses in High Dimension</h1>
+
+          <div class="tag-row">
+            <span class="tag">Statistical Mechanics</span><span class="tag">Spin Glasses</span><span class="tag">Parisi RSB</span><span class="tag">Edwards-Anderson Model</span><span class="tag">Lean 4</span><span class="tag">Dave Goel</span>
+          </div>
+
+          <p class="record-meta-line">Published <strong>Dec 24, 2026</strong> <span aria-hidden="true">·</span> Paper by Dave Goel <span aria-hidden="true">·</span> lake comparator · 18 compared theorems (2 free, 16 given 7 cited papers) · Lean&#x27;s 3 standard axioms</p>
+        </header>
+
+        <div class="record-layout">
+          <div class="record-primary">
+            <section class="paper-card lean-article-card">
+              <nav class="action-bar" aria-label="Proof and paper links">
+                <a class="btn btn-primary" href="../../../../JSNEZ.IQYWH/">MathPreprints Paper (JSNEZ.IQYWH)</a>
+<a class="btn" href="https://github.com/david44hello/paper_nearest-neighbor-edwards-anderson-parisi-rsb/tree/main/lean" target="_blank" rel="noopener noreferrer">Lean 4 Repository ↗</a>
+              </nav>
+
+              <div class="lean-article-body">
+                <p><strong>Given</strong> results from seven papers passed as explicit hypotheses — 13 for Theorem 1.1 and Proposition 5.1 (from two papers of P. M. Aronow and P. Lopatto, one of P. Lopatto, one of D. Panchenko, and an earlier paper by the same author, <code>Hexagon 2612.03654</code>), 6 for Theorem 3.1 (from one paper of H.-B. Chen, F.-H. Ho, and V. Issa and one of H.-B. Chen and J. Xia), 3 of those for Proposition 3.2, and none for Theorem 2.1 — we have proved <strong>Theorems 1.1, 2.1, and 3.1 and Propositions 3.2 and 5.1</strong> of Dave Goel&#x27;s (2026) paper <a href="https://mathpreprints.org/JSNEZ.IQYWH/" target="_blank" rel="noopener noreferrer">*Parisi&#x27;s Replica Symmetry Breaking Holds for Nearest-Neighbor Edwards-Anderson (1975) Spin Glasses in High Dimension*</a> in Lean 4 (<strong>18 compared theorems</strong> in <code>RegistryChallenge.lean</code>, verified via <code>lake comparator</code>, using only Lean&#x27;s three standard axioms: <code>propext</code>, <code>Classical.choice</code>, and <code>Quot.sound</code>). No step of this paper itself is assumed.</p>
+<p>Whether Giorgio Parisi&#x27;s ultrametric replica symmetry breaking (RSB) picture holds for short-range, nearest-neighbor Edwards–Anderson (1975) spin glasses — not merely infinite-range mean-field models — is one of the longest-standing open problems in statistical mechanics. Dave Goel&#x27;s (2026) paper proves that in the high-dimensional limit, nearest-neighbor Edwards–Anderson spin glasses obey Parisi&#x27;s local overlap law, ultrametricity, and cascade structure, linking short-range lattices to mean-field vector spin-glass free-energy formulas.</p>
+<h2>What the Lean proof establishes</h2>
+<p>All <strong>18 compared theorems</strong> in <code>RegistryChallenge.lean</code> (plus seven supporting lemmas used in the definitions) are verified via <code>lake comparator</code> using only Lean&#x27;s three standard axioms (<code>propext</code>, <code>Classical.choice</code>, <code>Quot.sound</code>), with zero steps of this paper assumed:</p>
+<ul><li><strong>Free of cited literature hypotheses (2 of 18 compared theorems):</strong> Theorem 2.1 (<code>path_convexity</code> on the convexity of the one-site functional and <code>covariance_span</code> on the range of the covariance) takes no cited result at all.</li><li><strong>Given named results from seven papers (16 of 18 compared theorems):</strong> Theorem 1.1 (local overlap array, bounded-walk and torus limits, absolute overlap distribution, ultrametricity, conditional overlap law, variance over root and disorder, and uniqueness/existence of the Parisi measure and cascade), Proposition 5.1, the two abstract statements, Theorem 3.1 (Hopf formula for mean-field vector spin glasses), and Proposition 3.2 (single maximum).</li></ul>
+<h2>Cited inputs &amp; exact scope note</h2>
+<ul><li><strong>Seven cited papers passed as explicit theorem hypotheses (not custom Lean axioms):</strong></li><li><em>Theorem 1.1, Proposition 5.1, and abstract statements (13 cited results):</em> two papers of <strong>P. M. Aronow and P. Lopatto</strong> (<code>arXiv:2609.17442v1</code> and <code>Hexagon 2610.00155v1</code>), <strong>P. Lopatto</strong> (<code>arXiv:2607.11756v4</code>), <strong>D. Panchenko</strong> (<code>arXiv:0905.1524v1</code>), and an earlier paper by the same author (<code>Hexagon 2612.03654</code>, Theorem 2.1).</li><li><em>Theorem 3.1 (6 cited results) and Proposition 3.2 (3 of those):</em> <strong>H.-B. Chen, F.-H. Ho, and V. Issa</strong> (<code>arXiv:2610.18744v1</code>) and <strong>H.-B. Chen and J. Xia</strong> (<code>arXiv:2201.12732v5</code>).</li><li><strong>Exact scope:</strong> Proposition 4.1 is proved in the Section 5 form (two Ising spins per site, counting measure, one additional matrix), and Lemmas 5.2–5.3 in the form used by the proof; Section 1.2 and general-weight remarks are not formalized. The support (the closed interval from $0$ to $Q$) of the Parisi measure is itself one of the cited results. The limits over step paths that define the free energy in Section 3 are proved to exist, given two lemmas of Chen, Ho, and Issa. Not formalized either: the statements on $\Gamma$ in Lemma 5.2, and that the profile $r$ in Proposition 5.1 consists of bin averages. See <code>WHAT_TO_READ.md</code> and <code>CLAIM_MAP.tsv</code> in the repository for the full statement-by-statement map.</li></ul>
+<h2>Links</h2>
+<ul><li><strong>Preprint &amp; Permanent Record:</strong> <a href="https://mathpreprints.org/JSNEZ.IQYWH/" target="_blank" rel="noopener noreferrer">Dave Goel (2026) — MathPreprints  TOK0 </a></li><li><strong>Lean Source (<code>main</code>):</strong> <a href="https://github.com/david44hello/paper_nearest-neighbor-edwards-anderson-parisi-rsb/tree/main/lean" target="_blank" rel="noopener noreferrer">github.com/david44hello/paper_nearest-neighbor-edwards-anderson-parisi-rsb/tree/main/lean</a></li></ul>
+              </div>
+            </section>
+          </div>
+
+          <aside class="record-sidebar">
+            <section class="side-card">
+              <h2>Verification Details</h2>
+              <dl class="identifier-list">
+                <div class="identifier-row"><dt>Published</dt><dd>Dec 24, 2026 (2026-12-24)</dd></div>
+<div class="identifier-row"><dt>Scope</dt><dd><strong>18 Theorems Verified (2 Free, 16 Given Cited Results)</strong></dd></div>
+<div class="identifier-row"><dt>Paper</dt><dd><a href="../../../../JSNEZ.IQYWH/">Parisi&#x27;s Replica Symmetry Breaking Holds for Nearest-Neighbor Edwards-Anderson (1975) Spin Glasses in High Dimension</a></dd></div>
+<div class="identifier-row"><dt>Master ID</dt><dd><a href="../../../../JSNEZ.IQYWH/">JSNEZ.IQYWH</a></dd></div>
+<div class="identifier-row"><dt>Paper Authors</dt><dd>Dave Goel</dd></div>
+<div class="identifier-row"><dt>Lean 4 Code</dt><dd><a href="https://github.com/david44hello/paper_nearest-neighbor-edwards-anderson-parisi-rsb/tree/main/lean" target="_blank" rel="noopener noreferrer">david44hello/paper_nearest-neighbor-edwards-anderson-parisi-rsb ↗</a></dd></div>
+<div class="identifier-row"><dt>Verification</dt><dd>lake comparator · 18 compared theorems (2 free, 16 given 7 cited papers) · Lean&#x27;s 3 standard axioms</dd></div>
+              </dl>
+              <div class="citation-actions">
+                <button class="btn btn-primary btn-sm" type="button" data-copy-text="https://mathpreprints.org/u/davegoel/lean/edwards-anderson-parisi-rsb-high-dimension/">Copy Post URL</button>
+                <a class="btn btn-sm" href="../../../../u/davegoel/lean/">All Lean Posts</a>
+              </div>
+            </section>
+          </aside>
+        </div>
+      </article>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="shell site-footer-inner">
+      <span>Permanent URL: <a href="https://mathpreprints.org/u/davegoel/lean/edwards-anderson-parisi-rsb-high-dimension/">https://mathpreprints.org/u/davegoel/lean/edwards-anderson-parisi-rsb-high-dimension/</a></span>
+      <span><a href="../../../../u/davegoel/lean/feed.xml">RSS Feed</a> · Updated Dec 24, 2026</span>
+    </div>
+  </footer>
+
+  <script src="../../../../assets/app.js?v=56f8e504" defer></script>
+</body>
+</html>
