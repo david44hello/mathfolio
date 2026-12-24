@@ -196,23 +196,16 @@
   }
 
   function initOwnerStatsToggleTriggers() {
-    // 1. Stealth trigger for Dave on any fresh browser: triple-click MATHPREPRINTS.org logo
-    var wordmark = document.querySelector(".wordmark");
-    if (wordmark) {
-      var clicks = 0;
-      var clickTimer = null;
-      wordmark.addEventListener("click", function (ev) {
-        clicks += 1;
-        window.clearTimeout(clickTimer);
-        if (clicks >= 3) {
+    // 1. Stealth trigger on non-link elements present on every page: triple-click the page title (h1) or footer bar
+    document.querySelectorAll(".page-hero h1, .site-footer").forEach(function (el) {
+      el.addEventListener("click", function (ev) {
+        if (ev.target && ev.target.closest && ev.target.closest("a, button")) return;
+        if (ev.detail >= 3) {
           ev.preventDefault();
-          clicks = 0;
           toggleOwnerStats();
-          return;
         }
-        clickTimer = window.setTimeout(function () { clicks = 0; }, 550);
       });
-    }
+    });
     // 2. Once unlocked on Dave's browser ONLY, show a tiny discreet 1-click toggle in the footer
     if (isOwnerStatsUnlocked()) {
       var footerInner = document.querySelector(".site-footer-inner");
