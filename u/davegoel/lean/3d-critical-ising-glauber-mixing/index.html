@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Lean 4 Proof, Given Cited Equilibrium Results: Dave Goel&#x27;s (2026) Glauber Dynamics for the Critical 3D Ising Model Mixes in Polynomial Time · Lean Blog · MathPreprints</title>
+  <meta name="description" content="Given four equilibrium bounds of T. C. Huang and two earlier hand-proved equilibrium papers of Dave Goel (none about dynamics), we have proved 7 compared theorems of Dave Goel&#x27;s (2026) critical 3D Ising Glauber dynamics paper in Lean 4 via lake comparator.">
+  <link rel="canonical" href="https://mathpreprints.org/u/davegoel/lean/3d-critical-ising-glauber-mixing/">
+  <link rel="alternate" type="application/rss+xml" title="Dave Goel — Lean Blog RSS" href="https://mathpreprints.org/u/davegoel/lean/feed.xml">
+  <meta property="og:site_name" content="MathPreprints">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Lean 4 Proof, Given Cited Equilibrium Results: Dave Goel&#x27;s (2026) Glauber Dynamics for the Critical 3D Ising Model Mixes in Polynomial Time · Lean Blog · MathPreprints">
+  <meta property="og:description" content="Given four equilibrium bounds of T. C. Huang and two earlier hand-proved equilibrium papers of Dave Goel (none about dynamics), we have proved 7 compared theorems of Dave Goel&#x27;s (2026) critical 3D Ising Glauber dynamics paper in Lean 4 via lake comparator.">
+  <meta property="og:url" content="https://mathpreprints.org/u/davegoel/lean/3d-critical-ising-glauber-mixing/">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Lean 4 Proof, Given Cited Equilibrium Results: Dave Goel&#x27;s (2026) Glauber Dynamics for the Critical 3D Ising Model Mixes in Polynomial Time · Lean Blog · MathPreprints">
+  <meta name="twitter:description" content="Given four equilibrium bounds of T. C. Huang and two earlier hand-proved equilibrium papers of Dave Goel (none about dynamics), we have proved 7 compared theorems of Dave Goel&#x27;s (2026) critical 3D Ising Glauber dynamics paper in Lean 4 via lake comparator.">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","headline":"Lean 4 Proof, Given Cited Equilibrium Results: Dave Goel's (2026) Glauber Dynamics for the Critical 3D Ising Model Mixes in Polynomial Time","description":"Given four equilibrium bounds of T. C. Huang and two earlier hand-proved equilibrium papers of Dave Goel (none about dynamics), we have proved 7 compared theorems of Dave Goel's (2026) critical 3D Ising Glauber dynamics paper in Lean 4 via lake comparator.","datePublished":"2026-12-24","dateModified":"2026-12-24","url":"https://mathpreprints.org/u/davegoel/lean/3d-critical-ising-glauber-mixing/","mainEntityOfPage":{"@type":"WebPage","@id":"https://mathpreprints.org/u/davegoel/lean/3d-critical-ising-glauber-mixing/"},"author":{"@type":"Person","name":"Dave Goel","url":"https://mathpreprints.org/u/davegoel/"},"publisher":{"@type":"Organization","name":"MathPreprints","url":"https://mathpreprints.org/"},"keywords":"Statistical Mechanics, 3D Ising Model, Glauber Dynamics, Lean 4, Dave Goel","about":{"@type":"ScholarlyArticle","name":"Glauber Dynamics for the Critical 3D Ising Model Mixes in Polynomial Time","url":"https://mathpreprints.org/TYGIT.RZRNK/"}}</script>
+  <link rel="icon" href="../../../../assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../../../../assets/style.css?v=9baf43dd">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="shell site-header-inner">
+      <a class="wordmark" href="../../../../" aria-label="MathPreprints home">
+        <span>MATHPREPRINTS</span><span class="wordmark-accent">.org</span>
+      </a>
+      <nav class="site-nav" aria-label="Primary navigation">
+        <a href="../../../../">Researchers</a>
+        <a href="../../../../u/davegoel/">Dave Goel</a>
+        <a href="../../../../u/davegoel/lean/" aria-current="page">Lean Blog</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="record-page" id="main-content" tabindex="-1">
+    <div class="shell">
+      <div class="up-nav-row">
+        <a class="btn-up" href="../../../../u/davegoel/lean/">↑ Back to Lean Blog</a>
+        <nav class="breadcrumbs" aria-label="Breadcrumb">
+          <a href="../../../../">MathPreprints</a>
+          <span class="sep">/</span>
+          <a href="../../../../u/davegoel/">Dave Goel</a>
+          <span class="sep">/</span>
+          <a href="../../../../u/davegoel/lean/">Lean Blog</a>
+          <span class="sep">/</span>
+          <span>3d-critical-ising-glauber-mixing</span>
+        </nav>
+      </div>
+
+      <article class="lean-article-shell">
+        <header class="record-header-card">
+          <div class="master-id-bar">
+            <div class="lean-post-badges">
+              <span class="pill pill-live"><span class="pill-dot" aria-hidden="true"></span>Verified Proof</span><span class="pill pill-lean">7 Statements Verified (Given Equilibrium Results)</span>
+            </div>
+            <div class="master-id-actions">
+              <button class="btn btn-sm" type="button" data-copy-text="https://mathpreprints.org/u/davegoel/lean/3d-critical-ising-glauber-mixing/">Copy Post URL</button>
+              <a class="btn btn-sm" href="../../../../u/davegoel/lean/feed.xml">RSS</a>
+            </div>
+          </div>
+
+          <h1>Lean 4 Proof, Given Cited Equilibrium Results: Dave Goel&#x27;s (2026) Glauber Dynamics for the Critical 3D Ising Model Mixes in Polynomial Time</h1>
+
+          <div class="tag-row">
+            <span class="tag">Statistical Mechanics</span><span class="tag">3D Ising Model</span><span class="tag">Glauber Dynamics</span><span class="tag">Lean 4</span><span class="tag">Dave Goel</span>
+          </div>
+
+          <p class="record-meta-line">Published <strong>Dec 24, 2026</strong> <span aria-hidden="true">·</span> Paper by Dave Goel <span aria-hidden="true">·</span> lake comparator · 7 compared theorems · Lean&#x27;s 3 standard axioms · given equilibrium bounds</p>
+        </header>
+
+        <div class="record-layout">
+          <div class="record-primary">
+            <section class="paper-card lean-article-card">
+              <nav class="action-bar" aria-label="Proof and paper links">
+                <a class="btn btn-primary" href="../../../../TYGIT.RZRNK/">MathPreprints Paper (TYGIT.RZRNK)</a>
+<a class="btn" href="https://github.com/david44hello/paper_3d-critical-ising-glauber-mixing/tree/v4/lean" target="_blank" rel="noopener noreferrer">Lean 4 Repository ↗</a>
+<a class="btn" href="https://palomar-registry.org/entry?id=PALOMAR-2026-12-20-000127" target="_blank" rel="noopener noreferrer">Palomar Registry ↗</a>
+              </nav>
+
+              <div class="lean-article-body">
+                <p><strong>Given</strong> four equilibrium estimates of T. C. Huang (<em>Construction of the three-dimensional Ising conformal field theory</em>, Hexagon 2612.02399v1) — and, for Theorem 5.1, equilibrium correlation and magnetization estimates from two earlier hand-proved papers of Dave Goel (Hexagon 2612.03280 and Zenodo 10.5281/zenodo.25367927) — we have proved <strong>Theorems 1.1, 4.1 and 5.1, Proposition 2.2, Corollaries 4.6 and 6.2, and the bounds after Theorem 5.1</strong> (<strong>7 compared theorems</strong>) of Dave Goel&#x27;s (2026) paper <a href="https://mathpreprints.org/TYGIT.RZRNK/" target="_blank" rel="noopener noreferrer">*Glauber Dynamics for the Critical 3D Ising Model Mixes in Polynomial Time*</a> in Lean 4 (<code>CriticalGlauberChallenge.lean</code>, verified via <code>lake comparator</code>, using only Lean&#x27;s three standard axioms: <code>propext</code>, <code>Classical.choice</code>, and <code>Quot.sound</code>). None of the hypotheses is about dynamics, and no step of the paper itself is assumed.</p>
+<p>Answering a question posed by Lubetzky and Sly after their two-dimensional proof, Dave Goel&#x27;s (2026) paper establishes that single-site heat-bath Glauber dynamics for the nearest-neighbor ferromagnetic Ising model on the cubic lattice <em>ℤ</em>³ at the critical temperature mixes in time polynomial in the box side length <em>L</em>, with polynomial upper bounds on both the inverse spectral gap and the inverse modified logarithmic Sobolev constant for every boundary condition, periodic boxes, and arbitrary external fields.</p>
+<h2>What the Lean proof establishes</h2>
+<p>All <strong>7 compared theorems</strong> in <code>CriticalGlauberChallenge.lean</code> are verified via <code>lake comparator</code> using only Lean&#x27;s three standard axioms (<code>propext</code>, <code>Classical.choice</code>, <code>Quot.sound</code>), depending only on Mathlib with no custom axioms:</p>
+<ul><li><strong>Theorem 1.1 &amp; <code>mixing_of_decoupling</code>:</strong> Polynomial mixing time, inverse spectral gap, and inverse modified log-Sobolev constant at the critical temperature (given Huang&#x27;s decoupling estimate at <em>β</em>_c).</li><li><strong>Proposition 2.2, Theorem 4.1, and Corollary 4.6:</strong> Sharp upper bounds of order <em>C</em>/<em>R</em>² and <em>C</em>/<em>L</em>² on the critical spectral gap in free and periodic boxes (proving Lemma 4.8 of Huang inside Lean rather than assuming it).</li><li><strong>Theorem 5.1 (and scaling-window bounds):</strong> Polynomial mixing bounds extending into the supercritical scaling window <em>β</em>_c + <em>t</em>.</li><li><strong>Corollary 6.2:</strong> Uniqueness of the critical Gibbs measure on <em>ℤ</em>³, existence and reversibility of the infinite-volume dynamics, and polynomial-in-<em>t</em> convergence to equilibrium.</li></ul>
+<h2>Cited inputs &amp; exact scope note</h2>
+<ul><li><strong>Explicit equilibrium hypotheses (none about dynamics; not custom Lean axioms):</strong></li></ul>
+<p>1. <strong>T. C. Huang</strong> (<em>Construction of the three-dimensional Ising conformal field theory</em>, Hexagon 2612.02399v1): four static equilibrium bounds (<code>HuangDecoupling</code>, <code>PairAverageBound</code>, <code>AverageRatioBound</code>, and <code>PlusBoundaryBound</code>). 2. <strong>Dave Goel (earlier hand-proved equilibrium papers, not in Lean):</strong> <code>DisorderedExponents</code> (Hexagon 2612.03280, Theorem 1.1 and (1.4)) and <code>OrderedEstimates</code> (Zenodo 10.5281/zenodo.25367927), used only in Theorem 5.1.</p>
+<h2>Links</h2>
+<ul><li><strong>Preprint &amp; Permanent Record:</strong> <a href="https://mathpreprints.org/TYGIT.RZRNK/" target="_blank" rel="noopener noreferrer">Dave Goel (2026) — MathPreprints  TOK0 </a></li><li><strong>Lean Source (<code>v4</code>):</strong> <a href="https://github.com/david44hello/paper_3d-critical-ising-glauber-mixing/tree/v4/lean" target="_blank" rel="noopener noreferrer">github.com/david44hello/paper_3d-critical-ising-glauber-mixing/tree/v4/lean</a></li></ul>
+              </div>
+            </section>
+          </div>
+
+          <aside class="record-sidebar">
+            <section class="side-card">
+              <h2>Verification Details</h2>
+              <dl class="identifier-list">
+                <div class="identifier-row"><dt>Published</dt><dd>Dec 24, 2026 (2026-12-24)</dd></div>
+<div class="identifier-row"><dt>Scope</dt><dd><strong>7 Statements Verified (Given Equilibrium Results)</strong></dd></div>
+<div class="identifier-row"><dt>Paper</dt><dd><a href="../../../../TYGIT.RZRNK/">Glauber Dynamics for the Critical 3D Ising Model Mixes in Polynomial Time</a></dd></div>
+<div class="identifier-row"><dt>Master ID</dt><dd><a href="../../../../TYGIT.RZRNK/">TYGIT.RZRNK</a></dd></div>
+<div class="identifier-row"><dt>Paper Authors</dt><dd>Dave Goel</dd></div>
+<div class="identifier-row"><dt>Lean 4 Code</dt><dd><a href="https://github.com/david44hello/paper_3d-critical-ising-glauber-mixing/tree/v4/lean" target="_blank" rel="noopener noreferrer">david44hello/paper_3d-critical-ising-glauber-mixing ↗</a></dd></div>
+<div class="identifier-row"><dt>Palomar Registry</dt><dd><a href="https://palomar-registry.org/entry?id=PALOMAR-2026-12-20-000127" target="_blank" rel="noopener noreferrer">PALOMAR-2026-12-20-000127 ↗</a></dd></div>
+<div class="identifier-row"><dt>Verification</dt><dd>lake comparator · 7 compared theorems · Lean&#x27;s 3 standard axioms · given equilibrium bounds</dd></div>
+              </dl>
+              <div class="citation-actions">
+                <button class="btn btn-primary btn-sm" type="button" data-copy-text="https://mathpreprints.org/u/davegoel/lean/3d-critical-ising-glauber-mixing/">Copy Post URL</button>
+                <a class="btn btn-sm" href="../../../../u/davegoel/lean/">All Lean Posts</a>
+              </div>
+            </section>
+          </aside>
+        </div>
+      </article>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="shell site-footer-inner">
+      <span>Permanent URL: <a href="https://mathpreprints.org/u/davegoel/lean/3d-critical-ising-glauber-mixing/">https://mathpreprints.org/u/davegoel/lean/3d-critical-ising-glauber-mixing/</a></span>
+      <span><a href="../../../../u/davegoel/lean/feed.xml">RSS Feed</a> · Updated Dec 24, 2026</span>
+    </div>
+  </footer>
+
+  <script src="../../../../assets/app.js?v=56f8e504" defer></script>
+</body>
+</html>

@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Lean 4 Proof, Given Cited Results in Dimensions 8 and 24: Dave Goel&#x27;s (2026) Gruber&#x27;s Hexagonal Conjecture Holds on Spheres and Fails on Disks · Lean Blog · MathPreprints</title>
+  <meta name="description" content="Given Cohn–Kumar–Miller–Radchenko–Viazovska (2022) in dimensions 8 and 24 — and assuming no cited result at all in dimension 2 — we have proved 11 compared theorems of Dave Goel&#x27;s (2026) spherical crystallization paper in Lean 4 (7 with no cited hypothesis).">
+  <link rel="canonical" href="https://mathpreprints.org/u/davegoel/lean/gruber-hexagonal-conjecture-spheres-disks/">
+  <link rel="alternate" type="application/rss+xml" title="Dave Goel — Lean Blog RSS" href="https://mathpreprints.org/u/davegoel/lean/feed.xml">
+  <meta property="og:site_name" content="MathPreprints">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Lean 4 Proof, Given Cited Results in Dimensions 8 and 24: Dave Goel&#x27;s (2026) Gruber&#x27;s Hexagonal Conjecture Holds on Spheres and Fails on Disks · Lean Blog · MathPreprints">
+  <meta property="og:description" content="Given Cohn–Kumar–Miller–Radchenko–Viazovska (2022) in dimensions 8 and 24 — and assuming no cited result at all in dimension 2 — we have proved 11 compared theorems of Dave Goel&#x27;s (2026) spherical crystallization paper in Lean 4 (7 with no cited hypothesis).">
+  <meta property="og:url" content="https://mathpreprints.org/u/davegoel/lean/gruber-hexagonal-conjecture-spheres-disks/">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Lean 4 Proof, Given Cited Results in Dimensions 8 and 24: Dave Goel&#x27;s (2026) Gruber&#x27;s Hexagonal Conjecture Holds on Spheres and Fails on Disks · Lean Blog · MathPreprints">
+  <meta name="twitter:description" content="Given Cohn–Kumar–Miller–Radchenko–Viazovska (2022) in dimensions 8 and 24 — and assuming no cited result at all in dimension 2 — we have proved 11 compared theorems of Dave Goel&#x27;s (2026) spherical crystallization paper in Lean 4 (7 with no cited hypothesis).">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","headline":"Lean 4 Proof, Given Cited Results in Dimensions 8 and 24: Dave Goel's (2026) Gruber's Hexagonal Conjecture Holds on Spheres and Fails on Disks","description":"Given Cohn–Kumar–Miller–Radchenko–Viazovska (2022) in dimensions 8 and 24 — and assuming no cited result at all in dimension 2 — we have proved 11 compared theorems of Dave Goel's (2026) spherical crystallization paper in Lean 4 (7 with no cited hypothesis).","datePublished":"2026-12-24","dateModified":"2026-12-24","url":"https://mathpreprints.org/u/davegoel/lean/gruber-hexagonal-conjecture-spheres-disks/","mainEntityOfPage":{"@type":"WebPage","@id":"https://mathpreprints.org/u/davegoel/lean/gruber-hexagonal-conjecture-spheres-disks/"},"author":{"@type":"Person","name":"Dave Goel","url":"https://mathpreprints.org/u/davegoel/"},"publisher":{"@type":"Organization","name":"MathPreprints","url":"https://mathpreprints.org/"},"keywords":"Discrete Geometry, Thomson Problem, Crystallization, Lean 4, Dave Goel","about":{"@type":"ScholarlyArticle","name":"Gruber's Hexagonal Conjecture Holds on Spheres and Fails on Disks","url":"https://mathpreprints.org/DWBPH.KPUGR/"}}</script>
+  <link rel="icon" href="../../../../assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../../../../assets/style.css?v=9baf43dd">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="shell site-header-inner">
+      <a class="wordmark" href="../../../../" aria-label="MathPreprints home">
+        <span>MATHPREPRINTS</span><span class="wordmark-accent">.org</span>
+      </a>
+      <nav class="site-nav" aria-label="Primary navigation">
+        <a href="../../../../">Researchers</a>
+        <a href="../../../../u/davegoel/">Dave Goel</a>
+        <a href="../../../../u/davegoel/lean/" aria-current="page">Lean Blog</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="record-page" id="main-content" tabindex="-1">
+    <div class="shell">
+      <div class="up-nav-row">
+        <a class="btn-up" href="../../../../u/davegoel/lean/">↑ Back to Lean Blog</a>
+        <nav class="breadcrumbs" aria-label="Breadcrumb">
+          <a href="../../../../">MathPreprints</a>
+          <span class="sep">/</span>
+          <a href="../../../../u/davegoel/">Dave Goel</a>
+          <span class="sep">/</span>
+          <a href="../../../../u/davegoel/lean/">Lean Blog</a>
+          <span class="sep">/</span>
+          <span>gruber-hexagonal-conjecture-spheres-disks</span>
+        </nav>
+      </div>
+
+      <article class="lean-article-shell">
+        <header class="record-header-card">
+          <div class="master-id-bar">
+            <div class="lean-post-badges">
+              <span class="pill pill-live"><span class="pill-dot" aria-hidden="true"></span>Verified Proof</span><span class="pill pill-lean">11 Statements Verified (d=2 Free; d=8,24 Cited)</span>
+            </div>
+            <div class="master-id-actions">
+              <button class="btn btn-sm" type="button" data-copy-text="https://mathpreprints.org/u/davegoel/lean/gruber-hexagonal-conjecture-spheres-disks/">Copy Post URL</button>
+              <a class="btn btn-sm" href="../../../../u/davegoel/lean/feed.xml">RSS</a>
+            </div>
+          </div>
+
+          <h1>Lean 4 Proof, Given Cited Results in Dimensions 8 and 24: Dave Goel&#x27;s (2026) Gruber&#x27;s Hexagonal Conjecture Holds on Spheres and Fails on Disks</h1>
+
+          <div class="tag-row">
+            <span class="tag">Discrete Geometry</span><span class="tag">Thomson Problem</span><span class="tag">Crystallization</span><span class="tag">Lean 4</span><span class="tag">Dave Goel</span>
+          </div>
+
+          <p class="record-meta-line">Published <strong>Dec 24, 2026</strong> <span aria-hidden="true">·</span> Paper by Dave Goel <span aria-hidden="true">·</span> lake comparator · 11 compared theorems · Lean&#x27;s 3 standard axioms · d=2 free</p>
+        </header>
+
+        <div class="record-layout">
+          <div class="record-primary">
+            <section class="paper-card lean-article-card">
+              <nav class="action-bar" aria-label="Proof and paper links">
+                <a class="btn btn-primary" href="../../../../DWBPH.KPUGR/">MathPreprints Paper (DWBPH.KPUGR)</a>
+<a class="btn" href="https://github.com/david44hello/paper_spherical-crystallization/tree/v3/lean" target="_blank" rel="noopener noreferrer">Lean 4 Repository ↗</a>
+              </nav>
+
+              <div class="lean-article-body">
+                <p><strong>Given</strong> two published theorems of H. Cohn, A. Kumar, S. D. Miller, D. Radchenko, and M. Viazovska (<em>Annals of Mathematics</em> 196, 2022) on the universal optimality and uniqueness of the <em>E</em>₈ and Leech lattices in dimensions 8 and 24, we have proved <strong>Theorem 1.1, Corollary 1.2, Theorem 1.4 (with constant (1.12)), Proposition 1.5, and two lattice facts</strong> of Dave Goel&#x27;s (2026) paper <a href="https://mathpreprints.org/DWBPH.KPUGR/" target="_blank" rel="noopener noreferrer">*Gruber&#x27;s Hexagonal Conjecture Holds on Spheres and Fails on Disks*</a> in Lean 4 (<strong>11 compared theorems</strong> in <code>RegistryChallenge.lean</code>, verified via <code>lake comparator</code>, using only Lean&#x27;s three standard axioms: <code>propext</code>, <code>Classical.choice</code>, and <code>Quot.sound</code>). In dimension 2, and so for Gruber&#x27;s conjecture on the sphere and its failure on the disk, no cited result is assumed. The proof there includes public Lean files from <code>openai/math</code>, Tau Ceti, and Google DeepMind&#x27;s Formal Papers. Seven of the 11 compared theorems have no cited hypothesis, and no step of the paper itself is assumed.</p>
+<p>Thomson&#x27;s classical problem asks how <em>N</em> mutually repelling charges arrange themselves on the unit sphere <em>S</em>². In 2000, Gruber conjectured that as <em>N</em> → ∞ the optimal configurations crystallize locally into an asymptotically regular hexagonal (triangular) lattice. Dave Goel&#x27;s (2026) paper proves Gruber&#x27;s conjecture on <em>S</em>² and its higher-dimensional analogues on transitive compact submanifolds in dimensions 8 and 24 (crystallizing into <em>E</em>₈ and the Leech lattice), resolves the <em>N</em>² energy term conjectured by Brauchart, Hardin, and Saff, and shows that Gruber&#x27;s planar-domain analogue fails on the disk.</p>
+<h2>What the Lean proof establishes</h2>
+<p>All <strong>11 compared theorems</strong> in <code>RegistryChallenge.lean</code> are verified via <code>lake comparator</code> using only Lean&#x27;s three standard axioms (<code>propext</code>, <code>Classical.choice</code>, <code>Quot.sound</code>):</p>
+<ul><li><strong>No cited hypothesis (7 of 11 compared theorems):</strong> All dimension-2 results — including Gruber&#x27;s hexagonal conjecture on <em>S</em>² and its failure on the disk (Proposition 1.5) — together with two general lattice facts (analytic continuation of the Epstein zeta function in every dimension and existence of the Leech lattice).</li><li><strong>Given two cited theorems in dimensions 8 and 24 (4 of 11 compared theorems):</strong> Theorem 1.1(1)–(2) and Theorem 1.4(1)–(2) for <em>d</em> = 8 and <em>d</em> = 24, taking Cohn–Kumar–Miller–Radchenko–Viazovska (2022, Theorem 1.4 and Corollary 1.5) as explicit theorem hypotheses.</li></ul>
+<h2>Cited inputs &amp; exact scope note</h2>
+<ul><li><strong>Explicit theorem hypotheses (dimensions 8 and 24 only; not custom Lean axioms):</strong></li></ul>
+<p>1. <strong>H. Cohn, A. Kumar, S. D. Miller, D. Radchenko, &amp; M. Viazovska</strong> (<em>Annals of Mathematics</em> 196, 2022, Theorem 1.4): Gaussian universal optimality of the <em>E</em>₈ and Leech lattices. 2. <strong>H. Cohn, A. Kumar, S. D. Miller, D. Radchenko, &amp; M. Viazovska</strong> (<em>Annals of Mathematics</em> 196, 2022, Corollary 1.5): uniqueness of the minimizing lattice up to isometry for the theta series.</p>
+<ul><li><strong>Not formalized:</strong> Theorem 5.1 as a separate statement, shortest-path uniqueness below the injectivity radius, the residue <em>d</em> <em>ω</em>_<em>d</em> of <em>Z</em>_Λ at <em>s</em> = <em>d</em>, the remark on cap-discrepancy quotients in Theorem 5.7, the bound 77.6% in Figure 1 and the point sets of Figure 3, and the remarks and open questions of Section 7.</li></ul>
+<h2>Links</h2>
+<ul><li><strong>Preprint &amp; Permanent Record:</strong> <a href="https://mathpreprints.org/DWBPH.KPUGR/" target="_blank" rel="noopener noreferrer">Dave Goel (2026) — MathPreprints  TOK0 </a></li><li><strong>Lean Source (<code>v3</code>):</strong> <a href="https://github.com/david44hello/paper_spherical-crystallization/tree/v3/lean" target="_blank" rel="noopener noreferrer">github.com/david44hello/paper_spherical-crystallization/tree/v3/lean</a></li></ul>
+              </div>
+            </section>
+          </div>
+
+          <aside class="record-sidebar">
+            <section class="side-card">
+              <h2>Verification Details</h2>
+              <dl class="identifier-list">
+                <div class="identifier-row"><dt>Published</dt><dd>Dec 24, 2026 (2026-12-24)</dd></div>
+<div class="identifier-row"><dt>Scope</dt><dd><strong>11 Statements Verified (d=2 Free; d=8,24 Cited)</strong></dd></div>
+<div class="identifier-row"><dt>Paper</dt><dd><a href="../../../../DWBPH.KPUGR/">Gruber&#x27;s Hexagonal Conjecture Holds on Spheres and Fails on Disks</a></dd></div>
+<div class="identifier-row"><dt>Master ID</dt><dd><a href="../../../../DWBPH.KPUGR/">DWBPH.KPUGR</a></dd></div>
+<div class="identifier-row"><dt>Paper Authors</dt><dd>Dave Goel</dd></div>
+<div class="identifier-row"><dt>Lean 4 Code</dt><dd><a href="https://github.com/david44hello/paper_spherical-crystallization/tree/v3/lean" target="_blank" rel="noopener noreferrer">david44hello/paper_spherical-crystallization ↗</a></dd></div>
+<div class="identifier-row"><dt>Verification</dt><dd>lake comparator · 11 compared theorems · Lean&#x27;s 3 standard axioms · d=2 free</dd></div>
+              </dl>
+              <div class="citation-actions">
+                <button class="btn btn-primary btn-sm" type="button" data-copy-text="https://mathpreprints.org/u/davegoel/lean/gruber-hexagonal-conjecture-spheres-disks/">Copy Post URL</button>
+                <a class="btn btn-sm" href="../../../../u/davegoel/lean/">All Lean Posts</a>
+              </div>
+            </section>
+          </aside>
+        </div>
+      </article>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="shell site-footer-inner">
+      <span>Permanent URL: <a href="https://mathpreprints.org/u/davegoel/lean/gruber-hexagonal-conjecture-spheres-disks/">https://mathpreprints.org/u/davegoel/lean/gruber-hexagonal-conjecture-spheres-disks/</a></span>
+      <span><a href="../../../../u/davegoel/lean/feed.xml">RSS Feed</a> · Updated Dec 24, 2026</span>
+    </div>
+  </footer>
+
+  <script src="../../../../assets/app.js?v=56f8e504" defer></script>
+</body>
+</html>

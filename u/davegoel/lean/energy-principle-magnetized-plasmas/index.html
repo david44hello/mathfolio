@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Lean 4 Proof of Dave Goel&#x27;s (2026) An Energy Principle for Magnetized Plasmas at Any Amplitude · Lean Blog · MathPreprints</title>
+  <meta name="description" content="We have completely proved the main results of Dave Goel&#x27;s (2026) magnetized-plasma energy principle paper in Lean 4 (29 compared theorems via lake comparator), assuming no outside result and using only Lean&#x27;s three standard axioms.">
+  <link rel="canonical" href="https://mathpreprints.org/u/davegoel/lean/energy-principle-magnetized-plasmas/">
+  <link rel="alternate" type="application/rss+xml" title="Dave Goel — Lean Blog RSS" href="https://mathpreprints.org/u/davegoel/lean/feed.xml">
+  <meta property="og:site_name" content="MathPreprints">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Lean 4 Proof of Dave Goel&#x27;s (2026) An Energy Principle for Magnetized Plasmas at Any Amplitude · Lean Blog · MathPreprints">
+  <meta property="og:description" content="We have completely proved the main results of Dave Goel&#x27;s (2026) magnetized-plasma energy principle paper in Lean 4 (29 compared theorems via lake comparator), assuming no outside result and using only Lean&#x27;s three standard axioms.">
+  <meta property="og:url" content="https://mathpreprints.org/u/davegoel/lean/energy-principle-magnetized-plasmas/">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Lean 4 Proof of Dave Goel&#x27;s (2026) An Energy Principle for Magnetized Plasmas at Any Amplitude · Lean Blog · MathPreprints">
+  <meta name="twitter:description" content="We have completely proved the main results of Dave Goel&#x27;s (2026) magnetized-plasma energy principle paper in Lean 4 (29 compared theorems via lake comparator), assuming no outside result and using only Lean&#x27;s three standard axioms.">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","headline":"Lean 4 Proof of Dave Goel's (2026) An Energy Principle for Magnetized Plasmas at Any Amplitude","description":"We have completely proved the main results of Dave Goel's (2026) magnetized-plasma energy principle paper in Lean 4 (29 compared theorems via lake comparator), assuming no outside result and using only Lean's three standard axioms.","datePublished":"2026-12-24","dateModified":"2026-12-24","url":"https://mathpreprints.org/u/davegoel/lean/energy-principle-magnetized-plasmas/","mainEntityOfPage":{"@type":"WebPage","@id":"https://mathpreprints.org/u/davegoel/lean/energy-principle-magnetized-plasmas/"},"author":{"@type":"Person","name":"Dave Goel","url":"https://mathpreprints.org/u/davegoel/"},"publisher":{"@type":"Organization","name":"MathPreprints","url":"https://mathpreprints.org/"},"keywords":"Plasma Physics, Magnetohydrodynamics, Stability, Lean 4, Dave Goel","about":{"@type":"ScholarlyArticle","name":"An Energy Principle for Magnetized Plasmas at Any Amplitude","url":"https://mathpreprints.org/TCHGN.JHTPD/"}}</script>
+  <link rel="icon" href="../../../../assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../../../../assets/style.css?v=9baf43dd">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="shell site-header-inner">
+      <a class="wordmark" href="../../../../" aria-label="MathPreprints home">
+        <span>MATHPREPRINTS</span><span class="wordmark-accent">.org</span>
+      </a>
+      <nav class="site-nav" aria-label="Primary navigation">
+        <a href="../../../../">Researchers</a>
+        <a href="../../../../u/davegoel/">Dave Goel</a>
+        <a href="../../../../u/davegoel/lean/" aria-current="page">Lean Blog</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="record-page" id="main-content" tabindex="-1">
+    <div class="shell">
+      <div class="up-nav-row">
+        <a class="btn-up" href="../../../../u/davegoel/lean/">↑ Back to Lean Blog</a>
+        <nav class="breadcrumbs" aria-label="Breadcrumb">
+          <a href="../../../../">MathPreprints</a>
+          <span class="sep">/</span>
+          <a href="../../../../u/davegoel/">Dave Goel</a>
+          <span class="sep">/</span>
+          <a href="../../../../u/davegoel/lean/">Lean Blog</a>
+          <span class="sep">/</span>
+          <span>energy-principle-magnetized-plasmas</span>
+        </nav>
+      </div>
+
+      <article class="lean-article-shell">
+        <header class="record-header-card">
+          <div class="master-id-bar">
+            <div class="lean-post-badges">
+              <span class="pill pill-live"><span class="pill-dot" aria-hidden="true"></span>Verified Proof</span><span class="pill pill-lean">Main Theorems Verified (No Outside Results)</span>
+            </div>
+            <div class="master-id-actions">
+              <button class="btn btn-sm" type="button" data-copy-text="https://mathpreprints.org/u/davegoel/lean/energy-principle-magnetized-plasmas/">Copy Post URL</button>
+              <a class="btn btn-sm" href="../../../../u/davegoel/lean/feed.xml">RSS</a>
+            </div>
+          </div>
+
+          <h1>Lean 4 Proof of Dave Goel&#x27;s (2026) An Energy Principle for Magnetized Plasmas at Any Amplitude</h1>
+
+          <div class="tag-row">
+            <span class="tag">Plasma Physics</span><span class="tag">Magnetohydrodynamics</span><span class="tag">Stability</span><span class="tag">Lean 4</span><span class="tag">Dave Goel</span>
+          </div>
+
+          <p class="record-meta-line">Published <strong>Dec 24, 2026</strong> <span aria-hidden="true">·</span> Paper by Dave Goel <span aria-hidden="true">·</span> lake comparator · 29 compared theorems · Lean&#x27;s 3 standard axioms only</p>
+        </header>
+
+        <div class="record-layout">
+          <div class="record-primary">
+            <section class="paper-card lean-article-card">
+              <nav class="action-bar" aria-label="Proof and paper links">
+                <a class="btn btn-primary" href="../../../../TCHGN.JHTPD/">MathPreprints Paper (TCHGN.JHTPD)</a>
+<a class="btn" href="https://github.com/david44hello/paper_energy_principle_magnetized_plasmas/tree/v2/lean" target="_blank" rel="noopener noreferrer">Lean 4 Repository ↗</a>
+              </nav>
+
+              <div class="lean-article-body">
+                <p>We have <strong>completely proved the main results</strong> of Dave Goel&#x27;s (2026) paper <a href="https://mathpreprints.org/TCHGN.JHTPD/" target="_blank" rel="noopener noreferrer">*An Energy Principle for Magnetized Plasmas at Any Amplitude*</a> in Lean 4 — Theorems 2, 3, 4, 11, 12, 13, and 16, Corollaries 6 and 17, Propositions 7, 8, 10, 15, and 18, plus equation (6) and the linear stability of the isothermal atmosphere for <em>γ</em> ≥ 1 + <em>b</em> (<strong>29 compared theorems</strong> in <code>RegistryChallenge.lean</code>, verified via <code>lake comparator</code>). The proof assumes no outside result and uses only Lean&#x27;s three standard axioms (<code>propext</code>, <code>Classical.choice</code>, and <code>Quot.sound</code>).</p>
+<p>The classical 1958 energy principle of Bernstein, Frieman, Kruskal, and Kulsrud tests whether a magnetized plasma in equilibrium is stable against infinitesimally small perturbations, leaving open whether a finite-amplitude displacement can still release energy — a central question for solar flares and edge eruptions in fusion devices. Dave Goel&#x27;s (2026) paper establishes an ideal-magnetohydrodynamic energy criterion valid for displacements of any size: when field lines close or end on conducting walls, the total energy change decomposes exactly as a sum over individual field lines, yielding a sufficient (and for unidirectional fields, exact) nonlinear stability criterion.</p>
+<h2>What the Lean proof establishes</h2>
+<p>All <strong>29 compared theorems</strong> in <code>RegistryChallenge.lean</code> are proved unconditionally in Lean 4 using only Lean&#x27;s three standard axioms (<code>propext</code>, <code>Classical.choice</code>, <code>Quot.sound</code>), audited via <code>lake comparator</code>:</p>
+<ul><li><strong>Nonlinear energy principle (Theorems 2, 3, 4, 11, 12, 13, and 16; Corollaries 6 and 17; Propositions 7, 8, 10, 15, and 18):</strong> Exact field-line decomposition of the energy change (equation (6)), sufficient nonlinear stability criteria at arbitrary displacement amplitude, and exactness for vertical and horizontal unidirectional magnetic fields.</li><li><strong>Isothermal atmosphere stability:</strong> Linear stability of the magnetized isothermal atmosphere for <em>γ</em> ≥ 1 + <em>b</em> (Section 4.2), extending Newcomb&#x27;s criterion beyond neighboring heights.</li><li><strong>Zero outside hypotheses:</strong> Every theorem uses only the physical hypotheses stated in the paper, with no published result or intermediate paper step assumed.</li></ul>
+<h2>Exact scope note</h2>
+<ul><li>In the first part of Theorem 12, Lean states the boundary regularity explicitly as a piecewise smooth wall (<code>HasPiecewiseSmoothWall</code>).</li><li><strong>Not formalized, among others:</strong> Remark 5 on parallel tubes, the equivalence of linear stability and the second variation of <em>F</em>_C in Section 3, Newcomb&#x27;s criterion for neighboring heights in a general atmosphere (Section 4.1), linear instability for <em>γ</em> &lt; 1 + <em>b</em>, the tables, and the numerical simulations. See <code>WHAT_TO_READ.md</code> and <code>CLAIM_MAP.tsv</code> in the repository for the full item-by-item map.</li></ul>
+<h2>Links</h2>
+<ul><li><strong>Preprint &amp; Permanent Record:</strong> <a href="https://mathpreprints.org/TCHGN.JHTPD/" target="_blank" rel="noopener noreferrer">Dave Goel (2026) — MathPreprints  TOK0 </a></li><li><strong>Lean Source (<code>v2</code>):</strong> <a href="https://github.com/david44hello/paper_energy_principle_magnetized_plasmas/tree/v2/lean" target="_blank" rel="noopener noreferrer">github.com/david44hello/paper_energy_principle_magnetized_plasmas/tree/v2/lean</a></li></ul>
+              </div>
+            </section>
+          </div>
+
+          <aside class="record-sidebar">
+            <section class="side-card">
+              <h2>Verification Details</h2>
+              <dl class="identifier-list">
+                <div class="identifier-row"><dt>Published</dt><dd>Dec 24, 2026 (2026-12-24)</dd></div>
+<div class="identifier-row"><dt>Scope</dt><dd><strong>Main Theorems Verified (No Outside Results)</strong></dd></div>
+<div class="identifier-row"><dt>Paper</dt><dd><a href="../../../../TCHGN.JHTPD/">An Energy Principle for Magnetized Plasmas at Any Amplitude</a></dd></div>
+<div class="identifier-row"><dt>Master ID</dt><dd><a href="../../../../TCHGN.JHTPD/">TCHGN.JHTPD</a></dd></div>
+<div class="identifier-row"><dt>Paper Authors</dt><dd>Dave Goel</dd></div>
+<div class="identifier-row"><dt>Lean 4 Code</dt><dd><a href="https://github.com/david44hello/paper_energy_principle_magnetized_plasmas/tree/v2/lean" target="_blank" rel="noopener noreferrer">david44hello/paper_energy_principle_magnetized_plasmas ↗</a></dd></div>
+<div class="identifier-row"><dt>Verification</dt><dd>lake comparator · 29 compared theorems · Lean&#x27;s 3 standard axioms only</dd></div>
+              </dl>
+              <div class="citation-actions">
+                <button class="btn btn-primary btn-sm" type="button" data-copy-text="https://mathpreprints.org/u/davegoel/lean/energy-principle-magnetized-plasmas/">Copy Post URL</button>
+                <a class="btn btn-sm" href="../../../../u/davegoel/lean/">All Lean Posts</a>
+              </div>
+            </section>
+          </aside>
+        </div>
+      </article>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="shell site-footer-inner">
+      <span>Permanent URL: <a href="https://mathpreprints.org/u/davegoel/lean/energy-principle-magnetized-plasmas/">https://mathpreprints.org/u/davegoel/lean/energy-principle-magnetized-plasmas/</a></span>
+      <span><a href="../../../../u/davegoel/lean/feed.xml">RSS Feed</a> · Updated Dec 24, 2026</span>
+    </div>
+  </footer>
+
+  <script src="../../../../assets/app.js?v=56f8e504" defer></script>
+</body>
+</html>
