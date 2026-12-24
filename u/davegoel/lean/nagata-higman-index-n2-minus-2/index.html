@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Lean 4 Proof, Given Cited Results: Dave Goel&#x27;s (2026) Improving Razmyslov&#x27;s (1974) bound: the Nagata–Higman index is at most n² − 2 for n ≥ 3 · Lean Blog · MathPreprints</title>
+  <meta name="description" content="Given three explicitly declared classical axioms (Young&#x27;s S_N representations, Frobenius&#x27;s A_N-splitting, and Procesi–Formanek matrix invariants) and cited hypotheses, we have proved every numbered result of Dave Goel&#x27;s (2026) Nagata–Higman bound paper in Lean 4 (147 checked statements: 74 unconditional, 57 from cited hypotheses, 16 from the 3 cited axioms; lake comparator + nanoda 0.4.32).">
+  <link rel="canonical" href="https://mathpreprints.org/u/davegoel/lean/nagata-higman-index-n2-minus-2/">
+  <link rel="alternate" type="application/rss+xml" title="Dave Goel — Lean Blog RSS" href="https://mathpreprints.org/u/davegoel/lean/feed.xml">
+  <meta property="og:site_name" content="MathPreprints">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Lean 4 Proof, Given Cited Results: Dave Goel&#x27;s (2026) Improving Razmyslov&#x27;s (1974) bound: the Nagata–Higman index is at most n² − 2 for n ≥ 3 · Lean Blog · MathPreprints">
+  <meta property="og:description" content="Given three explicitly declared classical axioms (Young&#x27;s S_N representations, Frobenius&#x27;s A_N-splitting, and Procesi–Formanek matrix invariants) and cited hypotheses, we have proved every numbered result of Dave Goel&#x27;s (2026) Nagata–Higman bound paper in Lean 4 (147 checked statements: 74 unconditional, 57 from cited hypotheses, 16 from the 3 cited axioms; lake comparator + nanoda 0.4.32).">
+  <meta property="og:url" content="https://mathpreprints.org/u/davegoel/lean/nagata-higman-index-n2-minus-2/">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Lean 4 Proof, Given Cited Results: Dave Goel&#x27;s (2026) Improving Razmyslov&#x27;s (1974) bound: the Nagata–Higman index is at most n² − 2 for n ≥ 3 · Lean Blog · MathPreprints">
+  <meta name="twitter:description" content="Given three explicitly declared classical axioms (Young&#x27;s S_N representations, Frobenius&#x27;s A_N-splitting, and Procesi–Formanek matrix invariants) and cited hypotheses, we have proved every numbered result of Dave Goel&#x27;s (2026) Nagata–Higman bound paper in Lean 4 (147 checked statements: 74 unconditional, 57 from cited hypotheses, 16 from the 3 cited axioms; lake comparator + nanoda 0.4.32).">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","headline":"Lean 4 Proof, Given Cited Results: Dave Goel's (2026) Improving Razmyslov's (1974) bound: the Nagata–Higman index is at most n² − 2 for n ≥ 3","description":"Given three explicitly declared classical axioms (Young's S_N representations, Frobenius's A_N-splitting, and Procesi–Formanek matrix invariants) and cited hypotheses, we have proved every numbered result of Dave Goel's (2026) Nagata–Higman bound paper in Lean 4 (147 checked statements: 74 unconditional, 57 from cited hypotheses, 16 from the 3 cited axioms; lake comparator + nanoda 0.4.32).","datePublished":"2026-12-24","dateModified":"2026-12-24","url":"https://mathpreprints.org/u/davegoel/lean/nagata-higman-index-n2-minus-2/","mainEntityOfPage":{"@type":"WebPage","@id":"https://mathpreprints.org/u/davegoel/lean/nagata-higman-index-n2-minus-2/"},"author":{"@type":"Person","name":"Dave Goel","url":"https://mathpreprints.org/u/davegoel/"},"publisher":{"@type":"Organization","name":"MathPreprints","url":"https://mathpreprints.org/"},"keywords":"Algebra, Ring Theory, Nagata-Higman Problem, Representation Theory, Lean 4, Dave Goel","about":{"@type":"ScholarlyArticle","name":"Improving Razmyslov's (1974) bound: the Nagata–Higman index is at most n² − 2 for n ≥ 3","url":"https://mathpreprints.org/MLKYE.OWWFR/"}}</script>
+  <link rel="icon" href="../../../../assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../../../../assets/style.css?v=9baf43dd">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="shell site-header-inner">
+      <a class="wordmark" href="../../../../" aria-label="MathPreprints home">
+        <span>MATHPREPRINTS</span><span class="wordmark-accent">.org</span>
+      </a>
+      <nav class="site-nav" aria-label="Primary navigation">
+        <a href="../../../../">Researchers</a>
+        <a href="../../../../u/davegoel/">Dave Goel</a>
+        <a href="../../../../u/davegoel/lean/" aria-current="page">Lean Blog</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="record-page" id="main-content" tabindex="-1">
+    <div class="shell">
+      <div class="up-nav-row">
+        <a class="btn-up" href="../../../../u/davegoel/lean/">↑ Back to Lean Blog</a>
+        <nav class="breadcrumbs" aria-label="Breadcrumb">
+          <a href="../../../../">MathPreprints</a>
+          <span class="sep">/</span>
+          <a href="../../../../u/davegoel/">Dave Goel</a>
+          <span class="sep">/</span>
+          <a href="../../../../u/davegoel/lean/">Lean Blog</a>
+          <span class="sep">/</span>
+          <span>nagata-higman-index-n2-minus-2</span>
+        </nav>
+      </div>
+
+      <article class="lean-article-shell">
+        <header class="record-header-card">
+          <div class="master-id-bar">
+            <div class="lean-post-badges">
+              <span class="pill pill-live"><span class="pill-dot" aria-hidden="true"></span>Verified Proof</span><span class="pill pill-lean">All Numbered Results Verified (Given 3 Classical Axioms)</span>
+            </div>
+            <div class="master-id-actions">
+              <button class="btn btn-sm" type="button" data-copy-text="https://mathpreprints.org/u/davegoel/lean/nagata-higman-index-n2-minus-2/">Copy Post URL</button>
+              <a class="btn btn-sm" href="../../../../u/davegoel/lean/feed.xml">RSS</a>
+            </div>
+          </div>
+
+          <h1>Lean 4 Proof, Given Cited Results: Dave Goel&#x27;s (2026) Improving Razmyslov&#x27;s (1974) bound: the Nagata–Higman index is at most n² − 2 for n ≥ 3</h1>
+
+          <div class="tag-row">
+            <span class="tag">Algebra</span><span class="tag">Ring Theory</span><span class="tag">Nagata-Higman Problem</span><span class="tag">Representation Theory</span><span class="tag">Lean 4</span><span class="tag">Dave Goel</span>
+          </div>
+
+          <p class="record-meta-line">Published <strong>Dec 24, 2026</strong> <span aria-hidden="true">·</span> Paper by Dave Goel <span aria-hidden="true">·</span> lake comparator (nanoda 0.4.32) · 147 checked statements · 74 unconditional + 73 cited</p>
+        </header>
+
+        <div class="record-layout">
+          <div class="record-primary">
+            <section class="paper-card lean-article-card">
+              <nav class="action-bar" aria-label="Proof and paper links">
+                <a class="btn btn-primary" href="../../../../MLKYE.OWWFR/">MathPreprints Paper (MLKYE.OWWFR)</a>
+<a class="btn" href="https://github.com/david44hello/papers_supporting_materials/tree/nagata-higman-index-v1.12/nagata-higman-index/lean" target="_blank" rel="noopener noreferrer">Lean 4 Repository ↗</a>
+              </nav>
+
+              <div class="lean-article-body">
+                <p>Given three classical published results declared as explicit cited axioms — Young&#x27;s irreducible representations of the symmetric group $S_N$ in characteristic 0 (James 1978; Ceccherini-Silberstein–Scarabotti–Tolli 2010; Jucys 1974; Okounkov–Vershik 1996), Frobenius&#x27;s theorem on splitting over the alternating group $A_N$ (James–Kerber 1981), and the Procesi–Formanek theorem on matrix invariants (Procesi 1976; Formanek 1986; Drensky 1995) — together with cited hypotheses passed as explicit theorem parameters (including Kuzmin&#x27;s non-membership fact for <code>intro_kuzmin_reduction</code>), we have proved every numbered result of Dave Goel&#x27;s (2026) paper <a href="https://mathpreprints.org/MLKYE.OWWFR/" target="_blank" rel="noopener noreferrer">*Improving Razmyslov&#x27;s (1974) bound: the Nagata–Higman index is at most $n^2 - 2$ for $n \ge 3$*</a> in Lean 4 — including <strong>Theorem A</strong> ($d(n) \le n^2 - 1$ for $n \ge 2$), <strong>Theorem B</strong> ($d(n) \le n^2 - 2$ for $n \ge 3$), $d(6) \le 34$, and <strong>Corollary 1.1</strong> on matrix trace invariants, all over fields of characteristic zero. Across <strong>147 checked statements</strong> (verified with <code>lake comparator</code> using the independent Rust kernel <code>nanoda</code> 0.4.32), <strong>74</strong> are proved unconditionally from Lean&#x27;s three standard axioms (<code>propext</code>, <code>Classical.choice</code>, and <code>Quot.sound</code>) alone, <strong>57</strong> are proved from cited results passed as explicit hypotheses, and <strong>16</strong> use those 3 explicitly declared cited axioms.</p>
+<p>Over a field $F$ of characteristic zero, the Nagata–Higman index $d(n)$ is the smallest integer $m$ such that every associative (not necessarily unital) algebra in which $x^n = 0$ for all $x$ automatically satisfies $x_1 x_2 \cdots x_m = 0$ for all elements $x_1, \dots, x_m$. For half a century, Razmyslov&#x27;s (1974) bound $d(n) \le n^2$ stood as the best general upper bound toward Kuzmin&#x27;s (1975) conjecture $d(n) = n(n+1)/2$. Dave Goel&#x27;s (2026) paper breaks the $n^2$ barrier for every $n \ge 2$, proving $d(n) \le n^2 - 1$ for $n \ge 2$ and $d(n) \le n^2 - 2$ for $n \ge 3$, with an immediate consequence reducing the degree bound for generating traces of $n \times n$ matrix invariants to $n^2 - 2$.</p>
+<h2>What the Lean proof establishes</h2>
+<p>All <strong>147 checked statements</strong> in <code>NagataHigman/Paper/Statements.lean</code> cover every numbered result, named proof step, remark, and worked example of the paper (checked with <code>lake comparator</code> using <code>nanoda</code> 0.4.32):</p>
+<ul><li><strong>Unconditional results (<code>74</code> of <code>147</code> statements, Lean&#x27;s three standard axioms only):</strong> All core algebraic reductions, polarization steps, T-ideal manipulations, and combinatorial arguments that require no external representation-theoretic or invariant-theoretic input.</li><li><strong>Results from explicit cited hypotheses (<code>57</code> of <code>147</code> statements):</strong> <code>56</code> statements taking a Young system as an explicit theorem hypothesis (<code>4</code> of those also taking Frobenius&#x27;s $A_N$-splitting), plus <code>1</code> statement (<code>intro_kuzmin_reduction</code>) taking Kuzmin&#x27;s non-membership fact as an explicit hypothesis and proving the reduction step from it.</li><li><strong>Main theorems from the 3 explicitly declared cited axioms (<code>16</code> of <code>147</code> statements):</strong></li><li><strong>Theorem A (<code>NagataHigman.Paper.thm_A</code>):</strong> Over any field $F$ of characteristic zero and every $n \ge 2$, both in free-algebra T-ideal form and algebra nilpotency form, $d(n) \le n^2 - 1$ (uses <code>youngSystem_exists</code>).</li><li><strong>Theorem B (<code>NagataHigman.Paper.thm_B</code>):</strong> Over any field $F$ of characteristic zero and every $n \ge 3$, $d(n) \le n^2 - 2$ in both free-algebra and algebra form (uses only <code>youngSystemC_exists</code> besides Lean&#x27;s three standard axioms).</li><li><strong>Explicit bound $d(6) \le 34$ and Lemma 4.3</strong>, plus index and example parts of Proposition 2.1 and Remarks 2.3 and 4.4.</li><li><strong>Corollary 1.1:</strong> For $n \ge 3$ and every $k \ge 1$ over any field $F$ of characteristic zero, the simultaneous-conjugation polynomial invariants of $k$-tuples of $n \times n$ matrices are generated by traces of products of length at most $n^2 - 2$ (uses <code>youngSystemC_exists</code> and <code>procesi_formanek</code>; the descent from an algebraically closed field to arbitrary characteristic zero is proved inside Lean).</li></ul>
+<h2>Exact scope note</h2>
+<ul><li><strong>Three explicitly declared cited axioms:</strong></li></ul>
+<p>1. <code>youngSystem_exists</code>: classical representation theory of $S_N$ in characteristic 0 (James 1978; Ceccherini-Silberstein–Scarabotti–Tolli 2010; Jucys 1974; Okounkov–Vershik 1996). 2. <code>youngSystemC_exists</code>: bundles the complex Young system together with Frobenius&#x27;s $A_N$-splitting for self-conjugate shapes (James–Kerber 1981, Theorems 2.5.7 and 2.5.13). Both <code>youngSystem_exists</code> and <code>youngSystemC_exists</code> are also verified by exact computation on small cases ($N \le 6$ and self-conjugate shapes $N \le 9$) via Python scripts in the repository. 3. <code>procesi_formanek</code>: matrix-invariant trace generation over algebraically closed fields of characteristic 0 (Procesi 1976; Formanek 1986; Drensky 1995), used for Corollary 1.1 only.</p>
+<ul><li><strong>Not formalized and route notes:</strong> Sentences reporting historical literature results (including known values $d(4) = 10$ and $d(5) \le 21$) and the parenthetical Vandermonde multihomogeneous-component remark in (F1) (not needed by Lean&#x27;s polarization route) are not formalized. In 11 places documented under &quot;Route differences&quot; in <code>AUDIT.md</code>, Lean proves the needed consequence via an alternate self-contained route (including base change and descent in Corollary 1.1 rather than steps (a)–(g) one by one). See <code>README.md</code> and <code>AUDIT.md</code> in the Lean repository for the complete declaration-by-declaration table.</li></ul>
+<h2>Links</h2>
+<ul><li><strong>Preprint &amp; Permanent Record:</strong> <a href="https://mathpreprints.org/MLKYE.OWWFR/" target="_blank" rel="noopener noreferrer">Dave Goel (2026) — MathPreprints  TOK0 </a></li><li><strong>Lean Source (<code>nagata-higman-index-v1.12</code>):</strong> <a href="https://github.com/david44hello/papers_supporting_materials/tree/nagata-higman-index-v1.12/nagata-higman-index/lean" target="_blank" rel="noopener noreferrer">github.com/david44hello/papers_supporting_materials/tree/nagata-higman-index-v1.12/nagata-higman-index/lean</a></li><li><strong>Paper Repository:</strong> <a href="https://github.com/david44hello/paper_nagata-higman-index-n2-minus-2" target="_blank" rel="noopener noreferrer">github.com/david44hello/paper_nagata-higman-index-n2-minus-2</a></li></ul>
+              </div>
+            </section>
+          </div>
+
+          <aside class="record-sidebar">
+            <section class="side-card">
+              <h2>Verification Details</h2>
+              <dl class="identifier-list">
+                <div class="identifier-row"><dt>Published</dt><dd>Dec 24, 2026 (2026-12-24)</dd></div>
+<div class="identifier-row"><dt>Scope</dt><dd><strong>All Numbered Results Verified (Given 3 Classical Axioms)</strong></dd></div>
+<div class="identifier-row"><dt>Paper</dt><dd><a href="../../../../MLKYE.OWWFR/">Improving Razmyslov&#x27;s (1974) bound: the Nagata–Higman index is at most n² − 2 for n ≥ 3</a></dd></div>
+<div class="identifier-row"><dt>Master ID</dt><dd><a href="../../../../MLKYE.OWWFR/">MLKYE.OWWFR</a></dd></div>
+<div class="identifier-row"><dt>Paper Authors</dt><dd>Dave Goel</dd></div>
+<div class="identifier-row"><dt>Lean 4 Code</dt><dd><a href="https://github.com/david44hello/papers_supporting_materials/tree/nagata-higman-index-v1.12/nagata-higman-index/lean" target="_blank" rel="noopener noreferrer">david44hello/paper_nagata-higman-index-n2-minus-2 ↗</a></dd></div>
+<div class="identifier-row"><dt>Verification</dt><dd>lake comparator (nanoda 0.4.32) · 147 checked statements · 74 unconditional + 73 cited</dd></div>
+              </dl>
+              <div class="citation-actions">
+                <button class="btn btn-primary btn-sm" type="button" data-copy-text="https://mathpreprints.org/u/davegoel/lean/nagata-higman-index-n2-minus-2/">Copy Post URL</button>
+                <a class="btn btn-sm" href="../../../../u/davegoel/lean/">All Lean Posts</a>
+              </div>
+            </section>
+          </aside>
+        </div>
+      </article>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="shell site-footer-inner">
+      <span>Permanent URL: <a href="https://mathpreprints.org/u/davegoel/lean/nagata-higman-index-n2-minus-2/">https://mathpreprints.org/u/davegoel/lean/nagata-higman-index-n2-minus-2/</a></span>
+      <span><a href="../../../../u/davegoel/lean/feed.xml">RSS Feed</a> · Updated Dec 24, 2026</span>
+    </div>
+  </footer>
+
+  <script src="../../../../assets/app.js?v=56f8e504" defer></script>
+</body>
+</html>
