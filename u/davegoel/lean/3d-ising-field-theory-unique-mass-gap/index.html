@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Lean 4 Proof, Given Cited Results: Dave Goel&#x27;s (2026) 3D Ising Field Theory Proven Unique with a Mass Gap Above the Curie Point · Lean Blog · MathPreprints</title>
+  <meta name="description" content="Given seventeen printed results from three papers on the 3D Ising model (T. C. Huang, an earlier paper by the same author, and Duminil-Copin and Tassion), we have proved Theorems 1.1, 1.2, 2.1, and 7.1 and Proposition 5.2 of Dave Goel&#x27;s (2026) massive 3D Ising continuum-limit paper in Lean 4 (5 compared statements).">
+  <link rel="canonical" href="https://mathpreprints.org/u/davegoel/lean/3d-ising-field-theory-unique-mass-gap/">
+  <link rel="alternate" type="application/rss+xml" title="Dave Goel — Lean Blog RSS" href="https://mathpreprints.org/u/davegoel/lean/feed.xml">
+  <meta property="og:site_name" content="MathPreprints">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Lean 4 Proof, Given Cited Results: Dave Goel&#x27;s (2026) 3D Ising Field Theory Proven Unique with a Mass Gap Above the Curie Point · Lean Blog · MathPreprints">
+  <meta property="og:description" content="Given seventeen printed results from three papers on the 3D Ising model (T. C. Huang, an earlier paper by the same author, and Duminil-Copin and Tassion), we have proved Theorems 1.1, 1.2, 2.1, and 7.1 and Proposition 5.2 of Dave Goel&#x27;s (2026) massive 3D Ising continuum-limit paper in Lean 4 (5 compared statements).">
+  <meta property="og:url" content="https://mathpreprints.org/u/davegoel/lean/3d-ising-field-theory-unique-mass-gap/">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Lean 4 Proof, Given Cited Results: Dave Goel&#x27;s (2026) 3D Ising Field Theory Proven Unique with a Mass Gap Above the Curie Point · Lean Blog · MathPreprints">
+  <meta name="twitter:description" content="Given seventeen printed results from three papers on the 3D Ising model (T. C. Huang, an earlier paper by the same author, and Duminil-Copin and Tassion), we have proved Theorems 1.1, 1.2, 2.1, and 7.1 and Proposition 5.2 of Dave Goel&#x27;s (2026) massive 3D Ising continuum-limit paper in Lean 4 (5 compared statements).">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","headline":"Lean 4 Proof, Given Cited Results: Dave Goel's (2026) 3D Ising Field Theory Proven Unique with a Mass Gap Above the Curie Point","description":"Given seventeen printed results from three papers on the 3D Ising model (T. C. Huang, an earlier paper by the same author, and Duminil-Copin and Tassion), we have proved Theorems 1.1, 1.2, 2.1, and 7.1 and Proposition 5.2 of Dave Goel's (2026) massive 3D Ising continuum-limit paper in Lean 4 (5 compared statements).","datePublished":"2026-12-24","dateModified":"2026-12-24","url":"https://mathpreprints.org/u/davegoel/lean/3d-ising-field-theory-unique-mass-gap/","mainEntityOfPage":{"@type":"WebPage","@id":"https://mathpreprints.org/u/davegoel/lean/3d-ising-field-theory-unique-mass-gap/"},"author":{"@type":"Person","name":"Dave Goel","url":"https://mathpreprints.org/u/davegoel/"},"publisher":{"@type":"Organization","name":"MathPreprints","url":"https://mathpreprints.org/"},"keywords":"Statistical Mechanics, Quantum Field Theory, 3D Ising Model, Lean 4, Dave Goel","about":{"@type":"ScholarlyArticle","name":"3D Ising Field Theory Proven Unique with a Mass Gap Above the Curie Point","url":"https://mathpreprints.org/TCMOX.STEPC/"}}</script>
+  <link rel="icon" href="../../../../assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../../../../assets/style.css?v=9baf43dd">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="shell site-header-inner">
+      <a class="wordmark" href="../../../../" aria-label="MathPreprints home">
+        <span>MATHPREPRINTS</span><span class="wordmark-accent">.org</span>
+      </a>
+      <nav class="site-nav" aria-label="Primary navigation">
+        <a href="../../../../">Researchers</a>
+        <a href="../../../../u/davegoel/">Dave Goel</a>
+        <a href="../../../../u/davegoel/lean/" aria-current="page">Lean Blog</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="record-page" id="main-content" tabindex="-1">
+    <div class="shell">
+      <div class="up-nav-row">
+        <a class="btn-up" href="../../../../u/davegoel/lean/">↑ Back to Lean Blog</a>
+        <nav class="breadcrumbs" aria-label="Breadcrumb">
+          <a href="../../../../">MathPreprints</a>
+          <span class="sep">/</span>
+          <a href="../../../../u/davegoel/">Dave Goel</a>
+          <span class="sep">/</span>
+          <a href="../../../../u/davegoel/lean/">Lean Blog</a>
+          <span class="sep">/</span>
+          <span>3d-ising-field-theory-unique-mass-gap</span>
+        </nav>
+      </div>
+
+      <article class="lean-article-shell">
+        <header class="record-header-card">
+          <div class="master-id-bar">
+            <div class="lean-post-badges">
+              <span class="pill pill-live"><span class="pill-dot" aria-hidden="true"></span>Verified Proof</span><span class="pill pill-lean">5 Statements Verified (Given 17 Printed Results)</span>
+            </div>
+            <div class="master-id-actions">
+              <button class="btn btn-sm" type="button" data-copy-text="https://mathpreprints.org/u/davegoel/lean/3d-ising-field-theory-unique-mass-gap/">Copy Post URL</button>
+              <a class="btn btn-sm" href="../../../../u/davegoel/lean/feed.xml">RSS</a>
+            </div>
+          </div>
+
+          <h1>Lean 4 Proof, Given Cited Results: Dave Goel&#x27;s (2026) 3D Ising Field Theory Proven Unique with a Mass Gap Above the Curie Point</h1>
+
+          <div class="tag-row">
+            <span class="tag">Statistical Mechanics</span><span class="tag">Quantum Field Theory</span><span class="tag">3D Ising Model</span><span class="tag">Lean 4</span><span class="tag">Dave Goel</span>
+          </div>
+
+          <p class="record-meta-line">Published <strong>Dec 24, 2026</strong> <span aria-hidden="true">·</span> Paper by Dave Goel <span aria-hidden="true">·</span> lake comparator · 5 compared statements · Lean&#x27;s 3 standard axioms · given 17 printed results</p>
+        </header>
+
+        <div class="record-layout">
+          <div class="record-primary">
+            <section class="paper-card lean-article-card">
+              <nav class="action-bar" aria-label="Proof and paper links">
+                <a class="btn btn-primary" href="../../../../TCMOX.STEPC/">MathPreprints Paper (TCMOX.STEPC)</a>
+<a class="btn" href="https://github.com/david44hello/paper_3d-ising-massive-continuum-limit/tree/v2/lean" target="_blank" rel="noopener noreferrer">Lean 4 Repository ↗</a>
+              </nav>
+
+              <div class="lean-article-body">
+                <p><strong>Given</strong> seventeen printed results from three papers on the 3D Ising model passed as explicit hypotheses — T. C. Huang (<code>Hexagon 2612.02399v2</code>), an earlier paper by the same author (<code>Hexagon 2612.03280v1</code>), and H. Duminil-Copin and V. Tassion (<code>arXiv:1502.03050v2</code>) — we have proved <strong>Theorems 1.1, 1.2, 2.1, and 7.1 and Proposition 5.2</strong> of Dave Goel&#x27;s (2026) paper <a href="https://mathpreprints.org/TCMOX.STEPC/" target="_blank" rel="noopener noreferrer">*3D Ising Field Theory Proven Unique with a Mass Gap Above the Curie Point*</a> in Lean 4 (<strong>5 compared statements</strong> in <code>RegistryChallenge.lean</code>, verified via <code>lake comparator</code>, using only Lean&#x27;s three standard axioms: <code>propext</code>, <code>Classical.choice</code>, and <code>Quot.sound</code>). No step of this paper itself is assumed.</p>
+<p>Constructing the massive scaling limit of the three-dimensional Ising model above its critical temperature — and proving that the resulting quantum field theory is unique and possesses a positive mass gap — has been a central challenge in constructive quantum field theory and statistical mechanics. Dave Goel&#x27;s (2026) paper derives the uniqueness and mass gap of the massive 3D Ising continuum limit from critical correlation bounds and radial-quantization structure.</p>
+<h2>What the Lean proof establishes</h2>
+<p>All <strong>5 compared statements</strong> in <code>RegistryChallenge.lean</code> are verified via <code>lake comparator</code> using only Lean&#x27;s three standard axioms (<code>propext</code>, <code>Classical.choice</code>, <code>Quot.sound</code>), with no custom axioms and no step of the paper itself assumed:</p>
+<ul><li><strong>Theorems 1.1, 1.2, 2.1, and 7.1 and Proposition 5.2:</strong> Full formal verification of the uniqueness of the massive 3D Ising continuum limit, exponential decay / mass gap above the Curie point, and radial-quantization spectral bounds from the explicit hypothesis record <code>PrintedResults</code> (Theorem 2.1 uses a strictly smaller subset of those inputs).</li></ul>
+<h2>Cited inputs &amp; exact scope note</h2>
+<ul><li><strong>Explicit printed-result hypotheses (<code>PrintedResults</code>, 5 of 5 statements):</strong> Seventeen printed results drawn from T. C. Huang (<code>Hexagon 2612.02399v2</code>), an earlier paper by the same author (<code>Hexagon 2612.03280v1</code>), and H. Duminil-Copin and V. Tassion (<code>arXiv:1502.03050v2</code>), itemized row by row in <code>WHAT_TO_READ.md</code>.</li><li><strong>Scope note:</strong> In Proposition 5.2 the vector $v$ is normalized by its variable, $\mathbb{E}[V^2] = 1$, and the scalar correlation is fixed up to null sets. Lemma 7.2 and Propositions 7.3 and 7.4 are not used and not formalized. Several intermediate proofs follow alternate routes documented in <code>WHAT_TO_READ.md</code>.</li></ul>
+<h2>Links</h2>
+<ul><li><strong>Preprint &amp; Permanent Record:</strong> <a href="https://mathpreprints.org/TCMOX.STEPC/" target="_blank" rel="noopener noreferrer">Dave Goel (2026) — MathPreprints  TOK0 </a></li><li><strong>Lean Source (<code>v2</code>):</strong> <a href="https://github.com/david44hello/paper_3d-ising-massive-continuum-limit/tree/v2/lean" target="_blank" rel="noopener noreferrer">github.com/david44hello/paper_3d-ising-massive-continuum-limit/tree/v2/lean</a></li></ul>
+              </div>
+            </section>
+          </div>
+
+          <aside class="record-sidebar">
+            <section class="side-card">
+              <h2>Verification Details</h2>
+              <dl class="identifier-list">
+                <div class="identifier-row"><dt>Published</dt><dd>Dec 24, 2026 (2026-12-24)</dd></div>
+<div class="identifier-row"><dt>Scope</dt><dd><strong>5 Statements Verified (Given 17 Printed Results)</strong></dd></div>
+<div class="identifier-row"><dt>Paper</dt><dd><a href="../../../../TCMOX.STEPC/">3D Ising Field Theory Proven Unique with a Mass Gap Above the Curie Point</a></dd></div>
+<div class="identifier-row"><dt>Master ID</dt><dd><a href="../../../../TCMOX.STEPC/">TCMOX.STEPC</a></dd></div>
+<div class="identifier-row"><dt>Paper Authors</dt><dd>Dave Goel</dd></div>
+<div class="identifier-row"><dt>Lean 4 Code</dt><dd><a href="https://github.com/david44hello/paper_3d-ising-massive-continuum-limit/tree/v2/lean" target="_blank" rel="noopener noreferrer">david44hello/paper_3d-ising-massive-continuum-limit ↗</a></dd></div>
+<div class="identifier-row"><dt>Verification</dt><dd>lake comparator · 5 compared statements · Lean&#x27;s 3 standard axioms · given 17 printed results</dd></div>
+              </dl>
+              <div class="citation-actions">
+                <button class="btn btn-primary btn-sm" type="button" data-copy-text="https://mathpreprints.org/u/davegoel/lean/3d-ising-field-theory-unique-mass-gap/">Copy Post URL</button>
+                <a class="btn btn-sm" href="../../../../u/davegoel/lean/">All Lean Posts</a>
+              </div>
+            </section>
+          </aside>
+        </div>
+      </article>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="shell site-footer-inner">
+      <span>Permanent URL: <a href="https://mathpreprints.org/u/davegoel/lean/3d-ising-field-theory-unique-mass-gap/">https://mathpreprints.org/u/davegoel/lean/3d-ising-field-theory-unique-mass-gap/</a></span>
+      <span><a href="../../../../u/davegoel/lean/feed.xml">RSS Feed</a> · Updated Dec 24, 2026</span>
+    </div>
+  </footer>
+
+  <script src="../../../../assets/app.js?v=56f8e504" defer></script>
+</body>
+</html>
