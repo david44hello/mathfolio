@@ -532,6 +532,73 @@
     });
   }
 
+  /* ─── Lean Proofs Blog Search & Source Filters ───────────────────────── */
+
+  function initLeanBlogFilters() {
+    var list = document.getElementById("lean-post-list");
+    if (!list) return;
+    var cards = Array.prototype.slice.call(list.querySelectorAll(".lean-post-card"));
+    var searchInput = document.getElementById("lean-blog-search");
+    var chipBtns = Array.prototype.slice.call(document.querySelectorAll("#lean-blog-controls .chip-btn"));
+    var countEl = document.getElementById("lean-result-count");
+    var emptyEl = document.getElementById("lean-empty-state");
+    var resetBtn = document.getElementById("lean-reset-btn");
+    var activeSource = "all";
+
+    function applyBlogFilters() {
+      var q = searchInput ? searchInput.value.trim().toLowerCase() : "";
+      var shown = 0;
+      cards.forEach(function (card) {
+        var src = card.getAttribute("data-source") || "ours";
+        var hay = card.getAttribute("data-search") || "";
+        var okSrc = activeSource === "all" || src === activeSource;
+        var okQ = !q || hay.indexOf(q) !== -1;
+        var visible = okSrc && okQ;
+        card.hidden = !visible;
+        if (visible) shown += 1;
+      });
+      if (countEl) {
+        countEl.textContent = "Showing " + shown + " of " + cards.length + (cards.length === 1 ? " post" : " posts");
+      }
+      if (emptyEl) emptyEl.hidden = shown !== 0;
+    }
+
+    if (searchInput) {
+      searchInput.addEventListener("input", applyBlogFilters);
+    }
+    chipBtns.forEach(function (btn) {
+      btn.addEventListener("click", function () {
+        activeSource = btn.getAttribute("data-source-filter") || "all";
+        chipBtns.forEach(function (b) {
+          var isAct = b === btn;
+          b.classList.toggle("is-active", isAct);
+          b.setAttribute("aria-pressed", isAct ? "true" : "false");
+        });
+        applyBlogFilters();
+      });
+    });
+    if (resetBtn) {
+      resetBtn.addEventListener("click", function () {
+        activeSource = "all";
+        if (searchInput) searchInput.value = "";
+        chipBtns.forEach(function (b) {
+          var isAll = b.getAttribute("data-source-filter") === "all";
+          b.classList.toggle("is-active", isAll);
+          b.setAttribute("aria-pressed", isAll ? "true" : "false");
+        });
+        applyBlogFilters();
+      });
+    }
+    document.addEventListener("keydown", function (ev) {
+      if (!searchInput) return;
+      var tag = (ev.target && ev.target.tagName) ? ev.target.tagName.toLowerCase() : "";
+      if (ev.key === "/" && tag !== "input" && tag !== "textarea" && tag !== "select") {
+        ev.preventDefault();
+        searchInput.focus();
+      }
+    });
+  }
+
   /* ─── Boot ───────────────────────────────────────────────────────────── */
 
   document.addEventListener("DOMContentLoaded", function () {
@@ -540,5 +607,6 @@
     initAbstractToggles();
     initPdfPreviewToggle();
     initCompendiumFilters();
+    initLeanBlogFilters();
   });
 })();
