@@ -2356,3 +2356,31 @@ a.tag:hover {
     font-size: 13.5px;
   }
 }
+
+/* Folded / merged paper top notice banner */
+.folded-notice-banner {
+  margin: 0 0 18px;
+  padding: 14px 20px;
+  background: var(--gold-pale, #fcf7ea);
+  border: 1px solid var(--gold-line, #e3cf99);
+  border-left: 4px solid var(--navy-mid);
+  border-radius: var(--radius-sm);
+  color: var(--ink);
+  font-size: 15.5px;
+  line-height: 1.5;
+}
+
+.folded-notice-banner p {
+  margin: 0;
+}
+
+.folded-notice-banner a {
+  color: var(--navy-mid);
+  font-weight: 600;
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+.folded-notice-banner a:hover {
+  color: var(--crimson);
+}

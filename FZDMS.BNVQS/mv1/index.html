@@ -21,7 +21,7 @@
   <meta name="twitter:description" content="Frozen version MV1 and cryptographic timestamp proofs for FZDMS.BNVQS: We consider the t-J model on the square and on the simple cubic lattice, close to half filling. For J = 0 it is the Hubbard model with an infinite repulsio…">
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"ScholarlyArticle","headline":"Heating First Separates the Lightly Doped Hubbard Model at Infinite Repulsion into Two Phases, Then Dissolves the Hole-Rich One","name":"Heating First Separates the Lightly Doped Hubbard Model at Infinite Repulsion into Two Phases, Then Dissolves the Hole-Rich One (MV1)","identifier":"FZDMS.BNVQS/MV1","version":"MV1","url":"https://mathpreprints.org/FZDMS.BNVQS/mv1/","author":[{"@type":"Person","name":"Dave Goel","sameAs":"https://orcid.org/0009-0008-7568-1943"}],"isPartOf":{"@type":"ScholarlyArticle","name":"Heating First Separates the Lightly Doped Hubbard Model at Infinite Repulsion into Two Phases, Then Dissolves the Hole-Rich One","url":"https://mathpreprints.org/FZDMS.BNVQS/"},"datePublished":"2026-12-24","encoding":{"@type":"MediaObject","encodingFormat":"application/pdf","contentUrl":"https://mathpreprints.org/FZDMS.BNVQS/v1.pdf","sha256":"2532ed318782183f673c148db995f2181e85e61e75b68945c4dd0a92084218fc"}}</script>
   <link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="../../assets/style.css?v=9baf43dd">
+  <link rel="stylesheet" href="../../assets/style.css?v=7e88de52">
 </head>
 <body>
   <a class="skip-link" href="#main-content">Skip to main content</a>
@@ -52,6 +52,8 @@
           <span>MV1</span>
         </nav>
       </div>
+
+      
 
       <header class="record-header-card">
         <div class="master-id-bar">
@@ -96,9 +98,16 @@
               <span class="card-heading-note">Self-contained verification artifacts for MV1</span>
             </div>
             <div class="sha256-panel"><div><div class="proof-strip-label">PDF SHA-256 (v1.pdf · 553,660 bytes (541 KB))</div><div class="sha256-code">2532ed318782183f673c148db995f2181e85e61e75b68945c4dd0a92084218fc</div></div><button class="btn btn-sm" type="button" data-copy-text="2532ed318782183f673c148db995f2181e85e61e75b68945c4dd0a92084218fc">Copy SHA-256</button></div>
+<div class="proof-downloads-grid"><a class="btn btn-sm" href="../proofs/v1/hubbard_model_infinite_repulsion_phase_separation_on_heating_v1.pdf.tsr" download>Download RFC 3161 (.tsr)</a><a class="btn btn-sm" href="../proofs/v1/SHA256SUMS.txt.tsr" download>Download SHA256SUMS.tsr</a><a class="btn btn-sm" href="../proofs/v1/hubbard_model_infinite_repulsion_phase_separation_on_heating_v1.pdf.ots" download>Download Bitcoin OTS (.ots)</a><a class="btn btn-sm" href="../proofs/v1/SHA256SUMS.txt.ots" download>Download SHA256SUMS.ots</a><a class="btn btn-sm" href="../proofs/v1/SHA256SUMS.txt" target="_blank" rel="noopener noreferrer">View SHA256SUMS.txt</a><a class="btn btn-sm" href="../proofs/v1/TIMESTAMP_PROOF.md" target="_blank" rel="noopener noreferrer">Read TIMESTAMP_PROOF.txt</a><a class="btn btn-sm" href="https://github.com/david44hello/paper_hubbard-model-infinite-repulsion-phase-separation-on-heating/tree/main/timestamps/v1" target="_blank" rel="noopener noreferrer">GitHub timestamps/ ↗</a></div>
 <p class="verify-heading">Offline Verification Commands</p>
 <pre class="citation-box" id="verify-cmds"># 1. Verify PDF SHA-256 digest (v1.pdf)
-echo &quot;2532ed318782183f673c148db995f2181e85e61e75b68945c4dd0a92084218fc  v1.pdf&quot; | sha256sum -c -</pre>
+sha256sum -c SHA256SUMS.txt
+
+# 2. Verify RFC 3161 trusted timestamp token (DigiCert / FreeTSA CA bundle)
+openssl ts -verify -in hubbard_model_infinite_repulsion_phase_separation_on_heating_v1.pdf.tsr -data v1.pdf -CAfile /etc/ssl/certs/ca-certificates.crt
+
+# 3. Verify Bitcoin OpenTimestamps anchor (requires opentimestamps-client)
+ots verify hubbard_model_infinite_repulsion_phase_separation_on_heating_v1.pdf.ots</pre>
 <button class="btn btn-sm" type="button" data-copy-target="verify-cmds">Copy verification commands</button>
           </section>
 
