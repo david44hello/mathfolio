@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Lean 4 Proof, Given Cited Results: Dave Goel&#x27;s (2026) Any Random Magnetic Field Lowers the 3D Ising Critical Temperature · Lean Blog · MathPreprints</title>
+  <meta name="description" content="Given seven results from T. C. Huang&#x27;s 2026 preprint on the pure critical 3D Ising model (Hexagon 2612.02399v1), we have proved all 10 checked statements (Theorems 1.1–1.5, Proposition 4.1, and more) in Lean; verified with lake comparator (nanoda 0.4.32) and Palomar (PALOMAR-2026-12-24-000018).">
+  <link rel="canonical" href="https://mathpreprints.org/u/davegoel/lean/3d-random-field-ising-critical-temperature/">
+  <link rel="alternate" type="application/rss+xml" title="Dave Goel — Lean Blog RSS" href="https://mathpreprints.org/u/davegoel/lean/feed.xml">
+  <meta property="og:site_name" content="MathPreprints">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Lean 4 Proof, Given Cited Results: Dave Goel&#x27;s (2026) Any Random Magnetic Field Lowers the 3D Ising Critical Temperature · Lean Blog · MathPreprints">
+  <meta property="og:description" content="Given seven results from T. C. Huang&#x27;s 2026 preprint on the pure critical 3D Ising model (Hexagon 2612.02399v1), we have proved all 10 checked statements (Theorems 1.1–1.5, Proposition 4.1, and more) in Lean; verified with lake comparator (nanoda 0.4.32) and Palomar (PALOMAR-2026-12-24-000018).">
+  <meta property="og:url" content="https://mathpreprints.org/u/davegoel/lean/3d-random-field-ising-critical-temperature/">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Lean 4 Proof, Given Cited Results: Dave Goel&#x27;s (2026) Any Random Magnetic Field Lowers the 3D Ising Critical Temperature · Lean Blog · MathPreprints">
+  <meta name="twitter:description" content="Given seven results from T. C. Huang&#x27;s 2026 preprint on the pure critical 3D Ising model (Hexagon 2612.02399v1), we have proved all 10 checked statements (Theorems 1.1–1.5, Proposition 4.1, and more) in Lean; verified with lake comparator (nanoda 0.4.32) and Palomar (PALOMAR-2026-12-24-000018).">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","headline":"Lean 4 Proof, Given Cited Results: Dave Goel's (2026) Any Random Magnetic Field Lowers the 3D Ising Critical Temperature","description":"Given seven results from T. C. Huang's 2026 preprint on the pure critical 3D Ising model (Hexagon 2612.02399v1), we have proved all 10 checked statements (Theorems 1.1–1.5, Proposition 4.1, and more) in Lean; verified with lake comparator (nanoda 0.4.32) and Palomar (PALOMAR-2026-12-24-000018).","datePublished":"2026-12-24","dateModified":"2026-12-24","url":"https://mathpreprints.org/u/davegoel/lean/3d-random-field-ising-critical-temperature/","mainEntityOfPage":{"@type":"WebPage","@id":"https://mathpreprints.org/u/davegoel/lean/3d-random-field-ising-critical-temperature/"},"author":{"@type":"Person","name":"Dave Goel","url":"https://mathpreprints.org/u/davegoel/"},"publisher":{"@type":"Organization","name":"MathPreprints","url":"https://mathpreprints.org/"},"keywords":"Statistical Mechanics, Ising Model, Random Field, Lean, Dave Goel","about":{"@type":"ScholarlyArticle","name":"Any Random Magnetic Field Lowers the 3D Ising Critical Temperature","url":"https://mathpreprints.org/CSBFS.NPPOP/"}}</script>
+  <link rel="icon" href="../../../../assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../../../../assets/style.css?v=79db5c32">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="shell site-header-inner">
+      <a class="wordmark" href="../../../../" aria-label="MathPreprints home">
+        <span>MATHPREPRINTS</span><span class="wordmark-accent">.org</span>
+      </a>
+      <nav class="site-nav" aria-label="Primary navigation">
+        <a href="../../../../">Researchers</a>
+        <a href="../../../../u/davegoel/">Dave Goel</a>
+        <a href="../../../../u/davegoel/lean/" aria-current="page">Lean Blog</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="record-page" id="main-content" tabindex="-1">
+    <div class="shell">
+      <div class="up-nav-row">
+        <a class="btn-up" href="../../../../u/davegoel/lean/">↑ Back to Lean Blog</a>
+        <nav class="breadcrumbs" aria-label="Breadcrumb">
+          <a href="../../../../">MathPreprints</a>
+          <span class="sep">/</span>
+          <a href="../../../../u/davegoel/">Dave Goel</a>
+          <span class="sep">/</span>
+          <a href="../../../../u/davegoel/lean/">Lean Blog</a>
+          <span class="sep">/</span>
+          <span>3d-random-field-ising-critical-temperature</span>
+        </nav>
+      </div>
+
+      <article class="lean-article-shell">
+        <header class="record-header-card">
+          <div class="master-id-bar">
+            <div class="lean-post-badges">
+              <span class="pill pill-live"><span class="pill-dot" aria-hidden="true"></span>Our Proof</span><span class="pill pill-lean">10 Statements Verified (Given 7 Cited Results)</span>
+            </div>
+            <div class="master-id-actions">
+              <button class="btn btn-sm" type="button" data-copy-text="https://mathpreprints.org/u/davegoel/lean/3d-random-field-ising-critical-temperature/">Copy Post URL</button>
+              <a class="btn btn-sm" href="../../../../u/davegoel/lean/feed.xml">RSS</a>
+            </div>
+          </div>
+
+          <h1>Lean 4 Proof, Given Cited Results: Dave Goel&#x27;s (2026) Any Random Magnetic Field Lowers the 3D Ising Critical Temperature</h1>
+
+          <div class="tag-row">
+            <span class="tag">Statistical Mechanics</span><span class="tag">Ising Model</span><span class="tag">Random Field</span><span class="tag">Lean</span><span class="tag">Dave Goel</span>
+          </div>
+
+          <p class="record-meta-line">Published <strong>Dec 24, 2026</strong> <span aria-hidden="true">·</span> Paper by Dave Goel <span aria-hidden="true">·</span> lake comparator (nanoda 0.4.32) · Lean&#x27;s 3 standard axioms · given 7 cited results</p>
+        </header>
+
+        <div class="record-layout">
+          <div class="record-primary">
+            <section class="paper-card lean-article-card">
+              <nav class="action-bar" aria-label="Proof and paper links">
+                <a class="btn btn-primary" href="../../../../CSBFS.NPPOP/">MathPreprints Paper (CSBFS.NPPOP)</a>
+<a class="btn" href="https://github.com/david44hello/paper_3d-random-field-ising-tc-shift-continuum/tree/v3/lean" target="_blank" rel="noopener noreferrer">Lean 4 Repository ↗</a>
+<a class="btn" href="https://palomar-registry.org/entry?id=PALOMAR-2026-12-24-000018&amp;version=1" target="_blank" rel="noopener noreferrer">Palomar Registry ↗</a>
+              </nav>
+
+              <div class="lean-article-body">
+                <p><strong>Given</strong> seven results from T. C. Huang&#x27;s 2026 preprint on the pure critical 3D Ising model (Hexagon <code>2612.02399v1</code>), we have proved Theorems 1.1 through 1.5, Proposition 4.1, the decay in Lemma 5.2(2), the crossover-scale exponent of <em>R</em>(<em>ε</em>), and equation (33) of Dave Goel&#x27;s (2026) paper <a href="https://mathpreprints.org/CSBFS.NPPOP/" target="_blank" rel="noopener noreferrer">*Any Random Magnetic Field Lowers the 3D Ising Critical Temperature*</a> in Lean, in <strong>10 checked statements</strong>. The seven results are explicit theorem hypotheses, and Theorem 1.1 uses only two of them. No step of the paper itself is assumed and no custom Lean axiom is added; all proofs use only Lean&#x27;s three standard axioms (<code>propext</code>, <code>Classical.choice</code>, and <code>Quot.sound</code>). A correlation inequality of J. Ding, J. Song and R. Sun (2023, their Theorem 1.1) is proved directly in Lean for finite graphs and finite fields. The proof was verified with <code>lake comparator</code> (<code>nanoda 0.4.32</code>), and the Palomar registry checked it in its own run and registered it as <code>PALOMAR-2026-12-24-000018</code>.</p>
+<p>In statistical mechanics, a weak random magnetic field in three dimensions does not destroy the low-temperature ferromagnetic phase of the Ising model, but whether an arbitrarily weak random field strictly lowers the ordering temperature below the pure critical point <em>β_c</em> was open. Dave Goel&#x27;s (2026) paper proves that independent random fields of any nonzero strength strictly lower the critical temperature on the cubic lattice <em>ℤ³</em>, with no symmetry, moment, or smallness assumption on the field law, and establishes the universal crossover scale and scaling limits at criticality.</p>
+<h2>What the Lean proof establishes</h2>
+<p>All <strong>10 checked statements</strong> stand verified in Lean using only Lean&#x27;s three standard axioms (<code>propext</code>, <code>Classical.choice</code>, <code>Quot.sound</code>), audited via <code>lake comparator</code> (<code>nanoda 0.4.32</code>), given the seven pure-model results below:</p>
+<ul><li><strong>Theorem 1.1</strong> (uses only 2 of the 7 inputs): Exponential decay of boundary influence and almost-sure uniqueness of the Gibbs measure in an open interval around <em>β_c</em> for any nonconstant i.i.d. random field.</li><li><strong>Theorem 1.2:</strong> Explicit shift window 0 ≤ <em>β</em> − <em>β_c</em> ≤ <em>c ε</em>² for symmetric unit-variance fields <em>ε g_x</em>.</li><li><strong>Theorem 1.3 &amp; crossover exponent:</strong> Exponential decay beyond the crossover scale <em>R</em>(<em>ε</em>) = <em>ε</em>⁻²/⁽³⁻²Δ⁾⁺ᵒ⁽¹⁾ and lower bounds on block-spin variances inside it.</li><li><strong>Theorem 1.4 &amp; Proposition 4.1:</strong> Universal joint scaling limit of rescaled disorder and random spin-field law.</li><li><strong>Theorem 1.5, Lemma 5.2(2) decay, &amp; equation (33):</strong> Universal rescaled susceptibilities, correlation lengths, overlap, and singular quenched pressure limit.</li><li><strong>Proved directly in Lean:</strong> Theorem 1.1 of J. Ding, J. Song, and R. Sun (2023) for finite graphs and finite fields.</li></ul>
+<h2>Cited inputs &amp; exact scope note</h2>
+<ul><li><strong>Explicit theorem hypotheses (not custom Lean axioms):</strong> Seven printed results of T. C. Huang on the pure critical 3D Ising model (<a href="https://hexagonmath.org/2612.02399v1" target="_blank" rel="noopener noreferrer">Hexagon  TOK0 </a>; none concerns random fields): convergence of moments and the two-point function in Theorem 1.1, equations (4.20) and (7.12), the upper bound in Theorem 14.4, Corollary 14.7, Theorem 15.2, and (15.9).</li><li><strong>Proof route difference:</strong> The Lean proofs of Theorems 1.2, 1.4, and 1.5 follow a different route than Sections 3–5.</li><li><strong>Not formalized in Lean:</strong> The description of <em>Q_t</em> as a posterior law in Section 4 (Lean proves that the measurable map <em>Q_t</em> exists and is the same for all such field laws), Lemma 3.2 for general finite graphs (proved for sets of lattice sites), Lemmas 4.2 and 5.3, and, in Lemma 5.2(1), the uniform integrability for test functions and the inequality <em>K_R</em>ᵈⁱˢᶜ(<em>x</em>) ≤ <em>q_R</em>.</li></ul>
+<h2>Links</h2>
+<ul><li><strong>Preprint &amp; Permanent Record:</strong> <a href="https://mathpreprints.org/CSBFS.NPPOP/" target="_blank" rel="noopener noreferrer">Dave Goel (2026) — MathPreprints  TOK0 </a></li><li><strong>Lean Source (<code>v3</code>):</strong> <a href="https://github.com/david44hello/paper_3d-random-field-ising-tc-shift-continuum/tree/v3/lean" target="_blank" rel="noopener noreferrer">github.com/david44hello/paper_3d-random-field-ising-tc-shift-continuum/tree/v3/lean</a></li><li><strong>Independent Verification Registry:</strong> <a href="https://palomar-registry.org/entry?id=PALOMAR-2026-12-24-000018&amp;version=1" target="_blank" rel="noopener noreferrer">PALOMAR-2026-12-24-000018</a></li></ul>
+              </div>
+            </section>
+          </div>
+
+          <aside class="record-sidebar">
+            <section class="side-card">
+              <h2>Verification Details</h2>
+              <dl class="identifier-list">
+                <div class="identifier-row"><dt>Published</dt><dd>Dec 24, 2026 (2026-12-24)</dd></div>
+<div class="identifier-row"><dt>Scope</dt><dd><strong>10 Statements Verified (Given 7 Cited Results)</strong></dd></div>
+<div class="identifier-row"><dt>Paper</dt><dd><a href="../../../../CSBFS.NPPOP/">Any Random Magnetic Field Lowers the 3D Ising Critical Temperature</a></dd></div>
+<div class="identifier-row"><dt>Master ID</dt><dd><a href="../../../../CSBFS.NPPOP/">CSBFS.NPPOP</a></dd></div>
+<div class="identifier-row"><dt>Paper Authors</dt><dd>Dave Goel</dd></div>
+<div class="identifier-row"><dt>Lean 4 Code</dt><dd><a href="https://github.com/david44hello/paper_3d-random-field-ising-tc-shift-continuum/tree/v3/lean" target="_blank" rel="noopener noreferrer">david44hello/paper_3d-random-field-ising-tc-shift-continuum ↗</a></dd></div>
+<div class="identifier-row"><dt>Palomar Registry</dt><dd><a href="https://palomar-registry.org/entry?id=PALOMAR-2026-12-24-000018&amp;version=1" target="_blank" rel="noopener noreferrer">PALOMAR-2026-12-24-000018 ↗</a></dd></div>
+<div class="identifier-row"><dt>Verification</dt><dd>lake comparator (nanoda 0.4.32) · Lean&#x27;s 3 standard axioms · given 7 cited results</dd></div>
+              </dl>
+              <div class="citation-actions">
+                <button class="btn btn-primary btn-sm" type="button" data-copy-text="https://mathpreprints.org/u/davegoel/lean/3d-random-field-ising-critical-temperature/">Copy Post URL</button>
+                <a class="btn btn-sm" href="../../../../u/davegoel/lean/">All Lean Posts</a>
+              </div>
+            </section>
+          </aside>
+        </div>
+      </article>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="shell site-footer-inner">
+      <span>Permanent URL: <a href="https://mathpreprints.org/u/davegoel/lean/3d-random-field-ising-critical-temperature/">https://mathpreprints.org/u/davegoel/lean/3d-random-field-ising-critical-temperature/</a></span>
+      <span><a href="../../../../u/davegoel/lean/feed.xml">RSS Feed</a> · Updated Dec 24, 2026</span>
+    </div>
+  </footer>
+
+  <script src="../../../../assets/app.js?v=bd52004f" defer></script>
+</body>
+</html>
