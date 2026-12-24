@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Lean 4 Proof of Dave Goel&#x27;s (2026) Equal-Width Tight-Frame Cases and Spectral Bounds for the Spherical Zone–Inradius Conjecture · Lean Blog · MathPreprints</title>
+  <meta name="description" content="We have proved all ten numbered results of Dave Goel&#x27;s (2026) spherical zone–inradius tight-frame and spectral-bounds paper in Lean 4 (14 compared theorems within 164 audited declarations, no outside results, checked by Lean 4, nanoda, con-ron, and Palomar).">
+  <link rel="canonical" href="https://mathpreprints.org/u/davegoel/lean/spherical-zone-inradius-tight-frames-spectral-bounds/">
+  <link rel="alternate" type="application/rss+xml" title="Dave Goel — Lean Blog RSS" href="https://mathpreprints.org/u/davegoel/lean/feed.xml">
+  <meta property="og:site_name" content="MathPreprints">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Lean 4 Proof of Dave Goel&#x27;s (2026) Equal-Width Tight-Frame Cases and Spectral Bounds for the Spherical Zone–Inradius Conjecture · Lean Blog · MathPreprints">
+  <meta property="og:description" content="We have proved all ten numbered results of Dave Goel&#x27;s (2026) spherical zone–inradius tight-frame and spectral-bounds paper in Lean 4 (14 compared theorems within 164 audited declarations, no outside results, checked by Lean 4, nanoda, con-ron, and Palomar).">
+  <meta property="og:url" content="https://mathpreprints.org/u/davegoel/lean/spherical-zone-inradius-tight-frames-spectral-bounds/">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Lean 4 Proof of Dave Goel&#x27;s (2026) Equal-Width Tight-Frame Cases and Spectral Bounds for the Spherical Zone–Inradius Conjecture · Lean Blog · MathPreprints">
+  <meta name="twitter:description" content="We have proved all ten numbered results of Dave Goel&#x27;s (2026) spherical zone–inradius tight-frame and spectral-bounds paper in Lean 4 (14 compared theorems within 164 audited declarations, no outside results, checked by Lean 4, nanoda, con-ron, and Palomar).">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","headline":"Lean 4 Proof of Dave Goel's (2026) Equal-Width Tight-Frame Cases and Spectral Bounds for the Spherical Zone–Inradius Conjecture","description":"We have proved all ten numbered results of Dave Goel's (2026) spherical zone–inradius tight-frame and spectral-bounds paper in Lean 4 (14 compared theorems within 164 audited declarations, no outside results, checked by Lean 4, nanoda, con-ron, and Palomar).","datePublished":"2026-12-24","dateModified":"2026-12-24","url":"https://mathpreprints.org/u/davegoel/lean/spherical-zone-inradius-tight-frames-spectral-bounds/","mainEntityOfPage":{"@type":"WebPage","@id":"https://mathpreprints.org/u/davegoel/lean/spherical-zone-inradius-tight-frames-spectral-bounds/"},"author":{"@type":"Person","name":"Dave Goel","url":"https://mathpreprints.org/u/davegoel/"},"publisher":{"@type":"Organization","name":"MathPreprints","url":"https://mathpreprints.org/"},"keywords":"Discrete Geometry, Convex Geometry, Spherical Zones, Tight Frames, Lean 4, Dave Goel","about":{"@type":"ScholarlyArticle","name":"Equal-width tight-frame cases and spectral bounds for the spherical zone–inradius conjecture","url":"https://mathpreprints.org/SFTWS.VPNOA/"}}</script>
+  <link rel="icon" href="../../../../assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../../../../assets/style.css?v=7e88de52">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="shell site-header-inner">
+      <a class="wordmark" href="../../../../" aria-label="MathPreprints home">
+        <span>MATHPREPRINTS</span><span class="wordmark-accent">.org</span>
+      </a>
+      <nav class="site-nav" aria-label="Primary navigation">
+        <a href="../../../../">Researchers</a>
+        <a href="../../../../u/davegoel/">Dave Goel</a>
+        <a href="../../../../u/davegoel/lean/" aria-current="page">Lean Blog</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="record-page" id="main-content" tabindex="-1">
+    <div class="shell">
+      <div class="up-nav-row">
+        <a class="btn-up" href="../../../../u/davegoel/lean/">↑ Back to Lean Blog</a>
+        <nav class="breadcrumbs" aria-label="Breadcrumb">
+          <a href="../../../../">MathPreprints</a>
+          <span class="sep">/</span>
+          <a href="../../../../u/davegoel/">Dave Goel</a>
+          <span class="sep">/</span>
+          <a href="../../../../u/davegoel/lean/">Lean Blog</a>
+          <span class="sep">/</span>
+          <span>spherical-zone-inradius-tight-frames-spectral-bounds</span>
+        </nav>
+      </div>
+
+      <article class="lean-article-shell">
+        <header class="record-header-card">
+          <div class="master-id-bar">
+            <div class="lean-post-badges">
+              <span class="pill pill-live"><span class="pill-dot" aria-hidden="true"></span>Verified Proof</span><span class="pill pill-lean">All 10 Numbered Results Verified (14 Theorems, No Outside Results)</span>
+            </div>
+            <div class="master-id-actions">
+              <button class="btn btn-sm" type="button" data-copy-text="https://mathpreprints.org/u/davegoel/lean/spherical-zone-inradius-tight-frames-spectral-bounds/">Copy Post URL</button>
+              <a class="btn btn-sm" href="../../../../u/davegoel/lean/feed.xml">RSS</a>
+            </div>
+          </div>
+
+          <h1>Lean 4 Proof of Dave Goel&#x27;s (2026) Equal-Width Tight-Frame Cases and Spectral Bounds for the Spherical Zone–Inradius Conjecture</h1>
+
+          <div class="tag-row">
+            <span class="tag">Discrete Geometry</span><span class="tag">Convex Geometry</span><span class="tag">Spherical Zones</span><span class="tag">Tight Frames</span><span class="tag">Lean 4</span><span class="tag">Dave Goel</span>
+          </div>
+
+          <p class="record-meta-line">Published <strong>Dec 24, 2026</strong> <span aria-hidden="true">·</span> Paper by Dave Goel <span aria-hidden="true">·</span> Lean 4 + nanoda + con-ron + lake comparator · 14 compared theorems (164 mapped/audited) · Lean&#x27;s 3 standard axioms only · Palomar verified</p>
+        </header>
+
+        <div class="record-layout">
+          <div class="record-primary">
+            <section class="paper-card lean-article-card">
+              <nav class="action-bar" aria-label="Proof and paper links">
+                <a class="btn btn-primary" href="../../../../SFTWS.VPNOA/">MathPreprints Paper (SFTWS.VPNOA)</a>
+<a class="btn" href="https://github.com/david44hello/paper_tight-frame-zones/tree/main/lean" target="_blank" rel="noopener noreferrer">Lean 4 Repository ↗</a>
+<a class="btn" href="https://palomar-registry.org/entry?id=PALOMAR-2026-12-24-000281&amp;version=1" target="_blank" rel="noopener noreferrer">Palomar Registry ↗</a>
+              </nav>
+
+              <div class="lean-article-body">
+                <p>We have <strong>proved all ten numbered results</strong> (Theorem 1.1, Corollary 2.1, Theorem 2.2, Theorem 3.1, Proposition 3.2, Lemma 4.1, Proposition 4.2, Theorem 5.1, Lemma 6.1, and Theorem 6.2) of Dave Goel&#x27;s (2026) paper <a href="https://mathpreprints.org/SFTWS.VPNOA/" target="_blank" rel="noopener noreferrer">*Equal-width tight-frame cases and spectral bounds for the spherical zone–inradius conjecture*</a> in Lean 4 (<strong>14 compared theorems</strong> in <code>RegistryChallenge.lean</code>, within 164 mapped and axiom-checked declarations). The proof assumes no outside result from the literature and uses only Lean&#x27;s three standard axioms (<code>propext</code>, <code>Classical.choice</code>, and <code>Quot.sound</code>), checked by three independent proof checkers — Lean 4, <code>nanoda</code>, and <code>con-ron</code> — and <code>lake comparator</code>, and verified independently by the Palomar registry (<a href="https://palomar-registry.org/entry?id=PALOMAR-2026-12-24-000281&amp;version=1" target="_blank" rel="noopener noreferrer"> TOK7 , version 1</a>).</p>
+<p>On the unit sphere $S^{D-1} \subset \mathbb{R}^D$ ($D \ge 2$), the spherical zone–inradius conjecture asks whether the sum $\Phi$ of the angular half-widths of $n$ closed spherical zones plus one inradius from each antipodal pair of uncovered components is always at least $\pi/2$. While the general conjecture remains open, Dave Goel&#x27;s (2026) paper resolves wide equal-width tight-frame regimes, characterizes any minimal counterexample, and proves spectral and volume-sampling lower bounds on $\Phi$.</p>
+<h2>What the Lean proof establishes</h2>
+<p>All <strong>14 compared theorems</strong> in <code>RegistryChallenge.lean</code> (within 164 audited declarations, incorporating the earlier up-to-four-zones library <code>SphericalZones/</code> inside the same verified package) are proved using only Lean&#x27;s three standard axioms (<code>propext</code>, <code>Classical.choice</code>, and <code>Quot.sound</code>) and <strong>zero outside hypotheses</strong>:</p>
+<ul><li><strong>Theorem 1.1, Corollary 2.1, and Theorem 2.2 (equal-width tight frames &amp; spectral bounds):</strong> $\Phi \ge \pi/2$ whenever unit poles form a rank-$d$ tight frame with excess $q = n - d$ and common half-width $\alpha$, in the regimes $d \ge 9$ with $n \le 5d/4$, $q = 2$ with $n \ge 10$, $q = 3$ with $n \ge 13$, and $n \le a d$ for $1 \le a &lt; (1 + \sqrt{5})/2$ above the explicit dimension threshold, plus general frame-operator / kernel-projection lower bounds for $n \ge 4$ spanning poles.</li><li><strong>Theorem 3.1, Proposition 3.2, Lemma 4.1, and Proposition 4.2 (minimal-counterexample structure and inradius cuts):</strong> Any least-$n$ violation attains a minimizer with positive half-widths, $n \ge 5$, strictly between $2$ and $n$ antipodal pairs of uncovered components, and pole rank strictly between $2$ and $n$, together with lune and cell-cutting inradius lower bounds.</li><li><strong>Theorem 5.1, Lemma 6.1, and Theorem 6.2 (basis &amp; volume-sampling bounds):</strong> Lower bounds on $\Phi$ from spanning pole bases and volume-sampled subbases whenever $n - d \le 3$ or in a minimal counterexample, backed by the inverse-Gram expectation bound.</li></ul>
+<h2>Exact scope note</h2>
+<p>The general spherical zone–inradius conjecture ($\Phi \ge \pi/2$) remains open; Lean proves all ten numbered results of this paper with zero external literature hypotheses. See <code>WHAT_TO_READ.md</code>, <code>CLAIM_MAP.tsv</code>, and <code>AUDIT_NOTES.md</code> in the repository for the statement-by-statement map.</p>
+<h2>Links</h2>
+<ul><li><strong>Preprint &amp; Permanent Record:</strong> <a href="https://mathpreprints.org/SFTWS.VPNOA/" target="_blank" rel="noopener noreferrer">Dave Goel (2026) — MathPreprints  TOK0 </a></li><li><strong>Lean Source (<code>main</code>):</strong> <a href="https://github.com/david44hello/paper_tight-frame-zones/tree/main/lean" target="_blank" rel="noopener noreferrer">github.com/david44hello/paper_tight-frame-zones/tree/main/lean</a></li><li><strong>Palomar Registry Entry:</strong> <a href="https://palomar-registry.org/entry?id=PALOMAR-2026-12-24-000281&amp;version=1" target="_blank" rel="noopener noreferrer">PALOMAR-2026-12-24-000281 (version 1)</a></li></ul>
+              </div>
+            </section>
+          </div>
+
+          <aside class="record-sidebar">
+            <section class="side-card">
+              <h2>Verification Details</h2>
+              <dl class="identifier-list">
+                <div class="identifier-row"><dt>Published</dt><dd>Dec 24, 2026 (2026-12-24)</dd></div>
+<div class="identifier-row"><dt>Scope</dt><dd><strong>All 10 Numbered Results Verified (14 Theorems, No Outside Results)</strong></dd></div>
+<div class="identifier-row"><dt>Paper</dt><dd><a href="../../../../SFTWS.VPNOA/">Equal-width tight-frame cases and spectral bounds for the spherical zone–inradius conjecture</a></dd></div>
+<div class="identifier-row"><dt>Master ID</dt><dd><a href="../../../../SFTWS.VPNOA/">SFTWS.VPNOA</a></dd></div>
+<div class="identifier-row"><dt>Paper Authors</dt><dd>Dave Goel</dd></div>
+<div class="identifier-row"><dt>Lean 4 Code</dt><dd><a href="https://github.com/david44hello/paper_tight-frame-zones/tree/main/lean" target="_blank" rel="noopener noreferrer">david44hello/paper_tight-frame-zones ↗</a></dd></div>
+<div class="identifier-row"><dt>Palomar Registry</dt><dd><a href="https://palomar-registry.org/entry?id=PALOMAR-2026-12-24-000281&amp;version=1" target="_blank" rel="noopener noreferrer">PALOMAR-2026-12-24-000281 ↗</a></dd></div>
+<div class="identifier-row"><dt>Verification</dt><dd>Lean 4 + nanoda + con-ron + lake comparator · 14 compared theorems (164 mapped/audited) · Lean&#x27;s 3 standard axioms only · Palomar verified</dd></div>
+              </dl>
+              <div class="citation-actions">
+                <button class="btn btn-primary btn-sm" type="button" data-copy-text="https://mathpreprints.org/u/davegoel/lean/spherical-zone-inradius-tight-frames-spectral-bounds/">Copy Post URL</button>
+                <a class="btn btn-sm" href="../../../../u/davegoel/lean/">All Lean Posts</a>
+              </div>
+            </section>
+          </aside>
+        </div>
+      </article>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="shell site-footer-inner">
+      <span>Permanent URL: <a href="https://mathpreprints.org/u/davegoel/lean/spherical-zone-inradius-tight-frames-spectral-bounds/">https://mathpreprints.org/u/davegoel/lean/spherical-zone-inradius-tight-frames-spectral-bounds/</a></span>
+      <span><a href="../../../../u/davegoel/lean/feed.xml">RSS Feed</a> · Updated Dec 24, 2026</span>
+    </div>
+  </footer>
+
+  <script src="../../../../assets/app.js?v=56f8e504" defer></script>
+</body>
+</html>

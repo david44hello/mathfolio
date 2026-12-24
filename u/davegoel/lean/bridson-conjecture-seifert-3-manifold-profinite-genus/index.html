@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Lean 4 Proof, Given Cited Results: Dave Goel&#x27;s (2026) Bridson&#x27;s Conjecture Proven, Settling When Finite Quotients Identify Seifert 3-Manifold Groups · Lean Blog · MathPreprints</title>
+  <meta name="description" content="Given named cited theorems and textbook facts, we have proved all twelve numbered results and the abstract&#x27;s subdirect-product embedding of Dave Goel&#x27;s (2026) Bridson&#x27;s conjecture and Seifert 3-manifold profinite-genus paper in Lean 4 (19 compared declarations: 6 free, 13 given cited inputs; Palomar verified).">
+  <link rel="canonical" href="https://mathpreprints.org/u/davegoel/lean/bridson-conjecture-seifert-3-manifold-profinite-genus/">
+  <link rel="alternate" type="application/rss+xml" title="Dave Goel — Lean Blog RSS" href="https://mathpreprints.org/u/davegoel/lean/feed.xml">
+  <meta property="og:site_name" content="MathPreprints">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Lean 4 Proof, Given Cited Results: Dave Goel&#x27;s (2026) Bridson&#x27;s Conjecture Proven, Settling When Finite Quotients Identify Seifert 3-Manifold Groups · Lean Blog · MathPreprints">
+  <meta property="og:description" content="Given named cited theorems and textbook facts, we have proved all twelve numbered results and the abstract&#x27;s subdirect-product embedding of Dave Goel&#x27;s (2026) Bridson&#x27;s conjecture and Seifert 3-manifold profinite-genus paper in Lean 4 (19 compared declarations: 6 free, 13 given cited inputs; Palomar verified).">
+  <meta property="og:url" content="https://mathpreprints.org/u/davegoel/lean/bridson-conjecture-seifert-3-manifold-profinite-genus/">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Lean 4 Proof, Given Cited Results: Dave Goel&#x27;s (2026) Bridson&#x27;s Conjecture Proven, Settling When Finite Quotients Identify Seifert 3-Manifold Groups · Lean Blog · MathPreprints">
+  <meta name="twitter:description" content="Given named cited theorems and textbook facts, we have proved all twelve numbered results and the abstract&#x27;s subdirect-product embedding of Dave Goel&#x27;s (2026) Bridson&#x27;s conjecture and Seifert 3-manifold profinite-genus paper in Lean 4 (19 compared declarations: 6 free, 13 given cited inputs; Palomar verified).">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","headline":"Lean 4 Proof, Given Cited Results: Dave Goel's (2026) Bridson's Conjecture Proven, Settling When Finite Quotients Identify Seifert 3-Manifold Groups","description":"Given named cited theorems and textbook facts, we have proved all twelve numbered results and the abstract's subdirect-product embedding of Dave Goel's (2026) Bridson's conjecture and Seifert 3-manifold profinite-genus paper in Lean 4 (19 compared declarations: 6 free, 13 given cited inputs; Palomar verified).","datePublished":"2026-12-24","dateModified":"2026-12-24","url":"https://mathpreprints.org/u/davegoel/lean/bridson-conjecture-seifert-3-manifold-profinite-genus/","mainEntityOfPage":{"@type":"WebPage","@id":"https://mathpreprints.org/u/davegoel/lean/bridson-conjecture-seifert-3-manifold-profinite-genus/"},"author":{"@type":"Person","name":"Dave Goel","url":"https://mathpreprints.org/u/davegoel/"},"publisher":{"@type":"Organization","name":"MathPreprints","url":"https://mathpreprints.org/"},"keywords":"Geometric Group Theory, Low-Dimensional Topology, Profinite Rigidity, Bridson Conjecture, Lean 4, Dave Goel","about":{"@type":"ScholarlyArticle","name":"Bridson's Conjecture Proven, Settling When Finite Quotients Identify Seifert 3-Manifold Groups","url":"https://mathpreprints.org/THEHV.YVLNI/"}}</script>
+  <link rel="icon" href="../../../../assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../../../../assets/style.css?v=7e88de52">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="shell site-header-inner">
+      <a class="wordmark" href="../../../../" aria-label="MathPreprints home">
+        <span>MATHPREPRINTS</span><span class="wordmark-accent">.org</span>
+      </a>
+      <nav class="site-nav" aria-label="Primary navigation">
+        <a href="../../../../">Researchers</a>
+        <a href="../../../../u/davegoel/">Dave Goel</a>
+        <a href="../../../../u/davegoel/lean/" aria-current="page">Lean Blog</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="record-page" id="main-content" tabindex="-1">
+    <div class="shell">
+      <div class="up-nav-row">
+        <a class="btn-up" href="../../../../u/davegoel/lean/">↑ Back to Lean Blog</a>
+        <nav class="breadcrumbs" aria-label="Breadcrumb">
+          <a href="../../../../">MathPreprints</a>
+          <span class="sep">/</span>
+          <a href="../../../../u/davegoel/">Dave Goel</a>
+          <span class="sep">/</span>
+          <a href="../../../../u/davegoel/lean/">Lean Blog</a>
+          <span class="sep">/</span>
+          <span>bridson-conjecture-seifert-3-manifold-profinite-genus</span>
+        </nav>
+      </div>
+
+      <article class="lean-article-shell">
+        <header class="record-header-card">
+          <div class="master-id-bar">
+            <div class="lean-post-badges">
+              <span class="pill pill-live"><span class="pill-dot" aria-hidden="true"></span>Verified Proof</span><span class="pill pill-lean">19 Statements Verified (6 Free, 13 Given Cited Results)</span>
+            </div>
+            <div class="master-id-actions">
+              <button class="btn btn-sm" type="button" data-copy-text="https://mathpreprints.org/u/davegoel/lean/bridson-conjecture-seifert-3-manifold-profinite-genus/">Copy Post URL</button>
+              <a class="btn btn-sm" href="../../../../u/davegoel/lean/feed.xml">RSS</a>
+            </div>
+          </div>
+
+          <h1>Lean 4 Proof, Given Cited Results: Dave Goel&#x27;s (2026) Bridson&#x27;s Conjecture Proven, Settling When Finite Quotients Identify Seifert 3-Manifold Groups</h1>
+
+          <div class="tag-row">
+            <span class="tag">Geometric Group Theory</span><span class="tag">Low-Dimensional Topology</span><span class="tag">Profinite Rigidity</span><span class="tag">Bridson Conjecture</span><span class="tag">Lean 4</span><span class="tag">Dave Goel</span>
+          </div>
+
+          <p class="record-meta-line">Published <strong>Dec 24, 2026</strong> <span aria-hidden="true">·</span> Paper by Dave Goel <span aria-hidden="true">·</span> Lean 4 + nanoda + con-ron + lake comparator · 19 compared declarations (6 free, 13 given cited/textbook inputs) · Lean&#x27;s 3 standard axioms · Palomar verified</p>
+        </header>
+
+        <div class="record-layout">
+          <div class="record-primary">
+            <section class="paper-card lean-article-card">
+              <nav class="action-bar" aria-label="Proof and paper links">
+                <a class="btn btn-primary" href="../../../../THEHV.YVLNI/">MathPreprints Paper (THEHV.YVLNI)</a>
+<a class="btn" href="https://github.com/david44hello/paper_bridson-conjecture-seifert-profinite-genus/tree/main/lean" target="_blank" rel="noopener noreferrer">Lean 4 Repository ↗</a>
+<a class="btn" href="https://palomar-registry.org/entry?id=PALOMAR-2026-12-23-000155&amp;version=1" target="_blank" rel="noopener noreferrer">Palomar Registry ↗</a>
+              </nav>
+
+              <div class="lean-article-body">
+                <p><strong>Given</strong> cited theorems and textbook facts passed as explicit theorem hypotheses — including finite-quotient recognition of single Fuchsian and nonorientable orbifold groups (three earlier preprints of Dave Goel), finite-subgroup properties of Fuchsian completions (Bridson–Conder–Reid), geometric and classification inputs for closed, boundary, and flat 3-manifolds (Wilkes, Xu, Conway–Rossetti), the infinite family of finitely generated groups with the profinite completion of $F_r \times F_r$ (Bridson–Reid–Spitler, Bridson), and results of Lang–Weil, Macbeath, Bujalance–Cirre–Conder–Costa, Hatcher, Tao, Bridson–Howie–Miller–Short, Bridson–Wilton, and Kapovich–Benakli, plus three facts for which the paper gives a short reason itself — we have proved <strong>all twelve numbered results and the abstract&#x27;s subdirect-product embedding</strong> of Dave Goel&#x27;s (2026) paper <a href="https://mathpreprints.org/THEHV.YVLNI/" target="_blank" rel="noopener noreferrer">*Bridson&#x27;s Conjecture Proven, Settling When Finite Quotients Identify Seifert 3-Manifold Groups*</a> in Lean 4 (<strong>19 compared declarations</strong> in <code>RegistryChallenge.lean</code>, checked by three independent proof checkers — Lean 4, <code>nanoda</code>, and <code>con-ron</code> — and <code>lake comparator</code>, using only Lean&#x27;s three standard axioms: <code>propext</code>, <code>Classical.choice</code>, and <code>Quot.sound</code>). <strong>6 of 19 statements</strong> are proved free of any outside hypothesis; <strong>13 of 19</strong> take the named cited and textbook inputs. The Palomar registry checked all 19 declarations in its own run (<a href="https://palomar-registry.org/entry?id=PALOMAR-2026-12-23-000155&amp;version=1" target="_blank" rel="noopener noreferrer"> TOK7 , version 1</a>).</p>
+<p>Martin Bridson conjectured that any finitely presented (or type $\mathrm{FP}_2(\mathbb{Q})$) residually finite group having the same finite quotients as a finite direct product of nonabelian free groups must be isomorphic to that product, and a companion question in low-dimensional topology asks exactly when finite quotients determine the fundamental group of a Seifert 3-manifold. Dave Goel&#x27;s (2026) paper proves Bridson&#x27;s conjecture (and its broader Fuchsian-and-abelian product embedding theorem) and gives a complete classification of profinite genus for compact orientable Seifert 3-manifolds.</p>
+<h2>What the Lean proof establishes</h2>
+<p>All <strong>19 compared declarations</strong> in <code>RegistryChallenge.lean</code> (15 main declarations covering all 12 numbered results and the abstract&#x27;s embedding, plus 4 supporting declarations) are checked independently by Lean 4, <code>nanoda</code>, <code>con-ron</code>, and <code>lake comparator</code> using only Lean&#x27;s three standard axioms (<code>propext</code>, <code>Classical.choice</code>, and <code>Quot.sound</code>):</p>
+<ul><li><strong>Free of any outside hypothesis (6 of 19 compared declarations):</strong> Lemmas 2.3 and 4.2, together with four supporting declarations (surjectivity for Stallings–Bieri factors, finite quotients of the explicit projective-plane Seifert pair in Proposition 4.3, finite generation from the augmentation ideal, and the completion criterion for Grothendieck homomorphisms).</li><li><strong>Given cited results and textbook facts passed as explicit theorem hypotheses (13 of 19 compared declarations):</strong></li><li><strong>Bridson&#x27;s conjecture and product embeddings:</strong> Any finitely generated residually finite group with the profinite completion of a finite product of Fuchsian groups and a free abelian group embeds into that product via a map inducing a profinite isomorphism, which is surjective under type $\mathrm{FP}_2(\mathbb{Q})$ — settling Bridson&#x27;s conjecture for products of nonabelian free groups and extending to Stallings–Bieri kernels of maps to $\mathbb{Z}^m$.</li><li><strong>Infinite profinite genus for $F_r \times F_r$ ($r \ge 2$):</strong> Countably infinitely many pairwise non-isomorphic finitely generated groups share the finite quotients of $F_r \times F_r$, each embedding via a profinite isomorphism.</li><li><strong>Complete Seifert 3-manifold profinite classification:</strong> Closed orientable Seifert 3-manifold groups are determined by their finite quotients unless the base orbifold is hyperbolic with zero Euler number (where all groups in the profinite genus are classified, realizing every finite size $m \ge 1$ over $\mathbb{R}P^2$ with finite abelianization), and every compact orientable Seifert 3-manifold group with nonempty boundary is profinitely rigid.</li></ul>
+<h2>Cited inputs &amp; exact scope note</h2>
+<ul><li><strong>Three facts with short arguments in the paper (passed as inputs, not proved in Lean):</strong> (1) up to conjugacy, the nontrivial finite subgroups of a hyperbolic base group lie in the subgroups generated by the cone generators (Section 4.3); (2) a finite group of integer matrices preserves an inner product (Section 4.1); and (3) the fundamental group of a Seifert 3-manifold with nonempty boundary is torsion-free (Section 5).</li><li><strong>Modeling notes:</strong> In Lean, &quot;does not fibre over the circle&quot; means every homomorphism to $\mathbb{Z}$ is trivial, &quot;rational homology sphere&quot; means finite abelianization, and the Fuchsian-factor predicate models groups containing a nonabelian free group or a closed orientable surface group of genus $g \ge 2$ as a finite-index subgroup (conditional on the explicit per-factor rigidity hypothesis). See <code>WHAT_TO_READ.md</code> and <code>CLAIM_MAP.tsv</code> in the repository for the exact source of every input.</li></ul>
+<h2>Links</h2>
+<ul><li><strong>Preprint &amp; Permanent Record:</strong> <a href="https://mathpreprints.org/THEHV.YVLNI/" target="_blank" rel="noopener noreferrer">Dave Goel (2026) — MathPreprints  TOK0 </a></li><li><strong>Lean Source (<code>main</code>):</strong> <a href="https://github.com/david44hello/paper_bridson-conjecture-seifert-profinite-genus/tree/main/lean" target="_blank" rel="noopener noreferrer">github.com/david44hello/paper_bridson-conjecture-seifert-profinite-genus/tree/main/lean</a></li><li><strong>Palomar Registry Entry:</strong> <a href="https://palomar-registry.org/entry?id=PALOMAR-2026-12-23-000155&amp;version=1" target="_blank" rel="noopener noreferrer">PALOMAR-2026-12-23-000155 (version 1)</a></li></ul>
+              </div>
+            </section>
+          </div>
+
+          <aside class="record-sidebar">
+            <section class="side-card">
+              <h2>Verification Details</h2>
+              <dl class="identifier-list">
+                <div class="identifier-row"><dt>Published</dt><dd>Dec 24, 2026 (2026-12-24)</dd></div>
+<div class="identifier-row"><dt>Scope</dt><dd><strong>19 Statements Verified (6 Free, 13 Given Cited Results)</strong></dd></div>
+<div class="identifier-row"><dt>Paper</dt><dd><a href="../../../../THEHV.YVLNI/">Bridson&#x27;s Conjecture Proven, Settling When Finite Quotients Identify Seifert 3-Manifold Groups</a></dd></div>
+<div class="identifier-row"><dt>Master ID</dt><dd><a href="../../../../THEHV.YVLNI/">THEHV.YVLNI</a></dd></div>
+<div class="identifier-row"><dt>Paper Authors</dt><dd>Dave Goel</dd></div>
+<div class="identifier-row"><dt>Lean 4 Code</dt><dd><a href="https://github.com/david44hello/paper_bridson-conjecture-seifert-profinite-genus/tree/main/lean" target="_blank" rel="noopener noreferrer">david44hello/paper_bridson-conjecture-seifert-profinite-genus ↗</a></dd></div>
+<div class="identifier-row"><dt>Palomar Registry</dt><dd><a href="https://palomar-registry.org/entry?id=PALOMAR-2026-12-23-000155&amp;version=1" target="_blank" rel="noopener noreferrer">PALOMAR-2026-12-23-000155 ↗</a></dd></div>
+<div class="identifier-row"><dt>Verification</dt><dd>Lean 4 + nanoda + con-ron + lake comparator · 19 compared declarations (6 free, 13 given cited/textbook inputs) · Lean&#x27;s 3 standard axioms · Palomar verified</dd></div>
+              </dl>
+              <div class="citation-actions">
+                <button class="btn btn-primary btn-sm" type="button" data-copy-text="https://mathpreprints.org/u/davegoel/lean/bridson-conjecture-seifert-3-manifold-profinite-genus/">Copy Post URL</button>
+                <a class="btn btn-sm" href="../../../../u/davegoel/lean/">All Lean Posts</a>
+              </div>
+            </section>
+          </aside>
+        </div>
+      </article>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="shell site-footer-inner">
+      <span>Permanent URL: <a href="https://mathpreprints.org/u/davegoel/lean/bridson-conjecture-seifert-3-manifold-profinite-genus/">https://mathpreprints.org/u/davegoel/lean/bridson-conjecture-seifert-3-manifold-profinite-genus/</a></span>
+      <span><a href="../../../../u/davegoel/lean/feed.xml">RSS Feed</a> · Updated Dec 24, 2026</span>
+    </div>
+  </footer>
+
+  <script src="../../../../assets/app.js?v=56f8e504" defer></script>
+</body>
+</html>
