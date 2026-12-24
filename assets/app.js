@@ -151,6 +151,54 @@
     return pages;
   }
 
+  /* ─── Private Owner Stats Mode (?stats=1 -> localStorage only) ───────── */
+
+  function isOwnerStatsEnabled() {
+    try {
+      var params = new URLSearchParams(window.location.search);
+      if (params.get("stats") === "1") {
+        window.localStorage.setItem("mp_owner_stats", "1");
+      } else if (params.get("stats") === "0") {
+        window.localStorage.removeItem("mp_owner_stats");
+      }
+      return window.localStorage.getItem("mp_owner_stats") === "1";
+    } catch (e) {
+      return false;
+    }
+  }
+
+  function initOwnerStatsOverlay() {
+    if (!isOwnerStatsEnabled()) return;
+    var slots = document.querySelectorAll("[data-owner-stats-handle]");
+    if (!slots.length) return;
+    fetch("/owner_stats.json", { cache: "no-store" })
+      .then(function (r) { return r.ok ? r.json() : null; })
+      .then(function (statsMap) {
+        if (!statsMap) return;
+        slots.forEach(function (el) {
+          var handle = el.getAttribute("data-owner-stats-handle");
+          var s = statsMap[handle];
+          if (!s) return;
+          var target = el.classList.contains("owner-stats-slot") ? el : el.querySelector(".owner-stats-slot");
+          if (!target) return;
+          var parts = [
+            "<strong>" + s.works + "</strong> works",
+            "<strong>" + s.zenodo + "</strong> Zenodo",
+            "<strong>" + s.github + "</strong> GitHub",
+            "<strong>" + s.hexagon + "</strong> Hexagon",
+            "<strong>" + s.lean_full + "</strong> Full Lean",
+            "<strong>" + s.lean_partial + "</strong> Partial Lean",
+            "<strong>" + s.blog_posts + "</strong> Lean Blog"
+          ];
+          target.hidden = false;
+          target.style.cssText = "display:inline-flex;flex-wrap:wrap;gap:6px;align-items:center;margin-top:8px;padding:6px 10px;border-radius:6px;background:var(--navy-pale);border:1px dashed var(--navy-line);font-family:var(--font-mono);font-size:11.5px;color:var(--navy);";
+          target.innerHTML = parts.map(function (p) { return '<span>' + p + '</span>'; }).join('<span aria-hidden="true">·</span>') +
+            ' <a href="?stats=0" style="margin-left:6px;text-decoration:underline;font-weight:700;color:var(--crimson);">Hide</a>';
+        });
+      })
+      .catch(function () {});
+  }
+
   function initCompendiumFilters() {
     var list = document.getElementById("record-list");
     if (!list) return;
@@ -283,11 +331,15 @@
 
       var info = document.createElement("span");
       info.className = "pagination-info";
-      var noun = matchedTotal === 1 ? "work" : "works";
-      if (isFiltered) {
-        info.textContent = "Showing " + (startIdx + 1) + "–" + endIdx + " of " + matchedTotal + " matching " + noun;
+      if (isOwnerStatsEnabled()) {
+        var noun = matchedTotal === 1 ? "work" : "works";
+        if (isFiltered) {
+          info.textContent = "Showing " + (startIdx + 1) + "–" + endIdx + " of " + matchedTotal + " matching " + noun;
+        } else {
+          info.textContent = "Showing " + (startIdx + 1) + "–" + endIdx + " of " + matchedTotal + " " + noun;
+        }
       } else {
-        info.textContent = "Showing " + (startIdx + 1) + "–" + endIdx + " of " + matchedTotal + " " + noun;
+        info.textContent = isFiltered ? "Filtered results · Page " + state.page : "Page " + state.page;
       }
       container.appendChild(info);
 
@@ -412,13 +464,23 @@
       }
 
       if (countEl) {
-        var noun = matchedTotal === 1 ? "work" : "works";
-        if (matchedTotal === 0) {
-          countEl.textContent = "Showing 0 of " + rows.length + " works";
-        } else if (isFiltered) {
-          countEl.textContent = "Showing " + (startIdx + 1) + "–" + endIdx + " of " + matchedTotal + " matching " + noun;
+        if (isOwnerStatsEnabled()) {
+          var noun = matchedTotal === 1 ? "work" : "works";
+          if (matchedTotal === 0) {
+            countEl.textContent = "Showing 0 of " + rows.length + " works";
+          } else if (isFiltered) {
+            countEl.textContent = "Showing " + (startIdx + 1) + "–" + endIdx + " of " + matchedTotal + " matching " + noun;
+          } else {
+            countEl.textContent = "Showing " + (startIdx + 1) + "–" + endIdx + " of " + matchedTotal + " " + noun;
+          }
         } else {
-          countEl.textContent = "Showing " + (startIdx + 1) + "–" + endIdx + " of " + matchedTotal + " " + noun;
+          if (matchedTotal === 0) {
+            countEl.textContent = "No matching works";
+          } else if (isFiltered) {
+            countEl.textContent = "Filtered results";
+          } else {
+            countEl.textContent = "Browse papers";
+          }
         }
       }
       if (emptyEl) {
@@ -558,7 +620,11 @@
         if (visible) shown += 1;
       });
       if (countEl) {
-        countEl.textContent = "Showing " + shown + " of " + cards.length + (cards.length === 1 ? " post" : " posts");
+        if (isOwnerStatsEnabled()) {
+          countEl.textContent = "Showing " + shown + " of " + cards.length + (cards.length === 1 ? " post" : " posts");
+        } else {
+          countEl.textContent = shown === 0 ? "No matching announcements" : (q || activeSource !== "all" ? "Filtered announcements" : "Latest announcements");
+        }
       }
       if (emptyEl) emptyEl.hidden = shown !== 0;
     }
@@ -606,6 +672,7 @@
     initMasterIdJump();
     initAbstractToggles();
     initPdfPreviewToggle();
+    initOwnerStatsOverlay();
     initCompendiumFilters();
     initLeanBlogFilters();
   });
