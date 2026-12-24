@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Lean 4 Proof, Given Cited Results: Dave Goel&#x27;s (2026) Cyclic Algebras Generate the 7-Torsion of the Brauer Group of Every Field of Positive Characteristic · Lean Blog · MathPreprints</title>
+  <meta name="description" content="Given two named textbook theorems from Gille and Szamuely (2006) on Theorem A, we have proved Theorems A and B and all supporting lemmas of Dave Goel&#x27;s (2026) positive-characteristic Brauer 7-torsion paper in Lean 4 (7 of 8 declarations free of outside results; lake comparator + nanoda 0.4.32).">
+  <link rel="canonical" href="https://mathpreprints.org/u/davegoel/lean/cyclic-algebras-7-torsion-brauer-group/">
+  <link rel="alternate" type="application/rss+xml" title="Dave Goel — Lean Blog RSS" href="https://mathpreprints.org/u/davegoel/lean/feed.xml">
+  <meta property="og:site_name" content="MathPreprints">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Lean 4 Proof, Given Cited Results: Dave Goel&#x27;s (2026) Cyclic Algebras Generate the 7-Torsion of the Brauer Group of Every Field of Positive Characteristic · Lean Blog · MathPreprints">
+  <meta property="og:description" content="Given two named textbook theorems from Gille and Szamuely (2006) on Theorem A, we have proved Theorems A and B and all supporting lemmas of Dave Goel&#x27;s (2026) positive-characteristic Brauer 7-torsion paper in Lean 4 (7 of 8 declarations free of outside results; lake comparator + nanoda 0.4.32).">
+  <meta property="og:url" content="https://mathpreprints.org/u/davegoel/lean/cyclic-algebras-7-torsion-brauer-group/">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Lean 4 Proof, Given Cited Results: Dave Goel&#x27;s (2026) Cyclic Algebras Generate the 7-Torsion of the Brauer Group of Every Field of Positive Characteristic · Lean Blog · MathPreprints">
+  <meta name="twitter:description" content="Given two named textbook theorems from Gille and Szamuely (2006) on Theorem A, we have proved Theorems A and B and all supporting lemmas of Dave Goel&#x27;s (2026) positive-characteristic Brauer 7-torsion paper in Lean 4 (7 of 8 declarations free of outside results; lake comparator + nanoda 0.4.32).">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","headline":"Lean 4 Proof, Given Cited Results: Dave Goel's (2026) Cyclic Algebras Generate the 7-Torsion of the Brauer Group of Every Field of Positive Characteristic","description":"Given two named textbook theorems from Gille and Szamuely (2006) on Theorem A, we have proved Theorems A and B and all supporting lemmas of Dave Goel's (2026) positive-characteristic Brauer 7-torsion paper in Lean 4 (7 of 8 declarations free of outside results; lake comparator + nanoda 0.4.32).","datePublished":"2026-12-24","dateModified":"2026-12-24","url":"https://mathpreprints.org/u/davegoel/lean/cyclic-algebras-7-torsion-brauer-group/","mainEntityOfPage":{"@type":"WebPage","@id":"https://mathpreprints.org/u/davegoel/lean/cyclic-algebras-7-torsion-brauer-group/"},"author":{"@type":"Person","name":"Dave Goel","url":"https://mathpreprints.org/u/davegoel/"},"publisher":{"@type":"Organization","name":"MathPreprints","url":"https://mathpreprints.org/"},"keywords":"Algebra, Brauer Groups, Milnor K-Theory, Galois Cohomology, Lean 4, Dave Goel","about":{"@type":"ScholarlyArticle","name":"Cyclic Algebras Generate the 7-Torsion of the Brauer Group of Every Field of Positive Characteristic","url":"https://mathpreprints.org/REMKB.WAAFH/"}}</script>
+  <link rel="icon" href="../../../../assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../../../../assets/style.css?v=9baf43dd">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="shell site-header-inner">
+      <a class="wordmark" href="../../../../" aria-label="MathPreprints home">
+        <span>MATHPREPRINTS</span><span class="wordmark-accent">.org</span>
+      </a>
+      <nav class="site-nav" aria-label="Primary navigation">
+        <a href="../../../../">Researchers</a>
+        <a href="../../../../u/davegoel/">Dave Goel</a>
+        <a href="../../../../u/davegoel/lean/" aria-current="page">Lean Blog</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="record-page" id="main-content" tabindex="-1">
+    <div class="shell">
+      <div class="up-nav-row">
+        <a class="btn-up" href="../../../../u/davegoel/lean/">↑ Back to Lean Blog</a>
+        <nav class="breadcrumbs" aria-label="Breadcrumb">
+          <a href="../../../../">MathPreprints</a>
+          <span class="sep">/</span>
+          <a href="../../../../u/davegoel/">Dave Goel</a>
+          <span class="sep">/</span>
+          <a href="../../../../u/davegoel/lean/">Lean Blog</a>
+          <span class="sep">/</span>
+          <span>cyclic-algebras-7-torsion-brauer-group</span>
+        </nav>
+      </div>
+
+      <article class="lean-article-shell">
+        <header class="record-header-card">
+          <div class="master-id-bar">
+            <div class="lean-post-badges">
+              <span class="pill pill-live"><span class="pill-dot" aria-hidden="true"></span>Verified Proof</span><span class="pill pill-lean">Main Theorems Verified (Given 2 Textbook Results)</span>
+            </div>
+            <div class="master-id-actions">
+              <button class="btn btn-sm" type="button" data-copy-text="https://mathpreprints.org/u/davegoel/lean/cyclic-algebras-7-torsion-brauer-group/">Copy Post URL</button>
+              <a class="btn btn-sm" href="../../../../u/davegoel/lean/feed.xml">RSS</a>
+            </div>
+          </div>
+
+          <h1>Lean 4 Proof, Given Cited Results: Dave Goel&#x27;s (2026) Cyclic Algebras Generate the 7-Torsion of the Brauer Group of Every Field of Positive Characteristic</h1>
+
+          <div class="tag-row">
+            <span class="tag">Algebra</span><span class="tag">Brauer Groups</span><span class="tag">Milnor K-Theory</span><span class="tag">Galois Cohomology</span><span class="tag">Lean 4</span><span class="tag">Dave Goel</span>
+          </div>
+
+          <p class="record-meta-line">Published <strong>Dec 24, 2026</strong> <span aria-hidden="true">·</span> Paper by Dave Goel <span aria-hidden="true">·</span> lake comparator (nanoda 0.4.32) · 8 audited / 2 compared theorems · Lean&#x27;s 3 standard axioms only</p>
+        </header>
+
+        <div class="record-layout">
+          <div class="record-primary">
+            <section class="paper-card lean-article-card">
+              <nav class="action-bar" aria-label="Proof and paper links">
+                <a class="btn btn-primary" href="../../../../REMKB.WAAFH/">MathPreprints Paper (REMKB.WAAFH)</a>
+<a class="btn" href="https://github.com/david44hello/paper_albert-cyclic-generation-prime-seven/tree/v2/lean" target="_blank" rel="noopener noreferrer">Lean 4 Repository ↗</a>
+              </nav>
+
+              <div class="lean-article-body">
+                <p>Given two published textbook theorems from Philippe Gille and Tamás Szamuely (<em>Central Simple Algebras and Galois Cohomology</em>, Cambridge University Press, 2006) passed as explicit named hypotheses for Theorem A — cyclic generation in characteristic 7 and the Merkurjev–Suslin theorem for degree-7 symbol algebras over $L = F(\zeta_7)$ in characteristic $\neq 7$ — we have proved both main theorems (<strong>Theorem A</strong> and <strong>Theorem B</strong>) of Dave Goel&#x27;s (2026) paper <a href="https://mathpreprints.org/REMKB.WAAFH/" target="_blank" rel="noopener noreferrer">*Cyclic Algebras Generate the 7-Torsion of the Brauer Group of Every Field of Positive Characteristic*</a> in Lean 4, together with Lemmas 2.1, 2.2, 3.1, 4.1, and 5.1 and the Milnor $K_2$ descent step. Seven of the eight audited declarations — including Theorem B, all Section 6 Galois cohomology descent, and all Milnor $K_2$ descent steps — assume no cited results at all, and every declaration uses only Lean&#x27;s three standard axioms (<code>propext</code>, <code>Classical.choice</code>, and <code>Quot.sound</code>).</p>
+<p>Albert asked in the 1930s whether cyclic algebras generate the torsion of the Brauer group of an arbitrary field. For the 7-torsion subgroup in positive characteristic without assuming a primitive 7th root of unity in the ground field $F$, descending from the sextic cyclotomic extension $L = F(\zeta_7)$ down to $F$ requires controlling symbols in Milnor $K$-theory modulo 7. Dave Goel&#x27;s (2026) paper establishes that generation in full generality for every field of positive characteristic by proving a new Milnor $K_2$ descent theorem for degree-6 extensions generated by a finite subfield (Theorem B) and pairing it with Galois cohomology descent to obtain Theorem A.</p>
+<h2>What the Lean proof establishes</h2>
+<p>All <strong>8 audited declarations</strong> in <code>CLAIM_MAP.tsv</code> (7 free of outside hypotheses, 1 taking two named textbook hypotheses) use only Lean&#x27;s three standard axioms (<code>propext</code>, <code>Classical.choice</code>, <code>Quot.sound</code>). Both main theorems (<code>AlbertCyclicSeven.theorem_A</code> and <code>AlbertCyclicSeven.theorem_B</code>) are verified in <code>RegistryChallenge.lean</code> using <code>lake comparator</code> with the independent Rust kernel <code>nanoda</code> (0.4.32):</p>
+<ul><li><strong>Theorem A (<code>AlbertCyclicSeven.theorem_A</code>, given 2 textbook hypotheses):</strong> For every field $F$ of prime characteristic $p$ and every central simple $F$-algebra $A$, assuming <code>CharSevenCyclicGeneration</code> (Gille–Szamuely 2006, Theorem 9.1.4, in characteristic 7) and <code>MerkurjevSuslinSeven</code> (Gille–Szamuely 2006, Theorem 8.6.5, over $L = F(\zeta_7)$), the 7-fold tensor power $A^{\otimes 7}$ is Brauer equivalent to $F$ if and only if $A$ is Brauer equivalent to a finite tensor product of degree-7 cyclic algebras over $F$. All Section 6 Galois cohomology descent — Kummer theory, the 7-torsion Brauer–cohomology identification, restriction–corestriction, the cup-product projection formula, and cyclic/symbol algebra cup-product bridges — is proved in Lean using an unmodified vendored slice of the Apache-2.0 Tau Ceti library.</li><li><strong>Theorem B (<code>AlbertCyclicSeven.theorem_B</code>, no cited hypotheses):</strong> For any field $F$ of odd prime characteristic $p \neq 2$ and any degree-6 extension $L = F(k&#x27;)$ generated by a finite subfield $k&#x27;$, and every prime $\ell &gt; 3$ (including $\ell = p$), the quotient $K_2^M(L)/\ell$ is generated by symbols $\{a, z\}$ with $a \in F^\times$ and $z \in L^\times$.</li><li><strong>Milnor $K_2$ descent step &amp; supporting lemmas (no cited hypotheses):</strong> <code>theorem_A_K2_step</code> (Milnor $K_2$ descent modulo 7 for $L = F(\zeta_7)$ in characteristic $p \neq 7$), plus Lemmas 2.1, 2.2, 3.1, 4.1, and 5.1 (<code>GL_2(k)</code> generation by torus and dilation matrices).</li><li><strong>Non-vacuity checks (<code>Proofs/Section6Consistency.lean</code>):</strong> Both named textbook hypotheses on Theorem A are explicitly proved satisfiable on concrete fields (<code>ZMod 7</code> and extensions of <code>ZMod 2</code> by a primitive 7th root of unity).</li></ul>
+<h2>Exact scope note</h2>
+<ul><li><strong>Cited textbook hypotheses (Theorem A only):</strong> Theorem A takes <code>CharSevenCyclicGeneration</code> and <code>MerkurjevSuslinSeven</code> from P. Gille and T. Szamuely, <em>Central Simple Algebras and Galois Cohomology</em> (Cambridge University Press, 2006) as explicit named hypotheses. Seven of the eight audited declarations (including Theorem B, <code>theorem_A_K2_step</code>, and Lemmas 2.1, 2.2, 3.1, 4.1, and 5.1) take no cited hypotheses.</li><li><strong>Not formalized:</strong> The remark after Theorem B that in characteristic 2 the 7th cyclotomic extension already has degree dividing 3 (the Lean proof of <code>theorem_A_K2_step</code> uses only that this degree is at most 3), and the closing remarks that the descent steps of Sections 2–4 apply to any cyclic sextic extension in characteristic $\neq 2$ together with the comparison with characteristic zero. Lemmas 2.2 and 4.1 are stated and proved in the setting of Theorem B. See <code>WHAT_TO_READ.md</code> and <code>CLAIM_MAP.tsv</code> in the repository for the complete statement map.</li></ul>
+<h2>Links</h2>
+<ul><li><strong>Preprint &amp; Permanent Record:</strong> <a href="https://mathpreprints.org/REMKB.WAAFH/" target="_blank" rel="noopener noreferrer">Dave Goel (2026) — MathPreprints  TOK0 </a></li><li><strong>Lean Source (<code>v2</code> / <code>main</code>):</strong> <a href="https://github.com/david44hello/paper_albert-cyclic-generation-prime-seven/tree/v2/lean" target="_blank" rel="noopener noreferrer">github.com/david44hello/paper_albert-cyclic-generation-prime-seven/tree/v2/lean</a></li></ul>
+              </div>
+            </section>
+          </div>
+
+          <aside class="record-sidebar">
+            <section class="side-card">
+              <h2>Verification Details</h2>
+              <dl class="identifier-list">
+                <div class="identifier-row"><dt>Published</dt><dd>Dec 24, 2026 (2026-12-24)</dd></div>
+<div class="identifier-row"><dt>Scope</dt><dd><strong>Main Theorems Verified (Given 2 Textbook Results)</strong></dd></div>
+<div class="identifier-row"><dt>Paper</dt><dd><a href="../../../../REMKB.WAAFH/">Cyclic Algebras Generate the 7-Torsion of the Brauer Group of Every Field of Positive Characteristic</a></dd></div>
+<div class="identifier-row"><dt>Master ID</dt><dd><a href="../../../../REMKB.WAAFH/">REMKB.WAAFH</a></dd></div>
+<div class="identifier-row"><dt>Paper Authors</dt><dd>Dave Goel</dd></div>
+<div class="identifier-row"><dt>Lean 4 Code</dt><dd><a href="https://github.com/david44hello/paper_albert-cyclic-generation-prime-seven/tree/v2/lean" target="_blank" rel="noopener noreferrer">david44hello/paper_albert-cyclic-generation-prime-seven ↗</a></dd></div>
+<div class="identifier-row"><dt>Verification</dt><dd>lake comparator (nanoda 0.4.32) · 8 audited / 2 compared theorems · Lean&#x27;s 3 standard axioms only</dd></div>
+              </dl>
+              <div class="citation-actions">
+                <button class="btn btn-primary btn-sm" type="button" data-copy-text="https://mathpreprints.org/u/davegoel/lean/cyclic-algebras-7-torsion-brauer-group/">Copy Post URL</button>
+                <a class="btn btn-sm" href="../../../../u/davegoel/lean/">All Lean Posts</a>
+              </div>
+            </section>
+          </aside>
+        </div>
+      </article>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="shell site-footer-inner">
+      <span>Permanent URL: <a href="https://mathpreprints.org/u/davegoel/lean/cyclic-algebras-7-torsion-brauer-group/">https://mathpreprints.org/u/davegoel/lean/cyclic-algebras-7-torsion-brauer-group/</a></span>
+      <span><a href="../../../../u/davegoel/lean/feed.xml">RSS Feed</a> · Updated Dec 24, 2026</span>
+    </div>
+  </footer>
+
+  <script src="../../../../assets/app.js?v=56f8e504" defer></script>
+</body>
+</html>
