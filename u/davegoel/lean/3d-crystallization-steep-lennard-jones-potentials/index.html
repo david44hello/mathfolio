@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Lean 4 Proof, Given Cited Results: Dave Goel&#x27;s (2026) 3D Crystallization Proved for Steep Lennard-Jones Potentials; Pressure Flips Hexagonal Crystals to Cubic · Lean Blog · MathPreprints</title>
+  <meta name="description" content="Given ten published sphere-packing and Riesz-energy theorems (Hales, Schütte–van der Waerden, Borodachov–Hardin–Saff), we have proved all 6 compared statements (Theorems 1.1, 1.2, 1.3 in 3 parts, and 6.1) of Dave Goel&#x27;s (2026) 3D crystallization paper in Lean 4 (lake comparator + nanoda 0.4.32, Palomar verified).">
+  <link rel="canonical" href="https://mathpreprints.org/u/davegoel/lean/3d-crystallization-steep-lennard-jones-potentials/">
+  <link rel="alternate" type="application/rss+xml" title="Dave Goel — Lean Blog RSS" href="https://mathpreprints.org/u/davegoel/lean/feed.xml">
+  <meta property="og:site_name" content="MathPreprints">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Lean 4 Proof, Given Cited Results: Dave Goel&#x27;s (2026) 3D Crystallization Proved for Steep Lennard-Jones Potentials; Pressure Flips Hexagonal Crystals to Cubic · Lean Blog · MathPreprints">
+  <meta property="og:description" content="Given ten published sphere-packing and Riesz-energy theorems (Hales, Schütte–van der Waerden, Borodachov–Hardin–Saff), we have proved all 6 compared statements (Theorems 1.1, 1.2, 1.3 in 3 parts, and 6.1) of Dave Goel&#x27;s (2026) 3D crystallization paper in Lean 4 (lake comparator + nanoda 0.4.32, Palomar verified).">
+  <meta property="og:url" content="https://mathpreprints.org/u/davegoel/lean/3d-crystallization-steep-lennard-jones-potentials/">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Lean 4 Proof, Given Cited Results: Dave Goel&#x27;s (2026) 3D Crystallization Proved for Steep Lennard-Jones Potentials; Pressure Flips Hexagonal Crystals to Cubic · Lean Blog · MathPreprints">
+  <meta name="twitter:description" content="Given ten published sphere-packing and Riesz-energy theorems (Hales, Schütte–van der Waerden, Borodachov–Hardin–Saff), we have proved all 6 compared statements (Theorems 1.1, 1.2, 1.3 in 3 parts, and 6.1) of Dave Goel&#x27;s (2026) 3D crystallization paper in Lean 4 (lake comparator + nanoda 0.4.32, Palomar verified).">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","headline":"Lean 4 Proof, Given Cited Results: Dave Goel's (2026) 3D Crystallization Proved for Steep Lennard-Jones Potentials; Pressure Flips Hexagonal Crystals to Cubic","description":"Given ten published sphere-packing and Riesz-energy theorems (Hales, Schütte–van der Waerden, Borodachov–Hardin–Saff), we have proved all 6 compared statements (Theorems 1.1, 1.2, 1.3 in 3 parts, and 6.1) of Dave Goel's (2026) 3D crystallization paper in Lean 4 (lake comparator + nanoda 0.4.32, Palomar verified).","datePublished":"2026-12-24","dateModified":"2026-12-24","url":"https://mathpreprints.org/u/davegoel/lean/3d-crystallization-steep-lennard-jones-potentials/","mainEntityOfPage":{"@type":"WebPage","@id":"https://mathpreprints.org/u/davegoel/lean/3d-crystallization-steep-lennard-jones-potentials/"},"author":{"@type":"Person","name":"Dave Goel","url":"https://mathpreprints.org/u/davegoel/"},"publisher":{"@type":"Organization","name":"MathPreprints","url":"https://mathpreprints.org/"},"keywords":"Mathematical Physics, Crystallization, Sphere Packing, Lean 4, Dave Goel","about":{"@type":"ScholarlyArticle","name":"3D Crystallization Proved for Steep Lennard-Jones Potentials; Pressure Flips Hexagonal Crystals to Cubic","url":"https://mathpreprints.org/KCQDP.UZVMJ/"}}</script>
+  <link rel="icon" href="../../../../assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../../../../assets/style.css?v=9baf43dd">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="shell site-header-inner">
+      <a class="wordmark" href="../../../../" aria-label="MathPreprints home">
+        <span>MATHPREPRINTS</span><span class="wordmark-accent">.org</span>
+      </a>
+      <nav class="site-nav" aria-label="Primary navigation">
+        <a href="../../../../">Researchers</a>
+        <a href="../../../../u/davegoel/">Dave Goel</a>
+        <a href="../../../../u/davegoel/lean/" aria-current="page">Lean Blog</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="record-page" id="main-content" tabindex="-1">
+    <div class="shell">
+      <div class="up-nav-row">
+        <a class="btn-up" href="../../../../u/davegoel/lean/">↑ Back to Lean Blog</a>
+        <nav class="breadcrumbs" aria-label="Breadcrumb">
+          <a href="../../../../">MathPreprints</a>
+          <span class="sep">/</span>
+          <a href="../../../../u/davegoel/">Dave Goel</a>
+          <span class="sep">/</span>
+          <a href="../../../../u/davegoel/lean/">Lean Blog</a>
+          <span class="sep">/</span>
+          <span>3d-crystallization-steep-lennard-jones-potentials</span>
+        </nav>
+      </div>
+
+      <article class="lean-article-shell">
+        <header class="record-header-card">
+          <div class="master-id-bar">
+            <div class="lean-post-badges">
+              <span class="pill pill-live"><span class="pill-dot" aria-hidden="true"></span>Verified Proof</span><span class="pill pill-lean">6 Main Statements Verified (Given Cited Results)</span>
+            </div>
+            <div class="master-id-actions">
+              <button class="btn btn-sm" type="button" data-copy-text="https://mathpreprints.org/u/davegoel/lean/3d-crystallization-steep-lennard-jones-potentials/">Copy Post URL</button>
+              <a class="btn btn-sm" href="../../../../u/davegoel/lean/feed.xml">RSS</a>
+            </div>
+          </div>
+
+          <h1>Lean 4 Proof, Given Cited Results: Dave Goel&#x27;s (2026) 3D Crystallization Proved for Steep Lennard-Jones Potentials; Pressure Flips Hexagonal Crystals to Cubic</h1>
+
+          <div class="tag-row">
+            <span class="tag">Mathematical Physics</span><span class="tag">Crystallization</span><span class="tag">Sphere Packing</span><span class="tag">Lean 4</span><span class="tag">Dave Goel</span>
+          </div>
+
+          <p class="record-meta-line">Published <strong>Dec 24, 2026</strong> <span aria-hidden="true">·</span> Paper by Dave Goel <span aria-hidden="true">·</span> lake comparator (nanoda 0.4.32) · 6 compared statements · Lean&#x27;s 3 standard axioms only</p>
+        </header>
+
+        <div class="record-layout">
+          <div class="record-primary">
+            <section class="paper-card lean-article-card">
+              <nav class="action-bar" aria-label="Proof and paper links">
+                <a class="btn btn-primary" href="../../../../KCQDP.UZVMJ/">MathPreprints Paper (KCQDP.UZVMJ)</a>
+<a class="btn" href="https://github.com/david44hello/paper_3d-steep-lennard-jones-crystallization/tree/v3/lean" target="_blank" rel="noopener noreferrer">Lean 4 Repository ↗</a>
+<a class="btn" href="https://palomar-registry.org/entry?id=PALOMAR-2026-12-22-000203&amp;version=1" target="_blank" rel="noopener noreferrer">Palomar Registry ↗</a>
+              </nav>
+
+              <div class="lean-article-body">
+                <p>Given ten published results passed as theorem inputs — seven packing-score facts from Hales (2005), Hales&#x27;s theorem on twelve-contact packings (2012), the 3D kissing-number bound of Schütte and van der Waerden (1953), and for the rectifiable-set part of Theorem 1.3 a Riesz-energy transfer theorem of Borodachov, Hardin, and Saff (2008) — we have proved <strong>all 6 compared statements</strong> (Theorems 1.1, 1.2, and 6.1, and Theorem 1.3 in three parts) of Dave Goel&#x27;s (2026) paper <a href="https://mathpreprints.org/KCQDP.UZVMJ/" target="_blank" rel="noopener noreferrer">*3D Crystallization Proved for Steep Lennard-Jones Potentials; Pressure Flips Hexagonal Crystals to Cubic*</a> in Lean 4. No step of this paper&#x27;s own arguments is assumed, all proofs use only Lean&#x27;s three standard axioms (<code>propext</code>, <code>Classical.choice</code>, and <code>Quot.sound</code>), every statement was checked independently with <code>lake comparator</code> and the Rust kernel <code>nanoda 0.4.32</code>, and the Palomar registry checked the proof in its own run (<a href="https://palomar-registry.org/entry?id=PALOMAR-2026-12-22-000203&amp;version=1" target="_blank" rel="noopener noreferrer"> TOK5 , version 1</a>).</p>
+<p>Why matter crystallizes into periodic lattices in three dimensions — and why close-packed hexagonal (HCP) and face-centered cubic (FCC) structures compete so tightly — is one of the deepest problems in mathematical physics. Dave Goel&#x27;s (2026) paper proves three-dimensional crystallization for steep Lennard-Jones pair potentials, establishing the full pressure phase diagram (where increasing pressure flips the optimal ground state from hexagonal close-packed to face-centered cubic), extending crystallization to unrestricted finite clusters, and proving universal optimal limits for Gaussian, inverse-power, and Riesz interaction energies.</p>
+<h2>What the Lean proof establishes</h2>
+<p>All <strong>6 compared statements</strong> in <code>RegistryChallenge.lean</code> (<code>0</code> without outside results, <code>6</code> given the ten named published inputs) speak directly about actual periodic point sets, infinite pair sums, finite clusters, and cubes in $\mathbb{R}^3$:</p>
+<ul><li><strong>Theorem 1.1 (<code>theorem_1_1</code>):</strong> The pressure phase diagram and quantitative interface bound at the transition pressure between HCP and FCC, proved given <code>ScoreFacts</code> and <code>ContactFacts</code>.</li><li><strong>Theorem 1.2 (<code>theorem_1_2</code>):</strong> Crystallization and local order for unrestricted finite clusters, proved given <code>ScoreFacts</code> and <code>ContactFacts</code>.</li><li><strong>Theorem 1.3 (<code>theorem_1_3_gaussian</code>, <code>theorem_1_3_power</code>, <code>theorem_1_3_riesz</code>):</strong> Steep-limit crystallization for Gaussian and inverse-power potentials (given <code>ScoreFacts</code> and <code>ContactFacts</code>) and for Riesz energies on compact rectifiable sets (also taking <code>RieszTransfer</code>).</li><li><strong>Theorem 6.1 (<code>theorem_6_1</code>):</strong> The quantitative periodic energy inequality with localized volume cuts, proved given <code>ScoreFacts</code> and <code>ContactFacts</code>.</li></ul>
+<h2>Exact scope note</h2>
+<p>All 6 compared statements take published theorems of other authors as explicit theorem hypotheses (not formalized in Lean and not custom Lean axioms): <code>ScoreFacts</code> (seven packing-score facts from Hales 2005: Theorems 1.7, 1.9, 6.4, and Lemmas 3.28, 5.9 with Definition 5.12, 5.17, 6.12), <code>ContactFacts</code> (Hales 2012, <code>arXiv:1209.6043</code>, Theorem 1; Schütte and van der Waerden 1953), and for the Riesz part of Theorem 1.3 <code>RieszTransfer</code> (Borodachov, Hardin, and Saff 2008, Theorem 1). No argument of this paper itself is assumed. Three minor misprints in the printed definitions of Hales (2005) are corrected in the Lean definitions and documented in <code>WHAT_TO_READ.md</code>.</p>
+<h2>Links</h2>
+<ul><li><strong>Preprint &amp; Permanent Record:</strong> <a href="https://mathpreprints.org/KCQDP.UZVMJ/" target="_blank" rel="noopener noreferrer">Dave Goel (2026) — MathPreprints  TOK0 </a></li><li><strong>Lean Source (<code>v3</code> / <code>main</code>):</strong> <a href="https://github.com/david44hello/paper_3d-steep-lennard-jones-crystallization/tree/v3/lean" target="_blank" rel="noopener noreferrer">github.com/david44hello/paper_3d-steep-lennard-jones-crystallization/tree/v3/lean</a></li><li><strong>Palomar Registry Entry:</strong> <a href="https://palomar-registry.org/entry?id=PALOMAR-2026-12-22-000203&amp;version=1" target="_blank" rel="noopener noreferrer">PALOMAR-2026-12-22-000203 (version 1)</a></li></ul>
+              </div>
+            </section>
+          </div>
+
+          <aside class="record-sidebar">
+            <section class="side-card">
+              <h2>Verification Details</h2>
+              <dl class="identifier-list">
+                <div class="identifier-row"><dt>Published</dt><dd>Dec 24, 2026 (2026-12-24)</dd></div>
+<div class="identifier-row"><dt>Scope</dt><dd><strong>6 Main Statements Verified (Given Cited Results)</strong></dd></div>
+<div class="identifier-row"><dt>Paper</dt><dd><a href="../../../../KCQDP.UZVMJ/">3D Crystallization Proved for Steep Lennard-Jones Potentials; Pressure Flips Hexagonal Crystals to Cubic</a></dd></div>
+<div class="identifier-row"><dt>Master ID</dt><dd><a href="../../../../KCQDP.UZVMJ/">KCQDP.UZVMJ</a></dd></div>
+<div class="identifier-row"><dt>Paper Authors</dt><dd>Dave Goel</dd></div>
+<div class="identifier-row"><dt>Lean 4 Code</dt><dd><a href="https://github.com/david44hello/paper_3d-steep-lennard-jones-crystallization/tree/v3/lean" target="_blank" rel="noopener noreferrer">david44hello/paper_3d-steep-lennard-jones-crystallization ↗</a></dd></div>
+<div class="identifier-row"><dt>Palomar Registry</dt><dd><a href="https://palomar-registry.org/entry?id=PALOMAR-2026-12-22-000203&amp;version=1" target="_blank" rel="noopener noreferrer">PALOMAR-2026-12-22-000203 ↗</a></dd></div>
+<div class="identifier-row"><dt>Verification</dt><dd>lake comparator (nanoda 0.4.32) · 6 compared statements · Lean&#x27;s 3 standard axioms only</dd></div>
+              </dl>
+              <div class="citation-actions">
+                <button class="btn btn-primary btn-sm" type="button" data-copy-text="https://mathpreprints.org/u/davegoel/lean/3d-crystallization-steep-lennard-jones-potentials/">Copy Post URL</button>
+                <a class="btn btn-sm" href="../../../../u/davegoel/lean/">All Lean Posts</a>
+              </div>
+            </section>
+          </aside>
+        </div>
+      </article>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="shell site-footer-inner">
+      <span>Permanent URL: <a href="https://mathpreprints.org/u/davegoel/lean/3d-crystallization-steep-lennard-jones-potentials/">https://mathpreprints.org/u/davegoel/lean/3d-crystallization-steep-lennard-jones-potentials/</a></span>
+      <span><a href="../../../../u/davegoel/lean/feed.xml">RSS Feed</a> · Updated Dec 24, 2026</span>
+    </div>
+  </footer>
+
+  <script src="../../../../assets/app.js?v=56f8e504" defer></script>
+</body>
+</html>

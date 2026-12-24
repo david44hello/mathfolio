@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Lean 4 Proof, Given Cited Results: Dave Goel&#x27;s (2026) Unforced 3D Navier-Stokes Splits Almost Every Finite-Energy Flow Into Infinitely Many Solutions · Lean Blog · MathPreprints</title>
+  <meta name="description" content="Given the self-similar profile preprint of Cadiot, Ionescu, Jia, and Palasek (2026), we have proved Theorem 1.1, Corollary 7.1, and 15 compared statements of Dave Goel&#x27;s (2026) unforced 3D Navier-Stokes non-uniqueness paper in Lean 4 (3 free, 12 given the profile; lake comparator + nanoda 0.4.32, Palomar verified).">
+  <link rel="canonical" href="https://mathpreprints.org/u/davegoel/lean/unforced-3d-navier-stokes-prevalent-nonuniqueness/">
+  <link rel="alternate" type="application/rss+xml" title="Dave Goel — Lean Blog RSS" href="https://mathpreprints.org/u/davegoel/lean/feed.xml">
+  <meta property="og:site_name" content="MathPreprints">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Lean 4 Proof, Given Cited Results: Dave Goel&#x27;s (2026) Unforced 3D Navier-Stokes Splits Almost Every Finite-Energy Flow Into Infinitely Many Solutions · Lean Blog · MathPreprints">
+  <meta property="og:description" content="Given the self-similar profile preprint of Cadiot, Ionescu, Jia, and Palasek (2026), we have proved Theorem 1.1, Corollary 7.1, and 15 compared statements of Dave Goel&#x27;s (2026) unforced 3D Navier-Stokes non-uniqueness paper in Lean 4 (3 free, 12 given the profile; lake comparator + nanoda 0.4.32, Palomar verified).">
+  <meta property="og:url" content="https://mathpreprints.org/u/davegoel/lean/unforced-3d-navier-stokes-prevalent-nonuniqueness/">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Lean 4 Proof, Given Cited Results: Dave Goel&#x27;s (2026) Unforced 3D Navier-Stokes Splits Almost Every Finite-Energy Flow Into Infinitely Many Solutions · Lean Blog · MathPreprints">
+  <meta name="twitter:description" content="Given the self-similar profile preprint of Cadiot, Ionescu, Jia, and Palasek (2026), we have proved Theorem 1.1, Corollary 7.1, and 15 compared statements of Dave Goel&#x27;s (2026) unforced 3D Navier-Stokes non-uniqueness paper in Lean 4 (3 free, 12 given the profile; lake comparator + nanoda 0.4.32, Palomar verified).">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","headline":"Lean 4 Proof, Given Cited Results: Dave Goel's (2026) Unforced 3D Navier-Stokes Splits Almost Every Finite-Energy Flow Into Infinitely Many Solutions","description":"Given the self-similar profile preprint of Cadiot, Ionescu, Jia, and Palasek (2026), we have proved Theorem 1.1, Corollary 7.1, and 15 compared statements of Dave Goel's (2026) unforced 3D Navier-Stokes non-uniqueness paper in Lean 4 (3 free, 12 given the profile; lake comparator + nanoda 0.4.32, Palomar verified).","datePublished":"2026-12-24","dateModified":"2026-12-24","url":"https://mathpreprints.org/u/davegoel/lean/unforced-3d-navier-stokes-prevalent-nonuniqueness/","mainEntityOfPage":{"@type":"WebPage","@id":"https://mathpreprints.org/u/davegoel/lean/unforced-3d-navier-stokes-prevalent-nonuniqueness/"},"author":{"@type":"Person","name":"Dave Goel","url":"https://mathpreprints.org/u/davegoel/"},"publisher":{"@type":"Organization","name":"MathPreprints","url":"https://mathpreprints.org/"},"keywords":"Partial Differential Equations, Fluid Dynamics, Navier-Stokes, Lean 4, Dave Goel","about":{"@type":"ScholarlyArticle","name":"Unforced 3D Navier-Stokes Splits Almost Every Finite-Energy Flow Into Infinitely Many Solutions","url":"https://mathpreprints.org/SONAR.MPHAI/"}}</script>
+  <link rel="icon" href="../../../../assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../../../../assets/style.css?v=9baf43dd">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="shell site-header-inner">
+      <a class="wordmark" href="../../../../" aria-label="MathPreprints home">
+        <span>MATHPREPRINTS</span><span class="wordmark-accent">.org</span>
+      </a>
+      <nav class="site-nav" aria-label="Primary navigation">
+        <a href="../../../../">Researchers</a>
+        <a href="../../../../u/davegoel/">Dave Goel</a>
+        <a href="../../../../u/davegoel/lean/" aria-current="page">Lean Blog</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="record-page" id="main-content" tabindex="-1">
+    <div class="shell">
+      <div class="up-nav-row">
+        <a class="btn-up" href="../../../../u/davegoel/lean/">↑ Back to Lean Blog</a>
+        <nav class="breadcrumbs" aria-label="Breadcrumb">
+          <a href="../../../../">MathPreprints</a>
+          <span class="sep">/</span>
+          <a href="../../../../u/davegoel/">Dave Goel</a>
+          <span class="sep">/</span>
+          <a href="../../../../u/davegoel/lean/">Lean Blog</a>
+          <span class="sep">/</span>
+          <span>unforced-3d-navier-stokes-prevalent-nonuniqueness</span>
+        </nav>
+      </div>
+
+      <article class="lean-article-shell">
+        <header class="record-header-card">
+          <div class="master-id-bar">
+            <div class="lean-post-badges">
+              <span class="pill pill-live"><span class="pill-dot" aria-hidden="true"></span>Verified Proof</span><span class="pill pill-lean">15 Statements Verified (Given Cited Preprint)</span>
+            </div>
+            <div class="master-id-actions">
+              <button class="btn btn-sm" type="button" data-copy-text="https://mathpreprints.org/u/davegoel/lean/unforced-3d-navier-stokes-prevalent-nonuniqueness/">Copy Post URL</button>
+              <a class="btn btn-sm" href="../../../../u/davegoel/lean/feed.xml">RSS</a>
+            </div>
+          </div>
+
+          <h1>Lean 4 Proof, Given Cited Results: Dave Goel&#x27;s (2026) Unforced 3D Navier-Stokes Splits Almost Every Finite-Energy Flow Into Infinitely Many Solutions</h1>
+
+          <div class="tag-row">
+            <span class="tag">Partial Differential Equations</span><span class="tag">Fluid Dynamics</span><span class="tag">Navier-Stokes</span><span class="tag">Lean 4</span><span class="tag">Dave Goel</span>
+          </div>
+
+          <p class="record-meta-line">Published <strong>Dec 24, 2026</strong> <span aria-hidden="true">·</span> Paper by Dave Goel <span aria-hidden="true">·</span> lake comparator (nanoda 0.4.32) · 15 compared statements (3 free, 12 cited) · Lean&#x27;s 3 standard axioms only</p>
+        </header>
+
+        <div class="record-layout">
+          <div class="record-primary">
+            <section class="paper-card lean-article-card">
+              <nav class="action-bar" aria-label="Proof and paper links">
+                <a class="btn btn-primary" href="../../../../SONAR.MPHAI/">MathPreprints Paper (SONAR.MPHAI)</a>
+<a class="btn" href="https://github.com/david44hello/paper_prevalent_3d_navier_stokes_nonuniqueness/tree/v5/lean" target="_blank" rel="noopener noreferrer">Lean 4 Repository ↗</a>
+<a class="btn" href="https://palomar-registry.org/entry?id=PALOMAR-2026-12-22-000129&amp;version=2" target="_blank" rel="noopener noreferrer">Palomar Registry ↗</a>
+              </nav>
+
+              <div class="lean-article-body">
+                <p>Given one cited preprint passed as a theorem input — the self-similar profile of Cadiot, Ionescu, Jia, and Palasek (2026, <code>arXiv:2611.27984v1</code>) — we have proved <strong>Theorem 1.1, Corollary 7.1, Lemmas 3.1 and 4.1, Proposition 5.1, and the main steps of Sections 2, 3, 6, and 7</strong> of Dave Goel&#x27;s (2026) paper <a href="https://mathpreprints.org/SONAR.MPHAI/" target="_blank" rel="noopener noreferrer">*Unforced 3D Navier-Stokes Splits Almost Every Finite-Energy Flow Into Infinitely Many Solutions*</a> in Lean 4 for global suitable Leray–Hopf solutions on $\mathbb{R}^3$. Across <strong>15 compared statements</strong> checked independently with <code>lake comparator</code> and the Rust kernel <code>nanoda 0.4.32</code>, 3 statements are proved with no outside result and 12 rest on that single cited profile input, with no step of this paper assumed and using only Lean&#x27;s three standard axioms (<code>propext</code>, <code>Classical.choice</code>, and <code>Quot.sound</code>). The Palomar registry checked the proof in its own run (<a href="https://palomar-registry.org/entry?id=PALOMAR-2026-12-22-000129&amp;version=2" target="_blank" rel="noopener noreferrer"> TOK6 , version 2</a>).</p>
+<p>Whether three-dimensional unforced Navier–Stokes solutions are unique for typical finite-energy initial velocities is one of the central open questions in fluid dynamics. Building on the self-similar non-uniqueness profile of Cadiot, Ionescu, Jia, and Palasek (2026), Dave Goel&#x27;s (2026) paper shows that non-uniqueness is not merely an isolated pathology: perturbing almost any finite-energy velocity field by an arbitrarily small localized field splits the evolution into a continuum of distinct global suitable Leray–Hopf solutions with infinite Hausdorff dimension, leaving uniqueness on a Haar-null exceptional set.</p>
+<h2>What the Lean proof establishes</h2>
+<p>All <strong>15 compared statements</strong> in <code>RegistryChallenge.lean</code> are stated for actual global suitable Leray–Hopf solutions on $\mathbb{R}^3$ and verified with <code>lake comparator</code> and <code>nanoda 0.4.32</code>:</p>
+<ul><li><strong>3 statements proved with no outside result:</strong> The Section 2 curl identity, the Section 6 strong initial attainment from the weak limit and norm bound, and the Section 6 almost-everywhere centered bound.</li><li><strong>12 statements proved given <code>CIJPProfileData</code> (Cadiot, Ionescu, Jia, and Palasek 2026, <code>arXiv:2611.27984v1</code>):</strong> The Section 2 localization and defect bound, the Section 3 spectral split and expanding norm, Lemmas 3.1 and 4.1, Proposition 5.1, the Section 6 passage to suitable Leray–Hopf solutions, four statements for Theorem 1.1 and its consequences (every qualifying center, almost every center, Haar nullity, and density), the Section 7 separation and Hausdorff-dimension lower bound, and Corollary 7.1.</li></ul>
+<h2>Exact scope note</h2>
+<p>The single outside input is <code>CIJPProfileData</code>, capturing the consequences stated in Cadiot, Ionescu, Jia, and Palasek (2026, <code>arXiv:2611.27984v1</code>, Proposition 1.2, Lemma 2.10, formulas (2.89)–(2.91), and Section 2.5), passed as an explicit theorem hypothesis (not formalized in Lean and not a custom Lean axiom). No step of this paper&#x27;s own proof is assumed. In Theorem 1.1(c), &quot;at most one solution&quot; is formalized for suitable Leray–Hopf solutions (the one-step passage to all Leray–Hopf solutions is not a Lean statement). See <code>WHAT_TO_READ.md</code>, <code>AUDIT_NOTES.md</code>, and <code>CLAIM_MAP.tsv</code> in the repository for the full statement-by-statement map.</p>
+<h2>Links</h2>
+<ul><li><strong>Preprint &amp; Permanent Record:</strong> <a href="https://mathpreprints.org/SONAR.MPHAI/" target="_blank" rel="noopener noreferrer">Dave Goel (2026) — MathPreprints  TOK0 </a></li><li><strong>Lean Source (<code>v5</code> / <code>main</code>):</strong> <a href="https://github.com/david44hello/paper_prevalent_3d_navier_stokes_nonuniqueness/tree/v5/lean" target="_blank" rel="noopener noreferrer">github.com/david44hello/paper_prevalent_3d_navier_stokes_nonuniqueness/tree/v5/lean</a></li><li><strong>Palomar Registry Entry:</strong> <a href="https://palomar-registry.org/entry?id=PALOMAR-2026-12-22-000129&amp;version=2" target="_blank" rel="noopener noreferrer">PALOMAR-2026-12-22-000129 (version 2)</a></li></ul>
+              </div>
+            </section>
+          </div>
+
+          <aside class="record-sidebar">
+            <section class="side-card">
+              <h2>Verification Details</h2>
+              <dl class="identifier-list">
+                <div class="identifier-row"><dt>Published</dt><dd>Dec 24, 2026 (2026-12-24)</dd></div>
+<div class="identifier-row"><dt>Scope</dt><dd><strong>15 Statements Verified (Given Cited Preprint)</strong></dd></div>
+<div class="identifier-row"><dt>Paper</dt><dd><a href="../../../../SONAR.MPHAI/">Unforced 3D Navier-Stokes Splits Almost Every Finite-Energy Flow Into Infinitely Many Solutions</a></dd></div>
+<div class="identifier-row"><dt>Master ID</dt><dd><a href="../../../../SONAR.MPHAI/">SONAR.MPHAI</a></dd></div>
+<div class="identifier-row"><dt>Paper Authors</dt><dd>Dave Goel</dd></div>
+<div class="identifier-row"><dt>Lean 4 Code</dt><dd><a href="https://github.com/david44hello/paper_prevalent_3d_navier_stokes_nonuniqueness/tree/v5/lean" target="_blank" rel="noopener noreferrer">david44hello/paper_prevalent_3d_navier_stokes_nonuniqueness ↗</a></dd></div>
+<div class="identifier-row"><dt>Palomar Registry</dt><dd><a href="https://palomar-registry.org/entry?id=PALOMAR-2026-12-22-000129&amp;version=2" target="_blank" rel="noopener noreferrer">PALOMAR-2026-12-22-000129 ↗</a></dd></div>
+<div class="identifier-row"><dt>Verification</dt><dd>lake comparator (nanoda 0.4.32) · 15 compared statements (3 free, 12 cited) · Lean&#x27;s 3 standard axioms only</dd></div>
+              </dl>
+              <div class="citation-actions">
+                <button class="btn btn-primary btn-sm" type="button" data-copy-text="https://mathpreprints.org/u/davegoel/lean/unforced-3d-navier-stokes-prevalent-nonuniqueness/">Copy Post URL</button>
+                <a class="btn btn-sm" href="../../../../u/davegoel/lean/">All Lean Posts</a>
+              </div>
+            </section>
+          </aside>
+        </div>
+      </article>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="shell site-footer-inner">
+      <span>Permanent URL: <a href="https://mathpreprints.org/u/davegoel/lean/unforced-3d-navier-stokes-prevalent-nonuniqueness/">https://mathpreprints.org/u/davegoel/lean/unforced-3d-navier-stokes-prevalent-nonuniqueness/</a></span>
+      <span><a href="../../../../u/davegoel/lean/feed.xml">RSS Feed</a> · Updated Dec 24, 2026</span>
+    </div>
+  </footer>
+
+  <script src="../../../../assets/app.js?v=56f8e504" defer></script>
+</body>
+</html>

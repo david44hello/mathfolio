@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Lean 4 Proof, Given Cited Results: Dave Goel&#x27;s (2026) Any Magnetic Field Opens a 3D Ising Mass Gap and Pins Down Critical Exponents · Lean Blog · MathPreprints</title>
+  <meta name="description" content="Given six printed results of T. C. Huang passed as theorem inputs, we have proved all 7 compared statements of Dave Goel&#x27;s (2026) 3D Ising magnetic-field mass-gap paper in Lean 4 for the nearest-neighbor Ising model on Z^3 at its critical coupling (lake comparator + nanoda 0.4.32, Palomar verified).">
+  <link rel="canonical" href="https://mathpreprints.org/u/davegoel/lean/3d-ising-magnetic-field-mass-gap/">
+  <link rel="alternate" type="application/rss+xml" title="Dave Goel — Lean Blog RSS" href="https://mathpreprints.org/u/davegoel/lean/feed.xml">
+  <meta property="og:site_name" content="MathPreprints">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Lean 4 Proof, Given Cited Results: Dave Goel&#x27;s (2026) Any Magnetic Field Opens a 3D Ising Mass Gap and Pins Down Critical Exponents · Lean Blog · MathPreprints">
+  <meta property="og:description" content="Given six printed results of T. C. Huang passed as theorem inputs, we have proved all 7 compared statements of Dave Goel&#x27;s (2026) 3D Ising magnetic-field mass-gap paper in Lean 4 for the nearest-neighbor Ising model on Z^3 at its critical coupling (lake comparator + nanoda 0.4.32, Palomar verified).">
+  <meta property="og:url" content="https://mathpreprints.org/u/davegoel/lean/3d-ising-magnetic-field-mass-gap/">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Lean 4 Proof, Given Cited Results: Dave Goel&#x27;s (2026) Any Magnetic Field Opens a 3D Ising Mass Gap and Pins Down Critical Exponents · Lean Blog · MathPreprints">
+  <meta name="twitter:description" content="Given six printed results of T. C. Huang passed as theorem inputs, we have proved all 7 compared statements of Dave Goel&#x27;s (2026) 3D Ising magnetic-field mass-gap paper in Lean 4 for the nearest-neighbor Ising model on Z^3 at its critical coupling (lake comparator + nanoda 0.4.32, Palomar verified).">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","headline":"Lean 4 Proof, Given Cited Results: Dave Goel's (2026) Any Magnetic Field Opens a 3D Ising Mass Gap and Pins Down Critical Exponents","description":"Given six printed results of T. C. Huang passed as theorem inputs, we have proved all 7 compared statements of Dave Goel's (2026) 3D Ising magnetic-field mass-gap paper in Lean 4 for the nearest-neighbor Ising model on Z^3 at its critical coupling (lake comparator + nanoda 0.4.32, Palomar verified).","datePublished":"2026-12-24","dateModified":"2026-12-24","url":"https://mathpreprints.org/u/davegoel/lean/3d-ising-magnetic-field-mass-gap/","mainEntityOfPage":{"@type":"WebPage","@id":"https://mathpreprints.org/u/davegoel/lean/3d-ising-magnetic-field-mass-gap/"},"author":{"@type":"Person","name":"Dave Goel","url":"https://mathpreprints.org/u/davegoel/"},"publisher":{"@type":"Organization","name":"MathPreprints","url":"https://mathpreprints.org/"},"keywords":"Mathematical Physics, Statistical Mechanics, 3D Ising Model, Lean 4, Dave Goel","about":{"@type":"ScholarlyArticle","name":"Any Magnetic Field Opens a 3D Ising Mass Gap and Pins Down Critical Exponents","url":"https://mathpreprints.org/UUQMY.WFWUT/"}}</script>
+  <link rel="icon" href="../../../../assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../../../../assets/style.css?v=9baf43dd">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="shell site-header-inner">
+      <a class="wordmark" href="../../../../" aria-label="MathPreprints home">
+        <span>MATHPREPRINTS</span><span class="wordmark-accent">.org</span>
+      </a>
+      <nav class="site-nav" aria-label="Primary navigation">
+        <a href="../../../../">Researchers</a>
+        <a href="../../../../u/davegoel/">Dave Goel</a>
+        <a href="../../../../u/davegoel/lean/" aria-current="page">Lean Blog</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="record-page" id="main-content" tabindex="-1">
+    <div class="shell">
+      <div class="up-nav-row">
+        <a class="btn-up" href="../../../../u/davegoel/lean/">↑ Back to Lean Blog</a>
+        <nav class="breadcrumbs" aria-label="Breadcrumb">
+          <a href="../../../../">MathPreprints</a>
+          <span class="sep">/</span>
+          <a href="../../../../u/davegoel/">Dave Goel</a>
+          <span class="sep">/</span>
+          <a href="../../../../u/davegoel/lean/">Lean Blog</a>
+          <span class="sep">/</span>
+          <span>3d-ising-magnetic-field-mass-gap</span>
+        </nav>
+      </div>
+
+      <article class="lean-article-shell">
+        <header class="record-header-card">
+          <div class="master-id-bar">
+            <div class="lean-post-badges">
+              <span class="pill pill-live"><span class="pill-dot" aria-hidden="true"></span>Verified Proof</span><span class="pill pill-lean">7 Main Statements Verified (Given Cited Results)</span>
+            </div>
+            <div class="master-id-actions">
+              <button class="btn btn-sm" type="button" data-copy-text="https://mathpreprints.org/u/davegoel/lean/3d-ising-magnetic-field-mass-gap/">Copy Post URL</button>
+              <a class="btn btn-sm" href="../../../../u/davegoel/lean/feed.xml">RSS</a>
+            </div>
+          </div>
+
+          <h1>Lean 4 Proof, Given Cited Results: Dave Goel&#x27;s (2026) Any Magnetic Field Opens a 3D Ising Mass Gap and Pins Down Critical Exponents</h1>
+
+          <div class="tag-row">
+            <span class="tag">Mathematical Physics</span><span class="tag">Statistical Mechanics</span><span class="tag">3D Ising Model</span><span class="tag">Lean 4</span><span class="tag">Dave Goel</span>
+          </div>
+
+          <p class="record-meta-line">Published <strong>Dec 24, 2026</strong> <span aria-hidden="true">·</span> Paper by Dave Goel <span aria-hidden="true">·</span> lake comparator (nanoda 0.4.32) · 7 compared statements · Lean&#x27;s 3 standard axioms only</p>
+        </header>
+
+        <div class="record-layout">
+          <div class="record-primary">
+            <section class="paper-card lean-article-card">
+              <nav class="action-bar" aria-label="Proof and paper links">
+                <a class="btn btn-primary" href="../../../../UUQMY.WFWUT/">MathPreprints Paper (UUQMY.WFWUT)</a>
+<a class="btn" href="https://github.com/david44hello/paper_3d-ising-magnetic-mass-gap/tree/v3/lean" target="_blank" rel="noopener noreferrer">Lean 4 Repository ↗</a>
+<a class="btn" href="https://palomar-registry.org/entry?id=PALOMAR-2026-12-23-000053&amp;version=1" target="_blank" rel="noopener noreferrer">Palomar Registry ↗</a>
+              </nav>
+
+              <div class="lean-article-body">
+                <p>Given six printed results of T. C. Huang (<em>Construction of the three-dimensional Ising conformal field theory</em>, <a href="https://hexagonmath.org/2612.02399v1" target="_blank" rel="noopener noreferrer">Hexagon 2612.02399v1</a>) passed as theorem inputs, we have proved all <strong>7 compared statements</strong> (Theorems 1.1, 1.2, and 1.3, Propositions 6.1 and 8.1, and Corollaries 7.1 and 8.2) of Dave Goel&#x27;s (2026) paper <a href="https://mathpreprints.org/UUQMY.WFWUT/" target="_blank" rel="noopener noreferrer">*Any Magnetic Field Opens a 3D Ising Mass Gap and Pins Down Critical Exponents*</a> in Lean 4 for the nearest-neighbor Ising model on $\mathbb{Z}^3$ at its critical coupling. No step of this paper&#x27;s own arguments is assumed, all proofs use only Lean&#x27;s three standard axioms (<code>propext</code>, <code>Classical.choice</code>, and <code>Quot.sound</code>), every statement was checked independently with <code>lake comparator</code> and the Rust kernel <code>nanoda 0.4.32</code>, and the Palomar registry checked the proof in its own run (<a href="https://palomar-registry.org/entry?id=PALOMAR-2026-12-23-000053&amp;version=1" target="_blank" rel="noopener noreferrer"> TOK5 , version 1</a>).</p>
+<p>In three dimensions, the critical Ising model is scale-invariant and has infinite correlation length, yet turning on any nonzero uniform magnetic field is expected to open a positive mass gap and govern the equation of state with universal scaling exponents. Dave Goel&#x27;s (2026) paper proves directly on the three-dimensional nearest-neighbor Ising lattice at its critical coupling that any nonzero external magnetic field produces a unique positive mass gap, sharp mixing and correlation-length scaling, a real-analytic equation of state with Lee–Yang zero control, universal amplitude ratios, and scaling limits for point correlations.</p>
+<h2>What the Lean proof establishes</h2>
+<p>All <strong>7 compared statements</strong> (<code>0</code> without outside results, <code>7</code> given six printed inputs of T. C. Huang) are stated for the nearest-neighbor Ising model on $\mathbb{Z}^3$ itself (finite Gibbs weights on $\pm 1$ spins, infinite-volume limits, and rescaled spin fields) and verified with <code>lake comparator</code> and <code>nanoda 0.4.32</code>:</p>
+<ul><li><strong>Theorem 1.1 (<code>IsingMag.magnetic_field</code>):</strong> Construction of the scaling limit in a nonzero magnetic field, its symmetries, and its positive mass gap.</li><li><strong>Theorem 1.2 (<code>IsingMag.magnetic_length</code>):</strong> Exponential mixing and correlation-length scaling under a magnetic field.</li><li><strong>Theorem 1.3 (<code>IsingMag.equation_of_state</code>):</strong> The critical equation of state and Lee–Yang zero structure.</li><li><strong>Proposition 6.1 (<code>IsingMag.mass_convergence</code>):</strong> Convergence of the lattice mass with the sharp bound (6.1).</li><li><strong>Corollaries 7.1 and 8.2 (<code>IsingMag.amplitude_ratios</code>, <code>IsingMag.length_ratio_lt_one</code>):</strong> Universal amplitude ratios and the strict inequality for the ratio of the two correlation lengths.</li><li><strong>Proposition 8.1 (<code>IsingMag.point_limits</code>):</strong> Scaling limits of the point correlations together with the sum rule (8.1).</li></ul>
+<h2>Exact scope note</h2>
+<p>All 7 compared statements rest on six printed results of T. C. Huang (<em>Construction of the three-dimensional Ising conformal field theory</em>, Hexagon 2612.02399v1) passed as explicit theorem hypotheses (not formalized in Lean and not custom Lean axioms): Theorem 1.1, the upper bound of Theorem 14.4, equations (4.20) and (7.12), Corollary 14.7 with equation (14.19), and equation (15.9). No step of this paper&#x27;s own proof is assumed. See <code>WHAT_TO_READ.md</code> and <code>CLAIM_MAP.tsv</code> in the repository for the full statement-by-statement map.</p>
+<h2>Links</h2>
+<ul><li><strong>Preprint &amp; Permanent Record:</strong> <a href="https://mathpreprints.org/UUQMY.WFWUT/" target="_blank" rel="noopener noreferrer">Dave Goel (2026) — MathPreprints  TOK0 </a></li><li><strong>Lean Source (<code>v3</code> / <code>main</code>):</strong> <a href="https://github.com/david44hello/paper_3d-ising-magnetic-mass-gap/tree/v3/lean" target="_blank" rel="noopener noreferrer">github.com/david44hello/paper_3d-ising-magnetic-mass-gap/tree/v3/lean</a></li><li><strong>Palomar Registry Entry:</strong> <a href="https://palomar-registry.org/entry?id=PALOMAR-2026-12-23-000053&amp;version=1" target="_blank" rel="noopener noreferrer">PALOMAR-2026-12-23-000053 (version 1)</a></li></ul>
+              </div>
+            </section>
+          </div>
+
+          <aside class="record-sidebar">
+            <section class="side-card">
+              <h2>Verification Details</h2>
+              <dl class="identifier-list">
+                <div class="identifier-row"><dt>Published</dt><dd>Dec 24, 2026 (2026-12-24)</dd></div>
+<div class="identifier-row"><dt>Scope</dt><dd><strong>7 Main Statements Verified (Given Cited Results)</strong></dd></div>
+<div class="identifier-row"><dt>Paper</dt><dd><a href="../../../../UUQMY.WFWUT/">Any Magnetic Field Opens a 3D Ising Mass Gap and Pins Down Critical Exponents</a></dd></div>
+<div class="identifier-row"><dt>Master ID</dt><dd><a href="../../../../UUQMY.WFWUT/">UUQMY.WFWUT</a></dd></div>
+<div class="identifier-row"><dt>Paper Authors</dt><dd>Dave Goel</dd></div>
+<div class="identifier-row"><dt>Lean 4 Code</dt><dd><a href="https://github.com/david44hello/paper_3d-ising-magnetic-mass-gap/tree/v3/lean" target="_blank" rel="noopener noreferrer">david44hello/paper_3d-ising-magnetic-mass-gap ↗</a></dd></div>
+<div class="identifier-row"><dt>Palomar Registry</dt><dd><a href="https://palomar-registry.org/entry?id=PALOMAR-2026-12-23-000053&amp;version=1" target="_blank" rel="noopener noreferrer">PALOMAR-2026-12-23-000053 ↗</a></dd></div>
+<div class="identifier-row"><dt>Verification</dt><dd>lake comparator (nanoda 0.4.32) · 7 compared statements · Lean&#x27;s 3 standard axioms only</dd></div>
+              </dl>
+              <div class="citation-actions">
+                <button class="btn btn-primary btn-sm" type="button" data-copy-text="https://mathpreprints.org/u/davegoel/lean/3d-ising-magnetic-field-mass-gap/">Copy Post URL</button>
+                <a class="btn btn-sm" href="../../../../u/davegoel/lean/">All Lean Posts</a>
+              </div>
+            </section>
+          </aside>
+        </div>
+      </article>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="shell site-footer-inner">
+      <span>Permanent URL: <a href="https://mathpreprints.org/u/davegoel/lean/3d-ising-magnetic-field-mass-gap/">https://mathpreprints.org/u/davegoel/lean/3d-ising-magnetic-field-mass-gap/</a></span>
+      <span><a href="../../../../u/davegoel/lean/feed.xml">RSS Feed</a> · Updated Dec 24, 2026</span>
+    </div>
+  </footer>
+
+  <script src="../../../../assets/app.js?v=56f8e504" defer></script>
+</body>
+</html>
