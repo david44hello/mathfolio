@@ -21,14 +21,14 @@
 
   <main id="main-content">
     <div class="shell">
-      <section class="not-found-card">
-        <p class="eyebrow">404 · Not Found</p>
-        <h1>Paper or page not found</h1>
+      <section class="not-found-card" id="not-found-card">
+        <p class="eyebrow" id="not-found-eyebrow">404 · Not Found</p>
+        <h1 id="not-found-heading">Paper or page not found</h1>
         <p id="not-found-detail">
           No MathPreprints record exists at this address. Permanent paper identifiers use
           10 uppercase letters in <code>ABCDE.FGHIJ</code> format.
         </p>
-        <div class="pill-row">
+        <div class="pill-row" id="not-found-actions">
           <a class="btn btn-primary" href="/">Browse Researchers</a>
           <a class="btn" href="/u/davegoel/">Dave Goel's Compendium</a>
         </div>
@@ -45,7 +45,37 @@
 
   <script>
     (function () {
-      var seg = window.location.pathname.replace(/^\/+|\/+$/g, "");
+      var path = window.location.pathname;
+      var leanMatch = path.match(/^\/u\/([a-z0-9_-]+)\/lean\/repo\/([A-Za-z0-9._-]+)\/?$/i);
+      if (leanMatch) {
+        var handle = leanMatch[1];
+        var repo = leanMatch[2];
+        document.title = "Lean Proof News: " + repo + " · MathPreprints";
+        var eb = document.getElementById("not-found-eyebrow");
+        var hd = document.getElementById("not-found-heading");
+        var dt = document.getElementById("not-found-detail");
+        var ac = document.getElementById("not-found-actions");
+        if (eb) eb.textContent = "Lean Blog Permanent Backlink";
+        if (hd) hd.textContent = "Lean Proof Announcement Coming Soon";
+        if (dt) {
+          dt.textContent = "No blog announcement has been published yet for repository " + repo + ". Once the paper is public and its Lean proof post is published, this permanent link will redirect straight to the newest announcement.";
+        }
+        if (ac) {
+          ac.innerHTML = "";
+          var aBlog = document.createElement("a");
+          aBlog.className = "btn btn-primary";
+          aBlog.href = "/u/" + encodeURIComponent(handle) + "/lean/";
+          aBlog.textContent = "Lean Blog";
+          ac.appendChild(aBlog);
+          var aPapers = document.createElement("a");
+          aPapers.className = "btn";
+          aPapers.href = "/u/" + encodeURIComponent(handle) + "/";
+          aPapers.textContent = "Papers Compendium";
+          ac.appendChild(aPapers);
+        }
+        return;
+      }
+      var seg = path.replace(/^\/+|\/+$/g, "");
       if (!seg || seg.indexOf("/") !== -1) return;
       var letters = seg.toUpperCase().replace(/[^A-Z]/g, "");
       if (letters.length === 10) {
