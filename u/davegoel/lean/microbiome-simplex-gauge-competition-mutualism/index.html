@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Lean 4 Proof of Dave Goel&#x27;s (2026) Relative Abundances and Monocultures Cannot Distinguish Globally Stable Competition from Mutualism · Lean Blog · MathPreprints</title>
+  <meta name="description" content="We have proved the formalized main theorems of Dave Goel&#x27;s (2026) microbiome simplex-gauge paper in Lean 4 (53 compared statements, assuming no outside result, checked by Lean 4, nanoda, and con-ron, and registered on Palomar).">
+  <link rel="canonical" href="https://mathpreprints.org/u/davegoel/lean/microbiome-simplex-gauge-competition-mutualism/">
+  <link rel="alternate" type="application/rss+xml" title="Dave Goel — Lean Blog RSS" href="https://mathpreprints.org/u/davegoel/lean/feed.xml">
+  <meta property="og:site_name" content="MathPreprints">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Lean 4 Proof of Dave Goel&#x27;s (2026) Relative Abundances and Monocultures Cannot Distinguish Globally Stable Competition from Mutualism · Lean Blog · MathPreprints">
+  <meta property="og:description" content="We have proved the formalized main theorems of Dave Goel&#x27;s (2026) microbiome simplex-gauge paper in Lean 4 (53 compared statements, assuming no outside result, checked by Lean 4, nanoda, and con-ron, and registered on Palomar).">
+  <meta property="og:url" content="https://mathpreprints.org/u/davegoel/lean/microbiome-simplex-gauge-competition-mutualism/">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Lean 4 Proof of Dave Goel&#x27;s (2026) Relative Abundances and Monocultures Cannot Distinguish Globally Stable Competition from Mutualism · Lean Blog · MathPreprints">
+  <meta name="twitter:description" content="We have proved the formalized main theorems of Dave Goel&#x27;s (2026) microbiome simplex-gauge paper in Lean 4 (53 compared statements, assuming no outside result, checked by Lean 4, nanoda, and con-ron, and registered on Palomar).">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","headline":"Lean 4 Proof of Dave Goel's (2026) Relative Abundances and Monocultures Cannot Distinguish Globally Stable Competition from Mutualism","description":"We have proved the formalized main theorems of Dave Goel's (2026) microbiome simplex-gauge paper in Lean 4 (53 compared statements, assuming no outside result, checked by Lean 4, nanoda, and con-ron, and registered on Palomar).","datePublished":"2026-12-25","dateModified":"2026-12-25","url":"https://mathpreprints.org/u/davegoel/lean/microbiome-simplex-gauge-competition-mutualism/","mainEntityOfPage":{"@type":"WebPage","@id":"https://mathpreprints.org/u/davegoel/lean/microbiome-simplex-gauge-competition-mutualism/"},"author":{"@type":"Person","name":"Dave Goel","url":"https://mathpreprints.org/u/davegoel/"},"publisher":{"@type":"Organization","name":"MathPreprints","url":"https://mathpreprints.org/"},"keywords":"Mathematical Biology, Ecology, Lotka-Volterra, Linear Programming, Lean 4, Dave Goel","about":{"@type":"ScholarlyArticle","name":"Relative Abundances and Monocultures Cannot Distinguish Globally Stable Competition from Mutualism","url":"https://mathpreprints.org/UFXHE.VASTZ/"}}</script>
+  <link rel="icon" href="../../../../assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../../../../assets/style.css?v=b5d30e13">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="shell site-header-inner">
+      <a class="wordmark" href="../../../../" aria-label="MathPreprints home">
+        <span>MATHPREPRINTS</span><span class="wordmark-accent">.org</span>
+      </a>
+      <nav class="site-nav" aria-label="Primary navigation">
+        <a href="../../../../">Researchers</a>
+        <a href="../../../../u/davegoel/">Dave Goel</a>
+        <a href="../../../../u/davegoel/lean/" aria-current="page">Lean Blog</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="record-page" id="main-content" tabindex="-1">
+    <div class="shell">
+      <div class="up-nav-row">
+        <a class="btn-up" href="../../../../u/davegoel/lean/">↑ Back to Lean Blog</a>
+        <nav class="breadcrumbs" aria-label="Breadcrumb">
+          <a href="../../../../">MathPreprints</a>
+          <span class="sep">/</span>
+          <a href="../../../../u/davegoel/">Dave Goel</a>
+          <span class="sep">/</span>
+          <a href="../../../../u/davegoel/lean/">Lean Blog</a>
+          <span class="sep">/</span>
+          <span>microbiome-simplex-gauge-competition-mutualism</span>
+        </nav>
+      </div>
+
+      <article class="lean-article-shell">
+        <header class="record-header-card">
+          <div class="master-id-bar">
+            <div class="lean-post-badges">
+              <span class="pill pill-live"><span class="pill-dot" aria-hidden="true"></span>Verified Proof</span><span class="pill pill-lean">53 Statements Verified (No Outside Results)</span>
+            </div>
+            <div class="master-id-actions">
+              <button class="btn btn-sm" type="button" data-copy-text="https://mathpreprints.org/u/davegoel/lean/microbiome-simplex-gauge-competition-mutualism/">Copy Post URL</button>
+              <a class="btn btn-sm" href="../../../../u/davegoel/lean/feed.xml">RSS</a>
+            </div>
+          </div>
+
+          <h1>Lean 4 Proof of Dave Goel&#x27;s (2026) Relative Abundances and Monocultures Cannot Distinguish Globally Stable Competition from Mutualism</h1>
+
+          <div class="tag-row">
+            <span class="tag">Mathematical Biology</span><span class="tag">Ecology</span><span class="tag">Lotka-Volterra</span><span class="tag">Linear Programming</span><span class="tag">Lean 4</span><span class="tag">Dave Goel</span>
+          </div>
+
+          <p class="record-meta-line">Published <strong>Dec 25, 2026</strong> <span aria-hidden="true">·</span> Paper by Dave Goel <span aria-hidden="true">·</span> Lean 4, nanoda &amp; con-ron · lake comparator · 53 compared statements · Lean&#x27;s 3 standard axioms only · Palomar registered</p>
+        </header>
+
+        <div class="record-layout">
+          <div class="record-primary">
+            <section class="paper-card lean-article-card">
+              <nav class="action-bar" aria-label="Proof and paper links">
+                <a class="btn btn-primary" href="../../../../UFXHE.VASTZ/">MathPreprints Paper (UFXHE.VASTZ)</a>
+<a class="btn" href="https://github.com/david44hello/paper_microbiome-simplex-gauge/tree/main/lean" target="_blank" rel="noopener noreferrer">Lean 4 Repository ↗</a>
+<a class="btn" href="https://palomar-registry.org/entry?id=PALOMAR-2026-12-25-000028&amp;version=1" target="_blank" rel="noopener noreferrer">Palomar Registry ↗</a>
+              </nav>
+
+              <div class="lean-article-body">
+                <p>We have <strong>proved the formalized main theorems</strong> of Dave Goel&#x27;s (2026) paper <a href="https://mathpreprints.org/UFXHE.VASTZ/" target="_blank" rel="noopener noreferrer">*Relative Abundances and Monocultures Cannot Distinguish Globally Stable Competition from Mutualism*</a> in Lean 4 — <strong>53 compared statements</strong> in <code>RegistryChallenge.lean</code> covering Section 1.3 setup, Theorems 2.1–2.3, Remark 2.4, Theorems 3.1–3.2, Remark 3.3, Corollary 3.4, Theorems 4.1–4.3, and Theorem 4.4(1) (adding <code>thm_3_1_singleton_example</code> and <code>thm_4_3_box_not_invariant</code> beyond the earlier 51-statement release). The proof assumes no outside result and no step of the paper as a hypothesis, and uses only Lean&#x27;s three standard axioms (<code>propext</code>, <code>Classical.choice</code>, and <code>Quot.sound</code>). Checked by Lean 4, <code>nanoda</code>, and <code>con-ron</code>, with statements compared via <code>lake comparator</code>; the Palomar registry checked the proof in its own run (<code>PALOMAR-2026-12-25-000028</code> v1).</p>
+<p>Sequencing studies of microbial communities usually measure relative abundances rather than absolute cell counts, and often combine them with monoculture experiments or optical-density measurements. Dave Goel&#x27;s (2026) paper identifies an exact projective gauge symmetry of Generalized Lotka–Volterra equilibria showing that relative abundances and monoculture data alone cannot distinguish globally stable competitive communities from globally stable mutualistic communities, proves sharp spike-in calibration thresholds and bias-invariance certificates, and quantifies exact linear-programming duality and finite-sample bounds.</p>
+<h2>What the Lean proof establishes</h2>
+<p>All <strong>53 compared statements</strong> in <code>RegistryChallenge.lean</code> are proved unconditionally from Lean&#x27;s three standard axioms (<code>propext</code>, <code>Classical.choice</code>, and <code>Quot.sound</code>), checked by three independent checkers (Lean 4, <code>nanoda</code>, and <code>con-ron</code>) and compared via <code>lake comparator</code>:</p>
+<ul><li><strong>Projective gauge symmetry and competition–mutualism twins (Section 1.3, Theorems 2.1–2.3, Remark 2.4):</strong> Normalization and Frobenius-orthogonal projection, projective gauge bijection, automatic admissibility under Volterra–Goh diagonal stability, global asymptotic stability for solutions staying in the open face, competition–mutualism twins, convex linear-matrix-inequality cone, completeness converse and sign locks, and explicit matrix and six-species rational checks.</li><li><strong>Monoculture blindness and spike-in calibration (Theorems 3.1–3.2, Remark 3.3, Corollary 3.4):</strong> Monoculture blindness, singular and competitive sign-flip ray examples, non-flipping and singleton admissibility examples, spike-in calibration rank/threshold criteria, sign ambiguity, ordinary least-squares bounds, maximum-volume bound, and bias-ratio collapse.</li><li><strong>Bias-invariant inference and LP duality certificates (Theorems 4.1–4.3, Theorem 4.4(1)):</strong> Naive optical-density-times-sequencing inconsistency at a diagonal matrix and as a three-species polynomial obstruction, bias invariance, held-out prediction, sign preservation, exact linear-programming duality certificates, Hölder rounding margins (given a supplied operator-error bound), cone characterization, positive-scaling invariance versus fixed-box failure under bias rescaling, and the exact finite-sample Rayleigh bound of Theorem 4.4(1) (taking contrast orthogonality and whitening identities as inputs).</li></ul>
+<h2>Exact scope note</h2>
+<ul><li><strong>Not formalized in Lean:</strong> ODE solution existence, the Gaussian <em>F</em>-distribution tail bound of Theorem 4.4(2), density and full Lebesgue measure beyond the nonzero polynomial obstruction in Theorem 4.1, identifying growth signs from monoculture survival or extinction in Remark 3.3, Remark 2.4&#x27;s explicit singleton-only kernel-dimension calculation, the nonuniform Figure 2(a) calculation, Remark 4.5&#x27;s distributional and rank-deficiency/truncation remarks, and the empirical data analyses. See <code>WHAT_TO_READ.md</code> and <code>CLAIM_MAP.tsv</code> in the repository for exact item-by-item scopes.</li></ul>
+<h2>Links</h2>
+<ul><li><strong>Preprint &amp; Permanent Record:</strong> <a href="https://mathpreprints.org/UFXHE.VASTZ/" target="_blank" rel="noopener noreferrer">Dave Goel (2026) — MathPreprints  TOK0 </a></li><li><strong>Lean Source (<code>main</code>):</strong> <a href="https://github.com/david44hello/paper_microbiome-simplex-gauge/tree/main/lean" target="_blank" rel="noopener noreferrer">github.com/david44hello/paper_microbiome-simplex-gauge/tree/main/lean</a></li><li><strong>Palomar Registry:</strong> <a href="https://palomar-registry.org/entry?id=PALOMAR-2026-12-25-000028&amp;version=1" target="_blank" rel="noopener noreferrer">PALOMAR-2026-12-25-000028 (v1)</a> — The Palomar registry checked the proof in its own run (with <code>nanoda</code> and <code>con-ron</code>).</li></ul>
+              </div>
+            </section>
+          </div>
+
+          <aside class="record-sidebar">
+            <section class="side-card">
+              <h2>Verification Details</h2>
+              <dl class="identifier-list">
+                <div class="identifier-row"><dt>Published</dt><dd>Dec 25, 2026 (2026-12-25)</dd></div>
+<div class="identifier-row"><dt>Scope</dt><dd><strong>53 Statements Verified (No Outside Results)</strong></dd></div>
+<div class="identifier-row"><dt>Paper</dt><dd><a href="../../../../UFXHE.VASTZ/">Relative Abundances and Monocultures Cannot Distinguish Globally Stable Competition from Mutualism</a></dd></div>
+<div class="identifier-row"><dt>Master ID</dt><dd><a href="../../../../UFXHE.VASTZ/">UFXHE.VASTZ</a></dd></div>
+<div class="identifier-row"><dt>Paper Authors</dt><dd>Dave Goel</dd></div>
+<div class="identifier-row"><dt>Lean 4 Code</dt><dd><a href="https://github.com/david44hello/paper_microbiome-simplex-gauge/tree/main/lean" target="_blank" rel="noopener noreferrer">david44hello/paper_microbiome-simplex-gauge ↗</a></dd></div>
+<div class="identifier-row"><dt>Palomar Registry</dt><dd><a href="https://palomar-registry.org/entry?id=PALOMAR-2026-12-25-000028&amp;version=1" target="_blank" rel="noopener noreferrer">PALOMAR-2026-12-25-000028 ↗</a></dd></div>
+<div class="identifier-row"><dt>Verification</dt><dd>Lean 4, nanoda &amp; con-ron · lake comparator · 53 compared statements · Lean&#x27;s 3 standard axioms only · Palomar registered</dd></div>
+              </dl>
+              <div class="citation-actions">
+                <button class="btn btn-primary btn-sm" type="button" data-copy-text="https://mathpreprints.org/u/davegoel/lean/microbiome-simplex-gauge-competition-mutualism/">Copy Post URL</button>
+                <a class="btn btn-sm" href="../../../../u/davegoel/lean/">All Lean Posts</a>
+              </div>
+            </section>
+          </aside>
+        </div>
+      </article>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="shell site-footer-inner">
+      <span>Permanent URL: <a href="https://mathpreprints.org/u/davegoel/lean/microbiome-simplex-gauge-competition-mutualism/">https://mathpreprints.org/u/davegoel/lean/microbiome-simplex-gauge-competition-mutualism/</a></span>
+      <span><a href="../../../../u/davegoel/lean/feed.xml">RSS Feed</a> · Updated Dec 25, 2026</span>
+    </div>
+  </footer>
+
+  <script src="../../../../assets/app.js?v=56f8e504" defer></script>
+</body>
+</html>

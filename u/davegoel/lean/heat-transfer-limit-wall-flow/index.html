@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Lean 4 Proof, Given Classical Calculus Identities: Dave Goel&#x27;s (2026) Eight Times the Power at Most Doubles the Proven Limit on the Heat a Flow Can Take from a Wall · Lean Blog · MathPreprints</title>
+  <meta name="description" content="Given classical calculus identities and edge-coordinate hypotheses as explicit typed inputs, we have proved all numbered results of Dave Goel&#x27;s (2026) heat-transfer limit paper in Lean 4 (27 compared statements, checked by Lean 4 and nanoda and compared with lake comparator, zero custom axioms).">
+  <link rel="canonical" href="https://mathpreprints.org/u/davegoel/lean/heat-transfer-limit-wall-flow/">
+  <link rel="alternate" type="application/rss+xml" title="Dave Goel — Lean Blog RSS" href="https://mathpreprints.org/u/davegoel/lean/feed.xml">
+  <meta property="og:site_name" content="MathPreprints">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Lean 4 Proof, Given Classical Calculus Identities: Dave Goel&#x27;s (2026) Eight Times the Power at Most Doubles the Proven Limit on the Heat a Flow Can Take from a Wall · Lean Blog · MathPreprints">
+  <meta property="og:description" content="Given classical calculus identities and edge-coordinate hypotheses as explicit typed inputs, we have proved all numbered results of Dave Goel&#x27;s (2026) heat-transfer limit paper in Lean 4 (27 compared statements, checked by Lean 4 and nanoda and compared with lake comparator, zero custom axioms).">
+  <meta property="og:url" content="https://mathpreprints.org/u/davegoel/lean/heat-transfer-limit-wall-flow/">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Lean 4 Proof, Given Classical Calculus Identities: Dave Goel&#x27;s (2026) Eight Times the Power at Most Doubles the Proven Limit on the Heat a Flow Can Take from a Wall · Lean Blog · MathPreprints">
+  <meta name="twitter:description" content="Given classical calculus identities and edge-coordinate hypotheses as explicit typed inputs, we have proved all numbered results of Dave Goel&#x27;s (2026) heat-transfer limit paper in Lean 4 (27 compared statements, checked by Lean 4 and nanoda and compared with lake comparator, zero custom axioms).">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","headline":"Lean 4 Proof, Given Classical Calculus Identities: Dave Goel's (2026) Eight Times the Power at Most Doubles the Proven Limit on the Heat a Flow Can Take from a Wall","description":"Given classical calculus identities and edge-coordinate hypotheses as explicit typed inputs, we have proved all numbered results of Dave Goel's (2026) heat-transfer limit paper in Lean 4 (27 compared statements, checked by Lean 4 and nanoda and compared with lake comparator, zero custom axioms).","datePublished":"2026-12-25","dateModified":"2026-12-25","url":"https://mathpreprints.org/u/davegoel/lean/heat-transfer-limit-wall-flow/","mainEntityOfPage":{"@type":"WebPage","@id":"https://mathpreprints.org/u/davegoel/lean/heat-transfer-limit-wall-flow/"},"author":{"@type":"Person","name":"Dave Goel","url":"https://mathpreprints.org/u/davegoel/"},"publisher":{"@type":"Organization","name":"MathPreprints","url":"https://mathpreprints.org/"},"keywords":"Fluid Dynamics, Heat Transfer, Partial Differential Equations, Lean 4, Dave Goel","about":{"@type":"ScholarlyArticle","name":"Eight Times the Power at Most Doubles the Proven Limit on the Heat a Flow Can Take from a Wall","url":"https://mathpreprints.org/QFTLP.QGQFJ/"}}</script>
+  <link rel="icon" href="../../../../assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../../../../assets/style.css?v=b5d30e13">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="shell site-header-inner">
+      <a class="wordmark" href="../../../../" aria-label="MathPreprints home">
+        <span>MATHPREPRINTS</span><span class="wordmark-accent">.org</span>
+      </a>
+      <nav class="site-nav" aria-label="Primary navigation">
+        <a href="../../../../">Researchers</a>
+        <a href="../../../../u/davegoel/">Dave Goel</a>
+        <a href="../../../../u/davegoel/lean/" aria-current="page">Lean Blog</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="record-page" id="main-content" tabindex="-1">
+    <div class="shell">
+      <div class="up-nav-row">
+        <a class="btn-up" href="../../../../u/davegoel/lean/">↑ Back to Lean Blog</a>
+        <nav class="breadcrumbs" aria-label="Breadcrumb">
+          <a href="../../../../">MathPreprints</a>
+          <span class="sep">/</span>
+          <a href="../../../../u/davegoel/">Dave Goel</a>
+          <span class="sep">/</span>
+          <a href="../../../../u/davegoel/lean/">Lean Blog</a>
+          <span class="sep">/</span>
+          <span>heat-transfer-limit-wall-flow</span>
+        </nav>
+      </div>
+
+      <article class="lean-article-shell">
+        <header class="record-header-card">
+          <div class="master-id-bar">
+            <div class="lean-post-badges">
+              <span class="pill pill-live"><span class="pill-dot" aria-hidden="true"></span>Verified Proof</span><span class="pill pill-lean">27 Statements Verified (Classical Calculus Typed Inputs)</span>
+            </div>
+            <div class="master-id-actions">
+              <button class="btn btn-sm" type="button" data-copy-text="https://mathpreprints.org/u/davegoel/lean/heat-transfer-limit-wall-flow/">Copy Post URL</button>
+              <a class="btn btn-sm" href="../../../../u/davegoel/lean/feed.xml">RSS</a>
+            </div>
+          </div>
+
+          <h1>Lean 4 Proof, Given Classical Calculus Identities: Dave Goel&#x27;s (2026) Eight Times the Power at Most Doubles the Proven Limit on the Heat a Flow Can Take from a Wall</h1>
+
+          <div class="tag-row">
+            <span class="tag">Fluid Dynamics</span><span class="tag">Heat Transfer</span><span class="tag">Partial Differential Equations</span><span class="tag">Lean 4</span><span class="tag">Dave Goel</span>
+          </div>
+
+          <p class="record-meta-line">Published <strong>Dec 25, 2026</strong> <span aria-hidden="true">·</span> Paper by Dave Goel <span aria-hidden="true">·</span> Lean 4 &amp; nanoda · lake comparator · 27 compared statements · Lean&#x27;s 3 standard axioms only</p>
+        </header>
+
+        <div class="record-layout">
+          <div class="record-primary">
+            <section class="paper-card lean-article-card">
+              <nav class="action-bar" aria-label="Proof and paper links">
+                <a class="btn btn-primary" href="../../../../QFTLP.QGQFJ/">MathPreprints Paper (QFTLP.QGQFJ)</a>
+<a class="btn" href="https://github.com/david44hello/paper_heat_transfer_limit/tree/main/lean" target="_blank" rel="noopener noreferrer">Lean 4 Repository ↗</a>
+              </nav>
+
+              <div class="lean-article-body">
+                <p><strong>Given</strong> the classical divergence theorem for the proof fields, the fundamental theorem of calculus in time, the normal-coordinate volume element near a wall, three edge-coordinate geometric hypotheses, and (for Corollary 6.3) comparison solutions with their mean heats as explicit typed hypotheses, we have proved <strong>all numbered results</strong> of Dave Goel&#x27;s (2026) paper <a href="https://mathpreprints.org/QFTLP.QGQFJ/" target="_blank" rel="noopener noreferrer">*Eight Times the Power at Most Doubles the Proven Limit on the Heat a Flow Can Take from a Wall*</a> in Lean 4 — Lemma 3.1, Theorem 3.2, Proposition 3.3, Theorem 4.1, Theorems 5.1 and 5.2, Corollaries 6.1 to 6.5, and Proposition 6.6 (<strong>27 compared statements</strong> in <code>RegistryChallenge.lean</code>, checked by Lean 4 and <code>nanoda</code>, and statements compared with <code>lake comparator</code>, using only Lean&#x27;s three standard axioms <code>propext</code>, <code>Classical.choice</code>, and <code>Quot.sound</code> and zero custom axioms).</p>
+<p>How much heat can any incompressible fluid flow carry away from heated walls at rest, given a fixed viscous dissipation power <em>P</em> and no-slip boundary conditions? Dave Goel&#x27;s (2026) paper derives universal upper bounds holding across every divergence-free velocity field vanishing at the walls — laminar or turbulent — showing that for flat, curved, or edged walls the worst-case bound grows at most like the cube root of the power: eight times the power at most doubles the proven heat-transfer limit.</p>
+<h2>What the Lean proof establishes</h2>
+<p>All <strong>27 compared statements</strong> in <code>RegistryChallenge.lean</code> are proved in Lean 4 using only Lean&#x27;s three standard axioms (<code>propext</code>, <code>Classical.choice</code>, and <code>Quot.sound</code>), checked by Lean 4 and <code>nanoda</code> and compared with <code>lake comparator</code>:</p>
+<ul><li><strong>Smooth walls without edges (Lemma 3.1, Theorem 3.2, Proposition 3.3, Theorem 5.1):</strong> Sharp normal-direction inequality with its equality case, universal heat-transfer limits for flat walls, walls bending toward the fluid, and walls bending away from the fluid.</li><li><strong>Edged and curved walls together (Theorem 4.1, Theorem 5.2):</strong> Universal limits for straight rims, square edges, thin-plate edges, and duct rims (with the explicit constants of Appendix A), maximum principle preservation of temperatures in the boundary range, independence of long-time mean heat from initial temperature, and existence and explicit bounds for the power-independent prefactor <em>K</em>.</li><li><strong>Physical consequences (Corollaries 6.1–6.5 and Proposition 6.6):</strong> Stanton number and friction-factor bounds, lower bounds on viscous dissipation at fixed heat flux, uneven wall temperatures and two-fluid heat exchangers, mass transfer of dissolved substances, and natural convection (allowing additional zero-mean-work body forces such as the Coriolis force).</li><li><strong>Proved inside Lean (not assumed):</strong> Both heat balances, the maximum principle, the strain inequality, one-to-one tubular coordinates around open edges, closed edges, and duct rims, the glued three-dimensional Lipschitz distance function, all edge-region constants, the existence and properties of <em>K</em>, and the energy balance in natural convection.</li></ul>
+<h2>Explicit typed hypotheses &amp; exact scope note</h2>
+<p>No custom Lean axiom is added; the following classical conditions are passed as explicit hypotheses inside the definitions and theorem statements:</p>
+<ul><li><strong>Classical calculus &amp; regularity hypotheses:</strong> Smoothness and square-integrability conditions, the divergence theorem for the fields used in the proofs, the fundamental theorem of calculus in time for weighted temperature and squared-temperature integrals, and the classical normal-coordinate volume element near curved walls.</li><li><strong>Edge-coordinate geometric hypotheses &amp; Corollary 6.3 comparison solutions:</strong> Three coordinate-level consequences of the paper&#x27;s edge ball condition, and (for Corollary 6.3) the comparison solutions together with their mean heats.</li><li><strong>Not formalized in Lean:</strong> Free corners, edges along a curved wall, and walls twisting along an edge (outside the paper as well); existence of flows, temperatures, and long-time means for concrete devices; single-period repeating devices and equality of <em>P</em> with pump and force work (Section 2); spatially varying viscosity and the sharper plane-flow constant (Remarks (c)–(d) after Theorem 3.2, where only the plane strain inequality is proved); Section 7 computed flows (including the 30 percent and factor-3.4 abstract figures) and Section 8&#x27;s 554 measurements; unnumbered remarks and numerical examples; and verifying that concrete domains and flows fulfill the classical calculus hypotheses (except for the examples). See <code>WHAT_TO_READ.md</code> in the repository for exact details.</li></ul>
+<h2>Links</h2>
+<ul><li><strong>Preprint &amp; Permanent Record:</strong> <a href="https://mathpreprints.org/QFTLP.QGQFJ/" target="_blank" rel="noopener noreferrer">Dave Goel (2026) — MathPreprints  TOK0 </a></li><li><strong>Lean Source (<code>main</code>):</strong> <a href="https://github.com/david44hello/paper_heat_transfer_limit/tree/main/lean" target="_blank" rel="noopener noreferrer">github.com/david44hello/paper_heat_transfer_limit/tree/main/lean</a></li></ul>
+              </div>
+            </section>
+          </div>
+
+          <aside class="record-sidebar">
+            <section class="side-card">
+              <h2>Verification Details</h2>
+              <dl class="identifier-list">
+                <div class="identifier-row"><dt>Published</dt><dd>Dec 25, 2026 (2026-12-25)</dd></div>
+<div class="identifier-row"><dt>Scope</dt><dd><strong>27 Statements Verified (Classical Calculus Typed Inputs)</strong></dd></div>
+<div class="identifier-row"><dt>Paper</dt><dd><a href="../../../../QFTLP.QGQFJ/">Eight Times the Power at Most Doubles the Proven Limit on the Heat a Flow Can Take from a Wall</a></dd></div>
+<div class="identifier-row"><dt>Master ID</dt><dd><a href="../../../../QFTLP.QGQFJ/">QFTLP.QGQFJ</a></dd></div>
+<div class="identifier-row"><dt>Paper Authors</dt><dd>Dave Goel</dd></div>
+<div class="identifier-row"><dt>Lean 4 Code</dt><dd><a href="https://github.com/david44hello/paper_heat_transfer_limit/tree/main/lean" target="_blank" rel="noopener noreferrer">david44hello/paper_heat_transfer_limit ↗</a></dd></div>
+<div class="identifier-row"><dt>Verification</dt><dd>Lean 4 &amp; nanoda · lake comparator · 27 compared statements · Lean&#x27;s 3 standard axioms only</dd></div>
+              </dl>
+              <div class="citation-actions">
+                <button class="btn btn-primary btn-sm" type="button" data-copy-text="https://mathpreprints.org/u/davegoel/lean/heat-transfer-limit-wall-flow/">Copy Post URL</button>
+                <a class="btn btn-sm" href="../../../../u/davegoel/lean/">All Lean Posts</a>
+              </div>
+            </section>
+          </aside>
+        </div>
+      </article>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="shell site-footer-inner">
+      <span>Permanent URL: <a href="https://mathpreprints.org/u/davegoel/lean/heat-transfer-limit-wall-flow/">https://mathpreprints.org/u/davegoel/lean/heat-transfer-limit-wall-flow/</a></span>
+      <span><a href="../../../../u/davegoel/lean/feed.xml">RSS Feed</a> · Updated Dec 25, 2026</span>
+    </div>
+  </footer>
+
+  <script src="../../../../assets/app.js?v=56f8e504" defer></script>
+</body>
+</html>
