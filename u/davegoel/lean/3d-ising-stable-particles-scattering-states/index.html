@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Lean 4 Proof, Given Cited Results: Dave Goel&#x27;s (2026) Stable Particles and Scattering States Proven in the 3D Ising Scaling Limit · Lean Blog · MathPreprints</title>
+  <meta name="description" content="Given named cited results passed as explicit hypotheses, we have proved all ten numbered results of Dave Goel&#x27;s (2026) paper on stable particles and Haag-Ruelle scattering states in the 3D Ising scaling limit in Lean 4 (208 library declarations plus 1 compared theorem, registered on Palomar).">
+  <link rel="canonical" href="https://mathpreprints.org/u/davegoel/lean/3d-ising-stable-particles-scattering-states/">
+  <link rel="alternate" type="application/rss+xml" title="Dave Goel — Lean Blog RSS" href="https://mathpreprints.org/u/davegoel/lean/feed.xml">
+  <meta property="og:site_name" content="MathPreprints">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Lean 4 Proof, Given Cited Results: Dave Goel&#x27;s (2026) Stable Particles and Scattering States Proven in the 3D Ising Scaling Limit · Lean Blog · MathPreprints">
+  <meta property="og:description" content="Given named cited results passed as explicit hypotheses, we have proved all ten numbered results of Dave Goel&#x27;s (2026) paper on stable particles and Haag-Ruelle scattering states in the 3D Ising scaling limit in Lean 4 (208 library declarations plus 1 compared theorem, registered on Palomar).">
+  <meta property="og:url" content="https://mathpreprints.org/u/davegoel/lean/3d-ising-stable-particles-scattering-states/">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Lean 4 Proof, Given Cited Results: Dave Goel&#x27;s (2026) Stable Particles and Scattering States Proven in the 3D Ising Scaling Limit · Lean Blog · MathPreprints">
+  <meta name="twitter:description" content="Given named cited results passed as explicit hypotheses, we have proved all ten numbered results of Dave Goel&#x27;s (2026) paper on stable particles and Haag-Ruelle scattering states in the 3D Ising scaling limit in Lean 4 (208 library declarations plus 1 compared theorem, registered on Palomar).">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","headline":"Lean 4 Proof, Given Cited Results: Dave Goel's (2026) Stable Particles and Scattering States Proven in the 3D Ising Scaling Limit","description":"Given named cited results passed as explicit hypotheses, we have proved all ten numbered results of Dave Goel's (2026) paper on stable particles and Haag-Ruelle scattering states in the 3D Ising scaling limit in Lean 4 (208 library declarations plus 1 compared theorem, registered on Palomar).","datePublished":"2026-12-25","dateModified":"2026-12-25","url":"https://mathpreprints.org/u/davegoel/lean/3d-ising-stable-particles-scattering-states/","mainEntityOfPage":{"@type":"WebPage","@id":"https://mathpreprints.org/u/davegoel/lean/3d-ising-stable-particles-scattering-states/"},"author":{"@type":"Person","name":"Dave Goel","url":"https://mathpreprints.org/u/davegoel/"},"publisher":{"@type":"Organization","name":"MathPreprints","url":"https://mathpreprints.org/"},"keywords":"Statistical Mechanics, Quantum Field Theory, 3D Ising Model, Scattering, Lean 4, Dave Goel","about":{"@type":"ScholarlyArticle","name":"Stable Particles and Scattering States Proven in the 3D Ising Scaling Limit","url":"https://mathpreprints.org/RKYVV.BPDZD/"}}</script>
+  <link rel="icon" href="../../../../assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../../../../assets/style.css?v=b5d30e13">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="shell site-header-inner">
+      <a class="wordmark" href="../../../../" aria-label="MathPreprints home">
+        <span>MATHPREPRINTS</span><span class="wordmark-accent">.org</span>
+      </a>
+      <nav class="site-nav" aria-label="Primary navigation">
+        <a href="../../../../">Researchers</a>
+        <a href="../../../../u/davegoel/">Dave Goel</a>
+        <a href="../../../../u/davegoel/lean/" aria-current="page">Lean Blog</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="record-page" id="main-content" tabindex="-1">
+    <div class="shell">
+      <div class="up-nav-row">
+        <a class="btn-up" href="../../../../u/davegoel/lean/">↑ Back to Lean Blog</a>
+        <nav class="breadcrumbs" aria-label="Breadcrumb">
+          <a href="../../../../">MathPreprints</a>
+          <span class="sep">/</span>
+          <a href="../../../../u/davegoel/">Dave Goel</a>
+          <span class="sep">/</span>
+          <a href="../../../../u/davegoel/lean/">Lean Blog</a>
+          <span class="sep">/</span>
+          <span>3d-ising-stable-particles-scattering-states</span>
+        </nav>
+      </div>
+
+      <article class="lean-article-shell">
+        <header class="record-header-card">
+          <div class="master-id-bar">
+            <div class="lean-post-badges">
+              <span class="pill pill-live"><span class="pill-dot" aria-hidden="true"></span>Verified Proof</span><span class="pill pill-lean">All 10 Numbered Results Verified (Given Cited Results)</span>
+            </div>
+            <div class="master-id-actions">
+              <button class="btn btn-sm" type="button" data-copy-text="https://mathpreprints.org/u/davegoel/lean/3d-ising-stable-particles-scattering-states/">Copy Post URL</button>
+              <a class="btn btn-sm" href="../../../../u/davegoel/lean/feed.xml">RSS</a>
+            </div>
+          </div>
+
+          <h1>Lean 4 Proof, Given Cited Results: Dave Goel&#x27;s (2026) Stable Particles and Scattering States Proven in the 3D Ising Scaling Limit</h1>
+
+          <div class="tag-row">
+            <span class="tag">Statistical Mechanics</span><span class="tag">Quantum Field Theory</span><span class="tag">3D Ising Model</span><span class="tag">Scattering</span><span class="tag">Lean 4</span><span class="tag">Dave Goel</span>
+          </div>
+
+          <p class="record-meta-line">Published <strong>Dec 25, 2026</strong> <span aria-hidden="true">·</span> Paper by Dave Goel <span aria-hidden="true">·</span> Lean 4, nanoda &amp; con-ron · lake comparator · 208 library decls (158 standalone, 50 conditional) + 1 compared theorem · Lean&#x27;s 3 standard axioms only · Palomar registered</p>
+        </header>
+
+        <div class="record-layout">
+          <div class="record-primary">
+            <section class="paper-card lean-article-card">
+              <nav class="action-bar" aria-label="Proof and paper links">
+                <a class="btn btn-primary" href="../../../../RKYVV.BPDZD/">MathPreprints Paper (RKYVV.BPDZD)</a>
+<a class="btn" href="https://github.com/david44hello/paper_3d-ising-stable-particles-scattering/tree/main/lean" target="_blank" rel="noopener noreferrer">Lean 4 Repository ↗</a>
+<a class="btn" href="https://palomar-registry.org/entry?id=PALOMAR-2026-12-24-000037&amp;version=1" target="_blank" rel="noopener noreferrer">Palomar Registry ↗</a>
+              </nav>
+
+              <div class="lean-article-body">
+                <p><strong>Given</strong> cited inputs passed as explicit hypotheses — earlier 3D Ising papers of Dave Goel (thermal scaling limit, magnetic mass gap, and critical scale comparisons), external Ising results of Huang, Ding–Song–Sun, and Aizenman–Duminil-Copin–Sidoravicius, textbook Griffiths/FKG and Minlos/Gel&#x27;fand–Vilenkin foundations, J. Fröhlich&#x27;s (1974) Wightman reconstruction theorem (with its Remark and textbook steps), the joint spectral theorem (Bekka–de la Harpe), and Lévy continuity on tempered distributions (Biermé–Durieu–Wang) — we have proved <strong>all ten numbered results</strong> of Dave Goel&#x27;s (2026) paper <a href="https://mathpreprints.org/RKYVV.BPDZD/" target="_blank" rel="noopener noreferrer">*Stable Particles and Scattering States Proven in the 3D Ising Scaling Limit*</a> in Lean 4 (<code>main_results_all_10_from_cited_inputs_Froehlich_and_SNAG</code>; <strong>208 library declarations</strong>: 158 standalone results and 50 conditional/bridge declarations, all using only Lean&#x27;s three standard axioms with zero custom axioms). The compared theorem <code>stable_particles_and_scattering_from_cited_results</code> in <code>RegistryChallenge.lean</code> — checked by Lean 4, <code>nanoda</code>, and <code>con-ron</code>, with statements compared by <code>lake comparator</code>, and checked by the Palomar registry in its own run (<code>PALOMAR-2026-12-24-000037</code> v1) — proves Theorem 1.1(a)–(e), Theorems 2.1 and 3.1, and Propositions 5.3 and 5.4, including Haag–Ruelle scattering states and the two-particle continuum; Theorem 4.1 and Lemmas 4.2, 4.3, 4.4, and 5.2 stand in the library theorem.</p>
+<p>Proving that the massive three-dimensional Ising scaling limit contains genuine isolated one-particle mass shells and multiparticle Haag–Ruelle scattering states — rather than merely an abstract mass gap with no discrete particle spectrum — is a foundational step in constructive quantum field theory. Dave Goel&#x27;s (2026) paper establishes the existence of stable particles, a sharp lower-edge Yukawa amplitude $Z = \sigma(\{m\}) &gt; 0$, multiparticle Haag–Ruelle scattering states with bosonic permanent pairing, and the two-particle continuum above $2m$ in both massive scaling regimes of the 3D Ising model.</p>
+<h2>What the Lean proof establishes</h2>
+<p>All <strong>208 library declarations</strong> and the compared theorem in <code>RegistryChallenge.lean</code> are proved in Lean 4 using only Lean&#x27;s three standard axioms (<code>propext</code>, <code>Classical.choice</code>, and <code>Quot.sound</code>), checked by Lean 4, <code>nanoda</code>, and <code>con-ron</code>, with statements compared by <code>lake comparator</code>:</p>
+<ul><li><strong>Standalone library results (158 of 208 declarations):</strong> Self-contained proofs across Sections 2–5, including finite ferromagnetic Ising FKG/Ahlswede–Daykin positive association, Griffiths&#x27; first inequality, concrete OS–GNS Hilbert-space completion <code>H_OS</code>, sharp mass gap $0 &lt; m &lt; \infty$, DLR spatial Markov screening and exterior boundary comparison (Theorem 3.1), 3D periodic Ising torus transfer-matrix spectral bounds (Theorem 4.1 and Lemmas 4.2–4.4), joining lemmas linking Wightman reconstruction to <code>H_OS</code>, sharp Yukawa asymptotics, Haag–Ruelle Cook limits, Lorentz boost covariance, and the two-particle continuum from $2m$ upward.</li><li><strong>Conditional and bridge declarations (50 of 208 declarations):</strong> The full combined theorem <code>main_results_all_10_from_cited_inputs_Froehlich_and_SNAG</code>, intermediate bridges connecting the explicit cited hypotheses to the standalone sections, and 14 older conditional counterparts retained alongside the full cited-inputs theorem.</li><li><strong>Compared theorem (<code>RegistryChallenge.lean</code>):</strong> <code>stable_particles_and_scattering_from_cited_results</code> proves Theorem 1.1(a)–(e), Theorems 2.1 and 3.1, and Propositions 5.3 and 5.4 (including Haag–Ruelle scattering states and the two-particle continuum), while Theorem 4.1 and Lemmas 4.2, 4.3, 4.4, and 5.2 stand in the library theorem.</li></ul>
+<h2>Cited inputs &amp; exact scope note</h2>
+<ul><li><strong>Compared theorem vs. library theorem:</strong> <code>RegistryChallenge.lean</code> adds a finite fourth-moments assumption in hypothesis (4) (not needed by the library theorem) and states Theorem 1.1(a)–(e), Theorems 2.1 and 3.1, and Propositions 5.3 and 5.4, leaving Theorem 4.1 and Lemmas 4.2, 4.3, 4.4, and 5.2 in <code>main_results_all_10_from_cited_inputs_Froehlich_and_SNAG</code>.</li><li><strong>Statement wording notes (from <code>WHAT_TO_READ.md</code>):</strong> Notes the exact wave-packet conditions for Proposition 5.4 (<code>G7.4</code>), the two-particle continuum formulation in Theorem 1.1(e) (<code>G9</code>), the flat-packet content of Lemma 5.2 (<code>G4</code>), and the canonical centered box placement in Lemma 4.2 (other placements by torus translation).</li><li><strong>Preserved paper limits:</strong> Covers both massive regimes (thermal $\beta \uparrow \beta_c$ and critical magnetic $\beta = \beta_c, u \neq 0$); does not treat the ordered phase ($\beta &gt; \beta_c$), simplicity of the lightest mass, secondary bound states below $2m$, asymptotic completeness, or nontriviality ($W_{\mathrm{in}} \neq W_{\mathrm{out}}$); allows accumulation of mass shells at $2m$.</li></ul>
+<h2>Links</h2>
+<ul><li><strong>Preprint &amp; Permanent Record:</strong> <a href="https://mathpreprints.org/RKYVV.BPDZD/" target="_blank" rel="noopener noreferrer">Dave Goel (2026) — MathPreprints  TOK0 </a></li><li><strong>Lean Source (<code>main</code>):</strong> <a href="https://github.com/david44hello/paper_3d-ising-stable-particles-scattering/tree/main/lean" target="_blank" rel="noopener noreferrer">github.com/david44hello/paper_3d-ising-stable-particles-scattering/tree/main/lean</a></li><li><strong>Palomar Registry:</strong> <a href="https://palomar-registry.org/entry?id=PALOMAR-2026-12-24-000037&amp;version=1" target="_blank" rel="noopener noreferrer">PALOMAR-2026-12-24-000037 (v1)</a> — The Palomar registry checked the proof in its own run (with <code>nanoda</code> and <code>con-ron</code>).</li></ul>
+              </div>
+            </section>
+          </div>
+
+          <aside class="record-sidebar">
+            <section class="side-card">
+              <h2>Verification Details</h2>
+              <dl class="identifier-list">
+                <div class="identifier-row"><dt>Published</dt><dd>Dec 25, 2026 (2026-12-25)</dd></div>
+<div class="identifier-row"><dt>Scope</dt><dd><strong>All 10 Numbered Results Verified (Given Cited Results)</strong></dd></div>
+<div class="identifier-row"><dt>Paper</dt><dd><a href="../../../../RKYVV.BPDZD/">Stable Particles and Scattering States Proven in the 3D Ising Scaling Limit</a></dd></div>
+<div class="identifier-row"><dt>Master ID</dt><dd><a href="../../../../RKYVV.BPDZD/">RKYVV.BPDZD</a></dd></div>
+<div class="identifier-row"><dt>Paper Authors</dt><dd>Dave Goel</dd></div>
+<div class="identifier-row"><dt>Lean 4 Code</dt><dd><a href="https://github.com/david44hello/paper_3d-ising-stable-particles-scattering/tree/main/lean" target="_blank" rel="noopener noreferrer">david44hello/paper_3d-ising-stable-particles-scattering ↗</a></dd></div>
+<div class="identifier-row"><dt>Palomar Registry</dt><dd><a href="https://palomar-registry.org/entry?id=PALOMAR-2026-12-24-000037&amp;version=1" target="_blank" rel="noopener noreferrer">PALOMAR-2026-12-24-000037 ↗</a></dd></div>
+<div class="identifier-row"><dt>Verification</dt><dd>Lean 4, nanoda &amp; con-ron · lake comparator · 208 library decls (158 standalone, 50 conditional) + 1 compared theorem · Lean&#x27;s 3 standard axioms only · Palomar registered</dd></div>
+              </dl>
+              <div class="citation-actions">
+                <button class="btn btn-primary btn-sm" type="button" data-copy-text="https://mathpreprints.org/u/davegoel/lean/3d-ising-stable-particles-scattering-states/">Copy Post URL</button>
+                <a class="btn btn-sm" href="../../../../u/davegoel/lean/">All Lean Posts</a>
+              </div>
+            </section>
+          </aside>
+        </div>
+      </article>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="shell site-footer-inner">
+      <span>Permanent URL: <a href="https://mathpreprints.org/u/davegoel/lean/3d-ising-stable-particles-scattering-states/">https://mathpreprints.org/u/davegoel/lean/3d-ising-stable-particles-scattering-states/</a></span>
+      <span><a href="../../../../u/davegoel/lean/feed.xml">RSS Feed</a> · Updated Dec 25, 2026</span>
+    </div>
+  </footer>
+
+  <script src="../../../../assets/app.js?v=56f8e504" defer></script>
+</body>
+</html>
