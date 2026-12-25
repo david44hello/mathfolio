@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Lean 4 Proof of Dave Goel&#x27;s (2026) Plasma Echoes Suppress Collisionless Heating in Magnetized Turbulence · Lean Blog · MathPreprints</title>
+  <meta name="description" content="We have proved all parts of the four main theorems of Dave Goel&#x27;s (2026) plasma echoes and collisionless heating paper in Lean 4 (50 compared statements, zero outside results assumed, checked by Lean 4, nanoda, and con-ron, registered on Palomar).">
+  <link rel="canonical" href="https://mathpreprints.org/u/davegoel/lean/plasma-echoes-suppress-collisionless-heating-turbulence/">
+  <link rel="alternate" type="application/rss+xml" title="Dave Goel — Lean Blog RSS" href="https://mathpreprints.org/u/davegoel/lean/feed.xml">
+  <meta property="og:site_name" content="MathPreprints">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Lean 4 Proof of Dave Goel&#x27;s (2026) Plasma Echoes Suppress Collisionless Heating in Magnetized Turbulence · Lean Blog · MathPreprints">
+  <meta property="og:description" content="We have proved all parts of the four main theorems of Dave Goel&#x27;s (2026) plasma echoes and collisionless heating paper in Lean 4 (50 compared statements, zero outside results assumed, checked by Lean 4, nanoda, and con-ron, registered on Palomar).">
+  <meta property="og:url" content="https://mathpreprints.org/u/davegoel/lean/plasma-echoes-suppress-collisionless-heating-turbulence/">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Lean 4 Proof of Dave Goel&#x27;s (2026) Plasma Echoes Suppress Collisionless Heating in Magnetized Turbulence · Lean Blog · MathPreprints">
+  <meta name="twitter:description" content="We have proved all parts of the four main theorems of Dave Goel&#x27;s (2026) plasma echoes and collisionless heating paper in Lean 4 (50 compared statements, zero outside results assumed, checked by Lean 4, nanoda, and con-ron, registered on Palomar).">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","headline":"Lean 4 Proof of Dave Goel's (2026) Plasma Echoes Suppress Collisionless Heating in Magnetized Turbulence","description":"We have proved all parts of the four main theorems of Dave Goel's (2026) plasma echoes and collisionless heating paper in Lean 4 (50 compared statements, zero outside results assumed, checked by Lean 4, nanoda, and con-ron, registered on Palomar).","datePublished":"2026-12-25","dateModified":"2026-12-25","url":"https://mathpreprints.org/u/davegoel/lean/plasma-echoes-suppress-collisionless-heating-turbulence/","mainEntityOfPage":{"@type":"WebPage","@id":"https://mathpreprints.org/u/davegoel/lean/plasma-echoes-suppress-collisionless-heating-turbulence/"},"author":{"@type":"Person","name":"Dave Goel","url":"https://mathpreprints.org/u/davegoel/"},"publisher":{"@type":"Organization","name":"MathPreprints","url":"https://mathpreprints.org/"},"keywords":"Plasma Physics, Turbulence, Kinetic Theory, Lean 4, Dave Goel","about":{"@type":"ScholarlyArticle","name":"Plasma Echoes Suppress Collisionless Heating in Magnetized Turbulence","url":"https://mathpreprints.org/MEBNE.LQHTI/"}}</script>
+  <link rel="icon" href="../../../../assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../../../../assets/style.css?v=b5d30e13">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="shell site-header-inner">
+      <a class="wordmark" href="../../../../" aria-label="MathPreprints home">
+        <span>MATHPREPRINTS</span><span class="wordmark-accent">.org</span>
+      </a>
+      <nav class="site-nav" aria-label="Primary navigation">
+        <a href="../../../../">Researchers</a>
+        <a href="../../../../u/davegoel/">Dave Goel</a>
+        <a href="../../../../u/davegoel/lean/" aria-current="page">Lean Blog</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="record-page" id="main-content" tabindex="-1">
+    <div class="shell">
+      <div class="up-nav-row">
+        <a class="btn-up" href="../../../../u/davegoel/lean/">↑ Back to Lean Blog</a>
+        <nav class="breadcrumbs" aria-label="Breadcrumb">
+          <a href="../../../../">MathPreprints</a>
+          <span class="sep">/</span>
+          <a href="../../../../u/davegoel/">Dave Goel</a>
+          <span class="sep">/</span>
+          <a href="../../../../u/davegoel/lean/">Lean Blog</a>
+          <span class="sep">/</span>
+          <span>plasma-echoes-suppress-collisionless-heating-turbulence</span>
+        </nav>
+      </div>
+
+      <article class="lean-article-shell">
+        <header class="record-header-card">
+          <div class="master-id-bar">
+            <div class="lean-post-badges">
+              <span class="pill pill-live"><span class="pill-dot" aria-hidden="true"></span>Verified Proof</span><span class="pill pill-lean">50 Statements Verified (No Outside Results)</span>
+            </div>
+            <div class="master-id-actions">
+              <button class="btn btn-sm" type="button" data-copy-text="https://mathpreprints.org/u/davegoel/lean/plasma-echoes-suppress-collisionless-heating-turbulence/">Copy Post URL</button>
+              <a class="btn btn-sm" href="../../../../u/davegoel/lean/feed.xml">RSS</a>
+            </div>
+          </div>
+
+          <h1>Lean 4 Proof of Dave Goel&#x27;s (2026) Plasma Echoes Suppress Collisionless Heating in Magnetized Turbulence</h1>
+
+          <div class="tag-row">
+            <span class="tag">Plasma Physics</span><span class="tag">Turbulence</span><span class="tag">Kinetic Theory</span><span class="tag">Lean 4</span><span class="tag">Dave Goel</span>
+          </div>
+
+          <p class="record-meta-line">Published <strong>Dec 25, 2026</strong> <span aria-hidden="true">·</span> Paper by Dave Goel <span aria-hidden="true">·</span> Lean 4, nanoda &amp; con-ron · lake comparator · 50 compared statements · Lean&#x27;s 3 standard axioms only · Palomar registered</p>
+        </header>
+
+        <div class="record-layout">
+          <div class="record-primary">
+            <section class="paper-card lean-article-card">
+              <nav class="action-bar" aria-label="Proof and paper links">
+                <a class="btn btn-primary" href="../../../../MEBNE.LQHTI/">MathPreprints Paper (MEBNE.LQHTI)</a>
+<a class="btn" href="https://github.com/david44hello/paper_plasma-echoes-collisionless-heating-turbulence/tree/main/lean" target="_blank" rel="noopener noreferrer">Lean 4 Repository ↗</a>
+<a class="btn" href="https://palomar-registry.org/entry?id=PALOMAR-2026-12-24-000219&amp;version=1" target="_blank" rel="noopener noreferrer">Palomar Registry ↗</a>
+              </nav>
+
+              <div class="lean-article-body">
+                <p>We have <strong>proved all parts of the four main theorems</strong> (Theorems 3.1–3.4) of Dave Goel&#x27;s (2026) paper <a href="https://mathpreprints.org/MEBNE.LQHTI/" target="_blank" rel="noopener noreferrer">*Plasma Echoes Suppress Collisionless Heating in Magnetized Turbulence*</a> in Lean 4 — <strong>50 compared statements</strong> in <code>PlasmaEchoesChallenge.lean</code> covering the forced drift-kinetic Fourier–Hermite hierarchy and the projected two-mode model with telegraph noise. The proof assumes no result of others and no custom axiom (stating the solution energy, flux-convergence, and moment-finiteness conditions explicitly as theorem hypotheses) and uses only Lean&#x27;s three standard axioms (<code>propext</code>, <code>Classical.choice</code>, and <code>Quot.sound</code>). Checked by Lean 4, <code>nanoda</code>, and <code>con-ron</code>, with statements compared by <code>lake comparator</code>; the Palomar registry checked the proof in its own run (<code>PALOMAR-2026-12-24-000219</code> v1).</p>
+<p>In weakly collisional magnetized plasmas, linear phase mixing cascades free energy to fine velocity-space scales (high Hermite index <em>m</em>), where even tiny collisions can dissipate it as heat. Nonlinear plasma echoes reverse that cascade and return free energy to large scales. Dave Goel&#x27;s (2026) paper proves exact forward/backward Hermite flux-splitting laws, parity selection rules forbidding echoes in passive flute flows, exact closed covariance and white-noise reflection ratios showing how echoes suppress collisionless heating, and exact power-balance formulas for the collisional heating fraction.</p>
+<h2>What the Lean proof establishes</h2>
+<p>All <strong>50 compared statements</strong> in <code>PlasmaEchoesChallenge.lean</code> are proved from Lean&#x27;s three standard axioms (<code>propext</code>, <code>Classical.choice</code>, and <code>Quot.sound</code>), depending on Mathlib only, checked by Lean 4, <code>nanoda</code>, and <code>con-ron</code>, with statements compared by <code>lake comparator</code>:</p>
+<ul><li><strong>Theorem 3.1 (Hermite flux splitting and vanishing collisionless heating):</strong> Exact decomposition into forward and backward flux channels for statistically stationary solutions, energy dissipation identity Γ⁺(1 − <em>R</em>), and vanishing collisional heating as collision rate ν → 0⁺ under sufficient velocity-space smoothness.</li><li><strong>Theorem 3.2 (Parity anticommutation and no-echo theorems):</strong> Anticommutation of the parity operator with phase mixing, channel exchange by sign-changing parallel triads, absence of echoes in passive flute flows, and absence of direct echoes above the parallel potential bandwidth.</li><li><strong>Theorem 3.3 (Two-mode telegraph-noise model):</strong> Exact closed equations for branch covariances <em>C</em>_± and weighted cross-covariance <em>K</em>, closed-form white-noise collisionless spectrum with constant large-<em>m</em> reflection ratio and stretched-exponential tail, exact echo-suppression ratio for leading-order collisional heating, and spectral gap opening under a frozen eddy.</li><li><strong>Theorem 3.4 (Power balance and collisional heating fraction):</strong> Exact equality of injected power with collisional heating plus perpendicular dissipation, and finite-ν and ν → 0⁺ collisional-fraction formulas.</li></ul>
+<h2>Exact scope note</h2>
+<ul><li><strong>Explicit solution hypotheses:</strong> No result of others and no custom axiom is assumed; the hierarchy theorems take explicit finiteness and convergence conditions on shell energies, flux sums, and potential moments as theorem hypotheses (listed in <code>CLAIM_MAP.tsv</code> and <code>AUDIT_NOTES.md</code>).</li><li><strong>Scope refinements &amp; not formalized:</strong> Equality in law in Theorem 3.3(1) is proved through its consequences for the covariances <em>C</em>_+, <em>C</em>_−, and <em>K</em>; the collisional-fraction statement in Theorem 3.2(3) is proved for forcing on finitely many Hermite shells without upper flux. Not formalized: the paper&#x27;s numerical simulations, existence of stationary solutions for a given force (which the paper does not claim), and the three side remarks listed at the end of <code>WHAT_TO_READ.md</code>.</li></ul>
+<h2>Links</h2>
+<ul><li><strong>Preprint &amp; Permanent Record:</strong> <a href="https://mathpreprints.org/MEBNE.LQHTI/" target="_blank" rel="noopener noreferrer">Dave Goel (2026) — MathPreprints  TOK0 </a></li><li><strong>Lean Source (<code>main</code>):</strong> <a href="https://github.com/david44hello/paper_plasma-echoes-collisionless-heating-turbulence/tree/main/lean" target="_blank" rel="noopener noreferrer">github.com/david44hello/paper_plasma-echoes-collisionless-heating-turbulence/tree/main/lean</a></li><li><strong>Palomar Registry:</strong> <a href="https://palomar-registry.org/entry?id=PALOMAR-2026-12-24-000219&amp;version=1" target="_blank" rel="noopener noreferrer">PALOMAR-2026-12-24-000219 (v1)</a> — The Palomar registry checked the proof in its own run (with <code>nanoda</code> and <code>con-ron</code>).</li></ul>
+              </div>
+            </section>
+          </div>
+
+          <aside class="record-sidebar">
+            <section class="side-card">
+              <h2>Verification Details</h2>
+              <dl class="identifier-list">
+                <div class="identifier-row"><dt>Published</dt><dd>Dec 25, 2026 (2026-12-25)</dd></div>
+<div class="identifier-row"><dt>Scope</dt><dd><strong>50 Statements Verified (No Outside Results)</strong></dd></div>
+<div class="identifier-row"><dt>Paper</dt><dd><a href="../../../../MEBNE.LQHTI/">Plasma Echoes Suppress Collisionless Heating in Magnetized Turbulence</a></dd></div>
+<div class="identifier-row"><dt>Master ID</dt><dd><a href="../../../../MEBNE.LQHTI/">MEBNE.LQHTI</a></dd></div>
+<div class="identifier-row"><dt>Paper Authors</dt><dd>Dave Goel</dd></div>
+<div class="identifier-row"><dt>Lean 4 Code</dt><dd><a href="https://github.com/david44hello/paper_plasma-echoes-collisionless-heating-turbulence/tree/main/lean" target="_blank" rel="noopener noreferrer">david44hello/paper_plasma-echoes-collisionless-heating-turbulence ↗</a></dd></div>
+<div class="identifier-row"><dt>Palomar Registry</dt><dd><a href="https://palomar-registry.org/entry?id=PALOMAR-2026-12-24-000219&amp;version=1" target="_blank" rel="noopener noreferrer">PALOMAR-2026-12-24-000219 ↗</a></dd></div>
+<div class="identifier-row"><dt>Verification</dt><dd>Lean 4, nanoda &amp; con-ron · lake comparator · 50 compared statements · Lean&#x27;s 3 standard axioms only · Palomar registered</dd></div>
+              </dl>
+              <div class="citation-actions">
+                <button class="btn btn-primary btn-sm" type="button" data-copy-text="https://mathpreprints.org/u/davegoel/lean/plasma-echoes-suppress-collisionless-heating-turbulence/">Copy Post URL</button>
+                <a class="btn btn-sm" href="../../../../u/davegoel/lean/">All Lean Posts</a>
+              </div>
+            </section>
+          </aside>
+        </div>
+      </article>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="shell site-footer-inner">
+      <span>Permanent URL: <a href="https://mathpreprints.org/u/davegoel/lean/plasma-echoes-suppress-collisionless-heating-turbulence/">https://mathpreprints.org/u/davegoel/lean/plasma-echoes-suppress-collisionless-heating-turbulence/</a></span>
+      <span><a href="../../../../u/davegoel/lean/feed.xml">RSS Feed</a> · Updated Dec 25, 2026</span>
+    </div>
+  </footer>
+
+  <script src="../../../../assets/app.js?v=56f8e504" defer></script>
+</body>
+</html>

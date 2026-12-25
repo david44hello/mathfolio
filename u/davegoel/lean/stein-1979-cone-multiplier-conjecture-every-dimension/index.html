@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Lean 4 Proof of Dave Goel&#x27;s (2026) Stein&#x27;s (1979) Cone Multiplier Conjecture Is True in Every Dimension · Lean Blog · MathPreprints</title>
+  <meta name="description" content="We have proved the main theorems of Dave Goel&#x27;s (2026) paper proving Stein&#x27;s (1979) cone multiplier conjecture in every dimension in Lean 4 (15 compared statements, zero outside results assumed, checked by Lean 4, nanoda, and con-ron, registered on Palomar).">
+  <link rel="canonical" href="https://mathpreprints.org/u/davegoel/lean/stein-1979-cone-multiplier-conjecture-every-dimension/">
+  <link rel="alternate" type="application/rss+xml" title="Dave Goel — Lean Blog RSS" href="https://mathpreprints.org/u/davegoel/lean/feed.xml">
+  <meta property="og:site_name" content="MathPreprints">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Lean 4 Proof of Dave Goel&#x27;s (2026) Stein&#x27;s (1979) Cone Multiplier Conjecture Is True in Every Dimension · Lean Blog · MathPreprints">
+  <meta property="og:description" content="We have proved the main theorems of Dave Goel&#x27;s (2026) paper proving Stein&#x27;s (1979) cone multiplier conjecture in every dimension in Lean 4 (15 compared statements, zero outside results assumed, checked by Lean 4, nanoda, and con-ron, registered on Palomar).">
+  <meta property="og:url" content="https://mathpreprints.org/u/davegoel/lean/stein-1979-cone-multiplier-conjecture-every-dimension/">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Lean 4 Proof of Dave Goel&#x27;s (2026) Stein&#x27;s (1979) Cone Multiplier Conjecture Is True in Every Dimension · Lean Blog · MathPreprints">
+  <meta name="twitter:description" content="We have proved the main theorems of Dave Goel&#x27;s (2026) paper proving Stein&#x27;s (1979) cone multiplier conjecture in every dimension in Lean 4 (15 compared statements, zero outside results assumed, checked by Lean 4, nanoda, and con-ron, registered on Palomar).">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","headline":"Lean 4 Proof of Dave Goel's (2026) Stein's (1979) Cone Multiplier Conjecture Is True in Every Dimension","description":"We have proved the main theorems of Dave Goel's (2026) paper proving Stein's (1979) cone multiplier conjecture in every dimension in Lean 4 (15 compared statements, zero outside results assumed, checked by Lean 4, nanoda, and con-ron, registered on Palomar).","datePublished":"2026-12-25","dateModified":"2026-12-25","url":"https://mathpreprints.org/u/davegoel/lean/stein-1979-cone-multiplier-conjecture-every-dimension/","mainEntityOfPage":{"@type":"WebPage","@id":"https://mathpreprints.org/u/davegoel/lean/stein-1979-cone-multiplier-conjecture-every-dimension/"},"author":{"@type":"Person","name":"Dave Goel","url":"https://mathpreprints.org/u/davegoel/"},"publisher":{"@type":"Organization","name":"MathPreprints","url":"https://mathpreprints.org/"},"keywords":"Harmonic Analysis, Fourier Multipliers, Wave Equation, Stein Conjecture, Lean 4, Dave Goel","about":{"@type":"ScholarlyArticle","name":"Stein's (1979) Cone Multiplier Conjecture Is True in Every Dimension","url":"https://mathpreprints.org/MTAOG.HRBRW/"}}</script>
+  <link rel="icon" href="../../../../assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../../../../assets/style.css?v=b5d30e13">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="shell site-header-inner">
+      <a class="wordmark" href="../../../../" aria-label="MathPreprints home">
+        <span>MATHPREPRINTS</span><span class="wordmark-accent">.org</span>
+      </a>
+      <nav class="site-nav" aria-label="Primary navigation">
+        <a href="../../../../">Researchers</a>
+        <a href="../../../../u/davegoel/">Dave Goel</a>
+        <a href="../../../../u/davegoel/lean/" aria-current="page">Lean Blog</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="record-page" id="main-content" tabindex="-1">
+    <div class="shell">
+      <div class="up-nav-row">
+        <a class="btn-up" href="../../../../u/davegoel/lean/">↑ Back to Lean Blog</a>
+        <nav class="breadcrumbs" aria-label="Breadcrumb">
+          <a href="../../../../">MathPreprints</a>
+          <span class="sep">/</span>
+          <a href="../../../../u/davegoel/">Dave Goel</a>
+          <span class="sep">/</span>
+          <a href="../../../../u/davegoel/lean/">Lean Blog</a>
+          <span class="sep">/</span>
+          <span>stein-1979-cone-multiplier-conjecture-every-dimension</span>
+        </nav>
+      </div>
+
+      <article class="lean-article-shell">
+        <header class="record-header-card">
+          <div class="master-id-bar">
+            <div class="lean-post-badges">
+              <span class="pill pill-live"><span class="pill-dot" aria-hidden="true"></span>Verified Proof</span><span class="pill pill-lean">15 Statements Verified (No Outside Results)</span>
+            </div>
+            <div class="master-id-actions">
+              <button class="btn btn-sm" type="button" data-copy-text="https://mathpreprints.org/u/davegoel/lean/stein-1979-cone-multiplier-conjecture-every-dimension/">Copy Post URL</button>
+              <a class="btn btn-sm" href="../../../../u/davegoel/lean/feed.xml">RSS</a>
+            </div>
+          </div>
+
+          <h1>Lean 4 Proof of Dave Goel&#x27;s (2026) Stein&#x27;s (1979) Cone Multiplier Conjecture Is True in Every Dimension</h1>
+
+          <div class="tag-row">
+            <span class="tag">Harmonic Analysis</span><span class="tag">Fourier Multipliers</span><span class="tag">Wave Equation</span><span class="tag">Stein Conjecture</span><span class="tag">Lean 4</span><span class="tag">Dave Goel</span>
+          </div>
+
+          <p class="record-meta-line">Published <strong>Dec 25, 2026</strong> <span aria-hidden="true">·</span> Paper by Dave Goel <span aria-hidden="true">·</span> Lean 4, nanoda &amp; con-ron · lake comparator · 15 compared statements · Lean&#x27;s 3 standard axioms only · Palomar registered</p>
+        </header>
+
+        <div class="record-layout">
+          <div class="record-primary">
+            <section class="paper-card lean-article-card">
+              <nav class="action-bar" aria-label="Proof and paper links">
+                <a class="btn btn-primary" href="../../../../MTAOG.HRBRW/">MathPreprints Paper (MTAOG.HRBRW)</a>
+<a class="btn" href="https://github.com/david44hello/paper_stein-cone-multiplier-conjecture-every-dimension/tree/main/lean" target="_blank" rel="noopener noreferrer">Lean 4 Repository ↗</a>
+<a class="btn" href="https://palomar-registry.org/entry?id=PALOMAR-2026-12-24-000065&amp;version=1" target="_blank" rel="noopener noreferrer">Palomar Registry ↗</a>
+              </nav>
+
+              <div class="lean-article-body">
+                <p>We have <strong>proved the main theorems</strong> of Dave Goel&#x27;s (2026) paper <a href="https://mathpreprints.org/MTAOG.HRBRW/" target="_blank" rel="noopener noreferrer">*Stein&#x27;s (1979) Cone Multiplier Conjecture Is True in Every Dimension*</a> in Lean 4 — <strong>15 compared statements</strong> in <code>RegistryChallenge.lean</code> covering Theorems 1.1 to 1.4 and Proposition 5.2 (with Theorem 6.1 and Propositions A.1 and A.2 also proved inside the Lean library). The proof assumes no outside result — even the two deep theorems cited by the paper, local smoothing for the wave equation (reusing public files from <code>openai/math</code> alongside <code>TauCeti</code> Marcinkiewicz interpolation) and C. Fefferman&#x27;s ball multiplier theorem, are proved inside the Lean library — and uses only Lean&#x27;s three standard axioms (<code>propext</code>, <code>Classical.choice</code>, and <code>Quot.sound</code>). Checked by Lean 4, <code>nanoda</code>, and <code>con-ron</code>, with statements compared by <code>lake comparator</code>; the Palomar registry checked the proof in its own run (<code>PALOMAR-2026-12-24-000065</code> v1).</p>
+<p>In 1979, Elias Stein conjectured the sharp <em>L</em>^<em>p</em> boundedness range for cone multipliers across all dimensions <em>n</em> ≥ 2: for 1 &lt; <em>p</em> &lt; ∞, the cone multiplier of order λ is bounded on <em>L</em>^<em>p</em>(ℝ^<em>n</em>) whenever λ &gt; max(0, <em>n</em>|1/<em>p</em> − 1/2| − 1/2). Dave Goel&#x27;s (2026) paper proves Stein&#x27;s cone multiplier conjecture in every dimension <em>n</em> ≥ 2, establishes measurability and slab-projection structure, and disproves Conjecture 1 of Chen–He–Li–Yan.</p>
+<h2>What the Lean proof establishes</h2>
+<p>All <strong>15 compared statements</strong> in <code>RegistryChallenge.lean</code> (which imports Mathlib only) are proved unconditionally from Lean&#x27;s three standard axioms (<code>propext</code>, <code>Classical.choice</code>, and <code>Quot.sound</code>), checked by Lean 4, <code>nanoda</code>, and <code>con-ron</code>, with statements compared by <code>lake comparator</code>:</p>
+<ul><li><strong>15 compared statements in <code>RegistryChallenge.lean</code>:</strong> Theorems 1.1 to 1.4 (including Stein&#x27;s 1979 cone multiplier conjecture in every dimension <em>n</em> ≥ 2, measurability of the maximal operator and canonical family, slab-projection existence and uniqueness, and both disproofs of Conjecture 1 of Chen–He–Li–Yan) and Proposition 5.2.</li><li><strong>Also proved inside the Lean library (<code>ConeMultiplier/Supporting.lean</code>, not among the 15 compared statements):</strong> Theorem 6.1, Propositions A.1 and A.2, and <code>proposition_5_2_local</code>.</li><li><strong>Zero outside hypotheses (library architecture):</strong> 121 files written for this paper in <code>lean/ConeMultiplier/</code> (including C. Fefferman&#x27;s ball multiplier theorem in <code>ConeMultiplier/Fefferman/</code>), together with 2,044 adapted public files from <code>openai/math</code> (local smoothing for the wave equation) and 5 files from <code>TauCetiProject/TauCeti</code> (Marcinkiewicz interpolation).</li></ul>
+<h2>Exact scope note</h2>
+<ul><li><strong>Not formalized in Lean:</strong> Table 1, the figures, the discussion in Section 7, and Lemmas 2.3 and 3.1 (whose roles are taken by other bounds; Lemmas 2.1, 2.2, and 5.1 are proved in another form). Theorem 6.1 and Propositions A.1 and A.2 are proved in <code>ConeMultiplier/Supporting.lean</code> rather than <code>RegistryChallenge.lean</code>. See <code>WHAT_TO_READ.md</code> in the repository for exact details.</li></ul>
+<h2>Links</h2>
+<ul><li><strong>Preprint &amp; Permanent Record:</strong> <a href="https://mathpreprints.org/MTAOG.HRBRW/" target="_blank" rel="noopener noreferrer">Dave Goel (2026) — MathPreprints  TOK0 </a></li><li><strong>Lean Source (<code>main</code>):</strong> <a href="https://github.com/david44hello/paper_stein-cone-multiplier-conjecture-every-dimension/tree/main/lean" target="_blank" rel="noopener noreferrer">github.com/david44hello/paper_stein-cone-multiplier-conjecture-every-dimension/tree/main/lean</a></li><li><strong>Palomar Registry:</strong> <a href="https://palomar-registry.org/entry?id=PALOMAR-2026-12-24-000065&amp;version=1" target="_blank" rel="noopener noreferrer">PALOMAR-2026-12-24-000065 (v1)</a> — The Palomar registry checked the proof in its own run (with <code>nanoda</code> and <code>con-ron</code>).</li></ul>
+              </div>
+            </section>
+          </div>
+
+          <aside class="record-sidebar">
+            <section class="side-card">
+              <h2>Verification Details</h2>
+              <dl class="identifier-list">
+                <div class="identifier-row"><dt>Published</dt><dd>Dec 25, 2026 (2026-12-25)</dd></div>
+<div class="identifier-row"><dt>Scope</dt><dd><strong>15 Statements Verified (No Outside Results)</strong></dd></div>
+<div class="identifier-row"><dt>Paper</dt><dd><a href="../../../../MTAOG.HRBRW/">Stein&#x27;s (1979) Cone Multiplier Conjecture Is True in Every Dimension</a></dd></div>
+<div class="identifier-row"><dt>Master ID</dt><dd><a href="../../../../MTAOG.HRBRW/">MTAOG.HRBRW</a></dd></div>
+<div class="identifier-row"><dt>Paper Authors</dt><dd>Dave Goel</dd></div>
+<div class="identifier-row"><dt>Lean 4 Code</dt><dd><a href="https://github.com/david44hello/paper_stein-cone-multiplier-conjecture-every-dimension/tree/main/lean" target="_blank" rel="noopener noreferrer">david44hello/paper_stein-cone-multiplier-conjecture-every-dimension ↗</a></dd></div>
+<div class="identifier-row"><dt>Palomar Registry</dt><dd><a href="https://palomar-registry.org/entry?id=PALOMAR-2026-12-24-000065&amp;version=1" target="_blank" rel="noopener noreferrer">PALOMAR-2026-12-24-000065 ↗</a></dd></div>
+<div class="identifier-row"><dt>Verification</dt><dd>Lean 4, nanoda &amp; con-ron · lake comparator · 15 compared statements · Lean&#x27;s 3 standard axioms only · Palomar registered</dd></div>
+              </dl>
+              <div class="citation-actions">
+                <button class="btn btn-primary btn-sm" type="button" data-copy-text="https://mathpreprints.org/u/davegoel/lean/stein-1979-cone-multiplier-conjecture-every-dimension/">Copy Post URL</button>
+                <a class="btn btn-sm" href="../../../../u/davegoel/lean/">All Lean Posts</a>
+              </div>
+            </section>
+          </aside>
+        </div>
+      </article>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="shell site-footer-inner">
+      <span>Permanent URL: <a href="https://mathpreprints.org/u/davegoel/lean/stein-1979-cone-multiplier-conjecture-every-dimension/">https://mathpreprints.org/u/davegoel/lean/stein-1979-cone-multiplier-conjecture-every-dimension/</a></span>
+      <span><a href="../../../../u/davegoel/lean/feed.xml">RSS Feed</a> · Updated Dec 25, 2026</span>
+    </div>
+  </footer>
+
+  <script src="../../../../assets/app.js?v=56f8e504" defer></script>
+</body>
+</html>
