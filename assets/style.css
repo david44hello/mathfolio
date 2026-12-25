@@ -2256,6 +2256,21 @@ a.tag:hover {
   gap: 8px 10px;
 }
 
+.lean-meta-note {
+  background: var(--paper);
+  border: 1px dashed var(--line);
+  border-left: 5px solid var(--muted);
+  border-radius: var(--radius-md);
+  padding: 16px 24px;
+  color: var(--ink-soft);
+  font-size: 15px;
+  line-height: 1.55;
+}
+
+.lean-meta-note p {
+  margin: 0;
+}
+
 .pill-blog {
   background: var(--indigo-pale);
   border-color: var(--indigo-line);
