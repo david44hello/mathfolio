@@ -99,9 +99,16 @@
               <span class="card-heading-note">Self-contained verification artifacts for MV2</span>
             </div>
             <div class="sha256-panel"><div><div class="proof-strip-label">PDF SHA-256 (v2.pdf · 1,235,550 bytes (1.18 MB))</div><div class="sha256-code">7d71d02a42831d13d7649781f7c617ea33a1a8fa2ca77f9b81efac30dc8ad63c</div></div><button class="btn btn-sm" type="button" data-copy-text="7d71d02a42831d13d7649781f7c617ea33a1a8fa2ca77f9b81efac30dc8ad63c">Copy SHA-256</button></div>
+<div class="proof-downloads-grid"><a class="btn btn-sm" href="../proofs/v2/phase_separated_state_hubbard_doping_energy_two_dimensions_v2.pdf.tsr" download>Download RFC 3161 (.tsr)</a><a class="btn btn-sm" href="../proofs/v2/SHA256SUMS.txt.tsr" download>Download SHA256SUMS.tsr</a><a class="btn btn-sm" href="../proofs/v2/phase_separated_state_hubbard_doping_energy_two_dimensions_v2.pdf.ots" download>Download Bitcoin OTS (.ots)</a><a class="btn btn-sm" href="../proofs/v2/SHA256SUMS.txt.ots" download>Download SHA256SUMS.ots</a><a class="btn btn-sm" href="../proofs/v2/SHA256SUMS.txt" target="_blank" rel="noopener noreferrer">View SHA256SUMS.txt</a><a class="btn btn-sm" href="../proofs/v2/TIMESTAMP_PROOF.md" target="_blank" rel="noopener noreferrer">Read TIMESTAMP_PROOF.txt</a><a class="btn btn-sm" href="https://github.com/david44hello/paper_phase-separated-state-hubbard-doping-energy-two-dimensions/tree/main/timestamps/v2" target="_blank" rel="noopener noreferrer">GitHub timestamps/ ↗</a></div>
 <p class="verify-heading">Offline Verification Commands</p>
 <pre class="citation-box" id="verify-cmds"># 1. Verify PDF SHA-256 digest (v2.pdf)
-echo &quot;7d71d02a42831d13d7649781f7c617ea33a1a8fa2ca77f9b81efac30dc8ad63c  v2.pdf&quot; | sha256sum -c -</pre>
+sha256sum -c SHA256SUMS.txt
+
+# 2. Verify RFC 3161 trusted timestamp token (DigiCert / FreeTSA CA bundle)
+openssl ts -verify -in phase_separated_state_hubbard_doping_energy_two_dimensions_v2.pdf.tsr -data v2.pdf -CAfile /etc/ssl/certs/ca-certificates.crt
+
+# 3. Verify Bitcoin OpenTimestamps anchor (requires opentimestamps-client)
+ots verify phase_separated_state_hubbard_doping_energy_two_dimensions_v2.pdf.ots</pre>
 <button class="btn btn-sm" type="button" data-copy-target="verify-cmds">Copy verification commands</button>
           </section>
 
@@ -154,7 +161,7 @@ echo &quot;7d71d02a42831d13d7649781f7c617ea33a1a8fa2ca77f9b81efac30dc8ad63c  v2.
   <footer class="site-footer">
     <div class="shell site-footer-inner">
       <span>Permanent Version URL: <a href="https://mathpreprints.org/DZRNS.CQTFG/mv2/">https://mathpreprints.org/DZRNS.CQTFG/mv2/</a></span>
-      <span>Index updated Dec 24, 2026</span>
+      <span>Index updated Dec 25, 2026</span>
     </div>
   </footer>
 
