@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Lean 4 Proof, Given Cited CAT(0) Literature and Companion Preprints: Dave Goel&#x27;s (2026) Normal and Commensurated Subgroups of CAT(0) Groups, Stationary Busemann Rigidity, and Flat Rank Three · Lean Blog · MathPreprints</title>
+  <meta name="description" content="Given explicitly named CAT(0) literature results and four companion preprints by Dave Goel (2026), we have proved all three main theorems of Dave Goel&#x27;s (2026) CAT(0) subgroups and flat-rank-three paper in Lean 4 (7 compared declarations in RegistryChallenge.lean plus Theorem 1.3(2)-(3) and Corollary 2.5 in the library, zero own steps assumed).">
+  <link rel="canonical" href="https://mathpreprints.org/u/davegoel/lean/cat0-normal-commensurated-subgroups-busemann-rigidity-flat-rank-three/">
+  <link rel="alternate" type="application/rss+xml" title="Dave Goel — Lean Blog RSS" href="https://mathpreprints.org/u/davegoel/lean/feed.xml">
+  <meta property="og:site_name" content="MathPreprints">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Lean 4 Proof, Given Cited CAT(0) Literature and Companion Preprints: Dave Goel&#x27;s (2026) Normal and Commensurated Subgroups of CAT(0) Groups, Stationary Busemann Rigidity, and Flat Rank Three · Lean Blog · MathPreprints">
+  <meta property="og:description" content="Given explicitly named CAT(0) literature results and four companion preprints by Dave Goel (2026), we have proved all three main theorems of Dave Goel&#x27;s (2026) CAT(0) subgroups and flat-rank-three paper in Lean 4 (7 compared declarations in RegistryChallenge.lean plus Theorem 1.3(2)-(3) and Corollary 2.5 in the library, zero own steps assumed).">
+  <meta property="og:url" content="https://mathpreprints.org/u/davegoel/lean/cat0-normal-commensurated-subgroups-busemann-rigidity-flat-rank-three/">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Lean 4 Proof, Given Cited CAT(0) Literature and Companion Preprints: Dave Goel&#x27;s (2026) Normal and Commensurated Subgroups of CAT(0) Groups, Stationary Busemann Rigidity, and Flat Rank Three · Lean Blog · MathPreprints">
+  <meta name="twitter:description" content="Given explicitly named CAT(0) literature results and four companion preprints by Dave Goel (2026), we have proved all three main theorems of Dave Goel&#x27;s (2026) CAT(0) subgroups and flat-rank-three paper in Lean 4 (7 compared declarations in RegistryChallenge.lean plus Theorem 1.3(2)-(3) and Corollary 2.5 in the library, zero own steps assumed).">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","headline":"Lean 4 Proof, Given Cited CAT(0) Literature and Companion Preprints: Dave Goel's (2026) Normal and Commensurated Subgroups of CAT(0) Groups, Stationary Busemann Rigidity, and Flat Rank Three","description":"Given explicitly named CAT(0) literature results and four companion preprints by Dave Goel (2026), we have proved all three main theorems of Dave Goel's (2026) CAT(0) subgroups and flat-rank-three paper in Lean 4 (7 compared declarations in RegistryChallenge.lean plus Theorem 1.3(2)-(3) and Corollary 2.5 in the library, zero own steps assumed).","datePublished":"2026-12-25","dateModified":"2026-12-25","url":"https://mathpreprints.org/u/davegoel/lean/cat0-normal-commensurated-subgroups-busemann-rigidity-flat-rank-three/","mainEntityOfPage":{"@type":"WebPage","@id":"https://mathpreprints.org/u/davegoel/lean/cat0-normal-commensurated-subgroups-busemann-rigidity-flat-rank-three/"},"author":{"@type":"Person","name":"Dave Goel","url":"https://mathpreprints.org/u/davegoel/"},"publisher":{"@type":"Organization","name":"MathPreprints","url":"https://mathpreprints.org/"},"keywords":"Geometric Group Theory, CAT(0) Spaces, Metric Geometry, Lean 4, Dave Goel","about":{"@type":"ScholarlyArticle","name":"Normal and commensurated subgroups of CAT(0) groups, stationary Busemann rigidity, and flat rank three","url":"https://mathpreprints.org/WHJLN.ZSFBH/"}}</script>
+  <link rel="icon" href="../../../../assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../../../../assets/style.css?v=b5d30e13">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="shell site-header-inner">
+      <a class="wordmark" href="../../../../" aria-label="MathPreprints home">
+        <span>MATHPREPRINTS</span><span class="wordmark-accent">.org</span>
+      </a>
+      <nav class="site-nav" aria-label="Primary navigation">
+        <a href="../../../../">Researchers</a>
+        <a href="../../../../u/davegoel/">Dave Goel</a>
+        <a href="../../../../u/davegoel/lean/" aria-current="page">Lean Blog</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="record-page" id="main-content" tabindex="-1">
+    <div class="shell">
+      <div class="up-nav-row">
+        <a class="btn-up" href="../../../../u/davegoel/lean/">↑ Back to Lean Blog</a>
+        <nav class="breadcrumbs" aria-label="Breadcrumb">
+          <a href="../../../../">MathPreprints</a>
+          <span class="sep">/</span>
+          <a href="../../../../u/davegoel/">Dave Goel</a>
+          <span class="sep">/</span>
+          <a href="../../../../u/davegoel/lean/">Lean Blog</a>
+          <span class="sep">/</span>
+          <span>cat0-normal-commensurated-subgroups-busemann-rigidity-flat-rank-three</span>
+        </nav>
+      </div>
+
+      <article class="lean-article-shell">
+        <header class="record-header-card">
+          <div class="master-id-bar">
+            <div class="lean-post-badges">
+              <span class="pill pill-live"><span class="pill-dot" aria-hidden="true"></span>Verified Proof</span><span class="pill pill-lean">7 Compared Declarations (+ Library Thm 1.3(2)-(3) &amp; Cor 2.5)</span>
+            </div>
+            <div class="master-id-actions">
+              <button class="btn btn-sm" type="button" data-copy-text="https://mathpreprints.org/u/davegoel/lean/cat0-normal-commensurated-subgroups-busemann-rigidity-flat-rank-three/">Copy Post URL</button>
+              <a class="btn btn-sm" href="../../../../u/davegoel/lean/feed.xml">RSS</a>
+            </div>
+          </div>
+
+          <h1>Lean 4 Proof, Given Cited CAT(0) Literature and Companion Preprints: Dave Goel&#x27;s (2026) Normal and Commensurated Subgroups of CAT(0) Groups, Stationary Busemann Rigidity, and Flat Rank Three</h1>
+
+          <div class="tag-row">
+            <span class="tag">Geometric Group Theory</span><span class="tag">CAT(0) Spaces</span><span class="tag">Metric Geometry</span><span class="tag">Lean 4</span><span class="tag">Dave Goel</span>
+          </div>
+
+          <p class="record-meta-line">Published <strong>Dec 25, 2026</strong> <span aria-hidden="true">·</span> Paper by Dave Goel <span aria-hidden="true">·</span> Lean 4, nanoda &amp; con-ron · lake comparator · 7 compared statements · Lean&#x27;s 3 standard axioms only</p>
+        </header>
+
+        <div class="record-layout">
+          <div class="record-primary">
+            <section class="paper-card lean-article-card">
+              <nav class="action-bar" aria-label="Proof and paper links">
+                <a class="btn btn-primary" href="../../../../WHJLN.ZSFBH/">MathPreprints Paper (WHJLN.ZSFBH)</a>
+<a class="btn" href="https://github.com/david44hello/paper_subcommensurated-stationary-busemann-rank3/tree/main/lean" target="_blank" rel="noopener noreferrer">Lean 4 Repository ↗</a>
+              </nav>
+
+              <div class="lean-article-body">
+                <p><strong>Given</strong> explicitly named results from the CAT(0) literature (Ballmann 1995, Adams–Ballmann 1998 and Caprace 2009, Tits 1972, Bridson–Haefliger 1999, Hurewicz–Wallman 1941, and Kleiner 1999) together with four companion CAT(0) preprints by Dave Goel (2026) passed as named theorem-parameter structures, we have proved <strong>all three main theorems</strong> of Dave Goel&#x27;s (2026) paper <a href="https://mathpreprints.org/WHJLN.ZSFBH/" target="_blank" rel="noopener noreferrer">*Normal and commensurated subgroups of CAT(0) groups, stationary Busemann rigidity, and flat rank three*</a> in Lean 4 — Theorem 1.1(1)–(2), Theorem 1.2(1)–(2) (with both cocompact flat-rank specializations), and Theorem 1.3(1) as <strong>7 compared declarations</strong> in <code>RegistryChallenge.lean</code>, plus Theorem 1.3(2)–(3) (including Propositions 4.1–4.3 and 4.5(1)–(3)) and Corollary 2.5(1)–(3) in the library (<code>CatZeroRigidity/Paper/Theorem13.lean</code> and <code>Theorem11.lean</code>, outside <code>RegistryChallenge.lean</code>). <strong>No step of this paper is assumed</strong>, and all proofs use only Lean&#x27;s three standard axioms (<code>propext</code>, <code>Classical.choice</code>, and <code>Quot.sound</code>), with zero custom axioms. Checked by Lean 4, <code>nanoda</code>, and <code>con-ron</code>, with statements compared by <code>lake comparator</code>.</p>
+<p>When a group acts properly and cocompactly by isometries on a nonpositively curved CAT(0) space, how strongly do normal or commensurated subgroups constrain the geometry of the visual boundary, stationary harmonic functions, and flat rank three? Dave Goel&#x27;s (2026) paper proves subgroup-rigidity and product-reduction theorems for normal and commensurated subgroups, stationary Busemann rigidity via moving-sequence $\pi$-convergence, and structural theorems for flat-rank-three CAT(0) boundaries without assuming visual continuity or visual-Borel measurability of the polyhedral chart map.</p>
+<h2>What the Lean proof establishes</h2>
+<p>All <strong>7 compared declarations</strong> in <code>RegistryChallenge.lean</code> — together with Theorem 1.3(2)–(3), Propositions 4.1–4.3 and 4.5(1)–(3), and Corollary 2.5(1)–(3) in the library — are proved in Lean 4 using only Lean&#x27;s three standard axioms (<code>propext</code>, <code>Classical.choice</code>, and <code>Quot.sound</code>), with zero custom axioms and zero steps of the paper assumed:</p>
+<ul><li><strong>Normal and commensurated subgroups (Theorem 1.1(1)–(2), Proposition 2.4, and Corollary 2.5(1)–(3)):</strong> Mixed-factor master-product reduction (<code>Proposition 2.4</code>), rank-one isolation, nondiscrete limit-set extraction, and commensurated inheritance proved internally, establishing both parts of Theorem 1.1 (compared in <code>RegistryChallenge.lean</code>) and Corollary 2.5(1)–(3) (in <code>CatZeroRigidity/Paper/Theorem11.lean</code>).</li><li><strong>Stationary Busemann rigidity (Theorem 1.2(1)–(2) and cocompact flat-rank specializations):</strong> Direct internal proofs of moving-sequence $\pi$-convergence, minimal carrier existence, decreasing convex sublevel canonical centers, and constancy of bounded-below convex harmonic functions, yielding all four Theorem 1.2 declarations compared in <code>RegistryChallenge.lean</code>.</li><li><strong>Flat rank three and finite angular distance spectrum (Theorem 1.3(1)–(3) and Propositions 4.1–4.3, 4.5(1)–(3)):</strong> Theorem 1.3(1) (compared in <code>RegistryChallenge.lean</code>), plus internal proofs of all random-walk finite-prefix expectation identities, the spherical-circle/great-circle edge dichotomy, all broken-development circle envelope constructions, and the finite angular distance spectrum in <code>CatZeroRigidity/Paper/Theorem13.lean</code> — with no visual continuity or visual-Borel measurability assumed on the polyhedral chart map $\tau$.</li></ul>
+<h2>Cited inputs, exact scope note &amp; third-party attribution</h2>
+<ul><li><strong>Named cited literature &amp; companion-paper inputs (zero custom axioms):</strong> Passed explicitly as theorem-parameter structures in Lean (<code>Bal95VisibilityInput</code>, <code>AB98CapraceInput</code>, <code>TitsLinearInput</code>, <code>BH99TitsCAT1Input</code>, <code>HurewiczWallmanInput</code>, <code>KleinerFlatRankInput</code>, and companion-paper interfaces from Dave Goel&#x27;s 2026 preprints <code>TNMLC.MDGSW</code>, <code>JMRKW.NVWBM</code>, <code>TBRBP.SXVCL</code>, and <code>BRQGQ.SMPJC</code>; see <code>WHAT_TO_READ.md</code> for the exact per-theorem list).</li><li><strong>Outside <code>RegistryChallenge.lean</code> &amp; not formalized:</strong> Theorem 1.3(2)–(3) (including Propositions 4.1–4.3 and 4.5(1)–(3)) and Corollary 2.5(1)–(3) are proved and audited in the Lean library (<code>CLAIM_MAP.tsv</code>) rather than compared in <code>RegistryChallenge.lean</code>. Examples 4.4 and 4.6 (explicit warped-surface and tree-product counterexamples) and Proposition 2.6 are not formalized.</li><li><strong>Third-party attribution:</strong> The CAT(0) geometry foundations in <code>CatZeroRigidity/External/CAT0/</code> are adapted under the Apache License 2.0 from <code>cslib_frontier</code> (see <code>NOTICE</code> in the repository).</li></ul>
+<h2>Links</h2>
+<ul><li><strong>Preprint &amp; Permanent Record:</strong> <a href="https://mathpreprints.org/WHJLN.ZSFBH/" target="_blank" rel="noopener noreferrer">Dave Goel (2026) — MathPreprints  TOK0 </a></li><li><strong>Lean Source (<code>main</code>):</strong> <a href="https://github.com/david44hello/paper_subcommensurated-stationary-busemann-rank3/tree/main/lean" target="_blank" rel="noopener noreferrer">github.com/david44hello/paper_subcommensurated-stationary-busemann-rank3/tree/main/lean</a></li></ul>
+              </div>
+            </section>
+          </div>
+
+          <aside class="record-sidebar">
+            <section class="side-card">
+              <h2>Verification Details</h2>
+              <dl class="identifier-list">
+                <div class="identifier-row"><dt>Published</dt><dd>Dec 25, 2026 (2026-12-25)</dd></div>
+<div class="identifier-row"><dt>Scope</dt><dd><strong>7 Compared Declarations (+ Library Thm 1.3(2)-(3) &amp; Cor 2.5)</strong></dd></div>
+<div class="identifier-row"><dt>Paper</dt><dd><a href="../../../../WHJLN.ZSFBH/">Normal and commensurated subgroups of CAT(0) groups, stationary Busemann rigidity, and flat rank three</a></dd></div>
+<div class="identifier-row"><dt>Master ID</dt><dd><a href="../../../../WHJLN.ZSFBH/">WHJLN.ZSFBH</a></dd></div>
+<div class="identifier-row"><dt>Paper Authors</dt><dd>Dave Goel</dd></div>
+<div class="identifier-row"><dt>Lean 4 Code</dt><dd><a href="https://github.com/david44hello/paper_subcommensurated-stationary-busemann-rank3/tree/main/lean" target="_blank" rel="noopener noreferrer">david44hello/paper_subcommensurated-stationary-busemann-rank3 ↗</a></dd></div>
+<div class="identifier-row"><dt>Verification</dt><dd>Lean 4, nanoda &amp; con-ron · lake comparator · 7 compared statements · Lean&#x27;s 3 standard axioms only</dd></div>
+              </dl>
+              <div class="citation-actions">
+                <button class="btn btn-primary btn-sm" type="button" data-copy-text="https://mathpreprints.org/u/davegoel/lean/cat0-normal-commensurated-subgroups-busemann-rigidity-flat-rank-three/">Copy Post URL</button>
+                <a class="btn btn-sm" href="../../../../u/davegoel/lean/">All Lean Posts</a>
+              </div>
+            </section>
+          </aside>
+        </div>
+      </article>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="shell site-footer-inner">
+      <span>Permanent URL: <a href="https://mathpreprints.org/u/davegoel/lean/cat0-normal-commensurated-subgroups-busemann-rigidity-flat-rank-three/">https://mathpreprints.org/u/davegoel/lean/cat0-normal-commensurated-subgroups-busemann-rigidity-flat-rank-three/</a></span>
+      <span><a href="../../../../u/davegoel/lean/feed.xml">RSS Feed</a> · Updated Dec 25, 2026</span>
+    </div>
+  </footer>
+
+  <script src="../../../../assets/app.js?v=56f8e504" defer></script>
+</body>
+</html>
