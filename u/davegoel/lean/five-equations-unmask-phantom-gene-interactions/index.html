@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Lean 4 Proof of Dave Goel&#x27;s (2026) Five Equations Unmask Phantom Gene Interactions Without DNA Sequencing · Lean Blog · MathPreprints</title>
+  <meta name="description" content="We have proved Theorems 1, 2A, 2B, 3, 4, 5A, 5B, and 6 of Section 2 of Dave Goel&#x27;s (2026) phantom epistasis paper in Lean 4 (88 compared statements, zero external results assumed, registered on Palomar).">
+  <link rel="canonical" href="https://mathpreprints.org/u/davegoel/lean/five-equations-unmask-phantom-gene-interactions/">
+  <link rel="alternate" type="application/rss+xml" title="Dave Goel — Lean Blog RSS" href="https://mathpreprints.org/u/davegoel/lean/feed.xml">
+  <meta property="og:site_name" content="MathPreprints">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Lean 4 Proof of Dave Goel&#x27;s (2026) Five Equations Unmask Phantom Gene Interactions Without DNA Sequencing · Lean Blog · MathPreprints">
+  <meta property="og:description" content="We have proved Theorems 1, 2A, 2B, 3, 4, 5A, 5B, and 6 of Section 2 of Dave Goel&#x27;s (2026) phantom epistasis paper in Lean 4 (88 compared statements, zero external results assumed, registered on Palomar).">
+  <meta property="og:url" content="https://mathpreprints.org/u/davegoel/lean/five-equations-unmask-phantom-gene-interactions/">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Lean 4 Proof of Dave Goel&#x27;s (2026) Five Equations Unmask Phantom Gene Interactions Without DNA Sequencing · Lean Blog · MathPreprints">
+  <meta name="twitter:description" content="We have proved Theorems 1, 2A, 2B, 3, 4, 5A, 5B, and 6 of Section 2 of Dave Goel&#x27;s (2026) phantom epistasis paper in Lean 4 (88 compared statements, zero external results assumed, registered on Palomar).">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","headline":"Lean 4 Proof of Dave Goel's (2026) Five Equations Unmask Phantom Gene Interactions Without DNA Sequencing","description":"We have proved Theorems 1, 2A, 2B, 3, 4, 5A, 5B, and 6 of Section 2 of Dave Goel's (2026) phantom epistasis paper in Lean 4 (88 compared statements, zero external results assumed, registered on Palomar).","datePublished":"2026-12-25","dateModified":"2026-12-25","url":"https://mathpreprints.org/u/davegoel/lean/five-equations-unmask-phantom-gene-interactions/","mainEntityOfPage":{"@type":"WebPage","@id":"https://mathpreprints.org/u/davegoel/lean/five-equations-unmask-phantom-gene-interactions/"},"author":{"@type":"Person","name":"Dave Goel","url":"https://mathpreprints.org/u/davegoel/"},"publisher":{"@type":"Organization","name":"MathPreprints","url":"https://mathpreprints.org/"},"keywords":"Statistical Genetics, Epistasis, Mathematical Statistics, Lean 4, Dave Goel","about":{"@type":"ScholarlyArticle","name":"Five Equations Unmask Phantom Gene Interactions Without DNA Sequencing","url":"https://mathpreprints.org/CEEZW.MJGHY/"}}</script>
+  <link rel="icon" href="../../../../assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../../../../assets/style.css?v=b5d30e13">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="shell site-header-inner">
+      <a class="wordmark" href="../../../../" aria-label="MathPreprints home">
+        <span>MATHPREPRINTS</span><span class="wordmark-accent">.org</span>
+      </a>
+      <nav class="site-nav" aria-label="Primary navigation">
+        <a href="../../../../">Researchers</a>
+        <a href="../../../../u/davegoel/">Dave Goel</a>
+        <a href="../../../../u/davegoel/lean/" aria-current="page">Lean Blog</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="record-page" id="main-content" tabindex="-1">
+    <div class="shell">
+      <div class="up-nav-row">
+        <a class="btn-up" href="../../../../u/davegoel/lean/">↑ Back to Lean Blog</a>
+        <nav class="breadcrumbs" aria-label="Breadcrumb">
+          <a href="../../../../">MathPreprints</a>
+          <span class="sep">/</span>
+          <a href="../../../../u/davegoel/">Dave Goel</a>
+          <span class="sep">/</span>
+          <a href="../../../../u/davegoel/lean/">Lean Blog</a>
+          <span class="sep">/</span>
+          <span>five-equations-unmask-phantom-gene-interactions</span>
+        </nav>
+      </div>
+
+      <article class="lean-article-shell">
+        <header class="record-header-card">
+          <div class="master-id-bar">
+            <div class="lean-post-badges">
+              <span class="pill pill-live"><span class="pill-dot" aria-hidden="true"></span>Verified Proof</span><span class="pill pill-lean">88 Compared Statements Verified (Zero External Results)</span>
+            </div>
+            <div class="master-id-actions">
+              <button class="btn btn-sm" type="button" data-copy-text="https://mathpreprints.org/u/davegoel/lean/five-equations-unmask-phantom-gene-interactions/">Copy Post URL</button>
+              <a class="btn btn-sm" href="../../../../u/davegoel/lean/feed.xml">RSS</a>
+            </div>
+          </div>
+
+          <h1>Lean 4 Proof of Dave Goel&#x27;s (2026) Five Equations Unmask Phantom Gene Interactions Without DNA Sequencing</h1>
+
+          <div class="tag-row">
+            <span class="tag">Statistical Genetics</span><span class="tag">Epistasis</span><span class="tag">Mathematical Statistics</span><span class="tag">Lean 4</span><span class="tag">Dave Goel</span>
+          </div>
+
+          <p class="record-meta-line">Published <strong>Dec 25, 2026</strong> <span aria-hidden="true">·</span> Paper by Dave Goel <span aria-hidden="true">·</span> Lean 4, nanoda &amp; con-ron · lake comparator · 88 compared statements · Lean&#x27;s 3 standard axioms only · Palomar registered</p>
+        </header>
+
+        <div class="record-layout">
+          <div class="record-primary">
+            <section class="paper-card lean-article-card">
+              <nav class="action-bar" aria-label="Proof and paper links">
+                <a class="btn btn-primary" href="../../../../CEEZW.MJGHY/">MathPreprints Paper (CEEZW.MJGHY)</a>
+<a class="btn" href="https://github.com/david44hello/paper_phantom-epistasis/tree/main/lean" target="_blank" rel="noopener noreferrer">Lean 4 Repository ↗</a>
+<a class="btn" href="https://palomar-registry.org/entry?id=PALOMAR-2026-12-24-000251&amp;version=1" target="_blank" rel="noopener noreferrer">Palomar Registry ↗</a>
+              </nav>
+
+              <div class="lean-article-body">
+                <p>We have proved <strong>Theorems 1, 2A, 2B, 3, 4, 5A, 5B, and 6</strong> of Section 2 of Dave Goel&#x27;s (2026) paper <a href="https://mathpreprints.org/CEEZW.MJGHY/" target="_blank" rel="noopener noreferrer">*Five Equations Unmask Phantom Gene Interactions Without DNA Sequencing*</a> in Lean 4 (<strong>88 compared statements</strong> in <code>PhantomEpistasisChallenge.lean</code>). The proof assumes no outside result and uses only Lean&#x27;s three standard axioms (<code>propext</code>, <code>Classical.choice</code>, and <code>Quot.sound</code>), with zero custom axioms. Checked by Lean 4, <code>nanoda</code>, and <code>con-ron</code>, with statements compared by <code>lake comparator</code>; the Palomar registry checked the proof in its own run (<code>PALOMAR-2026-12-24-000251</code> v1).</p>
+<p>Statistical tests for gene-gene interaction (epistasis) between two typed genetic markers can be fooled by untagged causal variants acting purely additively — a phenomenon known as phantom epistasis. Dave Goel&#x27;s (2026) paper characterizes the exact four-dimensional subspace of nine genotype means reachable by untagged additive variants via five linear equations, extends the characterization to inbreeding, population mixtures, variance contrasts, and signed dominance cones, and derives local-alternative power and multi-ancestry identifiability without requiring DNA sequencing.</p>
+<h2>What the Lean proof establishes</h2>
+<p>All <strong>88 compared statements</strong> in <code>PhantomEpistasisChallenge.lean</code> are proved in Lean 4 using only Lean&#x27;s three standard axioms, with zero external results assumed:</p>
+<ul><li><strong>Additive subspace, inbreeding, and mixtures (Theorems 1, 2A, 2B):</strong> Exact five-equation characterization of the four-dimensional additive subspace, single-variant realization, cis-only invariance, linkage-disequilibrium violation criterion for $\beta_{AA} G_1 G_2$, invariance under inbreeding ($0 \le F &lt; 1$), and explicit Wahlund mixture bounds.</li><li><strong>Variance contrast &amp; dominance cones (Theorems 3 and 4):</strong> Exact double-heterozygote variance-contrast identity $\theta(1-\theta) I_{AA}^2 / 4$, switch-error formulas, the $3 \times 3$ positive semidefinite dominance cone for single-sign untagged variants, separation of pure interaction $\beta_{AA} G_1 G_2$, and mixed-sign constructions with 3 and 4 variants.</li><li><strong>Statistical estimation, local alternatives, and multi-ancestry power (Theorems 5A, 5B, and 6):</strong> Exact and $o(1/N)$ variance decomposition for the maximum-likelihood fifth invariant using unphased Fisher information, local-alternative non-centrality constants ($S_{W_5} \le 1/4$, $S_{\mathrm{quad}} \le 1/64$), variance-channel non-centrality, and multi-ancestry identifiability and positivity.</li></ul>
+<h2>Scope note (from <code>WHAT_TO_READ.md</code>)</h2>
+<ul><li><strong>Outside the Lean scope:</strong> Minimality of variant counts ($K = 2, 3, 4$) in Theorem 4(3) (the constructions themselves are proved), EM convergence to the MLE (maxima are proved to be EM fixed points when no cell is empty), asymptotic normal and chi-square limit laws (non-centralities are proved as squared-mean-to-variance ratios), the test statistic associated with $S_{\mathrm{quad}}$, general $I_{AA} = O(N^{-1/4})$ scaling in Theorem 5B(4) (proved for additive or cis-only models with convergent $N^{1/4} I_{AA}$), combined-cohort non-centrality identification in Theorem 6(1) (positivity of the sums is proved), and the simulations, empirical data, and appendix procedures of Sections 3–7.</li></ul>
+<h2>Links</h2>
+<ul><li><strong>Preprint &amp; Permanent Record:</strong> <a href="https://mathpreprints.org/CEEZW.MJGHY/" target="_blank" rel="noopener noreferrer">Dave Goel (2026) — MathPreprints  TOK0 </a></li><li><strong>Lean Source (<code>main</code>):</strong> <a href="https://github.com/david44hello/paper_phantom-epistasis/tree/main/lean" target="_blank" rel="noopener noreferrer">github.com/david44hello/paper_phantom-epistasis/tree/main/lean</a></li><li><strong>Palomar Registry:</strong> <a href="https://palomar-registry.org/entry?id=PALOMAR-2026-12-24-000251&amp;version=1" target="_blank" rel="noopener noreferrer">PALOMAR-2026-12-24-000251 (v1)</a> — The Palomar registry checked the proof in its own run (with <code>nanoda</code> and <code>con-ron</code>).</li></ul>
+              </div>
+            </section>
+          </div>
+
+          <aside class="record-sidebar">
+            <section class="side-card">
+              <h2>Verification Details</h2>
+              <dl class="identifier-list">
+                <div class="identifier-row"><dt>Published</dt><dd>Dec 25, 2026 (2026-12-25)</dd></div>
+<div class="identifier-row"><dt>Scope</dt><dd><strong>88 Compared Statements Verified (Zero External Results)</strong></dd></div>
+<div class="identifier-row"><dt>Paper</dt><dd><a href="../../../../CEEZW.MJGHY/">Five Equations Unmask Phantom Gene Interactions Without DNA Sequencing</a></dd></div>
+<div class="identifier-row"><dt>Master ID</dt><dd><a href="../../../../CEEZW.MJGHY/">CEEZW.MJGHY</a></dd></div>
+<div class="identifier-row"><dt>Paper Authors</dt><dd>Dave Goel</dd></div>
+<div class="identifier-row"><dt>Lean 4 Code</dt><dd><a href="https://github.com/david44hello/paper_phantom-epistasis/tree/main/lean" target="_blank" rel="noopener noreferrer">david44hello/paper_phantom-epistasis ↗</a></dd></div>
+<div class="identifier-row"><dt>Palomar Registry</dt><dd><a href="https://palomar-registry.org/entry?id=PALOMAR-2026-12-24-000251&amp;version=1" target="_blank" rel="noopener noreferrer">PALOMAR-2026-12-24-000251 ↗</a></dd></div>
+<div class="identifier-row"><dt>Verification</dt><dd>Lean 4, nanoda &amp; con-ron · lake comparator · 88 compared statements · Lean&#x27;s 3 standard axioms only · Palomar registered</dd></div>
+              </dl>
+              <div class="citation-actions">
+                <button class="btn btn-primary btn-sm" type="button" data-copy-text="https://mathpreprints.org/u/davegoel/lean/five-equations-unmask-phantom-gene-interactions/">Copy Post URL</button>
+                <a class="btn btn-sm" href="../../../../u/davegoel/lean/">All Lean Posts</a>
+              </div>
+            </section>
+          </aside>
+        </div>
+      </article>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="shell site-footer-inner">
+      <span>Permanent URL: <a href="https://mathpreprints.org/u/davegoel/lean/five-equations-unmask-phantom-gene-interactions/">https://mathpreprints.org/u/davegoel/lean/five-equations-unmask-phantom-gene-interactions/</a></span>
+      <span><a href="../../../../u/davegoel/lean/feed.xml">RSS Feed</a> · Updated Dec 25, 2026</span>
+    </div>
+  </footer>
+
+  <script src="../../../../assets/app.js?v=56f8e504" defer></script>
+</body>
+</html>

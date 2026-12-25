@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Lean 4 Proof, Given Cited Literature Theorems: Dave Goel&#x27;s (2026) Every Surface Except the Projective Plane Embeds Smoothly in Four Dimensions Without Stretching or Shrinking · Lean Blog · MathPreprints</title>
+  <meta name="description" content="Given 12 cited theorems from the literature passed as explicit hypotheses, we have proved all three main theorems of Dave Goel&#x27;s (2026) smooth isometric surface embedding paper in Lean 4 (22 audited declarations, 5 compared theorems registered on Palomar).">
+  <link rel="canonical" href="https://mathpreprints.org/u/davegoel/lean/nash-smooth-surface-embedding-four-five-dimensions/">
+  <link rel="alternate" type="application/rss+xml" title="Dave Goel — Lean Blog RSS" href="https://mathpreprints.org/u/davegoel/lean/feed.xml">
+  <meta property="og:site_name" content="MathPreprints">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Lean 4 Proof, Given Cited Literature Theorems: Dave Goel&#x27;s (2026) Every Surface Except the Projective Plane Embeds Smoothly in Four Dimensions Without Stretching or Shrinking · Lean Blog · MathPreprints">
+  <meta property="og:description" content="Given 12 cited theorems from the literature passed as explicit hypotheses, we have proved all three main theorems of Dave Goel&#x27;s (2026) smooth isometric surface embedding paper in Lean 4 (22 audited declarations, 5 compared theorems registered on Palomar).">
+  <meta property="og:url" content="https://mathpreprints.org/u/davegoel/lean/nash-smooth-surface-embedding-four-five-dimensions/">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Lean 4 Proof, Given Cited Literature Theorems: Dave Goel&#x27;s (2026) Every Surface Except the Projective Plane Embeds Smoothly in Four Dimensions Without Stretching or Shrinking · Lean Blog · MathPreprints">
+  <meta name="twitter:description" content="Given 12 cited theorems from the literature passed as explicit hypotheses, we have proved all three main theorems of Dave Goel&#x27;s (2026) smooth isometric surface embedding paper in Lean 4 (22 audited declarations, 5 compared theorems registered on Palomar).">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","headline":"Lean 4 Proof, Given Cited Literature Theorems: Dave Goel's (2026) Every Surface Except the Projective Plane Embeds Smoothly in Four Dimensions Without Stretching or Shrinking","description":"Given 12 cited theorems from the literature passed as explicit hypotheses, we have proved all three main theorems of Dave Goel's (2026) smooth isometric surface embedding paper in Lean 4 (22 audited declarations, 5 compared theorems registered on Palomar).","datePublished":"2026-12-25","dateModified":"2026-12-25","url":"https://mathpreprints.org/u/davegoel/lean/nash-smooth-surface-embedding-four-five-dimensions/","mainEntityOfPage":{"@type":"WebPage","@id":"https://mathpreprints.org/u/davegoel/lean/nash-smooth-surface-embedding-four-five-dimensions/"},"author":{"@type":"Person","name":"Dave Goel","url":"https://mathpreprints.org/u/davegoel/"},"publisher":{"@type":"Organization","name":"MathPreprints","url":"https://mathpreprints.org/"},"keywords":"Differential Geometry, Riemannian Geometry, Isometric Embeddings, Lean 4, Dave Goel","about":{"@type":"ScholarlyArticle","name":"Every Surface Except the Projective Plane Embeds Smoothly in Four Dimensions Without Stretching or Shrinking","url":"https://mathpreprints.org/PRQHV.DYASZ/"}}</script>
+  <link rel="icon" href="../../../../assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../../../../assets/style.css?v=b5d30e13">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="shell site-header-inner">
+      <a class="wordmark" href="../../../../" aria-label="MathPreprints home">
+        <span>MATHPREPRINTS</span><span class="wordmark-accent">.org</span>
+      </a>
+      <nav class="site-nav" aria-label="Primary navigation">
+        <a href="../../../../">Researchers</a>
+        <a href="../../../../u/davegoel/">Dave Goel</a>
+        <a href="../../../../u/davegoel/lean/" aria-current="page">Lean Blog</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="record-page" id="main-content" tabindex="-1">
+    <div class="shell">
+      <div class="up-nav-row">
+        <a class="btn-up" href="../../../../u/davegoel/lean/">↑ Back to Lean Blog</a>
+        <nav class="breadcrumbs" aria-label="Breadcrumb">
+          <a href="../../../../">MathPreprints</a>
+          <span class="sep">/</span>
+          <a href="../../../../u/davegoel/">Dave Goel</a>
+          <span class="sep">/</span>
+          <a href="../../../../u/davegoel/lean/">Lean Blog</a>
+          <span class="sep">/</span>
+          <span>nash-smooth-surface-embedding-four-five-dimensions</span>
+        </nav>
+      </div>
+
+      <article class="lean-article-shell">
+        <header class="record-header-card">
+          <div class="master-id-bar">
+            <div class="lean-post-badges">
+              <span class="pill pill-live"><span class="pill-dot" aria-hidden="true"></span>Verified Proof</span><span class="pill pill-lean">3 Main Theorems Verified (5 Compared; 12 Cited Inputs)</span>
+            </div>
+            <div class="master-id-actions">
+              <button class="btn btn-sm" type="button" data-copy-text="https://mathpreprints.org/u/davegoel/lean/nash-smooth-surface-embedding-four-five-dimensions/">Copy Post URL</button>
+              <a class="btn btn-sm" href="../../../../u/davegoel/lean/feed.xml">RSS</a>
+            </div>
+          </div>
+
+          <h1>Lean 4 Proof, Given Cited Literature Theorems: Dave Goel&#x27;s (2026) Every Surface Except the Projective Plane Embeds Smoothly in Four Dimensions Without Stretching or Shrinking</h1>
+
+          <div class="tag-row">
+            <span class="tag">Differential Geometry</span><span class="tag">Riemannian Geometry</span><span class="tag">Isometric Embeddings</span><span class="tag">Lean 4</span><span class="tag">Dave Goel</span>
+          </div>
+
+          <p class="record-meta-line">Published <strong>Dec 25, 2026</strong> <span aria-hidden="true">·</span> Paper by Dave Goel <span aria-hidden="true">·</span> Lean 4, nanoda &amp; con-ron · lake comparator · 22 audited (5 compared) · Lean&#x27;s 3 standard axioms only · Palomar registered (5 theorems)</p>
+        </header>
+
+        <div class="record-layout">
+          <div class="record-primary">
+            <section class="paper-card lean-article-card">
+              <nav class="action-bar" aria-label="Proof and paper links">
+                <a class="btn btn-primary" href="../../../../PRQHV.DYASZ/">MathPreprints Paper (PRQHV.DYASZ)</a>
+<a class="btn" href="https://github.com/david44hello/paper_nash-smooth-surface-embedding-5d/tree/main/lean" target="_blank" rel="noopener noreferrer">Lean 4 Repository ↗</a>
+<a class="btn" href="https://palomar-registry.org/entry?id=PALOMAR-2026-12-22-000186&amp;version=1" target="_blank" rel="noopener noreferrer">Palomar Registry ↗</a>
+              </nav>
+
+              <div class="lean-article-body">
+                <p><strong>Given</strong> 12 cited theorems from the literature passed as explicit hypotheses (including two 2026 preprints — OpenAI on smooth isometric immersions of closed surfaces in $\mathbb{R}^4$, and P. Wu and Q. Peng on smooth isometric embedding of the complete hyperbolic plane in $\mathbb{R}^4$ — together with classical results on geodesic normal coordinates, Taylor on symmetric hyperbolic systems, Hirsch and Golubitsky–Guillemin on Morse density, Massey on embedded projective planes, Hopf–Rinow, Azagra–Ferrera–López-Mesas–Rangel on Lipschitz smoothing, Gauss–Bonnet and surface classification, and Whitney; zero custom Lean axioms), we have proved <strong>all three main theorems</strong> of Dave Goel&#x27;s (2026) paper <a href="https://mathpreprints.org/PRQHV.DYASZ/" target="_blank" rel="noopener noreferrer">*Every Surface Except the Projective Plane Embeds Smoothly in Four Dimensions Without Stretching or Shrinking*</a> in Lean 4 — Theorem 1.1, Theorem 1.2, and Corollary 1.3 (which contains Theorem A) — across <strong>22 audited declarations</strong> (11 free of external hypotheses, 11 conditional) and <strong>5 compared theorems</strong> in <code>RegistryChallenge.lean</code> (<code>theorem_1_1</code>, <code>theorem_1_1_optimal</code>, <code>theorem_1_2</code>, <code>corollary_1_3</code>, and <code>projective_plane_positive_curvature</code>). Checked by Lean 4, <code>nanoda</code>, and <code>con-ron</code>, with statements compared by <code>lake comparator</code>; the Palomar registry checked the proof in its own run for the 5 theorems in its entry (<code>PALOMAR-2026-12-22-000186</code> v1).</p>
+<p>John Nash&#x27;s isometric embedding problem asks for the smallest Euclidean dimension into which every smooth two-dimensional Riemannian surface can be embedded without stretching or shrinking distances. Dave Goel&#x27;s (2026) paper proves that five is the optimal universal dimension for all smooth surfaces (with $C^0$-approximation on closed and open surfaces), while every smooth surface except the positively curved projective plane embeds smoothly and isometrically in $\mathbb{R}^4$.</p>
+<h2>What the Lean proof establishes</h2>
+<p>All <strong>22 audited declarations</strong> and the <strong>5 compared theorems</strong> in <code>RegistryChallenge.lean</code> are proved in Lean 4 using only Lean&#x27;s three standard axioms (<code>propext</code>, <code>Classical.choice</code>, and <code>Quot.sound</code>), checked by Lean 4, <code>nanoda</code>, and <code>con-ron</code>, with statements compared by <code>lake comparator</code>:</p>
+<ul><li><strong>Free of external hypotheses (11 of 22 declarations):</strong> Supporting geometric, normal-field, decomposition, and curvature-invariance steps built directly over Mathlib&#x27;s smooth Riemannian metrics.</li><li><strong>Given the 12 cited literature theorems (11 of 22 declarations, including all 5 compared theorems):</strong> Theorem 1.1 (five is the least universal dimension, with approximation on closed and open surfaces), Theorem 1.2 (isometric approximation in $\mathbb{R}^4$), Corollary 1.3 (characterizing the surfaces that embed smoothly and isometrically in $\mathbb{R}^4$, including Theorem A), and the positively curved projective plane obstruction (<code>projective_plane_positive_curvature</code>).</li></ul>
+<h2>Cited inputs &amp; exact scope note</h2>
+<ul><li><strong>Cited inputs &amp; short standard steps:</strong> The 12 cited results enter as explicit hypotheses in <code>Defs/All.lean</code>; two of them (<code>MorseDensity</code> and <code>NonnegativelyCurvedSurfaces</code>) include a short standard step noted in <code>WHAT_TO_READ.md</code> (distinct critical values and existence of a negative-curvature point for negative Euler characteristic). The two 2026 preprints (OpenAI; P. Wu and Q. Peng) are not checked by this library.</li><li><strong>Not formalized in version 4:</strong> Propositions 5.1, 6.1, 6.2, and 6.3 (added in version 4 of the paper), plus two statements of the abstract (that dimension 4 is minimal for the surfaces that embed there, via Nadirashvili and Yuan; and the answer to Gromov&#x27;s question on immersions).</li></ul>
+<h2>Links</h2>
+<ul><li><strong>Preprint &amp; Permanent Record:</strong> <a href="https://mathpreprints.org/PRQHV.DYASZ/" target="_blank" rel="noopener noreferrer">Dave Goel (2026) — MathPreprints  TOK0 </a></li><li><strong>Lean Source (<code>main</code>):</strong> <a href="https://github.com/david44hello/paper_nash-smooth-surface-embedding-5d/tree/main/lean" target="_blank" rel="noopener noreferrer">github.com/david44hello/paper_nash-smooth-surface-embedding-5d/tree/main/lean</a></li><li><strong>Palomar Registry:</strong> <a href="https://palomar-registry.org/entry?id=PALOMAR-2026-12-22-000186&amp;version=1" target="_blank" rel="noopener noreferrer">PALOMAR-2026-12-22-000186 (v1)</a> — The Palomar registry checked the proof in its own run for the 5 theorems in its entry (with <code>nanoda</code> and <code>con-ron</code>).</li></ul>
+              </div>
+            </section>
+          </div>
+
+          <aside class="record-sidebar">
+            <section class="side-card">
+              <h2>Verification Details</h2>
+              <dl class="identifier-list">
+                <div class="identifier-row"><dt>Published</dt><dd>Dec 25, 2026 (2026-12-25)</dd></div>
+<div class="identifier-row"><dt>Scope</dt><dd><strong>3 Main Theorems Verified (5 Compared; 12 Cited Inputs)</strong></dd></div>
+<div class="identifier-row"><dt>Paper</dt><dd><a href="../../../../PRQHV.DYASZ/">Every Surface Except the Projective Plane Embeds Smoothly in Four Dimensions Without Stretching or Shrinking</a></dd></div>
+<div class="identifier-row"><dt>Master ID</dt><dd><a href="../../../../PRQHV.DYASZ/">PRQHV.DYASZ</a></dd></div>
+<div class="identifier-row"><dt>Paper Authors</dt><dd>Dave Goel</dd></div>
+<div class="identifier-row"><dt>Lean 4 Code</dt><dd><a href="https://github.com/david44hello/paper_nash-smooth-surface-embedding-5d/tree/main/lean" target="_blank" rel="noopener noreferrer">david44hello/paper_nash-smooth-surface-embedding-5d ↗</a></dd></div>
+<div class="identifier-row"><dt>Palomar Registry</dt><dd><a href="https://palomar-registry.org/entry?id=PALOMAR-2026-12-22-000186&amp;version=1" target="_blank" rel="noopener noreferrer">PALOMAR-2026-12-22-000186 ↗</a></dd></div>
+<div class="identifier-row"><dt>Verification</dt><dd>Lean 4, nanoda &amp; con-ron · lake comparator · 22 audited (5 compared) · Lean&#x27;s 3 standard axioms only · Palomar registered (5 theorems)</dd></div>
+              </dl>
+              <div class="citation-actions">
+                <button class="btn btn-primary btn-sm" type="button" data-copy-text="https://mathpreprints.org/u/davegoel/lean/nash-smooth-surface-embedding-four-five-dimensions/">Copy Post URL</button>
+                <a class="btn btn-sm" href="../../../../u/davegoel/lean/">All Lean Posts</a>
+              </div>
+            </section>
+          </aside>
+        </div>
+      </article>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="shell site-footer-inner">
+      <span>Permanent URL: <a href="https://mathpreprints.org/u/davegoel/lean/nash-smooth-surface-embedding-four-five-dimensions/">https://mathpreprints.org/u/davegoel/lean/nash-smooth-surface-embedding-four-five-dimensions/</a></span>
+      <span><a href="../../../../u/davegoel/lean/feed.xml">RSS Feed</a> · Updated Dec 25, 2026</span>
+    </div>
+  </footer>
+
+  <script src="../../../../assets/app.js?v=56f8e504" defer></script>
+</body>
+</html>

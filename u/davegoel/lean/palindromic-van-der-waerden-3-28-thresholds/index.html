@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Lean 4 Proof, Given Named SAT/LRAT Computer Checks: Dave Goel&#x27;s (2026) The Palindromic van der Waerden Thresholds for (3, 28) Are (728, 743) · Lean Blog · MathPreprints</title>
+  <meta name="description" content="Given two named external SAT/LRAT computer-checked unsatisfiability results passed as explicit theorem inputs, we have proved all main theorems of Dave Goel&#x27;s (2026) palindromic van der Waerden (3, 28) paper in Lean 4 (12 compared statements: 10 unconditional, 2 forms of Corollary 4.1).">
+  <link rel="canonical" href="https://mathpreprints.org/u/davegoel/lean/palindromic-van-der-waerden-3-28-thresholds/">
+  <link rel="alternate" type="application/rss+xml" title="Dave Goel — Lean Blog RSS" href="https://mathpreprints.org/u/davegoel/lean/feed.xml">
+  <meta property="og:site_name" content="MathPreprints">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Lean 4 Proof, Given Named SAT/LRAT Computer Checks: Dave Goel&#x27;s (2026) The Palindromic van der Waerden Thresholds for (3, 28) Are (728, 743) · Lean Blog · MathPreprints">
+  <meta property="og:description" content="Given two named external SAT/LRAT computer-checked unsatisfiability results passed as explicit theorem inputs, we have proved all main theorems of Dave Goel&#x27;s (2026) palindromic van der Waerden (3, 28) paper in Lean 4 (12 compared statements: 10 unconditional, 2 forms of Corollary 4.1).">
+  <meta property="og:url" content="https://mathpreprints.org/u/davegoel/lean/palindromic-van-der-waerden-3-28-thresholds/">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Lean 4 Proof, Given Named SAT/LRAT Computer Checks: Dave Goel&#x27;s (2026) The Palindromic van der Waerden Thresholds for (3, 28) Are (728, 743) · Lean Blog · MathPreprints">
+  <meta name="twitter:description" content="Given two named external SAT/LRAT computer-checked unsatisfiability results passed as explicit theorem inputs, we have proved all main theorems of Dave Goel&#x27;s (2026) palindromic van der Waerden (3, 28) paper in Lean 4 (12 compared statements: 10 unconditional, 2 forms of Corollary 4.1).">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","headline":"Lean 4 Proof, Given Named SAT/LRAT Computer Checks: Dave Goel's (2026) The Palindromic van der Waerden Thresholds for (3, 28) Are (728, 743)","description":"Given two named external SAT/LRAT computer-checked unsatisfiability results passed as explicit theorem inputs, we have proved all main theorems of Dave Goel's (2026) palindromic van der Waerden (3, 28) paper in Lean 4 (12 compared statements: 10 unconditional, 2 forms of Corollary 4.1).","datePublished":"2026-12-25","dateModified":"2026-12-25","url":"https://mathpreprints.org/u/davegoel/lean/palindromic-van-der-waerden-3-28-thresholds/","mainEntityOfPage":{"@type":"WebPage","@id":"https://mathpreprints.org/u/davegoel/lean/palindromic-van-der-waerden-3-28-thresholds/"},"author":{"@type":"Person","name":"Dave Goel","url":"https://mathpreprints.org/u/davegoel/"},"publisher":{"@type":"Organization","name":"MathPreprints","url":"https://mathpreprints.org/"},"keywords":"Combinatorics, Ramsey Theory, SAT Proofs, Lean 4, Dave Goel","about":{"@type":"ScholarlyArticle","name":"The Palindromic van der Waerden Thresholds for (3, 28) Are (728, 743)","url":"https://mathpreprints.org/YPWGH.JDZZJ/"}}</script>
+  <link rel="icon" href="../../../../assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../../../../assets/style.css?v=b5d30e13">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="shell site-header-inner">
+      <a class="wordmark" href="../../../../" aria-label="MathPreprints home">
+        <span>MATHPREPRINTS</span><span class="wordmark-accent">.org</span>
+      </a>
+      <nav class="site-nav" aria-label="Primary navigation">
+        <a href="../../../../">Researchers</a>
+        <a href="../../../../u/davegoel/">Dave Goel</a>
+        <a href="../../../../u/davegoel/lean/" aria-current="page">Lean Blog</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="record-page" id="main-content" tabindex="-1">
+    <div class="shell">
+      <div class="up-nav-row">
+        <a class="btn-up" href="../../../../u/davegoel/lean/">↑ Back to Lean Blog</a>
+        <nav class="breadcrumbs" aria-label="Breadcrumb">
+          <a href="../../../../">MathPreprints</a>
+          <span class="sep">/</span>
+          <a href="../../../../u/davegoel/">Dave Goel</a>
+          <span class="sep">/</span>
+          <a href="../../../../u/davegoel/lean/">Lean Blog</a>
+          <span class="sep">/</span>
+          <span>palindromic-van-der-waerden-3-28-thresholds</span>
+        </nav>
+      </div>
+
+      <article class="lean-article-shell">
+        <header class="record-header-card">
+          <div class="master-id-bar">
+            <div class="lean-post-badges">
+              <span class="pill pill-live"><span class="pill-dot" aria-hidden="true"></span>Verified Proof</span><span class="pill pill-lean">12 Statements Verified (10 Free; 2 External SAT/LRAT Checks)</span>
+            </div>
+            <div class="master-id-actions">
+              <button class="btn btn-sm" type="button" data-copy-text="https://mathpreprints.org/u/davegoel/lean/palindromic-van-der-waerden-3-28-thresholds/">Copy Post URL</button>
+              <a class="btn btn-sm" href="../../../../u/davegoel/lean/feed.xml">RSS</a>
+            </div>
+          </div>
+
+          <h1>Lean 4 Proof, Given Named SAT/LRAT Computer Checks: Dave Goel&#x27;s (2026) The Palindromic van der Waerden Thresholds for (3, 28) Are (728, 743)</h1>
+
+          <div class="tag-row">
+            <span class="tag">Combinatorics</span><span class="tag">Ramsey Theory</span><span class="tag">SAT Proofs</span><span class="tag">Lean 4</span><span class="tag">Dave Goel</span>
+          </div>
+
+          <p class="record-meta-line">Published <strong>Dec 25, 2026</strong> <span aria-hidden="true">·</span> Paper by Dave Goel <span aria-hidden="true">·</span> Lean 4 &amp; nanoda · lake comparator · 12 compared statements (10 unconditional) · Lean&#x27;s 3 standard axioms only</p>
+        </header>
+
+        <div class="record-layout">
+          <div class="record-primary">
+            <section class="paper-card lean-article-card">
+              <nav class="action-bar" aria-label="Proof and paper links">
+                <a class="btn btn-primary" href="../../../../YPWGH.JDZZJ/">MathPreprints Paper (YPWGH.JDZZJ)</a>
+<a class="btn" href="https://github.com/david44hello/paper_palindromic-van-der-waerden-3-28-threshold/tree/main/lean" target="_blank" rel="noopener noreferrer">Lean 4 Repository ↗</a>
+              </nav>
+
+              <div class="lean-article-body">
+                <p><strong>Given</strong> two named external SAT/LRAT computer-checked unsatisfiability results for <code>mirror-729.cnf</code> and <code>mirror-744.cnf</code> passed as explicit theorem inputs (zero custom Lean axioms), we have proved <strong>all main theorems</strong> of Dave Goel&#x27;s (2026) paper <a href="https://mathpreprints.org/YPWGH.JDZZJ/" target="_blank" rel="noopener noreferrer">*The Palindromic van der Waerden Thresholds for (3, 28) Are (728, 743)*</a> in Lean 4 (<strong>12 compared statements</strong> in <code>RegistryChallenge.lean</code>): 10 statements — Lemma 2.1, Proposition 2.2 (with Table 1 witnesses at lengths 727, 742, and 728), Theorem 1.2, Proposition 3.1 (with Table 2 CNF bijection and exact clause counts), Proposition 3.2 (forced blue center at length 729), and Section 4 Cube-and-Conquer, pure-RUP soundness, Table 3 leaf counts, and non-vacuity — are proved unconditionally from Lean&#x27;s three standard axioms, while the two forms of Corollary 4.1 deduce $\mathrm{pdw}(2; 3, 28) = (728, 743)$ and $\mathrm{pds}(2; 3, 28) = 15$ from those two external unsatisfiability checks. Checked by Lean 4 and <code>nanoda</code>, with statements compared by <code>lake comparator</code>.</p>
+<p>Palindromic van der Waerden numbers ask for the smallest integer length beyond which every two-coloring of a symmetric (palindromic) strip must contain a monochromatic arithmetic progression of a prescribed length. Dave Goel&#x27;s (2026) paper determines the exact palindromic van der Waerden thresholds for $(3, 28)$ — establishing $\mathrm{pdw}(2; 3, 28) = (728, 743)$ and split $\mathrm{pds}(2; 3, 28) = 15$ — by combining explicit witness colorings with an exact CNF reduction and audited Cube-and-Conquer SAT/LRAT refutations.</p>
+<h2>What the Lean proof establishes</h2>
+<p>All <strong>12 compared statements</strong> in <code>RegistryChallenge.lean</code> are proved in Lean 4 using only Lean&#x27;s three standard axioms (<code>propext</code>, <code>Classical.choice</code>, and <code>Quot.sound</code>), checked by Lean 4 and <code>nanoda</code>, with statements compared by <code>lake comparator</code>:</p>
+<ul><li><strong>Unconditional (10 of 12 compared statements):</strong> Lemma 2.1 (parity-preserving end deletion and descent), Proposition 2.2 (kernel-checked admissibility of the Ahmed–Kullmann–Snevily length-727 and length-742 colorings and the derived length-728 witness), Theorem 1.2 (complete reduction to the two finite exclusions at lengths 729 and 744), Proposition 3.1 (exact CNF bijection and clause counts <code>142,701</code> at length 729 and <code>148,638</code> at length 744), Proposition 3.2 (forced blue center at length 729), and Section 4 Cube-and-Conquer + pure-RUP soundness, leaf-count identities (<code>982,019</code> leaves, <code>65,403</code> refinements, <code>1,046,398</code> child cubes, <code>1,047,422</code> ledger records), and non-vacuity.</li><li><strong>Given external SAT/LRAT computer checks (2 of 12 compared statements):</strong> <code>corollary_4_1</code> and <code>corollary_4_1_of_cube_rup</code> deduce all parts of Corollary 4.1 — $\mathrm{pdw}(2; 3, 28) = (728, 743)$, $\mathrm{pds}(2; 3, 28) = 15$, largest admissible odd length 727, and largest admissible even length 742 — from the two external unsatisfiability hypotheses for <code>mirror-729.cnf</code> and <code>mirror-744.cnf</code>.</li></ul>
+<h2>External computer checks &amp; exact scope note</h2>
+<ul><li><strong>External SAT/LRAT refutation runs (not formalized in Lean):</strong> <code>corollary_4_1</code> and <code>corollary_4_1_of_cube_rup</code> take as explicit typed theorem inputs the <code>March</code> / <code>CaDiCaL</code> / <code>LRAT-Trim</code> unsatisfiability checks for <code>mirror-729.cnf</code> (<code>1,024</code> depth-10 cubes) and <code>mirror-744.cnf</code> (<code>982,019</code> terminal leaves and <code>11.429 TiB</code> of binary LRAT certificates; replaying <code>11.429 TiB</code> in Lean&#x27;s kernel is impractical).</li><li><strong>Not formalized in Lean:</strong> Canonical ASCII DIMACS file SHA-256 digests and byte lengths (Section 3); the ordered mathematical CNF formulas, widths, counts, and bijections are proved in Lean.</li></ul>
+<h2>Links</h2>
+<ul><li><strong>Preprint &amp; Permanent Record:</strong> <a href="https://mathpreprints.org/YPWGH.JDZZJ/" target="_blank" rel="noopener noreferrer">Dave Goel (2026) — MathPreprints  TOK0 </a></li><li><strong>Lean Source (<code>main</code>):</strong> <a href="https://github.com/david44hello/paper_palindromic-van-der-waerden-3-28-threshold/tree/main/lean" target="_blank" rel="noopener noreferrer">github.com/david44hello/paper_palindromic-van-der-waerden-3-28-threshold/tree/main/lean</a></li></ul>
+              </div>
+            </section>
+          </div>
+
+          <aside class="record-sidebar">
+            <section class="side-card">
+              <h2>Verification Details</h2>
+              <dl class="identifier-list">
+                <div class="identifier-row"><dt>Published</dt><dd>Dec 25, 2026 (2026-12-25)</dd></div>
+<div class="identifier-row"><dt>Scope</dt><dd><strong>12 Statements Verified (10 Free; 2 External SAT/LRAT Checks)</strong></dd></div>
+<div class="identifier-row"><dt>Paper</dt><dd><a href="../../../../YPWGH.JDZZJ/">The Palindromic van der Waerden Thresholds for (3, 28) Are (728, 743)</a></dd></div>
+<div class="identifier-row"><dt>Master ID</dt><dd><a href="../../../../YPWGH.JDZZJ/">YPWGH.JDZZJ</a></dd></div>
+<div class="identifier-row"><dt>Paper Authors</dt><dd>Dave Goel</dd></div>
+<div class="identifier-row"><dt>Lean 4 Code</dt><dd><a href="https://github.com/david44hello/paper_palindromic-van-der-waerden-3-28-threshold/tree/main/lean" target="_blank" rel="noopener noreferrer">david44hello/paper_palindromic-van-der-waerden-3-28-threshold ↗</a></dd></div>
+<div class="identifier-row"><dt>Verification</dt><dd>Lean 4 &amp; nanoda · lake comparator · 12 compared statements (10 unconditional) · Lean&#x27;s 3 standard axioms only</dd></div>
+              </dl>
+              <div class="citation-actions">
+                <button class="btn btn-primary btn-sm" type="button" data-copy-text="https://mathpreprints.org/u/davegoel/lean/palindromic-van-der-waerden-3-28-thresholds/">Copy Post URL</button>
+                <a class="btn btn-sm" href="../../../../u/davegoel/lean/">All Lean Posts</a>
+              </div>
+            </section>
+          </aside>
+        </div>
+      </article>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="shell site-footer-inner">
+      <span>Permanent URL: <a href="https://mathpreprints.org/u/davegoel/lean/palindromic-van-der-waerden-3-28-thresholds/">https://mathpreprints.org/u/davegoel/lean/palindromic-van-der-waerden-3-28-thresholds/</a></span>
+      <span><a href="../../../../u/davegoel/lean/feed.xml">RSS Feed</a> · Updated Dec 25, 2026</span>
+    </div>
+  </footer>
+
+  <script src="../../../../assets/app.js?v=56f8e504" defer></script>
+</body>
+</html>

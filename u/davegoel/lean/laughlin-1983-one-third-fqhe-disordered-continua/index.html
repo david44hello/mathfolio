@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Lean 4 Proof, Given Finite-Sphere Gap Inputs: Dave Goel&#x27;s (2026) Laughlin&#x27;s (1983) One-Third Fractional Quantum Hall Phase Holds in Disordered Continua · Lean Blog · MathPreprints</title>
+  <meta name="description" content="Given three finite-sphere gap hypotheses from two 2026 preprints of OpenAI passed as explicit inputs, we have proved Theorems 1.1 to 1.4 of Dave Goel&#x27;s (2026) disordered continuum fractional quantum Hall paper in Lean 4 (7 compared statements, registered on Palomar).">
+  <link rel="canonical" href="https://mathpreprints.org/u/davegoel/lean/laughlin-1983-one-third-fqhe-disordered-continua/">
+  <link rel="alternate" type="application/rss+xml" title="Dave Goel — Lean Blog RSS" href="https://mathpreprints.org/u/davegoel/lean/feed.xml">
+  <meta property="og:site_name" content="MathPreprints">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Lean 4 Proof, Given Finite-Sphere Gap Inputs: Dave Goel&#x27;s (2026) Laughlin&#x27;s (1983) One-Third Fractional Quantum Hall Phase Holds in Disordered Continua · Lean Blog · MathPreprints">
+  <meta property="og:description" content="Given three finite-sphere gap hypotheses from two 2026 preprints of OpenAI passed as explicit inputs, we have proved Theorems 1.1 to 1.4 of Dave Goel&#x27;s (2026) disordered continuum fractional quantum Hall paper in Lean 4 (7 compared statements, registered on Palomar).">
+  <meta property="og:url" content="https://mathpreprints.org/u/davegoel/lean/laughlin-1983-one-third-fqhe-disordered-continua/">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Lean 4 Proof, Given Finite-Sphere Gap Inputs: Dave Goel&#x27;s (2026) Laughlin&#x27;s (1983) One-Third Fractional Quantum Hall Phase Holds in Disordered Continua · Lean Blog · MathPreprints">
+  <meta name="twitter:description" content="Given three finite-sphere gap hypotheses from two 2026 preprints of OpenAI passed as explicit inputs, we have proved Theorems 1.1 to 1.4 of Dave Goel&#x27;s (2026) disordered continuum fractional quantum Hall paper in Lean 4 (7 compared statements, registered on Palomar).">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","headline":"Lean 4 Proof, Given Finite-Sphere Gap Inputs: Dave Goel's (2026) Laughlin's (1983) One-Third Fractional Quantum Hall Phase Holds in Disordered Continua","description":"Given three finite-sphere gap hypotheses from two 2026 preprints of OpenAI passed as explicit inputs, we have proved Theorems 1.1 to 1.4 of Dave Goel's (2026) disordered continuum fractional quantum Hall paper in Lean 4 (7 compared statements, registered on Palomar).","datePublished":"2026-12-25","dateModified":"2026-12-25","url":"https://mathpreprints.org/u/davegoel/lean/laughlin-1983-one-third-fqhe-disordered-continua/","mainEntityOfPage":{"@type":"WebPage","@id":"https://mathpreprints.org/u/davegoel/lean/laughlin-1983-one-third-fqhe-disordered-continua/"},"author":{"@type":"Person","name":"Dave Goel","url":"https://mathpreprints.org/u/davegoel/"},"publisher":{"@type":"Organization","name":"MathPreprints","url":"https://mathpreprints.org/"},"keywords":"Mathematical Physics, Condensed Matter, Quantum Hall Effect, Operator Algebras, Lean 4, Dave Goel","about":{"@type":"ScholarlyArticle","name":"Laughlin's (1983) One-Third Fractional Quantum Hall Phase Holds in Disordered Continua","url":"https://mathpreprints.org/DHGDF.IUGPZ/"}}</script>
+  <link rel="icon" href="../../../../assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../../../../assets/style.css?v=b5d30e13">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="shell site-header-inner">
+      <a class="wordmark" href="../../../../" aria-label="MathPreprints home">
+        <span>MATHPREPRINTS</span><span class="wordmark-accent">.org</span>
+      </a>
+      <nav class="site-nav" aria-label="Primary navigation">
+        <a href="../../../../">Researchers</a>
+        <a href="../../../../u/davegoel/">Dave Goel</a>
+        <a href="../../../../u/davegoel/lean/" aria-current="page">Lean Blog</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="record-page" id="main-content" tabindex="-1">
+    <div class="shell">
+      <div class="up-nav-row">
+        <a class="btn-up" href="../../../../u/davegoel/lean/">↑ Back to Lean Blog</a>
+        <nav class="breadcrumbs" aria-label="Breadcrumb">
+          <a href="../../../../">MathPreprints</a>
+          <span class="sep">/</span>
+          <a href="../../../../u/davegoel/">Dave Goel</a>
+          <span class="sep">/</span>
+          <a href="../../../../u/davegoel/lean/">Lean Blog</a>
+          <span class="sep">/</span>
+          <span>laughlin-1983-one-third-fqhe-disordered-continua</span>
+        </nav>
+      </div>
+
+      <article class="lean-article-shell">
+        <header class="record-header-card">
+          <div class="master-id-bar">
+            <div class="lean-post-badges">
+              <span class="pill pill-live"><span class="pill-dot" aria-hidden="true"></span>Verified Proof</span><span class="pill pill-lean">7 Compared Statements Verified (Given 3 Sphere Inputs)</span>
+            </div>
+            <div class="master-id-actions">
+              <button class="btn btn-sm" type="button" data-copy-text="https://mathpreprints.org/u/davegoel/lean/laughlin-1983-one-third-fqhe-disordered-continua/">Copy Post URL</button>
+              <a class="btn btn-sm" href="../../../../u/davegoel/lean/feed.xml">RSS</a>
+            </div>
+          </div>
+
+          <h1>Lean 4 Proof, Given Finite-Sphere Gap Inputs: Dave Goel&#x27;s (2026) Laughlin&#x27;s (1983) One-Third Fractional Quantum Hall Phase Holds in Disordered Continua</h1>
+
+          <div class="tag-row">
+            <span class="tag">Mathematical Physics</span><span class="tag">Condensed Matter</span><span class="tag">Quantum Hall Effect</span><span class="tag">Operator Algebras</span><span class="tag">Lean 4</span><span class="tag">Dave Goel</span>
+          </div>
+
+          <p class="record-meta-line">Published <strong>Dec 25, 2026</strong> <span aria-hidden="true">·</span> Paper by Dave Goel <span aria-hidden="true">·</span> Lean 4, nanoda &amp; con-ron · lake comparator · 7 compared statements (2 free) · Lean&#x27;s 3 standard axioms only · Palomar registered</p>
+        </header>
+
+        <div class="record-layout">
+          <div class="record-primary">
+            <section class="paper-card lean-article-card">
+              <nav class="action-bar" aria-label="Proof and paper links">
+                <a class="btn btn-primary" href="../../../../DHGDF.IUGPZ/">MathPreprints Paper (DHGDF.IUGPZ)</a>
+<a class="btn" href="https://github.com/david44hello/paper_laughlin-fqhe-disordered-continuum/tree/main/lean" target="_blank" rel="noopener noreferrer">Lean 4 Repository ↗</a>
+<a class="btn" href="https://palomar-registry.org/entry?id=PALOMAR-2026-12-24-000092&amp;version=1" target="_blank" rel="noopener noreferrer">Palomar Registry ↗</a>
+              </nav>
+
+              <div class="lean-article-body">
+                <p><strong>Given</strong> three finite-sphere hypotheses (<code>StabilityInput</code>, <code>NorthernInput</code>, and — for Theorem 1.3 only — <code>PinningInput</code>) from two 2026 preprints of OpenAI on the clean Laughlin gap and its stability on finite spheres (zero custom Lean axioms, no step of our own argument assumed), we have proved <strong>Theorems 1.1 to 1.4</strong> of Dave Goel&#x27;s (2026) paper <a href="https://mathpreprints.org/DHGDF.IUGPZ/" target="_blank" rel="noopener noreferrer">*Laughlin&#x27;s (1983) One-Third Fractional Quantum Hall Phase Holds in Disordered Continua*</a> in Lean 4 (<strong>7 compared statements</strong> in <code>RegistryChallenge.lean</code>: 2 unconditional existence theorems <code>exists_fermions</code> and <code>exists_cutoff</code>, plus 5 theorems covering Theorems 1.1–1.4 on the lowest-Landau-level C*-algebra of $\mathbb{R}^2$). Checked by Lean 4, <code>nanoda</code>, and <code>con-ron</code>, with statements compared by <code>lake comparator</code>; the Palomar registry checked the proof in its own run (<code>PALOMAR-2026-12-24-000092</code> v1).</p>
+<p>Laughlin&#x27;s (1983) theory of the $\nu = 1/3$ fractional quantum Hall effect predicts a gapped, incompressible topological fluid with quantized Hall conductance $1/3$ and fractionally charged $-k/3$ quasiholes that survives disorder in the continuum plane. Dave Goel&#x27;s (2026) paper constructs the infinite-plane disordered scaling limit from finite spheres and proves the bulk spectral gap, exponential clustering, exact $1/3$ Hall conductance, screened $-k/3$ quasiholes, and incompressibility.</p>
+<h2>What the Lean proof establishes</h2>
+<p>All <strong>7 compared statements</strong> in <code>RegistryChallenge.lean</code> are proved in Lean 4 using only Lean&#x27;s three standard axioms (<code>propext</code>, <code>Classical.choice</code>, and <code>Quot.sound</code>), checked by Lean 4, <code>nanoda</code>, and <code>con-ron</code>, with statements compared by <code>lake comparator</code>:</p>
+<ul><li><strong>No cited external inputs (2 of 7 compared statements):</strong> <code>exists_fermions</code> and <code>exists_cutoff</code>, establishing that the lowest-Landau-level slot fermion algebra and smooth cutoff choices exist.</li><li><strong>Given the three finite-sphere hypotheses (5 of 7 compared statements):</strong> <code>theorem_1_1</code> (infinite-plane limit state, bulk spectral gap, purity, and clustering), <code>theorem_1_2</code> (quantized Hall conductance $1/3$), <code>theorem_1_3</code> (screened quasiholes of excess charge $-k/3$), and <code>theorem_1_4_spheres</code> and <code>theorem_1_4_plane</code> (incompressibility on spheres and the plane). Coercivity of the disordered Hamiltonian, quasihole pinning transport, and pole exchange are proved directly in Lean rather than assumed.</li></ul>
+<h2>Cited inputs &amp; exact scope note</h2>
+<ul><li><strong>Three explicit finite-sphere hypotheses:</strong> <code>StabilityInput</code> (clean Laughlin gap $1/25$, Fock-space number control, and unitary disorder transport), <code>NorthernInput</code> (north-pole comparison between consecutive finite-sphere Laughlin states), and <code>PinningInput</code> (for Theorem 1.3 only: gap of the weighted pinning Hamiltonians), taken from two 2026 preprints of OpenAI on the clean gap and its stability.</li><li><strong>Not compared / outside scope (from <code>lean/README.md</code> and <code>WHAT_TO_READ.md</code>):</strong> Remark 1.5 (the $k = 3$ finite-sphere check), Sections 1.1 and 7, and individual lemmas and propositions of Sections 2–5 and Appendices A–D as printed (except Propositions 3.3–3.5 and 5.3 contained in Theorems 1.1 and 1.3, plus additional library theorems such as <code>hall_plateau</code> and <code>isGroundLimit_unique</code> listed in <code>WHAT_TO_READ.md</code>).</li></ul>
+<h2>Links</h2>
+<ul><li><strong>Preprint &amp; Permanent Record:</strong> <a href="https://mathpreprints.org/DHGDF.IUGPZ/" target="_blank" rel="noopener noreferrer">Dave Goel (2026) — MathPreprints  TOK0 </a></li><li><strong>Lean Source (<code>main</code>):</strong> <a href="https://github.com/david44hello/paper_laughlin-fqhe-disordered-continuum/tree/main/lean" target="_blank" rel="noopener noreferrer">github.com/david44hello/paper_laughlin-fqhe-disordered-continuum/tree/main/lean</a></li><li><strong>Palomar Registry:</strong> <a href="https://palomar-registry.org/entry?id=PALOMAR-2026-12-24-000092&amp;version=1" target="_blank" rel="noopener noreferrer">PALOMAR-2026-12-24-000092 (v1)</a> — The Palomar registry checked the proof in its own run (with <code>nanoda</code> and <code>con-ron</code>).</li></ul>
+              </div>
+            </section>
+          </div>
+
+          <aside class="record-sidebar">
+            <section class="side-card">
+              <h2>Verification Details</h2>
+              <dl class="identifier-list">
+                <div class="identifier-row"><dt>Published</dt><dd>Dec 25, 2026 (2026-12-25)</dd></div>
+<div class="identifier-row"><dt>Scope</dt><dd><strong>7 Compared Statements Verified (Given 3 Sphere Inputs)</strong></dd></div>
+<div class="identifier-row"><dt>Paper</dt><dd><a href="../../../../DHGDF.IUGPZ/">Laughlin&#x27;s (1983) One-Third Fractional Quantum Hall Phase Holds in Disordered Continua</a></dd></div>
+<div class="identifier-row"><dt>Master ID</dt><dd><a href="../../../../DHGDF.IUGPZ/">DHGDF.IUGPZ</a></dd></div>
+<div class="identifier-row"><dt>Paper Authors</dt><dd>Dave Goel</dd></div>
+<div class="identifier-row"><dt>Lean 4 Code</dt><dd><a href="https://github.com/david44hello/paper_laughlin-fqhe-disordered-continuum/tree/main/lean" target="_blank" rel="noopener noreferrer">david44hello/paper_laughlin-fqhe-disordered-continuum ↗</a></dd></div>
+<div class="identifier-row"><dt>Palomar Registry</dt><dd><a href="https://palomar-registry.org/entry?id=PALOMAR-2026-12-24-000092&amp;version=1" target="_blank" rel="noopener noreferrer">PALOMAR-2026-12-24-000092 ↗</a></dd></div>
+<div class="identifier-row"><dt>Verification</dt><dd>Lean 4, nanoda &amp; con-ron · lake comparator · 7 compared statements (2 free) · Lean&#x27;s 3 standard axioms only · Palomar registered</dd></div>
+              </dl>
+              <div class="citation-actions">
+                <button class="btn btn-primary btn-sm" type="button" data-copy-text="https://mathpreprints.org/u/davegoel/lean/laughlin-1983-one-third-fqhe-disordered-continua/">Copy Post URL</button>
+                <a class="btn btn-sm" href="../../../../u/davegoel/lean/">All Lean Posts</a>
+              </div>
+            </section>
+          </aside>
+        </div>
+      </article>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="shell site-footer-inner">
+      <span>Permanent URL: <a href="https://mathpreprints.org/u/davegoel/lean/laughlin-1983-one-third-fqhe-disordered-continua/">https://mathpreprints.org/u/davegoel/lean/laughlin-1983-one-third-fqhe-disordered-continua/</a></span>
+      <span><a href="../../../../u/davegoel/lean/feed.xml">RSS Feed</a> · Updated Dec 25, 2026</span>
+    </div>
+  </footer>
+
+  <script src="../../../../assets/app.js?v=56f8e504" defer></script>
+</body>
+</html>
