@@ -1,7 +1,7 @@
 {
   "site_name": "MathPreprints",
   "domain": "mathpreprints.org",
-  "generated_utc": "2026-12-26T21:09:57Z",
+  "generated_utc": "2026-12-26T21:31:31Z",
   "users": [
     {
       "username": "davegoel",
@@ -9,7 +9,7 @@
       "orcid": "0009-0008-7568-1943",
       "affiliation": "Independent",
       "hosting_mode": "hosted",
-      "paper_count": 526,
+      "paper_count": 527,
       "profile_path": "/u/davegoel/",
       "scholar_url": "https://scholar.google.com/citations?user=9O2t-MoAAAAJ",
       "arxiv_url": "https://arxiv.org/a/goel_d_2.html",
@@ -37,8 +37,304 @@
       "external_works": []
     }
   ],
-  "paper_count": 526,
+  "paper_count": 527,
   "papers": [
+    {
+      "master_id": "XLZKR.GQNHG",
+      "user": "davegoel",
+      "lifecycle_state": "ACTIVE",
+      "author": "Dave Goel",
+      "authors": [
+        {
+          "name": "Dave Goel",
+          "orcid": "0009-0008-7568-1943",
+          "handle": "davegoel"
+        }
+      ],
+      "orcid": "0009-0008-7568-1943",
+      "title": "No Defect-Free Periodic Texture Beats Escape into the Third Dimension in Nematic Capillaries with Suitable Elastic Constants",
+      "abstract": "The elastic energy of a nematic liquid crystal has different constants for splay, twist and bend, and many sharp results on its defects are known only when the constants are equal. We construct an explicit calibration for unequal constants: after a divergence is added, the energy density is bounded from below, point by point, by a topological flux. This has three main consequences. First, it gives a short proof, without Cartesian currents, of the least energy of a pair of opposite point defects, which Giaquinta, Modica and Souček found in 1990, and it gives an explicit lower bound for every finite system of point defects. Second, in a cylindrical capillary the textures that escape into the third dimension, a mechanism found by Cladis and Kléman and by Meyer, minimize the energy among all three-dimensional textures that are periodic along the axis and free of defects, and not only among the axisymmetric ones. This holds for strong perpendicular anchoring if the splay constant is at most the twist constant, and for strong circular anchoring if it is at least the twist constant. Third, shifting the saddle-splay term gives sufficient conditions, on domains of any shape, for the stability of the uniform state in a magnetic field. We also treat colloidal particles of any genus, defect cores of finite size and chiral solitons. For flowing nematics with all six Leslie viscosities we split the viscous dissipation into independent modes and bound the dissipation and the enstrophy that a stationary active flow between no-slip walls can sustain. For two standard nematics the bound on the enstrophy is more than four times smaller than the one that uses only the smallest viscosity. This work was done with the assistance of AI tools under the author's supervision and steer; the author takes full responsibility for all contents.",
+      "category": "Liquid Crystals / Soft Matter Physics / Topological Field Theory / Nematohydrodynamics",
+      "discipline": "Physics & Science",
+      "latest_version": "MV1",
+      "version_count": 1,
+      "first_date": "2026-12-26T21:30:20Z",
+      "latest_date": "2026-12-26T21:30:20Z",
+      "published_date": "2026-12-26",
+      "pdf_url": "https://mathpreprints.org/XLZKR.GQNHG/v1.pdf",
+      "versions": [
+        {
+          "orig_version": "v1",
+          "version": "MV1",
+          "earliest_utc": "2026-12-26 21:30 UTC",
+          "earliest_utc_iso": "2026-12-26T21:30:20Z",
+          "earliest_source": "Zenodo",
+          "date": "2026-12-26",
+          "pdf_url": "https://mathpreprints.org/XLZKR.GQNHG/v1.pdf",
+          "lean4": false,
+          "lean4_status": "none",
+          "note": "",
+          "zenodo_record_id": "25667733",
+          "zenodo_url": "https://zenodo.org/records/25667733",
+          "github_tag": "",
+          "github_tag_url": "https://github.com/david44hello/paper_escaped_nematic_textures",
+          "hexagon_status": "NONE",
+          "palomar_id": "",
+          "platforms": {
+            "mathfolio": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://mathpreprints.org/XLZKR.GQNHG/mv1/",
+              "utc": "2026-12-26 21:31 UTC",
+              "has_pdf": true
+            },
+            "github": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://github.com/david44hello/paper_escaped_nematic_textures",
+              "tag": "",
+              "utc": ""
+            },
+            "zenodo": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://zenodo.org/records/25667733",
+              "record_id": "25667733",
+              "doi": "10.5281/zenodo.25667733",
+              "version": "v1",
+              "utc": "2026-12-26 21:30 UTC"
+            },
+            "hexagon": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "version": "",
+              "utc": ""
+            },
+            "palomar": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "utc": ""
+            }
+          },
+          "version_slug": "mv1",
+          "authors": [
+            {
+              "name": "Dave Goel",
+              "orcid": "0009-0008-7568-1943",
+              "handle": "davegoel"
+            }
+          ],
+          "pdf_sha256": "4dad5e70aa20e0b4cd2fc7edf231ddfe0f3e6853e5251c60ed28a38958456462",
+          "pdf_bytes": 813938,
+          "proofs": {
+            "has_proofs": false
+          }
+        }
+      ],
+      "mirrors": {
+        "master": {
+          "version": "MV1",
+          "url": "https://mathfolio.org/XLZKR.GQNHG",
+          "status": "Master",
+          "pdf_url": "https://mathpreprints.org/XLZKR.GQNHG/v1.pdf"
+        },
+        "zenodo": {
+          "version": "MV1",
+          "doi": "10.5281/zenodo.25667732",
+          "record_id": "25667733",
+          "url": "https://doi.org/10.5281/zenodo.25667732",
+          "status": "Live (MV1)"
+        },
+        "github": {
+          "repo": "david44hello/paper_escaped_nematic_textures",
+          "version": "MV1",
+          "tag": "MV1",
+          "url": "https://github.com/david44hello/paper_escaped_nematic_textures",
+          "status": "Live (MV1)"
+        },
+        "hexagon": {
+          "id": "",
+          "version": "",
+          "url": "",
+          "status": "Not on Hexagon"
+        },
+        "palomar": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "arxiv": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "lean4": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "summary": "",
+          "url": ""
+        },
+        "lean": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "url": ""
+        }
+      }
+    },
+    {
+      "master_id": "DCWFH.CJHKV",
+      "user": "davegoel",
+      "lifecycle_state": "ACTIVE",
+      "author": "Dave Goel",
+      "authors": [
+        {
+          "name": "Dave Goel",
+          "orcid": "0009-0008-7568-1943",
+          "handle": "davegoel"
+        }
+      ],
+      "orcid": "0009-0008-7568-1943",
+      "title": "Cubic Blue Phases Beat Every One-Dimensional Pattern in Strongly Chiral Liquid Crystals at Certain Temperatures",
+      "abstract": "When a strongly chiral liquid crystal is cooled from the isotropic liquid, its molecules can order in a one-dimensional helix, the cholesteric state, or in a three-dimensional cubic crystal of orientations, a blue phase. In the Landau-de Gennes theory the two have been compared since the 1980s by computing with finitely many Fourier modes, or numerically. We prove such a comparison without any truncation of the one-dimensional states. For all elastic constants for which the gradient energy is coercive, we give explicit open regions of chirality and temperature in which a cubic blue phase has strictly lower energy than the isotropic liquid and than every one-dimensional periodic state, whatever its period, its Fourier harmonics and its biaxiality. We do this for two cubic structures: O⁸ (space group I4₁32), the symmetry of blue phase I, and O⁵ (space group I432). Above a chirality threshold, which is explicit and depends on the elastic constants, the regions contain explicit intervals of the reduced temperature that are the same for all elastic constants. We add two bounds to the known decomposition of the gradient energy into helicity modes. One is a sharp inequality for the cubic term of the energy, which limits how much this term can lower the energy of a one-dimensional state. The other is a lower bound for the energy of all periodic states in three dimensions, and it also gives a temperature above which the isotropic liquid is the only minimizer. We do not decide which three-dimensional structure has the least energy. This work was done with the assistance of AI tools under the author's supervision and steer; the author takes full responsibility for all contents.",
+      "category": "Liquid Crystals / Soft Matter Physics / Topological Field Theory / Nematohydrodynamics",
+      "discipline": "Physics & Science",
+      "latest_version": "MV1",
+      "version_count": 1,
+      "first_date": "2026-12-26T21:25:17Z",
+      "latest_date": "2026-12-26T21:25:17Z",
+      "published_date": "2026-12-26",
+      "pdf_url": "https://mathpreprints.org/DCWFH.CJHKV/v1.pdf",
+      "versions": [
+        {
+          "orig_version": "v1",
+          "version": "MV1",
+          "earliest_utc": "2026-12-26 21:25 UTC",
+          "earliest_utc_iso": "2026-12-26T21:25:17Z",
+          "earliest_source": "Zenodo",
+          "date": "2026-12-26",
+          "pdf_url": "https://mathpreprints.org/DCWFH.CJHKV/v1.pdf",
+          "lean4": false,
+          "lean4_status": "none",
+          "note": "",
+          "zenodo_record_id": "25667705",
+          "zenodo_url": "https://zenodo.org/records/25667705",
+          "github_tag": "",
+          "github_tag_url": "https://github.com/david44hello/paper_cubic_blue_phases",
+          "hexagon_status": "NONE",
+          "palomar_id": "",
+          "platforms": {
+            "mathfolio": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://mathpreprints.org/DCWFH.CJHKV/mv1/",
+              "utc": "2026-12-26 21:31 UTC",
+              "has_pdf": true
+            },
+            "github": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://github.com/david44hello/paper_cubic_blue_phases",
+              "tag": "",
+              "utc": ""
+            },
+            "zenodo": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://zenodo.org/records/25667705",
+              "record_id": "25667705",
+              "doi": "10.5281/zenodo.25667705",
+              "version": "v1",
+              "utc": "2026-12-26 21:25 UTC"
+            },
+            "hexagon": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "version": "",
+              "utc": ""
+            },
+            "palomar": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "utc": ""
+            }
+          },
+          "version_slug": "mv1",
+          "authors": [
+            {
+              "name": "Dave Goel",
+              "orcid": "0009-0008-7568-1943",
+              "handle": "davegoel"
+            }
+          ],
+          "pdf_sha256": "10ecfad13bea2e8973144c777d2edd5a9185796a526e75642acdc0ce3765a545",
+          "pdf_bytes": 527420,
+          "proofs": {
+            "has_proofs": false
+          }
+        }
+      ],
+      "mirrors": {
+        "master": {
+          "version": "MV1",
+          "url": "https://mathfolio.org/DCWFH.CJHKV",
+          "status": "Master",
+          "pdf_url": "https://mathpreprints.org/DCWFH.CJHKV/v1.pdf"
+        },
+        "zenodo": {
+          "version": "MV1",
+          "doi": "10.5281/zenodo.25667704",
+          "record_id": "25667705",
+          "url": "https://doi.org/10.5281/zenodo.25667704",
+          "status": "Live (MV1)"
+        },
+        "github": {
+          "repo": "david44hello/paper_cubic_blue_phases",
+          "version": "MV1",
+          "tag": "MV1",
+          "url": "https://github.com/david44hello/paper_cubic_blue_phases",
+          "status": "Live (MV1)"
+        },
+        "hexagon": {
+          "id": "",
+          "version": "",
+          "url": "",
+          "status": "Not on Hexagon"
+        },
+        "palomar": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "arxiv": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "lean4": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "summary": "",
+          "url": ""
+        },
+        "lean": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "url": ""
+        }
+      }
+    },
     {
       "master_id": "MQJSZ.MJSZH",
       "user": "davegoel",
@@ -2276,17 +2572,104 @@
         }
       ],
       "orcid": "0009-0008-7568-1943",
-      "title": "Each Lipschitz Drum Obeys Pólya's (1954) Conjecture at High Enough Frequencies, and One Index Threshold Serves All Convex 3D Bodies",
-      "abstract": "Pólya conjectured in 1954 that the number of Dirichlet eigenvalues of a domain up to any energy is at most the leading term of Weyl's law. For every bounded nonempty open set with locally one-sided Lipschitz boundary in dimension d ≥ 2, we prove this with strict inequality at all sufficiently high frequencies. The deficit below the Weyl volume term in the counting function is at least a positive dimensional constant times surface area times frequency to the power d - 1. The threshold may depend on the set. For convex bodies in each d ≥ 3, frequency times inradius need only exceed a dimensional constant. In three dimensions one eigenvalue index threshold suffices for all convex bodies, and all positive energies are covered when diameter divided by inradius is sufficiently large. For convex bodies in fixed dimension d ≥ 3 we obtain the full surface coefficient in a one-sided bound as both frequency times inradius and diameter divided by inradius diverge. We also prove all-energy bounds for three-dimensional stacks of convex cylinders under a weighted length condition and for nonempty bounded three-dimensional open sets of finite perimeter, once stretched far enough in a direction whose perpendicular planar sections are almost all convex or empty. In the proof a phase estimate controls the change of transverse operators where the cross-section changes. A strict half-space inequality allows a reduction in phase speed near approximately flat parts of the boundary. This work was done with the assistance of AI tools under the author's supervision and steer; the author takes full responsibility for all contents.",
+      "title": "Every Drum of Finite Perimeter Obeys Pólya's (1954) Conjecture at High Enough Pitch, and Planar Ones at Every Pitch Once Stretched Enough",
+      "abstract": "Pólya conjectured that the number of Dirichlet eigenvalues up to any given energy cannot exceed the volume term in Weyl's law. In every dimension from two onwards, we prove a strict inequality at all sufficiently high frequencies on each open set of finite positive volume and finite perimeter, including unbounded sets. The deficit is at least a positive dimensional constant times the perimeter times the frequency raised to the dimension minus one. For any open planar set of finite positive area and finite perimeter, a sufficiently large stretch in any direction gives strict inequality at every positive frequency. One stretch threshold works for all directions on the given set. For bounded open sets whose parallel sections are almost all convex or empty, we obtain a uniform high-frequency bound under a common enclosure and a positive lower bound on volume, even at infinite perimeter. In three dimensions a sufficiently large stretch normal to these sections works at every positive frequency, with the required stretch depending on the set. For convex bodies in dimensions three and higher, the high-frequency estimate requires only that frequency times inradius exceed a dimensional constant. In three dimensions one eigenvalue index threshold works for all convex bodies. We compare phases across changes of section and estimate the deficit using the volumes that change under translations along and across a chosen axis. This work was done with the assistance of AI tools under the author's supervision and steer; the author takes full responsibility for all contents.",
       "category": "Mathematics",
       "discipline": "Mathematics",
-      "latest_version": "MV1",
-      "version_count": 1,
+      "latest_version": "MV2",
+      "version_count": 2,
       "first_date": "2026-12-26T11:45:21Z",
-      "latest_date": "2026-12-26T11:45:21Z",
+      "latest_date": "2026-12-26T21:30:22Z",
       "published_date": "2026-12-26",
-      "pdf_url": "https://mathpreprints.org/CFSWV.JFFWN/v1.pdf",
+      "pdf_url": "https://mathpreprints.org/CFSWV.JFFWN/v2.pdf",
       "versions": [
+        {
+          "orig_version": "v2",
+          "version": "MV2",
+          "earliest_utc": "2026-12-26 21:30 UTC",
+          "earliest_utc_iso": "2026-12-26T21:30:22Z",
+          "earliest_source": "Zenodo",
+          "date": "2026-12-26",
+          "pdf_url": "https://mathpreprints.org/CFSWV.JFFWN/v2.pdf",
+          "lean4": false,
+          "lean4_status": "none",
+          "note": "",
+          "zenodo_record_id": "25668187",
+          "zenodo_url": "https://zenodo.org/records/25668187",
+          "github_tag": "v2",
+          "github_tag_url": "https://github.com/david44hello/paper_polya_lipschitz_high_frequency/tree/v2",
+          "hexagon_status": "NONE",
+          "palomar_id": "",
+          "platforms": {
+            "mathfolio": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://mathpreprints.org/CFSWV.JFFWN/mv2/",
+              "utc": "2026-12-26 21:30 UTC",
+              "has_pdf": true
+            },
+            "github": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://github.com/david44hello/paper_polya_lipschitz_high_frequency/tree/v2",
+              "tag": "v2",
+              "utc": ""
+            },
+            "zenodo": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://zenodo.org/records/25668187",
+              "record_id": "25668187",
+              "doi": "10.5281/zenodo.25668187",
+              "version": "v2",
+              "utc": "2026-12-26 21:30 UTC"
+            },
+            "hexagon": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "version": "",
+              "utc": ""
+            },
+            "palomar": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "utc": ""
+            }
+          },
+          "version_slug": "mv2",
+          "authors": [
+            {
+              "name": "Dave Goel",
+              "orcid": "0009-0008-7568-1943",
+              "handle": "davegoel"
+            }
+          ],
+          "pdf_sha256": "7fadb752b490e0e871097df24359c1c24d7a959cdd2d3c22f4db27e03f9866db",
+          "pdf_bytes": 972108,
+          "proofs": {
+            "has_proofs": true,
+            "sha256sums_url": "https://mathpreprints.org/CFSWV.JFFWN/proofs/v2/SHA256SUMS.txt",
+            "tsr_url": "https://mathpreprints.org/CFSWV.JFFWN/proofs/v2/polya_lipschitz_high_frequency_v2.pdf.tsr",
+            "tsr_sums_url": "https://mathpreprints.org/CFSWV.JFFWN/proofs/v2/SHA256SUMS.txt.tsr",
+            "ots_url": "https://mathpreprints.org/CFSWV.JFFWN/proofs/v2/polya_lipschitz_high_frequency_v2.pdf.ots",
+            "ots_sums_url": "https://mathpreprints.org/CFSWV.JFFWN/proofs/v2/SHA256SUMS.txt.ots",
+            "proof_doc_url": "https://mathpreprints.org/CFSWV.JFFWN/proofs/v2/TIMESTAMP_PROOF.md",
+            "github_timestamps_url": "https://github.com/david44hello/paper_polya_lipschitz_high_frequency/tree/main/timestamps/v2",
+            "files": [
+              "SHA256SUMS.txt",
+              "SHA256SUMS.txt.ots",
+              "SHA256SUMS.txt.tsr",
+              "TIMESTAMP_PROOF.md",
+              "TIMESTAMP_PROOF.txt",
+              "polya_lipschitz_high_frequency_v2.pdf.ots",
+              "polya_lipschitz_high_frequency_v2.pdf.tsr"
+            ]
+          }
+        },
         {
           "orig_version": "v1",
           "version": "MV1",
@@ -2377,24 +2760,24 @@
       ],
       "mirrors": {
         "master": {
-          "version": "MV1",
+          "version": "MV2",
           "url": "https://mathfolio.org/CFSWV.JFFWN",
           "status": "Master",
-          "pdf_url": "https://mathpreprints.org/CFSWV.JFFWN/v1.pdf"
+          "pdf_url": "https://mathpreprints.org/CFSWV.JFFWN/v2.pdf"
         },
         "zenodo": {
-          "version": "MV1",
+          "version": "MV2",
           "doi": "10.5281/zenodo.25655098",
-          "record_id": "25655099",
+          "record_id": "25668187",
           "url": "https://doi.org/10.5281/zenodo.25655098",
-          "status": "Live (MV1)"
+          "status": "Live (MV2)"
         },
         "github": {
           "repo": "david44hello/paper_polya_lipschitz_high_frequency",
-          "version": "MV1",
-          "tag": "MV1",
+          "version": "MV2",
+          "tag": "v2",
           "url": "https://github.com/david44hello/paper_polya_lipschitz_high_frequency",
-          "status": "Live (MV1)"
+          "status": "Live (MV2)"
         },
         "hexagon": {
           "id": "",
@@ -3009,7 +3392,7 @@
     {
       "master_id": "RXXLM.BXTWW",
       "user": "davegoel",
-      "lifecycle_state": "ACTIVE",
+      "lifecycle_state": "MERGED",
       "author": "Dave Goel",
       "authors": [
         {
@@ -3168,6 +3551,11 @@
           "label": "",
           "url": ""
         }
+      },
+      "folded_into": {
+        "title": "Pólya's (1954) Drum Conjecture Holds for Every Solid Stacked from Round Disks, Including Every 3D Ellipsoid",
+        "url": "https://doi.org/10.5281/zenodo.25649530",
+        "mathfolio_id": "CSDQB.DKBWF"
       }
     },
     {
@@ -4205,7 +4593,7 @@
           "earliest_utc_iso": "2026-12-26T07:45:18Z",
           "earliest_source": "Zenodo",
           "date": "2026-12-26",
-          "pdf_url": "https://mathpreprints.org/CSDQB.DKBWF/v1.pdf",
+          "pdf_url": "https://zenodo.org/records/25649531/files/polya_ball_sections_v1.pdf",
           "lean4": false,
           "lean4_status": "none",
           "note": "",
@@ -7685,13 +8073,84 @@
       "abstract": "For every 0 < β < 1 we construct smooth periodic initial data of zero mean for which the unforced, inviscid generalized surface quasi-geostrophic equation ∂_t θ + u · ∇θ = 0, u = ∇^⊥(−Δ)^{−1+β/2} θ on 𝕋² develops a singularity in finite time: the smooth solution has a finite maximal time of existence T_*, and ∫_0^{T_*} ‖∇θ(t, ·)‖_{L^∞(𝕋²)} dt = ∞. The initial datum can be taken even, with its strict global maximum at the origin, where all its derivatives of positive order vanish. At β = 0 the equation is the two-dimensional Euler equation in vorticity form, whose smooth periodic solutions exist for all time, so global regularity is lost as soon as β becomes positive. The proof adapts Silvestre's recent construction for the surface quasi-geostrophic equation, the case β = 1: a cascade of ever thinner unstable strips, in which a slowly growing wave on each strip stretches the next one. For β < 1 the truncated velocity operators are no longer bounded uniformly in the truncation radius, the velocity is much larger relative to the width of a strip, and errors are amplified on the long periodic cylinder on which the wave is constructed. We overcome this with estimates on horizontal strips that do not depend on the truncation radius, a continuity argument that confines the flow near the origin, and a slow modulation of the phase of the growing wave. The proof is self-contained. This work was done with the assistance of AI tools under the author's supervision and steer; the author takes full responsibility for all contents.",
       "category": "Mathematics",
       "discipline": "Mathematics",
-      "latest_version": "MV1",
-      "version_count": 1,
+      "latest_version": "MV2",
+      "version_count": 2,
       "first_date": "2026-12-26T03:20:21Z",
-      "latest_date": "2026-12-26T03:20:21Z",
+      "latest_date": "2026-12-26T21:15:29Z",
       "published_date": "2026-12-26",
-      "pdf_url": "https://mathpreprints.org/RXWQX.NTFLM/v1.pdf",
+      "pdf_url": "https://mathpreprints.org/RXWQX.NTFLM/v2.pdf",
       "versions": [
+        {
+          "orig_version": "v2",
+          "version": "MV2",
+          "earliest_utc": "2026-12-26 21:15 UTC",
+          "earliest_utc_iso": "2026-12-26T21:15:29Z",
+          "earliest_source": "Zenodo",
+          "date": "2026-12-26",
+          "pdf_url": "https://mathpreprints.org/RXWQX.NTFLM/v2.pdf",
+          "lean4": false,
+          "lean4_status": "none",
+          "note": "",
+          "zenodo_record_id": "25667160",
+          "zenodo_url": "https://zenodo.org/records/25667160",
+          "github_tag": "v2",
+          "github_tag_url": "https://github.com/david44hello/paper_generalized-sqg-finite-time-blowup/tree/v2",
+          "hexagon_status": "NONE",
+          "palomar_id": "",
+          "platforms": {
+            "mathfolio": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://mathpreprints.org/RXWQX.NTFLM/mv2/",
+              "utc": "2026-12-26 21:15 UTC",
+              "has_pdf": true
+            },
+            "github": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://github.com/david44hello/paper_generalized-sqg-finite-time-blowup/tree/v2",
+              "tag": "v2",
+              "utc": ""
+            },
+            "zenodo": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://zenodo.org/records/25667160",
+              "record_id": "25667160",
+              "doi": "10.5281/zenodo.25667160",
+              "version": "v2",
+              "utc": "2026-12-26 21:15 UTC"
+            },
+            "hexagon": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "version": "",
+              "utc": ""
+            },
+            "palomar": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "utc": ""
+            }
+          },
+          "version_slug": "mv2",
+          "authors": [
+            {
+              "name": "Dave Goel",
+              "orcid": "0009-0008-7568-1943",
+              "handle": "davegoel"
+            }
+          ],
+          "pdf_sha256": "a39a6bdb9bcbd457a68306b434e13180e88f7ddacf16534388b60a06817440cc",
+          "pdf_bytes": 951338,
+          "proofs": {
+            "has_proofs": false
+          }
+        },
         {
           "orig_version": "v1",
           "version": "MV1",
@@ -7782,24 +8241,24 @@
       ],
       "mirrors": {
         "master": {
-          "version": "MV1",
+          "version": "MV2",
           "url": "https://mathfolio.org/RXWQX.NTFLM",
           "status": "Master",
-          "pdf_url": "https://mathpreprints.org/RXWQX.NTFLM/v1.pdf"
+          "pdf_url": "https://mathpreprints.org/RXWQX.NTFLM/v2.pdf"
         },
         "zenodo": {
-          "version": "MV1",
+          "version": "MV2",
           "doi": "10.5281/zenodo.25645759",
-          "record_id": "25645760",
+          "record_id": "25667160",
           "url": "https://doi.org/10.5281/zenodo.25645759",
-          "status": "Live (MV1)"
+          "status": "Live (MV2)"
         },
         "github": {
           "repo": "david44hello/paper_generalized-sqg-finite-time-blowup",
-          "version": "MV1",
-          "tag": "MV1",
+          "version": "MV2",
+          "tag": "v2",
           "url": "https://github.com/david44hello/paper_generalized-sqg-finite-time-blowup",
-          "status": "Live (MV1)"
+          "status": "Live (MV2)"
         },
         "hexagon": {
           "id": "",
@@ -9430,7 +9889,7 @@
           "earliest_utc_iso": "2026-12-25T21:28:19Z",
           "earliest_source": "Zenodo",
           "date": "2026-12-25",
-          "pdf_url": "https://mathpreprints.org/QMZHG.NWCZX/v1.pdf",
+          "pdf_url": "https://zenodo.org/records/25641133/files/percolation_exponents_periodic_triangulations.pdf",
           "lean4": false,
           "lean4_status": "none",
           "note": "",
