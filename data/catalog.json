@@ -1,7 +1,7 @@
 {
   "site_name": "MathPreprints",
   "domain": "mathpreprints.org",
-  "generated_utc": "2026-12-26T10:56:30Z",
+  "generated_utc": "2026-12-26T11:26:19Z",
   "users": [
     {
       "username": "davegoel",
@@ -9,7 +9,7 @@
       "orcid": "0009-0008-7568-1943",
       "affiliation": "Independent",
       "hosting_mode": "hosted",
-      "paper_count": 512,
+      "paper_count": 513,
       "profile_path": "/u/davegoel/",
       "scholar_url": "https://scholar.google.com/citations?user=9O2t-MoAAAAJ",
       "arxiv_url": "https://arxiv.org/a/goel_d_2.html",
@@ -37,8 +37,172 @@
       "external_works": []
     }
   ],
-  "paper_count": 512,
+  "paper_count": 513,
   "papers": [
+    {
+      "master_id": "MGTJT.GJFMH",
+      "user": "davegoel",
+      "lifecycle_state": "ACTIVE",
+      "author": "Dave Goel",
+      "authors": [
+        {
+          "name": "Dave Goel",
+          "orcid": "0009-0008-7568-1943",
+          "handle": "davegoel"
+        }
+      ],
+      "orcid": "0009-0008-7568-1943",
+      "title": "Weak Attraction of Long but Finite Range Makes the Density of Hard Spheres Jump, as in the Theory of van der Waals",
+      "abstract": "Hard spheres with a weak attraction of long range should have a transition between a gas and a liquid. Lebowitz and Penrose derived the theory of van der Waals and Maxwell in 1966, in the limit in which the range of the attraction is infinite. We prove that the transition of this theory is there at finite range. For hard spheres in two or more dimensions with a weak attractive pair force of long but finite range, for example a wide and shallow square well, the pressure as a function of the chemical potential has a kink, and the free energy is exactly affine between two densities that are close to those of Maxwell's rule. This holds at almost every temperature at which the theory of van der Waals and Maxwell has a jump of the density, if the range is long enough, depending on the temperature. For each closed and bounded interval of such temperatures and each η > 0 there is one force with a fixed finite range that has the transition at all temperatures of the interval, except for a set of measure at most η. We assume nothing about the hard spheres alone, and no expansion and no decay of correlations is used. So we do not know whether the dense phase is a liquid or a crystal. The forces act only between pairs, and all particles are of the same kind. The new step in the proof is to compare an equilibrium state with states that are glued together from pieces of independent copies of the same state. This work was done with the assistance of AI tools under the author's supervision and steer; the author takes full responsibility for all contents.",
+      "category": "Mathematics",
+      "discipline": "Mathematics",
+      "latest_version": "MV1",
+      "version_count": 1,
+      "first_date": "2026-12-26T11:25:17Z",
+      "latest_date": "2026-12-26T11:25:17Z",
+      "published_date": "2026-12-26",
+      "pdf_url": "https://mathpreprints.org/MGTJT.GJFMH/v1.pdf",
+      "versions": [
+        {
+          "orig_version": "v1",
+          "version": "MV1",
+          "earliest_utc": "2026-12-26 11:25 UTC",
+          "earliest_utc_iso": "2026-12-26T11:25:17Z",
+          "earliest_source": "Zenodo",
+          "date": "2026-12-26",
+          "pdf_url": "https://mathpreprints.org/MGTJT.GJFMH/v1.pdf",
+          "lean4": false,
+          "lean4_status": "none",
+          "note": "",
+          "zenodo_record_id": "25654638",
+          "zenodo_url": "https://zenodo.org/records/25654638",
+          "github_tag": "",
+          "github_tag_url": "https://github.com/david44hello/paper_van_der_waals_finite_range",
+          "hexagon_status": "NONE",
+          "palomar_id": "",
+          "platforms": {
+            "mathfolio": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://mathpreprints.org/MGTJT.GJFMH/mv1/",
+              "utc": "2026-12-26 11:26 UTC",
+              "has_pdf": true
+            },
+            "github": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://github.com/david44hello/paper_van_der_waals_finite_range",
+              "tag": "",
+              "utc": ""
+            },
+            "zenodo": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://zenodo.org/records/25654638",
+              "record_id": "25654638",
+              "doi": "10.5281/zenodo.25654638",
+              "version": "v1",
+              "utc": "2026-12-26 11:25 UTC"
+            },
+            "hexagon": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "version": "",
+              "utc": ""
+            },
+            "palomar": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "utc": ""
+            }
+          },
+          "version_slug": "mv1",
+          "authors": [
+            {
+              "name": "Dave Goel",
+              "orcid": "0009-0008-7568-1943",
+              "handle": "davegoel"
+            }
+          ],
+          "pdf_sha256": "7f9c4a9e61ad065f348ab7be4f70ed2a2b6535bc977acd44344d66aa9762ef18",
+          "pdf_bytes": 478235,
+          "proofs": {
+            "has_proofs": true,
+            "sha256sums_url": "https://mathpreprints.org/MGTJT.GJFMH/proofs/v1/SHA256SUMS.txt",
+            "tsr_url": "https://mathpreprints.org/MGTJT.GJFMH/proofs/v1/van_der_waals_transition_finite_range_v1.pdf.tsr",
+            "tsr_sums_url": "https://mathpreprints.org/MGTJT.GJFMH/proofs/v1/SHA256SUMS.txt.tsr",
+            "ots_url": "https://mathpreprints.org/MGTJT.GJFMH/proofs/v1/van_der_waals_transition_finite_range_v1.pdf.ots",
+            "ots_sums_url": "https://mathpreprints.org/MGTJT.GJFMH/proofs/v1/SHA256SUMS.txt.ots",
+            "proof_doc_url": "https://mathpreprints.org/MGTJT.GJFMH/proofs/v1/TIMESTAMP_PROOF.md",
+            "github_timestamps_url": "https://github.com/david44hello/paper_van_der_waals_finite_range/tree/main/timestamps/v1",
+            "files": [
+              "SHA256SUMS.txt",
+              "SHA256SUMS.txt.ots",
+              "SHA256SUMS.txt.tsr",
+              "TIMESTAMP_PROOF.md",
+              "TIMESTAMP_PROOF.txt",
+              "van_der_waals_transition_finite_range_v1.pdf.ots",
+              "van_der_waals_transition_finite_range_v1.pdf.tsr"
+            ]
+          }
+        }
+      ],
+      "mirrors": {
+        "master": {
+          "version": "MV1",
+          "url": "https://mathfolio.org/MGTJT.GJFMH",
+          "status": "Master",
+          "pdf_url": "https://mathpreprints.org/MGTJT.GJFMH/v1.pdf"
+        },
+        "zenodo": {
+          "version": "MV1",
+          "doi": "10.5281/zenodo.25654637",
+          "record_id": "25654638",
+          "url": "https://doi.org/10.5281/zenodo.25654637",
+          "status": "Live (MV1)"
+        },
+        "github": {
+          "repo": "david44hello/paper_van_der_waals_finite_range",
+          "version": "MV1",
+          "tag": "MV1",
+          "url": "https://github.com/david44hello/paper_van_der_waals_finite_range",
+          "status": "Live (MV1)"
+        },
+        "hexagon": {
+          "id": "",
+          "version": "",
+          "url": "",
+          "status": "Not on Hexagon"
+        },
+        "palomar": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "arxiv": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "lean4": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "summary": "",
+          "url": ""
+        },
+        "lean": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "url": ""
+        }
+      }
+    },
     {
       "master_id": "LTHJV.NZZDV",
       "user": "davegoel",
@@ -6749,7 +6913,7 @@
           "date": "2026-12-26",
           "pdf_url": "https://mathpreprints.org/DMLWD.RVSFT/v2.pdf",
           "lean4": true,
-          "lean4_status": "verified",
+          "lean4_status": "partial",
           "note": "",
           "zenodo_record_id": "25649278",
           "zenodo_url": "https://zenodo.org/records/25649278",
@@ -6953,16 +7117,16 @@
           "status": ""
         },
         "lean4": {
-          "status": "VERIFIED",
-          "verified": true,
-          "label": "Lean 4",
-          "summary": "Lean 4 verified (8 checked statements)",
+          "status": "PARTIAL",
+          "verified": false,
+          "label": "Lean 4 (partial)",
+          "summary": "Partial Lean 4 companion (selected steps; see paper footnote)",
           "url": "https://github.com/david44hello/paper_space_charge_law"
         },
         "lean": {
-          "status": "VERIFIED",
-          "verified": true,
-          "label": "Lean 4 verified (8 checked statements)",
+          "status": "PARTIAL",
+          "verified": false,
+          "label": "Partial Lean 4 companion (selected steps; see paper footnote)",
           "url": "https://github.com/david44hello/paper_space_charge_law"
         }
       }
@@ -8573,7 +8737,7 @@
           "date": "2026-12-26",
           "pdf_url": "https://mathpreprints.org/SMTNR.QVMTK/v2.pdf",
           "lean4": true,
-          "lean4_status": "verified",
+          "lean4_status": "partial",
           "note": "",
           "zenodo_record_id": "25643520",
           "zenodo_url": "https://zenodo.org/records/25643520",
@@ -8777,16 +8941,16 @@
           "status": ""
         },
         "lean4": {
-          "status": "VERIFIED",
-          "verified": true,
-          "label": "Lean 4",
-          "summary": "Lean 4 verified (34 checked statements)",
+          "status": "PARTIAL",
+          "verified": false,
+          "label": "Lean 4 (partial)",
+          "summary": "Partial Lean 4 companion (selected steps; see paper footnote)",
           "url": "https://github.com/david44hello/paper_wave_amplification_laws"
         },
         "lean": {
-          "status": "VERIFIED",
-          "verified": true,
-          "label": "Lean 4 verified (34 checked statements)",
+          "status": "PARTIAL",
+          "verified": false,
+          "label": "Partial Lean 4 companion (selected steps; see paper footnote)",
           "url": "https://github.com/david44hello/paper_wave_amplification_laws"
         }
       }
@@ -20397,7 +20561,7 @@
           "date": "2026-12-26",
           "pdf_url": "https://mathpreprints.org/JMRKW.NVWBM/v2.pdf",
           "lean4": true,
-          "lean4_status": "verified",
+          "lean4_status": "partial",
           "note": "",
           "zenodo_record_id": "25649034",
           "zenodo_url": "https://zenodo.org/records/25649034",
@@ -20601,16 +20765,16 @@
           "status": ""
         },
         "lean4": {
-          "status": "VERIFIED",
-          "verified": true,
-          "label": "Lean 4",
-          "summary": "Lean 4 verified (3 checked statements)",
+          "status": "PARTIAL",
+          "verified": false,
+          "label": "Lean 4 (partial)",
+          "summary": "Partial Lean 4 companion (selected steps; see paper footnote)",
           "url": "https://github.com/david44hello/paper_subgroups-cat0-groups-tits-alternative"
         },
         "lean": {
-          "status": "VERIFIED",
-          "verified": true,
-          "label": "Lean 4 verified (3 checked statements)",
+          "status": "PARTIAL",
+          "verified": false,
+          "label": "Partial Lean 4 companion (selected steps; see paper footnote)",
           "url": "https://github.com/david44hello/paper_subgroups-cat0-groups-tits-alternative"
         }
       }
@@ -47313,13 +47477,13 @@
           "date": "2026-12-26",
           "pdf_url": "https://mathpreprints.org/QCMUF.CGKEG/v4.pdf",
           "lean4": true,
-          "lean4_status": "verified",
+          "lean4_status": "partial",
           "note": "",
           "zenodo_record_id": "25643796",
           "zenodo_url": "https://zenodo.org/records/25643796",
           "github_tag": "v4",
           "github_tag_url": "https://github.com/david44hello/paper_bose-gas-superfluid-transition-temperature/tree/v4",
-          "hexagon_status": "QUEUED",
+          "hexagon_status": "NONE",
           "palomar_id": "",
           "platforms": {
             "mathfolio": {
@@ -47347,9 +47511,9 @@
             },
             "hexagon": {
               "present": false,
-              "status": "QUEUED",
-              "url": "https://hexagonmath.org/2612.04103",
-              "id": "2612.04103",
+              "status": "NONE",
+              "url": "",
+              "id": "",
               "version": "",
               "utc": ""
             },
@@ -47669,16 +47833,16 @@
           "status": ""
         },
         "lean4": {
-          "status": "VERIFIED",
-          "verified": true,
-          "label": "Lean 4",
-          "summary": "Lean 4 verified (28 checked statements)",
+          "status": "PARTIAL",
+          "verified": false,
+          "label": "Lean 4 (partial)",
+          "summary": "Partial Lean 4 companion (selected steps; see paper footnote)",
           "url": "https://github.com/david44hello/paper_bose-gas-superfluid-transition-temperature"
         },
         "lean": {
-          "status": "VERIFIED",
-          "verified": true,
-          "label": "Lean 4 verified (28 checked statements)",
+          "status": "PARTIAL",
+          "verified": false,
+          "label": "Partial Lean 4 companion (selected steps; see paper footnote)",
           "url": "https://github.com/david44hello/paper_bose-gas-superfluid-transition-temperature"
         }
       }
