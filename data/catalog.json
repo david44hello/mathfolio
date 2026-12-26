@@ -1,7 +1,7 @@
 {
   "site_name": "MathPreprints",
   "domain": "mathpreprints.org",
-  "generated_utc": "2026-12-26T11:26:19Z",
+  "generated_utc": "2026-12-26T11:51:40Z",
   "users": [
     {
       "username": "davegoel",
@@ -9,7 +9,7 @@
       "orcid": "0009-0008-7568-1943",
       "affiliation": "Independent",
       "hosting_mode": "hosted",
-      "paper_count": 513,
+      "paper_count": 515,
       "profile_path": "/u/davegoel/",
       "scholar_url": "https://scholar.google.com/citations?user=9O2t-MoAAAAJ",
       "arxiv_url": "https://arxiv.org/a/goel_d_2.html",
@@ -37,8 +37,320 @@
       "external_works": []
     }
   ],
-  "paper_count": 513,
+  "paper_count": 515,
   "papers": [
+    {
+      "master_id": "HFJCG.WCVTH",
+      "user": "davegoel",
+      "lifecycle_state": "ACTIVE",
+      "author": "Dave Goel",
+      "authors": [
+        {
+          "name": "Dave Goel",
+          "orcid": "0009-0008-7568-1943",
+          "handle": "davegoel"
+        }
+      ],
+      "orcid": "0009-0008-7568-1943",
+      "title": "Radiative Cooling Caps Atmospheric Outflow from Planets of Any Shape, Spin and Tide",
+      "abstract": "How fast can a planet lose its atmosphere to space? Estimates usually combine an energy budget with a fitted heating efficiency and with approximate factors for tides and rotation. We prove five theorems in three dimensions that need no fitted efficiency. They are conditional on stated physical inputs, such as a lower bound Λ₀ ρ² on the radiative cooling of gas of density ρ. The main tool is Gauss's law. Through each level surface of the combined gravitational, tidal and centrifugal potential, the total gravity of a planet of given mass is the same for every shape and every tide, and rotation only lowers it. (1) If a steady flow rises everywhere in a shell between two such surfaces, and no net heat or work flows inward, then the mass-loss rate has an explicit ceiling. For weak cooling it is the energy limit. For strong cooling it grows only like the 2/3 power of the input power, and at a fixed tidal factor the mass of the planet cancels. (2) For turbulent flows that also fall back, but receive no mean energy from above, a ceiling holds at a given rms speed. (3) A magnetic field that closes part of each surface lowers both strong-cooling ceilings, for a dipole by factors in closed form. (4) Without rotation, and if the conductivity depends only on temperature, the average heat conducted down through a shell depends only on the temperatures on its two boundary surfaces, whatever the gas does in between. The entropy produced by conduction has a sharp lower bound. (5) The absorbed stellar power has a ceiling without an assumed absorption radius, and the flux of particles that escape from the exobase has a sharp ceiling in terms of density and kinetic temperature. Computed steady winds in one, two and three dimensions obey the bounds that apply to them. With a reference cooling rate for hydrogen, we estimate for which of 5,531 known exoplanets cooling limited the escape in their youth. This work was done with the assistance of AI tools under the author's supervision and steer; the author takes full responsibility for all contents.",
+      "category": "Atmospheric, Climate & Planetary Fluid Physics",
+      "discipline": "Physics & Science",
+      "latest_version": "MV1",
+      "version_count": 1,
+      "first_date": "2026-12-26T11:50:40Z",
+      "latest_date": "2026-12-26T11:50:40Z",
+      "published_date": "2026-12-26",
+      "pdf_url": "https://mathpreprints.org/HFJCG.WCVTH/v1.pdf",
+      "versions": [
+        {
+          "orig_version": "v1",
+          "version": "MV1",
+          "earliest_utc": "2026-12-26 11:50 UTC",
+          "earliest_utc_iso": "2026-12-26T11:50:40Z",
+          "earliest_source": "Zenodo",
+          "date": "2026-12-26",
+          "pdf_url": "https://mathpreprints.org/HFJCG.WCVTH/v1.pdf",
+          "lean4": false,
+          "lean4_status": "none",
+          "note": "",
+          "zenodo_record_id": "25655145",
+          "zenodo_url": "https://zenodo.org/records/25655145",
+          "github_tag": "",
+          "github_tag_url": "https://github.com/david44hello/paper_atmospheric_escape_bounds",
+          "hexagon_status": "NONE",
+          "palomar_id": "",
+          "platforms": {
+            "mathfolio": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://mathpreprints.org/HFJCG.WCVTH/mv1/",
+              "utc": "2026-12-26 11:51 UTC",
+              "has_pdf": true
+            },
+            "github": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://github.com/david44hello/paper_atmospheric_escape_bounds",
+              "tag": "",
+              "utc": ""
+            },
+            "zenodo": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://zenodo.org/records/25655145",
+              "record_id": "25655145",
+              "doi": "10.5281/zenodo.25655145",
+              "version": "v1",
+              "utc": "2026-12-26 11:50 UTC"
+            },
+            "hexagon": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "version": "",
+              "utc": ""
+            },
+            "palomar": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "utc": ""
+            }
+          },
+          "version_slug": "mv1",
+          "authors": [
+            {
+              "name": "Dave Goel",
+              "orcid": "0009-0008-7568-1943",
+              "handle": "davegoel"
+            }
+          ],
+          "pdf_sha256": "34e8214846eeceb9e03104dea64b544fc760bf52ecc0c2824b95049b06d9668a",
+          "pdf_bytes": 1138661,
+          "proofs": {
+            "has_proofs": true,
+            "sha256sums_url": "https://mathpreprints.org/HFJCG.WCVTH/proofs/v1/SHA256SUMS.txt",
+            "tsr_url": "https://mathpreprints.org/HFJCG.WCVTH/proofs/v1/radiative_cooling_caps_atmospheric_outflow_v1.pdf.tsr",
+            "tsr_sums_url": "https://mathpreprints.org/HFJCG.WCVTH/proofs/v1/SHA256SUMS.txt.tsr",
+            "ots_url": "https://mathpreprints.org/HFJCG.WCVTH/proofs/v1/radiative_cooling_caps_atmospheric_outflow_v1.pdf.ots",
+            "ots_sums_url": "https://mathpreprints.org/HFJCG.WCVTH/proofs/v1/SHA256SUMS.txt.ots",
+            "proof_doc_url": "https://mathpreprints.org/HFJCG.WCVTH/proofs/v1/TIMESTAMP_PROOF.md",
+            "github_timestamps_url": "https://github.com/david44hello/paper_atmospheric_escape_bounds/tree/main/timestamps/v1",
+            "files": [
+              "SHA256SUMS.txt",
+              "SHA256SUMS.txt.ots",
+              "SHA256SUMS.txt.tsr",
+              "TIMESTAMP_PROOF.md",
+              "TIMESTAMP_PROOF.txt",
+              "radiative_cooling_caps_atmospheric_outflow_v1.pdf.ots",
+              "radiative_cooling_caps_atmospheric_outflow_v1.pdf.tsr"
+            ]
+          }
+        }
+      ],
+      "mirrors": {
+        "master": {
+          "version": "MV1",
+          "url": "https://mathfolio.org/HFJCG.WCVTH",
+          "status": "Master",
+          "pdf_url": "https://mathpreprints.org/HFJCG.WCVTH/v1.pdf"
+        },
+        "zenodo": {
+          "version": "MV1",
+          "doi": "10.5281/zenodo.25655144",
+          "record_id": "25655145",
+          "url": "https://doi.org/10.5281/zenodo.25655144",
+          "status": "Live (MV1)"
+        },
+        "github": {
+          "repo": "david44hello/paper_atmospheric_escape_bounds",
+          "version": "MV1",
+          "tag": "MV1",
+          "url": "https://github.com/david44hello/paper_atmospheric_escape_bounds",
+          "status": "Live (MV1)"
+        },
+        "hexagon": {
+          "id": "",
+          "version": "",
+          "url": "",
+          "status": "Not on Hexagon"
+        },
+        "palomar": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "arxiv": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "lean4": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "summary": "",
+          "url": ""
+        },
+        "lean": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "url": ""
+        }
+      }
+    },
+    {
+      "master_id": "CFSWV.JFFWN",
+      "user": "davegoel",
+      "lifecycle_state": "ACTIVE",
+      "author": "Dave Goel",
+      "authors": [
+        {
+          "name": "Dave Goel",
+          "orcid": "0009-0008-7568-1943",
+          "handle": "davegoel"
+        }
+      ],
+      "orcid": "0009-0008-7568-1943",
+      "title": "Each Lipschitz Drum Obeys Pólya's (1954) Conjecture at High Enough Frequencies, and One Index Threshold Serves All Convex 3D Bodies",
+      "abstract": "Pólya conjectured in 1954 that the number of Dirichlet eigenvalues of a domain up to any energy is at most the leading term of Weyl's law. For every bounded nonempty open set with locally one-sided Lipschitz boundary in dimension d ≥ 2, we prove this with strict inequality at all sufficiently high frequencies. The deficit below the Weyl volume term in the counting function is at least a positive dimensional constant times surface area times frequency to the power d - 1. The threshold may depend on the set. For convex bodies in each d ≥ 3, frequency times inradius need only exceed a dimensional constant. In three dimensions one eigenvalue index threshold suffices for all convex bodies, and all positive energies are covered when diameter divided by inradius is sufficiently large. For convex bodies in fixed dimension d ≥ 3 we obtain the full surface coefficient in a one-sided bound as both frequency times inradius and diameter divided by inradius diverge. We also prove all-energy bounds for three-dimensional stacks of convex cylinders under a weighted length condition and for nonempty bounded three-dimensional open sets of finite perimeter, once stretched far enough in a direction whose perpendicular planar sections are almost all convex or empty. In the proof a phase estimate controls the change of transverse operators where the cross-section changes. A strict half-space inequality allows a reduction in phase speed near approximately flat parts of the boundary. This work was done with the assistance of AI tools under the author's supervision and steer; the author takes full responsibility for all contents.",
+      "category": "Mathematics",
+      "discipline": "Mathematics",
+      "latest_version": "MV1",
+      "version_count": 1,
+      "first_date": "2026-12-26T11:45:19Z",
+      "latest_date": "2026-12-26T11:45:19Z",
+      "published_date": "2026-12-26",
+      "pdf_url": "https://mathpreprints.org/CFSWV.JFFWN/v1.pdf",
+      "versions": [
+        {
+          "orig_version": "v1",
+          "version": "MV1",
+          "earliest_utc": "2026-12-26 11:45 UTC",
+          "earliest_utc_iso": "2026-12-26T11:45:19Z",
+          "earliest_source": "Zenodo",
+          "date": "2026-12-26",
+          "pdf_url": "https://mathpreprints.org/CFSWV.JFFWN/v1.pdf",
+          "lean4": false,
+          "lean4_status": "none",
+          "note": "",
+          "zenodo_record_id": "25655099",
+          "zenodo_url": "https://zenodo.org/records/25655099",
+          "github_tag": "",
+          "github_tag_url": "https://github.com/david44hello/paper_polya_lipschitz_high_frequency",
+          "hexagon_status": "NONE",
+          "palomar_id": "",
+          "platforms": {
+            "mathfolio": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://mathpreprints.org/CFSWV.JFFWN/mv1/",
+              "utc": "2026-12-26 11:51 UTC",
+              "has_pdf": true
+            },
+            "github": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://github.com/david44hello/paper_polya_lipschitz_high_frequency",
+              "tag": "",
+              "utc": ""
+            },
+            "zenodo": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://zenodo.org/records/25655099",
+              "record_id": "25655099",
+              "doi": "10.5281/zenodo.25655099",
+              "version": "v1",
+              "utc": "2026-12-26 11:45 UTC"
+            },
+            "hexagon": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "version": "",
+              "utc": ""
+            },
+            "palomar": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "utc": ""
+            }
+          },
+          "version_slug": "mv1",
+          "authors": [
+            {
+              "name": "Dave Goel",
+              "orcid": "0009-0008-7568-1943",
+              "handle": "davegoel"
+            }
+          ],
+          "pdf_sha256": "c8eda6eca9e89afaa7ad06ff0f43d433ceea3637ed0659d0a958842a86c97fab",
+          "pdf_bytes": 554130,
+          "proofs": {
+            "has_proofs": false
+          }
+        }
+      ],
+      "mirrors": {
+        "master": {
+          "version": "MV1",
+          "url": "https://mathfolio.org/CFSWV.JFFWN",
+          "status": "Master",
+          "pdf_url": "https://mathpreprints.org/CFSWV.JFFWN/v1.pdf"
+        },
+        "zenodo": {
+          "version": "MV1",
+          "doi": "10.5281/zenodo.25655098",
+          "record_id": "25655099",
+          "url": "https://doi.org/10.5281/zenodo.25655098",
+          "status": "Live (MV1)"
+        },
+        "github": {
+          "repo": "david44hello/paper_polya_lipschitz_high_frequency",
+          "version": "MV1",
+          "tag": "MV1",
+          "url": "https://github.com/david44hello/paper_polya_lipschitz_high_frequency",
+          "status": "Live (MV1)"
+        },
+        "hexagon": {
+          "id": "",
+          "version": "",
+          "url": "",
+          "status": "Not on Hexagon"
+        },
+        "palomar": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "arxiv": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "lean4": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "summary": "",
+          "url": ""
+        },
+        "lean": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "url": ""
+        }
+      }
+    },
     {
       "master_id": "MGTJT.GJFMH",
       "user": "davegoel",
@@ -2953,7 +3265,7 @@
           "zenodo_url": "https://zenodo.org/records/25652174",
           "github_tag": "v2",
           "github_tag_url": "https://github.com/david44hello/paper_biharmonic_hypersurfaces/tree/v2",
-          "hexagon_status": "MODERATION",
+          "hexagon_status": "LIVE",
           "palomar_id": "",
           "platforms": {
             "mathfolio": {
@@ -2980,12 +3292,12 @@
               "utc": "2026-12-26 09:32 UTC"
             },
             "hexagon": {
-              "present": false,
-              "status": "MODERATION",
-              "url": "",
-              "id": "",
+              "present": true,
+              "status": "LIVE",
+              "url": "https://hexagonmath.org/2612.08331",
+              "id": "2612.08331",
               "version": "",
-              "utc": ""
+              "utc": "2026-12-26 10:37 UTC"
             },
             "palomar": {
               "present": false,
@@ -3135,10 +3447,10 @@
           "status": "Live (MV2)"
         },
         "hexagon": {
-          "id": "",
-          "version": "",
-          "url": "",
-          "status": "Not on Hexagon"
+          "id": "2612.08331",
+          "version": "MV2",
+          "url": "https://hexagonmath.org/2612.08331",
+          "status": "Live (MV2)"
         },
         "palomar": {
           "id": "",
@@ -3204,7 +3516,7 @@
           "zenodo_url": "https://zenodo.org/records/25653317",
           "github_tag": "v2",
           "github_tag_url": "https://github.com/david44hello/paper_elastic_minimizers_euler_lagrange/tree/v2",
-          "hexagon_status": "MODERATION",
+          "hexagon_status": "LIVE",
           "palomar_id": "",
           "platforms": {
             "mathfolio": {
@@ -3231,12 +3543,12 @@
               "utc": "2026-12-26 10:06 UTC"
             },
             "hexagon": {
-              "present": false,
-              "status": "MODERATION",
-              "url": "",
-              "id": "",
+              "present": true,
+              "status": "LIVE",
+              "url": "https://hexagonmath.org/2612.08329",
+              "id": "2612.08329",
               "version": "",
-              "utc": ""
+              "utc": "2026-12-26 10:36 UTC"
             },
             "palomar": {
               "present": false,
@@ -3386,10 +3698,10 @@
           "status": "Live (MV2)"
         },
         "hexagon": {
-          "id": "",
-          "version": "",
-          "url": "",
-          "status": "Not on Hexagon"
+          "id": "2612.08329",
+          "version": "MV2",
+          "url": "https://hexagonmath.org/2612.08329",
+          "status": "Live (MV2)"
         },
         "palomar": {
           "id": "",
@@ -3947,7 +4259,7 @@
           "zenodo_url": "https://zenodo.org/records/25653706",
           "github_tag": "v2",
           "github_tag_url": "https://github.com/david44hello/paper_smooth_conjugacy_contact_anosov_flows/tree/v2",
-          "hexagon_status": "QUEUED",
+          "hexagon_status": "LIVE",
           "palomar_id": "",
           "platforms": {
             "mathfolio": {
@@ -3974,12 +4286,12 @@
               "utc": "2026-12-26 10:40 UTC"
             },
             "hexagon": {
-              "present": false,
-              "status": "QUEUED",
-              "url": "",
-              "id": "",
+              "present": true,
+              "status": "LIVE",
+              "url": "https://hexagonmath.org/2612.08355",
+              "id": "2612.08355",
               "version": "",
-              "utc": ""
+              "utc": "2026-12-26 11:29 UTC"
             },
             "palomar": {
               "present": false,
@@ -4129,10 +4441,10 @@
           "status": "Live (MV2)"
         },
         "hexagon": {
-          "id": "",
-          "version": "",
-          "url": "",
-          "status": "Not on Hexagon"
+          "id": "2612.08355",
+          "version": "MV2",
+          "url": "https://hexagonmath.org/2612.08355",
+          "status": "Live (MV2)"
         },
         "palomar": {
           "id": "",
@@ -4613,7 +4925,7 @@
           "zenodo_url": "https://zenodo.org/records/25653072",
           "github_tag": "v2",
           "github_tag_url": "https://github.com/david44hello/paper_fixed_linear_chart_percolation_triangulations/tree/v2",
-          "hexagon_status": "MODERATION",
+          "hexagon_status": "LIVE",
           "palomar_id": "",
           "platforms": {
             "mathfolio": {
@@ -4640,12 +4952,12 @@
               "utc": "2026-12-26 10:27 UTC"
             },
             "hexagon": {
-              "present": false,
-              "status": "MODERATION",
-              "url": "",
-              "id": "",
+              "present": true,
+              "status": "LIVE",
+              "url": "https://hexagonmath.org/2612.08325",
+              "id": "2612.08325",
               "version": "",
-              "utc": ""
+              "utc": "2026-12-26 10:30 UTC"
             },
             "palomar": {
               "present": false,
@@ -4795,10 +5107,10 @@
           "status": "Live (MV2)"
         },
         "hexagon": {
-          "id": "",
-          "version": "",
-          "url": "",
-          "status": "Not on Hexagon"
+          "id": "2612.08325",
+          "version": "MV2",
+          "url": "https://hexagonmath.org/2612.08325",
+          "status": "Live (MV2)"
         },
         "palomar": {
           "id": "",
@@ -4864,7 +5176,7 @@
           "zenodo_url": "https://zenodo.org/records/25651595",
           "github_tag": "v2",
           "github_tag_url": "https://github.com/david44hello/paper_finite_stefan_boltzmann/tree/v2",
-          "hexagon_status": "MODERATION",
+          "hexagon_status": "LIVE",
           "palomar_id": "",
           "platforms": {
             "mathfolio": {
@@ -4891,12 +5203,12 @@
               "utc": "2026-12-26 09:55 UTC"
             },
             "hexagon": {
-              "present": false,
-              "status": "MODERATION",
-              "url": "",
-              "id": "",
+              "present": true,
+              "status": "LIVE",
+              "url": "https://hexagonmath.org/2612.08335",
+              "id": "2612.08335",
               "version": "",
-              "utc": ""
+              "utc": "2026-12-26 10:39 UTC"
             },
             "palomar": {
               "present": false,
@@ -5046,10 +5358,10 @@
           "status": "Live (MV2)"
         },
         "hexagon": {
-          "id": "",
-          "version": "",
-          "url": "",
-          "status": "Not on Hexagon"
+          "id": "2612.08335",
+          "version": "MV2",
+          "url": "https://hexagonmath.org/2612.08335",
+          "status": "Live (MV2)"
         },
         "palomar": {
           "id": "",
@@ -21648,7 +21960,7 @@
           "zenodo_url": "https://zenodo.org/records/25652973",
           "github_tag": "v2",
           "github_tag_url": "https://github.com/david44hello/paper_minimal-submanifolds-density-equidistribution/tree/v2",
-          "hexagon_status": "MODERATION",
+          "hexagon_status": "LIVE",
           "palomar_id": "",
           "platforms": {
             "mathfolio": {
@@ -21675,12 +21987,12 @@
               "utc": "2026-12-26 10:10 UTC"
             },
             "hexagon": {
-              "present": false,
-              "status": "MODERATION",
-              "url": "",
-              "id": "",
+              "present": true,
+              "status": "LIVE",
+              "url": "https://hexagonmath.org/2612.08328",
+              "id": "2612.08328",
               "version": "",
-              "utc": ""
+              "utc": "2026-12-26 10:35 UTC"
             },
             "palomar": {
               "present": false,
@@ -21830,10 +22142,10 @@
           "status": "Live (MV2)"
         },
         "hexagon": {
-          "id": "",
-          "version": "",
-          "url": "",
-          "status": "Not on Hexagon"
+          "id": "2612.08328",
+          "version": "MV2",
+          "url": "https://hexagonmath.org/2612.08328",
+          "status": "Live (MV2)"
         },
         "palomar": {
           "id": "",
