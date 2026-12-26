@@ -6,7 +6,7 @@
     <atom:link href="https://mathpreprints.org/u/davegoel/lean/feed.xml" rel="self" type="application/rss+xml" />
     <description>Verified Lean 4 proof announcements and notes by Dave Goel on MathPreprints.</description>
     <language>en-us</language>
-    <lastBuildDate>Sat, 26 Dec 2026 04:59:33 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 05:01:08 +0000</lastBuildDate>
     <item>
       <title>Lean 4 Proof, Given Cited Spectral, Entropy, and Convex-Geometry Theorems: Dave Goel's (2026) Two Balls Minimize Free-Fermion Entanglement Across Every Region and Fermi Sea, up to a Constant Factor</title>
       <link>https://mathpreprints.org/u/davegoel/lean/two-balls-minimize-free-fermion-entanglement/</link>
@@ -768,11 +768,11 @@
       <category>Dave Goel</category>
     </item>
     <item>
-      <title>Lean 4 Proof, Given Cited Results: Dave Goel's (2026) Bridson's Conjecture Proven, Settling When Finite Quotients Identify Seifert 3-Manifold Groups</title>
+      <title>Lean 4 Proof, Given Cited Results and Short Own-Paper Steps: Dave Goel's (2026) Bridson's Conjecture Proven, Settling When Finite Quotients Identify Seifert 3-Manifold Groups</title>
       <link>https://mathpreprints.org/u/davegoel/lean/bridson-conjecture-seifert-3-manifold-profinite-genus/</link>
       <guid isPermaLink="true">https://mathpreprints.org/u/davegoel/lean/bridson-conjecture-seifert-3-manifold-profinite-genus/</guid>
       <pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Given named cited theorems and textbook facts, we have proved all twelve numbered results and the abstract's subdirect-product embedding of Dave Goel's (2026) Bridson's conjecture and Seifert 3-manifold profinite-genus paper in Lean 4 (19 compared declarations: 6 free, 13 given cited inputs; Palomar verified).</description>
+      <description>Given named cited theorems, textbook facts, and three short own-paper facts passed as explicit inputs, we have proved all twelve numbered results and the abstract's subdirect-product embedding of Dave Goel's (2026) Bridson's conjecture and Seifert 3-manifold profinite-genus paper in Lean 4 (19 compared declarations: 6 free, 13 conditional; Palomar verified).</description>
       <category>Geometric Group Theory</category>
       <category>Low-Dimensional Topology</category>
       <category>Profinite Rigidity</category>
@@ -877,15 +877,15 @@
       <category>Dave Goel</category>
     </item>
     <item>
-      <title>Lean 4 Proof, Given Cited Results: Dave Goel's (2026) A Unique Ground State Makes the 1D Quantum Spectral Gap Computable</title>
+      <title>Lean 4 Proof, Given Four Cited Theorems and One Derived Gate-Length Bound: Dave Goel's (2026) A Unique Ground State Makes the 1D Quantum Spectral Gap Computable</title>
       <link>https://mathpreprints.org/u/davegoel/lean/1d-quantum-spectral-gap-computable/</link>
       <guid isPermaLink="true">https://mathpreprints.org/u/davegoel/lean/1d-quantum-spectral-gap-computable/</guid>
       <pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Dave Goel's (2026) 1D quantum spectral gap paper is checked in Lean, given four external theorems (Ukai, Li–Zou, Tarski, and OpenAI); 35 statements (20 with no outside result) verified with lake comparator (nanoda 0.4.32) and Palomar (PALOMAR-2026-12-24-000016).</description>
+      <description>Given four external theorems (Ukai, Li-Zou, Tarski, and OpenAI) plus the Appendix D linear aggregate gate-length bound derived from Li-Zou's construction, we have proved 35 statements of Dave Goel's (2026) 1D quantum spectral gap paper in Lean 4 (20 unconditional, 15 conditional; Palomar verified).</description>
       <category>Quantum Many-Body Physics</category>
       <category>Spectral Gap</category>
       <category>Computability</category>
-      <category>Lean</category>
+      <category>Lean 4</category>
       <category>Dave Goel</category>
     </item>
     <item>
