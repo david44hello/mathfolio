@@ -1,7 +1,7 @@
 {
   "site_name": "MathPreprints",
   "domain": "mathpreprints.org",
-  "generated_utc": "2026-12-26T17:49:15Z",
+  "generated_utc": "2026-12-26T18:02:25Z",
   "users": [
     {
       "username": "davegoel",
@@ -9886,16 +9886,103 @@
       ],
       "orcid": "0009-0008-7568-1943",
       "title": "Laminar 3D Periodic Pipe Flow Resists Turbulence Below a Power-Law Threshold at High Reynolds Number",
-      "abstract": "We establish the first rigorous nonlinear asymptotic stability theorem with an explicit algebraic transition threshold for three-dimensional Hagen–Poiseuille pipe flow (0, 0, 1 − r²) of the incompressible Navier–Stokes equations in a periodic circular pipe Ω_L = D × T_{L_z} of unit radius with no-slip boundary conditions at high Reynolds number Re = ν⁻¹. Building on the linear spectral stability and resolvent framework of Chen, Wei, and Zhang (Comm. Pure Appl. Math. 76 (2023), 1868–1964), we first prove a complete Fredholm existence theorem for the coupled cylindrical (W, U) resolvent systems, derive purely local forcing formulas and exact algebraic velocity recovery with zero pole singularity at r = 0 and zero (|n| + |l|) growth, and establish for every L_z > 0 and ν ∈ (0, ν₀(L_z)] uniform-in-frequency resolvent bounds and quantitative enhanced-dissipation semigroup decay ‖e^{t L_ν}‖_{H→H} ≤ C(L_z) ν⁻³³/¹⁶ exp(−c_*(ν/L_z)^{1/2} t) for all non-zero axial modes. Combining a zero-ν-loss Stokes heat subtraction, Plancherel transfer, a boundary-layer-free Stokes H²/H³ hierarchy exploiting V|_{r=1} = 0, and exact zero-mode decoupling on the smooth disk D with Δ_h u_{0,z}|_{∂D} = 0 for t > 0, we prove that for every axial period L_z > 0 there exist ν₀(L_z), ε₀(L_z) > 0 such that whenever ν ∈ (0, ν₀] and the divergence-free initial perturbation u_in ∈ H³(Ω_L) ∩ H¹_{0,σ}(Ω_L) satisfies ‖u_in‖_{H³(Ω_L)} ≤ ε₀ Re⁻¹³⁵/³², the global strong 3D Navier–Stokes solution (smooth for t > 0) exists for all time, remains uniformly small in L^∞(Ω_L), and decays exponentially back to Hagen–Poiseuille flow, with non-zero axial modes decaying on the enhanced dissipation timescale (L_z Re)^{1/2}. We also prove a self-contained pure-H¹ stability theorem for u_in ∈ H¹_{0,σ}(Ω_L) under ‖u_in‖_{H¹(Ω_L)} ≤ ε₁(L_z) Re⁻⁴⁵/⁸. This work was done with the assistance of AI tools under the author's supervision and steer; the author takes full responsibility for all contents.",
+      "abstract": "We prove the first rigorous nonlinear stability theorem with an explicit power-law threshold for 3D periodic Hagen–Poiseuille pipe flow (0, 0, 1 − r²) at high Reynolds number Re = ν⁻¹. For the incompressible Navier–Stokes equations in a unit-radius pipe of fixed axial period L_z > 0 with no-slip walls and constant axial pressure gradient (periodic perturbation pressure), we prove uniform-in-frequency resolvent bounds on non-zero axial modes in a half-plane of width c_*(ν/L_z)^{1/2} (universal c_* > 0), giving enhanced-dissipation semigroup decay at rate c_*(ν/L_z)^{1/2} up to an algebraic Re-prefactor. For all L_z > 0 and Re ≥ Re_0(L_z), real-valued solenoidal no-slip perturbations with ‖u_in‖_{H^3} ≤ ε_0(L_z) Re^{-135/32} yield unique global strong solutions (smooth for t > 0) whose perturbations stay small in L^∞ and decay exponentially, with non-zero axial modes decaying at rate c_*(L_z Re)^{-1/2} up to algebraic Re-prefactors. Real-valued solenoidal no-slip data with ‖u_in‖_{H^1} ≤ ε_1(L_z) Re^{-45/8} likewise yield global strong existence and exponential H^1 decay. This work was done with the assistance of AI tools under the author's supervision and steer; the author takes full responsibility for all contents.",
       "category": "Mathematics",
       "discipline": "Mathematics",
-      "latest_version": "MV1",
-      "version_count": 1,
+      "latest_version": "MV2",
+      "version_count": 2,
       "first_date": "2026-12-25T19:53:02Z",
-      "latest_date": "2026-12-25T19:53:02Z",
+      "latest_date": "2026-12-26T18:00:51Z",
       "published_date": "2026-12-25",
-      "pdf_url": "https://mathpreprints.org/HJXHM.JJGFK/v1.pdf",
+      "pdf_url": "https://mathpreprints.org/HJXHM.JJGFK/v2.pdf",
       "versions": [
+        {
+          "orig_version": "v2",
+          "version": "MV2",
+          "earliest_utc": "2026-12-26 18:00 UTC",
+          "earliest_utc_iso": "2026-12-26T18:00:51Z",
+          "earliest_source": "Zenodo",
+          "date": "2026-12-26",
+          "pdf_url": "https://mathpreprints.org/HJXHM.JJGFK/v2.pdf",
+          "lean4": false,
+          "lean4_status": "none",
+          "note": "",
+          "zenodo_record_id": "25664026",
+          "zenodo_url": "https://zenodo.org/records/25664026",
+          "github_tag": "v2",
+          "github_tag_url": "https://github.com/david44hello/paper_3d_pipe_poiseuille_stability/tree/v2",
+          "hexagon_status": "NONE",
+          "palomar_id": "",
+          "platforms": {
+            "mathfolio": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://mathpreprints.org/HJXHM.JJGFK/mv2/",
+              "utc": "2026-12-26 18:00 UTC",
+              "has_pdf": true
+            },
+            "github": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://github.com/david44hello/paper_3d_pipe_poiseuille_stability/tree/v2",
+              "tag": "v2",
+              "utc": ""
+            },
+            "zenodo": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://zenodo.org/records/25664026",
+              "record_id": "25664026",
+              "doi": "10.5281/zenodo.25664026",
+              "version": "v2",
+              "utc": "2026-12-26 18:00 UTC"
+            },
+            "hexagon": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "version": "",
+              "utc": ""
+            },
+            "palomar": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "utc": ""
+            }
+          },
+          "version_slug": "mv2",
+          "authors": [
+            {
+              "name": "Dave Goel",
+              "orcid": "0009-0008-7568-1943",
+              "handle": "davegoel"
+            }
+          ],
+          "pdf_sha256": "8d3afaa534a1dcf7c125b70c7fe2e166424c067193a41a6a4736e3f2c74b5dff",
+          "pdf_bytes": 877305,
+          "proofs": {
+            "has_proofs": true,
+            "sha256sums_url": "https://mathpreprints.org/HJXHM.JJGFK/proofs/v2/SHA256SUMS.txt",
+            "tsr_url": "https://mathpreprints.org/HJXHM.JJGFK/proofs/v2/3d_pipe_poiseuille_stability_v2.pdf.tsr",
+            "tsr_sums_url": "https://mathpreprints.org/HJXHM.JJGFK/proofs/v2/SHA256SUMS.txt.tsr",
+            "ots_url": "https://mathpreprints.org/HJXHM.JJGFK/proofs/v2/3d_pipe_poiseuille_stability_v2.pdf.ots",
+            "ots_sums_url": "https://mathpreprints.org/HJXHM.JJGFK/proofs/v2/SHA256SUMS.txt.ots",
+            "proof_doc_url": "https://mathpreprints.org/HJXHM.JJGFK/proofs/v2/TIMESTAMP_PROOF.md",
+            "github_timestamps_url": "https://github.com/david44hello/paper_3d_pipe_poiseuille_stability/tree/main/timestamps/v2",
+            "files": [
+              "3d_pipe_poiseuille_stability_v2.pdf.ots",
+              "3d_pipe_poiseuille_stability_v2.pdf.tsr",
+              "SHA256SUMS.txt",
+              "SHA256SUMS.txt.ots",
+              "SHA256SUMS.txt.tsr",
+              "TIMESTAMP_PROOF.md",
+              "TIMESTAMP_PROOF.txt"
+            ]
+          }
+        },
         {
           "orig_version": "v1",
           "version": "MV1",
@@ -9986,24 +10073,24 @@
       ],
       "mirrors": {
         "master": {
-          "version": "MV1",
+          "version": "MV2",
           "url": "https://mathfolio.org/HJXHM.JJGFK",
           "status": "Master",
-          "pdf_url": "https://mathpreprints.org/HJXHM.JJGFK/v1.pdf"
+          "pdf_url": "https://mathpreprints.org/HJXHM.JJGFK/v2.pdf"
         },
         "zenodo": {
-          "version": "MV1",
+          "version": "MV2",
           "doi": "10.5281/zenodo.25639316",
-          "record_id": "25639317",
+          "record_id": "25664026",
           "url": "https://doi.org/10.5281/zenodo.25639316",
-          "status": "Live (MV1)"
+          "status": "Live (MV2)"
         },
         "github": {
           "repo": "david44hello/paper_3d_pipe_poiseuille_stability",
-          "version": "MV1",
-          "tag": "MV1",
+          "version": "MV2",
+          "tag": "v2",
           "url": "https://github.com/david44hello/paper_3d_pipe_poiseuille_stability",
-          "status": "Live (MV1)"
+          "status": "Live (MV2)"
         },
         "hexagon": {
           "id": "",
@@ -103444,7 +103531,7 @@
           "zenodo_url": "https://zenodo.org/records/25559969",
           "github_tag": "v3",
           "github_tag_url": "https://github.com/david44hello/paper_elliptic-schanuel-conjecture-bertolin-waldschmidt/tree/v3",
-          "hexagon_status": "QUEUED",
+          "hexagon_status": "MODERATION",
           "palomar_id": "",
           "platforms": {
             "mathfolio": {
@@ -103472,7 +103559,7 @@
             },
             "hexagon": {
               "present": false,
-              "status": "QUEUED",
+              "status": "MODERATION",
               "url": "https://hexagonmath.org/2612.01656",
               "id": "2612.01656",
               "version": "",
@@ -103750,7 +103837,7 @@
           "zenodo_url": "https://zenodo.org/records/25454591",
           "github_tag": "v3",
           "github_tag_url": "https://github.com/david44hello/paper_abelian-lindemann-weierstrass-semi-abelian-schanuel/tree/v3",
-          "hexagon_status": "QUEUED",
+          "hexagon_status": "MODERATION",
           "palomar_id": "",
           "platforms": {
             "mathfolio": {
@@ -103778,7 +103865,7 @@
             },
             "hexagon": {
               "present": false,
-              "status": "QUEUED",
+              "status": "MODERATION",
               "url": "https://hexagonmath.org/2612.01642",
               "id": "2612.01642",
               "version": "",
@@ -106035,7 +106122,7 @@
           "zenodo_url": "https://zenodo.org/records/25454589",
           "github_tag": "v3",
           "github_tag_url": "https://github.com/david44hello/paper_uniform-subgroup-transfer-abelian-elliptic/tree/v3",
-          "hexagon_status": "QUEUED",
+          "hexagon_status": "MODERATION",
           "palomar_id": "",
           "platforms": {
             "mathfolio": {
@@ -106063,7 +106150,7 @@
             },
             "hexagon": {
               "present": false,
-              "status": "QUEUED",
+              "status": "MODERATION",
               "url": "https://hexagonmath.org/2612.01622",
               "id": "2612.01622",
               "version": "",
@@ -106667,7 +106754,7 @@
           "zenodo_url": "https://zenodo.org/records/25560388",
           "github_tag": "v3",
           "github_tag_url": "https://github.com/david44hello/paper_multipoint-modular-schanuel/tree/v3",
-          "hexagon_status": "QUEUED",
+          "hexagon_status": "MODERATION",
           "palomar_id": "",
           "platforms": {
             "mathfolio": {
@@ -106695,7 +106782,7 @@
             },
             "hexagon": {
               "present": false,
-              "status": "QUEUED",
+              "status": "MODERATION",
               "url": "https://hexagonmath.org/2612.01609",
               "id": "2612.01609",
               "version": "",
@@ -107911,7 +107998,7 @@
           "zenodo_url": "https://zenodo.org/records/25558619",
           "github_tag": "v3",
           "github_tag_url": "https://github.com/david44hello/paper_nesterenko-five-number-conjecture-modular-schanuel/tree/v3",
-          "hexagon_status": "QUEUED",
+          "hexagon_status": "MODERATION",
           "palomar_id": "",
           "platforms": {
             "mathfolio": {
@@ -107939,7 +108026,7 @@
             },
             "hexagon": {
               "present": false,
-              "status": "QUEUED",
+              "status": "MODERATION",
               "url": "https://hexagonmath.org/2612.01582",
               "id": "2612.01582",
               "version": "",
@@ -122428,13 +122515,100 @@
       "abstract": "We prove the Miranda–Paolini–Stepanov (2006) horseshoe conjecture. For every planar circle and every covering radius strictly smaller than its radius, the unique compact connected set of minimal one-dimensional Hausdorff measure whose closed neighborhood of that radius covers the circle is, up to rotation, the symmetric horseshoe formed by a concentric circular arc and two tangent line segments. This closes the twenty-year open range where the circle's radius is at most 4.98 times the covering radius, and in the degenerate limit yields an independent elementary proof of the Faber–Mycielski–Pedersen lower bound for connected opaque sets of the unit disk.",
       "category": "math.MG — Metric Geometry",
       "discipline": "Mathematics",
-      "latest_version": "MV4",
-      "version_count": 4,
+      "latest_version": "MV5",
+      "version_count": 5,
       "first_date": "2026-12-06T21:23:48Z",
-      "latest_date": "2026-12-23T17:41:26Z",
+      "latest_date": "2026-12-26T17:55:44Z",
       "published_date": "2026-12-06",
-      "pdf_url": "https://mathpreprints.org/HBXKE.RROLB/v4.pdf",
+      "pdf_url": "https://mathpreprints.org/HBXKE.RROLB/v5.pdf",
       "versions": [
+        {
+          "orig_version": "v5",
+          "version": "MV5",
+          "earliest_utc": "2026-12-26 17:55 UTC",
+          "earliest_utc_iso": "2026-12-26T17:55:44Z",
+          "earliest_source": "Zenodo",
+          "date": "2026-12-26",
+          "pdf_url": "https://mathpreprints.org/HBXKE.RROLB/v5.pdf",
+          "lean4": true,
+          "lean4_status": "verified",
+          "note": "",
+          "zenodo_record_id": "25663216",
+          "zenodo_url": "https://zenodo.org/records/25663216",
+          "github_tag": "v5",
+          "github_tag_url": "https://github.com/david44hello/paper_mps-horseshoe-conjecture/tree/v5",
+          "hexagon_status": "MODERATION",
+          "palomar_id": "",
+          "platforms": {
+            "mathfolio": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://mathpreprints.org/HBXKE.RROLB/mv5/",
+              "utc": "2026-12-26 17:55 UTC",
+              "has_pdf": true
+            },
+            "github": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://github.com/david44hello/paper_mps-horseshoe-conjecture/tree/v5",
+              "tag": "v5",
+              "utc": ""
+            },
+            "zenodo": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://zenodo.org/records/25663216",
+              "record_id": "25663216",
+              "doi": "10.5281/zenodo.25663216",
+              "version": "v5",
+              "utc": "2026-12-26 17:55 UTC"
+            },
+            "hexagon": {
+              "present": false,
+              "status": "MODERATION",
+              "url": "https://hexagonmath.org/2612.00770",
+              "id": "2612.00770",
+              "version": "",
+              "utc": ""
+            },
+            "palomar": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "utc": ""
+            }
+          },
+          "version_slug": "mv5",
+          "authors": [
+            {
+              "name": "Dave Goel",
+              "orcid": "0009-0008-7568-1943",
+              "handle": "davegoel"
+            }
+          ],
+          "pdf_sha256": "803f38543645bf41b0fe7b92148142e412a5b2b751d7ca7c466a4fc824a29c6b",
+          "pdf_bytes": 1006999,
+          "proofs": {
+            "has_proofs": true,
+            "sha256sums_url": "https://mathpreprints.org/HBXKE.RROLB/proofs/v5/SHA256SUMS.txt",
+            "tsr_url": "https://mathpreprints.org/HBXKE.RROLB/proofs/v5/Goel_MPS_Horseshoe_Conjecture_v5.pdf.tsr",
+            "tsr_sums_url": "https://mathpreprints.org/HBXKE.RROLB/proofs/v5/SHA256SUMS.txt.tsr",
+            "ots_url": "https://mathpreprints.org/HBXKE.RROLB/proofs/v5/Goel_MPS_Horseshoe_Conjecture_v5.pdf.ots",
+            "ots_sums_url": "https://mathpreprints.org/HBXKE.RROLB/proofs/v5/SHA256SUMS.txt.ots",
+            "proof_doc_url": "https://mathpreprints.org/HBXKE.RROLB/proofs/v5/TIMESTAMP_PROOF.md",
+            "github_timestamps_url": "https://github.com/david44hello/paper_mps-horseshoe-conjecture/tree/main/timestamps/v5",
+            "files": [
+              "Goel_MPS_Horseshoe_Conjecture_v5.pdf.ots",
+              "Goel_MPS_Horseshoe_Conjecture_v5.pdf.tsr",
+              "SHA256SUMS.txt",
+              "SHA256SUMS.txt.ots",
+              "SHA256SUMS.txt.tsr",
+              "TIMESTAMP_PROOF.md",
+              "TIMESTAMP_PROOF.txt"
+            ]
+          }
+        },
         {
           "orig_version": "v4",
           "version": "MV4",
@@ -122442,7 +122616,7 @@
           "earliest_utc_iso": "2026-12-23T17:41:26Z",
           "earliest_source": "Zenodo",
           "date": "2026-12-23",
-          "pdf_url": "https://mathpreprints.org/HBXKE.RROLB/v4.pdf",
+          "pdf_url": "https://zenodo.org/records/25565877/files/Goel_MPS_Horseshoe_Conjecture_v4.pdf",
           "lean4": true,
           "lean4_status": "verified",
           "note": "",
@@ -122687,7 +122861,7 @@
           "earliest_utc_iso": "2026-12-06T21:23:48Z",
           "earliest_source": "Zenodo",
           "date": "2026-12-06",
-          "pdf_url": "https://zenodo.org/records/24907226/files/Goel_MPS_Horseshoe_Conjecture.pdf",
+          "pdf_url": "https://mathpreprints.org/HBXKE.RROLB/v1.10.pdf",
           "lean4": false,
           "lean4_status": "none",
           "note": "",
@@ -122754,24 +122928,24 @@
       ],
       "mirrors": {
         "master": {
-          "version": "MV4",
+          "version": "MV5",
           "url": "https://mathfolio.org/HBXKE.RROLB",
           "status": "Master",
-          "pdf_url": "https://mathpreprints.org/HBXKE.RROLB/v4.pdf"
+          "pdf_url": "https://mathpreprints.org/HBXKE.RROLB/v5.pdf"
         },
         "zenodo": {
-          "version": "MV4",
+          "version": "MV5",
           "doi": "10.5281/zenodo.24907225",
-          "record_id": "25565877",
+          "record_id": "25663216",
           "url": "https://doi.org/10.5281/zenodo.24907225",
-          "status": "Live (MV4)"
+          "status": "Live (MV5)"
         },
         "github": {
           "repo": "david44hello/paper_mps-horseshoe-conjecture",
-          "version": "MV4",
-          "tag": "v4",
+          "version": "MV5",
+          "tag": "v5",
           "url": "https://github.com/david44hello/paper_mps-horseshoe-conjecture",
-          "status": "Live (MV4)"
+          "status": "Live (MV5)"
         },
         "hexagon": {
           "id": "2612.00770",
