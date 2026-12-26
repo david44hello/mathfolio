@@ -1,7 +1,7 @@
 {
   "site_name": "MathPreprints",
   "domain": "mathpreprints.org",
-  "generated_utc": "2026-12-26T12:50:17Z",
+  "generated_utc": "2026-12-26T12:57:53Z",
   "users": [
     {
       "username": "davegoel",
@@ -7076,8 +7076,8 @@
           "earliest_source": "Zenodo",
           "date": "2026-12-25",
           "pdf_url": "https://mathpreprints.org/LJDRH.SRNSF/v1.pdf",
-          "lean4": false,
-          "lean4_status": "none",
+          "lean4": true,
+          "lean4_status": "partial",
           "note": "",
           "zenodo_record_id": "25639508",
           "zenodo_url": "https://zenodo.org/records/25639508",
@@ -7194,17 +7194,17 @@
           "status": ""
         },
         "lean4": {
-          "status": "NONE",
+          "status": "PARTIAL",
           "verified": false,
-          "label": "",
-          "summary": "",
-          "url": ""
+          "label": "Lean 4 (partial)",
+          "summary": "Partial Lean 4 companion (selected steps; see paper footnote)",
+          "url": "https://github.com/david44hello/paper_quantum_scattering_causal_limits"
         },
         "lean": {
-          "status": "NONE",
+          "status": "PARTIAL",
           "verified": false,
-          "label": "",
-          "url": ""
+          "label": "Partial Lean 4 companion (selected steps; see paper footnote)",
+          "url": "https://github.com/david44hello/paper_quantum_scattering_causal_limits"
         }
       }
     },
@@ -7668,7 +7668,7 @@
         "zenodo": {
           "version": "MV2",
           "doi": "10.5281/zenodo.25639121",
-          "record_id": "25639122",
+          "record_id": "25656439",
           "url": "https://doi.org/10.5281/zenodo.25639121",
           "status": "Live (MV2)"
         },
@@ -26170,7 +26170,7 @@
           "date": "2026-12-23",
           "pdf_url": "https://mathpreprints.org/FCOLI.VYDJG/v3.pdf",
           "lean4": true,
-          "lean4_status": "verified",
+          "lean4_status": "partial",
           "note": "",
           "zenodo_record_id": "25561010",
           "zenodo_url": "https://zenodo.org/records/25561010",
@@ -26461,16 +26461,16 @@
           "status": ""
         },
         "lean4": {
-          "status": "VERIFIED",
-          "verified": true,
-          "label": "Lean 4",
-          "summary": "Lean 4 verified (49 checked statements)",
+          "status": "PARTIAL",
+          "verified": false,
+          "label": "Lean 4 (partial)",
+          "summary": "Partial Lean 4 companion (selected steps; see paper footnote)",
           "url": "https://github.com/david44hello/paper_entanglement_doubles_qec_dissipation_floor"
         },
         "lean": {
-          "status": "VERIFIED",
-          "verified": true,
-          "label": "Lean 4 verified (49 checked statements)",
+          "status": "PARTIAL",
+          "verified": false,
+          "label": "Partial Lean 4 companion (selected steps; see paper footnote)",
           "url": "https://github.com/david44hello/paper_entanglement_doubles_qec_dissipation_floor"
         }
       }
