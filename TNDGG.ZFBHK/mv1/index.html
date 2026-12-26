@@ -98,9 +98,16 @@
               <span class="card-heading-note">Self-contained verification artifacts for MV1</span>
             </div>
             <div class="sha256-panel"><div><div class="proof-strip-label">PDF SHA-256 (v1.pdf · 590,827 bytes (577 KB))</div><div class="sha256-code">aebc2070152f1db9a4b243718a0d52471f9a93f88aadbde00b34867883502135</div></div><button class="btn btn-sm" type="button" data-copy-text="aebc2070152f1db9a4b243718a0d52471f9a93f88aadbde00b34867883502135">Copy SHA-256</button></div>
+<div class="proof-downloads-grid"><a class="btn btn-sm" href="../proofs/v1/nonspin_exotic_twins_v1.pdf.tsr" download>Download RFC 3161 (.tsr)</a><a class="btn btn-sm" href="../proofs/v1/SHA256SUMS.txt.tsr" download>Download SHA256SUMS.tsr</a><a class="btn btn-sm" href="../proofs/v1/nonspin_exotic_twins_v1.pdf.ots" download>Download Bitcoin OTS (.ots)</a><a class="btn btn-sm" href="../proofs/v1/SHA256SUMS.txt.ots" download>Download SHA256SUMS.ots</a><a class="btn btn-sm" href="../proofs/v1/SHA256SUMS.txt" target="_blank" rel="noopener noreferrer">View SHA256SUMS.txt</a><a class="btn btn-sm" href="../proofs/v1/TIMESTAMP_PROOF.md" target="_blank" rel="noopener noreferrer">Read TIMESTAMP_PROOF.txt</a><a class="btn btn-sm" href="https://github.com/david44hello/paper_nonspin_exotic_twins/tree/main/timestamps/v1" target="_blank" rel="noopener noreferrer">GitHub timestamps/ ↗</a></div>
 <p class="verify-heading">Offline Verification Commands</p>
 <pre class="citation-box" id="verify-cmds"># 1. Verify PDF SHA-256 digest (v1.pdf)
-echo &quot;aebc2070152f1db9a4b243718a0d52471f9a93f88aadbde00b34867883502135  v1.pdf&quot; | sha256sum -c -</pre>
+sha256sum -c SHA256SUMS.txt
+
+# 2. Verify RFC 3161 trusted timestamp token (DigiCert / FreeTSA CA bundle)
+openssl ts -verify -in nonspin_exotic_twins_v1.pdf.tsr -data v1.pdf -CAfile /etc/ssl/certs/ca-certificates.crt
+
+# 3. Verify Bitcoin OpenTimestamps anchor (requires opentimestamps-client)
+ots verify nonspin_exotic_twins_v1.pdf.ots</pre>
 <button class="btn btn-sm" type="button" data-copy-target="verify-cmds">Copy verification commands</button>
           </section>
 
