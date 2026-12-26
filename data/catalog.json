@@ -1,7 +1,7 @@
 {
   "site_name": "MathPreprints",
   "domain": "mathpreprints.org",
-  "generated_utc": "2026-12-26T16:07:10Z",
+  "generated_utc": "2026-12-26T16:21:44Z",
   "users": [
     {
       "username": "davegoel",
@@ -9,7 +9,7 @@
       "orcid": "0009-0008-7568-1943",
       "affiliation": "Independent",
       "hosting_mode": "hosted",
-      "paper_count": 519,
+      "paper_count": 522,
       "profile_path": "/u/davegoel/",
       "scholar_url": "https://scholar.google.com/citations?user=9O2t-MoAAAAJ",
       "arxiv_url": "https://arxiv.org/a/goel_d_2.html",
@@ -37,8 +37,468 @@
       "external_works": []
     }
   ],
-  "paper_count": 519,
+  "paper_count": 522,
   "papers": [
+    {
+      "master_id": "GDTXG.FQQJN",
+      "user": "davegoel",
+      "lifecycle_state": "ACTIVE",
+      "author": "Dave Goel",
+      "authors": [
+        {
+          "name": "Dave Goel",
+          "orcid": "0009-0008-7568-1943",
+          "handle": "davegoel"
+        }
+      ],
+      "orcid": "0009-0008-7568-1943",
+      "title": "Finite Perimeter Suffices for Pólya's (1954) Drum Conjecture at High Enough Frequencies, and Stacks of Convex Slices Need Not Even That",
+      "abstract": "Pólya conjectured in 1954 that the number of Dirichlet eigenvalues of a domain up to any energy is at most the leading term of Weyl's law. In every dimension d ≥ 2, for every open set of finite positive volume and finite distributional perimeter, we prove this with strict inequality at all frequencies above a threshold that depends on the set. Above it the deficit below the Weyl volume term at frequency k is at least a dimensional constant times perimeter times k^(d−1). The set may be unbounded and the topological boundary may have positive volume. We also prove the strict inequality at high frequencies on every bounded nonempty open set whose parallel hyperplane sections are almost all convex or empty, which we call a stack. The sections may move arbitrarily. In this class a common bounding box and a positive volume lower bound give a uniform frequency threshold. In dimension three every such fixed stack satisfies the strict inequality at every positive frequency after sufficient stretching perpendicular to the sections, even when the total variation of the sections along the axis is infinite. In the plane our earlier work already gives this at all frequencies without stretching. For stacks formed at every intermediate height by the interiors of compact convex bodies with nonempty interiors, varying on a closed interval with Hölder exponent α ∈ (0, 1) in Hausdorff distance, positive lower Minkowski content of the boundary in dimension d − α gives positive lower and upper bounds of the same order k^(d−α) for the deficit at all sufficiently high frequencies. In the proof we use part of the longitudinal kinetic energy to control a singularity at the transverse frequency sphere. This permits phase comparisons on sections with arbitrarily small pieces. This work was done with the assistance of AI tools under the author's supervision and steer; the author takes full responsibility for all contents.",
+      "category": "Mathematics",
+      "discipline": "Mathematics",
+      "latest_version": "MV1",
+      "version_count": 1,
+      "first_date": "2026-12-26T16:20:19Z",
+      "latest_date": "2026-12-26T16:20:19Z",
+      "published_date": "2026-12-26",
+      "pdf_url": "https://mathpreprints.org/GDTXG.FQQJN/v1.pdf",
+      "versions": [
+        {
+          "orig_version": "v1",
+          "version": "MV1",
+          "earliest_utc": "2026-12-26 16:20 UTC",
+          "earliest_utc_iso": "2026-12-26T16:20:19Z",
+          "earliest_source": "Zenodo",
+          "date": "2026-12-26",
+          "pdf_url": "https://mathpreprints.org/GDTXG.FQQJN/v1.pdf",
+          "lean4": false,
+          "lean4_status": "none",
+          "note": "",
+          "zenodo_record_id": "25661215",
+          "zenodo_url": "https://zenodo.org/records/25661215",
+          "github_tag": "",
+          "github_tag_url": "https://github.com/david44hello/paper_polya_finite_perimeter",
+          "hexagon_status": "NONE",
+          "palomar_id": "",
+          "platforms": {
+            "mathfolio": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://mathpreprints.org/GDTXG.FQQJN/mv1/",
+              "utc": "2026-12-26 16:21 UTC",
+              "has_pdf": true
+            },
+            "github": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://github.com/david44hello/paper_polya_finite_perimeter",
+              "tag": "",
+              "utc": ""
+            },
+            "zenodo": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://zenodo.org/records/25661215",
+              "record_id": "25661215",
+              "doi": "10.5281/zenodo.25661215",
+              "version": "v1",
+              "utc": "2026-12-26 16:20 UTC"
+            },
+            "hexagon": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "version": "",
+              "utc": ""
+            },
+            "palomar": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "utc": ""
+            }
+          },
+          "version_slug": "mv1",
+          "authors": [
+            {
+              "name": "Dave Goel",
+              "orcid": "0009-0008-7568-1943",
+              "handle": "davegoel"
+            }
+          ],
+          "pdf_sha256": "41162c4dcb6e7707f65956264305d4752325b5d0c1c5694bf84d15fc04cce05e",
+          "pdf_bytes": 562445,
+          "proofs": {
+            "has_proofs": true,
+            "sha256sums_url": "https://mathpreprints.org/GDTXG.FQQJN/proofs/v1/SHA256SUMS.txt",
+            "tsr_url": "https://mathpreprints.org/GDTXG.FQQJN/proofs/v1/polya_finite_perimeter_v1.pdf.tsr",
+            "tsr_sums_url": "https://mathpreprints.org/GDTXG.FQQJN/proofs/v1/SHA256SUMS.txt.tsr",
+            "ots_url": "https://mathpreprints.org/GDTXG.FQQJN/proofs/v1/polya_finite_perimeter_v1.pdf.ots",
+            "ots_sums_url": "https://mathpreprints.org/GDTXG.FQQJN/proofs/v1/SHA256SUMS.txt.ots",
+            "proof_doc_url": "https://mathpreprints.org/GDTXG.FQQJN/proofs/v1/TIMESTAMP_PROOF.md",
+            "github_timestamps_url": "https://github.com/david44hello/paper_polya_finite_perimeter/tree/main/timestamps/v1",
+            "files": [
+              "SHA256SUMS.txt",
+              "SHA256SUMS.txt.ots",
+              "SHA256SUMS.txt.tsr",
+              "TIMESTAMP_PROOF.md",
+              "TIMESTAMP_PROOF.txt",
+              "polya_finite_perimeter_v1.pdf.ots",
+              "polya_finite_perimeter_v1.pdf.tsr"
+            ]
+          }
+        }
+      ],
+      "mirrors": {
+        "master": {
+          "version": "MV1",
+          "url": "https://mathfolio.org/GDTXG.FQQJN",
+          "status": "Master",
+          "pdf_url": "https://mathpreprints.org/GDTXG.FQQJN/v1.pdf"
+        },
+        "zenodo": {
+          "version": "MV1",
+          "doi": "10.5281/zenodo.25661214",
+          "record_id": "25661215",
+          "url": "https://doi.org/10.5281/zenodo.25661214",
+          "status": "Live (MV1)"
+        },
+        "github": {
+          "repo": "david44hello/paper_polya_finite_perimeter",
+          "version": "MV1",
+          "tag": "MV1",
+          "url": "https://github.com/david44hello/paper_polya_finite_perimeter",
+          "status": "Live (MV1)"
+        },
+        "hexagon": {
+          "id": "",
+          "version": "",
+          "url": "",
+          "status": "Not on Hexagon"
+        },
+        "palomar": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "arxiv": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "lean4": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "summary": "",
+          "url": ""
+        },
+        "lean": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "url": ""
+        }
+      }
+    },
+    {
+      "master_id": "QSSKS.GFCFS",
+      "user": "davegoel",
+      "lifecycle_state": "ACTIVE",
+      "author": "Dave Goel",
+      "authors": [
+        {
+          "name": "Dave Goel",
+          "orcid": "0009-0008-7568-1943",
+          "handle": "davegoel"
+        }
+      ],
+      "orcid": "0009-0008-7568-1943",
+      "title": "Quantum Particles Can Form One Round Drop without a Container, with the Surface Tension of van der Waals",
+      "abstract": "We consider N identical quantum particles, bosons or fermions, in the whole space of d ≥ 2 dimensions, without a container. They have a hard core and a weak attractive pair force that depends only on the distance and has a long but finite range R, and they are described by the Schrödinger equation. If the attraction is strong enough (its strength is its integral over the space), then for almost every strength they hold together at a positive density, provided that R is large enough, depending on the strength. A recent paper of ours shows that for large R and N ≥ R^d their lowest energy is a volume term proportional to N plus a surface term between two constants times R N^((d−1)/d). We determine the surface term and the shape of the clusters. For each given accuracy the following holds if R and N/R^d are large enough, depending on the accuracy and on the strength. The surface term is the energy of the surface of a round ball that contains N particles at the density of the matter, and the energy per area is the surface tension that the theory of van der Waals gives, R times the minimum of a variational problem in one dimension. In every state of N particles whose energy is close enough to the lowest one the particles form one round drop: with a probability close to one the density, averaged over a small fraction of the range, is nearly constant in one ball and nearly zero outside of it, except on a small part of the volume. If the attraction depends also on the direction, then the surface tension may depend on it, too, and in general the ball is replaced by the body of Wulff that belongs to this surface tension. For R and N as above there is also a bound cluster with almost N particles, and to divide a cluster into two large parts costs an energy of the order of its surface. Nothing is assumed about the structure of the matter in the drop. It may be superfluid, normal or crystalline. The proof compares a cluster with matter that is glued together from pieces of independent copies of the cluster, and so it reduces the Schrödinger equation of N particles to a variational problem for the density alone. This work was done with the assistance of AI tools under the...",
+      "category": "Mathematics",
+      "discipline": "Mathematics",
+      "latest_version": "MV1",
+      "version_count": 1,
+      "first_date": "2026-12-26T16:15:28Z",
+      "latest_date": "2026-12-26T16:15:28Z",
+      "published_date": "2026-12-26",
+      "pdf_url": "https://mathpreprints.org/QSSKS.GFCFS/v1.pdf",
+      "versions": [
+        {
+          "orig_version": "v1",
+          "version": "MV1",
+          "earliest_utc": "2026-12-26 16:15 UTC",
+          "earliest_utc_iso": "2026-12-26T16:15:28Z",
+          "earliest_source": "Zenodo",
+          "date": "2026-12-26",
+          "pdf_url": "https://mathpreprints.org/QSSKS.GFCFS/v1.pdf",
+          "lean4": false,
+          "lean4_status": "none",
+          "note": "",
+          "zenodo_record_id": "25661063",
+          "zenodo_url": "https://zenodo.org/records/25661063",
+          "github_tag": "",
+          "github_tag_url": "https://github.com/david44hello/paper_round_quantum_drops",
+          "hexagon_status": "NONE",
+          "palomar_id": "",
+          "platforms": {
+            "mathfolio": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://mathpreprints.org/QSSKS.GFCFS/mv1/",
+              "utc": "2026-12-26 16:21 UTC",
+              "has_pdf": true
+            },
+            "github": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://github.com/david44hello/paper_round_quantum_drops",
+              "tag": "",
+              "utc": ""
+            },
+            "zenodo": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://zenodo.org/records/25661063",
+              "record_id": "25661063",
+              "doi": "10.5281/zenodo.25661063",
+              "version": "v1",
+              "utc": "2026-12-26 16:15 UTC"
+            },
+            "hexagon": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "version": "",
+              "utc": ""
+            },
+            "palomar": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "utc": ""
+            }
+          },
+          "version_slug": "mv1",
+          "authors": [
+            {
+              "name": "Dave Goel",
+              "orcid": "0009-0008-7568-1943",
+              "handle": "davegoel"
+            }
+          ],
+          "pdf_sha256": "135dd865460bcca967459e06cc0701384ade755f7422696749c17d988cfa97c1",
+          "pdf_bytes": 537485,
+          "proofs": {
+            "has_proofs": false
+          }
+        }
+      ],
+      "mirrors": {
+        "master": {
+          "version": "MV1",
+          "url": "https://mathfolio.org/QSSKS.GFCFS",
+          "status": "Master",
+          "pdf_url": "https://mathpreprints.org/QSSKS.GFCFS/v1.pdf"
+        },
+        "zenodo": {
+          "version": "MV1",
+          "doi": "10.5281/zenodo.25661062",
+          "record_id": "25661063",
+          "url": "https://doi.org/10.5281/zenodo.25661062",
+          "status": "Live (MV1)"
+        },
+        "github": {
+          "repo": "david44hello/paper_round_quantum_drops",
+          "version": "MV1",
+          "tag": "MV1",
+          "url": "https://github.com/david44hello/paper_round_quantum_drops",
+          "status": "Live (MV1)"
+        },
+        "hexagon": {
+          "id": "",
+          "version": "",
+          "url": "",
+          "status": "Not on Hexagon"
+        },
+        "palomar": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "arxiv": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "lean4": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "summary": "",
+          "url": ""
+        },
+        "lean": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "url": ""
+        }
+      }
+    },
+    {
+      "master_id": "XFBNG.VBRMG",
+      "user": "davegoel",
+      "lifecycle_state": "ACTIVE",
+      "author": "Dave Goel",
+      "authors": [
+        {
+          "name": "Dave Goel",
+          "orcid": "0009-0008-7568-1943",
+          "handle": "davegoel"
+        }
+      ],
+      "orcid": "0009-0008-7568-1943",
+      "title": "A Positive Fraction of Every Drum's Modes Obeys Pólya's (1954) Conjecture, and So Do All Riesz Means from Order 19/20",
+      "abstract": "Pólya conjectured in 1954 that the number of Dirichlet eigenvalues of a domain up to any energy is at most the leading term of Weyl's law. Riesz means of order σ replace this count by the sum of the powers (E − λ_j)_+^σ over the eigenvalues λ_j through the energy E, counting ties at order zero, so the conjecture is the case σ = 0, and the corresponding sharp bound is classical for σ ≥ 1. For every open set of finite positive volume in every dimension, we prove this bound with strict inequality for every real order σ ≥ 19/20 at every positive energy. In dimensions at least two we also prove the stronger comparison with the Riesz means of the sequence of Weyl's predictions for the individual eigenvalues, throughout this range. In these dimensions each interval of ranks [N, 16N], N ≥ 2^24, contains at least N/3200 ranks satisfying Pólya's individual eigenvalue bound with a quantitative gain. They occur in blocks of at least N^(1 − 1/d)/1280 consecutive ranks, where d is the dimension. On an energy interval starting at the Weyl prediction of each of these ranks, the strict discrete comparison holds simultaneously at all real orders σ ≥ 0, including the count. The conjecture for every individual eigenvalue remains open. For σ ≥ 1 the deficit in the sharp bound, in units of volume, lies between one and seven times the expected loss of Dirichlet heat content at an exponentially distributed time, whose mean depends only on energy, dimension and order. The lower bound grows when a slit of positive capacity and volume zero is removed. For every nonnegative order the absolute value of this deficit is at most a universal multiple of the heat loss. In the proof a phase estimate for a Fourier commutator controls the excess of the eigenvalue count above the Weyl term by the deficit at order one. Truncating the weight of the Riesz integral on a scale depending on the dimension then gives the orders from 19/20 to one. A second phase comparison with free ends bounds the count from below and gives the positive fraction of individual ranks. This work was done with the assistance of AI tools under the author's supervision and steer; the author takes full responsibility for all...",
+      "category": "Mathematics",
+      "discipline": "Mathematics",
+      "latest_version": "MV1",
+      "version_count": 1,
+      "first_date": "2026-12-26T16:10:19Z",
+      "latest_date": "2026-12-26T16:10:19Z",
+      "published_date": "2026-12-26",
+      "pdf_url": "https://mathpreprints.org/XFBNG.VBRMG/v1.pdf",
+      "versions": [
+        {
+          "orig_version": "v1",
+          "version": "MV1",
+          "earliest_utc": "2026-12-26 16:10 UTC",
+          "earliest_utc_iso": "2026-12-26T16:10:19Z",
+          "earliest_source": "Zenodo",
+          "date": "2026-12-26",
+          "pdf_url": "https://mathpreprints.org/XFBNG.VBRMG/v1.pdf",
+          "lean4": false,
+          "lean4_status": "none",
+          "note": "",
+          "zenodo_record_id": "25660978",
+          "zenodo_url": "https://zenodo.org/records/25660978",
+          "github_tag": "",
+          "github_tag_url": "https://github.com/david44hello/paper_riesz_means_below_order_one",
+          "hexagon_status": "NONE",
+          "palomar_id": "",
+          "platforms": {
+            "mathfolio": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://mathpreprints.org/XFBNG.VBRMG/mv1/",
+              "utc": "2026-12-26 16:21 UTC",
+              "has_pdf": true
+            },
+            "github": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://github.com/david44hello/paper_riesz_means_below_order_one",
+              "tag": "",
+              "utc": ""
+            },
+            "zenodo": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://zenodo.org/records/25660978",
+              "record_id": "25660978",
+              "doi": "10.5281/zenodo.25660978",
+              "version": "v1",
+              "utc": "2026-12-26 16:10 UTC"
+            },
+            "hexagon": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "version": "",
+              "utc": ""
+            },
+            "palomar": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "utc": ""
+            }
+          },
+          "version_slug": "mv1",
+          "authors": [
+            {
+              "name": "Dave Goel",
+              "orcid": "0009-0008-7568-1943",
+              "handle": "davegoel"
+            }
+          ],
+          "pdf_sha256": "3a971037ce987cf1cbbac096a90e3eb789bf6430ba8321b71be0ce1cf4462a38",
+          "pdf_bytes": 470579,
+          "proofs": {
+            "has_proofs": false
+          }
+        }
+      ],
+      "mirrors": {
+        "master": {
+          "version": "MV1",
+          "url": "https://mathfolio.org/XFBNG.VBRMG",
+          "status": "Master",
+          "pdf_url": "https://mathpreprints.org/XFBNG.VBRMG/v1.pdf"
+        },
+        "zenodo": {
+          "version": "MV1",
+          "doi": "10.5281/zenodo.25660977",
+          "record_id": "25660978",
+          "url": "https://doi.org/10.5281/zenodo.25660977",
+          "status": "Live (MV1)"
+        },
+        "github": {
+          "repo": "david44hello/paper_riesz_means_below_order_one",
+          "version": "MV1",
+          "tag": "MV1",
+          "url": "https://github.com/david44hello/paper_riesz_means_below_order_one",
+          "status": "Live (MV1)"
+        },
+        "hexagon": {
+          "id": "",
+          "version": "",
+          "url": "",
+          "status": "Not on Hexagon"
+        },
+        "palomar": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "arxiv": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "lean4": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "summary": "",
+          "url": ""
+        },
+        "lean": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "url": ""
+        }
+      }
+    },
     {
       "master_id": "QSCDN.NLBPB",
       "user": "davegoel",
