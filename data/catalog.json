@@ -1,7 +1,7 @@
 {
   "site_name": "MathPreprints",
   "domain": "mathpreprints.org",
-  "generated_utc": "2026-12-26T16:21:44Z",
+  "generated_utc": "2026-12-26T16:28:21Z",
   "users": [
     {
       "username": "davegoel",
@@ -295,7 +295,23 @@
           "pdf_sha256": "135dd865460bcca967459e06cc0701384ade755f7422696749c17d988cfa97c1",
           "pdf_bytes": 537485,
           "proofs": {
-            "has_proofs": false
+            "has_proofs": true,
+            "sha256sums_url": "https://mathpreprints.org/QSSKS.GFCFS/proofs/v1/SHA256SUMS.txt",
+            "tsr_url": "https://mathpreprints.org/QSSKS.GFCFS/proofs/v1/round_quantum_drops_v1.pdf.tsr",
+            "tsr_sums_url": "https://mathpreprints.org/QSSKS.GFCFS/proofs/v1/SHA256SUMS.txt.tsr",
+            "ots_url": "https://mathpreprints.org/QSSKS.GFCFS/proofs/v1/round_quantum_drops_v1.pdf.ots",
+            "ots_sums_url": "https://mathpreprints.org/QSSKS.GFCFS/proofs/v1/SHA256SUMS.txt.ots",
+            "proof_doc_url": "https://mathpreprints.org/QSSKS.GFCFS/proofs/v1/TIMESTAMP_PROOF.md",
+            "github_timestamps_url": "https://github.com/david44hello/paper_round_quantum_drops/tree/main/timestamps/v1",
+            "files": [
+              "SHA256SUMS.txt",
+              "SHA256SUMS.txt.ots",
+              "SHA256SUMS.txt.tsr",
+              "TIMESTAMP_PROOF.md",
+              "TIMESTAMP_PROOF.txt",
+              "round_quantum_drops_v1.pdf.ots",
+              "round_quantum_drops_v1.pdf.tsr"
+            ]
           }
         }
       ],
@@ -443,7 +459,23 @@
           "pdf_sha256": "3a971037ce987cf1cbbac096a90e3eb789bf6430ba8321b71be0ce1cf4462a38",
           "pdf_bytes": 470579,
           "proofs": {
-            "has_proofs": false
+            "has_proofs": true,
+            "sha256sums_url": "https://mathpreprints.org/XFBNG.VBRMG/proofs/v1/SHA256SUMS.txt",
+            "tsr_url": "https://mathpreprints.org/XFBNG.VBRMG/proofs/v1/riesz_means_below_order_one_v1.pdf.tsr",
+            "tsr_sums_url": "https://mathpreprints.org/XFBNG.VBRMG/proofs/v1/SHA256SUMS.txt.tsr",
+            "ots_url": "https://mathpreprints.org/XFBNG.VBRMG/proofs/v1/riesz_means_below_order_one_v1.pdf.ots",
+            "ots_sums_url": "https://mathpreprints.org/XFBNG.VBRMG/proofs/v1/SHA256SUMS.txt.ots",
+            "proof_doc_url": "https://mathpreprints.org/XFBNG.VBRMG/proofs/v1/TIMESTAMP_PROOF.md",
+            "github_timestamps_url": "https://github.com/david44hello/paper_riesz_means_below_order_one/tree/main/timestamps/v1",
+            "files": [
+              "SHA256SUMS.txt",
+              "SHA256SUMS.txt.ots",
+              "SHA256SUMS.txt.tsr",
+              "TIMESTAMP_PROOF.md",
+              "TIMESTAMP_PROOF.txt",
+              "riesz_means_below_order_one_v1.pdf.ots",
+              "riesz_means_below_order_one_v1.pdf.tsr"
+            ]
           }
         }
       ],
@@ -755,7 +787,23 @@
           "pdf_sha256": "be8b62bbed9f6f658486a8c5b14477070d2f3db29f22a2222cc69e17be62f618",
           "pdf_bytes": 688316,
           "proofs": {
-            "has_proofs": false
+            "has_proofs": true,
+            "sha256sums_url": "https://mathpreprints.org/SDCPC.NZFMM/proofs/v1/SHA256SUMS.txt",
+            "tsr_url": "https://mathpreprints.org/SDCPC.NZFMM/proofs/v1/least_energy_and_dissipation_at_given_impulse_v1.pdf.tsr",
+            "tsr_sums_url": "https://mathpreprints.org/SDCPC.NZFMM/proofs/v1/SHA256SUMS.txt.tsr",
+            "ots_url": "https://mathpreprints.org/SDCPC.NZFMM/proofs/v1/least_energy_and_dissipation_at_given_impulse_v1.pdf.ots",
+            "ots_sums_url": "https://mathpreprints.org/SDCPC.NZFMM/proofs/v1/SHA256SUMS.txt.ots",
+            "proof_doc_url": "https://mathpreprints.org/SDCPC.NZFMM/proofs/v1/TIMESTAMP_PROOF.md",
+            "github_timestamps_url": "https://github.com/david44hello/paper_least_energy_and_dissipation_at_given_impulse/tree/main/timestamps/v1",
+            "files": [
+              "SHA256SUMS.txt",
+              "SHA256SUMS.txt.ots",
+              "SHA256SUMS.txt.tsr",
+              "TIMESTAMP_PROOF.md",
+              "TIMESTAMP_PROOF.txt",
+              "least_energy_and_dissipation_at_given_impulse_v1.pdf.ots",
+              "least_energy_and_dissipation_at_given_impulse_v1.pdf.tsr"
+            ]
           }
         }
       ],
@@ -2716,16 +2764,87 @@
       ],
       "orcid": "0009-0008-7568-1943",
       "title": "Electrons That Only Repel Each Other Show the Meissner Effect and Flux Quantization in Weakly Coupled Hubbard Cells",
-      "abstract": "Two effects define a superconductor: it expels magnetic fields, and the flux through a superconducting ring is quantized in units of hc/2e, half of the unit that single electrons would give. We prove both, as statements on equilibrium free energies, for Hubbard models whose only interaction is an on-site repulsion. The models are crystals of weakly coupled cells. The energies of the sites alternate from cell to cell, and the real hopping amplitudes between the cells have the flux π through each square of four cells. First, the static linear response to a transverse magnetic vector potential along a lattice axis, on the bonds between the cells, has a positive lower bound that is the same for all wavelengths and all large volumes. So the coefficient K in London's equation j = −KA stays positive at long wavelengths. In three dimensions this holds at low positive temperature. For the ground state, in two and three dimensions, we add a weak field that selects the phase of the pairs, and remove it after the limit of infinite volume. Second, on a three-dimensional torus that is threaded by a magnetic flux, in the ground state and at low positive temperature, the free energy has the period hc/2e and is minimal at the multiples of hc/2e, both up to an error that is exponentially small in the size of the torus, and the barriers between neighboring minima grow linearly with the size. In December 2026 Cao proved for models of this kind that electron pairs have off-diagonal long-range order and that the stiffness against an infinitesimal uniform twist is positive, and we follow his strategy for these two results. The new steps are an inequality that bounds the response at every transverse wave vector from below by the stiffness, a lower bound for the free energy at every finite flux, and a proof that single electrons that wind around the torus contribute only an exponentially small amount to the dependence on the flux. This work was done with the assistance of AI tools under the author's supervision and steer; the author takes full responsibility for all contents.",
+      "abstract": "Two effects define a superconductor: it expels magnetic fields, and the flux through a superconducting ring is quantized in units of hc/2e, half of the unit that single electrons would give. We prove both, as statements on equilibrium free energies, for Hubbard models whose only interaction is an on-site repulsion. The models are crystals of weakly coupled cells. The energies of the sites alternate from cell to cell, and the real hopping amplitudes between the cells have the flux π through each square of four cells. First, the static linear response to a transverse magnetic vector potential along a lattice axis, on the bonds between the cells, has a positive lower bound that is the same for all wavelengths and all large volumes. So the coefficient K in London's equation j = −KA stays positive at long wavelengths. In three dimensions this holds at low positive temperature. For the ground state, in two and three dimensions, we add a weak field that selects the phase of the pairs, and remove it after the limit of infinite volume. Second, on a three-dimensional torus that is threaded by a magnetic flux, in the ground state and at low positive temperature, the free energy has the period hc/2e and is minimal at the multiples of hc/2e, both up to an error that is exponentially small in the size of the torus, and the barriers between neighboring minima grow linearly with the size. In December 2026 Cao proved for models of this kind that electron pairs have off-diagonal long-range order and that the stiffness against an infinitesimal uniform twist is positive, and we follow his strategy for these two results. The new steps are an inequality that bounds the response at every transverse wave vector from below by the stiffness, a lower bound for the free energy at every finite flux, and a proof that single electrons that wind around the torus contribute only an exponentially small amount to the dependence on the flux.",
       "category": "Mathematics",
       "discipline": "Mathematics",
-      "latest_version": "MV1",
-      "version_count": 1,
+      "latest_version": "MV2",
+      "version_count": 2,
       "first_date": "2026-12-26T07:55:22Z",
-      "latest_date": "2026-12-26T07:55:22Z",
+      "latest_date": "2026-12-26T16:27:22Z",
       "published_date": "2026-12-26",
       "pdf_url": "https://mathpreprints.org/MVDFT.VZSZH/v1.pdf",
       "versions": [
+        {
+          "orig_version": "v2",
+          "version": "MV2",
+          "earliest_utc": "2026-12-26 16:27 UTC",
+          "earliest_utc_iso": "2026-12-26T16:27:22Z",
+          "earliest_source": "Zenodo",
+          "date": "2026-12-26",
+          "pdf_url": "https://mathpreprints.org/MVDFT.VZSZH/v1.pdf",
+          "lean4": true,
+          "lean4_status": "verified",
+          "note": "",
+          "zenodo_record_id": "25661112",
+          "zenodo_url": "https://zenodo.org/records/25661112",
+          "github_tag": "v2",
+          "github_tag_url": "https://github.com/david44hello/paper_meissner_flux_repulsive_hubbard/tree/v2",
+          "hexagon_status": "QUEUED",
+          "palomar_id": "",
+          "platforms": {
+            "mathfolio": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://mathpreprints.org/MVDFT.VZSZH/mv2/",
+              "utc": "2026-12-26 16:27 UTC",
+              "has_pdf": true
+            },
+            "github": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://github.com/david44hello/paper_meissner_flux_repulsive_hubbard/tree/v2",
+              "tag": "v2",
+              "utc": ""
+            },
+            "zenodo": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://zenodo.org/records/25661112",
+              "record_id": "25661112",
+              "doi": "10.5281/zenodo.25661112",
+              "version": "v2",
+              "utc": "2026-12-26 16:27 UTC"
+            },
+            "hexagon": {
+              "present": false,
+              "status": "QUEUED",
+              "url": "",
+              "id": "",
+              "version": "",
+              "utc": ""
+            },
+            "palomar": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "utc": ""
+            }
+          },
+          "version_slug": "mv2",
+          "authors": [
+            {
+              "name": "Dave Goel",
+              "orcid": "0009-0008-7568-1943",
+              "handle": "davegoel"
+            }
+          ],
+          "pdf_sha256": "46dd4928df049abcf2b131831ace0be6f4125b79b7096584780e516b89812e01",
+          "pdf_bytes": 776509,
+          "proofs": {
+            "has_proofs": false
+          }
+        },
         {
           "orig_version": "v1",
           "version": "MV1",
@@ -2816,24 +2935,24 @@
       ],
       "mirrors": {
         "master": {
-          "version": "MV1",
+          "version": "MV2",
           "url": "https://mathfolio.org/MVDFT.VZSZH",
           "status": "Master",
           "pdf_url": "https://mathpreprints.org/MVDFT.VZSZH/v1.pdf"
         },
         "zenodo": {
-          "version": "MV1",
+          "version": "MV2",
           "doi": "10.5281/zenodo.25650132",
-          "record_id": "25650133",
+          "record_id": "25661112",
           "url": "https://doi.org/10.5281/zenodo.25650132",
-          "status": "Live (MV1)"
+          "status": "Live (MV2)"
         },
         "github": {
           "repo": "david44hello/paper_meissner_flux_repulsive_hubbard",
-          "version": "MV1",
-          "tag": "MV1",
+          "version": "MV2",
+          "tag": "v2",
           "url": "https://github.com/david44hello/paper_meissner_flux_repulsive_hubbard",
-          "status": "Live (MV1)"
+          "status": "Live (MV2)"
         },
         "hexagon": {
           "id": "",
@@ -2852,17 +2971,17 @@
           "status": ""
         },
         "lean4": {
-          "status": "NONE",
-          "verified": false,
-          "label": "",
-          "summary": "",
-          "url": ""
+          "status": "VERIFIED",
+          "verified": true,
+          "label": "Lean 4",
+          "summary": "Lean 4 verified (59 checked statements)",
+          "url": "https://github.com/david44hello/paper_meissner_flux_repulsive_hubbard"
         },
         "lean": {
-          "status": "NONE",
-          "verified": false,
-          "label": "",
-          "url": ""
+          "status": "VERIFIED",
+          "verified": true,
+          "label": "Lean 4 verified (59 checked statements)",
+          "url": "https://github.com/david44hello/paper_meissner_flux_repulsive_hubbard"
         }
       }
     },
@@ -8521,7 +8640,7 @@
           "zenodo_url": "https://zenodo.org/records/25649278",
           "github_tag": "v2",
           "github_tag_url": "https://github.com/david44hello/paper_space_charge_law/tree/v2",
-          "hexagon_status": "MODERATION",
+          "hexagon_status": "LIVE",
           "palomar_id": "",
           "platforms": {
             "mathfolio": {
@@ -8548,12 +8667,12 @@
               "utc": "2026-12-26 07:45 UTC"
             },
             "hexagon": {
-              "present": false,
-              "status": "MODERATION",
-              "url": "",
-              "id": "",
+              "present": true,
+              "status": "LIVE",
+              "url": "https://hexagonmath.org/2612.08272",
+              "id": "2612.08272",
               "version": "",
-              "utc": ""
+              "utc": "2026-12-26 08:29 UTC"
             },
             "palomar": {
               "present": false,
@@ -8703,10 +8822,10 @@
           "status": "Live (MV2)"
         },
         "hexagon": {
-          "id": "",
-          "version": "",
-          "url": "",
-          "status": "Not on Hexagon"
+          "id": "2612.08272",
+          "version": "MV2",
+          "url": "https://hexagonmath.org/2612.08272",
+          "status": "Live (MV2)"
         },
         "palomar": {
           "id": "",
@@ -81390,7 +81509,7 @@
           "zenodo_url": "https://zenodo.org/records/25608915",
           "github_tag": "v4",
           "github_tag_url": "https://github.com/david44hello/paper_relativistic-vlasov-maxwell-unbounded/tree/v4",
-          "hexagon_status": "MODERATION",
+          "hexagon_status": "NONE",
           "palomar_id": "",
           "platforms": {
             "mathfolio": {
@@ -81418,9 +81537,9 @@
             },
             "hexagon": {
               "present": false,
-              "status": "MODERATION",
-              "url": "https://hexagonmath.org/2612.02451",
-              "id": "2612.02451",
+              "status": "NONE",
+              "url": "",
+              "id": "",
               "version": "",
               "utc": ""
             },

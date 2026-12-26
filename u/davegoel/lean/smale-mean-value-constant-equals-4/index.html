@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Lean 4 Proof of Dave Goel&#x27;s (2026) Smale&#x27;s Mean Value Constant Equals 4 — Independently Built by Paperlane · Lean Blog · MathPreprints</title>
+  <meta name="description" content="On December 26, 2026, Paperlane built our Lean 4 proof of Theorem 1.1 of Dave Goel&#x27;s (2026) short paper showing Smale&#x27;s mean value constant equals 4 at commit 459e2bb0 on a fresh machine (no sorry in the proof, only Lean&#x27;s three standard axioms across 635 inspected declarations), alongside prior verification by Lean 4, nanoda, con-ron, lake comparator, and Palomar (PALOMAR-2026-11-12-000015, v1).">
+  <link rel="canonical" href="https://mathpreprints.org/u/davegoel/lean/smale-mean-value-constant-equals-4/">
+  <link rel="alternate" type="application/rss+xml" title="Dave Goel — Lean Blog RSS" href="https://mathpreprints.org/u/davegoel/lean/feed.xml">
+  <meta property="og:site_name" content="MathPreprints">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Lean 4 Proof of Dave Goel&#x27;s (2026) Smale&#x27;s Mean Value Constant Equals 4 — Independently Built by Paperlane · Lean Blog · MathPreprints">
+  <meta property="og:description" content="On December 26, 2026, Paperlane built our Lean 4 proof of Theorem 1.1 of Dave Goel&#x27;s (2026) short paper showing Smale&#x27;s mean value constant equals 4 at commit 459e2bb0 on a fresh machine (no sorry in the proof, only Lean&#x27;s three standard axioms across 635 inspected declarations), alongside prior verification by Lean 4, nanoda, con-ron, lake comparator, and Palomar (PALOMAR-2026-11-12-000015, v1).">
+  <meta property="og:url" content="https://mathpreprints.org/u/davegoel/lean/smale-mean-value-constant-equals-4/">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Lean 4 Proof of Dave Goel&#x27;s (2026) Smale&#x27;s Mean Value Constant Equals 4 — Independently Built by Paperlane · Lean Blog · MathPreprints">
+  <meta name="twitter:description" content="On December 26, 2026, Paperlane built our Lean 4 proof of Theorem 1.1 of Dave Goel&#x27;s (2026) short paper showing Smale&#x27;s mean value constant equals 4 at commit 459e2bb0 on a fresh machine (no sorry in the proof, only Lean&#x27;s three standard axioms across 635 inspected declarations), alongside prior verification by Lean 4, nanoda, con-ron, lake comparator, and Palomar (PALOMAR-2026-11-12-000015, v1).">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","headline":"Lean 4 Proof of Dave Goel's (2026) Smale's Mean Value Constant Equals 4 — Independently Built by Paperlane","description":"On December 26, 2026, Paperlane built our Lean 4 proof of Theorem 1.1 of Dave Goel's (2026) short paper showing Smale's mean value constant equals 4 at commit 459e2bb0 on a fresh machine (no sorry in the proof, only Lean's three standard axioms across 635 inspected declarations), alongside prior verification by Lean 4, nanoda, con-ron, lake comparator, and Palomar (PALOMAR-2026-11-12-000015, v1).","datePublished":"2026-12-26","dateModified":"2026-12-26","url":"https://mathpreprints.org/u/davegoel/lean/smale-mean-value-constant-equals-4/","mainEntityOfPage":{"@type":"WebPage","@id":"https://mathpreprints.org/u/davegoel/lean/smale-mean-value-constant-equals-4/"},"author":{"@type":"Person","name":"Dave Goel","url":"https://mathpreprints.org/u/davegoel/"},"publisher":{"@type":"Organization","name":"MathPreprints","url":"https://mathpreprints.org/"},"keywords":"Complex Analysis, Polynomials, Smale's Mean Value Conjecture, Paperlane, Lean 4, Dave Goel","about":{"@type":"ScholarlyArticle","name":"Smale's mean value constant (1981) equals 4","url":"https://mathpreprints.org/REAYE.NMDCV/"}}</script>
+  <link rel="icon" href="../../../../assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../../../../assets/style.css?v=b5d30e13">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="shell site-header-inner">
+      <a class="wordmark" href="../../../../" aria-label="MathPreprints home">
+        <span>MATHPREPRINTS</span><span class="wordmark-accent">.org</span>
+      </a>
+      <nav class="site-nav" aria-label="Primary navigation">
+        <a href="../../../../">Researchers</a>
+        <a href="../../../../u/davegoel/">Dave Goel</a>
+        <a href="../../../../u/davegoel/lean/" aria-current="page">Lean Blog</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="record-page" id="main-content" tabindex="-1">
+    <div class="shell">
+      <div class="up-nav-row">
+        <a class="btn-up" href="../../../../u/davegoel/lean/">↑ Back to Lean Blog</a>
+        <nav class="breadcrumbs" aria-label="Breadcrumb">
+          <a href="../../../../">MathPreprints</a>
+          <span class="sep">/</span>
+          <a href="../../../../u/davegoel/">Dave Goel</a>
+          <span class="sep">/</span>
+          <a href="../../../../u/davegoel/lean/">Lean Blog</a>
+          <span class="sep">/</span>
+          <span>smale-mean-value-constant-equals-4</span>
+        </nav>
+      </div>
+
+      <article class="lean-article-shell">
+        <header class="record-header-card">
+          <div class="master-id-bar">
+            <div class="lean-post-badges">
+              <span class="pill pill-live"><span class="pill-dot" aria-hidden="true"></span>Verified Proof</span><span class="pill pill-lean">Theorem 1.1 Verified (No Outside Results Assumed · Palomar &amp; Paperlane)</span>
+            </div>
+            <div class="master-id-actions">
+              <button class="btn btn-sm" type="button" data-copy-text="https://mathpreprints.org/u/davegoel/lean/smale-mean-value-constant-equals-4/">Copy Post URL</button>
+              <a class="btn btn-sm" href="../../../../u/davegoel/lean/feed.xml">RSS</a>
+            </div>
+          </div>
+
+          <h1>Lean 4 Proof of Dave Goel&#x27;s (2026) Smale&#x27;s Mean Value Constant Equals 4 — Independently Built by Paperlane</h1>
+
+          <div class="tag-row">
+            <span class="tag">Complex Analysis</span><span class="tag">Polynomials</span><span class="tag">Smale&#x27;s Mean Value Conjecture</span><span class="tag">Paperlane</span><span class="tag">Lean 4</span><span class="tag">Dave Goel</span>
+          </div>
+
+          <p class="record-meta-line">Published <strong>Dec 26, 2026</strong> <span aria-hidden="true">·</span> Paper by Dave Goel <span aria-hidden="true">·</span> Lean 4, nanoda &amp; con-ron · lake comparator · 3 compared theorems · Lean&#x27;s 3 standard axioms only · Palomar verified · Paperlane built</p>
+        </header>
+
+        <div class="record-layout">
+          <div class="record-primary">
+            <section class="paper-card lean-article-card">
+              <nav class="action-bar" aria-label="Proof and paper links">
+                <a class="btn btn-primary" href="../../../../REAYE.NMDCV/">MathPreprints Paper (REAYE.NMDCV)</a>
+<a class="btn" href="https://github.com/david44hello/paper_smale-mean-value-constant-equals-4/tree/main/lean" target="_blank" rel="noopener noreferrer">Lean 4 Repository ↗</a>
+<a class="btn" href="https://palomar-registry.org/entry?id=PALOMAR-2026-11-12-000015&amp;version=1" target="_blank" rel="noopener noreferrer">Palomar Registry ↗</a>
+              </nav>
+
+              <div class="lean-article-body">
+                <p>Our Lean 4 proof of <strong>Theorem 1.1</strong> of Dave Goel&#x27;s (2026) short paper <a href="https://mathpreprints.org/REAYE.NMDCV/" target="_blank" rel="noopener noreferrer">*Smale&#x27;s mean value constant (1981) equals 4*</a> (<a href="https://arxiv.org/abs/2611.17373" target="_blank" rel="noopener noreferrer">arXiv:2611.17373</a>) has now also been independently built and checked by <strong><a href="https://pragyaangaur.dev/paperlane/lean/david44hello/paper_smale-mean-value-constant-equals-4.html" target="_blank" rel="noopener noreferrer">Paperlane</a></strong>. On December 26, 2026, Paperlane built the proof at commit <code>459e2bb0</code> on a fresh machine. It reported no <code>sorry</code> in the proof and only Lean&#x27;s three standard axioms (<code>propext</code>, <code>Classical.choice</code>, and <code>Quot.sound</code>) across 635 inspected theorem declarations (including generated declarations). It found all three named declarations, including <code>Smale.P030.Rows.thm_1_1</code>. Paperlane treats the correspondence with the paper as the author&#x27;s claim.</p>
+<p>Palomar registered the same three statements and proofs in version 1 of <a href="https://palomar-registry.org/entry?id=PALOMAR-2026-11-12-000015&amp;version=1" target="_blank" rel="noopener noreferrer"> TOK0 </a> at commit <code>72511404</code> (only <code>lean/README.md</code> and <code>formalization.yaml</code> changed between that tag and current <code>main</code>). Lean 4, <code>nanoda</code>, and <code>con-ron</code> accepted the solution, and <code>lake comparator</code> matched the statements. No external result is assumed — Smale&#x27;s classical upper bound $K^* \le 4$ is proved inside Lean as well.</p>
+<h2>What the Lean proof establishes</h2>
+<p>For a complex polynomial $p$ of degree $d \ge 2$ with $p(0) = 0$ and $p&#x27;(0) \ne 0$, let $S(p)$ be the minimum of $|p(c)/(c\,p&#x27;(0))|$ over the critical points $c$ of $p$, let $K(d)$ be the supremum of $S(p)$ over degree-$d$ polynomials, and let $K^* = \sup_{d \ge 2} K(d)$ be Smale&#x27;s mean value constant. Three declarations are compared by <code>lake comparator</code>:</p>
+<ul><li><strong>Theorem 1.1 (<code>Smale.P030.Rows.thm_1_1</code>):</strong> In the paper&#x27;s normalization ($p&#x27;(0) \ne 0$), $K(d) \to 4$ as $d \to \infty$ and $K^* = 4$ (both conclusions in one statement).</li><li><strong>Normalized statements (<code>Smale.P030.kstar_eq_four</code>, <code>Smale.P030.tendsto_Kd_four</code>):</strong> $K^* = 4$ and $K(d) \to 4$ as $d \to \infty$ for the normalized class $p&#x27;(0) = 1$ (with <code>Smale.P030.Rows.KdGen_eq_Kd</code> identifying the two normalizations).</li></ul>
+<p>Outside the three registered statements, the library also proves the degreewise bounds stated in the abstract: $K(d) \le 4$ (<code>Smale.Koebe.Kd_le_four</code>) and the strict inequality $K(d) &lt; 4$ for every $d \ge 2$ (<code>Smale.P030.Kd_lt_four</code>), showing that no finite degree attains the supremum.</p>
+<h2>Exact scope note</h2>
+<p>This announcement is scoped to the short paper (<code>arXiv:2611.17373</code>, with no claim on the separate expanded edition). Of the short paper&#x27;s numbered results, only Theorem 1.1 is stated in the paper&#x27;s form (together with the degreewise strict bound $K(d) &lt; 4$ from the abstract). Definitions <code>Kd</code>, <code>Kstar</code>, <code>KdGen</code>, and <code>KstarGen</code> live in <code>EReal</code> so every supremum exists without extra hypotheses. <code>Challenge.lean</code> contains three deliberately open comparison statements outside the proof library.</p>
+<h2>Links</h2>
+<ul><li><strong>Preprint &amp; Permanent Record:</strong> <a href="https://mathpreprints.org/REAYE.NMDCV/" target="_blank" rel="noopener noreferrer">Dave Goel (2026) — MathPreprints  TOK0 </a> · <a href="https://arxiv.org/abs/2611.17373" target="_blank" rel="noopener noreferrer">arXiv:2611.17373</a></li><li><strong>Independent Fresh-Machine Build (Paperlane):</strong> <a href="https://pragyaangaur.dev/paperlane/lean/david44hello/paper_smale-mean-value-constant-equals-4.html" target="_blank" rel="noopener noreferrer">pragyaangaur.dev/paperlane/lean/david44hello/paper_smale-mean-value-constant-equals-4.html</a></li><li><strong>Palomar Registry Entry:</strong> <a href="https://palomar-registry.org/entry?id=PALOMAR-2026-11-12-000015&amp;version=1" target="_blank" rel="noopener noreferrer">PALOMAR-2026-11-12-000015 (version 1)</a></li><li><strong>Lean Source:</strong> <a href="https://github.com/david44hello/paper_smale-mean-value-constant-equals-4/tree/main/lean" target="_blank" rel="noopener noreferrer">github.com/david44hello/paper_smale-mean-value-constant-equals-4/tree/main/lean</a></li></ul>
+              </div>
+            </section>
+          </div>
+
+          <aside class="record-sidebar">
+            <section class="side-card">
+              <h2>Verification Details</h2>
+              <dl class="identifier-list">
+                <div class="identifier-row"><dt>Published</dt><dd>Dec 26, 2026 (2026-12-26)</dd></div>
+<div class="identifier-row"><dt>Scope</dt><dd><strong>Theorem 1.1 Verified (No Outside Results Assumed · Palomar &amp; Paperlane)</strong></dd></div>
+<div class="identifier-row"><dt>Paper</dt><dd><a href="../../../../REAYE.NMDCV/">Smale&#x27;s mean value constant (1981) equals 4</a></dd></div>
+<div class="identifier-row"><dt>Master ID</dt><dd><a href="../../../../REAYE.NMDCV/">REAYE.NMDCV</a></dd></div>
+<div class="identifier-row"><dt>Paper Authors</dt><dd>Dave Goel</dd></div>
+<div class="identifier-row"><dt>Lean 4 Code</dt><dd><a href="https://github.com/david44hello/paper_smale-mean-value-constant-equals-4/tree/main/lean" target="_blank" rel="noopener noreferrer">david44hello/paper_smale-mean-value-constant-equals-4 ↗</a></dd></div>
+<div class="identifier-row"><dt>Palomar Registry</dt><dd><a href="https://palomar-registry.org/entry?id=PALOMAR-2026-11-12-000015&amp;version=1" target="_blank" rel="noopener noreferrer">PALOMAR-2026-11-12-000015 ↗</a></dd></div>
+<div class="identifier-row"><dt>Verification</dt><dd>Lean 4, nanoda &amp; con-ron · lake comparator · 3 compared theorems · Lean&#x27;s 3 standard axioms only · Palomar verified · Paperlane built</dd></div>
+              </dl>
+              <div class="citation-actions">
+                <button class="btn btn-primary btn-sm" type="button" data-copy-text="https://mathpreprints.org/u/davegoel/lean/smale-mean-value-constant-equals-4/">Copy Post URL</button>
+                <a class="btn btn-sm" href="../../../../u/davegoel/lean/">All Lean Posts</a>
+              </div>
+            </section>
+          </aside>
+        </div>
+      </article>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="shell site-footer-inner">
+      <span>Permanent URL: <a href="https://mathpreprints.org/u/davegoel/lean/smale-mean-value-constant-equals-4/">https://mathpreprints.org/u/davegoel/lean/smale-mean-value-constant-equals-4/</a></span>
+      <span><a href="../../../../u/davegoel/lean/feed.xml">RSS Feed</a> · Updated Dec 26, 2026</span>
+    </div>
+  </footer>
+
+  <script src="../../../../assets/app.js?v=56f8e504" defer></script>
+</body>
+</html>
