@@ -1,7 +1,7 @@
 {
   "site_name": "MathPreprints",
   "domain": "mathpreprints.org",
-  "generated_utc": "2026-12-26T16:28:21Z",
+  "generated_utc": "2026-12-26T16:31:31Z",
   "users": [
     {
       "username": "davegoel",
@@ -9,7 +9,7 @@
       "orcid": "0009-0008-7568-1943",
       "affiliation": "Independent",
       "hosting_mode": "hosted",
-      "paper_count": 522,
+      "paper_count": 523,
       "profile_path": "/u/davegoel/",
       "scholar_url": "https://scholar.google.com/citations?user=9O2t-MoAAAAJ",
       "arxiv_url": "https://arxiv.org/a/goel_d_2.html",
@@ -37,8 +37,172 @@
       "external_works": []
     }
   ],
-  "paper_count": 522,
+  "paper_count": 523,
   "papers": [
+    {
+      "master_id": "TCVLH.VTKPG",
+      "user": "davegoel",
+      "lifecycle_state": "ACTIVE",
+      "author": "Dave Goel",
+      "authors": [
+        {
+          "name": "Dave Goel",
+          "orcid": "0009-0008-7568-1943",
+          "handle": "davegoel"
+        }
+      ],
+      "orcid": "0009-0008-7568-1943",
+      "title": "Enough Stretching in Any Direction Makes Every Flat Drum of Finite Perimeter Obey Pólya's (1954) Conjecture",
+      "abstract": "We prove that every open planar set of finite positive area and finite perimeter satisfies Pólya's conjecture of 1954 with strict inequality at every positive energy after any sufficiently anisotropic invertible linear map. The conjecture says that the number of Dirichlet eigenvalues up to any energy is at most the leading term of Weyl's law. The required ratio of the singular values may depend on the set, but not on the direction of stretching. Blanchi proved this for bounded connected Lipschitz domains with piecewise C¹ boundary, with a sharp asymptotic coefficient that we do not obtain. Our proof rests on a lower bound for the deficit, which is Weyl's term minus the eigenvalue count, for every open set of finite volume in dimension d ≥ 2. At frequency k > 0, that is at energy k², the deficit divided by k^d is at least a positive multiple of the largest volume changed by a translation of length at most 1/k along a chosen axis, minus a multiple of the largest volume changed by such a translation perpendicular to the axis. Both multiples depend only on d. The bound needs no regularity of the set, and it can be negative, so the conjecture itself remains open. The axis may also differ between the pieces of a partition of space, at a cost controlled by the volume that changes its piece under small translations. Together with a companion estimate for sets of finite perimeter this gives the strict inequality at all sufficiently high frequencies for every nonempty bounded open set whose indicator function has finite variation in d − 1 independent directions near each boundary point, for example for bounded planar open sets that are locally given by the subgraph of a continuous function in suitable coordinates. In every dimension, for an open set of finite positive volume whose parallel sections have integrable perimeters, one high-frequency threshold serves all stretches and contractions along the axis perpendicular to the sections. For such a set, sufficiently strong contraction along this axis gives the strict inequality at every positive frequency, even after arbitrary continuous transverse displacements of the sections. Finally, for every open set of finite...",
+      "category": "Mathematics",
+      "discipline": "Mathematics",
+      "latest_version": "MV1",
+      "version_count": 1,
+      "first_date": "2026-12-26T16:30:20Z",
+      "latest_date": "2026-12-26T16:30:20Z",
+      "published_date": "2026-12-26",
+      "pdf_url": "https://mathpreprints.org/TCVLH.VTKPG/v1.pdf",
+      "versions": [
+        {
+          "orig_version": "v1",
+          "version": "MV1",
+          "earliest_utc": "2026-12-26 16:30 UTC",
+          "earliest_utc_iso": "2026-12-26T16:30:20Z",
+          "earliest_source": "Zenodo",
+          "date": "2026-12-26",
+          "pdf_url": "https://mathpreprints.org/TCVLH.VTKPG/v1.pdf",
+          "lean4": false,
+          "lean4_status": "none",
+          "note": "",
+          "zenodo_record_id": "25661291",
+          "zenodo_url": "https://zenodo.org/records/25661291",
+          "github_tag": "",
+          "github_tag_url": "https://github.com/david44hello/paper_directional_translation_bounds",
+          "hexagon_status": "NONE",
+          "palomar_id": "",
+          "platforms": {
+            "mathfolio": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://mathpreprints.org/TCVLH.VTKPG/mv1/",
+              "utc": "2026-12-26 16:31 UTC",
+              "has_pdf": true
+            },
+            "github": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://github.com/david44hello/paper_directional_translation_bounds",
+              "tag": "",
+              "utc": ""
+            },
+            "zenodo": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://zenodo.org/records/25661291",
+              "record_id": "25661291",
+              "doi": "10.5281/zenodo.25661291",
+              "version": "v1",
+              "utc": "2026-12-26 16:30 UTC"
+            },
+            "hexagon": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "version": "",
+              "utc": ""
+            },
+            "palomar": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "utc": ""
+            }
+          },
+          "version_slug": "mv1",
+          "authors": [
+            {
+              "name": "Dave Goel",
+              "orcid": "0009-0008-7568-1943",
+              "handle": "davegoel"
+            }
+          ],
+          "pdf_sha256": "42b8b7291b5f3407cfc4fbc363b0e1e10e7b8d4bba92baa5f8896c569d6f679e",
+          "pdf_bytes": 531509,
+          "proofs": {
+            "has_proofs": true,
+            "sha256sums_url": "https://mathpreprints.org/TCVLH.VTKPG/proofs/v1/SHA256SUMS.txt",
+            "tsr_url": "https://mathpreprints.org/TCVLH.VTKPG/proofs/v1/directional_translation_bounds_v1.pdf.tsr",
+            "tsr_sums_url": "https://mathpreprints.org/TCVLH.VTKPG/proofs/v1/SHA256SUMS.txt.tsr",
+            "ots_url": "https://mathpreprints.org/TCVLH.VTKPG/proofs/v1/directional_translation_bounds_v1.pdf.ots",
+            "ots_sums_url": "https://mathpreprints.org/TCVLH.VTKPG/proofs/v1/SHA256SUMS.txt.ots",
+            "proof_doc_url": "https://mathpreprints.org/TCVLH.VTKPG/proofs/v1/TIMESTAMP_PROOF.md",
+            "github_timestamps_url": "https://github.com/david44hello/paper_directional_translation_bounds/tree/main/timestamps/v1",
+            "files": [
+              "SHA256SUMS.txt",
+              "SHA256SUMS.txt.ots",
+              "SHA256SUMS.txt.tsr",
+              "TIMESTAMP_PROOF.md",
+              "TIMESTAMP_PROOF.txt",
+              "directional_translation_bounds_v1.pdf.ots",
+              "directional_translation_bounds_v1.pdf.tsr"
+            ]
+          }
+        }
+      ],
+      "mirrors": {
+        "master": {
+          "version": "MV1",
+          "url": "https://mathfolio.org/TCVLH.VTKPG",
+          "status": "Master",
+          "pdf_url": "https://mathpreprints.org/TCVLH.VTKPG/v1.pdf"
+        },
+        "zenodo": {
+          "version": "MV1",
+          "doi": "10.5281/zenodo.25661290",
+          "record_id": "25661291",
+          "url": "https://doi.org/10.5281/zenodo.25661290",
+          "status": "Live (MV1)"
+        },
+        "github": {
+          "repo": "david44hello/paper_directional_translation_bounds",
+          "version": "MV1",
+          "tag": "MV1",
+          "url": "https://github.com/david44hello/paper_directional_translation_bounds",
+          "status": "Live (MV1)"
+        },
+        "hexagon": {
+          "id": "",
+          "version": "",
+          "url": "",
+          "status": "Not on Hexagon"
+        },
+        "palomar": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "arxiv": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "lean4": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "summary": "",
+          "url": ""
+        },
+        "lean": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "url": ""
+        }
+      }
+    },
     {
       "master_id": "GDTXG.FQQJN",
       "user": "davegoel",
@@ -2772,7 +2936,7 @@
       "first_date": "2026-12-26T07:55:22Z",
       "latest_date": "2026-12-26T16:27:22Z",
       "published_date": "2026-12-26",
-      "pdf_url": "https://mathpreprints.org/MVDFT.VZSZH/v1.pdf",
+      "pdf_url": "https://mathpreprints.org/MVDFT.VZSZH/v2.pdf",
       "versions": [
         {
           "orig_version": "v2",
@@ -2781,7 +2945,7 @@
           "earliest_utc_iso": "2026-12-26T16:27:22Z",
           "earliest_source": "Zenodo",
           "date": "2026-12-26",
-          "pdf_url": "https://mathpreprints.org/MVDFT.VZSZH/v1.pdf",
+          "pdf_url": "https://mathpreprints.org/MVDFT.VZSZH/v2.pdf",
           "lean4": true,
           "lean4_status": "verified",
           "note": "",
@@ -2839,8 +3003,8 @@
               "handle": "davegoel"
             }
           ],
-          "pdf_sha256": "46dd4928df049abcf2b131831ace0be6f4125b79b7096584780e516b89812e01",
-          "pdf_bytes": 776509,
+          "pdf_sha256": "c187d0818318a6470f3f435eeac265352016ca8dc87f0b1a4be567c90d328c1f",
+          "pdf_bytes": 777222,
           "proofs": {
             "has_proofs": false
           }
@@ -2938,7 +3102,7 @@
           "version": "MV2",
           "url": "https://mathfolio.org/MVDFT.VZSZH",
           "status": "Master",
-          "pdf_url": "https://mathpreprints.org/MVDFT.VZSZH/v1.pdf"
+          "pdf_url": "https://mathpreprints.org/MVDFT.VZSZH/v2.pdf"
         },
         "zenodo": {
           "version": "MV2",
