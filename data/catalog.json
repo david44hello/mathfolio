@@ -1,7 +1,7 @@
 {
   "site_name": "MathPreprints",
   "domain": "mathpreprints.org",
-  "generated_utc": "2026-12-26T12:57:53Z",
+  "generated_utc": "2026-12-26T13:21:04Z",
   "users": [
     {
       "username": "davegoel",
@@ -9,7 +9,7 @@
       "orcid": "0009-0008-7568-1943",
       "affiliation": "Independent",
       "hosting_mode": "hosted",
-      "paper_count": 515,
+      "paper_count": 516,
       "profile_path": "/u/davegoel/",
       "scholar_url": "https://scholar.google.com/citations?user=9O2t-MoAAAAJ",
       "arxiv_url": "https://arxiv.org/a/goel_d_2.html",
@@ -37,8 +37,172 @@
       "external_works": []
     }
   ],
-  "paper_count": 515,
+  "paper_count": 516,
   "papers": [
+    {
+      "master_id": "DLDCR.KKLTR",
+      "user": "davegoel",
+      "lifecycle_state": "ACTIVE",
+      "author": "Dave Goel",
+      "authors": [
+        {
+          "name": "Dave Goel",
+          "orcid": "0009-0008-7568-1943",
+          "handle": "davegoel"
+        }
+      ],
+      "orcid": "0009-0008-7568-1943",
+      "title": "Bosons and Fermions with a Weak Attraction of Long but Finite Range Can Jump in Density and, at Temperature Zero, Hold Themselves Together",
+      "abstract": "We prove that identical quantum particles, bosons or fermions, with a hard core and a weak attractive pair force of long but finite range have a transition of first order between a thin and a dense phase, at positive temperature and in the ground state, in two or more dimensions. Lieb proved in 1966 that the theory of van der Waals and Maxwell is exact for quantum particles in the limit of infinite range. We show that the transition is there at finite range: the pressure as a function of the chemical potential has a kink, and the free energy is exactly affine between two densities. This holds for almost every strength of the attraction for which the limit theory has a jump, if the range is long enough, depending on the strength. In the ground state more is true if there is no other attraction between the particles, for almost every strength of the attraction that is large enough. Then the thin phase is empty, and the particles form self-bound matter: they hold together without a container, and at pressure zero the density jumps from zero to a positive value. The lowest energy of N particles in the whole space is a negative volume term proportional to N plus a surface term that lies, for large N, between two positive constants times N^((d−1)/d), as in the drop model of nuclei, and there are bound clusters of arbitrarily large size. For bosons that are hard disks all these statements on the ground state hold for almost every strength of the attraction, however small, if the range is long enough. Nothing is assumed about the structure of the phases. They may be superfluid, normal or crystalline. The proof compares an equilibrium state with states that are glued together from pieces of independent copies of itself. The new step is a way to find the domains of a quantum state from the positions of the particles at a mean cost of kinetic energy that is at most a small constant times the mean volume of the walls between the domains. This work was done with the assistance of AI tools under the author's supervision and steer; the author takes full responsibility for all contents.",
+      "category": "Mathematics",
+      "discipline": "Mathematics",
+      "latest_version": "MV1",
+      "version_count": 1,
+      "first_date": "2026-12-26T13:20:18Z",
+      "latest_date": "2026-12-26T13:20:18Z",
+      "published_date": "2026-12-26",
+      "pdf_url": "https://mathpreprints.org/DLDCR.KKLTR/v1.pdf",
+      "versions": [
+        {
+          "orig_version": "v1",
+          "version": "MV1",
+          "earliest_utc": "2026-12-26 13:20 UTC",
+          "earliest_utc_iso": "2026-12-26T13:20:18Z",
+          "earliest_source": "Zenodo",
+          "date": "2026-12-26",
+          "pdf_url": "https://mathpreprints.org/DLDCR.KKLTR/v1.pdf",
+          "lean4": false,
+          "lean4_status": "none",
+          "note": "",
+          "zenodo_record_id": "25657239",
+          "zenodo_url": "https://zenodo.org/records/25657239",
+          "github_tag": "",
+          "github_tag_url": "https://github.com/david44hello/paper_quantum_van_der_waals_self_bound",
+          "hexagon_status": "NONE",
+          "palomar_id": "",
+          "platforms": {
+            "mathfolio": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://mathpreprints.org/DLDCR.KKLTR/mv1/",
+              "utc": "2026-12-26 13:20 UTC",
+              "has_pdf": true
+            },
+            "github": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://github.com/david44hello/paper_quantum_van_der_waals_self_bound",
+              "tag": "",
+              "utc": ""
+            },
+            "zenodo": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://zenodo.org/records/25657239",
+              "record_id": "25657239",
+              "doi": "10.5281/zenodo.25657239",
+              "version": "v1",
+              "utc": "2026-12-26 13:20 UTC"
+            },
+            "hexagon": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "version": "",
+              "utc": ""
+            },
+            "palomar": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "utc": ""
+            }
+          },
+          "version_slug": "mv1",
+          "authors": [
+            {
+              "name": "Dave Goel",
+              "orcid": "0009-0008-7568-1943",
+              "handle": "davegoel"
+            }
+          ],
+          "pdf_sha256": "017d83fe2f3a3d882a3ddf077a0197cd804139f48979194d9dc7b34769e8910e",
+          "pdf_bytes": 643453,
+          "proofs": {
+            "has_proofs": true,
+            "sha256sums_url": "https://mathpreprints.org/DLDCR.KKLTR/proofs/v1/SHA256SUMS.txt",
+            "tsr_url": "https://mathpreprints.org/DLDCR.KKLTR/proofs/v1/quantum_van_der_waals_self_bound_v1.pdf.tsr",
+            "tsr_sums_url": "https://mathpreprints.org/DLDCR.KKLTR/proofs/v1/SHA256SUMS.txt.tsr",
+            "ots_url": "https://mathpreprints.org/DLDCR.KKLTR/proofs/v1/quantum_van_der_waals_self_bound_v1.pdf.ots",
+            "ots_sums_url": "https://mathpreprints.org/DLDCR.KKLTR/proofs/v1/SHA256SUMS.txt.ots",
+            "proof_doc_url": "https://mathpreprints.org/DLDCR.KKLTR/proofs/v1/TIMESTAMP_PROOF.md",
+            "github_timestamps_url": "https://github.com/david44hello/paper_quantum_van_der_waals_self_bound/tree/main/timestamps/v1",
+            "files": [
+              "SHA256SUMS.txt",
+              "SHA256SUMS.txt.ots",
+              "SHA256SUMS.txt.tsr",
+              "TIMESTAMP_PROOF.md",
+              "TIMESTAMP_PROOF.txt",
+              "quantum_van_der_waals_self_bound_v1.pdf.ots",
+              "quantum_van_der_waals_self_bound_v1.pdf.tsr"
+            ]
+          }
+        }
+      ],
+      "mirrors": {
+        "master": {
+          "version": "MV1",
+          "url": "https://mathfolio.org/DLDCR.KKLTR",
+          "status": "Master",
+          "pdf_url": "https://mathpreprints.org/DLDCR.KKLTR/v1.pdf"
+        },
+        "zenodo": {
+          "version": "MV1",
+          "doi": "10.5281/zenodo.25657238",
+          "record_id": "25657239",
+          "url": "https://doi.org/10.5281/zenodo.25657238",
+          "status": "Live (MV1)"
+        },
+        "github": {
+          "repo": "david44hello/paper_quantum_van_der_waals_self_bound",
+          "version": "MV1",
+          "tag": "MV1",
+          "url": "https://github.com/david44hello/paper_quantum_van_der_waals_self_bound",
+          "status": "Live (MV1)"
+        },
+        "hexagon": {
+          "id": "",
+          "version": "",
+          "url": "",
+          "status": "Not on Hexagon"
+        },
+        "palomar": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "arxiv": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "lean4": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "summary": "",
+          "url": ""
+        },
+        "lean": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "url": ""
+        }
+      }
+    },
     {
       "master_id": "HFJCG.WCVTH",
       "user": "davegoel",
