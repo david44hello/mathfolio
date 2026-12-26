@@ -1,7 +1,7 @@
 {
   "site_name": "MathPreprints",
   "domain": "mathpreprints.org",
-  "generated_utc": "2026-12-26T10:11:49Z",
+  "generated_utc": "2026-12-26T10:41:42Z",
   "users": [
     {
       "username": "davegoel",
@@ -9,7 +9,7 @@
       "orcid": "0009-0008-7568-1943",
       "affiliation": "Independent",
       "hosting_mode": "hosted",
-      "paper_count": 511,
+      "paper_count": 512,
       "profile_path": "/u/davegoel/",
       "scholar_url": "https://scholar.google.com/citations?user=9O2t-MoAAAAJ",
       "arxiv_url": "https://arxiv.org/a/goel_d_2.html",
@@ -37,8 +37,172 @@
       "external_works": []
     }
   ],
-  "paper_count": 511,
+  "paper_count": 512,
   "papers": [
+    {
+      "master_id": "LTHJV.NZZDV",
+      "user": "davegoel",
+      "lifecycle_state": "ACTIVE",
+      "author": "Dave Goel",
+      "authors": [
+        {
+          "name": "Dave Goel",
+          "orcid": "0009-0008-7568-1943",
+          "handle": "davegoel"
+        }
+      ],
+      "orcid": "0009-0008-7568-1943",
+      "title": "High-Dimensional Drums of Any Shape Obey Pólya's (1954) Conjecture at Every Tone up to a Superexponential Rank",
+      "abstract": "For every open set of finite positive volume in ℝ^d, we prove the strict Dirichlet Pólya inequality for every eigenvalue of index at most (1.825 √d)^d when d is sufficiently large. The dimension threshold is independent of the set. In the same large dimensions, for bounded convex domains we obtain all indices through (c d)^d for an absolute constant c > 0. More generally, if a bounded open set has convex or empty parallel sections of dimension 1 ≤ m < d almost everywhere, we obtain (c √(d m))^d indices. We use operator-valued Lieb–Thirring inequalities and monotonicity of normalized Riesz means to reduce the count to heat traces on random affine sections. Fix 1 ≤ p < d. In a uniformly random p-plane we take finitely many displacements whose conditional law in orthonormal coordinates of that plane is centered jointly Gaussian with covariance blocks Q_{ij} I_p, where Q is a fixed positive semidefinite matrix and I_p is the identity matrix. We prove that the equal-volume ball maximizes the mean overlap for all open sets of finite positive volume if and only if rank Q ≤ d. Applying this to a Brownian bridge gives a limiting upper bound expressed by a one-dimensional Airy heat trace. Without operator-valued Lieb–Thirring inequalities we obtain the first (1.423 √d)^d eigenvalues in general, and the ranges (c d)^d and (c √(d m))^d stated above for convex sets and convex sections remain. This work was done with the assistance of AI tools under the author's supervision and steer; the author takes full responsibility for all contents.",
+      "category": "Mathematics",
+      "discipline": "Mathematics",
+      "latest_version": "MV1",
+      "version_count": 1,
+      "first_date": "2026-12-26T10:35:22Z",
+      "latest_date": "2026-12-26T10:35:22Z",
+      "published_date": "2026-12-26",
+      "pdf_url": "https://mathpreprints.org/LTHJV.NZZDV/v1.pdf",
+      "versions": [
+        {
+          "orig_version": "v1",
+          "version": "MV1",
+          "earliest_utc": "2026-12-26 10:35 UTC",
+          "earliest_utc_iso": "2026-12-26T10:35:22Z",
+          "earliest_source": "Zenodo",
+          "date": "2026-12-26",
+          "pdf_url": "https://mathpreprints.org/LTHJV.NZZDV/v1.pdf",
+          "lean4": false,
+          "lean4_status": "none",
+          "note": "",
+          "zenodo_record_id": "25653674",
+          "zenodo_url": "https://zenodo.org/records/25653674",
+          "github_tag": "",
+          "github_tag_url": "https://github.com/david44hello/paper_polya_initial_ranks_high_dimension",
+          "hexagon_status": "NONE",
+          "palomar_id": "",
+          "platforms": {
+            "mathfolio": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://mathpreprints.org/LTHJV.NZZDV/mv1/",
+              "utc": "2026-12-26 10:41 UTC",
+              "has_pdf": true
+            },
+            "github": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://github.com/david44hello/paper_polya_initial_ranks_high_dimension",
+              "tag": "",
+              "utc": ""
+            },
+            "zenodo": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://zenodo.org/records/25653674",
+              "record_id": "25653674",
+              "doi": "10.5281/zenodo.25653674",
+              "version": "v1",
+              "utc": "2026-12-26 10:35 UTC"
+            },
+            "hexagon": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "version": "",
+              "utc": ""
+            },
+            "palomar": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "utc": ""
+            }
+          },
+          "version_slug": "mv1",
+          "authors": [
+            {
+              "name": "Dave Goel",
+              "orcid": "0009-0008-7568-1943",
+              "handle": "davegoel"
+            }
+          ],
+          "pdf_sha256": "2066c1ec448e2500f8a36e14c1852f8e1b7c91e2b39697c74439aa4ad7047e4f",
+          "pdf_bytes": 470031,
+          "proofs": {
+            "has_proofs": true,
+            "sha256sums_url": "https://mathpreprints.org/LTHJV.NZZDV/proofs/v1/SHA256SUMS.txt",
+            "tsr_url": "https://mathpreprints.org/LTHJV.NZZDV/proofs/v1/polya_initial_ranks_high_dimension_v1.pdf.tsr",
+            "tsr_sums_url": "https://mathpreprints.org/LTHJV.NZZDV/proofs/v1/SHA256SUMS.txt.tsr",
+            "ots_url": "https://mathpreprints.org/LTHJV.NZZDV/proofs/v1/polya_initial_ranks_high_dimension_v1.pdf.ots",
+            "ots_sums_url": "https://mathpreprints.org/LTHJV.NZZDV/proofs/v1/SHA256SUMS.txt.ots",
+            "proof_doc_url": "https://mathpreprints.org/LTHJV.NZZDV/proofs/v1/TIMESTAMP_PROOF.md",
+            "github_timestamps_url": "https://github.com/david44hello/paper_polya_initial_ranks_high_dimension/tree/main/timestamps/v1",
+            "files": [
+              "SHA256SUMS.txt",
+              "SHA256SUMS.txt.ots",
+              "SHA256SUMS.txt.tsr",
+              "TIMESTAMP_PROOF.md",
+              "TIMESTAMP_PROOF.txt",
+              "polya_initial_ranks_high_dimension_v1.pdf.ots",
+              "polya_initial_ranks_high_dimension_v1.pdf.tsr"
+            ]
+          }
+        }
+      ],
+      "mirrors": {
+        "master": {
+          "version": "MV1",
+          "url": "https://mathfolio.org/LTHJV.NZZDV",
+          "status": "Master",
+          "pdf_url": "https://mathpreprints.org/LTHJV.NZZDV/v1.pdf"
+        },
+        "zenodo": {
+          "version": "MV1",
+          "doi": "10.5281/zenodo.25653673",
+          "record_id": "25653674",
+          "url": "https://doi.org/10.5281/zenodo.25653673",
+          "status": "Live (MV1)"
+        },
+        "github": {
+          "repo": "david44hello/paper_polya_initial_ranks_high_dimension",
+          "version": "MV1",
+          "tag": "MV1",
+          "url": "https://github.com/david44hello/paper_polya_initial_ranks_high_dimension",
+          "status": "Live (MV1)"
+        },
+        "hexagon": {
+          "id": "",
+          "version": "",
+          "url": "",
+          "status": "Not on Hexagon"
+        },
+        "palomar": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "arxiv": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "lean4": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "summary": "",
+          "url": ""
+        },
+        "lean": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "url": ""
+        }
+      }
+    },
     {
       "master_id": "RMSBK.DPWTN",
       "user": "davegoel",
@@ -2625,7 +2789,7 @@
           "zenodo_url": "https://zenodo.org/records/25652174",
           "github_tag": "v2",
           "github_tag_url": "https://github.com/david44hello/paper_biharmonic_hypersurfaces/tree/v2",
-          "hexagon_status": "QUEUED",
+          "hexagon_status": "MODERATION",
           "palomar_id": "",
           "platforms": {
             "mathfolio": {
@@ -2653,7 +2817,7 @@
             },
             "hexagon": {
               "present": false,
-              "status": "QUEUED",
+              "status": "MODERATION",
               "url": "",
               "id": "",
               "version": "",
@@ -2876,7 +3040,7 @@
           "zenodo_url": "https://zenodo.org/records/25653317",
           "github_tag": "v2",
           "github_tag_url": "https://github.com/david44hello/paper_elastic_minimizers_euler_lagrange/tree/v2",
-          "hexagon_status": "QUEUED",
+          "hexagon_status": "MODERATION",
           "palomar_id": "",
           "platforms": {
             "mathfolio": {
@@ -2904,7 +3068,7 @@
             },
             "hexagon": {
               "present": false,
-              "status": "QUEUED",
+              "status": "MODERATION",
               "url": "",
               "id": "",
               "version": "",
@@ -3578,16 +3742,87 @@
       ],
       "orcid": "0009-0008-7568-1943",
       "title": "Every Time-Preserving Conjugacy Between Smooth Contact Anosov Flows Is Smooth",
-      "abstract": "Every time-preserving topological conjugacy of smooth Anosov Reeb flows on closed manifolds is a smooth diffeomorphism preserving the contact forms. No pinching or regularity of the Anosov splitting beyond that supplied by hyperbolicity is required. At each periodic orbit we extract a stationary value from the temporal function of stable and unstable plaques. Successive symplectic changes of coordinates recover the two axis maps even when the return map has resonances or Jordan blocks. Interpolation on plaques centered on a single periodic orbit gives derivative bounds independent of the orbit. As a consequence, the marked length spectrum of a closed negatively curved Riemannian manifold determines its Liouville current and its Riemannian volume. This work was done with the assistance of AI tools under the author's supervision and steer; the author takes full responsibility for all contents.",
+      "abstract": "Every time-preserving topological conjugacy of smooth Anosov Reeb flows on closed manifolds is a smooth diffeomorphism preserving the contact forms. No pinching or regularity of the Anosov splitting beyond that supplied by hyperbolicity is required. At each periodic orbit we extract a stationary value from the temporal function of stable and unstable plaques. Successive symplectic changes of coordinates recover the two axis maps even when the return map has resonances or Jordan blocks. Interpolation on plaques centered on a single periodic orbit gives derivative bounds independent of the orbit. As a consequence, the marked length spectrum of a closed negatively curved Riemannian manifold determines its Liouville current and its Riemannian volume.",
       "category": "Mathematics",
       "discipline": "Mathematics",
-      "latest_version": "MV1",
-      "version_count": 1,
+      "latest_version": "MV2",
+      "version_count": 2,
       "first_date": "2026-12-26T03:35:41Z",
-      "latest_date": "2026-12-26T03:35:41Z",
+      "latest_date": "2026-12-26T10:40:39Z",
       "published_date": "2026-12-26",
-      "pdf_url": "https://mathpreprints.org/JXVKW.SJWNG/v1.pdf",
+      "pdf_url": "https://mathpreprints.org/JXVKW.SJWNG/v2.pdf",
       "versions": [
+        {
+          "orig_version": "v2",
+          "version": "MV2",
+          "earliest_utc": "2026-12-26 10:40 UTC",
+          "earliest_utc_iso": "2026-12-26T10:40:39Z",
+          "earliest_source": "Zenodo",
+          "date": "2026-12-26",
+          "pdf_url": "https://mathpreprints.org/JXVKW.SJWNG/v2.pdf",
+          "lean4": true,
+          "lean4_status": "verified",
+          "note": "",
+          "zenodo_record_id": "25653706",
+          "zenodo_url": "https://zenodo.org/records/25653706",
+          "github_tag": "v2",
+          "github_tag_url": "https://github.com/david44hello/paper_smooth_conjugacy_contact_anosov_flows/tree/v2",
+          "hexagon_status": "QUEUED",
+          "palomar_id": "",
+          "platforms": {
+            "mathfolio": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://mathpreprints.org/JXVKW.SJWNG/mv2/",
+              "utc": "2026-12-26 10:40 UTC",
+              "has_pdf": true
+            },
+            "github": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://github.com/david44hello/paper_smooth_conjugacy_contact_anosov_flows/tree/v2",
+              "tag": "v2",
+              "utc": ""
+            },
+            "zenodo": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://zenodo.org/records/25653706",
+              "record_id": "25653706",
+              "doi": "10.5281/zenodo.25653706",
+              "version": "v2",
+              "utc": "2026-12-26 10:40 UTC"
+            },
+            "hexagon": {
+              "present": false,
+              "status": "QUEUED",
+              "url": "",
+              "id": "",
+              "version": "",
+              "utc": ""
+            },
+            "palomar": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "utc": ""
+            }
+          },
+          "version_slug": "mv2",
+          "authors": [
+            {
+              "name": "Dave Goel",
+              "orcid": "0009-0008-7568-1943",
+              "handle": "davegoel"
+            }
+          ],
+          "pdf_sha256": "e4a91a158eb7d9814c8b780acf994c29ca749514a91a4a6ff9c68268022faae7",
+          "pdf_bytes": 417647,
+          "proofs": {
+            "has_proofs": false
+          }
+        },
         {
           "orig_version": "v1",
           "version": "MV1",
@@ -3678,24 +3913,24 @@
       ],
       "mirrors": {
         "master": {
-          "version": "MV1",
+          "version": "MV2",
           "url": "https://mathfolio.org/JXVKW.SJWNG",
           "status": "Master",
-          "pdf_url": "https://mathpreprints.org/JXVKW.SJWNG/v1.pdf"
+          "pdf_url": "https://mathpreprints.org/JXVKW.SJWNG/v2.pdf"
         },
         "zenodo": {
-          "version": "MV1",
+          "version": "MV2",
           "doi": "10.5281/zenodo.25645755",
-          "record_id": "25645756",
+          "record_id": "25653706",
           "url": "https://doi.org/10.5281/zenodo.25645755",
-          "status": "Live (MV1)"
+          "status": "Live (MV2)"
         },
         "github": {
           "repo": "david44hello/paper_smooth_conjugacy_contact_anosov_flows",
-          "version": "MV1",
-          "tag": "MV1",
+          "version": "MV2",
+          "tag": "v2",
           "url": "https://github.com/david44hello/paper_smooth_conjugacy_contact_anosov_flows",
-          "status": "Live (MV1)"
+          "status": "Live (MV2)"
         },
         "hexagon": {
           "id": "",
@@ -3714,17 +3949,17 @@
           "status": ""
         },
         "lean4": {
-          "status": "NONE",
-          "verified": false,
-          "label": "",
-          "summary": "",
-          "url": ""
+          "status": "VERIFIED",
+          "verified": true,
+          "label": "Lean 4",
+          "summary": "Lean 4 verified (2 checked statements)",
+          "url": "https://github.com/david44hello/paper_smooth_conjugacy_contact_anosov_flows"
         },
         "lean": {
-          "status": "NONE",
-          "verified": false,
-          "label": "",
-          "url": ""
+          "status": "VERIFIED",
+          "verified": true,
+          "label": "Lean 4 verified (2 checked statements)",
+          "url": "https://github.com/david44hello/paper_smooth_conjugacy_contact_anosov_flows"
         }
       }
     },
@@ -4157,16 +4392,87 @@
       ],
       "orcid": "0009-0008-7568-1943",
       "title": "Every Periodic Planar Triangulation Admits a Fixed Linear Chart for Cardy's Formula in Fair Site Percolation",
-      "abstract": "For each doubly periodic planar triangulation, we prove that a single orientation-preserving real-linear change of coordinates gives Cardy's crossing formula in the scaling limit of independent fair site percolation. The chart is determined by stationary microscopic energies. In this chart the exploration interface, the loop collection and the quad-crossing configuration each converge in law along the full sequence of mesh sizes tending to zero. The new estimate controls the squared norm of a weighted orthogonal field on rims leaving a disk, even after maximizing over exterior colorings. We obtain bounds of every finite order. The proof represents a deep excursion of a rim, up to its exact directed edges in a smaller disk, using two fans on a sphere. Three-arm estimates control failure of this representation in a collar independent of the smaller disks used in a recursion. This eliminates the possible loss of energy on rare configurations in the previously known subsequential limits. This work was done with the assistance of AI tools under the author's supervision and steer; the author takes full responsibility for all contents.",
+      "abstract": "For each doubly periodic planar triangulation, we prove that a single orientation-preserving real-linear change of coordinates gives Cardy's crossing formula in the scaling limit of independent fair site percolation. The chart is determined by stationary microscopic energies. In this chart the exploration interface, the loop collection and the quad-crossing configuration each converge in law along the full sequence of mesh sizes tending to zero. The new estimate controls the squared norm of a weighted orthogonal field on rims leaving a disk, even after maximizing over exterior colorings. We obtain bounds of every finite order. The proof represents a deep excursion of a rim, up to its exact directed edges in a smaller disk, using two fans on a sphere. Three-arm estimates control failure of this representation in a collar independent of the smaller disks used in a recursion. This eliminates the possible loss of energy on rare configurations in the previously known subsequential limits.",
       "category": "Mathematics",
       "discipline": "Mathematics",
-      "latest_version": "MV1",
-      "version_count": 1,
+      "latest_version": "MV2",
+      "version_count": 2,
       "first_date": "2026-12-26T02:16:27Z",
-      "latest_date": "2026-12-26T02:16:27Z",
+      "latest_date": "2026-12-26T10:27:52Z",
       "published_date": "2026-12-26",
-      "pdf_url": "https://mathpreprints.org/VGXSN.GLHZX/v1.pdf",
+      "pdf_url": "https://mathpreprints.org/VGXSN.GLHZX/v2.pdf",
       "versions": [
+        {
+          "orig_version": "v2",
+          "version": "MV2",
+          "earliest_utc": "2026-12-26 10:27 UTC",
+          "earliest_utc_iso": "2026-12-26T10:27:52Z",
+          "earliest_source": "Zenodo",
+          "date": "2026-12-26",
+          "pdf_url": "https://mathpreprints.org/VGXSN.GLHZX/v2.pdf",
+          "lean4": true,
+          "lean4_status": "verified",
+          "note": "",
+          "zenodo_record_id": "25653072",
+          "zenodo_url": "https://zenodo.org/records/25653072",
+          "github_tag": "v2",
+          "github_tag_url": "https://github.com/david44hello/paper_fixed_linear_chart_percolation_triangulations/tree/v2",
+          "hexagon_status": "MODERATION",
+          "palomar_id": "",
+          "platforms": {
+            "mathfolio": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://mathpreprints.org/VGXSN.GLHZX/mv2/",
+              "utc": "2026-12-26 10:27 UTC",
+              "has_pdf": true
+            },
+            "github": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://github.com/david44hello/paper_fixed_linear_chart_percolation_triangulations/tree/v2",
+              "tag": "v2",
+              "utc": ""
+            },
+            "zenodo": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://zenodo.org/records/25653072",
+              "record_id": "25653072",
+              "doi": "10.5281/zenodo.25653072",
+              "version": "v2",
+              "utc": "2026-12-26 10:27 UTC"
+            },
+            "hexagon": {
+              "present": false,
+              "status": "MODERATION",
+              "url": "",
+              "id": "",
+              "version": "",
+              "utc": ""
+            },
+            "palomar": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "utc": ""
+            }
+          },
+          "version_slug": "mv2",
+          "authors": [
+            {
+              "name": "Dave Goel",
+              "orcid": "0009-0008-7568-1943",
+              "handle": "davegoel"
+            }
+          ],
+          "pdf_sha256": "3546f6c4a700293789fe8b1e8895f4bb109ae80c6dfd481fffba76b565576aca",
+          "pdf_bytes": 388936,
+          "proofs": {
+            "has_proofs": false
+          }
+        },
         {
           "orig_version": "v1",
           "version": "MV1",
@@ -4257,24 +4563,24 @@
       ],
       "mirrors": {
         "master": {
-          "version": "MV1",
+          "version": "MV2",
           "url": "https://mathfolio.org/VGXSN.GLHZX",
           "status": "Master",
-          "pdf_url": "https://mathpreprints.org/VGXSN.GLHZX/v1.pdf"
+          "pdf_url": "https://mathpreprints.org/VGXSN.GLHZX/v2.pdf"
         },
         "zenodo": {
-          "version": "MV1",
+          "version": "MV2",
           "doi": "10.5281/zenodo.25644995",
-          "record_id": "25644996",
+          "record_id": "25653072",
           "url": "https://doi.org/10.5281/zenodo.25644995",
-          "status": "Live (MV1)"
+          "status": "Live (MV2)"
         },
         "github": {
           "repo": "david44hello/paper_fixed_linear_chart_percolation_triangulations",
-          "version": "MV1",
-          "tag": "MV1",
+          "version": "MV2",
+          "tag": "v2",
           "url": "https://github.com/david44hello/paper_fixed_linear_chart_percolation_triangulations",
-          "status": "Live (MV1)"
+          "status": "Live (MV2)"
         },
         "hexagon": {
           "id": "",
@@ -4293,17 +4599,17 @@
           "status": ""
         },
         "lean4": {
-          "status": "NONE",
-          "verified": false,
-          "label": "",
-          "summary": "",
-          "url": ""
+          "status": "VERIFIED",
+          "verified": true,
+          "label": "Lean 4",
+          "summary": "Lean 4 verified (6 checked statements)",
+          "url": "https://github.com/david44hello/paper_fixed_linear_chart_percolation_triangulations"
         },
         "lean": {
-          "status": "NONE",
-          "verified": false,
-          "label": "",
-          "url": ""
+          "status": "VERIFIED",
+          "verified": true,
+          "label": "Lean 4 verified (6 checked statements)",
+          "url": "https://github.com/david44hello/paper_fixed_linear_chart_percolation_triangulations"
         }
       }
     },
@@ -4346,7 +4652,7 @@
           "zenodo_url": "https://zenodo.org/records/25651595",
           "github_tag": "v2",
           "github_tag_url": "https://github.com/david44hello/paper_finite_stefan_boltzmann/tree/v2",
-          "hexagon_status": "QUEUED",
+          "hexagon_status": "MODERATION",
           "palomar_id": "",
           "platforms": {
             "mathfolio": {
@@ -4374,7 +4680,7 @@
             },
             "hexagon": {
               "present": false,
-              "status": "QUEUED",
+              "status": "MODERATION",
               "url": "",
               "id": "",
               "version": "",
@@ -21114,7 +21420,7 @@
           "zenodo_url": "https://zenodo.org/records/25652973",
           "github_tag": "v2",
           "github_tag_url": "https://github.com/david44hello/paper_minimal-submanifolds-density-equidistribution/tree/v2",
-          "hexagon_status": "QUEUED",
+          "hexagon_status": "MODERATION",
           "palomar_id": "",
           "platforms": {
             "mathfolio": {
@@ -21142,7 +21448,7 @@
             },
             "hexagon": {
               "present": false,
-              "status": "QUEUED",
+              "status": "MODERATION",
               "url": "",
               "id": "",
               "version": "",
