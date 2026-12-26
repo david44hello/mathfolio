@@ -98,9 +98,16 @@
               <span class="card-heading-note">Self-contained verification artifacts for MV1</span>
             </div>
             <div class="sha256-panel"><div><div class="proof-strip-label">PDF SHA-256 (v1.pdf · 554,130 bytes (541 KB))</div><div class="sha256-code">c8eda6eca9e89afaa7ad06ff0f43d433ceea3637ed0659d0a958842a86c97fab</div></div><button class="btn btn-sm" type="button" data-copy-text="c8eda6eca9e89afaa7ad06ff0f43d433ceea3637ed0659d0a958842a86c97fab">Copy SHA-256</button></div>
+<div class="proof-downloads-grid"><a class="btn btn-sm" href="../proofs/v1/polya_lipschitz_high_frequency_v1.pdf.tsr" download>Download RFC 3161 (.tsr)</a><a class="btn btn-sm" href="../proofs/v1/SHA256SUMS.txt.tsr" download>Download SHA256SUMS.tsr</a><a class="btn btn-sm" href="../proofs/v1/polya_lipschitz_high_frequency_v1.pdf.ots" download>Download Bitcoin OTS (.ots)</a><a class="btn btn-sm" href="../proofs/v1/SHA256SUMS.txt.ots" download>Download SHA256SUMS.ots</a><a class="btn btn-sm" href="../proofs/v1/SHA256SUMS.txt" target="_blank" rel="noopener noreferrer">View SHA256SUMS.txt</a><a class="btn btn-sm" href="../proofs/v1/TIMESTAMP_PROOF.md" target="_blank" rel="noopener noreferrer">Read TIMESTAMP_PROOF.txt</a><a class="btn btn-sm" href="https://github.com/david44hello/paper_polya_lipschitz_high_frequency/tree/main/timestamps/v1" target="_blank" rel="noopener noreferrer">GitHub timestamps/ ↗</a></div>
 <p class="verify-heading">Offline Verification Commands</p>
 <pre class="citation-box" id="verify-cmds"># 1. Verify PDF SHA-256 digest (v1.pdf)
-echo &quot;c8eda6eca9e89afaa7ad06ff0f43d433ceea3637ed0659d0a958842a86c97fab  v1.pdf&quot; | sha256sum -c -</pre>
+sha256sum -c SHA256SUMS.txt
+
+# 2. Verify RFC 3161 trusted timestamp token (DigiCert / FreeTSA CA bundle)
+openssl ts -verify -in polya_lipschitz_high_frequency_v1.pdf.tsr -data v1.pdf -CAfile /etc/ssl/certs/ca-certificates.crt
+
+# 3. Verify Bitcoin OpenTimestamps anchor (requires opentimestamps-client)
+ots verify polya_lipschitz_high_frequency_v1.pdf.ots</pre>
 <button class="btn btn-sm" type="button" data-copy-target="verify-cmds">Copy verification commands</button>
           </section>
 

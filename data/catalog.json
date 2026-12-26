@@ -1,7 +1,7 @@
 {
   "site_name": "MathPreprints",
   "domain": "mathpreprints.org",
-  "generated_utc": "2026-12-26T11:51:40Z",
+  "generated_utc": "2026-12-26T12:27:47Z",
   "users": [
     {
       "username": "davegoel",
@@ -295,7 +295,23 @@
           "pdf_sha256": "c8eda6eca9e89afaa7ad06ff0f43d433ceea3637ed0659d0a958842a86c97fab",
           "pdf_bytes": 554130,
           "proofs": {
-            "has_proofs": false
+            "has_proofs": true,
+            "sha256sums_url": "https://mathpreprints.org/CFSWV.JFFWN/proofs/v1/SHA256SUMS.txt",
+            "tsr_url": "https://mathpreprints.org/CFSWV.JFFWN/proofs/v1/polya_lipschitz_high_frequency_v1.pdf.tsr",
+            "tsr_sums_url": "https://mathpreprints.org/CFSWV.JFFWN/proofs/v1/SHA256SUMS.txt.tsr",
+            "ots_url": "https://mathpreprints.org/CFSWV.JFFWN/proofs/v1/polya_lipschitz_high_frequency_v1.pdf.ots",
+            "ots_sums_url": "https://mathpreprints.org/CFSWV.JFFWN/proofs/v1/SHA256SUMS.txt.ots",
+            "proof_doc_url": "https://mathpreprints.org/CFSWV.JFFWN/proofs/v1/TIMESTAMP_PROOF.md",
+            "github_timestamps_url": "https://github.com/david44hello/paper_polya_lipschitz_high_frequency/tree/main/timestamps/v1",
+            "files": [
+              "SHA256SUMS.txt",
+              "SHA256SUMS.txt.ots",
+              "SHA256SUMS.txt.tsr",
+              "TIMESTAMP_PROOF.md",
+              "TIMESTAMP_PROOF.txt",
+              "polya_lipschitz_high_frequency_v1.pdf.ots",
+              "polya_lipschitz_high_frequency_v1.pdf.tsr"
+            ]
           }
         }
       ],
