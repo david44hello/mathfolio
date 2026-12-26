@@ -1,7 +1,7 @@
 {
   "site_name": "MathPreprints",
   "domain": "mathpreprints.org",
-  "generated_utc": "2026-12-26T15:43:12Z",
+  "generated_utc": "2026-12-26T16:07:10Z",
   "users": [
     {
       "username": "davegoel",
@@ -9,7 +9,7 @@
       "orcid": "0009-0008-7568-1943",
       "affiliation": "Independent",
       "hosting_mode": "hosted",
-      "paper_count": 517,
+      "paper_count": 519,
       "profile_path": "/u/davegoel/",
       "scholar_url": "https://scholar.google.com/citations?user=9O2t-MoAAAAJ",
       "arxiv_url": "https://arxiv.org/a/goel_d_2.html",
@@ -37,8 +37,320 @@
       "external_works": []
     }
   ],
-  "paper_count": 517,
+  "paper_count": 519,
   "papers": [
+    {
+      "master_id": "QSCDN.NLBPB",
+      "user": "davegoel",
+      "lifecycle_state": "ACTIVE",
+      "author": "Dave Goel",
+      "authors": [
+        {
+          "name": "Dave Goel",
+          "orcid": "0009-0008-7568-1943",
+          "handle": "davegoel"
+        }
+      ],
+      "orcid": "0009-0008-7568-1943",
+      "title": "At Finite Power, No Hull of Fixed Width Keeps a Lasting Share of a Viscous Wake's Momentum",
+      "abstract": "A propeller that pulls a load, a hovering rotor or a lifting wing leaves momentum and angular momentum behind in its wake, and this costs power. We bound this power from below for rigid or deforming bodies whose motion repeats periodically, directly from the three-dimensional incompressible Euler and Navier-Stokes balances. The wake is compared with a hull made of N equal cells, and we prove that the virtual mass of the hull per unit length converges to that of one periodic cell as N → ∞. Three results follow. First, after any finite number of periods the mean power obeys an exact lower bound in terms of the part of the wake impulse that the hull captures. Second, for an inviscid flow whose vorticity stays in the hull and whose long-time means exist, the bound holds in the limit with the true mean force and torque; for a cylindrical wake it is explicit, and it contains a term for the shaft torque. With the actuator-disk closure it gives the limits of Rankine and Froude and of a hovering rotor. A separate projection on the lift gives, with the lifting-sheet closure, those of Prandtl, Munk and Cone. Third, viscosity sets an obstruction: when the mean power, thrust and dissipation are finite, the force that a hull of fixed width captures tends to zero along a sequence of periods, and it cannot have a nonzero limit. So in the long run no such hull keeps a lasting share of the momentum that the body hands to a viscous fluid. With the closure of Rankine and Froude, the explicit bound lies below the measured power in all 27,463 thrust-producing operating points of the UIUC propeller database; this comparison is an estimate, because the bound is proved for inviscid flow and because the radius and the speed of the far wake were not measured. This work was done with the assistance of AI tools under the author's supervision and steer; the author takes full responsibility for all contents.",
+      "category": "Fluid Dynamics / Hydrodynamic Propulsion / Vortex Mechanics",
+      "discipline": "Physics & Science",
+      "latest_version": "MV1",
+      "version_count": 1,
+      "first_date": "2026-12-26T16:05:18Z",
+      "latest_date": "2026-12-26T16:05:18Z",
+      "published_date": "2026-12-26",
+      "pdf_url": "https://mathpreprints.org/QSCDN.NLBPB/v1.pdf",
+      "versions": [
+        {
+          "orig_version": "v1",
+          "version": "MV1",
+          "earliest_utc": "2026-12-26 16:05 UTC",
+          "earliest_utc_iso": "2026-12-26T16:05:18Z",
+          "earliest_source": "Zenodo",
+          "date": "2026-12-26",
+          "pdf_url": "https://mathpreprints.org/QSCDN.NLBPB/v1.pdf",
+          "lean4": false,
+          "lean4_status": "none",
+          "note": "",
+          "zenodo_record_id": "25660634",
+          "zenodo_url": "https://zenodo.org/records/25660634",
+          "github_tag": "",
+          "github_tag_url": "https://github.com/david44hello/paper_wake_energy_and_propulsion_power",
+          "hexagon_status": "NONE",
+          "palomar_id": "",
+          "platforms": {
+            "mathfolio": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://mathpreprints.org/QSCDN.NLBPB/mv1/",
+              "utc": "2026-12-26 16:06 UTC",
+              "has_pdf": true
+            },
+            "github": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://github.com/david44hello/paper_wake_energy_and_propulsion_power",
+              "tag": "",
+              "utc": ""
+            },
+            "zenodo": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://zenodo.org/records/25660634",
+              "record_id": "25660634",
+              "doi": "10.5281/zenodo.25660634",
+              "version": "v1",
+              "utc": "2026-12-26 16:05 UTC"
+            },
+            "hexagon": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "version": "",
+              "utc": ""
+            },
+            "palomar": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "utc": ""
+            }
+          },
+          "version_slug": "mv1",
+          "authors": [
+            {
+              "name": "Dave Goel",
+              "orcid": "0009-0008-7568-1943",
+              "handle": "davegoel"
+            }
+          ],
+          "pdf_sha256": "bce185f287acbc22bcd9501abf0aebc82e0ae1f5417217edc5226da2c382da06",
+          "pdf_bytes": 637172,
+          "proofs": {
+            "has_proofs": true,
+            "sha256sums_url": "https://mathpreprints.org/QSCDN.NLBPB/proofs/v1/SHA256SUMS.txt",
+            "tsr_url": "https://mathpreprints.org/QSCDN.NLBPB/proofs/v1/wake_energy_and_propulsion_power_v1.pdf.tsr",
+            "tsr_sums_url": "https://mathpreprints.org/QSCDN.NLBPB/proofs/v1/SHA256SUMS.txt.tsr",
+            "ots_url": "https://mathpreprints.org/QSCDN.NLBPB/proofs/v1/wake_energy_and_propulsion_power_v1.pdf.ots",
+            "ots_sums_url": "https://mathpreprints.org/QSCDN.NLBPB/proofs/v1/SHA256SUMS.txt.ots",
+            "proof_doc_url": "https://mathpreprints.org/QSCDN.NLBPB/proofs/v1/TIMESTAMP_PROOF.md",
+            "github_timestamps_url": "https://github.com/david44hello/paper_wake_energy_and_propulsion_power/tree/main/timestamps/v1",
+            "files": [
+              "SHA256SUMS.txt",
+              "SHA256SUMS.txt.ots",
+              "SHA256SUMS.txt.tsr",
+              "TIMESTAMP_PROOF.md",
+              "TIMESTAMP_PROOF.txt",
+              "wake_energy_and_propulsion_power_v1.pdf.ots",
+              "wake_energy_and_propulsion_power_v1.pdf.tsr"
+            ]
+          }
+        }
+      ],
+      "mirrors": {
+        "master": {
+          "version": "MV1",
+          "url": "https://mathfolio.org/QSCDN.NLBPB",
+          "status": "Master",
+          "pdf_url": "https://mathpreprints.org/QSCDN.NLBPB/v1.pdf"
+        },
+        "zenodo": {
+          "version": "MV1",
+          "doi": "10.5281/zenodo.25660633",
+          "record_id": "25660634",
+          "url": "https://doi.org/10.5281/zenodo.25660633",
+          "status": "Live (MV1)"
+        },
+        "github": {
+          "repo": "david44hello/paper_wake_energy_and_propulsion_power",
+          "version": "MV1",
+          "tag": "MV1",
+          "url": "https://github.com/david44hello/paper_wake_energy_and_propulsion_power",
+          "status": "Live (MV1)"
+        },
+        "hexagon": {
+          "id": "",
+          "version": "",
+          "url": "",
+          "status": "Not on Hexagon"
+        },
+        "palomar": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "arxiv": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "lean4": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "summary": "",
+          "url": ""
+        },
+        "lean": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "url": ""
+        }
+      }
+    },
+    {
+      "master_id": "SDCPC.NZFMM",
+      "user": "davegoel",
+      "lifecycle_state": "ACTIVE",
+      "author": "Dave Goel",
+      "authors": [
+        {
+          "name": "Dave Goel",
+          "orcid": "0009-0008-7568-1943",
+          "handle": "davegoel"
+        }
+      ],
+      "orcid": "0009-0008-7568-1943",
+      "title": "Hill's Spherical Vortex Dissipates Less Energy Than Any Rival of Equal Impulse in the Same Ball",
+      "abstract": "How little kinetic energy can a flow in unbounded three-dimensional space have when its hydrodynamic impulse is given, and how little viscous dissipation? We answer both questions exactly for divergence-free velocity fields whose vorticity lies in a prescribed bounded Lipschitz set Ω. When the exterior of Ω is connected and simply connected, the least energy is a quadratic form in the linear and angular impulse, and its matrix is half the inverse of the classical virtual-mass tensor of a rigid body of shape Ω. For tori, knotted tubes and links we find the least energy at given impulse and circulations: the circulations add an inductance term and shift the impulse. The least dissipation at given linear impulse is governed in the same way by the difference between the inertia tensors of a frozen and of an ideal liquid that fills a cavity of shape Ω. On a ball the unique minimizer of the dissipation is Hill's spherical vortex; this extends a theorem of Parker on electric currents. When the angular impulse is prescribed as well, the unique minimizer on a ball is an explicit swirling Hill vortex. For unforced viscous flows, whose vorticity does not stay in a bounded set, two further sharp inequalities replace the support condition by a moment of the vorticity or by a cutoff of the impulse. All these bounds are kinematic: they hold at each instant, without symmetry or steadiness. Together with the energy balance they give lower bounds for the work that sets a viscous fluid in motion. In fourteen three-dimensional Navier-Stokes simulations the two inequalities for spreading vorticity hold in all saved states, and the explicit minimizers reach the least dissipation up to the error of the grid. This work was done with the assistance of AI tools under the author's supervision and steer; the author takes full responsibility for all contents.",
+      "category": "Fluid Dynamics / Hydrodynamic Propulsion / Vortex Mechanics",
+      "discipline": "Physics & Science",
+      "latest_version": "MV1",
+      "version_count": 1,
+      "first_date": "2026-12-26T16:00:19Z",
+      "latest_date": "2026-12-26T16:00:19Z",
+      "published_date": "2026-12-26",
+      "pdf_url": "https://mathpreprints.org/SDCPC.NZFMM/v1.pdf",
+      "versions": [
+        {
+          "orig_version": "v1",
+          "version": "MV1",
+          "earliest_utc": "2026-12-26 16:00 UTC",
+          "earliest_utc_iso": "2026-12-26T16:00:19Z",
+          "earliest_source": "Zenodo",
+          "date": "2026-12-26",
+          "pdf_url": "https://mathpreprints.org/SDCPC.NZFMM/v1.pdf",
+          "lean4": false,
+          "lean4_status": "none",
+          "note": "",
+          "zenodo_record_id": "25660632",
+          "zenodo_url": "https://zenodo.org/records/25660632",
+          "github_tag": "",
+          "github_tag_url": "https://github.com/david44hello/paper_least_energy_and_dissipation_at_given_impulse",
+          "hexagon_status": "NONE",
+          "palomar_id": "",
+          "platforms": {
+            "mathfolio": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://mathpreprints.org/SDCPC.NZFMM/mv1/",
+              "utc": "2026-12-26 16:06 UTC",
+              "has_pdf": true
+            },
+            "github": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://github.com/david44hello/paper_least_energy_and_dissipation_at_given_impulse",
+              "tag": "",
+              "utc": ""
+            },
+            "zenodo": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://zenodo.org/records/25660632",
+              "record_id": "25660632",
+              "doi": "10.5281/zenodo.25660632",
+              "version": "v1",
+              "utc": "2026-12-26 16:00 UTC"
+            },
+            "hexagon": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "version": "",
+              "utc": ""
+            },
+            "palomar": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "utc": ""
+            }
+          },
+          "version_slug": "mv1",
+          "authors": [
+            {
+              "name": "Dave Goel",
+              "orcid": "0009-0008-7568-1943",
+              "handle": "davegoel"
+            }
+          ],
+          "pdf_sha256": "be8b62bbed9f6f658486a8c5b14477070d2f3db29f22a2222cc69e17be62f618",
+          "pdf_bytes": 688316,
+          "proofs": {
+            "has_proofs": false
+          }
+        }
+      ],
+      "mirrors": {
+        "master": {
+          "version": "MV1",
+          "url": "https://mathfolio.org/SDCPC.NZFMM",
+          "status": "Master",
+          "pdf_url": "https://mathpreprints.org/SDCPC.NZFMM/v1.pdf"
+        },
+        "zenodo": {
+          "version": "MV1",
+          "doi": "10.5281/zenodo.25660631",
+          "record_id": "25660632",
+          "url": "https://doi.org/10.5281/zenodo.25660631",
+          "status": "Live (MV1)"
+        },
+        "github": {
+          "repo": "david44hello/paper_least_energy_and_dissipation_at_given_impulse",
+          "version": "MV1",
+          "tag": "MV1",
+          "url": "https://github.com/david44hello/paper_least_energy_and_dissipation_at_given_impulse",
+          "status": "Live (MV1)"
+        },
+        "hexagon": {
+          "id": "",
+          "version": "",
+          "url": "",
+          "status": "Not on Hexagon"
+        },
+        "palomar": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "arxiv": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "lean4": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "summary": "",
+          "url": ""
+        },
+        "lean": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "url": ""
+        }
+      }
+    },
     {
       "master_id": "RKNBT.DBSJV",
       "user": "davegoel",
