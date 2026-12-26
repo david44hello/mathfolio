@@ -1,7 +1,7 @@
 {
   "site_name": "MathPreprints",
   "domain": "mathpreprints.org",
-  "generated_utc": "2026-12-26T20:41:22Z",
+  "generated_utc": "2026-12-26T21:05:43Z",
   "users": [
     {
       "username": "davegoel",
@@ -9,7 +9,7 @@
       "orcid": "0009-0008-7568-1943",
       "affiliation": "Independent",
       "hosting_mode": "hosted",
-      "paper_count": 527,
+      "paper_count": 526,
       "profile_path": "/u/davegoel/",
       "scholar_url": "https://scholar.google.com/citations?user=9O2t-MoAAAAJ",
       "arxiv_url": "https://arxiv.org/a/goel_d_2.html",
@@ -37,7 +37,7 @@
       "external_works": []
     }
   ],
-  "paper_count": 527,
+  "paper_count": 526,
   "papers": [
     {
       "master_id": "MQJSZ.MJSZH",
@@ -370,7 +370,7 @@
     {
       "master_id": "QVTJG.JHSFC",
       "user": "davegoel",
-      "lifecycle_state": "ACTIVE",
+      "lifecycle_state": "MERGED",
       "author": "Dave Goel",
       "authors": [
         {
@@ -529,6 +529,11 @@
           "label": "",
           "url": ""
         }
+      },
+      "folded_into": {
+        "title": "A Positive Fraction of Every Drum's Modes Obeys Pólya's (1954) Conjecture, and So Do All Riesz Means from Order 19/20",
+        "url": "https://doi.org/10.5281/zenodo.25660977",
+        "mathfolio_id": "XFBNG.VBRMG"
       }
     },
     {
@@ -1201,16 +1206,103 @@
       ],
       "orcid": "0009-0008-7568-1943",
       "title": "A Positive Fraction of Every Drum's Modes Obeys Pólya's (1954) Conjecture, and So Do All Riesz Means from Order 19/20",
-      "abstract": "Pólya conjectured in 1954 that the number of Dirichlet eigenvalues of a domain up to any energy is at most the leading term of Weyl's law. Riesz means of order σ replace this count by the sum of the powers (E − λ_j)_+^σ over the eigenvalues λ_j through the energy E, counting ties at order zero, so the conjecture is the case σ = 0, and the corresponding sharp bound is classical for σ ≥ 1. For every open set of finite positive volume in every dimension, we prove this bound with strict inequality for every real order σ ≥ 19/20 at every positive energy. In dimensions at least two we also prove the stronger comparison with the Riesz means of the sequence of Weyl's predictions for the individual eigenvalues, throughout this range. In these dimensions each interval of ranks [N, 16N], N ≥ 2^24, contains at least N/3200 ranks satisfying Pólya's individual eigenvalue bound with a quantitative gain. They occur in blocks of at least N^(1 − 1/d)/1280 consecutive ranks, where d is the dimension. On an energy interval starting at the Weyl prediction of each of these ranks, the strict discrete comparison holds simultaneously at all real orders σ ≥ 0, including the count. The conjecture for every individual eigenvalue remains open. For σ ≥ 1 the deficit in the sharp bound, in units of volume, lies between one and seven times the expected loss of Dirichlet heat content at an exponentially distributed time, whose mean depends only on energy, dimension and order. The lower bound grows when a slit of positive capacity and volume zero is removed. For every nonnegative order the absolute value of this deficit is at most a universal multiple of the heat loss. In the proof a phase estimate for a Fourier commutator controls the excess of the eigenvalue count above the Weyl term by the deficit at order one. Truncating the weight of the Riesz integral on a scale depending on the dimension then gives the orders from 19/20 to one. A second phase comparison with free ends bounds the count from below and gives the positive fraction of individual ranks. This work was done with the assistance of AI tools under the author's supervision and steer; the author takes full responsibility for all...",
+      "abstract": "Pólya conjectured in 1954 that the number of Dirichlet eigenvalues up to any energy is at most the leading term of Weyl's law. Riesz means sum positive powers of the differences between that energy and the eigenvalues below it. We prove the sharp upper bound with strict inequality for every real order from 19/20 onward, at every positive energy, on every open set of finite positive volume in every dimension. In dimensions at least two we also bound these means by the corresponding sums for the individual Weyl predictions. In each interval from a sufficiently large rank to sixteen times that rank, a positive fraction of these eigenvalues exceed their predictions in long consecutive blocks. Our proof compares the spectral deficit with the amount of heat lost through the boundary. For such sets of finite perimeter in dimensions at least two, we determine when the perimeter gives the exact second term of the heat trace and of the Riesz means. Equality in the limiting boundary correction at a single positive order implies equality at every positive order and for both heat trace and heat content. The criterion measures the capacity of the part of the complement where a Gaussian average of the indicator of the set exceeds one half by any fixed margin between zero and one half. The conjecture for every individual eigenvalue remains open. This work was done with the assistance of AI tools under the author's supervision and steer; the author takes full responsibility for all contents.",
       "category": "Mathematics",
       "discipline": "Mathematics",
-      "latest_version": "MV1",
-      "version_count": 1,
+      "latest_version": "MV2",
+      "version_count": 2,
       "first_date": "2026-12-26T16:10:19Z",
-      "latest_date": "2026-12-26T16:10:19Z",
+      "latest_date": "2026-12-26T20:58:56Z",
       "published_date": "2026-12-26",
-      "pdf_url": "https://mathpreprints.org/XFBNG.VBRMG/v1.pdf",
+      "pdf_url": "https://mathpreprints.org/XFBNG.VBRMG/v2.pdf",
       "versions": [
+        {
+          "orig_version": "v2",
+          "version": "MV2",
+          "earliest_utc": "2026-12-26 20:58 UTC",
+          "earliest_utc_iso": "2026-12-26T20:58:56Z",
+          "earliest_source": "Zenodo",
+          "date": "2026-12-26",
+          "pdf_url": "https://mathpreprints.org/XFBNG.VBRMG/v2.pdf",
+          "lean4": false,
+          "lean4_status": "none",
+          "note": "",
+          "zenodo_record_id": "25666736",
+          "zenodo_url": "https://zenodo.org/records/25666736",
+          "github_tag": "v2",
+          "github_tag_url": "https://github.com/david44hello/paper_riesz_means_below_order_one/tree/v2",
+          "hexagon_status": "NONE",
+          "palomar_id": "",
+          "platforms": {
+            "mathfolio": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://mathpreprints.org/XFBNG.VBRMG/mv2/",
+              "utc": "2026-12-26 20:58 UTC",
+              "has_pdf": true
+            },
+            "github": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://github.com/david44hello/paper_riesz_means_below_order_one/tree/v2",
+              "tag": "v2",
+              "utc": ""
+            },
+            "zenodo": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://zenodo.org/records/25666736",
+              "record_id": "25666736",
+              "doi": "10.5281/zenodo.25666736",
+              "version": "v2",
+              "utc": "2026-12-26 20:58 UTC"
+            },
+            "hexagon": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "version": "",
+              "utc": ""
+            },
+            "palomar": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "utc": ""
+            }
+          },
+          "version_slug": "mv2",
+          "authors": [
+            {
+              "name": "Dave Goel",
+              "orcid": "0009-0008-7568-1943",
+              "handle": "davegoel"
+            }
+          ],
+          "pdf_sha256": "15100a5b611c38ad741b9da44b2c29f218c78204b799b2ea52dbc92dbfc7b9e5",
+          "pdf_bytes": 594509,
+          "proofs": {
+            "has_proofs": true,
+            "sha256sums_url": "https://mathpreprints.org/XFBNG.VBRMG/proofs/v2/SHA256SUMS.txt",
+            "tsr_url": "https://mathpreprints.org/XFBNG.VBRMG/proofs/v2/riesz_means_below_order_one_v2.pdf.tsr",
+            "tsr_sums_url": "https://mathpreprints.org/XFBNG.VBRMG/proofs/v2/SHA256SUMS.txt.tsr",
+            "ots_url": "https://mathpreprints.org/XFBNG.VBRMG/proofs/v2/riesz_means_below_order_one_v2.pdf.ots",
+            "ots_sums_url": "https://mathpreprints.org/XFBNG.VBRMG/proofs/v2/SHA256SUMS.txt.ots",
+            "proof_doc_url": "https://mathpreprints.org/XFBNG.VBRMG/proofs/v2/TIMESTAMP_PROOF.md",
+            "github_timestamps_url": "https://github.com/david44hello/paper_riesz_means_below_order_one/tree/main/timestamps/v2",
+            "files": [
+              "SHA256SUMS.txt",
+              "SHA256SUMS.txt.ots",
+              "SHA256SUMS.txt.tsr",
+              "TIMESTAMP_PROOF.md",
+              "TIMESTAMP_PROOF.txt",
+              "riesz_means_below_order_one_v2.pdf.ots",
+              "riesz_means_below_order_one_v2.pdf.tsr"
+            ]
+          }
+        },
         {
           "orig_version": "v1",
           "version": "MV1",
@@ -1301,24 +1393,24 @@
       ],
       "mirrors": {
         "master": {
-          "version": "MV1",
+          "version": "MV2",
           "url": "https://mathfolio.org/XFBNG.VBRMG",
           "status": "Master",
-          "pdf_url": "https://mathpreprints.org/XFBNG.VBRMG/v1.pdf"
+          "pdf_url": "https://mathpreprints.org/XFBNG.VBRMG/v2.pdf"
         },
         "zenodo": {
-          "version": "MV1",
+          "version": "MV2",
           "doi": "10.5281/zenodo.25660977",
-          "record_id": "25660978",
+          "record_id": "25666736",
           "url": "https://doi.org/10.5281/zenodo.25660977",
-          "status": "Live (MV1)"
+          "status": "Live (MV2)"
         },
         "github": {
           "repo": "david44hello/paper_riesz_means_below_order_one",
-          "version": "MV1",
-          "tag": "MV1",
+          "version": "MV2",
+          "tag": "v2",
           "url": "https://github.com/david44hello/paper_riesz_means_below_order_one",
-          "status": "Live (MV1)"
+          "status": "Live (MV2)"
         },
         "hexagon": {
           "id": "",
@@ -4277,7 +4369,7 @@
           "earliest_utc_iso": "2026-12-26T07:09:16Z",
           "earliest_source": "Zenodo",
           "date": "2026-12-26",
-          "pdf_url": "https://mathpreprints.org/HVSQF.DQGGK/v1.pdf",
+          "pdf_url": "https://zenodo.org/records/25649160/files/weighted_extremal_metrics_kahler_classes_v1.pdf",
           "lean4": false,
           "lean4_status": "none",
           "note": "",
@@ -9163,16 +9255,87 @@
       ],
       "orcid": "0009-0008-7568-1943",
       "title": "Site Percolation Needs No Symmetry for Universal Critical Exponents on Periodic Planar Triangulations",
-      "abstract": "We prove conformal invariance, an unconditional microscopic localization of conformal charts, and full-sequence universal critical exponents for critical and near-critical site percolation on periodic planar triangulations T = (V, E, F) embedded with straight edges in ℂ, building on the all-scales Euclidean RSW theory and anisotropic bulk transport theorem established in Companion Papers I and II. First, whenever T is invariant under a Euclidean rotation of order m ∈ {3, 4, 6} (no reflection symmetry required), we prove full-sequence convergence of critical site percolation to Cardy's crossing formula in arbitrary bounded Jordan domains, chordal SLE₆, the Schramm–Smirnov continuum percolation limit, and CLE₆. Second, for every periodic planar triangulation without any rotational or reflection symmetry, we construct compactly bounded, slowly varying linear charts M_{μ_ε}(z) = z + μ_ε z̄ (μ_{2ε} - μ_ε → 0) yielding subsequential Cardy, SLE₆, Schramm–Smirnov, and CLE₆ limits, establish the sharp dilatation bound |μ*| ≤ √(A_q/A_p) < 1, and localize every subsequential chart unconditionally inside an explicit purely microscopic disk |μ̃*| ≤ c_T / (c_T + √3) < 1 around a canonical intrinsic chart z₀ = M_{μ₀}(z)—yielding full-sequence single-chart conformal invariance whenever c_T = 0, including non-symmetric off-center degree-3 (stellated) subdivisions of the triangular lattice. Third, using compactness of the chart disk and Euclidean quasi-multiplicativity, we upgrade subsequential CLE₆ convergence to full-sequence universal critical exponents for every periodic planar triangulation in the original Euclidean coordinates: bulk and half-plane arm exponents (ξ_arm(1) = 5/48, ξ_arm(σ) = (k² - 1)/12 for k ≥ 2 polychromatic, ξ_arm⁺(k) = k(k+1)/6 for k ≥ 1), critical cluster exponents (η = 5/24, δ = 91/5, d_f = 91/48), near-critical RSW and arm stability up to L*(p) = |p - 1/2|^{-4/3 + o(1)}, the exact two-sided exponent ν = 4/3 for the two-color first-drop correlation length L_drop(p; τ), and exact one-sided bounds on ξ_u(p), θ(p), and χ(p). Finally, whenever T is invariant under a dihedral point group D₄ or D₆ fixing a common center z_c ∈ ℂ, we obtain the full...",
+      "abstract": "For twenty-five years since Smirnov's proof on the regular triangular lattice, universal critical arm and cluster exponents on fixed periodic planar graphs remained confined to that symmetric lattice, its affine images, and immediate reductions. On every locally finite doubly periodic straight-edge triangulation of the plane—without rotational or reflection symmetry—we prove along the full limit the universal one-arm (5/48), bulk polychromatic, and half-plane arm exponents, critical cluster exponents (largest-cluster mass exponent 91/48), near-critical bulk arm stability, and exponent 4/3 for the small-threshold first-drop scale, with sharp one-sided bounds for the directional correlation length, percolation density, and susceptibility. At criticality, with Euclidean 3-, 4-, or 6-fold rotation (no reflection needed), we prove full-sequence convergence to Cardy's formula and chordal SLE₆ on bounded Jordan domains and to full-plane Schramm–Smirnov and CLE₆ limits; without symmetry, slowly varying normalized linear charts give these limits subsequentially inside a loop-intensity disk around a unique canonical chart (single-chart for a family of asymmetric degree-3 stellations of the triangular lattice). With Euclidean D₄ or D₆ symmetry about a common center, matching bounds give β = 5/36 above criticality and ν = 4/3 (along nonzero lattice directions) and γ = 43/18 below. This work was done with the assistance of AI tools under the author's supervision and steer; the author takes full responsibility for all contents.",
       "category": "Mathematics",
       "discipline": "Mathematics",
-      "latest_version": "MV1",
-      "version_count": 1,
+      "latest_version": "MV2",
+      "version_count": 2,
       "first_date": "2026-12-25T21:28:19Z",
-      "latest_date": "2026-12-25T21:28:19Z",
+      "latest_date": "2026-12-26T21:05:27Z",
       "published_date": "2026-12-25",
       "pdf_url": "https://mathpreprints.org/QMZHG.NWCZX/v1.pdf",
       "versions": [
+        {
+          "orig_version": "v2",
+          "version": "MV2",
+          "earliest_utc": "2026-12-26 21:05 UTC",
+          "earliest_utc_iso": "2026-12-26T21:05:27Z",
+          "earliest_source": "Zenodo",
+          "date": "2026-12-26",
+          "pdf_url": "https://mathpreprints.org/QMZHG.NWCZX/v1.pdf",
+          "lean4": false,
+          "lean4_status": "none",
+          "note": "",
+          "zenodo_record_id": "25666902",
+          "zenodo_url": "https://zenodo.org/records/25666902",
+          "github_tag": "v2",
+          "github_tag_url": "https://github.com/david44hello/paper_percolation_exponents_periodic_triangulations/tree/v2",
+          "hexagon_status": "NONE",
+          "palomar_id": "",
+          "platforms": {
+            "mathfolio": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://mathpreprints.org/QMZHG.NWCZX/mv2/",
+              "utc": "2026-12-26 21:05 UTC",
+              "has_pdf": true
+            },
+            "github": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://github.com/david44hello/paper_percolation_exponents_periodic_triangulations/tree/v2",
+              "tag": "v2",
+              "utc": ""
+            },
+            "zenodo": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://zenodo.org/records/25666902",
+              "record_id": "25666902",
+              "doi": "10.5281/zenodo.25666902",
+              "version": "v2",
+              "utc": "2026-12-26 21:05 UTC"
+            },
+            "hexagon": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "version": "",
+              "utc": ""
+            },
+            "palomar": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "utc": ""
+            }
+          },
+          "version_slug": "mv2",
+          "authors": [
+            {
+              "name": "Dave Goel",
+              "orcid": "0009-0008-7568-1943",
+              "handle": "davegoel"
+            }
+          ],
+          "pdf_sha256": "fe2b4732285c01aa977415d600d3c256875a7cfd00dfabc27f6b6eb3de214918",
+          "pdf_bytes": 730847,
+          "proofs": {
+            "has_proofs": false
+          }
+        },
         {
           "orig_version": "v1",
           "version": "MV1",
@@ -9263,24 +9426,24 @@
       ],
       "mirrors": {
         "master": {
-          "version": "MV1",
+          "version": "MV2",
           "url": "https://mathfolio.org/QMZHG.NWCZX",
           "status": "Master",
           "pdf_url": "https://mathpreprints.org/QMZHG.NWCZX/v1.pdf"
         },
         "zenodo": {
-          "version": "MV1",
+          "version": "MV2",
           "doi": "10.5281/zenodo.25641132",
-          "record_id": "25641133",
+          "record_id": "25666902",
           "url": "https://doi.org/10.5281/zenodo.25641132",
-          "status": "Live (MV1)"
+          "status": "Live (MV2)"
         },
         "github": {
           "repo": "david44hello/paper_percolation_exponents_periodic_triangulations",
-          "version": "MV1",
-          "tag": "MV1",
+          "version": "MV2",
+          "tag": "v2",
           "url": "https://github.com/david44hello/paper_percolation_exponents_periodic_triangulations",
-          "status": "Live (MV1)"
+          "status": "Live (MV2)"
         },
         "hexagon": {
           "id": "",
