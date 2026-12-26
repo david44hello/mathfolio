@@ -1,7 +1,7 @@
 {
   "site_name": "MathPreprints",
   "domain": "mathpreprints.org",
-  "generated_utc": "2026-12-26T23:43:11Z",
+  "generated_utc": "2026-12-26T23:56:42Z",
   "users": [
     {
       "username": "davegoel",
@@ -9,7 +9,7 @@
       "orcid": "0009-0008-7568-1943",
       "affiliation": "Independent",
       "hosting_mode": "hosted",
-      "paper_count": 527,
+      "paper_count": 528,
       "profile_path": "/u/davegoel/",
       "scholar_url": "https://scholar.google.com/citations?user=9O2t-MoAAAAJ",
       "arxiv_url": "https://arxiv.org/a/goel_d_2.html",
@@ -37,8 +37,172 @@
       "external_works": []
     }
   ],
-  "paper_count": 527,
+  "paper_count": 528,
   "papers": [
+    {
+      "master_id": "BCZCM.CQVCS",
+      "user": "davegoel",
+      "lifecycle_state": "ACTIVE",
+      "author": "Dave Goel",
+      "authors": [
+        {
+          "name": "Dave Goel",
+          "orcid": "0009-0008-7568-1943",
+          "handle": "davegoel"
+        }
+      ],
+      "orcid": "0009-0008-7568-1943",
+      "title": "The Cube Locally Maximizes the Isotropic Constant among Origin-Symmetric Convex Bodies",
+      "abstract": "The sharp slicing conjecture states that no origin-symmetric convex body has a larger isotropic constant than the cube, that is, L_K ≤ 1/√12. We prove that in every dimension n ≥ 2 the cube is a strict local maximizer, up to invertible linear maps: every such body K ⊂ ℝ^n at Banach–Mazur distance at most 1 + 10^(−6)/n from the cube satisfies this bound, with equality exactly when K is a parallelepiped. No assumption on the faces of K is needed. The entropy form of the conjecture states that the gap G(X) = 2h(X) − n log 12 − log det Cov(X) is never negative for random vectors X in ℝ^n with an even log-concave density, where h is the differential entropy. For the uniform law on K the gap is −2n log(√12 L_K). We prove G(X) ≥ 0 whenever two superlevel sets of the density are close enough, in an explicit sense, to one common cube. In each fixed dimension this covers all even log-concave laws with densities in a weak neighborhood of the uniform law on any centered parallelepiped. In both results the gap is at least an absolute positive constant times the total variation distance d from the law to the uniform laws on centered parallelepipeds. Conversely, G(X) ≤ 12nd for every even log-concave law with a density and d ≤ 1/(6n). Cutting off the corners of the cube shows that the first power of d is optimal in both bounds and a factor of order n is necessary in the second. For even log-concave densities with identity covariance and 0 < d < 1/(64n²), the squared quadratic Wasserstein distance to the nearest rotated cube with identity covariance is at most C d^(1 + 2/n) if n ≥ 3 and C d² log(e + 1/d) if n = 2, with an absolute constant C. In a smaller total variation neighborhood the same bounds hold with G(X) in place of d. These rates are sharp in each fixed dimension. Both conjectures remain open in general. This work was done with the assistance of AI tools under the author's supervision and steer; the author takes full responsibility for all contents.",
+      "category": "Mathematics",
+      "discipline": "Mathematics",
+      "latest_version": "MV1",
+      "version_count": 1,
+      "first_date": "2026-12-26T23:55:18Z",
+      "latest_date": "2026-12-26T23:55:18Z",
+      "published_date": "2026-12-26",
+      "pdf_url": "https://mathpreprints.org/BCZCM.CQVCS/v1.pdf",
+      "versions": [
+        {
+          "orig_version": "v1",
+          "version": "MV1",
+          "earliest_utc": "2026-12-26 23:55 UTC",
+          "earliest_utc_iso": "2026-12-26T23:55:18Z",
+          "earliest_source": "Zenodo",
+          "date": "2026-12-26",
+          "pdf_url": "https://mathpreprints.org/BCZCM.CQVCS/v1.pdf",
+          "lean4": false,
+          "lean4_status": "none",
+          "note": "",
+          "zenodo_record_id": "25671062",
+          "zenodo_url": "https://zenodo.org/records/25671062",
+          "github_tag": "",
+          "github_tag_url": "https://github.com/david44hello/paper_cube_local_maximizer_isotropic_constant",
+          "hexagon_status": "NONE",
+          "palomar_id": "",
+          "platforms": {
+            "mathfolio": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://mathpreprints.org/BCZCM.CQVCS/mv1/",
+              "utc": "2026-12-26 23:56 UTC",
+              "has_pdf": true
+            },
+            "github": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://github.com/david44hello/paper_cube_local_maximizer_isotropic_constant",
+              "tag": "",
+              "utc": ""
+            },
+            "zenodo": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://zenodo.org/records/25671062",
+              "record_id": "25671062",
+              "doi": "10.5281/zenodo.25671062",
+              "version": "v1",
+              "utc": "2026-12-26 23:55 UTC"
+            },
+            "hexagon": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "version": "",
+              "utc": ""
+            },
+            "palomar": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "utc": ""
+            }
+          },
+          "version_slug": "mv1",
+          "authors": [
+            {
+              "name": "Dave Goel",
+              "orcid": "0009-0008-7568-1943",
+              "handle": "davegoel"
+            }
+          ],
+          "pdf_sha256": "39ca1b98e4dd01c3f204f731fdbc925d14d93c4c8ebc17823724f70b6b52090b",
+          "pdf_bytes": 468533,
+          "proofs": {
+            "has_proofs": true,
+            "sha256sums_url": "https://mathpreprints.org/BCZCM.CQVCS/proofs/v1/SHA256SUMS.txt",
+            "tsr_url": "https://mathpreprints.org/BCZCM.CQVCS/proofs/v1/cube_local_maximizer_isotropic_constant_v1.pdf.tsr",
+            "tsr_sums_url": "https://mathpreprints.org/BCZCM.CQVCS/proofs/v1/SHA256SUMS.txt.tsr",
+            "ots_url": "https://mathpreprints.org/BCZCM.CQVCS/proofs/v1/cube_local_maximizer_isotropic_constant_v1.pdf.ots",
+            "ots_sums_url": "https://mathpreprints.org/BCZCM.CQVCS/proofs/v1/SHA256SUMS.txt.ots",
+            "proof_doc_url": "https://mathpreprints.org/BCZCM.CQVCS/proofs/v1/TIMESTAMP_PROOF.md",
+            "github_timestamps_url": "https://github.com/david44hello/paper_cube_local_maximizer_isotropic_constant/tree/main/timestamps/v1",
+            "files": [
+              "SHA256SUMS.txt",
+              "SHA256SUMS.txt.ots",
+              "SHA256SUMS.txt.tsr",
+              "TIMESTAMP_PROOF.md",
+              "TIMESTAMP_PROOF.txt",
+              "cube_local_maximizer_isotropic_constant_v1.pdf.ots",
+              "cube_local_maximizer_isotropic_constant_v1.pdf.tsr"
+            ]
+          }
+        }
+      ],
+      "mirrors": {
+        "master": {
+          "version": "MV1",
+          "url": "https://mathfolio.org/BCZCM.CQVCS",
+          "status": "Master",
+          "pdf_url": "https://mathpreprints.org/BCZCM.CQVCS/v1.pdf"
+        },
+        "zenodo": {
+          "version": "MV1",
+          "doi": "10.5281/zenodo.25671061",
+          "record_id": "25671062",
+          "url": "https://doi.org/10.5281/zenodo.25671061",
+          "status": "Live (MV1)"
+        },
+        "github": {
+          "repo": "david44hello/paper_cube_local_maximizer_isotropic_constant",
+          "version": "MV1",
+          "tag": "MV1",
+          "url": "https://github.com/david44hello/paper_cube_local_maximizer_isotropic_constant",
+          "status": "Live (MV1)"
+        },
+        "hexagon": {
+          "id": "",
+          "version": "",
+          "url": "",
+          "status": "Not on Hexagon"
+        },
+        "palomar": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "arxiv": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "lean4": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "summary": "",
+          "url": ""
+        },
+        "lean": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "url": ""
+        }
+      }
+    },
     {
       "master_id": "VCCXL.RXPQC",
       "user": "davegoel",
@@ -44422,13 +44586,13 @@
           "status": "VERIFIED",
           "verified": true,
           "label": "Lean 4",
-          "summary": "Lean 4 verified (208 checked statements)",
+          "summary": "Lean 4 verified (209 checked statements)",
           "url": "https://github.com/david44hello/paper_3d-ising-stable-particles-scattering"
         },
         "lean": {
           "status": "VERIFIED",
           "verified": true,
-          "label": "Lean 4 verified (208 checked statements)",
+          "label": "Lean 4 verified (209 checked statements)",
           "url": "https://github.com/david44hello/paper_3d-ising-stable-particles-scattering"
         }
       }
@@ -47946,7 +48110,7 @@
           "earliest_utc_iso": "2026-12-18T14:15:05Z",
           "earliest_source": "Zenodo",
           "date": "2026-12-18",
-          "pdf_url": "https://mathpreprints.org/TLLYN.CMGBA/v1.pdf",
+          "pdf_url": "https://zenodo.org/records/25385949/files/paper_172_v1.pdf",
           "lean4": false,
           "lean4_status": "none",
           "note": "",
@@ -49425,7 +49589,7 @@
           "earliest_utc_iso": "2026-12-18T10:20:04Z",
           "earliest_source": "Zenodo",
           "date": "2026-12-18",
-          "pdf_url": "https://mathpreprints.org/MZHJH.ADLAT/v1.pdf",
+          "pdf_url": "https://zenodo.org/records/25377722/files/paper_168_v1.pdf",
           "lean4": false,
           "lean4_status": "none",
           "note": "",
@@ -78510,7 +78674,7 @@
           "earliest_utc_iso": "2026-12-17T06:16:10Z",
           "earliest_source": "Zenodo",
           "date": "2026-12-17",
-          "pdf_url": "https://mathpreprints.org/IARSP.RWQGY/v1.pdf",
+          "pdf_url": "https://zenodo.org/records/25316964/files/paper_152_v201_f01a81a3.pdf",
           "lean4": true,
           "lean4_status": "partial",
           "note": "",
