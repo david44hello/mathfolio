@@ -1,7 +1,7 @@
 {
   "site_name": "MathPreprints",
   "domain": "mathpreprints.org",
-  "generated_utc": "2026-12-26T17:01:59Z",
+  "generated_utc": "2026-12-26T17:32:38Z",
   "users": [
     {
       "username": "davegoel",
@@ -4414,16 +4414,103 @@
       ],
       "orcid": "0009-0008-7568-1943",
       "title": "Every Closed Riemannian 8-Manifold Contains Infinitely Many Minimal Hypersurfaces",
-      "abstract": "In 1982 Yau conjectured that every closed Riemannian 3-manifold contains infinitely many minimal surfaces. Song proved the corresponding statement for minimal hypersurfaces, for every smooth metric, in ambient dimensions 3 to 7. From dimension 8 on, minimal hypersurfaces can have singular points, and the statement was known for generic metrics (Li; Li and Wang). We prove it in dimension 8 for every smooth metric: every closed smooth Riemannian 8-manifold contains infinitely many distinct connected closed locally stable minimal hypersurfaces, each smoothly embedded outside at most finitely many isolated singular points. Nothing is assumed about orientability, curvature or genericity. The proof follows the strategy of Song, in which a Weyl law for a manifold with cylindrical ends contradicts an arithmetic lemma if there are only finitely many such hypersurfaces. Four new ingredients deal with the singular points: (i) a core domain bounded by possibly singular minimal hypersurfaces, built with sets of finite perimeter, and a strong maximum principle for singular hypersurfaces with ordered constant mean curvatures; (ii) an exhaustion of this core from inside by smooth domains whose boundaries have constant mean curvature, obtained from a mean curvature flow with a constant forcing term; (iii) a conformal change of the metric near the boundaries of these domains, together with an avoidance principle that keeps the min-max hypersurfaces away from the singular boundary of the core; (iv) a Weyl law whose error term does not depend on the exhaustion, and a proof that one-sided limits have even multiplicity. This work was done with the assistance of AI tools under the author's supervision and steer; the author takes full responsibility for all contents.",
+      "abstract": "In 1982, Yau conjectured that every closed Riemannian 3-manifold contains infinitely many minimal surfaces. Song proved the corresponding statement for minimal hypersurfaces in ambient dimensions 3 to 7 for every smooth metric. From dimension 8 on, minimal hypersurfaces can develop singular points, and the existence of infinitely many minimal hypersurfaces was previously known only for C^infty-generic metrics (Li in all dimensions >= 8; Li and Wang in dimension 8) or under curvature hypotheses such as positive Ricci curvature (Marques and Neves). We prove the conjecture in dimension 8 for every smooth metric: every closed smooth Riemannian 8-manifold contains infinitely many distinct connected closed locally stable (in small balls) minimal hypersurfaces, each smoothly embedded outside at most finitely many isolated singular points, with no orientability, curvature, or genericity assumption. Following Song's cylindrical-end contradiction strategy, we bypass the singular boundary of a minimal-boundary core from the inside via smooth forced mean curvature flow exhaustions, a conformal collar, a geodesic-distance avoidance principle, and a uniform cylindrical Weyl law. This work was done with the assistance of AI tools under the author's supervision and steer; the author takes full responsibility for all contents.",
       "category": "Mathematics",
       "discipline": "Mathematics",
-      "latest_version": "MV1",
-      "version_count": 1,
+      "latest_version": "MV2",
+      "version_count": 2,
       "first_date": "2026-12-26T05:35:25Z",
-      "latest_date": "2026-12-26T05:35:25Z",
+      "latest_date": "2026-12-26T17:20:34Z",
       "published_date": "2026-12-26",
-      "pdf_url": "https://mathpreprints.org/JBPDB.TGNMH/v1.pdf",
+      "pdf_url": "https://mathpreprints.org/JBPDB.TGNMH/v2.pdf",
       "versions": [
+        {
+          "orig_version": "v2",
+          "version": "MV2",
+          "earliest_utc": "2026-12-26 17:20 UTC",
+          "earliest_utc_iso": "2026-12-26T17:20:34Z",
+          "earliest_source": "Zenodo",
+          "date": "2026-12-26",
+          "pdf_url": "https://mathpreprints.org/JBPDB.TGNMH/v2.pdf",
+          "lean4": false,
+          "lean4_status": "none",
+          "note": "",
+          "zenodo_record_id": "25662775",
+          "zenodo_url": "https://zenodo.org/records/25662775",
+          "github_tag": "v2",
+          "github_tag_url": "https://github.com/david44hello/paper_minimal_hypersurfaces_dimension_8/tree/v2",
+          "hexagon_status": "NONE",
+          "palomar_id": "",
+          "platforms": {
+            "mathfolio": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://mathpreprints.org/JBPDB.TGNMH/mv2/",
+              "utc": "2026-12-26 17:20 UTC",
+              "has_pdf": true
+            },
+            "github": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://github.com/david44hello/paper_minimal_hypersurfaces_dimension_8/tree/v2",
+              "tag": "v2",
+              "utc": ""
+            },
+            "zenodo": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://zenodo.org/records/25662775",
+              "record_id": "25662775",
+              "doi": "10.5281/zenodo.25662775",
+              "version": "v2",
+              "utc": "2026-12-26 17:20 UTC"
+            },
+            "hexagon": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "version": "",
+              "utc": ""
+            },
+            "palomar": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "utc": ""
+            }
+          },
+          "version_slug": "mv2",
+          "authors": [
+            {
+              "name": "Dave Goel",
+              "orcid": "0009-0008-7568-1943",
+              "handle": "davegoel"
+            }
+          ],
+          "pdf_sha256": "4af444458cba8bcd531c1eb9809d516ecdcccdf9233f6e6ec0adb3bc629459a3",
+          "pdf_bytes": 1834322,
+          "proofs": {
+            "has_proofs": true,
+            "sha256sums_url": "https://mathpreprints.org/JBPDB.TGNMH/proofs/v2/SHA256SUMS.txt",
+            "tsr_url": "https://mathpreprints.org/JBPDB.TGNMH/proofs/v2/minimal_hypersurfaces_dimension_8_v2.pdf.tsr",
+            "tsr_sums_url": "https://mathpreprints.org/JBPDB.TGNMH/proofs/v2/SHA256SUMS.txt.tsr",
+            "ots_url": "https://mathpreprints.org/JBPDB.TGNMH/proofs/v2/minimal_hypersurfaces_dimension_8_v2.pdf.ots",
+            "ots_sums_url": "https://mathpreprints.org/JBPDB.TGNMH/proofs/v2/SHA256SUMS.txt.ots",
+            "proof_doc_url": "https://mathpreprints.org/JBPDB.TGNMH/proofs/v2/TIMESTAMP_PROOF.md",
+            "github_timestamps_url": "https://github.com/david44hello/paper_minimal_hypersurfaces_dimension_8/tree/main/timestamps/v2",
+            "files": [
+              "SHA256SUMS.txt",
+              "SHA256SUMS.txt.ots",
+              "SHA256SUMS.txt.tsr",
+              "TIMESTAMP_PROOF.md",
+              "TIMESTAMP_PROOF.txt",
+              "minimal_hypersurfaces_dimension_8_v2.pdf.ots",
+              "minimal_hypersurfaces_dimension_8_v2.pdf.tsr"
+            ]
+          }
+        },
         {
           "orig_version": "v1",
           "version": "MV1",
@@ -4514,24 +4601,24 @@
       ],
       "mirrors": {
         "master": {
-          "version": "MV1",
+          "version": "MV2",
           "url": "https://mathfolio.org/JBPDB.TGNMH",
           "status": "Master",
-          "pdf_url": "https://mathpreprints.org/JBPDB.TGNMH/v1.pdf"
+          "pdf_url": "https://mathpreprints.org/JBPDB.TGNMH/v2.pdf"
         },
         "zenodo": {
-          "version": "MV1",
+          "version": "MV2",
           "doi": "10.5281/zenodo.25647694",
-          "record_id": "25647695",
+          "record_id": "25662775",
           "url": "https://doi.org/10.5281/zenodo.25647694",
-          "status": "Live (MV1)"
+          "status": "Live (MV2)"
         },
         "github": {
           "repo": "david44hello/paper_minimal_hypersurfaces_dimension_8",
-          "version": "MV1",
-          "tag": "MV1",
+          "version": "MV2",
+          "tag": "v2",
           "url": "https://github.com/david44hello/paper_minimal_hypersurfaces_dimension_8",
-          "status": "Live (MV1)"
+          "status": "Live (MV2)"
         },
         "hexagon": {
           "id": "",
@@ -5823,16 +5910,103 @@
       ],
       "orcid": "0009-0008-7568-1943",
       "title": "Counting Particles Proves McCoy and Wu's (1978) Leading Airy Mass Law at Every Fixed Level of the Ordered Planar Ising Scaling Limit",
-      "abstract": "In the McCoy-Wu picture, a weak magnetic field confines pairs of domain walls in the ordered planar Ising model. We prove the leading mass formula for every fixed particle index in the scaling limit, counting multiplicities. The scaled mass shifts converge to the successive Dirichlet Airy levels, each eventually represented by a single particle in its own fixed small neighbourhood. Previous work gave upper bounds at all fixed levels and equality at the lowest. To obtain the reverse bounds we count states per unit length. An estimate for two distant excitations gives an approximately subadditive local trace. Its comparison with a strip heat kernel retains the exact contribution of the free centre coordinate and excludes additional particles in the scaling window. This work was done with the assistance of AI tools under the author's supervision and steer; the author takes full responsibility for all contents.",
+      "abstract": "In the McCoy-Wu picture, a weak magnetic field confines pairs of domain walls in the ordered planar Ising model. We prove the leading mass formula for every fixed particle index in the scaling limit, counting multiplicities. The scaled mass shifts converge to the successive Dirichlet Airy levels, each eventually represented by a single particle in its own fixed small neighbourhood. Previous work gave upper bounds at all fixed levels and equality at the lowest. To obtain the reverse bounds we count states per unit length. An estimate for two distant excitations gives an approximately subadditive local trace. Its comparison with a strip heat kernel retains the exact contribution of the free centre coordinate and excludes additional particles in the scaling window.",
       "category": "Mathematics",
       "discipline": "Mathematics",
-      "latest_version": "MV1",
-      "version_count": 1,
+      "latest_version": "MV2",
+      "version_count": 2,
       "first_date": "2026-12-26T03:55:18Z",
-      "latest_date": "2026-12-26T03:55:18Z",
+      "latest_date": "2026-12-26T17:15:52Z",
       "published_date": "2026-12-26",
-      "pdf_url": "https://mathpreprints.org/JLPDQ.NZZWL/v1.pdf",
+      "pdf_url": "https://mathpreprints.org/JLPDQ.NZZWL/v2.pdf",
       "versions": [
+        {
+          "orig_version": "v2",
+          "version": "MV2",
+          "earliest_utc": "2026-12-26 17:15 UTC",
+          "earliest_utc_iso": "2026-12-26T17:15:52Z",
+          "earliest_source": "Zenodo",
+          "date": "2026-12-26",
+          "pdf_url": "https://mathpreprints.org/JLPDQ.NZZWL/v2.pdf",
+          "lean4": true,
+          "lean4_status": "verified",
+          "note": "",
+          "zenodo_record_id": "25662410",
+          "zenodo_url": "https://zenodo.org/records/25662410",
+          "github_tag": "v2",
+          "github_tag_url": "https://github.com/david44hello/paper_planar-ising-particle-counting-mass-law/tree/v2",
+          "hexagon_status": "QUEUED",
+          "palomar_id": "",
+          "platforms": {
+            "mathfolio": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://mathpreprints.org/JLPDQ.NZZWL/mv2/",
+              "utc": "2026-12-26 17:15 UTC",
+              "has_pdf": true
+            },
+            "github": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://github.com/david44hello/paper_planar-ising-particle-counting-mass-law/tree/v2",
+              "tag": "v2",
+              "utc": ""
+            },
+            "zenodo": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://zenodo.org/records/25662410",
+              "record_id": "25662410",
+              "doi": "10.5281/zenodo.25662410",
+              "version": "v2",
+              "utc": "2026-12-26 17:15 UTC"
+            },
+            "hexagon": {
+              "present": false,
+              "status": "QUEUED",
+              "url": "",
+              "id": "",
+              "version": "",
+              "utc": ""
+            },
+            "palomar": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "utc": ""
+            }
+          },
+          "version_slug": "mv2",
+          "authors": [
+            {
+              "name": "Dave Goel",
+              "orcid": "0009-0008-7568-1943",
+              "handle": "davegoel"
+            }
+          ],
+          "pdf_sha256": "bd9fdf822a7357c45646c8d53a44dcadd072eed97c9bb7a94d422bed9009717c",
+          "pdf_bytes": 444288,
+          "proofs": {
+            "has_proofs": true,
+            "sha256sums_url": "https://mathpreprints.org/JLPDQ.NZZWL/proofs/v2/SHA256SUMS.txt",
+            "tsr_url": "https://mathpreprints.org/JLPDQ.NZZWL/proofs/v2/planar_ising_particle_counting_mass_law_v2.pdf.tsr",
+            "tsr_sums_url": "https://mathpreprints.org/JLPDQ.NZZWL/proofs/v2/SHA256SUMS.txt.tsr",
+            "ots_url": "https://mathpreprints.org/JLPDQ.NZZWL/proofs/v2/planar_ising_particle_counting_mass_law_v2.pdf.ots",
+            "ots_sums_url": "https://mathpreprints.org/JLPDQ.NZZWL/proofs/v2/SHA256SUMS.txt.ots",
+            "proof_doc_url": "https://mathpreprints.org/JLPDQ.NZZWL/proofs/v2/TIMESTAMP_PROOF.md",
+            "github_timestamps_url": "https://github.com/david44hello/paper_planar-ising-particle-counting-mass-law/tree/main/timestamps/v2",
+            "files": [
+              "SHA256SUMS.txt",
+              "SHA256SUMS.txt.ots",
+              "SHA256SUMS.txt.tsr",
+              "TIMESTAMP_PROOF.md",
+              "TIMESTAMP_PROOF.txt",
+              "planar_ising_particle_counting_mass_law_v2.pdf.ots",
+              "planar_ising_particle_counting_mass_law_v2.pdf.tsr"
+            ]
+          }
+        },
         {
           "orig_version": "v1",
           "version": "MV1",
@@ -5923,24 +6097,24 @@
       ],
       "mirrors": {
         "master": {
-          "version": "MV1",
+          "version": "MV2",
           "url": "https://mathfolio.org/JLPDQ.NZZWL",
           "status": "Master",
-          "pdf_url": "https://mathpreprints.org/JLPDQ.NZZWL/v1.pdf"
+          "pdf_url": "https://mathpreprints.org/JLPDQ.NZZWL/v2.pdf"
         },
         "zenodo": {
-          "version": "MV1",
+          "version": "MV2",
           "doi": "10.5281/zenodo.25646085",
-          "record_id": "25646086",
+          "record_id": "25662410",
           "url": "https://doi.org/10.5281/zenodo.25646085",
-          "status": "Live (MV1)"
+          "status": "Live (MV2)"
         },
         "github": {
           "repo": "david44hello/paper_planar-ising-particle-counting-mass-law",
-          "version": "MV1",
-          "tag": "MV1",
+          "version": "MV2",
+          "tag": "v2",
           "url": "https://github.com/david44hello/paper_planar-ising-particle-counting-mass-law",
-          "status": "Live (MV1)"
+          "status": "Live (MV2)"
         },
         "hexagon": {
           "id": "",
@@ -5959,17 +6133,17 @@
           "status": ""
         },
         "lean4": {
-          "status": "NONE",
-          "verified": false,
-          "label": "",
-          "summary": "",
-          "url": ""
+          "status": "VERIFIED",
+          "verified": true,
+          "label": "Lean 4",
+          "summary": "Lean 4 verified (5 checked statements)",
+          "url": "https://github.com/david44hello/paper_planar-ising-particle-counting-mass-law"
         },
         "lean": {
-          "status": "NONE",
-          "verified": false,
-          "label": "",
-          "url": ""
+          "status": "VERIFIED",
+          "verified": true,
+          "label": "Lean 4 verified (5 checked statements)",
+          "url": "https://github.com/david44hello/paper_planar-ising-particle-counting-mass-law"
         }
       }
     },
@@ -7318,17 +7492,104 @@
         }
       ],
       "orcid": "0009-0008-7568-1943",
-      "title": "Sogge's Local Smoothing Conjecture for Waves Proven with Zero Loss Above the Critical Exponent in 3D and Higher",
-      "abstract": "We resolve three classical conjectures in Euclidean harmonic analysis across all dimensions d ≥ 3 throughout the optimal exponent range 1 2(d−1)/(d−3) in d ≥ 4), together with the global-in-time weighted wave estimate ∫₁^∞ ∫_{ℝ^d} |e^{ir|D|} P_χ f(y)|^q dy r^{(d−1)(1−q/2)} dr ≲ ‖f‖_q^q; (2) Problem 10 of Grafakos, Oliveira e Silva, Pramanik, Seeger, and Stovall and Hypothesis Sph(p,d) of Heo, Nazarov, and Seeger on the sharp L^p inequality for arbitrary linear combinations of translates of smoothed spherical measures on ℝ^d (providing in particular a direct derivation of the unit-cell singular center measure bound of Lai and its measurable hypersurface-graph corollary, following Lai's cell-sampling and graph-pushforward arguments); and (3) Seeger's Conjecture IV, giving the complete characterization of all L^p → L^p and Lorentz L^p → L^{p,q} (p ≤ q ≤ ∞) bounded radial Fourier multipliers on ℝ^d by uniform dyadically localized kernel norms, together with the sharp logarithmic damping threshold b > 1/q for p ≤ q < ∞ (and b ≥ 0 when q = ∞) for critical Bochner–Riesz multipliers in L^{p,q}. The principal new geometric obstruction occurs in dimension d = 3, where the stationary-phase decay order s = (d−1)/2 = 1 fails to sum distant pairs without Cladek's product structure (we show in Remark 1.6 that the positive distant-pair majorant with pure ball density and actual mass fails along null lines in ℝ^{3+1}). We overcome this obstruction in d = 3 via an elementary four-light-cone intersection theorem in ℝ^{3+1} (using Cramer's rule, unconditional quadratic two-ball localization, and Archimedes' spherical-zone bound) that yields the matching bound directly without cone decoupling or restricted projections, combined with three-point barycentric interpolation on spherical caps for widely separated radii, critical annular local smoothing, and the reverse square function estimate for the cone. For completeness, we include a concise treatment of the d ≥ 4 branch (where distant pairs in d ≥ 4 sum without product structure) and deduce zero-loss local smoothing uniformly in all d ≥ 3 via a compactly supported temporal mollifier, a space-time Whitney decomposition, and...",
+      "title": "The Endpoint Local Smoothing Conjecture Holds in Three and Higher Dimensions",
+      "abstract": "Sogge's local smoothing conjecture, recently proved by OpenAI, bounds a solution of the wave equation on R^d over a finite time interval by its initial data, with an arbitrarily small loss of derivatives. Heo, Nazarov and Seeger conjectured that in L^q no loss is needed for 2d/(d-1) < q < ∞, and proved this for d ≥ 4 and q > 2(d-1)/(d-3). We prove their conjecture for every d ≥ 3: in this range the half-wave propagator maps the Sobolev space L^q_s(R^d) of the sharp order s = (d-1)/2 - d/q to L^q(R^d × [1,2]). The proof rests on a sharp L^p inequality, 1 < p < 2d/(d+1), for sums of frequency-localized spheres with separated parameters and arbitrary coefficients. It also gives a characterization of the radial Fourier multipliers of L^p(R^d) in this range, as Seeger conjectured. In three dimensions the new ingredient is an elementary count of spheres that nearly touch in many different directions. This work was done with the assistance of AI tools under the author's supervision and steer; the author takes full responsibility for all contents.",
       "category": "Mathematics",
       "discipline": "Mathematics",
-      "latest_version": "MV1",
-      "version_count": 1,
+      "latest_version": "MV2",
+      "version_count": 2,
       "first_date": "2026-12-26T01:15:21Z",
-      "latest_date": "2026-12-26T01:15:21Z",
+      "latest_date": "2026-12-26T17:25:48Z",
       "published_date": "2026-12-26",
-      "pdf_url": "https://mathpreprints.org/VNTSF.DSBSG/v1.pdf",
+      "pdf_url": "https://mathpreprints.org/VNTSF.DSBSG/v2.pdf",
       "versions": [
+        {
+          "orig_version": "v2",
+          "version": "MV2",
+          "earliest_utc": "2026-12-26 17:25 UTC",
+          "earliest_utc_iso": "2026-12-26T17:25:48Z",
+          "earliest_source": "Zenodo",
+          "date": "2026-12-26",
+          "pdf_url": "https://mathpreprints.org/VNTSF.DSBSG/v2.pdf",
+          "lean4": false,
+          "lean4_status": "none",
+          "note": "",
+          "zenodo_record_id": "25662883",
+          "zenodo_url": "https://zenodo.org/records/25662883",
+          "github_tag": "v2",
+          "github_tag_url": "https://github.com/david44hello/paper_zero_loss_local_smoothing_d3/tree/v2",
+          "hexagon_status": "NONE",
+          "palomar_id": "",
+          "platforms": {
+            "mathfolio": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://mathpreprints.org/VNTSF.DSBSG/mv2/",
+              "utc": "2026-12-26 17:25 UTC",
+              "has_pdf": true
+            },
+            "github": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://github.com/david44hello/paper_zero_loss_local_smoothing_d3/tree/v2",
+              "tag": "v2",
+              "utc": ""
+            },
+            "zenodo": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://zenodo.org/records/25662883",
+              "record_id": "25662883",
+              "doi": "10.5281/zenodo.25662883",
+              "version": "v2",
+              "utc": "2026-12-26 17:25 UTC"
+            },
+            "hexagon": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "version": "",
+              "utc": ""
+            },
+            "palomar": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "utc": ""
+            }
+          },
+          "version_slug": "mv2",
+          "authors": [
+            {
+              "name": "Dave Goel",
+              "orcid": "0009-0008-7568-1943",
+              "handle": "davegoel"
+            }
+          ],
+          "pdf_sha256": "70890d541d21eac46bb6f4c3f8a9ed4e8db90ed35454a678a8274d56cd6e3b36",
+          "pdf_bytes": 911298,
+          "proofs": {
+            "has_proofs": true,
+            "sha256sums_url": "https://mathpreprints.org/VNTSF.DSBSG/proofs/v2/SHA256SUMS.txt",
+            "tsr_url": "https://mathpreprints.org/VNTSF.DSBSG/proofs/v2/zero_loss_local_smoothing_d3_v2.pdf.tsr",
+            "tsr_sums_url": "https://mathpreprints.org/VNTSF.DSBSG/proofs/v2/SHA256SUMS.txt.tsr",
+            "ots_url": "https://mathpreprints.org/VNTSF.DSBSG/proofs/v2/zero_loss_local_smoothing_d3_v2.pdf.ots",
+            "ots_sums_url": "https://mathpreprints.org/VNTSF.DSBSG/proofs/v2/SHA256SUMS.txt.ots",
+            "proof_doc_url": "https://mathpreprints.org/VNTSF.DSBSG/proofs/v2/TIMESTAMP_PROOF.md",
+            "github_timestamps_url": "https://github.com/david44hello/paper_zero_loss_local_smoothing_d3/tree/main/timestamps/v2",
+            "files": [
+              "SHA256SUMS.txt",
+              "SHA256SUMS.txt.ots",
+              "SHA256SUMS.txt.tsr",
+              "TIMESTAMP_PROOF.md",
+              "TIMESTAMP_PROOF.txt",
+              "zero_loss_local_smoothing_d3_v2.pdf.ots",
+              "zero_loss_local_smoothing_d3_v2.pdf.tsr"
+            ]
+          }
+        },
         {
           "orig_version": "v1",
           "version": "MV1",
@@ -7419,24 +7680,24 @@
       ],
       "mirrors": {
         "master": {
-          "version": "MV1",
+          "version": "MV2",
           "url": "https://mathfolio.org/VNTSF.DSBSG",
           "status": "Master",
-          "pdf_url": "https://mathpreprints.org/VNTSF.DSBSG/v1.pdf"
+          "pdf_url": "https://mathpreprints.org/VNTSF.DSBSG/v2.pdf"
         },
         "zenodo": {
-          "version": "MV1",
+          "version": "MV2",
           "doi": "10.5281/zenodo.25643896",
-          "record_id": "25643897",
+          "record_id": "25662883",
           "url": "https://doi.org/10.5281/zenodo.25643896",
-          "status": "Live (MV1)"
+          "status": "Live (MV2)"
         },
         "github": {
           "repo": "david44hello/paper_zero_loss_local_smoothing_d3",
-          "version": "MV1",
-          "tag": "MV1",
+          "version": "MV2",
+          "tag": "v2",
           "url": "https://github.com/david44hello/paper_zero_loss_local_smoothing_d3",
-          "status": "Live (MV1)"
+          "status": "Live (MV2)"
         },
         "hexagon": {
           "id": "",
@@ -52312,7 +52573,7 @@
           "date": "2026-12-23",
           "pdf_url": "https://mathpreprints.org/IONAG.GUDQY/v2.pdf",
           "lean4": true,
-          "lean4_status": "verified",
+          "lean4_status": "partial",
           "note": "",
           "zenodo_record_id": "25457067",
           "zenodo_url": "https://zenodo.org/records/25457067",
@@ -52510,16 +52771,16 @@
           "status": ""
         },
         "lean4": {
-          "status": "VERIFIED",
-          "verified": true,
-          "label": "Lean 4",
-          "summary": "Lean 4 verified (86 checked statements)",
+          "status": "PARTIAL",
+          "verified": false,
+          "label": "Lean 4 (partial)",
+          "summary": "Partial Lean 4 companion (selected steps; see paper footnote)",
           "url": "https://github.com/david44hello/paper_rna-ensemble-shape-cone"
         },
         "lean": {
-          "status": "VERIFIED",
-          "verified": true,
-          "label": "Lean 4 verified (86 checked statements)",
+          "status": "PARTIAL",
+          "verified": false,
+          "label": "Partial Lean 4 companion (selected steps; see paper footnote)",
           "url": "https://github.com/david44hello/paper_rna-ensemble-shape-cone"
         }
       }
@@ -81992,16 +82253,103 @@
       ],
       "orcid": "0009-0008-7568-1943",
       "title": "Localized 3D Relativistic Thermal Plasmas Stay Smooth Forever Without Momentum Cutoffs",
-      "abstract": "Whether three-dimensional relativistic plasmas stay smooth without momentum cutoffs has long stood open in kinetic theory. Earlier proofs of global smoothness for large particle densities without symmetry assumed initial momentum support bounded over each bounded region of space. For each k <= 3, Shunia (2026) constructed smooth finite-energy data, bounded by a multiple of (1 + |v|^2)^(-k/2) in momentum v, that admit no classical continuation past time t = 1. We study Gauss-compatible finite-energy multispecies Vlasov-Maxwell data with such a tail bound for k > 3, without momentum cutoff, smallness, symmetry, neutrality, or pointwise spatial decay. Smooth external fields and smooth integrable static background charges are allowed, all bounded together with their derivatives. For every k >= 4 and smooth initial data, with bounded field derivatives and with tail exponents above 3 for every derivative of the particle densities, we prove global smooth solutions with exact energy balance (energy is conserved absent an external electric field). With such initial fields, this includes Maxwell-Jüttner thermal plasmas of constant temperature and product power-law plasmas with k > 4, both with smooth integrable spatial profiles that have bounded derivatives. The solutions are unique among classical solutions with bounded fields and first field derivatives and with such tail bounds on the particle densities and their first derivatives, on finite time intervals. For every k > 3 and C^1 initial data, with bounded field gradients and with spatial gradients of the particle densities integrable in v uniformly in space, we bound the momentum change, the fields, the charge densities, and the local L^2 norms of the field gradients on finite time intervals, uniformly along explicit smooth approximations, and obtain global renormalized solutions as subsequential limits. This work was done with the assistance of AI tools under the author's supervision and steer; the author takes full responsibility for all contents.",
+      "abstract": "Whether three-dimensional relativistic plasmas stay smooth without momentum cutoffs has long stood open in kinetic theory. Earlier proofs of global smoothness for large particle densities without symmetry assumed initial momentum support bounded over each bounded region of space. For each k <= 3, Shunia (2026) constructed smooth finite-energy data, bounded by a multiple of (1 + |v|^2)^(-k/2) in momentum v, that admit no classical continuation past time t = 1. We study Gauss-compatible finite-energy multispecies Vlasov-Maxwell data with such a tail bound for k > 3, without momentum cutoff, smallness, symmetry, neutrality, or pointwise spatial decay. Smooth external fields and smooth integrable static background charges are allowed, all bounded together with their derivatives. For every k >= 4 and smooth initial data, with bounded field derivatives and with tail exponents above 3 for every derivative of the particle densities, we prove global smooth solutions with exact energy balance (energy is conserved absent an external electric field). With such initial fields, this includes Maxwell-Jüttner thermal plasmas of constant temperature and product power-law plasmas with k > 4, both with smooth integrable spatial profiles that have bounded derivatives. The solutions are unique among classical solutions with bounded fields and first field derivatives and with such tail bounds on the particle densities and their first derivatives, on finite time intervals. For every k > 3 and C^1 initial data, with bounded field gradients and with spatial gradients of the particle densities integrable in v uniformly in space, we bound the momentum change, the fields, the charge densities, and the local L^2 norms of the field gradients on finite time intervals, uniformly along explicit smooth approximations, and obtain global renormalized solutions as subsequential limits.",
       "category": "math.AP — Analysis of PDEs",
       "discipline": "Mathematics",
-      "latest_version": "MV4",
-      "version_count": 4,
+      "latest_version": "MV5",
+      "version_count": 5,
       "first_date": "2026-12-15T18:27:12Z",
-      "latest_date": "2026-12-24T17:56:19Z",
+      "latest_date": "2026-12-26T17:30:42Z",
       "published_date": "2026-12-15",
-      "pdf_url": "https://mathpreprints.org/FMDTD.NLZYF/v4.pdf",
+      "pdf_url": "https://mathpreprints.org/FMDTD.NLZYF/v5.pdf",
       "versions": [
+        {
+          "orig_version": "v5",
+          "version": "MV5",
+          "earliest_utc": "2026-12-26 17:30 UTC",
+          "earliest_utc_iso": "2026-12-26T17:30:42Z",
+          "earliest_source": "Zenodo",
+          "date": "2026-12-26",
+          "pdf_url": "https://mathpreprints.org/FMDTD.NLZYF/v5.pdf",
+          "lean4": true,
+          "lean4_status": "partial",
+          "note": "",
+          "zenodo_record_id": "25662686",
+          "zenodo_url": "https://zenodo.org/records/25662686",
+          "github_tag": "v5",
+          "github_tag_url": "https://github.com/david44hello/paper_relativistic-vlasov-maxwell-unbounded/tree/v5",
+          "hexagon_status": "QUEUED",
+          "palomar_id": "",
+          "platforms": {
+            "mathfolio": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://mathpreprints.org/FMDTD.NLZYF/mv5/",
+              "utc": "2026-12-26 17:30 UTC",
+              "has_pdf": true
+            },
+            "github": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://github.com/david44hello/paper_relativistic-vlasov-maxwell-unbounded/tree/v5",
+              "tag": "v5",
+              "utc": ""
+            },
+            "zenodo": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://zenodo.org/records/25662686",
+              "record_id": "25662686",
+              "doi": "10.5281/zenodo.25662686",
+              "version": "v5",
+              "utc": "2026-12-26 17:30 UTC"
+            },
+            "hexagon": {
+              "present": false,
+              "status": "QUEUED",
+              "url": "https://hexagonmath.org/2612.02451",
+              "id": "2612.02451",
+              "version": "",
+              "utc": ""
+            },
+            "palomar": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "utc": ""
+            }
+          },
+          "version_slug": "mv5",
+          "authors": [
+            {
+              "name": "Dave Goel",
+              "orcid": "0009-0008-7568-1943",
+              "handle": "davegoel"
+            }
+          ],
+          "pdf_sha256": "f6543518047998784482b06efd8f69cf4941c88304954a7d67ae656d81d18cdc",
+          "pdf_bytes": 956566,
+          "proofs": {
+            "has_proofs": true,
+            "sha256sums_url": "https://mathpreprints.org/FMDTD.NLZYF/proofs/v5/SHA256SUMS.txt",
+            "tsr_url": "https://mathpreprints.org/FMDTD.NLZYF/proofs/v5/rvm_unbounded_global_v5.pdf.tsr",
+            "tsr_sums_url": "https://mathpreprints.org/FMDTD.NLZYF/proofs/v5/SHA256SUMS.txt.tsr",
+            "ots_url": "https://mathpreprints.org/FMDTD.NLZYF/proofs/v5/rvm_unbounded_global_v5.pdf.ots",
+            "ots_sums_url": "https://mathpreprints.org/FMDTD.NLZYF/proofs/v5/SHA256SUMS.txt.ots",
+            "proof_doc_url": "https://mathpreprints.org/FMDTD.NLZYF/proofs/v5/TIMESTAMP_PROOF.md",
+            "github_timestamps_url": "https://github.com/david44hello/paper_relativistic-vlasov-maxwell-unbounded/tree/main/timestamps/v5",
+            "files": [
+              "SHA256SUMS.txt",
+              "SHA256SUMS.txt.ots",
+              "SHA256SUMS.txt.tsr",
+              "TIMESTAMP_PROOF.md",
+              "TIMESTAMP_PROOF.txt",
+              "rvm_unbounded_global_v5.pdf.ots",
+              "rvm_unbounded_global_v5.pdf.tsr"
+            ]
+          }
+        },
         {
           "orig_version": "v4",
           "version": "MV4",
@@ -82009,7 +82357,7 @@
           "earliest_utc_iso": "2026-12-24T17:56:19Z",
           "earliest_source": "Zenodo",
           "date": "2026-12-24",
-          "pdf_url": "https://mathpreprints.org/FMDTD.NLZYF/v4.pdf",
+          "pdf_url": "https://zenodo.org/records/25608915/files/rvm_unbounded_global_v4.pdf",
           "lean4": true,
           "lean4_status": "partial",
           "note": "",
@@ -82347,24 +82695,24 @@
       ],
       "mirrors": {
         "master": {
-          "version": "MV4",
+          "version": "MV5",
           "url": "https://mathfolio.org/FMDTD.NLZYF",
           "status": "Master",
-          "pdf_url": "https://mathpreprints.org/FMDTD.NLZYF/v4.pdf"
+          "pdf_url": "https://mathpreprints.org/FMDTD.NLZYF/v5.pdf"
         },
         "zenodo": {
-          "version": "MV4",
+          "version": "MV5",
           "doi": "10.5281/zenodo.25250259",
-          "record_id": "25608915",
+          "record_id": "25662686",
           "url": "https://doi.org/10.5281/zenodo.25250259",
-          "status": "Live (MV4)"
+          "status": "Live (MV5)"
         },
         "github": {
           "repo": "david44hello/paper_relativistic-vlasov-maxwell-unbounded",
-          "version": "MV4",
-          "tag": "v4",
+          "version": "MV5",
+          "tag": "v5",
           "url": "https://github.com/david44hello/paper_relativistic-vlasov-maxwell-unbounded",
-          "status": "Live (MV4)"
+          "status": "Live (MV5)"
         },
         "hexagon": {
           "id": "2612.02451",
@@ -86874,7 +87222,7 @@
           "zenodo_url": "https://zenodo.org/records/25644949",
           "github_tag": "v2",
           "github_tag_url": "https://github.com/david44hello/paper_protein-epistasis-duality/tree/v2",
-          "hexagon_status": "QUEUED",
+          "hexagon_status": "MODERATION",
           "palomar_id": "",
           "platforms": {
             "mathfolio": {
@@ -86902,7 +87250,7 @@
             },
             "hexagon": {
               "present": false,
-              "status": "QUEUED",
+              "status": "MODERATION",
               "url": "https://hexagonmath.org/2612.02271",
               "id": "2612.02271",
               "version": "",
@@ -90795,7 +91143,7 @@
           "zenodo_url": "https://zenodo.org/records/25549538",
           "github_tag": "v5",
           "github_tag_url": "https://github.com/david44hello/paper_dark-matter-rotation-identifiability/tree/v5",
-          "hexagon_status": "QUEUED",
+          "hexagon_status": "MODERATION",
           "palomar_id": "PALOMAR-2026-12-24-000231",
           "platforms": {
             "mathfolio": {
@@ -90823,7 +91171,7 @@
             },
             "hexagon": {
               "present": false,
-              "status": "QUEUED",
+              "status": "MODERATION",
               "url": "https://hexagonmath.org/2612.01986",
               "id": "2612.01986",
               "version": "",
@@ -95335,7 +95683,7 @@
           "zenodo_url": "https://zenodo.org/records/25451936",
           "github_tag": "v4",
           "github_tag_url": "https://github.com/david44hello/paper_converse-no-pumping-dynamic-catalysis/tree/v4",
-          "hexagon_status": "QUEUED",
+          "hexagon_status": "MODERATION",
           "palomar_id": "PALOMAR-2026-12-18-000030",
           "platforms": {
             "mathfolio": {
@@ -95363,7 +95711,7 @@
             },
             "hexagon": {
               "present": false,
-              "status": "QUEUED",
+              "status": "MODERATION",
               "url": "https://hexagonmath.org/2612.01839",
               "id": "2612.01839",
               "version": "",
@@ -102158,7 +102506,7 @@
           "zenodo_url": "https://zenodo.org/records/25452021",
           "github_tag": "v4",
           "github_tag_url": "https://github.com/david44hello/paper_honeycomb-quantum-xy-order/tree/v4",
-          "hexagon_status": "QUEUED",
+          "hexagon_status": "MODERATION",
           "palomar_id": "PALOMAR-2026-12-18-000043",
           "platforms": {
             "mathfolio": {
@@ -102186,7 +102534,7 @@
             },
             "hexagon": {
               "present": false,
-              "status": "QUEUED",
+              "status": "MODERATION",
               "url": "https://hexagonmath.org/2612.01675",
               "id": "2612.01675",
               "version": "",
@@ -108272,7 +108620,7 @@
           "zenodo_url": "https://zenodo.org/records/25639955",
           "github_tag": "v4",
           "github_tag_url": "https://github.com/david44hello/paper_de-guzman-halo-conjecture-false/tree/v4",
-          "hexagon_status": "QUEUED",
+          "hexagon_status": "MODERATION",
           "palomar_id": "",
           "platforms": {
             "mathfolio": {
@@ -108300,7 +108648,7 @@
             },
             "hexagon": {
               "present": false,
-              "status": "QUEUED",
+              "status": "MODERATION",
               "url": "https://hexagonmath.org/2612.01576",
               "id": "2612.01576",
               "version": "",
@@ -109078,7 +109426,7 @@
           "zenodo_url": "https://zenodo.org/records/25550726",
           "github_tag": "v4",
           "github_tag_url": "https://github.com/david44hello/paper_mobius-lifts/tree/v4",
-          "hexagon_status": "QUEUED",
+          "hexagon_status": "MODERATION",
           "palomar_id": "PALOMAR-2026-12-24-000237",
           "platforms": {
             "mathfolio": {
@@ -109106,7 +109454,7 @@
             },
             "hexagon": {
               "present": false,
-              "status": "QUEUED",
+              "status": "MODERATION",
               "url": "https://hexagonmath.org/2612.01480",
               "id": "2612.01480",
               "version": "",
@@ -110569,7 +110917,7 @@
           "zenodo_url": "https://zenodo.org/records/25531797",
           "github_tag": "v4",
           "github_tag_url": "https://github.com/david44hello/paper_quantum-codes-particle-loss/tree/v4",
-          "hexagon_status": "QUEUED",
+          "hexagon_status": "MODERATION",
           "palomar_id": "PALOMAR-2026-12-25-000185",
           "platforms": {
             "mathfolio": {
@@ -110597,7 +110945,7 @@
             },
             "hexagon": {
               "present": false,
-              "status": "QUEUED",
+              "status": "MODERATION",
               "url": "https://hexagonmath.org/2612.01338",
               "id": "2612.01338",
               "version": "",
@@ -119013,7 +119361,7 @@
           "zenodo_url": "https://zenodo.org/records/25531200",
           "github_tag": "v3",
           "github_tag_url": "https://github.com/david44hello/paper_minimal-apolar-regularity/tree/v3",
-          "hexagon_status": "QUEUED",
+          "hexagon_status": "MODERATION",
           "palomar_id": "",
           "platforms": {
             "mathfolio": {
@@ -119041,7 +119389,7 @@
             },
             "hexagon": {
               "present": false,
-              "status": "QUEUED",
+              "status": "MODERATION",
               "url": "https://hexagonmath.org/2612.00669",
               "id": "2612.00669",
               "version": "",
@@ -120601,7 +120949,7 @@
           "zenodo_url": "https://zenodo.org/records/25531344",
           "github_tag": "v3",
           "github_tag_url": "https://github.com/david44hello/paper_andruskiewitsch-2023-trivial-cocycle-nichols-algebra/tree/v3",
-          "hexagon_status": "QUEUED",
+          "hexagon_status": "MODERATION",
           "palomar_id": "PALOMAR-2026-12-09-000038",
           "platforms": {
             "mathfolio": {
@@ -120629,7 +120977,7 @@
             },
             "hexagon": {
               "present": false,
-              "status": "QUEUED",
+              "status": "MODERATION",
               "url": "https://hexagonmath.org/2612.00639",
               "id": "2612.00639",
               "version": "",
@@ -121229,7 +121577,7 @@
           "zenodo_url": "https://zenodo.org/records/25553790",
           "github_tag": "v5",
           "github_tag_url": "https://github.com/david44hello/paper_felsner-fishburn-trotter-ellipse-orders/tree/v5",
-          "hexagon_status": "QUEUED",
+          "hexagon_status": "MODERATION",
           "palomar_id": "PALOMAR-2026-12-10-000024",
           "platforms": {
             "mathfolio": {
@@ -121257,7 +121605,7 @@
             },
             "hexagon": {
               "present": false,
-              "status": "QUEUED",
+              "status": "MODERATION",
               "url": "https://hexagonmath.org/2612.00626",
               "id": "2612.00626",
               "version": "",
@@ -146971,7 +147319,7 @@
           "zenodo_url": "https://zenodo.org/records/25551213",
           "github_tag": "v5",
           "github_tag_url": "https://github.com/david44hello/paper_sheil-small-1974-covering/tree/v5",
-          "hexagon_status": "QUEUED",
+          "hexagon_status": "MODERATION",
           "palomar_id": "PALOMAR-2026-12-24-000239",
           "platforms": {
             "mathfolio": {
@@ -146999,7 +147347,7 @@
             },
             "hexagon": {
               "present": false,
-              "status": "QUEUED",
+              "status": "MODERATION",
               "url": "https://hexagonmath.org/2611.00154",
               "id": "2611.00154",
               "version": "",
