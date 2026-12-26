@@ -1,7 +1,7 @@
 {
   "site_name": "MathPreprints",
   "domain": "mathpreprints.org",
-  "generated_utc": "2026-12-26T20:14:02Z",
+  "generated_utc": "2026-12-26T20:34:55Z",
   "users": [
     {
       "username": "davegoel",
@@ -3091,17 +3091,104 @@
         }
       ],
       "orcid": "0009-0008-7568-1943",
-      "title": "Ellipsoids Beat the Ball at Almost Every Dirichlet Eigenvalue Sum up to Any Large Cutoff in 3D and Higher",
-      "abstract": "Among all domains of a fixed volume, those with the smallest sum of the first n Dirichlet eigenvalues approach a ball as n → ∞. We prove that in dimensions three and higher the ball itself is nevertheless beaten at almost every rank n. More precisely, in dimension d ≥ 3, for each large N a single ellipsoid of the same volume as the unit ball has a smaller sum of the first n eigenvalues than the ball for all but O(N^(2/d)) of the indices n ≤ N. A second choice of ellipsoid gives a gain of at least c_ε N^(1-2/d) at all but εN indices in [N, 2N], for each fixed 0 < ε < 1 and sufficiently large N. On a positive proportion of each large energy interval [L, 2L], an ellipsoid depending on the energy has a larger order-one Riesz mean than the ball, and this mean initially decreases under volume-preserving mean curvature flow. All these ellipsoids tend to the ball. In dimension two, a perturbation of the disk decreases the sum of the first ten eigenvalues even though the tenth and eleventh eigenvalues stay separated. These examples disprove the comparison with the ball and the monotonicity along the flow asserted by Alexa (arXiv:2512.08966v4). The classical Berezin-Li-Yau inequality is not affected. This work was done with the assistance of AI tools under the author's supervision and steer; the author takes full responsibility for all contents.",
+      "title": "Drums with the Best Tone Averages Become Round, yet in 3D and Higher Ellipsoids Beat the Ball at Almost Every Eigenvalue Sum",
+      "abstract": "Which drums of a given volume have the best averages of tones? Here a drum is an open set, its tones are the Dirichlet eigenvalues of the Laplacian, and the averages are Riesz means: the sum, over all eigenvalues below a given energy, of a fixed power of the difference between that energy and the eigenvalue. In dimension d ≥ 2, for each power from 19/20 inclusive to one exclusive, we obtain two terms of the high-energy expansion of the supremum over all open sets of volume one, and we express the second coefficient as a limit of cell formulas. Sets whose Riesz mean falls short of the supremum by less in order than the second term approach a ball in measure up to translation. The expansion and convergence extend to every order strictly above the critical order for the sharp semiclassical bound. Yet in dimension d ≥ 3, for each sufficiently large N a single ellipsoid of the same volume as the ball has a smaller sum of the first n eigenvalues for all but O(N^(2/d)) ranks n ≤ N. In these same dimensions, on a positive fraction of each large energy interval [L, 2L], an ellipsoid depending on the energy has a larger order-one Riesz mean than the ball, and this mean initially decreases under volume-preserving mean curvature flow. In the plane a perturbation of the disk lowers the sum of the first ten eigenvalues. These examples disprove the comparison and monotonicity assertions of Alexa (arXiv:2512.08966v4). This work was done with the assistance of AI tools under the author's supervision and steer; the author takes full responsibility for all contents.",
       "category": "Mathematics",
       "discipline": "Mathematics",
-      "latest_version": "MV1",
-      "version_count": 1,
+      "latest_version": "MV2",
+      "version_count": 2,
       "first_date": "2026-12-26T09:05:17Z",
-      "latest_date": "2026-12-26T09:05:17Z",
+      "latest_date": "2026-12-26T20:18:24Z",
       "published_date": "2026-12-26",
-      "pdf_url": "https://mathpreprints.org/QHQMS.ZRJGD/v1.pdf",
+      "pdf_url": "https://mathpreprints.org/QHQMS.ZRJGD/v2.pdf",
       "versions": [
+        {
+          "orig_version": "v2",
+          "version": "MV2",
+          "earliest_utc": "2026-12-26 20:18 UTC",
+          "earliest_utc_iso": "2026-12-26T20:18:24Z",
+          "earliest_source": "Zenodo",
+          "date": "2026-12-26",
+          "pdf_url": "https://mathpreprints.org/QHQMS.ZRJGD/v2.pdf",
+          "lean4": false,
+          "lean4_status": "none",
+          "note": "",
+          "zenodo_record_id": "25666509",
+          "zenodo_url": "https://zenodo.org/records/25666509",
+          "github_tag": "v2",
+          "github_tag_url": "https://github.com/david44hello/paper_ellipsoids_beat_ball_eigenvalue_sums/tree/v2",
+          "hexagon_status": "NONE",
+          "palomar_id": "",
+          "platforms": {
+            "mathfolio": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://mathpreprints.org/QHQMS.ZRJGD/mv2/",
+              "utc": "2026-12-26 20:18 UTC",
+              "has_pdf": true
+            },
+            "github": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://github.com/david44hello/paper_ellipsoids_beat_ball_eigenvalue_sums/tree/v2",
+              "tag": "v2",
+              "utc": ""
+            },
+            "zenodo": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://zenodo.org/records/25666509",
+              "record_id": "25666509",
+              "doi": "10.5281/zenodo.25666509",
+              "version": "v2",
+              "utc": "2026-12-26 20:18 UTC"
+            },
+            "hexagon": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "version": "",
+              "utc": ""
+            },
+            "palomar": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "utc": ""
+            }
+          },
+          "version_slug": "mv2",
+          "authors": [
+            {
+              "name": "Dave Goel",
+              "orcid": "0009-0008-7568-1943",
+              "handle": "davegoel"
+            }
+          ],
+          "pdf_sha256": "0c61b3f4b8ea09d1e7558859074330f7e20f5ab110d2ffb2974191afbd727053",
+          "pdf_bytes": 504119,
+          "proofs": {
+            "has_proofs": true,
+            "sha256sums_url": "https://mathpreprints.org/QHQMS.ZRJGD/proofs/v2/SHA256SUMS.txt",
+            "tsr_url": "https://mathpreprints.org/QHQMS.ZRJGD/proofs/v2/ellipsoids_beat_ball_eigenvalue_sums_v2.pdf.tsr",
+            "tsr_sums_url": "https://mathpreprints.org/QHQMS.ZRJGD/proofs/v2/SHA256SUMS.txt.tsr",
+            "ots_url": "https://mathpreprints.org/QHQMS.ZRJGD/proofs/v2/ellipsoids_beat_ball_eigenvalue_sums_v2.pdf.ots",
+            "ots_sums_url": "https://mathpreprints.org/QHQMS.ZRJGD/proofs/v2/SHA256SUMS.txt.ots",
+            "proof_doc_url": "https://mathpreprints.org/QHQMS.ZRJGD/proofs/v2/TIMESTAMP_PROOF.md",
+            "github_timestamps_url": "https://github.com/david44hello/paper_ellipsoids_beat_ball_eigenvalue_sums/tree/main/timestamps/v2",
+            "files": [
+              "SHA256SUMS.txt",
+              "SHA256SUMS.txt.ots",
+              "SHA256SUMS.txt.tsr",
+              "TIMESTAMP_PROOF.md",
+              "TIMESTAMP_PROOF.txt",
+              "ellipsoids_beat_ball_eigenvalue_sums_v2.pdf.ots",
+              "ellipsoids_beat_ball_eigenvalue_sums_v2.pdf.tsr"
+            ]
+          }
+        },
         {
           "orig_version": "v1",
           "version": "MV1",
@@ -3192,24 +3279,24 @@
       ],
       "mirrors": {
         "master": {
-          "version": "MV1",
+          "version": "MV2",
           "url": "https://mathfolio.org/QHQMS.ZRJGD",
           "status": "Master",
-          "pdf_url": "https://mathpreprints.org/QHQMS.ZRJGD/v1.pdf"
+          "pdf_url": "https://mathpreprints.org/QHQMS.ZRJGD/v2.pdf"
         },
         "zenodo": {
-          "version": "MV1",
+          "version": "MV2",
           "doi": "10.5281/zenodo.25651651",
-          "record_id": "25651652",
+          "record_id": "25666509",
           "url": "https://doi.org/10.5281/zenodo.25651651",
-          "status": "Live (MV1)"
+          "status": "Live (MV2)"
         },
         "github": {
           "repo": "david44hello/paper_ellipsoids_beat_ball_eigenvalue_sums",
-          "version": "MV1",
-          "tag": "MV1",
+          "version": "MV2",
+          "tag": "v2",
           "url": "https://github.com/david44hello/paper_ellipsoids_beat_ball_eigenvalue_sums",
-          "status": "Live (MV1)"
+          "status": "Live (MV2)"
         },
         "hexagon": {
           "id": "",
@@ -3360,7 +3447,7 @@
           "earliest_utc_iso": "2026-12-26T08:40:40Z",
           "earliest_source": "Zenodo",
           "date": "2026-12-26",
-          "pdf_url": "https://mathpreprints.org/QVVQK.VCQJS/v1.pdf",
+          "pdf_url": "https://zenodo.org/records/25651131/files/ergodicity_hard_balls_rectangular_boxes_v1.pdf",
           "lean4": false,
           "lean4_status": "none",
           "note": "",
@@ -4414,16 +4501,103 @@
       ],
       "orcid": "0009-0008-7568-1943",
       "title": "No Cloud, However Clumpy, Can Reflect More Diffuse Light Than Its Average Optical Depth Allows",
-      "abstract": "How much light passes through a cloud, a stellar wind or an accretion flow that is clumpy and full of holes? For the steady three-dimensional radiative transfer equation, closed-form answers at every optical depth were largely confined to uniform plane layers. We prove explicit bounds for arbitrary bounded measurable media with coherent scattering, under isotropic illumination of one face or of the inner boundary, for every admissible weak solution. (1) If scattering is conservative and isotropic, a horizontally periodic slab of mean optical depth τ̄ transmits at least the fraction L(τ̄) = 1 − τ̄ + (1/2)τ̄² ln(1 + 2/τ̄) of the light and reflects at most 1 − L(τ̄), even if vacuum channels run through it. This floor has the thin and thick limits of the uniform slab, and numerically it lies within 1% of the uniform transmittance for 0.01 ≤ τ̄ ≤ 100. We extend the ceiling on reflection to all rotationally invariant phase functions and any absorption, and add a diffusion ceiling on the transmittance of conservative media. (2) With absorption, the absorptance averaged over both faces is at most 1 − exp(−2τ̄_a), where τ̄_a is the mean absorption optical depth, and for half-spaces with uniformly positive layerwise harmonic mean opacities we bound the Bond albedo from both sides. (3) For clumpy spherical shells we bound from below the fraction of light that does not return to the source. (4) For opacities that depend on frequency, a Planck-type mean depth gives the floor L(τ_P) for isotropic scattering, and a Rosseland-type mean depth gives the ceiling 4/(3τ_{R,H} + 4) for conservative media. (5) In static spherically symmetric spacetimes the lower bound holds along the curved light rays, and no passive medium lets a larger fraction of light escape than vacuum does. The proofs use trial fields that are constant along light rays, so the lower bounds in (1), (3), (4) and (5) never divide by the opacity. Monte Carlo and deterministic calculations agree with the bounds in all 58 test cases. In two control cases with an oblique beam, a narrow cloud wall transmits less than L(τ̄) and a thicker cloud bank transmits more, so the floor does not extend to collimated light. This...",
+      "abstract": "How much light passes through a cloud, a stellar wind or an accretion flow that is clumpy and full of holes? For the steady three-dimensional radiative transfer equation, closed-form answers at every optical depth were largely confined to uniform plane layers. We prove explicit bounds for arbitrary bounded measurable media with coherent scattering, under isotropic illumination of one face or of the inner boundary, for every admissible weak solution. (1) If scattering is conservative and isotropic, a horizontally periodic slab of mean optical depth τ̄ transmits at least the fraction L(τ̄) = 1 − τ̄ + (1/2)τ̄² ln(1 + 2/τ̄) of the light and reflects at most 1 − L(τ̄), even if vacuum channels run through it. This floor has the thin and thick limits of the uniform slab, and numerically it lies within 1% of the uniform transmittance for 0.01 ≤ τ̄ ≤ 100. We extend the ceiling on reflection to all rotationally invariant phase functions and any absorption, and add a diffusion ceiling on the transmittance of conservative media. (2) With absorption, the absorptance averaged over both faces is at most 1 − exp(−2τ̄_a), where τ̄_a is the mean absorption optical depth, and for half-spaces with uniformly positive layerwise harmonic mean opacities we bound the Bond albedo from both sides. (3) For clumpy spherical shells we bound from below the fraction of light that does not return to the source. (4) For opacities that depend on frequency, a Planck-type mean depth gives the floor L(τ_P) for isotropic scattering, and a Rosseland-type mean depth gives the ceiling 4/(3τ_{R,H} + 4) for conservative media. (5) In static spherically symmetric spacetimes the lower bound holds along the curved light rays, and no passive medium lets a larger fraction of light escape than vacuum does. The proofs use trial fields that are constant along light rays, so the lower bounds in (1), (3), (4) and (5) never divide by the opacity. Monte Carlo and deterministic calculations agree with the bounds in all 58 test cases. In two control cases with an oblique beam, a narrow cloud wall transmits less than L(τ̄) and a thicker cloud bank transmits more, so the floor does not extend to collimated light.",
       "category": "Astrophysics / General Relativity / Planetary Radiative Transfer",
       "discipline": "Physics & Science",
-      "latest_version": "MV1",
-      "version_count": 1,
+      "latest_version": "MV2",
+      "version_count": 2,
       "first_date": "2026-12-26T06:20:21Z",
-      "latest_date": "2026-12-26T06:20:21Z",
+      "latest_date": "2026-12-26T20:25:20Z",
       "published_date": "2026-12-26",
-      "pdf_url": "https://mathpreprints.org/GFTHW.LSSNX/v1.pdf",
+      "pdf_url": "https://mathpreprints.org/GFTHW.LSSNX/v2.pdf",
       "versions": [
+        {
+          "orig_version": "v2",
+          "version": "MV2",
+          "earliest_utc": "2026-12-26 20:25 UTC",
+          "earliest_utc_iso": "2026-12-26T20:25:20Z",
+          "earliest_source": "Zenodo",
+          "date": "2026-12-26",
+          "pdf_url": "https://mathpreprints.org/GFTHW.LSSNX/v2.pdf",
+          "lean4": true,
+          "lean4_status": "verified",
+          "note": "",
+          "zenodo_record_id": "25665250",
+          "zenodo_url": "https://zenodo.org/records/25665250",
+          "github_tag": "v2",
+          "github_tag_url": "https://github.com/david44hello/paper_clumpy_cloud_light_bounds/tree/v2",
+          "hexagon_status": "QUEUED",
+          "palomar_id": "",
+          "platforms": {
+            "mathfolio": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://mathpreprints.org/GFTHW.LSSNX/mv2/",
+              "utc": "2026-12-26 20:25 UTC",
+              "has_pdf": true
+            },
+            "github": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://github.com/david44hello/paper_clumpy_cloud_light_bounds/tree/v2",
+              "tag": "v2",
+              "utc": ""
+            },
+            "zenodo": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://zenodo.org/records/25665250",
+              "record_id": "25665250",
+              "doi": "10.5281/zenodo.25665250",
+              "version": "v2",
+              "utc": "2026-12-26 20:25 UTC"
+            },
+            "hexagon": {
+              "present": false,
+              "status": "QUEUED",
+              "url": "",
+              "id": "",
+              "version": "",
+              "utc": ""
+            },
+            "palomar": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "utc": ""
+            }
+          },
+          "version_slug": "mv2",
+          "authors": [
+            {
+              "name": "Dave Goel",
+              "orcid": "0009-0008-7568-1943",
+              "handle": "davegoel"
+            }
+          ],
+          "pdf_sha256": "22392bc1a6f56e9ca95859983ad3cd696ecaa35ff1e1d35d07f2d9e7961e42a0",
+          "pdf_bytes": 1001427,
+          "proofs": {
+            "has_proofs": true,
+            "sha256sums_url": "https://mathpreprints.org/GFTHW.LSSNX/proofs/v2/SHA256SUMS.txt",
+            "tsr_url": "https://mathpreprints.org/GFTHW.LSSNX/proofs/v2/clumpy_cloud_light_bounds_v2.pdf.tsr",
+            "tsr_sums_url": "https://mathpreprints.org/GFTHW.LSSNX/proofs/v2/SHA256SUMS.txt.tsr",
+            "ots_url": "https://mathpreprints.org/GFTHW.LSSNX/proofs/v2/clumpy_cloud_light_bounds_v2.pdf.ots",
+            "ots_sums_url": "https://mathpreprints.org/GFTHW.LSSNX/proofs/v2/SHA256SUMS.txt.ots",
+            "proof_doc_url": "https://mathpreprints.org/GFTHW.LSSNX/proofs/v2/TIMESTAMP_PROOF.md",
+            "github_timestamps_url": "https://github.com/david44hello/paper_clumpy_cloud_light_bounds/tree/main/timestamps/v2",
+            "files": [
+              "SHA256SUMS.txt",
+              "SHA256SUMS.txt.ots",
+              "SHA256SUMS.txt.tsr",
+              "TIMESTAMP_PROOF.md",
+              "TIMESTAMP_PROOF.txt",
+              "clumpy_cloud_light_bounds_v2.pdf.ots",
+              "clumpy_cloud_light_bounds_v2.pdf.tsr"
+            ]
+          }
+        },
         {
           "orig_version": "v1",
           "version": "MV1",
@@ -4514,24 +4688,24 @@
       ],
       "mirrors": {
         "master": {
-          "version": "MV1",
+          "version": "MV2",
           "url": "https://mathfolio.org/GFTHW.LSSNX",
           "status": "Master",
-          "pdf_url": "https://mathpreprints.org/GFTHW.LSSNX/v1.pdf"
+          "pdf_url": "https://mathpreprints.org/GFTHW.LSSNX/v2.pdf"
         },
         "zenodo": {
-          "version": "MV1",
+          "version": "MV2",
           "doi": "10.5281/zenodo.25648886",
-          "record_id": "25648887",
+          "record_id": "25665250",
           "url": "https://doi.org/10.5281/zenodo.25648886",
-          "status": "Live (MV1)"
+          "status": "Live (MV2)"
         },
         "github": {
           "repo": "david44hello/paper_clumpy_cloud_light_bounds",
-          "version": "MV1",
-          "tag": "MV1",
+          "version": "MV2",
+          "tag": "v2",
           "url": "https://github.com/david44hello/paper_clumpy_cloud_light_bounds",
-          "status": "Live (MV1)"
+          "status": "Live (MV2)"
         },
         "hexagon": {
           "id": "",
@@ -4550,17 +4724,17 @@
           "status": ""
         },
         "lean4": {
-          "status": "NONE",
-          "verified": false,
-          "label": "",
-          "summary": "",
-          "url": ""
+          "status": "VERIFIED",
+          "verified": true,
+          "label": "Lean 4",
+          "summary": "Lean 4 verified (112 checked statements)",
+          "url": "https://github.com/david44hello/paper_clumpy_cloud_light_bounds"
         },
         "lean": {
-          "status": "NONE",
-          "verified": false,
-          "label": "",
-          "url": ""
+          "status": "VERIFIED",
+          "verified": true,
+          "label": "Lean 4 verified (112 checked statements)",
+          "url": "https://github.com/david44hello/paper_clumpy_cloud_light_bounds"
         }
       }
     },
