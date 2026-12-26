@@ -1,7 +1,7 @@
 {
   "site_name": "MathPreprints",
   "domain": "mathpreprints.org",
-  "generated_utc": "2026-12-26T12:27:47Z",
+  "generated_utc": "2026-12-26T12:50:17Z",
   "users": [
     {
       "username": "davegoel",
@@ -7476,13 +7476,100 @@
       "abstract": "The classical magnetostatic virial theorem of Chandrasekhar, Fermi, Parker, and Levy constrains only global magnetic energy under tensile bounds; it is blind to hydrostatic stress under ductile shear yield (Tresca or von Mises) and places no universal ceiling on the magnetic field inside a clear bore. Directly from weak three-dimensional Cauchy–Maxwell equilibrium — assuming only bounded structural support, non-magnetic media (M = 0), and finite magnetic energy B ∈ L²(ℝ³), with no linear-elasticity, isotropy, symmetry, or uniform-winding assumptions — we prove seven exact deviatoric and spatially weighted virial laws. First, for any finite-length poloidal magnet (B_φ = 0 outside a clear cylindrical bore R_in), a divergence-free exterior radial weight eliminates hydrostatic stress, proves three-dimensional fringing (+B_ρ² ≥ 0) tightens the logarithmic Tresca/von Mises ceiling on axially integrated bore pressure, and yields a current-free bore central-field ceiling scaling with L/R_in and governed by the sharp universal Bessel constant C_cyl = 1.730638... Second, a one-parameter radial–axial family couples tokamak inboard wedging and vertical bursting inside one yield budget, covers non-planar stellarators, and uncovers an exact zero-gap phase transition in the bulk-uniform long-solenoid limit at α_* = 1.874263... (α_*² − 1 = 4 ln α_*), proving the classical one-dimensional ceiling σ_Y^{Tresca} ln α is strictly unattainable for 1 < α < α_* and replaced by the sharp Lambert-W law σ_Y^{Tresca} ln r_c(α) (up to 3/2 tighter as α → 1⁺). Third, a globally divergence-free test field resolves hydrostatic blindness under Tresca or von Mises alone via |E_⊥ − 2E_∥| ≤ σ_Y V_s (E_mag ≤ (1/2) σ_Y V_s purely axial; ≤ σ_Y V_s purely toroidal/transverse). Fourth, for arbitrary non-axisymmetric three-dimensional windings (B_φ ≠ 0, including force-free helical coils) around a current-free spherical bore B_R, Rankine tension σ₁ ≤ σ_T implies a universal cubic high-field mass law M_s ∝ |B(0)|³, while every surface-current shell on ∂B_R obeys |B(0)|²/(2μ₀) ≤ 4 σ_Y ln(R_out/R) under Tresca or von Mises. Fifth, we classify swirl-free axisymmetric weighted virial fields via |2 ∂_{ζ̄}...",
       "category": "Electromagnetism / Continuum Mechanics / Fusion Plasma Physics / Astrophysics",
       "discipline": "Physics & Science",
-      "latest_version": "MV1",
-      "version_count": 1,
+      "latest_version": "MV2",
+      "version_count": 2,
       "first_date": "2026-12-25T19:55:21Z",
-      "latest_date": "2026-12-25T19:55:21Z",
+      "latest_date": "2026-12-26T12:48:45Z",
       "published_date": "2026-12-25",
-      "pdf_url": "https://mathpreprints.org/VVMRH.XWHQR/v1.pdf",
+      "pdf_url": "https://mathpreprints.org/VVMRH.XWHQR/v2.pdf",
       "versions": [
+        {
+          "orig_version": "v2",
+          "version": "MV2",
+          "earliest_utc": "2026-12-26 12:48 UTC",
+          "earliest_utc_iso": "2026-12-26T12:48:45Z",
+          "earliest_source": "Zenodo",
+          "date": "2026-12-26",
+          "pdf_url": "https://mathpreprints.org/VVMRH.XWHQR/v2.pdf",
+          "lean4": true,
+          "lean4_status": "verified",
+          "note": "",
+          "zenodo_record_id": "25656439",
+          "zenodo_url": "https://zenodo.org/records/25656439",
+          "github_tag": "v2",
+          "github_tag_url": "https://github.com/david44hello/paper_magnet_strength_law/tree/v2",
+          "hexagon_status": "QUEUED",
+          "palomar_id": "",
+          "platforms": {
+            "mathfolio": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://mathpreprints.org/VVMRH.XWHQR/mv2/",
+              "utc": "2026-12-26 12:48 UTC",
+              "has_pdf": true
+            },
+            "github": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://github.com/david44hello/paper_magnet_strength_law/tree/v2",
+              "tag": "v2",
+              "utc": ""
+            },
+            "zenodo": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://zenodo.org/records/25656439",
+              "record_id": "25656439",
+              "doi": "10.5281/zenodo.25656439",
+              "version": "v2",
+              "utc": "2026-12-26 12:48 UTC"
+            },
+            "hexagon": {
+              "present": false,
+              "status": "QUEUED",
+              "url": "",
+              "id": "",
+              "version": "",
+              "utc": ""
+            },
+            "palomar": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "utc": ""
+            }
+          },
+          "version_slug": "mv2",
+          "authors": [
+            {
+              "name": "Dave Goel",
+              "orcid": "0009-0008-7568-1943",
+              "handle": "davegoel"
+            }
+          ],
+          "pdf_sha256": "c865a34f744f6c644d273179d8b4caf4e8a4f9aed77e07c008ecff1e40affdb6",
+          "pdf_bytes": 941370,
+          "proofs": {
+            "has_proofs": true,
+            "sha256sums_url": "https://mathpreprints.org/VVMRH.XWHQR/proofs/v2/SHA256SUMS.txt",
+            "tsr_url": "https://mathpreprints.org/VVMRH.XWHQR/proofs/v2/magnet_strength_law_v2.pdf.tsr",
+            "tsr_sums_url": "https://mathpreprints.org/VVMRH.XWHQR/proofs/v2/SHA256SUMS.txt.tsr",
+            "ots_url": "https://mathpreprints.org/VVMRH.XWHQR/proofs/v2/magnet_strength_law_v2.pdf.ots",
+            "ots_sums_url": "https://mathpreprints.org/VVMRH.XWHQR/proofs/v2/SHA256SUMS.txt.ots",
+            "proof_doc_url": "https://mathpreprints.org/VVMRH.XWHQR/proofs/v2/TIMESTAMP_PROOF.md",
+            "github_timestamps_url": "https://github.com/david44hello/paper_magnet_strength_law/tree/main/timestamps/v2",
+            "files": [
+              "SHA256SUMS.txt",
+              "SHA256SUMS.txt.ots",
+              "SHA256SUMS.txt.tsr",
+              "TIMESTAMP_PROOF.md",
+              "TIMESTAMP_PROOF.txt",
+              "magnet_strength_law_v2.pdf.ots",
+              "magnet_strength_law_v2.pdf.tsr"
+            ]
+          }
+        },
         {
           "orig_version": "v1",
           "version": "MV1",
@@ -7573,24 +7660,24 @@
       ],
       "mirrors": {
         "master": {
-          "version": "MV1",
+          "version": "MV2",
           "url": "https://mathfolio.org/VVMRH.XWHQR",
           "status": "Master",
-          "pdf_url": "https://mathpreprints.org/VVMRH.XWHQR/v1.pdf"
+          "pdf_url": "https://mathpreprints.org/VVMRH.XWHQR/v2.pdf"
         },
         "zenodo": {
-          "version": "MV1",
+          "version": "MV2",
           "doi": "10.5281/zenodo.25639121",
           "record_id": "25639122",
           "url": "https://doi.org/10.5281/zenodo.25639121",
-          "status": "Live (MV1)"
+          "status": "Live (MV2)"
         },
         "github": {
           "repo": "david44hello/paper_magnet_strength_law",
-          "version": "MV1",
-          "tag": "MV1",
+          "version": "MV2",
+          "tag": "v2",
           "url": "https://github.com/david44hello/paper_magnet_strength_law",
-          "status": "Live (MV1)"
+          "status": "Live (MV2)"
         },
         "hexagon": {
           "id": "",
@@ -7609,17 +7696,17 @@
           "status": ""
         },
         "lean4": {
-          "status": "NONE",
-          "verified": false,
-          "label": "",
-          "summary": "",
-          "url": ""
+          "status": "VERIFIED",
+          "verified": true,
+          "label": "Lean 4",
+          "summary": "Lean 4 verified (5 checked statements)",
+          "url": "https://github.com/david44hello/paper_magnet_strength_law"
         },
         "lean": {
-          "status": "NONE",
-          "verified": false,
-          "label": "",
-          "url": ""
+          "status": "VERIFIED",
+          "verified": true,
+          "label": "Lean 4 verified (5 checked statements)",
+          "url": "https://github.com/david44hello/paper_magnet_strength_law"
         }
       }
     },
