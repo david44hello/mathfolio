@@ -1,7 +1,7 @@
 {
   "site_name": "MathPreprints",
   "domain": "mathpreprints.org",
-  "generated_utc": "2026-12-26T09:05:59Z",
+  "generated_utc": "2026-12-26T09:38:31Z",
   "users": [
     {
       "username": "davegoel",
@@ -9,7 +9,7 @@
       "orcid": "0009-0008-7568-1943",
       "affiliation": "Independent",
       "hosting_mode": "hosted",
-      "paper_count": 509,
+      "paper_count": 511,
       "profile_path": "/u/davegoel/",
       "scholar_url": "https://scholar.google.com/citations?user=9O2t-MoAAAAJ",
       "arxiv_url": "https://arxiv.org/a/goel_d_2.html",
@@ -37,8 +37,320 @@
       "external_works": []
     }
   ],
-  "paper_count": 509,
+  "paper_count": 511,
   "papers": [
+    {
+      "master_id": "RMSBK.DPWTN",
+      "user": "davegoel",
+      "lifecycle_state": "ACTIVE",
+      "author": "Dave Goel",
+      "authors": [
+        {
+          "name": "Dave Goel",
+          "orcid": "0009-0008-7568-1943",
+          "handle": "davegoel"
+        }
+      ],
+      "orcid": "0009-0008-7568-1943",
+      "title": "Linearly Stable Plane Couette Flow Hides a Nearby Steady Flow with Many Unstable Directions at Every Large Reynolds Number",
+      "abstract": "Plane Couette flow is linearly stable at every Reynolds number. We prove that for every sufficiently large Reynolds number Re the Navier-Stokes equations in a channel, with periodic boundary conditions of any fixed periods in the horizontal directions and without a body force or an imposed pressure gradient, have a steady solution whose distance from the Couette flow in the maximum norm is between C⁻¹ Re^(-1/2) and C Re^(-1/2), and that the linearization at this solution has at least c Re unstable eigenvalues, counted with multiplicity, whose real parts are bounded below by a positive constant. Consequently the set of the values at time zero of all smooth bounded solutions that exist for all negative times contains a manifold of dimension at least c Re. Up to a small change of the mean shear, the steady solutions consist of copies of a small perturbation of one steady solution in uniform shear without walls, and the number of copies is of the order of Re. This solution without walls is periodic in the horizontal directions, and its part with horizontal mean zero decays exponentially away from a plane. The existence of this solution, a nondegeneracy property in a symmetry class, and one unstable eigenvalue are proved with computer assistance. The passage to all large Reynolds numbers is a perturbation argument that is uniform in the distance of the walls. This work was done with the assistance of AI tools under the author's supervision and steer; the author takes full responsibility for all contents.",
+      "category": "Mathematics",
+      "discipline": "Mathematics",
+      "latest_version": "MV1",
+      "version_count": 1,
+      "first_date": "2026-12-26T09:36:44Z",
+      "latest_date": "2026-12-26T09:36:44Z",
+      "published_date": "2026-12-26",
+      "pdf_url": "https://mathpreprints.org/RMSBK.DPWTN/v1.pdf",
+      "versions": [
+        {
+          "orig_version": "v1",
+          "version": "MV1",
+          "earliest_utc": "2026-12-26 09:36 UTC",
+          "earliest_utc_iso": "2026-12-26T09:36:44Z",
+          "earliest_source": "Zenodo",
+          "date": "2026-12-26",
+          "pdf_url": "https://mathpreprints.org/RMSBK.DPWTN/v1.pdf",
+          "lean4": false,
+          "lean4_status": "none",
+          "note": "",
+          "zenodo_record_id": "25652471",
+          "zenodo_url": "https://zenodo.org/records/25652471",
+          "github_tag": "",
+          "github_tag_url": "https://github.com/david44hello/paper_couette_flow_unstable_steady_states",
+          "hexagon_status": "NONE",
+          "palomar_id": "",
+          "platforms": {
+            "mathfolio": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://mathpreprints.org/RMSBK.DPWTN/mv1/",
+              "utc": "2026-12-26 09:37 UTC",
+              "has_pdf": true
+            },
+            "github": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://github.com/david44hello/paper_couette_flow_unstable_steady_states",
+              "tag": "",
+              "utc": ""
+            },
+            "zenodo": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://zenodo.org/records/25652471",
+              "record_id": "25652471",
+              "doi": "10.5281/zenodo.25652471",
+              "version": "v1",
+              "utc": "2026-12-26 09:36 UTC"
+            },
+            "hexagon": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "version": "",
+              "utc": ""
+            },
+            "palomar": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "utc": ""
+            }
+          },
+          "version_slug": "mv1",
+          "authors": [
+            {
+              "name": "Dave Goel",
+              "orcid": "0009-0008-7568-1943",
+              "handle": "davegoel"
+            }
+          ],
+          "pdf_sha256": "587522bde588e5514814ccd31f08a87b79636a81e243a9d0a429b22dd328299d",
+          "pdf_bytes": 682971,
+          "proofs": {
+            "has_proofs": true,
+            "sha256sums_url": "https://mathpreprints.org/RMSBK.DPWTN/proofs/v1/SHA256SUMS.txt",
+            "tsr_url": "https://mathpreprints.org/RMSBK.DPWTN/proofs/v1/couette_flow_unstable_steady_states_v1.pdf.tsr",
+            "tsr_sums_url": "https://mathpreprints.org/RMSBK.DPWTN/proofs/v1/SHA256SUMS.txt.tsr",
+            "ots_url": "https://mathpreprints.org/RMSBK.DPWTN/proofs/v1/couette_flow_unstable_steady_states_v1.pdf.ots",
+            "ots_sums_url": "https://mathpreprints.org/RMSBK.DPWTN/proofs/v1/SHA256SUMS.txt.ots",
+            "proof_doc_url": "https://mathpreprints.org/RMSBK.DPWTN/proofs/v1/TIMESTAMP_PROOF.md",
+            "github_timestamps_url": "https://github.com/david44hello/paper_couette_flow_unstable_steady_states/tree/main/timestamps/v1",
+            "files": [
+              "SHA256SUMS.txt",
+              "SHA256SUMS.txt.ots",
+              "SHA256SUMS.txt.tsr",
+              "TIMESTAMP_PROOF.md",
+              "TIMESTAMP_PROOF.txt",
+              "couette_flow_unstable_steady_states_v1.pdf.ots",
+              "couette_flow_unstable_steady_states_v1.pdf.tsr"
+            ]
+          }
+        }
+      ],
+      "mirrors": {
+        "master": {
+          "version": "MV1",
+          "url": "https://mathfolio.org/RMSBK.DPWTN",
+          "status": "Master",
+          "pdf_url": "https://mathpreprints.org/RMSBK.DPWTN/v1.pdf"
+        },
+        "zenodo": {
+          "version": "MV1",
+          "doi": "10.5281/zenodo.25652470",
+          "record_id": "25652471",
+          "url": "https://doi.org/10.5281/zenodo.25652470",
+          "status": "Live (MV1)"
+        },
+        "github": {
+          "repo": "david44hello/paper_couette_flow_unstable_steady_states",
+          "version": "MV1",
+          "tag": "MV1",
+          "url": "https://github.com/david44hello/paper_couette_flow_unstable_steady_states",
+          "status": "Live (MV1)"
+        },
+        "hexagon": {
+          "id": "",
+          "version": "",
+          "url": "",
+          "status": "Not on Hexagon"
+        },
+        "palomar": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "arxiv": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "lean4": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "summary": "",
+          "url": ""
+        },
+        "lean": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "url": ""
+        }
+      }
+    },
+    {
+      "master_id": "RXXLM.BXTWW",
+      "user": "davegoel",
+      "lifecycle_state": "ACTIVE",
+      "author": "Dave Goel",
+      "authors": [
+        {
+          "name": "Dave Goel",
+          "orcid": "0009-0008-7568-1943",
+          "handle": "davegoel"
+        }
+      ],
+      "orcid": "0009-0008-7568-1943",
+      "title": "Every Smooth Convex 3D Body Obeys Pólya's (1954) Drum Conjecture Once Stretched Far Enough",
+      "abstract": "Pólya conjectured in 1954 that the number of Dirichlet eigenvalues of a domain up to any energy is at most the leading term of Weyl's law. We prove this, with strict inequality at all energies, for every smooth bounded convex body in three dimensions once it is stretched far enough, by a factor that depends on the body but not on the direction. In every dimension d ≥ 3, two directions sufficiently long relative to the shortest suffice for any fixed smooth bounded open set, even with holes. For ellipsoids in every dimension d ≥ 2 one axis sufficiently long relative to the shortest suffices. For convex polytopes in three dimensions with at most M facets, however thin or sharp, the strict inequality holds for every eigenvalue beyond an index that depends only on M. In particular one index serves all tetrahedra. The proofs rest on two-term Weyl laws that are uniform in the shape: on compact families of smooth sets when the stretch ratio and the frequency times the smallest stretch both diverge, at arbitrary relative rates, and on convex polytopes with a bounded number of facets when frequency times inradius diverges. For the stretched classes we express the limiting optimal remainder through integrals over sections. Finally, the assertion that one sufficiently long direction suffices for every smooth convex body in dimension d ≥ 2 is equivalent to the sharp Dirichlet Riesz mean inequality of order one half on convex sets in dimension d - 1, which remains open in general for d ≥ 4. The thresholds for stretch and index are not explicit. This work was done with the assistance of AI tools under the author's supervision and steer; the author takes full responsibility for all contents.",
+      "category": "Mathematics",
+      "discipline": "Mathematics",
+      "latest_version": "MV1",
+      "version_count": 1,
+      "first_date": "2026-12-26T09:31:10Z",
+      "latest_date": "2026-12-26T09:31:10Z",
+      "published_date": "2026-12-26",
+      "pdf_url": "https://mathpreprints.org/RXXLM.BXTWW/v1.pdf",
+      "versions": [
+        {
+          "orig_version": "v1",
+          "version": "MV1",
+          "earliest_utc": "2026-12-26 09:31 UTC",
+          "earliest_utc_iso": "2026-12-26T09:31:10Z",
+          "earliest_source": "Zenodo",
+          "date": "2026-12-26",
+          "pdf_url": "https://mathpreprints.org/RXXLM.BXTWW/v1.pdf",
+          "lean4": false,
+          "lean4_status": "none",
+          "note": "",
+          "zenodo_record_id": "25652340",
+          "zenodo_url": "https://zenodo.org/records/25652340",
+          "github_tag": "",
+          "github_tag_url": "https://github.com/david44hello/paper_polya_stretched_convex_bodies",
+          "hexagon_status": "NONE",
+          "palomar_id": "",
+          "platforms": {
+            "mathfolio": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://mathpreprints.org/RXXLM.BXTWW/mv1/",
+              "utc": "2026-12-26 09:37 UTC",
+              "has_pdf": true
+            },
+            "github": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://github.com/david44hello/paper_polya_stretched_convex_bodies",
+              "tag": "",
+              "utc": ""
+            },
+            "zenodo": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://zenodo.org/records/25652340",
+              "record_id": "25652340",
+              "doi": "10.5281/zenodo.25652340",
+              "version": "v1",
+              "utc": "2026-12-26 09:31 UTC"
+            },
+            "hexagon": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "version": "",
+              "utc": ""
+            },
+            "palomar": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "utc": ""
+            }
+          },
+          "version_slug": "mv1",
+          "authors": [
+            {
+              "name": "Dave Goel",
+              "orcid": "0009-0008-7568-1943",
+              "handle": "davegoel"
+            }
+          ],
+          "pdf_sha256": "a18f92f5c7440af14af66cc3c409ce636909cb82fda94aee9b3349e80e2630ce",
+          "pdf_bytes": 447351,
+          "proofs": {
+            "has_proofs": false
+          }
+        }
+      ],
+      "mirrors": {
+        "master": {
+          "version": "MV1",
+          "url": "https://mathfolio.org/RXXLM.BXTWW",
+          "status": "Master",
+          "pdf_url": "https://mathpreprints.org/RXXLM.BXTWW/v1.pdf"
+        },
+        "zenodo": {
+          "version": "MV1",
+          "doi": "10.5281/zenodo.25652339",
+          "record_id": "25652340",
+          "url": "https://doi.org/10.5281/zenodo.25652339",
+          "status": "Live (MV1)"
+        },
+        "github": {
+          "repo": "david44hello/paper_polya_stretched_convex_bodies",
+          "version": "MV1",
+          "tag": "MV1",
+          "url": "https://github.com/david44hello/paper_polya_stretched_convex_bodies",
+          "status": "Live (MV1)"
+        },
+        "hexagon": {
+          "id": "",
+          "version": "",
+          "url": "",
+          "status": "Not on Hexagon"
+        },
+        "palomar": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "arxiv": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "lean4": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "summary": "",
+          "url": ""
+        },
+        "lean": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "url": ""
+        }
+      }
+    },
     {
       "master_id": "QHQMS.ZRJGD",
       "user": "davegoel",
@@ -1718,7 +2030,7 @@
           "zenodo_url": "https://zenodo.org/records/25651212",
           "github_tag": "v2",
           "github_tag_url": "https://github.com/david44hello/paper_navier_stokes_no_slip_singular_points/tree/v2",
-          "hexagon_status": "QUEUED",
+          "hexagon_status": "MODERATION",
           "palomar_id": "",
           "platforms": {
             "mathfolio": {
@@ -1746,7 +2058,7 @@
             },
             "hexagon": {
               "present": false,
-              "status": "QUEUED",
+              "status": "MODERATION",
               "url": "",
               "id": "",
               "version": "",
@@ -2272,16 +2584,87 @@
       ],
       "orcid": "0009-0008-7568-1943",
       "title": "Every Biharmonic Hypersurface in a Sphere Has Constant Mean Curvature, as Conjectured in 2008",
-      "abstract": "We prove that every connected biharmonic hypersurface of the unit sphere S^(n+1), n ≥ 2, has constant mean curvature, without any assumption on completeness, compactness or the principal curvatures. This is the hypersurface case of a conjecture of Balmuş, Montaldo and Oniciuc. More generally, for n ≥ 2 a connected hypersurface M^n of a Riemannian space form of any curvature whose mean curvature vector satisfies ΔH = ΛH with a constant Λ has constant mean curvature. For Λ ≤ 0 this was known. For Λ > 0 it was known, to our knowledge, only in low dimensions or under additional assumptions. In Euclidean space it follows that connected null 2-type hypersurfaces of any dimension n ≥ 2 have constant mean curvature. For connected hypersurfaces of pseudo-Riemannian space forms with nondegenerate induced metric the same equation implies constant mean curvature unless the gradient of the mean curvature is a null vector field that does not vanish identically. This cannot happen if the shape operator is diagonalizable over the reals at every point. The proof reduces the problem to a system of ordinary differential equations, which we study in complex time. One of the equations alone gives an estimate for the principal curvature in the direction of the gradient, which implies that this curvature is constant if it is an entire function of time. The remaining equation excludes finite singularities: if a blow-up limit of this curvature at such a point were not zero, it would give a solution on an algebraic curve, where the equations contradict each other. So all these limits are zero, and then a perturbed Euler equation shows that the singularity is removable. This work was done with the assistance of AI tools under the author's supervision and steer; the author takes full responsibility for all contents.",
+      "abstract": "We prove that every connected biharmonic hypersurface of the unit sphere S^(n+1), n ≥ 2, has constant mean curvature, without any assumption on completeness, compactness or the principal curvatures. This is the hypersurface case of a conjecture of Balmuş, Montaldo and Oniciuc. More generally, for n ≥ 2 a connected hypersurface M^n of a Riemannian space form of any curvature whose mean curvature vector satisfies ΔH = ΛH with a constant Λ has constant mean curvature. For Λ ≤ 0 this was known. For Λ > 0 it was known, to our knowledge, only in low dimensions or under additional assumptions. In Euclidean space it follows that connected null 2-type hypersurfaces of any dimension n ≥ 2 have constant mean curvature. For connected hypersurfaces of pseudo-Riemannian space forms with nondegenerate induced metric the same equation implies constant mean curvature unless the gradient of the mean curvature is a null vector field that does not vanish identically. This cannot happen if the shape operator is diagonalizable over the reals at every point. The proof reduces the problem to a system of ordinary differential equations, which we study in complex time. One of the equations alone gives an estimate for the principal curvature in the direction of the gradient, which implies that this curvature is constant if it is an entire function of time. The remaining equation excludes finite singularities: if a blow-up limit of this curvature at such a point were not zero, it would give a solution on an algebraic curve, where the equations contradict each other. So all these limits are zero, and then a perturbed Euler equation shows that the singularity is removable.",
       "category": "Mathematics",
       "discipline": "Mathematics",
-      "latest_version": "MV1",
-      "version_count": 1,
+      "latest_version": "MV2",
+      "version_count": 2,
       "first_date": "2026-12-26T04:55:22Z",
-      "latest_date": "2026-12-26T04:55:22Z",
+      "latest_date": "2026-12-26T09:32:34Z",
       "published_date": "2026-12-26",
-      "pdf_url": "https://mathpreprints.org/JKNWH.LRGTL/v1.pdf",
+      "pdf_url": "https://mathpreprints.org/JKNWH.LRGTL/v2.pdf",
       "versions": [
+        {
+          "orig_version": "v2",
+          "version": "MV2",
+          "earliest_utc": "2026-12-26 09:32 UTC",
+          "earliest_utc_iso": "2026-12-26T09:32:34Z",
+          "earliest_source": "Zenodo",
+          "date": "2026-12-26",
+          "pdf_url": "https://mathpreprints.org/JKNWH.LRGTL/v2.pdf",
+          "lean4": true,
+          "lean4_status": "verified",
+          "note": "",
+          "zenodo_record_id": "25652174",
+          "zenodo_url": "https://zenodo.org/records/25652174",
+          "github_tag": "v2",
+          "github_tag_url": "https://github.com/david44hello/paper_biharmonic_hypersurfaces/tree/v2",
+          "hexagon_status": "QUEUED",
+          "palomar_id": "",
+          "platforms": {
+            "mathfolio": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://mathpreprints.org/JKNWH.LRGTL/mv2/",
+              "utc": "2026-12-26 09:32 UTC",
+              "has_pdf": true
+            },
+            "github": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://github.com/david44hello/paper_biharmonic_hypersurfaces/tree/v2",
+              "tag": "v2",
+              "utc": ""
+            },
+            "zenodo": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://zenodo.org/records/25652174",
+              "record_id": "25652174",
+              "doi": "10.5281/zenodo.25652174",
+              "version": "v2",
+              "utc": "2026-12-26 09:32 UTC"
+            },
+            "hexagon": {
+              "present": false,
+              "status": "QUEUED",
+              "url": "",
+              "id": "",
+              "version": "",
+              "utc": ""
+            },
+            "palomar": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "utc": ""
+            }
+          },
+          "version_slug": "mv2",
+          "authors": [
+            {
+              "name": "Dave Goel",
+              "orcid": "0009-0008-7568-1943",
+              "handle": "davegoel"
+            }
+          ],
+          "pdf_sha256": "6acced471152f01b75aa2cbcbaca81e3c28611a5a6e870d085930ddb9f61a08f",
+          "pdf_bytes": 469766,
+          "proofs": {
+            "has_proofs": false
+          }
+        },
         {
           "orig_version": "v1",
           "version": "MV1",
@@ -2296,7 +2679,7 @@
           "zenodo_record_id": "25647170",
           "zenodo_url": "https://zenodo.org/records/25647170",
           "github_tag": "",
-          "github_tag_url": "https://github.com/paper_biharmonic_hypersurfaces",
+          "github_tag_url": "https://github.com/david44hello/paper_biharmonic_hypersurfaces",
           "hexagon_status": "NONE",
           "palomar_id": "",
           "platforms": {
@@ -2310,7 +2693,7 @@
             "github": {
               "present": true,
               "status": "LIVE",
-              "url": "https://github.com/paper_biharmonic_hypersurfaces",
+              "url": "https://github.com/david44hello/paper_biharmonic_hypersurfaces",
               "tag": "",
               "utc": ""
             },
@@ -2372,24 +2755,24 @@
       ],
       "mirrors": {
         "master": {
-          "version": "MV1",
+          "version": "MV2",
           "url": "https://mathfolio.org/JKNWH.LRGTL",
           "status": "Master",
-          "pdf_url": "https://mathpreprints.org/JKNWH.LRGTL/v1.pdf"
+          "pdf_url": "https://mathpreprints.org/JKNWH.LRGTL/v2.pdf"
         },
         "zenodo": {
-          "version": "MV1",
+          "version": "MV2",
           "doi": "10.5281/zenodo.25647169",
-          "record_id": "25647170",
+          "record_id": "25652174",
           "url": "https://doi.org/10.5281/zenodo.25647169",
-          "status": "Live (MV1)"
+          "status": "Live (MV2)"
         },
         "github": {
-          "repo": "paper_biharmonic_hypersurfaces",
-          "version": "MV1",
-          "tag": "MV1",
-          "url": "https://github.com/paper_biharmonic_hypersurfaces",
-          "status": "Live (MV1)"
+          "repo": "david44hello/paper_biharmonic_hypersurfaces",
+          "version": "MV2",
+          "tag": "v2",
+          "url": "https://github.com/david44hello/paper_biharmonic_hypersurfaces",
+          "status": "Live (MV2)"
         },
         "hexagon": {
           "id": "",
@@ -2408,17 +2791,17 @@
           "status": ""
         },
         "lean4": {
-          "status": "NONE",
-          "verified": false,
-          "label": "",
-          "summary": "",
-          "url": ""
+          "status": "VERIFIED",
+          "verified": true,
+          "label": "Lean 4",
+          "summary": "Lean 4 verified (64 checked statements)",
+          "url": "https://github.com/david44hello/paper_biharmonic_hypersurfaces"
         },
         "lean": {
-          "status": "NONE",
-          "verified": false,
-          "label": "",
-          "url": ""
+          "status": "VERIFIED",
+          "verified": true,
+          "label": "Lean 4 verified (64 checked statements)",
+          "url": "https://github.com/david44hello/paper_biharmonic_hypersurfaces"
         }
       }
     },
@@ -7652,7 +8035,7 @@
           "zenodo_url": "https://zenodo.org/records/25643520",
           "github_tag": "v2",
           "github_tag_url": "https://github.com/david44hello/paper_wave_amplification_laws/tree/v2",
-          "hexagon_status": "QUEUED",
+          "hexagon_status": "MODERATION",
           "palomar_id": "",
           "platforms": {
             "mathfolio": {
@@ -7680,7 +8063,7 @@
             },
             "hexagon": {
               "present": false,
-              "status": "QUEUED",
+              "status": "MODERATION",
               "url": "",
               "id": "",
               "version": "",
@@ -119093,13 +119476,13 @@
           "status": "VERIFIED",
           "verified": true,
           "label": "Lean 4",
-          "summary": "Lean 4 verified (29 checked statements)",
+          "summary": "Lean 4 verified (30 checked statements)",
           "url": "https://github.com/david44hello/paper_mps-horseshoe-conjecture"
         },
         "lean": {
           "status": "VERIFIED",
           "verified": true,
-          "label": "Lean 4 verified (29 checked statements)",
+          "label": "Lean 4 verified (30 checked statements)",
           "url": "https://github.com/david44hello/paper_mps-horseshoe-conjecture"
         }
       }
