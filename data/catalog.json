@@ -1,7 +1,7 @@
 {
   "site_name": "MathPreprints",
   "domain": "mathpreprints.org",
-  "generated_utc": "2026-12-26T14:26:36Z",
+  "generated_utc": "2026-12-26T14:41:12Z",
   "users": [
     {
       "username": "davegoel",
@@ -9,7 +9,7 @@
       "orcid": "0009-0008-7568-1943",
       "affiliation": "Independent",
       "hosting_mode": "hosted",
-      "paper_count": 516,
+      "paper_count": 517,
       "profile_path": "/u/davegoel/",
       "scholar_url": "https://scholar.google.com/citations?user=9O2t-MoAAAAJ",
       "arxiv_url": "https://arxiv.org/a/goel_d_2.html",
@@ -37,8 +37,172 @@
       "external_works": []
     }
   ],
-  "paper_count": 516,
+  "paper_count": 517,
   "papers": [
+    {
+      "master_id": "RKNBT.DBSJV",
+      "user": "davegoel",
+      "lifecycle_state": "ACTIVE",
+      "author": "Dave Goel",
+      "authors": [
+        {
+          "name": "Dave Goel",
+          "orcid": "0009-0008-7568-1943",
+          "handle": "davegoel"
+        }
+      ],
+      "orcid": "0009-0008-7568-1943",
+      "title": "Removing a Few Electrons Provably Creates Superconducting Order in a 3D Model Insulator with Tightly Bound Electron Pairs",
+      "abstract": "We prove for a model in three dimensions that an insulator of strongly interacting electrons develops superconducting order when it is doped with a small density of holes. The model is a simple form of the two-orbital (bilayer) t-J model that is discussed for the nickelate superconductors, here on the cubic lattice: two orbitals on each site, at most one electron in each orbital, hopping t between neighboring sites within each orbital, and the usual antiferromagnetic exchange J between the two orbitals of a site, which is an attraction in the singlet state. With one electron in each orbital nothing can move, and the system is an insulator with a gap. We prove: if the chemical potential of the pairs of holes is larger, by about ρ·2t²/J with a small number ρ, than the value at which they enter, so that the density of the holes is between two constants times ρ, and if t/J is small enough, depending on ρ, then the singlet pairs of electrons have off-diagonal long-range order, uniformly in the volume, in the ground state and at low positive temperature. At each low positive temperature, fixed in units of 2t²/J, and for t/J small enough, now depending on this temperature, too, the doped system on a torus also has a positive superfluid stiffness, and as a function of an external magnetic flux through the torus its free energy has the period hc/2e, up to exponentially small errors, with barriers between the multiples of hc/2e that grow at least like the logarithm of the size. We do not prove the Meissner effect. The hopping t is much smaller than J here (in the nickelates it is larger), so that the exchange binds the two electrons of a site into a singlet pair, and these pairs condense. For weakly coupled Hubbard cells, with an on-site repulsion and no exchange term, superconducting order was proved by Cao in December 2026 at a mean density of one electron per site, where reflection positivity can be used. That method needs reflections that exchange electrons and holes, and doping breaks them. We use instead that the exchange term can be expanded as if it measured the content of every site at random times: the partition function is a sum over the results of these...",
+      "category": "Mathematics",
+      "discipline": "Mathematics",
+      "latest_version": "MV1",
+      "version_count": 1,
+      "first_date": "2026-12-26T14:40:20Z",
+      "latest_date": "2026-12-26T14:40:20Z",
+      "published_date": "2026-12-26",
+      "pdf_url": "https://mathpreprints.org/RKNBT.DBSJV/v1.pdf",
+      "versions": [
+        {
+          "orig_version": "v1",
+          "version": "MV1",
+          "earliest_utc": "2026-12-26 14:40 UTC",
+          "earliest_utc_iso": "2026-12-26T14:40:20Z",
+          "earliest_source": "Zenodo",
+          "date": "2026-12-26",
+          "pdf_url": "https://mathpreprints.org/RKNBT.DBSJV/v1.pdf",
+          "lean4": false,
+          "lean4_status": "none",
+          "note": "",
+          "zenodo_record_id": "25659029",
+          "zenodo_url": "https://zenodo.org/records/25659029",
+          "github_tag": "",
+          "github_tag_url": "https://github.com/david44hello/paper_doped_insulator_superconducting_order",
+          "hexagon_status": "NONE",
+          "palomar_id": "",
+          "platforms": {
+            "mathfolio": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://mathpreprints.org/RKNBT.DBSJV/mv1/",
+              "utc": "2026-12-26 14:40 UTC",
+              "has_pdf": true
+            },
+            "github": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://github.com/david44hello/paper_doped_insulator_superconducting_order",
+              "tag": "",
+              "utc": ""
+            },
+            "zenodo": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://zenodo.org/records/25659029",
+              "record_id": "25659029",
+              "doi": "10.5281/zenodo.25659029",
+              "version": "v1",
+              "utc": "2026-12-26 14:40 UTC"
+            },
+            "hexagon": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "version": "",
+              "utc": ""
+            },
+            "palomar": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "utc": ""
+            }
+          },
+          "version_slug": "mv1",
+          "authors": [
+            {
+              "name": "Dave Goel",
+              "orcid": "0009-0008-7568-1943",
+              "handle": "davegoel"
+            }
+          ],
+          "pdf_sha256": "9bd9836b95058ec14268e951b17e7554ba7ead6d79350c873d82a7c9be89a837",
+          "pdf_bytes": 1141408,
+          "proofs": {
+            "has_proofs": true,
+            "sha256sums_url": "https://mathpreprints.org/RKNBT.DBSJV/proofs/v1/SHA256SUMS.txt",
+            "tsr_url": "https://mathpreprints.org/RKNBT.DBSJV/proofs/v1/doped_insulator_superconducting_order_v1.pdf.tsr",
+            "tsr_sums_url": "https://mathpreprints.org/RKNBT.DBSJV/proofs/v1/SHA256SUMS.txt.tsr",
+            "ots_url": "https://mathpreprints.org/RKNBT.DBSJV/proofs/v1/doped_insulator_superconducting_order_v1.pdf.ots",
+            "ots_sums_url": "https://mathpreprints.org/RKNBT.DBSJV/proofs/v1/SHA256SUMS.txt.ots",
+            "proof_doc_url": "https://mathpreprints.org/RKNBT.DBSJV/proofs/v1/TIMESTAMP_PROOF.md",
+            "github_timestamps_url": "https://github.com/david44hello/paper_doped_insulator_superconducting_order/tree/main/timestamps/v1",
+            "files": [
+              "SHA256SUMS.txt",
+              "SHA256SUMS.txt.ots",
+              "SHA256SUMS.txt.tsr",
+              "TIMESTAMP_PROOF.md",
+              "TIMESTAMP_PROOF.txt",
+              "doped_insulator_superconducting_order_v1.pdf.ots",
+              "doped_insulator_superconducting_order_v1.pdf.tsr"
+            ]
+          }
+        }
+      ],
+      "mirrors": {
+        "master": {
+          "version": "MV1",
+          "url": "https://mathfolio.org/RKNBT.DBSJV",
+          "status": "Master",
+          "pdf_url": "https://mathpreprints.org/RKNBT.DBSJV/v1.pdf"
+        },
+        "zenodo": {
+          "version": "MV1",
+          "doi": "10.5281/zenodo.25659028",
+          "record_id": "25659029",
+          "url": "https://doi.org/10.5281/zenodo.25659028",
+          "status": "Live (MV1)"
+        },
+        "github": {
+          "repo": "david44hello/paper_doped_insulator_superconducting_order",
+          "version": "MV1",
+          "tag": "MV1",
+          "url": "https://github.com/david44hello/paper_doped_insulator_superconducting_order",
+          "status": "Live (MV1)"
+        },
+        "hexagon": {
+          "id": "",
+          "version": "",
+          "url": "",
+          "status": "Not on Hexagon"
+        },
+        "palomar": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "arxiv": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "lean4": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "summary": "",
+          "url": ""
+        },
+        "lean": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "url": ""
+        }
+      }
+    },
     {
       "master_id": "DLDCR.KKLTR",
       "user": "davegoel",
