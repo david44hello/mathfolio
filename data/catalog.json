@@ -1,7 +1,7 @@
 {
   "site_name": "MathPreprints",
   "domain": "mathpreprints.org",
-  "generated_utc": "2026-12-26T22:06:49Z",
+  "generated_utc": "2026-12-26T23:39:22Z",
   "users": [
     {
       "username": "davegoel",
@@ -9,7 +9,7 @@
       "orcid": "0009-0008-7568-1943",
       "affiliation": "Independent",
       "hosting_mode": "hosted",
-      "paper_count": 525,
+      "paper_count": 527,
       "profile_path": "/u/davegoel/",
       "scholar_url": "https://scholar.google.com/citations?user=9O2t-MoAAAAJ",
       "arxiv_url": "https://arxiv.org/a/goel_d_2.html",
@@ -37,8 +37,336 @@
       "external_works": []
     }
   ],
-  "paper_count": 525,
+  "paper_count": 527,
   "papers": [
+    {
+      "master_id": "VCCXL.RXPQC",
+      "user": "davegoel",
+      "lifecycle_state": "ACTIVE",
+      "author": "Dave Goel",
+      "authors": [
+        {
+          "name": "Dave Goel",
+          "orcid": "0009-0008-7568-1943",
+          "handle": "davegoel"
+        }
+      ],
+      "orcid": "0009-0008-7568-1943",
+      "title": "Central Cube Sections Nearly Parallel to Every Edge Satisfy the Sharp Slicing Conjecture Strictly in Every Positive Codimension",
+      "abstract": "The sharp slicing conjecture for origin-symmetric convex bodies states that no such body has a larger isotropic constant than the cube, that is, L_K ≤ 1/√12. We prove this, with strict inequality and an explicit gap, for every proper central section of the cube [-1, 1]^N that is nearly parallel to all edges, in the sense that the projection of each standard basis vector onto the normal space has squared length at most 0.006. The codimension can grow proportionally to N. For a section K of dimension n and codimension k ≥ 1, let m be the largest of these squared lengths and δ the sum of their squares. We prove 2n log(1/(√12 L_K)) > k/500 if m ≤ 0.006. We also obtain the uniform expansion 2n log(1/(√12 L_K)) = k(log(6/π) − 3/5) − (3/175)δ + O(√m δ) as m tends to zero, however unequal the projection lengths are. The conjecture for all central sections of cubes, which is equivalent to the full conjecture, remains open. The proof estimates the volume of the section by Gaussian smoothing and its covariance by integrating vector fields tangent to the section. A weighted expansion of the coordinate marginals connects the two estimates, and a further section controls the smallest covariance eigenvalues. This work was done with the assistance of AI tools under the author's supervision and steer; the author takes full responsibility for all contents.",
+      "category": "Mathematics",
+      "discipline": "Mathematics",
+      "latest_version": "MV1",
+      "version_count": 1,
+      "first_date": "2026-12-26T23:35:19Z",
+      "latest_date": "2026-12-26T23:35:19Z",
+      "published_date": "2026-12-26",
+      "pdf_url": "https://mathpreprints.org/VCCXL.RXPQC/v1.pdf",
+      "versions": [
+        {
+          "orig_version": "v1",
+          "version": "MV1",
+          "earliest_utc": "2026-12-26 23:35 UTC",
+          "earliest_utc_iso": "2026-12-26T23:35:19Z",
+          "earliest_source": "Zenodo",
+          "date": "2026-12-26",
+          "pdf_url": "https://mathpreprints.org/VCCXL.RXPQC/v1.pdf",
+          "lean4": false,
+          "lean4_status": "none",
+          "note": "",
+          "zenodo_record_id": "25670512",
+          "zenodo_url": "https://zenodo.org/records/25670512",
+          "github_tag": "",
+          "github_tag_url": "https://github.com/david44hello/paper_cube_sections_isotropic_constant",
+          "hexagon_status": "NONE",
+          "palomar_id": "",
+          "platforms": {
+            "mathfolio": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://mathpreprints.org/VCCXL.RXPQC/mv1/",
+              "utc": "2026-12-26 23:36 UTC",
+              "has_pdf": true
+            },
+            "github": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://github.com/david44hello/paper_cube_sections_isotropic_constant",
+              "tag": "",
+              "utc": ""
+            },
+            "zenodo": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://zenodo.org/records/25670512",
+              "record_id": "25670512",
+              "doi": "10.5281/zenodo.25670512",
+              "version": "v1",
+              "utc": "2026-12-26 23:35 UTC"
+            },
+            "hexagon": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "version": "",
+              "utc": ""
+            },
+            "palomar": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "utc": ""
+            }
+          },
+          "version_slug": "mv1",
+          "authors": [
+            {
+              "name": "Dave Goel",
+              "orcid": "0009-0008-7568-1943",
+              "handle": "davegoel"
+            }
+          ],
+          "pdf_sha256": "f746cda496fc65c58453a306a1f58c8f2acb9d4df56b551b0143a96f0ea3925e",
+          "pdf_bytes": 471003,
+          "proofs": {
+            "has_proofs": true,
+            "sha256sums_url": "https://mathpreprints.org/VCCXL.RXPQC/proofs/v1/SHA256SUMS.txt",
+            "tsr_url": "https://mathpreprints.org/VCCXL.RXPQC/proofs/v1/cube_sections_isotropic_constant_v1.pdf.tsr",
+            "tsr_sums_url": "https://mathpreprints.org/VCCXL.RXPQC/proofs/v1/SHA256SUMS.txt.tsr",
+            "ots_url": "https://mathpreprints.org/VCCXL.RXPQC/proofs/v1/cube_sections_isotropic_constant_v1.pdf.ots",
+            "ots_sums_url": "https://mathpreprints.org/VCCXL.RXPQC/proofs/v1/SHA256SUMS.txt.ots",
+            "proof_doc_url": "https://mathpreprints.org/VCCXL.RXPQC/proofs/v1/TIMESTAMP_PROOF.md",
+            "github_timestamps_url": "https://github.com/david44hello/paper_cube_sections_isotropic_constant/tree/main/timestamps/v1",
+            "files": [
+              "SHA256SUMS.txt",
+              "SHA256SUMS.txt.ots",
+              "SHA256SUMS.txt.tsr",
+              "TIMESTAMP_PROOF.md",
+              "TIMESTAMP_PROOF.txt",
+              "cube_sections_isotropic_constant_v1.pdf.ots",
+              "cube_sections_isotropic_constant_v1.pdf.tsr"
+            ]
+          }
+        }
+      ],
+      "mirrors": {
+        "master": {
+          "version": "MV1",
+          "url": "https://mathfolio.org/VCCXL.RXPQC",
+          "status": "Master",
+          "pdf_url": "https://mathpreprints.org/VCCXL.RXPQC/v1.pdf"
+        },
+        "zenodo": {
+          "version": "MV1",
+          "doi": "10.5281/zenodo.25670511",
+          "record_id": "25670512",
+          "url": "https://doi.org/10.5281/zenodo.25670511",
+          "status": "Live (MV1)"
+        },
+        "github": {
+          "repo": "david44hello/paper_cube_sections_isotropic_constant",
+          "version": "MV1",
+          "tag": "MV1",
+          "url": "https://github.com/david44hello/paper_cube_sections_isotropic_constant",
+          "status": "Live (MV1)"
+        },
+        "hexagon": {
+          "id": "",
+          "version": "",
+          "url": "",
+          "status": "Not on Hexagon"
+        },
+        "palomar": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "arxiv": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "lean4": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "summary": "",
+          "url": ""
+        },
+        "lean": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "url": ""
+        }
+      }
+    },
+    {
+      "master_id": "MRLLQ.PVPNL",
+      "user": "davegoel",
+      "lifecycle_state": "ACTIVE",
+      "author": "Dave Goel",
+      "authors": [
+        {
+          "name": "Dave Goel",
+          "orcid": "0009-0008-7568-1943",
+          "handle": "davegoel"
+        }
+      ],
+      "orcid": "0009-0008-7568-1943",
+      "title": "Even Isotropic Log-Concave Laws Near the Cube Have Nearly the Cube's Entropy per Dimension, with Sharp Exponents",
+      "abstract": "Let X be a random vector in ℝⁿ with an even log-concave law μ and covariance matrix I, and let U_n be the uniform law on the cube [−√3, √3]ⁿ, which has covariance matrix I as well. The entropy form of the sharp slicing conjecture for symmetric convex bodies states that the differential entropy h(μ) is never below h(U_n) = (n/2) log 12. We do not prove this conjecture. We prove that laws close to the cube have entropy close to that of the cube, with sharp exponents and with an absolute constant C in every dimension: |h(μ)/n − (1/2) log 12| ≤ C min{ (W₂²(μ, U_n)/n)^(1/3), ((1/n) ∑_{i=1}^n E[X_i⁴] − 9/5)^(1/2) }. Here W₂ is the quadratic Wasserstein distance, and 9/5 is the fourth moment of each coordinate of the cube. Both exponents are optimal already in dimension one, where our examples have larger entropy than the uniform law. A possible entropy shortfall h(μ) < h(U_n) obeys a stronger bound, in which the transport exponent 1/3 improves to 2/3 up to a logarithmic factor. In the fourth moment bound, the lower estimate for h(μ) rests on a second theorem, which does not need evenness. If k coordinates of an isotropic log-concave random vector have nearly uniform marginal densities p_i, then its law is close to the product of the law of the other coordinates and k uniform laws on [−√3, √3]. The squared transport cost is at most an absolute constant times the sum of the deficits 1 − 1/(12 ‖p_i‖_∞²). A third theorem holds for all laws with finite second moments on a product of Euclidean spaces. The squared Wasserstein distance to a product law is at most 289 times the sum of the squared distances to the laws obtained by replacing one block at a time by an independent draw from its target marginal. This work was done with the assistance of AI tools under the author's supervision and steer; the author takes full responsibility for all contents.",
+      "category": "Mathematics",
+      "discipline": "Mathematics",
+      "latest_version": "MV1",
+      "version_count": 1,
+      "first_date": "2026-12-26T23:25:18Z",
+      "latest_date": "2026-12-26T23:25:18Z",
+      "published_date": "2026-12-26",
+      "pdf_url": "https://mathpreprints.org/MRLLQ.PVPNL/v1.pdf",
+      "versions": [
+        {
+          "orig_version": "v1",
+          "version": "MV1",
+          "earliest_utc": "2026-12-26 23:25 UTC",
+          "earliest_utc_iso": "2026-12-26T23:25:18Z",
+          "earliest_source": "Zenodo",
+          "date": "2026-12-26",
+          "pdf_url": "https://mathpreprints.org/MRLLQ.PVPNL/v1.pdf",
+          "lean4": false,
+          "lean4_status": "none",
+          "note": "",
+          "zenodo_record_id": "25670097",
+          "zenodo_url": "https://zenodo.org/records/25670097",
+          "github_tag": "",
+          "github_tag_url": "https://github.com/david44hello/paper_entropy_near_the_cube",
+          "hexagon_status": "NONE",
+          "palomar_id": "",
+          "platforms": {
+            "mathfolio": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://mathpreprints.org/MRLLQ.PVPNL/mv1/",
+              "utc": "2026-12-26 23:36 UTC",
+              "has_pdf": true
+            },
+            "github": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://github.com/david44hello/paper_entropy_near_the_cube",
+              "tag": "",
+              "utc": ""
+            },
+            "zenodo": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://zenodo.org/records/25670097",
+              "record_id": "25670097",
+              "doi": "10.5281/zenodo.25670097",
+              "version": "v1",
+              "utc": "2026-12-26 23:25 UTC"
+            },
+            "hexagon": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "version": "",
+              "utc": ""
+            },
+            "palomar": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "utc": ""
+            }
+          },
+          "version_slug": "mv1",
+          "authors": [
+            {
+              "name": "Dave Goel",
+              "orcid": "0009-0008-7568-1943",
+              "handle": "davegoel"
+            }
+          ],
+          "pdf_sha256": "d17dfb005b5d6af4a4c94b3882812e0d367c315396aa270a27e43fdaca4abddc",
+          "pdf_bytes": 466385,
+          "proofs": {
+            "has_proofs": true,
+            "sha256sums_url": "https://mathpreprints.org/MRLLQ.PVPNL/proofs/v1/SHA256SUMS.txt",
+            "tsr_url": "https://mathpreprints.org/MRLLQ.PVPNL/proofs/v1/entropy_near_the_cube_v1.pdf.tsr",
+            "tsr_sums_url": "https://mathpreprints.org/MRLLQ.PVPNL/proofs/v1/SHA256SUMS.txt.tsr",
+            "ots_url": "https://mathpreprints.org/MRLLQ.PVPNL/proofs/v1/entropy_near_the_cube_v1.pdf.ots",
+            "ots_sums_url": "https://mathpreprints.org/MRLLQ.PVPNL/proofs/v1/SHA256SUMS.txt.ots",
+            "proof_doc_url": "https://mathpreprints.org/MRLLQ.PVPNL/proofs/v1/TIMESTAMP_PROOF.md",
+            "github_timestamps_url": "https://github.com/david44hello/paper_entropy_near_the_cube/tree/main/timestamps/v1",
+            "files": [
+              "SHA256SUMS.txt",
+              "SHA256SUMS.txt.ots",
+              "SHA256SUMS.txt.tsr",
+              "TIMESTAMP_PROOF.md",
+              "TIMESTAMP_PROOF.txt",
+              "entropy_near_the_cube_v1.pdf.ots",
+              "entropy_near_the_cube_v1.pdf.tsr"
+            ]
+          }
+        }
+      ],
+      "mirrors": {
+        "master": {
+          "version": "MV1",
+          "url": "https://mathfolio.org/MRLLQ.PVPNL",
+          "status": "Master",
+          "pdf_url": "https://mathpreprints.org/MRLLQ.PVPNL/v1.pdf"
+        },
+        "zenodo": {
+          "version": "MV1",
+          "doi": "10.5281/zenodo.25670096",
+          "record_id": "25670097",
+          "url": "https://doi.org/10.5281/zenodo.25670096",
+          "status": "Live (MV1)"
+        },
+        "github": {
+          "repo": "david44hello/paper_entropy_near_the_cube",
+          "version": "MV1",
+          "tag": "MV1",
+          "url": "https://github.com/david44hello/paper_entropy_near_the_cube",
+          "status": "Live (MV1)"
+        },
+        "hexagon": {
+          "id": "",
+          "version": "",
+          "url": "",
+          "status": "Not on Hexagon"
+        },
+        "palomar": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "arxiv": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "lean4": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "summary": "",
+          "url": ""
+        },
+        "lean": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "url": ""
+        }
+      }
+    },
     {
       "master_id": "XLZKR.GQNHG",
       "user": "davegoel",
@@ -11686,13 +12014,100 @@
       "abstract": "We consider the relativistic continuum quantum field theories obtained as scaling limits of ferromagnetic Ising models and φ⁴ models in two and three space-time dimensions in the presence of a nonzero external magnetic field (or linear term) u ≠ 0: planar Ising scaling limits at every scaled temperature, two-dimensional φ⁴₂ theories at every mass, three-dimensional φ⁴₃ theories above the critical mass, and three-dimensional Ising scaling limits above, at, and below the critical temperature. In all four families, we prove that the lightest particle mass m(u) is a real-analytic, nondecreasing function of u on (0, ∞) (and even in u). Moreover, for the two- and three-dimensional Ising scaling limits at every temperature, we prove that m(u) → ∞ as u → ∞ and hence that m(u) is strictly increasing on (0, ∞). The proof avoids complexifying the transfer semigroup or the particle Hamiltonian: it combines Lee–Yang positivity and the two-constants theorem to control the time-slice pair correlation for complex u in the right half-plane, a static one-particle localization and Hilbert–Schmidt compactness argument to establish a uniform local spectral gap above m(u₀) on real parameters from the uniqueness of the lightest particle, and an elementary cross lemma in two complex variables to continue the reciprocal Stieltjes function across the pole at m(u). This work was done with the assistance of AI tools under the author's supervision and steer; the author takes full responsibility for all contents.",
       "category": "Mathematics",
       "discipline": "Mathematics",
-      "latest_version": "MV1",
-      "version_count": 1,
+      "latest_version": "MV2",
+      "version_count": 2,
       "first_date": "2026-12-25T18:01:18Z",
-      "latest_date": "2026-12-25T18:01:18Z",
+      "latest_date": "2026-12-26T23:30:19Z",
       "published_date": "2026-12-25",
-      "pdf_url": "https://mathpreprints.org/LXLMB.XRCJJ/v1.pdf",
+      "pdf_url": "https://mathpreprints.org/LXLMB.XRCJJ/v2.pdf",
       "versions": [
+        {
+          "orig_version": "v2",
+          "version": "MV2",
+          "earliest_utc": "2026-12-26 23:30 UTC",
+          "earliest_utc_iso": "2026-12-26T23:30:19Z",
+          "earliest_source": "Zenodo",
+          "date": "2026-12-26",
+          "pdf_url": "https://mathpreprints.org/LXLMB.XRCJJ/v2.pdf",
+          "lean4": false,
+          "lean4_status": "none",
+          "note": "",
+          "zenodo_record_id": "25670449",
+          "zenodo_url": "https://zenodo.org/records/25670449",
+          "github_tag": "v2",
+          "github_tag_url": "https://github.com/david44hello/paper_continuum-ising-phi4-analytic-mass/tree/v2",
+          "hexagon_status": "NONE",
+          "palomar_id": "",
+          "platforms": {
+            "mathfolio": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://mathpreprints.org/LXLMB.XRCJJ/mv2/",
+              "utc": "2026-12-26 23:30 UTC",
+              "has_pdf": true
+            },
+            "github": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://github.com/david44hello/paper_continuum-ising-phi4-analytic-mass/tree/v2",
+              "tag": "v2",
+              "utc": ""
+            },
+            "zenodo": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://zenodo.org/records/25670449",
+              "record_id": "25670449",
+              "doi": "10.5281/zenodo.25670449",
+              "version": "v2",
+              "utc": "2026-12-26 23:30 UTC"
+            },
+            "hexagon": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "version": "",
+              "utc": ""
+            },
+            "palomar": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "utc": ""
+            }
+          },
+          "version_slug": "mv2",
+          "authors": [
+            {
+              "name": "Dave Goel",
+              "orcid": "0009-0008-7568-1943",
+              "handle": "davegoel"
+            }
+          ],
+          "pdf_sha256": "b0dca411730013bf7405944dcdf71d6b96216c45efbe08908c891bd83c782c43",
+          "pdf_bytes": 601292,
+          "proofs": {
+            "has_proofs": true,
+            "sha256sums_url": "https://mathpreprints.org/LXLMB.XRCJJ/proofs/v2/SHA256SUMS.txt",
+            "tsr_url": "https://mathpreprints.org/LXLMB.XRCJJ/proofs/v2/continuum_ising_phi4_analytic_mass_v2.pdf.tsr",
+            "tsr_sums_url": "https://mathpreprints.org/LXLMB.XRCJJ/proofs/v2/SHA256SUMS.txt.tsr",
+            "ots_url": "https://mathpreprints.org/LXLMB.XRCJJ/proofs/v2/continuum_ising_phi4_analytic_mass_v2.pdf.ots",
+            "ots_sums_url": "https://mathpreprints.org/LXLMB.XRCJJ/proofs/v2/SHA256SUMS.txt.ots",
+            "proof_doc_url": "https://mathpreprints.org/LXLMB.XRCJJ/proofs/v2/TIMESTAMP_PROOF.md",
+            "github_timestamps_url": "https://github.com/david44hello/paper_continuum-ising-phi4-analytic-mass/tree/main/timestamps/v2",
+            "files": [
+              "SHA256SUMS.txt",
+              "SHA256SUMS.txt.ots",
+              "SHA256SUMS.txt.tsr",
+              "TIMESTAMP_PROOF.md",
+              "TIMESTAMP_PROOF.txt",
+              "continuum_ising_phi4_analytic_mass_v2.pdf.ots",
+              "continuum_ising_phi4_analytic_mass_v2.pdf.tsr"
+            ]
+          }
+        },
         {
           "orig_version": "v1",
           "version": "MV1",
@@ -11783,24 +12198,24 @@
       ],
       "mirrors": {
         "master": {
-          "version": "MV1",
+          "version": "MV2",
           "url": "https://mathfolio.org/LXLMB.XRCJJ",
           "status": "Master",
-          "pdf_url": "https://mathpreprints.org/LXLMB.XRCJJ/v1.pdf"
+          "pdf_url": "https://mathpreprints.org/LXLMB.XRCJJ/v2.pdf"
         },
         "zenodo": {
-          "version": "MV1",
+          "version": "MV2",
           "doi": "10.5281/zenodo.25637134",
-          "record_id": "25637135",
+          "record_id": "25670449",
           "url": "https://doi.org/10.5281/zenodo.25637134",
-          "status": "Live (MV1)"
+          "status": "Live (MV2)"
         },
         "github": {
           "repo": "david44hello/paper_continuum-ising-phi4-analytic-mass",
-          "version": "MV1",
-          "tag": "MV1",
+          "version": "MV2",
+          "tag": "v2",
           "url": "https://github.com/david44hello/paper_continuum-ising-phi4-analytic-mass",
-          "status": "Live (MV1)"
+          "status": "Live (MV2)"
         },
         "hexagon": {
           "id": "",
@@ -12603,13 +13018,100 @@
       "abstract": "We study how two of the lightest particles of the φ⁴ quantum field theory in three space-time dimensions act on each other, for every positive coupling and every mass above the critical one, without a linear term. We prove that they scatter, also into other directions. Slow ones scatter like hard disks in quantum mechanics: for pairs without angular momentum, a logarithmically weighted mean of the scattering strength 1 - Re s₀(k) at small momenta has the same limit as for hard disks of any fixed positive radius, for every positive coupling, however small. The same law holds for the scaling limit of the Ising model in three dimensions above its critical temperature, where nothing is small. In two dimensions, for every coupling λ > 0, if the vacuum is unique and there is a mass gap, two of the lightest particles scatter too, and the phase of two slow particles tends to -1 in the mean. For weak coupling it was known that the scattering matrix is not the identity, and there Bros and Iagolnitzer found the law for slow particles, for the amplitude itself. Our law is one for mean values, but it holds for every positive coupling. We use that all states of these theories consist of particles, and that the lightest particle is unique, which was proved in earlier papers. The proof has two parts. An inequality of Huang for random currents gives a strict bound for the four-point function that does not depend on the lattice spacing. Near the threshold, below the physical cut, the derivative of the amplitude with respect to the energy is asymptotic to the squared norm of a state. Computing this norm gives a differential equation for the negative reciprocal of the amplitude. This state consists almost completely of two distant particles, so its norm can be computed. This work was done with the assistance of AI tools under the author's supervision and steer; the author takes full responsibility for all contents.",
       "category": "Mathematics",
       "discipline": "Mathematics",
-      "latest_version": "MV1",
-      "version_count": 1,
+      "latest_version": "MV2",
+      "version_count": 2,
       "first_date": "2026-12-25T13:10:18Z",
-      "latest_date": "2026-12-25T13:10:18Z",
+      "latest_date": "2026-12-26T23:20:21Z",
       "published_date": "2026-12-25",
-      "pdf_url": "https://mathpreprints.org/QSVBT.LVNBQ/v1.pdf",
+      "pdf_url": "https://mathpreprints.org/QSVBT.LVNBQ/v2.pdf",
       "versions": [
+        {
+          "orig_version": "v2",
+          "version": "MV2",
+          "earliest_utc": "2026-12-26 23:20 UTC",
+          "earliest_utc_iso": "2026-12-26T23:20:21Z",
+          "earliest_source": "Zenodo",
+          "date": "2026-12-26",
+          "pdf_url": "https://mathpreprints.org/QSVBT.LVNBQ/v2.pdf",
+          "lean4": true,
+          "lean4_status": "partial",
+          "note": "",
+          "zenodo_record_id": "25670282",
+          "zenodo_url": "https://zenodo.org/records/25670282",
+          "github_tag": "v2",
+          "github_tag_url": "https://github.com/david44hello/paper_3d-phi4-hard-disk-slow-scattering/tree/v2",
+          "hexagon_status": "NONE",
+          "palomar_id": "",
+          "platforms": {
+            "mathfolio": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://mathpreprints.org/QSVBT.LVNBQ/mv2/",
+              "utc": "2026-12-26 23:20 UTC",
+              "has_pdf": true
+            },
+            "github": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://github.com/david44hello/paper_3d-phi4-hard-disk-slow-scattering/tree/v2",
+              "tag": "v2",
+              "utc": ""
+            },
+            "zenodo": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://zenodo.org/records/25670282",
+              "record_id": "25670282",
+              "doi": "10.5281/zenodo.25670282",
+              "version": "v2",
+              "utc": "2026-12-26 23:20 UTC"
+            },
+            "hexagon": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "version": "",
+              "utc": ""
+            },
+            "palomar": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "utc": ""
+            }
+          },
+          "version_slug": "mv2",
+          "authors": [
+            {
+              "name": "Dave Goel",
+              "orcid": "0009-0008-7568-1943",
+              "handle": "davegoel"
+            }
+          ],
+          "pdf_sha256": "10ab93f4d6816c5908c181b8a91bb700a6b625efb174b674af7d1e693d9d0ccf",
+          "pdf_bytes": 741087,
+          "proofs": {
+            "has_proofs": true,
+            "sha256sums_url": "https://mathpreprints.org/QSVBT.LVNBQ/proofs/v2/SHA256SUMS.txt",
+            "tsr_url": "https://mathpreprints.org/QSVBT.LVNBQ/proofs/v2/3d_phi4_hard_disk_slow_scattering_v2.pdf.tsr",
+            "tsr_sums_url": "https://mathpreprints.org/QSVBT.LVNBQ/proofs/v2/SHA256SUMS.txt.tsr",
+            "ots_url": "https://mathpreprints.org/QSVBT.LVNBQ/proofs/v2/3d_phi4_hard_disk_slow_scattering_v2.pdf.ots",
+            "ots_sums_url": "https://mathpreprints.org/QSVBT.LVNBQ/proofs/v2/SHA256SUMS.txt.ots",
+            "proof_doc_url": "https://mathpreprints.org/QSVBT.LVNBQ/proofs/v2/TIMESTAMP_PROOF.md",
+            "github_timestamps_url": "https://github.com/david44hello/paper_3d-phi4-hard-disk-slow-scattering/tree/main/timestamps/v2",
+            "files": [
+              "3d_phi4_hard_disk_slow_scattering_v2.pdf.ots",
+              "3d_phi4_hard_disk_slow_scattering_v2.pdf.tsr",
+              "SHA256SUMS.txt",
+              "SHA256SUMS.txt.ots",
+              "SHA256SUMS.txt.tsr",
+              "TIMESTAMP_PROOF.md",
+              "TIMESTAMP_PROOF.txt"
+            ]
+          }
+        },
         {
           "orig_version": "v1",
           "version": "MV1",
@@ -12618,8 +13120,8 @@
           "earliest_source": "Zenodo",
           "date": "2026-12-25",
           "pdf_url": "https://mathpreprints.org/QSVBT.LVNBQ/v1.pdf",
-          "lean4": true,
-          "lean4_status": "partial",
+          "lean4": false,
+          "lean4_status": "none",
           "note": "",
           "zenodo_record_id": "25629357",
           "zenodo_url": "https://zenodo.org/records/25629357",
@@ -12700,24 +13202,24 @@
       ],
       "mirrors": {
         "master": {
-          "version": "MV1",
+          "version": "MV2",
           "url": "https://mathfolio.org/QSVBT.LVNBQ",
           "status": "Master",
-          "pdf_url": "https://mathpreprints.org/QSVBT.LVNBQ/v1.pdf"
+          "pdf_url": "https://mathpreprints.org/QSVBT.LVNBQ/v2.pdf"
         },
         "zenodo": {
-          "version": "MV1",
+          "version": "MV2",
           "doi": "10.5281/zenodo.25629356",
-          "record_id": "25629357",
+          "record_id": "25670282",
           "url": "https://doi.org/10.5281/zenodo.25629356",
-          "status": "Live (MV1)"
+          "status": "Live (MV2)"
         },
         "github": {
           "repo": "david44hello/paper_3d-phi4-hard-disk-slow-scattering",
-          "version": "MV1",
-          "tag": "MV1",
+          "version": "MV2",
+          "tag": "v2",
           "url": "https://github.com/david44hello/paper_3d-phi4-hard-disk-slow-scattering",
-          "status": "Live (MV1)"
+          "status": "Live (MV2)"
         },
         "hexagon": {
           "id": "",
@@ -13771,13 +14273,100 @@
       "abstract": "We prove that the lightest particle of the φ⁴ quantum field theory is unique. In three space-time dimensions this holds for every positive quartic coupling, every mass above the critical one, and a linear term of any size. In two dimensions it holds for every positive quartic coupling, every mass and every linear term that is not zero, and without a linear term if there is a unique vacuum and a mass gap. The field creates this particle from the vacuum, and it has no spin. Without a linear term the same is true for the scaling limit of the Ising model in three dimensions above its critical temperature, and there and for φ⁴ each particle that does not change its sign with the field is heavier than two of the lightest ones together. Before, the uniqueness was known in regimes of weak coupling. We give two proofs. The first one looks at the gradients of functions of the field at time zero. The ferromagnetic coupling gives a semigroup for these gradients that preserves positivity, and the gradient of the field itself is a positive function, with which we compare all others. We need a bound for the logarithm of this function that is uniform in the lattice spacing. In three dimensions it rests on a new inequality of second order for φ⁴ spins in a magnetic field of any size. The second proof is for theories without a linear term and uses random currents. Two currents that run for a long time meet with a probability close to one, and then they can exchange their ends. It rests on inequalities of Huang. This work was done with the assistance of AI tools under the author's supervision and steer; the author takes full responsibility for all contents.",
       "category": "Mathematics",
       "discipline": "Mathematics",
-      "latest_version": "MV1",
-      "version_count": 1,
+      "latest_version": "MV2",
+      "version_count": 2,
       "first_date": "2026-12-25T11:40:20Z",
-      "latest_date": "2026-12-25T11:40:20Z",
+      "latest_date": "2026-12-26T23:30:22Z",
       "published_date": "2026-12-25",
-      "pdf_url": "https://mathpreprints.org/SXPCR.CKWKG/v1.pdf",
+      "pdf_url": "https://mathpreprints.org/SXPCR.CKWKG/v2.pdf",
       "versions": [
+        {
+          "orig_version": "v2",
+          "version": "MV2",
+          "earliest_utc": "2026-12-26 23:30 UTC",
+          "earliest_utc_iso": "2026-12-26T23:30:22Z",
+          "earliest_source": "Zenodo",
+          "date": "2026-12-26",
+          "pdf_url": "https://mathpreprints.org/SXPCR.CKWKG/v2.pdf",
+          "lean4": false,
+          "lean4_status": "none",
+          "note": "",
+          "zenodo_record_id": "25670440",
+          "zenodo_url": "https://zenodo.org/records/25670440",
+          "github_tag": "v2",
+          "github_tag_url": "https://github.com/david44hello/paper_phi4-ising-unique-lightest-particle/tree/v2",
+          "hexagon_status": "NONE",
+          "palomar_id": "",
+          "platforms": {
+            "mathfolio": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://mathpreprints.org/SXPCR.CKWKG/mv2/",
+              "utc": "2026-12-26 23:30 UTC",
+              "has_pdf": true
+            },
+            "github": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://github.com/david44hello/paper_phi4-ising-unique-lightest-particle/tree/v2",
+              "tag": "v2",
+              "utc": ""
+            },
+            "zenodo": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://zenodo.org/records/25670440",
+              "record_id": "25670440",
+              "doi": "10.5281/zenodo.25670440",
+              "version": "v2",
+              "utc": "2026-12-26 23:30 UTC"
+            },
+            "hexagon": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "version": "",
+              "utc": ""
+            },
+            "palomar": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "utc": ""
+            }
+          },
+          "version_slug": "mv2",
+          "authors": [
+            {
+              "name": "Dave Goel",
+              "orcid": "0009-0008-7568-1943",
+              "handle": "davegoel"
+            }
+          ],
+          "pdf_sha256": "499f5d4c371f2ae823cb4e14bc4f410f9c0e28f00db52782d498826a5f2df7f3",
+          "pdf_bytes": 807021,
+          "proofs": {
+            "has_proofs": true,
+            "sha256sums_url": "https://mathpreprints.org/SXPCR.CKWKG/proofs/v2/SHA256SUMS.txt",
+            "tsr_url": "https://mathpreprints.org/SXPCR.CKWKG/proofs/v2/phi4_ising_unique_lightest_particle_v2.pdf.tsr",
+            "tsr_sums_url": "https://mathpreprints.org/SXPCR.CKWKG/proofs/v2/SHA256SUMS.txt.tsr",
+            "ots_url": "https://mathpreprints.org/SXPCR.CKWKG/proofs/v2/phi4_ising_unique_lightest_particle_v2.pdf.ots",
+            "ots_sums_url": "https://mathpreprints.org/SXPCR.CKWKG/proofs/v2/SHA256SUMS.txt.ots",
+            "proof_doc_url": "https://mathpreprints.org/SXPCR.CKWKG/proofs/v2/TIMESTAMP_PROOF.md",
+            "github_timestamps_url": "https://github.com/david44hello/paper_phi4-ising-unique-lightest-particle/tree/main/timestamps/v2",
+            "files": [
+              "SHA256SUMS.txt",
+              "SHA256SUMS.txt.ots",
+              "SHA256SUMS.txt.tsr",
+              "TIMESTAMP_PROOF.md",
+              "TIMESTAMP_PROOF.txt",
+              "phi4_ising_unique_lightest_particle_v2.pdf.ots",
+              "phi4_ising_unique_lightest_particle_v2.pdf.tsr"
+            ]
+          }
+        },
         {
           "orig_version": "v1",
           "version": "MV1",
@@ -13868,24 +14457,24 @@
       ],
       "mirrors": {
         "master": {
-          "version": "MV1",
+          "version": "MV2",
           "url": "https://mathfolio.org/SXPCR.CKWKG",
           "status": "Master",
-          "pdf_url": "https://mathpreprints.org/SXPCR.CKWKG/v1.pdf"
+          "pdf_url": "https://mathpreprints.org/SXPCR.CKWKG/v2.pdf"
         },
         "zenodo": {
-          "version": "MV1",
+          "version": "MV2",
           "doi": "10.5281/zenodo.25627787",
-          "record_id": "25627788",
+          "record_id": "25670440",
           "url": "https://doi.org/10.5281/zenodo.25627787",
-          "status": "Live (MV1)"
+          "status": "Live (MV2)"
         },
         "github": {
           "repo": "david44hello/paper_phi4-ising-unique-lightest-particle",
-          "version": "MV1",
-          "tag": "MV1",
+          "version": "MV2",
+          "tag": "v2",
           "url": "https://github.com/david44hello/paper_phi4-ising-unique-lightest-particle",
-          "status": "Live (MV1)"
+          "status": "Live (MV2)"
         },
         "hexagon": {
           "id": "",
@@ -29106,16 +29695,103 @@
       ],
       "orcid": "0009-0008-7568-1943",
       "title": "The Birch and Swinnerton-Dyer Rank Conjecture Proven Over Every Totally Real Field",
-      "abstract": "We prove the Birch and Swinnerton-Dyer rank equality for every elliptic curve over every totally real number field, with no modularity assumption. For a curve defined over such a field, the equality persists over every subextension (containing the base field) of a finite abelian extension of a finite totally real extension, including nonnormal fields of mixed signature. For a Galois extension of this kind, we prove the Birch–Swinnerton-Dyer–Deligne–Gross multiplicity formula for each Artin character with rational real part. Building on modularity over imaginary quadratic fields, we also treat finite multiquadratic base changes of curves over imaginary quadratic fields, and curves over CM fields with totally real j-invariant different from 0 and 1728. Combining our earlier uniform potential modularity and twisted L-function continuation theorems (holomorphic at s=1) with Chandler's rank theorem for modular elliptic curves, we use cyclic induction on totally real bases and sign-orbit decompositions for nonreal extensions. The result concerns the order of vanishing alone. This work was done with the assistance of AI tools under the author's supervision and steer; the author takes full responsibility for all contents.",
+      "abstract": "We prove the Birch and Swinnerton-Dyer rank equality for every elliptic curve over every totally real number field, with no modularity assumption. For a curve defined over such a field, the equality persists over every subextension (containing the base field) of a finite abelian extension of a finite totally real extension, including nonnormal fields of mixed signature. For a Galois extension of this kind, we prove the Birch–Swinnerton-Dyer–Deligne–Gross multiplicity formula for each Artin character with rational real part. Building on modularity over imaginary quadratic fields, we also treat finite multiquadratic base changes of curves over imaginary quadratic fields, and curves over CM fields with totally real j-invariant different from 0 and 1728. Combining our earlier uniform potential modularity and twisted L-function continuation theorems (holomorphic at s=1) with Chandler's rank theorem for modular elliptic curves, we use cyclic induction on totally real bases and sign-orbit decompositions for nonreal extensions. The result concerns the order of vanishing alone.",
       "category": "math.NT — Number Theory",
       "discipline": "Mathematics",
-      "latest_version": "MV4",
-      "version_count": 4,
+      "latest_version": "MV5",
+      "version_count": 5,
       "first_date": "2026-12-21T10:00:03Z",
-      "latest_date": "2026-12-24T21:12:10Z",
+      "latest_date": "2026-12-26T23:35:20Z",
       "published_date": "2026-12-21",
-      "pdf_url": "https://mathpreprints.org/KQURO.JYFKV/v4.pdf",
+      "pdf_url": "https://mathpreprints.org/KQURO.JYFKV/v5.pdf",
       "versions": [
+        {
+          "orig_version": "v5",
+          "version": "MV5",
+          "earliest_utc": "2026-12-26 23:35 UTC",
+          "earliest_utc_iso": "2026-12-26T23:35:20Z",
+          "earliest_source": "Zenodo",
+          "date": "2026-12-26",
+          "pdf_url": "https://mathpreprints.org/KQURO.JYFKV/v5.pdf",
+          "lean4": true,
+          "lean4_status": "partial",
+          "note": "",
+          "zenodo_record_id": "25670442",
+          "zenodo_url": "https://zenodo.org/records/25670442",
+          "github_tag": "v5",
+          "github_tag_url": "https://github.com/david44hello/paper_bsd_rank_totally_real/tree/v5",
+          "hexagon_status": "QUEUED",
+          "palomar_id": "",
+          "platforms": {
+            "mathfolio": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://mathpreprints.org/KQURO.JYFKV/mv5/",
+              "utc": "2026-12-26 23:35 UTC",
+              "has_pdf": true
+            },
+            "github": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://github.com/david44hello/paper_bsd_rank_totally_real/tree/v5",
+              "tag": "v5",
+              "utc": ""
+            },
+            "zenodo": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://zenodo.org/records/25670442",
+              "record_id": "25670442",
+              "doi": "10.5281/zenodo.25670442",
+              "version": "v5",
+              "utc": "2026-12-26 23:35 UTC"
+            },
+            "hexagon": {
+              "present": false,
+              "status": "QUEUED",
+              "url": "https://hexagonmath.org/2612.05509",
+              "id": "2612.05509",
+              "version": "",
+              "utc": ""
+            },
+            "palomar": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "utc": ""
+            }
+          },
+          "version_slug": "mv5",
+          "authors": [
+            {
+              "name": "Dave Goel",
+              "orcid": "0009-0008-7568-1943",
+              "handle": "davegoel"
+            }
+          ],
+          "pdf_sha256": "e9453635415f29cf00ec61cfac478f820007de4d5e065833e74cc7e3d62da918",
+          "pdf_bytes": 563059,
+          "proofs": {
+            "has_proofs": true,
+            "sha256sums_url": "https://mathpreprints.org/KQURO.JYFKV/proofs/v5/SHA256SUMS.txt",
+            "tsr_url": "https://mathpreprints.org/KQURO.JYFKV/proofs/v5/bsd_rank_totally_real_v5.pdf.tsr",
+            "tsr_sums_url": "https://mathpreprints.org/KQURO.JYFKV/proofs/v5/SHA256SUMS.txt.tsr",
+            "ots_url": "https://mathpreprints.org/KQURO.JYFKV/proofs/v5/bsd_rank_totally_real_v5.pdf.ots",
+            "ots_sums_url": "https://mathpreprints.org/KQURO.JYFKV/proofs/v5/SHA256SUMS.txt.ots",
+            "proof_doc_url": "https://mathpreprints.org/KQURO.JYFKV/proofs/v5/TIMESTAMP_PROOF.md",
+            "github_timestamps_url": "https://github.com/david44hello/paper_bsd_rank_totally_real/tree/main/timestamps/v5",
+            "files": [
+              "SHA256SUMS.txt",
+              "SHA256SUMS.txt.ots",
+              "SHA256SUMS.txt.tsr",
+              "TIMESTAMP_PROOF.md",
+              "TIMESTAMP_PROOF.txt",
+              "bsd_rank_totally_real_v5.pdf.ots",
+              "bsd_rank_totally_real_v5.pdf.tsr"
+            ]
+          }
+        },
         {
           "orig_version": "v4",
           "version": "MV4",
@@ -29123,7 +29799,7 @@
           "earliest_utc_iso": "2026-12-24T21:12:10Z",
           "earliest_source": "Zenodo",
           "date": "2026-12-24",
-          "pdf_url": "https://mathpreprints.org/KQURO.JYFKV/v4.pdf",
+          "pdf_url": "https://zenodo.org/records/25614194/files/bsd_rank_totally_real_v4.pdf",
           "lean4": true,
           "lean4_status": "partial",
           "note": "",
@@ -29384,7 +30060,7 @@
           "earliest_utc_iso": "2026-12-21T10:00:03Z",
           "earliest_source": "Zenodo",
           "date": "2026-12-21",
-          "pdf_url": "https://zenodo.org/records/25482806/files/bsd_rank_totally_real_v1.pdf",
+          "pdf_url": "https://mathpreprints.org/KQURO.JYFKV/v1.pdf",
           "lean4": false,
           "lean4_status": "none",
           "note": "",
@@ -29467,24 +30143,24 @@
       ],
       "mirrors": {
         "master": {
-          "version": "MV4",
+          "version": "MV5",
           "url": "https://mathfolio.org/KQURO.JYFKV",
           "status": "Master",
-          "pdf_url": "https://mathpreprints.org/KQURO.JYFKV/v4.pdf"
+          "pdf_url": "https://mathpreprints.org/KQURO.JYFKV/v5.pdf"
         },
         "zenodo": {
-          "version": "MV4",
+          "version": "MV5",
           "doi": "10.5281/zenodo.25482805",
-          "record_id": "25614194",
+          "record_id": "25670442",
           "url": "https://doi.org/10.5281/zenodo.25482805",
-          "status": "Live (MV4)"
+          "status": "Live (MV5)"
         },
         "github": {
           "repo": "david44hello/paper_bsd_rank_totally_real",
-          "version": "MV4",
-          "tag": "v4",
+          "version": "MV5",
+          "tag": "v5",
           "url": "https://github.com/david44hello/paper_bsd_rank_totally_real",
-          "status": "Live (MV4)"
+          "status": "Live (MV5)"
         },
         "hexagon": {
           "id": "2612.05509",
@@ -30970,16 +31646,103 @@
       ],
       "orcid": "0009-0008-7568-1943",
       "title": "Strong Tate Conjecture Proven for All Products of High-Picard-Rank K3 Surfaces and Their Cousins",
-      "abstract": "We prove the strong Tate conjecture in every codimension over every number field D for arbitrary finite products of forms of ℚ-model projective K3^[n]-type hyperkähler varieties (n ≥ 1) and of ℚ-model smooth cubic fourfolds, of transcendental rank at most four in degrees two and four respectively (including forms of ℚ-model K3 surfaces of geometric Picard number at least 18). These combine with abelian varieties geometrically isogenous to products of elliptic curves, CM abelian varieties, and abelian varieties over totally real or CM fields with full self-adjoint real multiplication rational over those fields. Outside a sufficiently large finite set S of places, we prove joint Sato–Tate equidistribution relative to π_D^S(x) with error O(√x log(2x)) for every finite-dimensional continuous character of the full joint compact group and finite Galois condition, and show that each pure tensor subquotient's normalized incomplete L-function divided by its incomplete invariant Dedekind zeta factors extends holomorphically without zeros to Re s > 1/2, removing earlier two-factor and finite-action limits for these products. This work was done with the assistance of AI tools under the author's supervision and steer; the author takes full responsibility for all contents.",
+      "abstract": "We prove the strong Tate conjecture in every codimension over every number field D for arbitrary finite products of forms of ℚ-model projective K3^[n]-type hyperkähler varieties (n ≥ 1) and of ℚ-model smooth cubic fourfolds, of transcendental rank at most four in degrees two and four respectively (including forms of ℚ-model K3 surfaces of geometric Picard number at least 18). These combine with abelian varieties geometrically isogenous to products of elliptic curves, CM abelian varieties, and abelian varieties over totally real or CM fields with full self-adjoint real multiplication rational over those fields. Outside a sufficiently large finite set S of places, we prove joint Sato–Tate equidistribution relative to π_D^S(x) with error O(√x log(2x)) for every finite-dimensional continuous character of the full joint compact group and finite Galois condition, and show that each pure tensor subquotient's normalized incomplete L-function divided by its incomplete invariant Dedekind zeta factors extends holomorphically without zeros to Re s > 1/2, removing earlier two-factor and finite-action limits for these products.",
       "category": "math.NT — Number Theory",
       "discipline": "Mathematics",
-      "latest_version": "MV4",
-      "version_count": 4,
+      "latest_version": "MV5",
+      "version_count": 5,
       "first_date": "2026-12-20T22:12:07Z",
-      "latest_date": "2026-12-26T03:50:21Z",
+      "latest_date": "2026-12-26T23:30:19Z",
       "published_date": "2026-12-20",
-      "pdf_url": "https://mathpreprints.org/JJRDE.TCCAC/v4.pdf",
+      "pdf_url": "https://mathpreprints.org/JJRDE.TCCAC/v5.pdf",
       "versions": [
+        {
+          "orig_version": "v5",
+          "version": "MV5",
+          "earliest_utc": "2026-12-26 23:30 UTC",
+          "earliest_utc_iso": "2026-12-26T23:30:19Z",
+          "earliest_source": "Zenodo",
+          "date": "2026-12-26",
+          "pdf_url": "https://mathpreprints.org/JJRDE.TCCAC/v5.pdf",
+          "lean4": true,
+          "lean4_status": "partial",
+          "note": "",
+          "zenodo_record_id": "25670468",
+          "zenodo_url": "https://zenodo.org/records/25670468",
+          "github_tag": "v5",
+          "github_tag_url": "https://github.com/david44hello/paper_strong_tate_joint_sato_tate_mixed_products/tree/v5",
+          "hexagon_status": "QUEUED",
+          "palomar_id": "",
+          "platforms": {
+            "mathfolio": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://mathpreprints.org/JJRDE.TCCAC/mv5/",
+              "utc": "2026-12-26 23:30 UTC",
+              "has_pdf": true
+            },
+            "github": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://github.com/david44hello/paper_strong_tate_joint_sato_tate_mixed_products/tree/v5",
+              "tag": "v5",
+              "utc": ""
+            },
+            "zenodo": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://zenodo.org/records/25670468",
+              "record_id": "25670468",
+              "doi": "10.5281/zenodo.25670468",
+              "version": "v5",
+              "utc": "2026-12-26 23:30 UTC"
+            },
+            "hexagon": {
+              "present": false,
+              "status": "QUEUED",
+              "url": "https://hexagonmath.org/2612.05380",
+              "id": "2612.05380",
+              "version": "",
+              "utc": ""
+            },
+            "palomar": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "utc": ""
+            }
+          },
+          "version_slug": "mv5",
+          "authors": [
+            {
+              "name": "Dave Goel",
+              "orcid": "0009-0008-7568-1943",
+              "handle": "davegoel"
+            }
+          ],
+          "pdf_sha256": "c4379f5e9d29bdadd5c08bec348fc6e2d9c0ec8484f5140be1b2ab90c64cd61d",
+          "pdf_bytes": 608355,
+          "proofs": {
+            "has_proofs": true,
+            "sha256sums_url": "https://mathpreprints.org/JJRDE.TCCAC/proofs/v5/SHA256SUMS.txt",
+            "tsr_url": "https://mathpreprints.org/JJRDE.TCCAC/proofs/v5/strong_tate_joint_sato_tate_mixed_products_v5.pdf.tsr",
+            "tsr_sums_url": "https://mathpreprints.org/JJRDE.TCCAC/proofs/v5/SHA256SUMS.txt.tsr",
+            "ots_url": "https://mathpreprints.org/JJRDE.TCCAC/proofs/v5/strong_tate_joint_sato_tate_mixed_products_v5.pdf.ots",
+            "ots_sums_url": "https://mathpreprints.org/JJRDE.TCCAC/proofs/v5/SHA256SUMS.txt.ots",
+            "proof_doc_url": "https://mathpreprints.org/JJRDE.TCCAC/proofs/v5/TIMESTAMP_PROOF.md",
+            "github_timestamps_url": "https://github.com/david44hello/paper_strong_tate_joint_sato_tate_mixed_products/tree/main/timestamps/v5",
+            "files": [
+              "SHA256SUMS.txt",
+              "SHA256SUMS.txt.ots",
+              "SHA256SUMS.txt.tsr",
+              "TIMESTAMP_PROOF.md",
+              "TIMESTAMP_PROOF.txt",
+              "strong_tate_joint_sato_tate_mixed_products_v5.pdf.ots",
+              "strong_tate_joint_sato_tate_mixed_products_v5.pdf.tsr"
+            ]
+          }
+        },
         {
           "orig_version": "v4",
           "version": "MV4",
@@ -30987,7 +31750,7 @@
           "earliest_utc_iso": "2026-12-26T03:50:21Z",
           "earliest_source": "Zenodo",
           "date": "2026-12-26",
-          "pdf_url": "https://mathpreprints.org/JJRDE.TCCAC/v4.pdf",
+          "pdf_url": "https://zenodo.org/records/25646158/files/strong_tate_joint_sato_tate_mixed_products_v4.pdf",
           "lean4": true,
           "lean4_status": "partial",
           "note": "",
@@ -31248,7 +32011,7 @@
           "earliest_utc_iso": "2026-12-20T22:12:07Z",
           "earliest_source": "Zenodo",
           "date": "2026-12-20",
-          "pdf_url": "https://zenodo.org/records/25464832/files/strong_tate_joint_sato_tate_mixed_products_v1.pdf",
+          "pdf_url": "https://mathpreprints.org/JJRDE.TCCAC/v1.pdf",
           "lean4": false,
           "lean4_status": "none",
           "note": "",
@@ -31331,24 +32094,24 @@
       ],
       "mirrors": {
         "master": {
-          "version": "MV4",
+          "version": "MV5",
           "url": "https://mathfolio.org/JJRDE.TCCAC",
           "status": "Master",
-          "pdf_url": "https://mathpreprints.org/JJRDE.TCCAC/v4.pdf"
+          "pdf_url": "https://mathpreprints.org/JJRDE.TCCAC/v5.pdf"
         },
         "zenodo": {
-          "version": "MV4",
+          "version": "MV5",
           "doi": "10.5281/zenodo.25464831",
-          "record_id": "25646158",
+          "record_id": "25670468",
           "url": "https://doi.org/10.5281/zenodo.25464831",
-          "status": "Live (MV4)"
+          "status": "Live (MV5)"
         },
         "github": {
           "repo": "david44hello/paper_strong_tate_joint_sato_tate_mixed_products",
-          "version": "MV4",
-          "tag": "v4",
+          "version": "MV5",
+          "tag": "v5",
           "url": "https://github.com/david44hello/paper_strong_tate_joint_sato_tate_mixed_products",
-          "status": "Live (MV4)"
+          "status": "Live (MV5)"
         },
         "hexagon": {
           "id": "2612.05380",
@@ -43684,16 +44447,103 @@
       ],
       "orcid": "0009-0008-7568-1943",
       "title": "The Strong Zilber-Pink Conjecture Proven for Geometric Variations of Hodge Structure",
-      "abstract": "We prove the strong Zilber–Pink conjecture of Baldi, Klingler, and Ullmo for every polarizable pure integral variation of Hodge structure arising as a rational subquotient of tensor constructions on the cohomology of smooth projective families over smooth complex quasi-projective bases. Whereas earlier work handled the factorwise positive-period-dimensional locus, we show that for each fixed admissible period quotient the full atypical Hodge locus is a finite union of maximal atypical special subvarieties, including both zero-period-dimensional loci and subvarieties mapped into the singular locus of the period image. When the variation has level at least three, we prove that the entire strict Hodge locus is algebraic, without assuming simplicity of the adjoint generic Mumford–Tate group. For a fixed embedded base and variation, we also bound the sum of the degrees of subvarieties optimal for the Hodge defect inside any irreducible locally closed complex subvariety purely in terms of its degree, with no field-of-definition or generic-finiteness hypothesis. This work was done with the assistance of AI tools under the author's supervision and steer; the author takes full responsibility for all contents.",
+      "abstract": "We prove the strong Zilber–Pink conjecture of Baldi, Klingler, and Ullmo for every polarizable pure integral variation of Hodge structure arising as a rational subquotient of tensor constructions on the cohomology of smooth projective families over smooth complex quasi-projective bases. Whereas earlier work handled the factorwise positive-period-dimensional locus, we show that for each fixed admissible period quotient the full atypical Hodge locus is a finite union of maximal atypical special subvarieties, including both zero-period-dimensional loci and subvarieties mapped into the singular locus of the period image. When the variation has level at least three, we prove that the entire strict Hodge locus is algebraic, without assuming simplicity of the adjoint generic Mumford–Tate group. For a fixed embedded base and variation, we also bound the sum of the degrees of subvarieties optimal for the Hodge defect inside any irreducible locally closed complex subvariety purely in terms of its degree, with no field-of-definition or generic-finiteness hypothesis.",
       "category": "math.AG — Algebraic Geometry",
       "discipline": "Mathematics",
-      "latest_version": "MV5",
-      "version_count": 5,
+      "latest_version": "MV6",
+      "version_count": 6,
       "first_date": "2026-12-20T04:22:07Z",
-      "latest_date": "2026-12-24T16:41:00Z",
+      "latest_date": "2026-12-26T23:30:18Z",
       "published_date": "2026-12-20",
-      "pdf_url": "https://mathpreprints.org/DKGRX.RVZLT/v5.pdf",
+      "pdf_url": "https://mathpreprints.org/DKGRX.RVZLT/v6.pdf",
       "versions": [
+        {
+          "orig_version": "v6",
+          "version": "MV6",
+          "earliest_utc": "2026-12-26 23:30 UTC",
+          "earliest_utc_iso": "2026-12-26T23:30:18Z",
+          "earliest_source": "Zenodo",
+          "date": "2026-12-26",
+          "pdf_url": "https://mathpreprints.org/DKGRX.RVZLT/v6.pdf",
+          "lean4": true,
+          "lean4_status": "partial",
+          "note": "",
+          "zenodo_record_id": "25670441",
+          "zenodo_url": "https://zenodo.org/records/25670441",
+          "github_tag": "v6",
+          "github_tag_url": "https://github.com/david44hello/paper_strong-zilber-pink-geometric-variations-hodge-structure/tree/v6",
+          "hexagon_status": "QUEUED",
+          "palomar_id": "",
+          "platforms": {
+            "mathfolio": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://mathpreprints.org/DKGRX.RVZLT/mv6/",
+              "utc": "2026-12-26 23:30 UTC",
+              "has_pdf": true
+            },
+            "github": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://github.com/david44hello/paper_strong-zilber-pink-geometric-variations-hodge-structure/tree/v6",
+              "tag": "v6",
+              "utc": ""
+            },
+            "zenodo": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://zenodo.org/records/25670441",
+              "record_id": "25670441",
+              "doi": "10.5281/zenodo.25670441",
+              "version": "v6",
+              "utc": "2026-12-26 23:30 UTC"
+            },
+            "hexagon": {
+              "present": false,
+              "status": "QUEUED",
+              "url": "https://hexagonmath.org/2612.05291",
+              "id": "2612.05291",
+              "version": "",
+              "utc": ""
+            },
+            "palomar": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "utc": ""
+            }
+          },
+          "version_slug": "mv6",
+          "authors": [
+            {
+              "name": "Dave Goel",
+              "orcid": "0009-0008-7568-1943",
+              "handle": "davegoel"
+            }
+          ],
+          "pdf_sha256": "54df2d0b107b21a811969adab4a9860a8e792f53a8f31802115c2cdd41c1ed48",
+          "pdf_bytes": 516876,
+          "proofs": {
+            "has_proofs": true,
+            "sha256sums_url": "https://mathpreprints.org/DKGRX.RVZLT/proofs/v6/SHA256SUMS.txt",
+            "tsr_url": "https://mathpreprints.org/DKGRX.RVZLT/proofs/v6/strong_zilber_pink_geometric_variations_hodge_structure_v6.pdf.tsr",
+            "tsr_sums_url": "https://mathpreprints.org/DKGRX.RVZLT/proofs/v6/SHA256SUMS.txt.tsr",
+            "ots_url": "https://mathpreprints.org/DKGRX.RVZLT/proofs/v6/strong_zilber_pink_geometric_variations_hodge_structure_v6.pdf.ots",
+            "ots_sums_url": "https://mathpreprints.org/DKGRX.RVZLT/proofs/v6/SHA256SUMS.txt.ots",
+            "proof_doc_url": "https://mathpreprints.org/DKGRX.RVZLT/proofs/v6/TIMESTAMP_PROOF.md",
+            "github_timestamps_url": "https://github.com/david44hello/paper_strong-zilber-pink-geometric-variations-hodge-structure/tree/main/timestamps/v6",
+            "files": [
+              "SHA256SUMS.txt",
+              "SHA256SUMS.txt.ots",
+              "SHA256SUMS.txt.tsr",
+              "TIMESTAMP_PROOF.md",
+              "TIMESTAMP_PROOF.txt",
+              "strong_zilber_pink_geometric_variations_hodge_structure_v6.pdf.ots",
+              "strong_zilber_pink_geometric_variations_hodge_structure_v6.pdf.tsr"
+            ]
+          }
+        },
         {
           "orig_version": "v5",
           "version": "MV5",
@@ -43701,7 +44551,7 @@
           "earliest_utc_iso": "2026-12-24T16:41:00Z",
           "earliest_source": "Zenodo",
           "date": "2026-12-24",
-          "pdf_url": "https://mathpreprints.org/DKGRX.RVZLT/v5.pdf",
+          "pdf_url": "https://zenodo.org/records/25607377/files/strong_zilber_pink_geometric_variations_hodge_structure_v5.pdf",
           "lean4": true,
           "lean4_status": "partial",
           "note": "",
@@ -44049,7 +44899,7 @@
           "earliest_utc_iso": "2026-12-20T04:22:07Z",
           "earliest_source": "Zenodo",
           "date": "2026-12-20",
-          "pdf_url": "https://zenodo.org/records/25438045/files/paper_180_v1.pdf",
+          "pdf_url": "https://mathpreprints.org/DKGRX.RVZLT/v1.pdf",
           "lean4": false,
           "lean4_status": "none",
           "note": "",
@@ -44132,24 +44982,24 @@
       ],
       "mirrors": {
         "master": {
-          "version": "MV5",
+          "version": "MV6",
           "url": "https://mathfolio.org/DKGRX.RVZLT",
           "status": "Master",
-          "pdf_url": "https://mathpreprints.org/DKGRX.RVZLT/v5.pdf"
+          "pdf_url": "https://mathpreprints.org/DKGRX.RVZLT/v6.pdf"
         },
         "zenodo": {
-          "version": "MV5",
+          "version": "MV6",
           "doi": "10.5281/zenodo.25438044",
-          "record_id": "25607377",
+          "record_id": "25670441",
           "url": "https://doi.org/10.5281/zenodo.25438044",
-          "status": "Live (MV5)"
+          "status": "Live (MV6)"
         },
         "github": {
           "repo": "david44hello/paper_strong-zilber-pink-geometric-variations-hodge-structure",
-          "version": "MV5",
-          "tag": "v5",
+          "version": "MV6",
+          "tag": "v6",
           "url": "https://github.com/david44hello/paper_strong-zilber-pink-geometric-variations-hodge-structure",
-          "status": "Live (MV5)"
+          "status": "Live (MV6)"
         },
         "hexagon": {
           "id": "2612.05291",
