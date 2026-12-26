@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Lean 4 Proof of Dave Goel&#x27;s (2026) 3D Hubbard Doping Energy Phase Separation · Lean Blog · MathPreprints</title>
+  <meta name="description" content="We have proved all five main theorems (16 compared statements in RegistryChallenge.lean) of Dave Goel&#x27;s (2026) 3D Hubbard doping-energy paper in Lean 4, with Proposition 5.5 proved inside the library via a kernel-evaluated certificate, assuming no outside results and using only Lean&#x27;s three standard axioms, checked by Lean 4, nanoda, con-ron, lake comparator, and Palomar.">
+  <link rel="canonical" href="https://mathpreprints.org/u/davegoel/lean/hubbard-doping-energy-three-dimensions/">
+  <link rel="alternate" type="application/rss+xml" title="Dave Goel — Lean Blog RSS" href="https://mathpreprints.org/u/davegoel/lean/feed.xml">
+  <meta property="og:site_name" content="MathPreprints">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Lean 4 Proof of Dave Goel&#x27;s (2026) 3D Hubbard Doping Energy Phase Separation · Lean Blog · MathPreprints">
+  <meta property="og:description" content="We have proved all five main theorems (16 compared statements in RegistryChallenge.lean) of Dave Goel&#x27;s (2026) 3D Hubbard doping-energy paper in Lean 4, with Proposition 5.5 proved inside the library via a kernel-evaluated certificate, assuming no outside results and using only Lean&#x27;s three standard axioms, checked by Lean 4, nanoda, con-ron, lake comparator, and Palomar.">
+  <meta property="og:url" content="https://mathpreprints.org/u/davegoel/lean/hubbard-doping-energy-three-dimensions/">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Lean 4 Proof of Dave Goel&#x27;s (2026) 3D Hubbard Doping Energy Phase Separation · Lean Blog · MathPreprints">
+  <meta name="twitter:description" content="We have proved all five main theorems (16 compared statements in RegistryChallenge.lean) of Dave Goel&#x27;s (2026) 3D Hubbard doping-energy paper in Lean 4, with Proposition 5.5 proved inside the library via a kernel-evaluated certificate, assuming no outside results and using only Lean&#x27;s three standard axioms, checked by Lean 4, nanoda, con-ron, lake comparator, and Palomar.">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","headline":"Lean 4 Proof of Dave Goel's (2026) 3D Hubbard Doping Energy Phase Separation","description":"We have proved all five main theorems (16 compared statements in RegistryChallenge.lean) of Dave Goel's (2026) 3D Hubbard doping-energy paper in Lean 4, with Proposition 5.5 proved inside the library via a kernel-evaluated certificate, assuming no outside results and using only Lean's three standard axioms, checked by Lean 4, nanoda, con-ron, lake comparator, and Palomar.","datePublished":"2026-12-26","dateModified":"2026-12-26","url":"https://mathpreprints.org/u/davegoel/lean/hubbard-doping-energy-three-dimensions/","mainEntityOfPage":{"@type":"WebPage","@id":"https://mathpreprints.org/u/davegoel/lean/hubbard-doping-energy-three-dimensions/"},"author":{"@type":"Person","name":"Dave Goel","url":"https://mathpreprints.org/u/davegoel/"},"publisher":{"@type":"Organization","name":"MathPreprints","url":"https://mathpreprints.org/"},"keywords":"Mathematical Physics, Condensed Matter, Hubbard Model, Lean 4, Dave Goel","about":{"@type":"ScholarlyArticle","name":"Splitting into Two Magnetic Phases Minimizes the 3D Hubbard Doping Energy to Leading Order at Strong Repulsion and Light Doping","url":"https://mathpreprints.org/ZQKPK.GLXHJ/"}}</script>
+  <link rel="icon" href="../../../../assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../../../../assets/style.css?v=b5d30e13">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="shell site-header-inner">
+      <a class="wordmark" href="../../../../" aria-label="MathPreprints home">
+        <span>MATHPREPRINTS</span><span class="wordmark-accent">.org</span>
+      </a>
+      <nav class="site-nav" aria-label="Primary navigation">
+        <a href="../../../../">Researchers</a>
+        <a href="../../../../u/davegoel/">Dave Goel</a>
+        <a href="../../../../u/davegoel/lean/" aria-current="page">Lean Blog</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="record-page" id="main-content" tabindex="-1">
+    <div class="shell">
+      <div class="up-nav-row">
+        <a class="btn-up" href="../../../../u/davegoel/lean/">↑ Back to Lean Blog</a>
+        <nav class="breadcrumbs" aria-label="Breadcrumb">
+          <a href="../../../../">MathPreprints</a>
+          <span class="sep">/</span>
+          <a href="../../../../u/davegoel/">Dave Goel</a>
+          <span class="sep">/</span>
+          <a href="../../../../u/davegoel/lean/">Lean Blog</a>
+          <span class="sep">/</span>
+          <span>hubbard-doping-energy-three-dimensions</span>
+        </nav>
+      </div>
+
+      <article class="lean-article-shell">
+        <header class="record-header-card">
+          <div class="master-id-bar">
+            <div class="lean-post-badges">
+              <span class="pill pill-live"><span class="pill-dot" aria-hidden="true"></span>Verified Proof</span><span class="pill pill-lean">16 Statements Verified (All 5 Main Theorems + Prop. 5.5 in Library)</span>
+            </div>
+            <div class="master-id-actions">
+              <button class="btn btn-sm" type="button" data-copy-text="https://mathpreprints.org/u/davegoel/lean/hubbard-doping-energy-three-dimensions/">Copy Post URL</button>
+              <a class="btn btn-sm" href="../../../../u/davegoel/lean/feed.xml">RSS</a>
+            </div>
+          </div>
+
+          <h1>Lean 4 Proof of Dave Goel&#x27;s (2026) 3D Hubbard Doping Energy Phase Separation</h1>
+
+          <div class="tag-row">
+            <span class="tag">Mathematical Physics</span><span class="tag">Condensed Matter</span><span class="tag">Hubbard Model</span><span class="tag">Lean 4</span><span class="tag">Dave Goel</span>
+          </div>
+
+          <p class="record-meta-line">Published <strong>Dec 26, 2026</strong> <span aria-hidden="true">·</span> Paper by Dave Goel <span aria-hidden="true">·</span> Lean 4, nanoda &amp; con-ron · lake comparator · 16 compared statements · Lean&#x27;s 3 standard axioms only · Palomar verified</p>
+        </header>
+
+        <div class="record-layout">
+          <div class="record-primary">
+            <section class="paper-card lean-article-card">
+              <nav class="action-bar" aria-label="Proof and paper links">
+                <a class="btn btn-primary" href="../../../../ZQKPK.GLXHJ/">MathPreprints Paper (ZQKPK.GLXHJ)</a>
+<a class="btn" href="https://github.com/david44hello/paper_phase-separated-state-hubbard-doping-energy-three-dimensions/tree/v2/lean" target="_blank" rel="noopener noreferrer">Lean 4 Repository ↗</a>
+<a class="btn" href="https://palomar-registry.org/entry?id=PALOMAR-2026-12-25-000169&amp;version=1" target="_blank" rel="noopener noreferrer">Palomar Registry ↗</a>
+              </nav>
+
+              <div class="lean-article-body">
+                <p>We have <strong>proved all five main theorems (Theorems 1.1, 1.2, 1.3, 2.1, and 5.3, together with supporting facts: 16 compared statements in <code>RegistryChallenge.lean</code>)</strong> of Dave Goel&#x27;s (2026) paper <a href="https://mathpreprints.org/ZQKPK.GLXHJ/" target="_blank" rel="noopener noreferrer">*Splitting into Two Magnetic Phases Minimizes the 3D Hubbard Doping Energy to Leading Order at Strong Repulsion and Light Doping*</a> in Lean 4, with the computer-assisted Proposition 5.5 (<code>prop_5_5</code>, positivity of the pair function $\Xi_0(K)$ for $K \ne 0$) proved inside the Lean library via a kernel-evaluated certificate. The proof assumes no outside result and uses only Lean&#x27;s three standard axioms (<code>propext</code>, <code>Classical.choice</code>, and <code>Quot.sound</code>). Checked by Lean 4, <code>nanoda</code>, and <code>con-ron</code>, with statements compared by <code>lake comparator</code>, and checked independently by the Palomar registry (<a href="https://palomar-registry.org/entry?id=PALOMAR-2026-12-25-000169&amp;version=1" target="_blank" rel="noopener noreferrer"> TOK8 , version 1</a>).</p>
+<p>In the three-dimensional Fermi–Hubbard model at strong on-site repulsion and light hole doping, determining whether doped holes spread uniformly or segregate into ferromagnetic hole-rich and undoped antiferromagnetic phases is a fundamental question of strongly correlated electron physics. Dave Goel&#x27;s (2026) paper proves rigorously for the actual Hubbard and projected $t$–$J$ Hamiltonians on the fermionic Fock space of the 3D torus $(\mathbb{Z}/L\mathbb{Z})^3$ that phase separation into two magnetic phases minimizes the leading-order doping energy.</p>
+<h2>What the Lean proof establishes</h2>
+<p>All <strong>16 compared statements</strong> in <code>RegistryChallenge.lean</code> (covering all five main theorems and seven supporting facts) are proved directly in Lean 4 from Mathlib using only Lean&#x27;s three standard axioms (<code>propext</code>, <code>Classical.choice</code>, and <code>Quot.sound</code>) and zero outside hypotheses (the earlier-paper inputs used by the proof are also proved inside the build):</p>
+<ul><li><strong>Theorem 1.1:</strong> Exact leading-order lowest kinetic energy at infinite repulsion and low hole density on $(\mathbb{Z}/L\mathbb{Z})^3$ (with 6 added to the hopping energy per hole), proved for the lower and upper limits along even tori without claiming that the limit $e_\infty$ exists.</li><li><strong>Theorem 1.2:</strong> Leading-order doping energy and ground-state characterization at strong repulsion, proved both for joint limits and with the thermodynamic limit taken first.</li><li><strong>Theorem 1.3:</strong> Variational lower bound for Schrödinger operators in a spin texture.</li><li><strong>Theorem 2.1:</strong> General lower bound for doped holes in the Hubbard and projected $t$–$J$ Hamiltonians on fermionic Fock space.</li><li><strong>Theorem 5.3:</strong> Momentum-pair lower bound on $\mathbb{R}^d$ and $\mathbb{Z}^d$.</li><li><strong>Proposition 5.5 (proved in the library):</strong> Kernel-evaluated certificate (<code>prop_5_5</code>) proving positivity of the pair function $\Xi_0(K)$ for $K \ne 0$, supporting Theorems 1.1 and 1.2 inside the Lean library (not listed separately among the 16 compared statements in <code>RegistryChallenge.lean</code>).</li></ul>
+<h2>Exact scope note</h2>
+<p>Theorem 1.1 is proved for the lower and upper limits along even tori without asserting that the limit $e_\infty$ exists, and Theorem 1.2 is proved for joint limits and with the thermodynamic limit taken first without claiming that the inner limit of the energies exists. Neither theorem claims that the doped holes form a single connected region. Theorem 1.3 is formalized for the values of the variational principle (identifying those values with the Dirichlet eigenvalues of the operator is not formalized). Also not formalized in Lean: the paper&#x27;s separate numerical program for Proposition 5.5 (Lean evaluates its own kernel certificate), the remarks (including the energy for $\rho_* \le c &lt; 1$ and uniform convergence in $c$), and the discussion of prior work. Lemma 4.3 is proved with a weaker power of the distance than in the paper, which suffices for all five main theorems. See <code>WHAT_TO_READ.md</code>, <code>CLAIM_MAP.tsv</code>, and <code>AUDIT_NOTES.md</code> in the repository for full details.</p>
+<h2>Links</h2>
+<ul><li><strong>Preprint &amp; Permanent Record:</strong> <a href="https://mathpreprints.org/ZQKPK.GLXHJ/" target="_blank" rel="noopener noreferrer">Dave Goel (2026) — MathPreprints  TOK0 </a></li><li><strong>Lean Source (<code>v2</code>):</strong> <a href="https://github.com/david44hello/paper_phase-separated-state-hubbard-doping-energy-three-dimensions/tree/v2/lean" target="_blank" rel="noopener noreferrer">github.com/david44hello/paper_phase-separated-state-hubbard-doping-energy-three-dimensions/tree/v2/lean</a></li><li><strong>Palomar Registry Entry:</strong> <a href="https://palomar-registry.org/entry?id=PALOMAR-2026-12-25-000169&amp;version=1" target="_blank" rel="noopener noreferrer">PALOMAR-2026-12-25-000169 (version 1)</a></li></ul>
+              </div>
+            </section>
+          </div>
+
+          <aside class="record-sidebar">
+            <section class="side-card">
+              <h2>Verification Details</h2>
+              <dl class="identifier-list">
+                <div class="identifier-row"><dt>Published</dt><dd>Dec 26, 2026 (2026-12-26)</dd></div>
+<div class="identifier-row"><dt>Scope</dt><dd><strong>16 Statements Verified (All 5 Main Theorems + Prop. 5.5 in Library)</strong></dd></div>
+<div class="identifier-row"><dt>Paper</dt><dd><a href="../../../../ZQKPK.GLXHJ/">Splitting into Two Magnetic Phases Minimizes the 3D Hubbard Doping Energy to Leading Order at Strong Repulsion and Light Doping</a></dd></div>
+<div class="identifier-row"><dt>Master ID</dt><dd><a href="../../../../ZQKPK.GLXHJ/">ZQKPK.GLXHJ</a></dd></div>
+<div class="identifier-row"><dt>Paper Authors</dt><dd>Dave Goel</dd></div>
+<div class="identifier-row"><dt>Lean 4 Code</dt><dd><a href="https://github.com/david44hello/paper_phase-separated-state-hubbard-doping-energy-three-dimensions/tree/v2/lean" target="_blank" rel="noopener noreferrer">david44hello/paper_phase-separated-state-hubbard-doping-energy-three-dimensions ↗</a></dd></div>
+<div class="identifier-row"><dt>Palomar Registry</dt><dd><a href="https://palomar-registry.org/entry?id=PALOMAR-2026-12-25-000169&amp;version=1" target="_blank" rel="noopener noreferrer">PALOMAR-2026-12-25-000169 ↗</a></dd></div>
+<div class="identifier-row"><dt>Verification</dt><dd>Lean 4, nanoda &amp; con-ron · lake comparator · 16 compared statements · Lean&#x27;s 3 standard axioms only · Palomar verified</dd></div>
+              </dl>
+              <div class="citation-actions">
+                <button class="btn btn-primary btn-sm" type="button" data-copy-text="https://mathpreprints.org/u/davegoel/lean/hubbard-doping-energy-three-dimensions/">Copy Post URL</button>
+                <a class="btn btn-sm" href="../../../../u/davegoel/lean/">All Lean Posts</a>
+              </div>
+            </section>
+          </aside>
+        </div>
+      </article>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="shell site-footer-inner">
+      <span>Permanent URL: <a href="https://mathpreprints.org/u/davegoel/lean/hubbard-doping-energy-three-dimensions/">https://mathpreprints.org/u/davegoel/lean/hubbard-doping-energy-three-dimensions/</a></span>
+      <span><a href="../../../../u/davegoel/lean/feed.xml">RSS Feed</a> · Updated Dec 26, 2026</span>
+    </div>
+  </footer>
+
+  <script src="../../../../assets/app.js?v=56f8e504" defer></script>
+</body>
+</html>
