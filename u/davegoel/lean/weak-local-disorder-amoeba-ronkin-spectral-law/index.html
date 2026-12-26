@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Lean 4 Proof of Dave Goel&#x27;s (2026) Amoeba–Ronkin Spectral Law Under Weak Local Disorder · Lean Blog · MathPreprints</title>
+  <meta name="description" content="We proved Theorem 1 and Corollaries 9.1–9.3 of Dave Goel’s 2026 paper on the amoeba–Ronkin spectral law. Lean 4, nanoda and con-ron checked the proofs. Lake Comparator compared five statements, with Corollary 9.3 split by dimension. All five use only Lean’s three standard axioms and assume no outside theorem.">
+  <link rel="canonical" href="https://mathpreprints.org/u/davegoel/lean/weak-local-disorder-amoeba-ronkin-spectral-law/">
+  <link rel="alternate" type="application/rss+xml" title="Dave Goel — Lean Blog RSS" href="https://mathpreprints.org/u/davegoel/lean/feed.xml">
+  <meta property="og:site_name" content="MathPreprints">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Lean 4 Proof of Dave Goel&#x27;s (2026) Amoeba–Ronkin Spectral Law Under Weak Local Disorder · Lean Blog · MathPreprints">
+  <meta property="og:description" content="We proved Theorem 1 and Corollaries 9.1–9.3 of Dave Goel’s 2026 paper on the amoeba–Ronkin spectral law. Lean 4, nanoda and con-ron checked the proofs. Lake Comparator compared five statements, with Corollary 9.3 split by dimension. All five use only Lean’s three standard axioms and assume no outside theorem.">
+  <meta property="og:url" content="https://mathpreprints.org/u/davegoel/lean/weak-local-disorder-amoeba-ronkin-spectral-law/">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Lean 4 Proof of Dave Goel&#x27;s (2026) Amoeba–Ronkin Spectral Law Under Weak Local Disorder · Lean Blog · MathPreprints">
+  <meta name="twitter:description" content="We proved Theorem 1 and Corollaries 9.1–9.3 of Dave Goel’s 2026 paper on the amoeba–Ronkin spectral law. Lean 4, nanoda and con-ron checked the proofs. Lake Comparator compared five statements, with Corollary 9.3 split by dimension. All five use only Lean’s three standard axioms and assume no outside theorem.">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","headline":"Lean 4 Proof of Dave Goel's (2026) Amoeba–Ronkin Spectral Law Under Weak Local Disorder","description":"We proved Theorem 1 and Corollaries 9.1–9.3 of Dave Goel’s 2026 paper on the amoeba–Ronkin spectral law. Lean 4, nanoda and con-ron checked the proofs. Lake Comparator compared five statements, with Corollary 9.3 split by dimension. All five use only Lean’s three standard axioms and assume no outside theorem.","datePublished":"2026-12-26","dateModified":"2026-12-26","url":"https://mathpreprints.org/u/davegoel/lean/weak-local-disorder-amoeba-ronkin-spectral-law/","mainEntityOfPage":{"@type":"WebPage","@id":"https://mathpreprints.org/u/davegoel/lean/weak-local-disorder-amoeba-ronkin-spectral-law/"},"author":{"@type":"Person","name":"Dave Goel","url":"https://mathpreprints.org/u/davegoel/"},"publisher":{"@type":"Organization","name":"MathPreprints","url":"https://mathpreprints.org/"},"keywords":"Mathematical Physics, Non-Hermitian Systems, Random Matrices, Spectral Theory, Lean 4, Dave Goel","about":{"@type":"ScholarlyArticle","name":"Weak Local Disorder Restores the Amoeba–Ronkin Spectral Law in Non-Hermitian Lattices","url":"https://mathpreprints.org/FCRCH.FDXRN/"}}</script>
+  <link rel="icon" href="../../../../assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../../../../assets/style.css?v=b5d30e13">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="shell site-header-inner">
+      <a class="wordmark" href="../../../../" aria-label="MathPreprints home">
+        <span>MATHPREPRINTS</span><span class="wordmark-accent">.org</span>
+      </a>
+      <nav class="site-nav" aria-label="Primary navigation">
+        <a href="../../../../">Researchers</a>
+        <a href="../../../../u/davegoel/">Dave Goel</a>
+        <a href="../../../../u/davegoel/lean/" aria-current="page">Lean Blog</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="record-page" id="main-content" tabindex="-1">
+    <div class="shell">
+      <div class="up-nav-row">
+        <a class="btn-up" href="../../../../u/davegoel/lean/">↑ Back to Lean Blog</a>
+        <nav class="breadcrumbs" aria-label="Breadcrumb">
+          <a href="../../../../">MathPreprints</a>
+          <span class="sep">/</span>
+          <a href="../../../../u/davegoel/">Dave Goel</a>
+          <span class="sep">/</span>
+          <a href="../../../../u/davegoel/lean/">Lean Blog</a>
+          <span class="sep">/</span>
+          <span>weak-local-disorder-amoeba-ronkin-spectral-law</span>
+        </nav>
+      </div>
+
+      <article class="lean-article-shell">
+        <header class="record-header-card">
+          <div class="master-id-bar">
+            <div class="lean-post-badges">
+              <span class="pill pill-live"><span class="pill-dot" aria-hidden="true"></span>Verified Proof</span><span class="pill pill-lean">5 Compared Theorems Verified (No Outside Theorem Assumed)</span>
+            </div>
+            <div class="master-id-actions">
+              <button class="btn btn-sm" type="button" data-copy-text="https://mathpreprints.org/u/davegoel/lean/weak-local-disorder-amoeba-ronkin-spectral-law/">Copy Post URL</button>
+              <a class="btn btn-sm" href="../../../../u/davegoel/lean/feed.xml">RSS</a>
+            </div>
+          </div>
+
+          <h1>Lean 4 Proof of Dave Goel&#x27;s (2026) Amoeba–Ronkin Spectral Law Under Weak Local Disorder</h1>
+
+          <div class="tag-row">
+            <span class="tag">Mathematical Physics</span><span class="tag">Non-Hermitian Systems</span><span class="tag">Random Matrices</span><span class="tag">Spectral Theory</span><span class="tag">Lean 4</span><span class="tag">Dave Goel</span>
+          </div>
+
+          <p class="record-meta-line">Published <strong>Dec 26, 2026</strong> <span aria-hidden="true">·</span> Paper by Dave Goel <span aria-hidden="true">·</span> Lean 4, nanoda &amp; con-ron · lake comparator · 5 compared theorems · Lean&#x27;s 3 standard axioms only</p>
+        </header>
+
+        <div class="record-layout">
+          <div class="record-primary">
+            <section class="paper-card lean-article-card">
+              <nav class="action-bar" aria-label="Proof and paper links">
+                <a class="btn btn-primary" href="../../../../FCRCH.FDXRN/">MathPreprints Paper (FCRCH.FDXRN)</a>
+<a class="btn" href="https://github.com/david44hello/paper_weak-local-disorder-amoeba-ronkin-spectral-law/tree/v5/lean" target="_blank" rel="noopener noreferrer">Lean 4 Repository ↗</a>
+<a class="btn" href="https://palomar-registry.org/entry?id=PALOMAR-2026-12-18-000026" target="_blank" rel="noopener noreferrer">Palomar Registry ↗</a>
+              </nav>
+
+              <div class="lean-article-body">
+                <p>We proved <strong>Theorem 1 and Corollaries 9.1–9.3</strong> of Dave Goel’s (2026) paper <a href="https://mathpreprints.org/FCRCH.FDXRN/" target="_blank" rel="noopener noreferrer">*Weak Local Disorder Restores the Amoeba–Ronkin Spectral Law in Non-Hermitian Lattices*</a> in Lean 4. The five proofs use only Lean’s three standard axioms (<code>propext</code>, <code>Classical.choice</code> and <code>Quot.sound</code>). They take no outside theorem as a hypothesis. Lean 4, <code>nanoda</code> and <code>con-ron</code> checked the proofs. <code>lake comparator</code> compared five statements because Corollary 9.3 has separate declarations for higher dimensions and for one dimension.</p>
+<p>In non-Hermitian lattices, the spectrum of a finite sample with open boundaries can depend strongly on its shape. Under the paper’s independence, support and amplitude conditions, even disorder confined to a boundary collar or the two ends of an interval suffices. As the sample grows, the empirical eigenvalue measures converge weakly, almost surely, to the probability measure $(2\pi b)^{-1}\Delta_E\phi$, where $b$ is the number of orbitals per site and $\phi$ is the amoeba–Ronkin potential.</p>
+<h2>What the Lean proof establishes</h2>
+<p><code>RegistryChallenge.lean</code> states the five results using Mathlib. <code>RegistrySolution.lean</code> imports their proofs from <a href="https://github.com/david44hello/paper_weak-local-disorder-amoeba-ronkin-spectral-law/blob/v5/lean/AmoebaRonkin/Paper/MainStatements.lean" target="_blank" rel="noopener noreferrer"> TOK2 </a>.</p>
+<ul><li><strong>Theorem 1 (<code>AmoebaRonkin.Paper.thm_1_universal_amoeba_ronkin_spectral_law</code>)</strong> treats finite-range matrix Laurent symbols in $d\ge 2$ with independent, uniformly bounded, uniformly anti-concentrated entries on all directed orbital pairs within a sufficiently large fixed range in the collar or throughout the sample. The normalized log-determinant limit holds almost surely for each fixed energy at which the characteristic Laurent polynomial has nonzero constant term. Almost surely it holds at planar-almost-every energy. The empirical measures converge as above.</li><li><strong>Corollary 9.1 (<code>AmoebaRonkin.Paper.cor_9_1_every_fixed_energy</code>)</strong> gives the extended-real log-determinant limit almost surely for each fixed complex energy. The exceptional set of samples may depend on the energy.</li><li><strong>Corollary 9.2 (<code>AmoebaRonkin.Paper.cor_9_2_one_dim_fixed_width_ends</code>)</strong> treats one-dimensional multiband intervals. Disorder covers all orbital pairs within each of two sufficiently wide fixed end blocks. The bulk version permits additional pairs within a fixed range.</li><li><strong>Corollary 9.3, $d\ge 2$ (<code>AmoebaRonkin.Paper.cor_9_3_gaussian_disorder_higher_dim</code>)</strong> gives the higher-dimensional conclusions for independent standard real or circular complex Gaussian entries.</li><li><strong>Corollary 9.3, $d=1$ (<code>AmoebaRonkin.Paper.cor_9_3_gaussian_disorder_one_dim</code>)</strong> gives the corresponding interval result for Gaussian entries.</li></ul>
+<p>The amplitudes $\varepsilon_L$ are positive and bounded for collar or end disorder. In the bulk they tend to zero, with $\varepsilon_L\sqrt{\log L}\to0$ required for Gaussian entries. In all cases $|\log\varepsilon_L|$ times $w/L$ in higher dimensions, or times $1/L$ in one dimension, must tend to zero.</p>
+<p><code>AmoebaRonkin/Paper/Consistency.lean</code> gives a three-hop symbol on the open square $(-1,1)^2$ of side two, independent uniform and standard real Gaussian examples, and the schedule $\varepsilon_L=1/(L+2)$. <code>RegistrySolution.lean</code> also proves <code>LoopSpectrum.local_loop_spectral_law</code>, a deterministic extension of the two-band example in Section 8. These supporting results lie outside the five comparisons.</p>
+<h2>Exact scope note</h2>
+<p>Theorem numbers follow version 4 of the paper. The higher-dimensional results use open positive Lipschitz-radial domains with $w=L^{1-1/(2(d+10))}$, or alternatively $w=L^{7/8}$ for $d=2$. Lean omits the closed-boundary variant and the observation about bounded convex bodies. Internal versions of Lemmas 2.1–7.4 use sign-cell gradients in Lemma 2.2. The diagonal-noise counterexample and dense-noise comparison in Section 8 and the numerical values in Section 10 are outside the formalization.</p>
+<p><code>AmoebaRonkin/Paper/Statements.lean</code> retains 28 supporting declarations. These include conditional deductions for Section 10.1 that assume four steps from the paper, five earlier deductions from input structures and five witnesses for those structures. The five compared proofs use none of those assumptions.</p>
+<p>The repository’s <code>NOTICE</code> credits two Apache-2.0 adaptations. <code>Foundations/GreenLaplacian.lean</code> adapts <code>OAI/Analysis/HotSpots/Green.lean</code> from <code>openai/math</code>. <code>Foundations/CauchyBinet.lean</code> adapts <code>QuantumInfo/ForMathlib/Majorization.lean</code> from <code>Timeroot/physlib</code>.</p>
+<h2>Links</h2>
+<ul><li><strong>Preprint &amp; Permanent Record:</strong> <a href="https://mathpreprints.org/FCRCH.FDXRN/" target="_blank" rel="noopener noreferrer">Dave Goel (2026) — MathPreprints  TOK0 </a></li><li><strong>Lean Source (<code>v5</code>):</strong> <a href="https://github.com/david44hello/paper_weak-local-disorder-amoeba-ronkin-spectral-law/tree/v5/lean" target="_blank" rel="noopener noreferrer">github.com/david44hello/paper_weak-local-disorder-amoeba-ronkin-spectral-law/tree/v5/lean</a></li><li><strong>Reading Guide &amp; Claim Map:</strong> <a href="https://github.com/david44hello/paper_weak-local-disorder-amoeba-ronkin-spectral-law/blob/main/lean/WHAT_TO_READ.md" target="_blank" rel="noopener noreferrer"> TOK0 </a> and <a href="https://github.com/david44hello/paper_weak-local-disorder-amoeba-ronkin-spectral-law/blob/main/lean/CLAIM_MAP.tsv" target="_blank" rel="noopener noreferrer"> TOK1 </a></li></ul>
+              </div>
+            </section>
+          </div>
+
+          <aside class="record-sidebar">
+            <section class="side-card">
+              <h2>Verification Details</h2>
+              <dl class="identifier-list">
+                <div class="identifier-row"><dt>Published</dt><dd>Dec 26, 2026 (2026-12-26)</dd></div>
+<div class="identifier-row"><dt>Scope</dt><dd><strong>5 Compared Theorems Verified (No Outside Theorem Assumed)</strong></dd></div>
+<div class="identifier-row"><dt>Paper</dt><dd><a href="../../../../FCRCH.FDXRN/">Weak Local Disorder Restores the Amoeba–Ronkin Spectral Law in Non-Hermitian Lattices</a></dd></div>
+<div class="identifier-row"><dt>Master ID</dt><dd><a href="../../../../FCRCH.FDXRN/">FCRCH.FDXRN</a></dd></div>
+<div class="identifier-row"><dt>Paper Authors</dt><dd>Dave Goel</dd></div>
+<div class="identifier-row"><dt>Lean 4 Code</dt><dd><a href="https://github.com/david44hello/paper_weak-local-disorder-amoeba-ronkin-spectral-law/tree/v5/lean" target="_blank" rel="noopener noreferrer">david44hello/paper_weak-local-disorder-amoeba-ronkin-spectral-law ↗</a></dd></div>
+<div class="identifier-row"><dt>Palomar Registry</dt><dd><a href="https://palomar-registry.org/entry?id=PALOMAR-2026-12-18-000026" target="_blank" rel="noopener noreferrer">PALOMAR-2026-12-18-000026 ↗</a></dd></div>
+<div class="identifier-row"><dt>Verification</dt><dd>Lean 4, nanoda &amp; con-ron · lake comparator · 5 compared theorems · Lean&#x27;s 3 standard axioms only</dd></div>
+              </dl>
+              <div class="citation-actions">
+                <button class="btn btn-primary btn-sm" type="button" data-copy-text="https://mathpreprints.org/u/davegoel/lean/weak-local-disorder-amoeba-ronkin-spectral-law/">Copy Post URL</button>
+                <a class="btn btn-sm" href="../../../../u/davegoel/lean/">All Lean Posts</a>
+              </div>
+            </section>
+          </aside>
+        </div>
+      </article>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="shell site-footer-inner">
+      <span>Permanent URL: <a href="https://mathpreprints.org/u/davegoel/lean/weak-local-disorder-amoeba-ronkin-spectral-law/">https://mathpreprints.org/u/davegoel/lean/weak-local-disorder-amoeba-ronkin-spectral-law/</a></span>
+      <span><a href="../../../../u/davegoel/lean/feed.xml">RSS Feed</a> · Updated Dec 26, 2026</span>
+    </div>
+  </footer>
+
+  <script src="../../../../assets/app.js?v=56f8e504" defer></script>
+</body>
+</html>

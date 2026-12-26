@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Lean 4 Proof of Dave Goel&#x27;s (2026) Earth-Rotation Dark-Matter Mass–Velocity Identifiability · Lean Blog · MathPreprints</title>
+  <meta name="description" content="We have proved Theorems 1–7, Proposition 1, Lemma 1, and the Section 2 moment identity (10 compared statements in RegistryChallenge.lean) of Dave Goel&#x27;s (2026) dark-matter mass–velocity identifiability paper in Lean 4, with no external literature hypotheses and only Lean&#x27;s three standard axioms, checked by Lean 4, nanoda, con-ron, lake comparator, and Palomar (PALOMAR-2026-12-24-000231, v1).">
+  <link rel="canonical" href="https://mathpreprints.org/u/davegoel/lean/dark-matter-rotation-identifiability/">
+  <link rel="alternate" type="application/rss+xml" title="Dave Goel — Lean Blog RSS" href="https://mathpreprints.org/u/davegoel/lean/feed.xml">
+  <meta property="og:site_name" content="MathPreprints">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Lean 4 Proof of Dave Goel&#x27;s (2026) Earth-Rotation Dark-Matter Mass–Velocity Identifiability · Lean Blog · MathPreprints">
+  <meta property="og:description" content="We have proved Theorems 1–7, Proposition 1, Lemma 1, and the Section 2 moment identity (10 compared statements in RegistryChallenge.lean) of Dave Goel&#x27;s (2026) dark-matter mass–velocity identifiability paper in Lean 4, with no external literature hypotheses and only Lean&#x27;s three standard axioms, checked by Lean 4, nanoda, con-ron, lake comparator, and Palomar (PALOMAR-2026-12-24-000231, v1).">
+  <meta property="og:url" content="https://mathpreprints.org/u/davegoel/lean/dark-matter-rotation-identifiability/">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Lean 4 Proof of Dave Goel&#x27;s (2026) Earth-Rotation Dark-Matter Mass–Velocity Identifiability · Lean Blog · MathPreprints">
+  <meta name="twitter:description" content="We have proved Theorems 1–7, Proposition 1, Lemma 1, and the Section 2 moment identity (10 compared statements in RegistryChallenge.lean) of Dave Goel&#x27;s (2026) dark-matter mass–velocity identifiability paper in Lean 4, with no external literature hypotheses and only Lean&#x27;s three standard axioms, checked by Lean 4, nanoda, con-ron, lake comparator, and Palomar (PALOMAR-2026-12-24-000231, v1).">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","headline":"Lean 4 Proof of Dave Goel's (2026) Earth-Rotation Dark-Matter Mass–Velocity Identifiability","description":"We have proved Theorems 1–7, Proposition 1, Lemma 1, and the Section 2 moment identity (10 compared statements in RegistryChallenge.lean) of Dave Goel's (2026) dark-matter mass–velocity identifiability paper in Lean 4, with no external literature hypotheses and only Lean's three standard axioms, checked by Lean 4, nanoda, con-ron, lake comparator, and Palomar (PALOMAR-2026-12-24-000231, v1).","datePublished":"2026-12-26","dateModified":"2026-12-26","url":"https://mathpreprints.org/u/davegoel/lean/dark-matter-rotation-identifiability/","mainEntityOfPage":{"@type":"WebPage","@id":"https://mathpreprints.org/u/davegoel/lean/dark-matter-rotation-identifiability/"},"author":{"@type":"Person","name":"Dave Goel","url":"https://mathpreprints.org/u/davegoel/"},"publisher":{"@type":"Organization","name":"MathPreprints","url":"https://mathpreprints.org/"},"keywords":"Mathematical Physics, Dark Matter, Identifiability, Statistical Theory, Lean 4, Dave Goel","about":{"@type":"ScholarlyArticle","name":"Earth's Rotation Breaks the Dark-Matter Mass-Velocity Degeneracy","url":"https://mathpreprints.org/WENTA.GSOTA/"}}</script>
+  <link rel="icon" href="../../../../assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../../../../assets/style.css?v=b5d30e13">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="shell site-header-inner">
+      <a class="wordmark" href="../../../../" aria-label="MathPreprints home">
+        <span>MATHPREPRINTS</span><span class="wordmark-accent">.org</span>
+      </a>
+      <nav class="site-nav" aria-label="Primary navigation">
+        <a href="../../../../">Researchers</a>
+        <a href="../../../../u/davegoel/">Dave Goel</a>
+        <a href="../../../../u/davegoel/lean/" aria-current="page">Lean Blog</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="record-page" id="main-content" tabindex="-1">
+    <div class="shell">
+      <div class="up-nav-row">
+        <a class="btn-up" href="../../../../u/davegoel/lean/">↑ Back to Lean Blog</a>
+        <nav class="breadcrumbs" aria-label="Breadcrumb">
+          <a href="../../../../">MathPreprints</a>
+          <span class="sep">/</span>
+          <a href="../../../../u/davegoel/">Dave Goel</a>
+          <span class="sep">/</span>
+          <a href="../../../../u/davegoel/lean/">Lean Blog</a>
+          <span class="sep">/</span>
+          <span>dark-matter-rotation-identifiability</span>
+        </nav>
+      </div>
+
+      <article class="lean-article-shell">
+        <header class="record-header-card">
+          <div class="master-id-bar">
+            <div class="lean-post-badges">
+              <span class="pill pill-live"><span class="pill-dot" aria-hidden="true"></span>Verified Proof</span><span class="pill pill-lean">10 Compared Theorems Verified (No Hypotheses · Palomar)</span>
+            </div>
+            <div class="master-id-actions">
+              <button class="btn btn-sm" type="button" data-copy-text="https://mathpreprints.org/u/davegoel/lean/dark-matter-rotation-identifiability/">Copy Post URL</button>
+              <a class="btn btn-sm" href="../../../../u/davegoel/lean/feed.xml">RSS</a>
+            </div>
+          </div>
+
+          <h1>Lean 4 Proof of Dave Goel&#x27;s (2026) Earth-Rotation Dark-Matter Mass–Velocity Identifiability</h1>
+
+          <div class="tag-row">
+            <span class="tag">Mathematical Physics</span><span class="tag">Dark Matter</span><span class="tag">Identifiability</span><span class="tag">Statistical Theory</span><span class="tag">Lean 4</span><span class="tag">Dave Goel</span>
+          </div>
+
+          <p class="record-meta-line">Published <strong>Dec 26, 2026</strong> <span aria-hidden="true">·</span> Paper by Dave Goel <span aria-hidden="true">·</span> Lean 4, nanoda &amp; con-ron · lake comparator · 10 compared theorems · Lean&#x27;s 3 standard axioms only · Palomar verified</p>
+        </header>
+
+        <div class="record-layout">
+          <div class="record-primary">
+            <section class="paper-card lean-article-card">
+              <nav class="action-bar" aria-label="Proof and paper links">
+                <a class="btn btn-primary" href="../../../../WENTA.GSOTA/">MathPreprints Paper (WENTA.GSOTA)</a>
+<a class="btn" href="https://github.com/david44hello/paper_dark-matter-rotation-identifiability/tree/main/lean" target="_blank" rel="noopener noreferrer">Lean 4 Repository ↗</a>
+<a class="btn" href="https://palomar-registry.org/entry?id=PALOMAR-2026-12-24-000231&amp;version=1" target="_blank" rel="noopener noreferrer">Palomar Registry ↗</a>
+              </nav>
+
+              <div class="lean-article-body">
+                <p>We have proved <strong>Theorems 1–7, Proposition 1, Lemma 1, and the Section 2 moment identity</strong> (all <strong>10 compared theorems</strong> in <code>RegistryChallenge.lean</code>) of Dave Goel&#x27;s (2026) paper <a href="https://mathpreprints.org/WENTA.GSOTA/" target="_blank" rel="noopener noreferrer">*Earth&#x27;s Rotation Breaks the Dark-Matter Mass-Velocity Degeneracy*</a> in Lean 4. No hypothesis from the literature is assumed: the Harish-Chandra orbital integral for odd orthogonal groups $SO(2N+1)$, the Poisson-process theory needed for the statistical bounds, and the two-point method for minimax lower bounds are all proved inside the Lean library. All proofs use only Lean&#x27;s three standard axioms (<code>propext</code>, <code>Classical.choice</code>, and <code>Quot.sound</code>). Checked by Lean 4, <code>nanoda</code>, and <code>con-ron</code>, with all 10 statements compared by <code>lake comparator</code>, and registered on Palomar (<a href="https://palomar-registry.org/entry?id=PALOMAR-2026-12-24-000231&amp;version=1" target="_blank" rel="noopener noreferrer"> TOK7 , version 1</a>).</p>
+<p>In direct dark-matter detection, recoil energy spectra mix the unknown particle mass with the unknown local velocity distribution, creating a well-known mass–velocity degeneracy for a detector moving on a single circle. Dave Goel&#x27;s (2026) paper proves that combining Earth&#x27;s orbital motion with its daily rotation generates mixed-frequency harmonics that uniquely recover the mass marginal (and, for finite mixtures, each species&#x27; velocity measure), separates periodic backgrounds, classifies algebraic velocity-surface degeneracies, and pins down the exact minimax rates for separated and merging masses.</p>
+<h2>What the Lean proof establishes</h2>
+<p>All <strong>10 compared declarations</strong> in <code>RegistryChallenge.lean</code> are proved in <code>DarkMatterRotation/</code> under the paper&#x27;s numbering:</p>
+<ul><li><strong>Section 2, Eq. (1) (<code>sec2_model_and_moment_representation</code>):</strong> Moment identity linking recoil-energy moments $(k + \frac{1}{2})\int_0^U E^{k-1/2} R(E)\,dE$ to polynomials in $|v - c(\alpha,\delta)|^2$ for $k \ge 1$.</li><li><strong>Theorem 1 (<code>thm1_two_cycle_identifiability</code>):</strong> Zero-threshold two-cycle identifiability with a stationary integrable background (background determined a.e. on $(0, U]$).</li><li><strong>Theorem 2 (<code>thm2_kepler_periodic_identifiability</code>):</strong> Identifiability in the presence of additive stationary, annual, sidereal, and solar-clock periodic backgrounds via Kepler projection ($M&#x27; &gt; 0$, nonconstant $M&#x27;$ for the projection; sum of background terms determined a.e.).</li><li><strong>Theorem 3 (<code>thm3_algebraic_surface_dichotomy</code>):</strong> Algebraic surface dichotomy for full spectra with stationary finite-moment backgrounds, including the quartic surface and minimal operator order 8 for two cycles, and the three-cycle invertibility criterion.</li><li><strong>Proposition 1 (<code>prop1_fixed_marginal_fiber_dichotomy</code>) &amp; Theorem 4 (<code>thm4_positive_threshold_recovery</code>):</strong> Fixed-marginal fiber dichotomy in the Theorem 2 setting and positive-threshold mass-marginal recovery via the $C_-$ (and $C_+$) mixed-harmonic channels.</li><li><strong>Section 4.1, Lemma 1 (<code>lem1_harish_chandra_quaternionic_pencil</code>):</strong> Harish-Chandra orbital integral identity on $SO(2N+1)$ and quaternionic pencil formula (with $H_N$ defined by its Schur series and the quotient formula proved for distinct entries and $t \ne 0$).</li><li><strong>Theorem 5 (<code>thm5_almost_coincident_halos</code>):</strong> Construction of almost-coincident dark-matter halos whose <strong>weighted recoil moments</strong> $Q_j(D) = (j + \frac{1}{2})\int_0^U E^{j-1/2} D(E)\,dE$ (<code>recoilMoment</code>) agree up to $O(b^{2K})$ modulo a stationary background (not ordinary energy moments).</li><li><strong>Theorems 6 &amp; 7 (<code>thm6_minimax_separated_masses</code>, <code>thm7_minimax_merging_masses</code>):</strong> Minimax upper and lower rates in a Poisson recoil experiment: <strong>Theorem 6</strong> bounds the <strong>expected largest error</strong> for separated mass components, whereas <strong>Theorem 7</strong> bounds the <strong>expected Wasserstein-1 distance of the $\lambda$-marginal normalized to total weight 1</strong> for merging masses (with lower bounds under the envelope condition).</li></ul>
+<h2>Exact scope note</h2>
+<p>The Lean formalization is narrower than the printed paper in two places:</p>
+<ul><li><strong>Theorem 5:</strong> Formalized for radial densities supported in the outer shell of Eq. (15) (the paper states Eq. (14) for every compactly supported radial density and uses the outer shell for Eq. (15)). Velocity densities are stated as absolute continuity of the velocity measures.</li><li><strong>Theorem 4(1) and Proposition 1:</strong> Stated for spectra at almost all phase pairs rather than on a bivariate trigonometric uniqueness set as in Theorem 1.</li></ul>
+<p>In addition, Theorem 3(1) proves that the perturbations $L^*\chi$ have integral zero, give no signal on the velocity surface $S$, and span an infinite-dimensional space (without separately stating addition to a positive density), and Eq. (10) defines $H_N$ via its Schur series and proves the quotient formula for distinct entries and $t \ne 0$. Not covered in Lean: the numerical checks, the physical examples and tables of Section 6, the examples listed after Eq. (7), and Remarks 1–3 (except the case $b = 0$ of Remark 1). See <code>WHAT_TO_READ.md</code>, <code>CLAIM_MAP.tsv</code>, and <code>AUDIT_NOTES.md</code> for full details.</p>
+<h2>Links</h2>
+<ul><li><strong>Preprint &amp; Permanent Record:</strong> <a href="https://mathpreprints.org/WENTA.GSOTA/" target="_blank" rel="noopener noreferrer">Dave Goel (2026) — MathPreprints  TOK0 </a></li><li><strong>Lean Source (<code>main</code>):</strong> <a href="https://github.com/david44hello/paper_dark-matter-rotation-identifiability/tree/main/lean" target="_blank" rel="noopener noreferrer">github.com/david44hello/paper_dark-matter-rotation-identifiability/tree/main/lean</a></li><li><strong>Palomar Registry Entry:</strong> <a href="https://palomar-registry.org/entry?id=PALOMAR-2026-12-24-000231&amp;version=1" target="_blank" rel="noopener noreferrer">PALOMAR-2026-12-24-000231 (version 1)</a></li></ul>
+              </div>
+            </section>
+          </div>
+
+          <aside class="record-sidebar">
+            <section class="side-card">
+              <h2>Verification Details</h2>
+              <dl class="identifier-list">
+                <div class="identifier-row"><dt>Published</dt><dd>Dec 26, 2026 (2026-12-26)</dd></div>
+<div class="identifier-row"><dt>Scope</dt><dd><strong>10 Compared Theorems Verified (No Hypotheses · Palomar)</strong></dd></div>
+<div class="identifier-row"><dt>Paper</dt><dd><a href="../../../../WENTA.GSOTA/">Earth&#x27;s Rotation Breaks the Dark-Matter Mass-Velocity Degeneracy</a></dd></div>
+<div class="identifier-row"><dt>Master ID</dt><dd><a href="../../../../WENTA.GSOTA/">WENTA.GSOTA</a></dd></div>
+<div class="identifier-row"><dt>Paper Authors</dt><dd>Dave Goel</dd></div>
+<div class="identifier-row"><dt>Lean 4 Code</dt><dd><a href="https://github.com/david44hello/paper_dark-matter-rotation-identifiability/tree/main/lean" target="_blank" rel="noopener noreferrer">david44hello/paper_dark-matter-rotation-identifiability ↗</a></dd></div>
+<div class="identifier-row"><dt>Palomar Registry</dt><dd><a href="https://palomar-registry.org/entry?id=PALOMAR-2026-12-24-000231&amp;version=1" target="_blank" rel="noopener noreferrer">PALOMAR-2026-12-24-000231 ↗</a></dd></div>
+<div class="identifier-row"><dt>Verification</dt><dd>Lean 4, nanoda &amp; con-ron · lake comparator · 10 compared theorems · Lean&#x27;s 3 standard axioms only · Palomar verified</dd></div>
+              </dl>
+              <div class="citation-actions">
+                <button class="btn btn-primary btn-sm" type="button" data-copy-text="https://mathpreprints.org/u/davegoel/lean/dark-matter-rotation-identifiability/">Copy Post URL</button>
+                <a class="btn btn-sm" href="../../../../u/davegoel/lean/">All Lean Posts</a>
+              </div>
+            </section>
+          </aside>
+        </div>
+      </article>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="shell site-footer-inner">
+      <span>Permanent URL: <a href="https://mathpreprints.org/u/davegoel/lean/dark-matter-rotation-identifiability/">https://mathpreprints.org/u/davegoel/lean/dark-matter-rotation-identifiability/</a></span>
+      <span><a href="../../../../u/davegoel/lean/feed.xml">RSS Feed</a> · Updated Dec 26, 2026</span>
+    </div>
+  </footer>
+
+  <script src="../../../../assets/app.js?v=56f8e504" defer></script>
+</body>
+</html>

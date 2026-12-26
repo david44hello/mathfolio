@@ -6,7 +6,33 @@
     <atom:link href="https://mathpreprints.org/u/davegoel/lean/feed.xml" rel="self" type="application/rss+xml" />
     <description>Verified Lean 4 proof announcements and notes by Dave Goel on MathPreprints.</description>
     <language>en-us</language>
-    <lastBuildDate>Sat, 26 Dec 2026 15:41:16 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 15:43:16 +0000</lastBuildDate>
+    <item>
+      <title>Lean 4 Proof of Dave Goel's (2026) Amoeba–Ronkin Spectral Law Under Weak Local Disorder</title>
+      <link>https://mathpreprints.org/u/davegoel/lean/weak-local-disorder-amoeba-ronkin-spectral-law/</link>
+      <guid isPermaLink="true">https://mathpreprints.org/u/davegoel/lean/weak-local-disorder-amoeba-ronkin-spectral-law/</guid>
+      <pubDate>Sat, 26 Dec 2026 00:00:00 +0000</pubDate>
+      <description>We proved Theorem 1 and Corollaries 9.1–9.3 of Dave Goel’s 2026 paper on the amoeba–Ronkin spectral law. Lean 4, nanoda and con-ron checked the proofs. Lake Comparator compared five statements, with Corollary 9.3 split by dimension. All five use only Lean’s three standard axioms and assume no outside theorem.</description>
+      <category>Mathematical Physics</category>
+      <category>Non-Hermitian Systems</category>
+      <category>Random Matrices</category>
+      <category>Spectral Theory</category>
+      <category>Lean 4</category>
+      <category>Dave Goel</category>
+    </item>
+    <item>
+      <title>Lean 4 Proof of Dave Goel's (2026) Finite-Range van der Waals Density Jump for Hard Spheres</title>
+      <link>https://mathpreprints.org/u/davegoel/lean/van-der-waals-finite-range-hard-spheres/</link>
+      <guid isPermaLink="true">https://mathpreprints.org/u/davegoel/lean/van-der-waals-finite-range-hard-spheres/</guid>
+      <pubDate>Sat, 26 Dec 2026 00:00:00 +0000</pubDate>
+      <description>We have proved Theorems 1.1 and 1.3 and the abstract's almost-every-coupling density-jump theorem (3 compared declarations in RegistryChallenge.lean, plus Theorem 1.2, a square-well example, the variational principle, and state compactness in the library) of Dave Goel's (2026) finite-range van der Waals hard-sphere paper in Lean 4, with no external results assumed and only Lean's three standard axioms, checked by Lean 4, nanoda, con-ron, and lake comparator.</description>
+      <category>Mathematical Physics</category>
+      <category>Statistical Mechanics</category>
+      <category>Phase Transitions</category>
+      <category>Hard Spheres</category>
+      <category>Lean 4</category>
+      <category>Dave Goel</category>
+    </item>
     <item>
       <title>Lean 4 Proof of Dave Goel's (2026) Gapped SU(2)-Invariant Spin Liquid on the Square Lattice</title>
       <link>https://mathpreprints.org/u/davegoel/lean/square-lattice-su2-gapped-spin-liquid/</link>
@@ -41,6 +67,45 @@
       <category>Mathematical Physics</category>
       <category>Condensed Matter</category>
       <category>Hubbard Model</category>
+      <category>Lean 4</category>
+      <category>Dave Goel</category>
+    </item>
+    <item>
+      <title>Lean 4 Proof of Dave Goel's (2026) Hole-Scale Ferromagnetism in the Strongly Repulsive Hubbard Model</title>
+      <link>https://mathpreprints.org/u/davegoel/lean/ferromagnetism-scale-of-holes-hubbard-model/</link>
+      <guid isPermaLink="true">https://mathpreprints.org/u/davegoel/lean/ferromagnetism-scale-of-holes-hubbard-model/</guid>
+      <pubDate>Sat, 26 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Lean 4, nanoda and con-ron checked the proofs of Theorems 1.1 and 1.2 and the finite-repulsion remark after Theorem 1.1. Lake comparator compared five statements. The proofs use only Lean's three standard axioms and assume no outside results.</description>
+      <category>Mathematical Physics</category>
+      <category>Condensed Matter</category>
+      <category>Hubbard Model</category>
+      <category>Ferromagnetism</category>
+      <category>Lean 4</category>
+      <category>Dave Goel</category>
+    </item>
+    <item>
+      <title>Lean 4 Proof of Dave Goel's (2026) Earth-Rotation Dark-Matter Mass–Velocity Identifiability</title>
+      <link>https://mathpreprints.org/u/davegoel/lean/dark-matter-rotation-identifiability/</link>
+      <guid isPermaLink="true">https://mathpreprints.org/u/davegoel/lean/dark-matter-rotation-identifiability/</guid>
+      <pubDate>Sat, 26 Dec 2026 00:00:00 +0000</pubDate>
+      <description>We have proved Theorems 1–7, Proposition 1, Lemma 1, and the Section 2 moment identity (10 compared statements in RegistryChallenge.lean) of Dave Goel's (2026) dark-matter mass–velocity identifiability paper in Lean 4, with no external literature hypotheses and only Lean's three standard axioms, checked by Lean 4, nanoda, con-ron, lake comparator, and Palomar (PALOMAR-2026-12-24-000231, v1).</description>
+      <category>Mathematical Physics</category>
+      <category>Dark Matter</category>
+      <category>Identifiability</category>
+      <category>Statistical Theory</category>
+      <category>Lean 4</category>
+      <category>Dave Goel</category>
+    </item>
+    <item>
+      <title>Lean 4 Proof of Dave Goel's (2026) Constant Mean Curvature for Biharmonic Hypersurfaces in Spheres</title>
+      <link>https://mathpreprints.org/u/davegoel/lean/biharmonic-hypersurfaces-sphere-constant-mean-curvature/</link>
+      <guid isPermaLink="true">https://mathpreprints.org/u/davegoel/lean/biharmonic-hypersurfaces-sphere-constant-mean-curvature/</guid>
+      <pubDate>Sat, 26 Dec 2026 00:00:00 +0000</pubDate>
+      <description>We proved Theorems 1.1, 1.2, 1.3 and 2.3 of Dave Goel’s 2026 paper on biharmonic hypersurfaces using only Lean’s three standard axioms. Lean 4, nanoda and con-ron checked the proofs. Lake Comparator compared the four main statements.</description>
+      <category>Differential Geometry</category>
+      <category>Biharmonic Hypersurfaces</category>
+      <category>Constant Mean Curvature</category>
+      <category>Complex ODEs</category>
       <category>Lean 4</category>
       <category>Dave Goel</category>
     </item>

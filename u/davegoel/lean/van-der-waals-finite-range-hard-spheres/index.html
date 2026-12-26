@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Lean 4 Proof of Dave Goel&#x27;s (2026) Finite-Range van der Waals Density Jump for Hard Spheres · Lean Blog · MathPreprints</title>
+  <meta name="description" content="We have proved Theorems 1.1 and 1.3 and the abstract&#x27;s almost-every-coupling density-jump theorem (3 compared declarations in RegistryChallenge.lean, plus Theorem 1.2, a square-well example, the variational principle, and state compactness in the library) of Dave Goel&#x27;s (2026) finite-range van der Waals hard-sphere paper in Lean 4, with no external results assumed and only Lean&#x27;s three standard axioms, checked by Lean 4, nanoda, con-ron, and lake comparator.">
+  <link rel="canonical" href="https://mathpreprints.org/u/davegoel/lean/van-der-waals-finite-range-hard-spheres/">
+  <link rel="alternate" type="application/rss+xml" title="Dave Goel — Lean Blog RSS" href="https://mathpreprints.org/u/davegoel/lean/feed.xml">
+  <meta property="og:site_name" content="MathPreprints">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Lean 4 Proof of Dave Goel&#x27;s (2026) Finite-Range van der Waals Density Jump for Hard Spheres · Lean Blog · MathPreprints">
+  <meta property="og:description" content="We have proved Theorems 1.1 and 1.3 and the abstract&#x27;s almost-every-coupling density-jump theorem (3 compared declarations in RegistryChallenge.lean, plus Theorem 1.2, a square-well example, the variational principle, and state compactness in the library) of Dave Goel&#x27;s (2026) finite-range van der Waals hard-sphere paper in Lean 4, with no external results assumed and only Lean&#x27;s three standard axioms, checked by Lean 4, nanoda, con-ron, and lake comparator.">
+  <meta property="og:url" content="https://mathpreprints.org/u/davegoel/lean/van-der-waals-finite-range-hard-spheres/">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Lean 4 Proof of Dave Goel&#x27;s (2026) Finite-Range van der Waals Density Jump for Hard Spheres · Lean Blog · MathPreprints">
+  <meta name="twitter:description" content="We have proved Theorems 1.1 and 1.3 and the abstract&#x27;s almost-every-coupling density-jump theorem (3 compared declarations in RegistryChallenge.lean, plus Theorem 1.2, a square-well example, the variational principle, and state compactness in the library) of Dave Goel&#x27;s (2026) finite-range van der Waals hard-sphere paper in Lean 4, with no external results assumed and only Lean&#x27;s three standard axioms, checked by Lean 4, nanoda, con-ron, and lake comparator.">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","headline":"Lean 4 Proof of Dave Goel's (2026) Finite-Range van der Waals Density Jump for Hard Spheres","description":"We have proved Theorems 1.1 and 1.3 and the abstract's almost-every-coupling density-jump theorem (3 compared declarations in RegistryChallenge.lean, plus Theorem 1.2, a square-well example, the variational principle, and state compactness in the library) of Dave Goel's (2026) finite-range van der Waals hard-sphere paper in Lean 4, with no external results assumed and only Lean's three standard axioms, checked by Lean 4, nanoda, con-ron, and lake comparator.","datePublished":"2026-12-26","dateModified":"2026-12-26","url":"https://mathpreprints.org/u/davegoel/lean/van-der-waals-finite-range-hard-spheres/","mainEntityOfPage":{"@type":"WebPage","@id":"https://mathpreprints.org/u/davegoel/lean/van-der-waals-finite-range-hard-spheres/"},"author":{"@type":"Person","name":"Dave Goel","url":"https://mathpreprints.org/u/davegoel/"},"publisher":{"@type":"Organization","name":"MathPreprints","url":"https://mathpreprints.org/"},"keywords":"Mathematical Physics, Statistical Mechanics, Phase Transitions, Hard Spheres, Lean 4, Dave Goel","about":{"@type":"ScholarlyArticle","name":"Weak Attraction of Long but Finite Range Makes the Density of Hard Spheres Jump, as in the Theory of van der Waals","url":"https://mathpreprints.org/MGTJT.GJFMH/"}}</script>
+  <link rel="icon" href="../../../../assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../../../../assets/style.css?v=b5d30e13">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="shell site-header-inner">
+      <a class="wordmark" href="../../../../" aria-label="MathPreprints home">
+        <span>MATHPREPRINTS</span><span class="wordmark-accent">.org</span>
+      </a>
+      <nav class="site-nav" aria-label="Primary navigation">
+        <a href="../../../../">Researchers</a>
+        <a href="../../../../u/davegoel/">Dave Goel</a>
+        <a href="../../../../u/davegoel/lean/" aria-current="page">Lean Blog</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="record-page" id="main-content" tabindex="-1">
+    <div class="shell">
+      <div class="up-nav-row">
+        <a class="btn-up" href="../../../../u/davegoel/lean/">↑ Back to Lean Blog</a>
+        <nav class="breadcrumbs" aria-label="Breadcrumb">
+          <a href="../../../../">MathPreprints</a>
+          <span class="sep">/</span>
+          <a href="../../../../u/davegoel/">Dave Goel</a>
+          <span class="sep">/</span>
+          <a href="../../../../u/davegoel/lean/">Lean Blog</a>
+          <span class="sep">/</span>
+          <span>van-der-waals-finite-range-hard-spheres</span>
+        </nav>
+      </div>
+
+      <article class="lean-article-shell">
+        <header class="record-header-card">
+          <div class="master-id-bar">
+            <div class="lean-post-badges">
+              <span class="pill pill-live"><span class="pill-dot" aria-hidden="true"></span>Verified Proof</span><span class="pill pill-lean">3 Compared Theorems Verified (+ Thm 1.2 in Library, No Outside Results Assumed)</span>
+            </div>
+            <div class="master-id-actions">
+              <button class="btn btn-sm" type="button" data-copy-text="https://mathpreprints.org/u/davegoel/lean/van-der-waals-finite-range-hard-spheres/">Copy Post URL</button>
+              <a class="btn btn-sm" href="../../../../u/davegoel/lean/feed.xml">RSS</a>
+            </div>
+          </div>
+
+          <h1>Lean 4 Proof of Dave Goel&#x27;s (2026) Finite-Range van der Waals Density Jump for Hard Spheres</h1>
+
+          <div class="tag-row">
+            <span class="tag">Mathematical Physics</span><span class="tag">Statistical Mechanics</span><span class="tag">Phase Transitions</span><span class="tag">Hard Spheres</span><span class="tag">Lean 4</span><span class="tag">Dave Goel</span>
+          </div>
+
+          <p class="record-meta-line">Published <strong>Dec 26, 2026</strong> <span aria-hidden="true">·</span> Paper by Dave Goel <span aria-hidden="true">·</span> Lean 4, nanoda &amp; con-ron · lake comparator · 3 compared theorems · Lean&#x27;s 3 standard axioms only</p>
+        </header>
+
+        <div class="record-layout">
+          <div class="record-primary">
+            <section class="paper-card lean-article-card">
+              <nav class="action-bar" aria-label="Proof and paper links">
+                <a class="btn btn-primary" href="../../../../MGTJT.GJFMH/">MathPreprints Paper (MGTJT.GJFMH)</a>
+<a class="btn" href="https://github.com/david44hello/paper_van_der_waals_finite_range/tree/v2/lean" target="_blank" rel="noopener noreferrer">Lean 4 Repository ↗</a>
+              </nav>
+
+              <div class="lean-article-body">
+                <p>We have proved <strong>Theorem 1.1, Theorem 1.3, and the abstract&#x27;s almost-every-coupling theorem</strong> (three compared declarations in <code>RegistryChallenge.lean</code>), together with <strong>Theorem 1.2</strong> and supporting results in the library, of Dave Goel&#x27;s (2026) paper <a href="https://mathpreprints.org/MGTJT.GJFMH/" target="_blank" rel="noopener noreferrer">*Weak Attraction of Long but Finite Range Makes the Density of Hard Spheres Jump, as in the Theory of van der Waals*</a> in Lean 4. No result of others is assumed, and there are no external computer calculations taken on trust. Every proved declaration uses only Lean&#x27;s three standard axioms (<code>propext</code>, <code>Classical.choice</code>, and <code>Quot.sound</code>). Checked by Lean 4, <code>nanoda</code>, and <code>con-ron</code>, with the three main statements compared against <code>RegistryChallenge.lean</code> by <code>lake comparator</code>.</p>
+<p>In continuous-space statistical mechanics in dimension $d \ge 2$, Lebowitz and Penrose showed that taking the Kac range $1/\gamma \to \infty$ first recovers the van der Waals–Maxwell pressure $p_{\mathrm{vdW}}(\mu) = \max_\rho (\mu\rho + \alpha\rho^2/2 - a(\rho))$, leaving open whether a density jump persists at large but finite range $1/\gamma$. For $d \ge 2$, take a short force $\varphi$ and attraction $J$ satisfying the paper&#x27;s assumptions. If the van der Waals–Maxwell pressure has a nondegenerate kink, then for all sufficiently small fixed $\gamma &gt; 0$ the finite-range pressure has a kink and the free energy has an affine coexistence interval.</p>
+<h2>What the Lean proof establishes</h2>
+<p>Three main declarations are compared directly against <code>RegistryChallenge.lean</code> by <code>lake comparator</code>:</p>
+<ul><li><strong>Theorem 1.1 (<code>theorem_1_1</code>):</strong> If $p_{\mathrm{vdW}}$ has a nondegenerate kink at $\mu^<em>$ with coexistence densities $\rho_1 &lt; \rho_2$, then for every $\varepsilon &gt; 0$ there exist $\gamma_0, \tau_0 &gt; 0$ such that for every fixed $0 &lt; \gamma \le \gamma_0$: (a) whenever $|\mu - \mu^</em>| \le \tau_0$, every translation-ergodic equilibrium state at $\mu$ has density within $\varepsilon$ of $\rho_1$ or $\rho_2$; and (b) at some $\mu_\gamma \in [\mu^<em> - \tau_0, \mu^</em> + \tau_0]$ the pressure $p_\gamma$ has a kink whose distinct one-sided derivatives lie within $\varepsilon$ of $\rho_1$ and $\rho_2$ and are the densities of two ergodic equilibrium states at $\mu_\gamma$, while the free energy $f_\gamma$ is finite and affine on $[\rho_1 + \varepsilon, \rho_2 - \varepsilon]$.</li><li><strong>Almost every coupling (<code>theorem_1_1_almost_every</code>):</strong> Writing $J = \alpha J_0$ with $\int J_0 = 1$ and letting $\alpha_c$ be the infimum of $\alpha$ for which $a(\rho) - \alpha\rho^2/2$ fails to be convex, for almost every $\alpha &gt; \alpha_c$ the pressure $p_{\mathrm{vdW}}$ has a kink, every kink is nondegenerate, and for each kink and $\varepsilon &gt; 0$ the finite-range kink and affine coexistence interval hold for all sufficiently small fixed $\gamma &gt; 0$.</li><li><strong>Theorem 1.3 (<code>theorem_1_3</code>):</strong> For any $\alpha_c &lt; \alpha_a &lt; \alpha_b$ and $\varepsilon, \eta &gt; 0$, there exist a single uniform $\gamma_0 &gt; 0$ and a finite union $T$ of intervals in $[\alpha_a, \alpha_b]$ whose complement has Lebesgue measure at most $\eta$, such that for every $\alpha \in T$ there is a van der Waals kink $(\rho_1, \rho_2)$ for which $p_\gamma$ has a kink with one-sided derivatives within $\varepsilon$ of $\rho_1$ and $\rho_2$ for all $0 &lt; \gamma \le \gamma_0$.</li></ul>
+<p>Outside the three-theorem comparator list, the Lean library also proves without external hypotheses:</p>
+<ul><li><strong>Theorem 1.2 (<code>theorem_1_2</code>):</strong> Both parts — almost-every-$\alpha &gt; \alpha_c$ existence and nondegeneracy of kinks, plus existence of a kink with $\rho_1 &lt; \rho &lt; \rho_2$ for every density strictly between $0$ and the close-packing density $\rho_{\mathrm{cp}}$ at all sufficiently large $\alpha$.</li><li><strong>Square-well example (<code>example_squareWell</code>):</strong> Hard spheres with constant attraction on the Euclidean unit ball admit an $\alpha$ with a nondegenerate kink, verifying non-vacuity of Theorem 1.1&#x27;s hypotheses.</li><li><strong>Variational principle and state compactness (<code>variational</code>, <code>statesCompact</code>, <code>relDens_le_of_localConv</code>):</strong> The variational inequality is for translation-invariant states with finite entropy per volume. Its compactness hypothesis is proved in the library. Every sequence of translation-invariant hard-core states with a common lower bound on entropy per volume has a locally convergent subsequence whose limit retains that bound (sequential compactness for local convergence, which the paper cites from Georgii and Zessin).</li></ul>
+<h2>Exact scope note</h2>
+<p>Theorem numbers follow version 1 of the paper. The Lean statements are parameterized by the attraction strength $\alpha$ (with Lebesgue measure on $\alpha$ and fixed $\varphi$) rather than temperature $T$; for hard spheres with fixed attraction $\alpha \propto 1/T$, transferring to almost every temperature and closed bounded temperature intervals via $T = 1/\alpha$ stays in the paper and is not a separate Lean statement. The hard core is formalized as a condition <code>HC</code> on point configurations (and $\varphi$ is asked to be even and Borel measurable at distances $&lt; 1$ as well, where its values do not affect the energy). Pressure and entropy per volume are proved to exist (<code>pressure_spec</code>, <code>entropyDensity_eq</code>), free energies $a$ and $f_\gamma$ are defined as extended-real Legendre transforms, and the intervals in Theorem 1.3 may be open, closed, half-open, singletons, or empty and may overlap.</p>
+<p>Not formalized: the equivalence of equilibrium states with translation-invariant Gibbs measures (cited from Georgii in the paper and unused in the proof), standalone convergence $p_\gamma \to p_{\mathrm{vdW}}$ for all $\mu$, the remarks in Section 1 and Section 6 (including freezing of hard spheres), and the discussion of earlier work. Intermediate lemmas (including Lemmas 3.6–3.7 and Propositions 4.1, 4.2, and 5.1) are proved in the forms needed by the main theorems; see <code>WHAT_TO_READ.md</code> and <code>CLAIM_MAP.tsv</code> for the proof-route differences.</p>
+<h2>Links</h2>
+<ul><li><strong>Preprint &amp; Permanent Record:</strong> <a href="https://mathpreprints.org/MGTJT.GJFMH/" target="_blank" rel="noopener noreferrer">Dave Goel (2026) — MathPreprints  TOK0 </a></li><li><strong>Lean Source (<code>v2</code>):</strong> <a href="https://github.com/david44hello/paper_van_der_waals_finite_range/tree/v2/lean" target="_blank" rel="noopener noreferrer">github.com/david44hello/paper_van_der_waals_finite_range/tree/v2/lean</a></li><li><strong>Reading Guide &amp; Claim Map:</strong> <a href="https://github.com/david44hello/paper_van_der_waals_finite_range/blob/v2/lean/WHAT_TO_READ.md" target="_blank" rel="noopener noreferrer"> TOK0 </a> and <a href="https://github.com/david44hello/paper_van_der_waals_finite_range/blob/v2/lean/CLAIM_MAP.tsv" target="_blank" rel="noopener noreferrer"> TOK1 </a></li></ul>
+              </div>
+            </section>
+          </div>
+
+          <aside class="record-sidebar">
+            <section class="side-card">
+              <h2>Verification Details</h2>
+              <dl class="identifier-list">
+                <div class="identifier-row"><dt>Published</dt><dd>Dec 26, 2026 (2026-12-26)</dd></div>
+<div class="identifier-row"><dt>Scope</dt><dd><strong>3 Compared Theorems Verified (+ Thm 1.2 in Library, No Outside Results Assumed)</strong></dd></div>
+<div class="identifier-row"><dt>Paper</dt><dd><a href="../../../../MGTJT.GJFMH/">Weak Attraction of Long but Finite Range Makes the Density of Hard Spheres Jump, as in the Theory of van der Waals</a></dd></div>
+<div class="identifier-row"><dt>Master ID</dt><dd><a href="../../../../MGTJT.GJFMH/">MGTJT.GJFMH</a></dd></div>
+<div class="identifier-row"><dt>Paper Authors</dt><dd>Dave Goel</dd></div>
+<div class="identifier-row"><dt>Lean 4 Code</dt><dd><a href="https://github.com/david44hello/paper_van_der_waals_finite_range/tree/v2/lean" target="_blank" rel="noopener noreferrer">david44hello/paper_van_der_waals_finite_range ↗</a></dd></div>
+<div class="identifier-row"><dt>Verification</dt><dd>Lean 4, nanoda &amp; con-ron · lake comparator · 3 compared theorems · Lean&#x27;s 3 standard axioms only</dd></div>
+              </dl>
+              <div class="citation-actions">
+                <button class="btn btn-primary btn-sm" type="button" data-copy-text="https://mathpreprints.org/u/davegoel/lean/van-der-waals-finite-range-hard-spheres/">Copy Post URL</button>
+                <a class="btn btn-sm" href="../../../../u/davegoel/lean/">All Lean Posts</a>
+              </div>
+            </section>
+          </aside>
+        </div>
+      </article>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="shell site-footer-inner">
+      <span>Permanent URL: <a href="https://mathpreprints.org/u/davegoel/lean/van-der-waals-finite-range-hard-spheres/">https://mathpreprints.org/u/davegoel/lean/van-der-waals-finite-range-hard-spheres/</a></span>
+      <span><a href="../../../../u/davegoel/lean/feed.xml">RSS Feed</a> · Updated Dec 26, 2026</span>
+    </div>
+  </footer>
+
+  <script src="../../../../assets/app.js?v=56f8e504" defer></script>
+</body>
+</html>

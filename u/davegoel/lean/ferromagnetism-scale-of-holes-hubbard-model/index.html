@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Lean 4 Proof of Dave Goel&#x27;s (2026) Hole-Scale Ferromagnetism in the Strongly Repulsive Hubbard Model · Lean Blog · MathPreprints</title>
+  <meta name="description" content="Lean 4, nanoda and con-ron checked the proofs of Theorems 1.1 and 1.2 and the finite-repulsion remark after Theorem 1.1. Lake comparator compared five statements. The proofs use only Lean&#x27;s three standard axioms and assume no outside results.">
+  <link rel="canonical" href="https://mathpreprints.org/u/davegoel/lean/ferromagnetism-scale-of-holes-hubbard-model/">
+  <link rel="alternate" type="application/rss+xml" title="Dave Goel — Lean Blog RSS" href="https://mathpreprints.org/u/davegoel/lean/feed.xml">
+  <meta property="og:site_name" content="MathPreprints">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Lean 4 Proof of Dave Goel&#x27;s (2026) Hole-Scale Ferromagnetism in the Strongly Repulsive Hubbard Model · Lean Blog · MathPreprints">
+  <meta property="og:description" content="Lean 4, nanoda and con-ron checked the proofs of Theorems 1.1 and 1.2 and the finite-repulsion remark after Theorem 1.1. Lake comparator compared five statements. The proofs use only Lean&#x27;s three standard axioms and assume no outside results.">
+  <meta property="og:url" content="https://mathpreprints.org/u/davegoel/lean/ferromagnetism-scale-of-holes-hubbard-model/">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Lean 4 Proof of Dave Goel&#x27;s (2026) Hole-Scale Ferromagnetism in the Strongly Repulsive Hubbard Model · Lean Blog · MathPreprints">
+  <meta name="twitter:description" content="Lean 4, nanoda and con-ron checked the proofs of Theorems 1.1 and 1.2 and the finite-repulsion remark after Theorem 1.1. Lake comparator compared five statements. The proofs use only Lean&#x27;s three standard axioms and assume no outside results.">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","headline":"Lean 4 Proof of Dave Goel's (2026) Hole-Scale Ferromagnetism in the Strongly Repulsive Hubbard Model","description":"Lean 4, nanoda and con-ron checked the proofs of Theorems 1.1 and 1.2 and the finite-repulsion remark after Theorem 1.1. Lake comparator compared five statements. The proofs use only Lean's three standard axioms and assume no outside results.","datePublished":"2026-12-26","dateModified":"2026-12-26","url":"https://mathpreprints.org/u/davegoel/lean/ferromagnetism-scale-of-holes-hubbard-model/","mainEntityOfPage":{"@type":"WebPage","@id":"https://mathpreprints.org/u/davegoel/lean/ferromagnetism-scale-of-holes-hubbard-model/"},"author":{"@type":"Person","name":"Dave Goel","url":"https://mathpreprints.org/u/davegoel/"},"publisher":{"@type":"Organization","name":"MathPreprints","url":"https://mathpreprints.org/"},"keywords":"Mathematical Physics, Condensed Matter, Hubbard Model, Ferromagnetism, Lean 4, Dave Goel","about":{"@type":"ScholarlyArticle","name":"Light Doping Makes the Strongly Repulsive Hubbard Model Ferromagnetic on the Scale of the Holes","url":"https://mathpreprints.org/PZGJZ.CTNMR/"}}</script>
+  <link rel="icon" href="../../../../assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../../../../assets/style.css?v=b5d30e13">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="shell site-header-inner">
+      <a class="wordmark" href="../../../../" aria-label="MathPreprints home">
+        <span>MATHPREPRINTS</span><span class="wordmark-accent">.org</span>
+      </a>
+      <nav class="site-nav" aria-label="Primary navigation">
+        <a href="../../../../">Researchers</a>
+        <a href="../../../../u/davegoel/">Dave Goel</a>
+        <a href="../../../../u/davegoel/lean/" aria-current="page">Lean Blog</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="record-page" id="main-content" tabindex="-1">
+    <div class="shell">
+      <div class="up-nav-row">
+        <a class="btn-up" href="../../../../u/davegoel/lean/">↑ Back to Lean Blog</a>
+        <nav class="breadcrumbs" aria-label="Breadcrumb">
+          <a href="../../../../">MathPreprints</a>
+          <span class="sep">/</span>
+          <a href="../../../../u/davegoel/">Dave Goel</a>
+          <span class="sep">/</span>
+          <a href="../../../../u/davegoel/lean/">Lean Blog</a>
+          <span class="sep">/</span>
+          <span>ferromagnetism-scale-of-holes-hubbard-model</span>
+        </nav>
+      </div>
+
+      <article class="lean-article-shell">
+        <header class="record-header-card">
+          <div class="master-id-bar">
+            <div class="lean-post-badges">
+              <span class="pill pill-live"><span class="pill-dot" aria-hidden="true"></span>Verified Proof</span><span class="pill pill-lean">5 compared statements · Theorems 1.1 and 1.2 and the finite-U remark · No outside results assumed</span>
+            </div>
+            <div class="master-id-actions">
+              <button class="btn btn-sm" type="button" data-copy-text="https://mathpreprints.org/u/davegoel/lean/ferromagnetism-scale-of-holes-hubbard-model/">Copy Post URL</button>
+              <a class="btn btn-sm" href="../../../../u/davegoel/lean/feed.xml">RSS</a>
+            </div>
+          </div>
+
+          <h1>Lean 4 Proof of Dave Goel&#x27;s (2026) Hole-Scale Ferromagnetism in the Strongly Repulsive Hubbard Model</h1>
+
+          <div class="tag-row">
+            <span class="tag">Mathematical Physics</span><span class="tag">Condensed Matter</span><span class="tag">Hubbard Model</span><span class="tag">Ferromagnetism</span><span class="tag">Lean 4</span><span class="tag">Dave Goel</span>
+          </div>
+
+          <p class="record-meta-line">Published <strong>Dec 26, 2026</strong> <span aria-hidden="true">·</span> Paper by Dave Goel <span aria-hidden="true">·</span> Lean 4, nanoda and con-ron · lake comparator · 5 compared statements · Lean&#x27;s 3 standard axioms only</p>
+        </header>
+
+        <div class="record-layout">
+          <div class="record-primary">
+            <section class="paper-card lean-article-card">
+              <nav class="action-bar" aria-label="Proof and paper links">
+                <a class="btn btn-primary" href="../../../../PZGJZ.CTNMR/">MathPreprints Paper (PZGJZ.CTNMR)</a>
+<a class="btn" href="https://github.com/david44hello/paper_ferromagnetism-scale-of-holes-hubbard-model/tree/v2/lean" target="_blank" rel="noopener noreferrer">Lean 4 Repository ↗</a>
+              </nav>
+
+              <div class="lean-article-body">
+                <p>Lean 4, <code>nanoda</code>, and <code>con-ron</code> checked the proofs of <strong>Theorems 1.1 and 1.2 and the finite-repulsion remark after Theorem 1.1</strong> of Dave Goel&#x27;s (2026) paper <a href="https://mathpreprints.org/PZGJZ.CTNMR/" target="_blank" rel="noopener noreferrer">*Light Doping Makes the Strongly Repulsive Hubbard Model Ferromagnetic on the Scale of the Holes*</a>. <code>lake comparator</code> compared <strong>five statements</strong> against <code>RegistryChallenge.lean</code>. The proofs use only Lean&#x27;s three standard axioms (<code>propext</code>, <code>Classical.choice</code>, and <code>Quot.sound</code>) and assume no outside results. For the pair-function positivity bounds used in Lemma 2.1, Lean checks rational interval certificates at intermediate momenta with <code>decide +kernel</code> (without <code>native_decide</code>). Analytic estimates cover small and large nonzero momenta.</p>
+<p>In the two- and three-dimensional Fermi–Hubbard model on even tori $(\mathbb{Z}/L\mathbb{Z})^d$ ($d \in \{2, 3\}$, $L \ge 4$) with $N = L^d$ sites and $N - h$ electrons, $h$ is the electron deficit ($1 \le h \le N$, doping $\delta = h/N$); at finite positive $U$, double occupancy can make the number of empty sites greater than $h$, and we write $J = 4/U$ and $R = (U/4)^{1/(d+2)}$. Above or at the critical scaled density, the translation-averaged spin correlation approaches $1/4$ uniformly out to every fixed multiple of the mean hole spacing. Below that threshold the limiting law in a random window mixes the empty configuration with a determinantal process.</p>
+<h2>What the Lean proof establishes</h2>
+<p>All <strong>five compared declarations</strong> in <code>RegistryChallenge.lean</code> are proved in <code>RegistrySolution.lean</code>:</p>
+<ul><li><strong>Theorem 1.1, finite $U$ (<code>HubbardFerro.theorem_1_1_finiteU</code>):</strong> As $\delta \to 0$, $L\delta^{1/d} \to \infty$, and $\delta R^d \to c \in [\rho_<em>, \infty]$ (where $\rho_</em>$ is the critical scaled density), the translation-averaged spin dot product (with spin components $\sigma^a/2$) of Hubbard ground states converges to $1/4$ uniformly over every nonzero distance up to $\ell\delta^{-1/d}$ for every fixed $\ell &gt; 0$.</li><li><strong>Theorem 1.1, $U = \infty$ (<code>HubbardFerro.theorem_1_1_infU</code>):</strong> As $\delta \to 0$ and $L\delta^{1/d} \to \infty$, the same uniform ferromagnetic correlation limit holds for exact projected ground states at infinite repulsion.</li><li><strong>Remark after Theorem 1.1 (<code>HubbardFerro.theorem_1_1_iterated</code>):</strong> Fix positive $\ell$ and $\zeta$. For every sufficiently small positive target density $\delta$ and finite $U \ge 4(1 + \zeta)(\rho_*/\delta)^{(d+2)/d}$, there is a positive relative tolerance $r$. On all sufficiently large even tori with $|h/N - \delta| \le r\delta$, every Hubbard ground state has translation-averaged correlation at least $1/4 - \zeta$ for nonzero distances up to $\ell\delta^{-1/d}$. The infinite-repulsion counterpart (<code>Assembly.theorem_1_1_iterated_infU_proved</code>) is a separate library theorem.</li><li><strong>Theorem 1.2, finite scaled density (<code>HubbardFerro.theorem_1_2</code>):</strong> Let $\rho_<em>$ be the critical scaled density and $F_h$ the minimum projected energy with $h$ holes. For $R \to \infty$, $L/R \to \infty$, and $\delta R^d \to c \in (0, \infty)$, the rescaled empty-site positions in a uniform random window of side $\ell R$ converge in law to a mixture of the empty configuration and a unique determinantal point process with weight $p = \min(1, c/\rho_</em>)$, for Hubbard ground states and for projected states with energy at most $F_h + o(NJ)$. The lower limit of the expected squared spin, normalized by the square of half the window&#x27;s site count, is at least $p$. The expectation of this normalized quantity times the indicator of a nonempty hole configuration differs from that event&#x27;s probability by a term tending to zero.</li><li><strong>Theorem 1.2, diverging scaled density or infinite repulsion (<code>HubbardFerro.theorem_1_2_inf</code>):</strong> As $\delta$ tends to zero and $L\delta^{1/d}$ tends to infinity, the same window conclusions hold at scale $\delta^{-1/d}$ with weight one and determinantal density one: the lower limit of the expected squared spin, normalized by the square of half the window&#x27;s site count, is at least $1$, and the expectation of this normalized quantity times the indicator of a nonempty hole configuration differs from that event&#x27;s probability by a term tending to zero. At infinite repulsion take exact projected ground states. At finite positive $U$ require $\delta R^d$ to tend to infinity and take Hubbard ground states or projected states of energy at most $F_h + o(\delta^{1+2/d} N)$.</li></ul>
+<p>Inside the library (outside the five-statement comparison), <code>Holes.dpp_exists_unique_proved</code> proves existence and uniqueness of the determinantal point process from its correlations alone; <code>Cert2D.prop_5_6</code> ($\theta&#x27; = 0.535$, 20 data files) and <code>Cert3D.prop_5_5</code> ($\theta&#x27; = 0.348$, 35 data files) prove Lemma 2.1&#x27;s pair-function positivity inside the Lean kernel (<code>decide +kernel</code>, no <code>native_decide</code>); and <code>Hubbard.consistency_sequences_exist_proved</code> gives explicit parameter sequences and proves existence of ground states along them for every $0 &lt; c &lt; \infty$ and for $U = \infty$ (it does not compute the states).</p>
+<h2>Exact scope note</h2>
+<p>Theorem numbers agree across versions 1 and 2 of the paper. Each compared theorem treats one choice of state family along the whole sequence (if a sequence alternates between models, applying the statements on subsequences yields the same limits). The library proves Lemmas 2.1 and 2.2, Lemma 3.1(a)–(b) and a finite-weight form of (c) using diagonal cutoffs (the coupled estimates needed in the window argument are proved separately), and convergence of the mean empty-site count per window. Not formalized separately: the remarks on uniform integrability and the fraction of holes in nearly ferromagnetic regions; the qualitative physical commentary on polarons, droplets, and stripes; and the numerical studies and literature discussion in Section 1.2. The correlation bounds operate on the scale of the hole spacing and leave long-range order open.</p>
+<h2>Links</h2>
+<ul><li><strong>Preprint &amp; Permanent Record:</strong> <a href="https://mathpreprints.org/PZGJZ.CTNMR/" target="_blank" rel="noopener noreferrer">Dave Goel (2026) — MathPreprints  TOK0 </a></li><li><strong>Lean Source (<code>v2</code>):</strong> <a href="https://github.com/david44hello/paper_ferromagnetism-scale-of-holes-hubbard-model/tree/v2/lean" target="_blank" rel="noopener noreferrer">github.com/david44hello/paper_ferromagnetism-scale-of-holes-hubbard-model/tree/v2/lean</a></li><li><strong>Reading Guide &amp; Claim Map:</strong> <a href="https://github.com/david44hello/paper_ferromagnetism-scale-of-holes-hubbard-model/blob/v2/lean/WHAT_TO_READ.md" target="_blank" rel="noopener noreferrer"> TOK0 </a> and <a href="https://github.com/david44hello/paper_ferromagnetism-scale-of-holes-hubbard-model/blob/v2/lean/CLAIM_MAP.tsv" target="_blank" rel="noopener noreferrer"> TOK1 </a></li></ul>
+              </div>
+            </section>
+          </div>
+
+          <aside class="record-sidebar">
+            <section class="side-card">
+              <h2>Verification Details</h2>
+              <dl class="identifier-list">
+                <div class="identifier-row"><dt>Published</dt><dd>Dec 26, 2026 (2026-12-26)</dd></div>
+<div class="identifier-row"><dt>Scope</dt><dd><strong>5 compared statements · Theorems 1.1 and 1.2 and the finite-U remark · No outside results assumed</strong></dd></div>
+<div class="identifier-row"><dt>Paper</dt><dd><a href="../../../../PZGJZ.CTNMR/">Light Doping Makes the Strongly Repulsive Hubbard Model Ferromagnetic on the Scale of the Holes</a></dd></div>
+<div class="identifier-row"><dt>Master ID</dt><dd><a href="../../../../PZGJZ.CTNMR/">PZGJZ.CTNMR</a></dd></div>
+<div class="identifier-row"><dt>Paper Authors</dt><dd>Dave Goel</dd></div>
+<div class="identifier-row"><dt>Lean 4 Code</dt><dd><a href="https://github.com/david44hello/paper_ferromagnetism-scale-of-holes-hubbard-model/tree/v2/lean" target="_blank" rel="noopener noreferrer">david44hello/paper_ferromagnetism-scale-of-holes-hubbard-model ↗</a></dd></div>
+<div class="identifier-row"><dt>Verification</dt><dd>Lean 4, nanoda and con-ron · lake comparator · 5 compared statements · Lean&#x27;s 3 standard axioms only</dd></div>
+              </dl>
+              <div class="citation-actions">
+                <button class="btn btn-primary btn-sm" type="button" data-copy-text="https://mathpreprints.org/u/davegoel/lean/ferromagnetism-scale-of-holes-hubbard-model/">Copy Post URL</button>
+                <a class="btn btn-sm" href="../../../../u/davegoel/lean/">All Lean Posts</a>
+              </div>
+            </section>
+          </aside>
+        </div>
+      </article>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="shell site-footer-inner">
+      <span>Permanent URL: <a href="https://mathpreprints.org/u/davegoel/lean/ferromagnetism-scale-of-holes-hubbard-model/">https://mathpreprints.org/u/davegoel/lean/ferromagnetism-scale-of-holes-hubbard-model/</a></span>
+      <span><a href="../../../../u/davegoel/lean/feed.xml">RSS Feed</a> · Updated Dec 26, 2026</span>
+    </div>
+  </footer>
+
+  <script src="../../../../assets/app.js?v=56f8e504" defer></script>
+</body>
+</html>
