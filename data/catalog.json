@@ -1,7 +1,7 @@
 {
   "site_name": "MathPreprints",
   "domain": "mathpreprints.org",
-  "generated_utc": "2026-12-26T14:24:45Z",
+  "generated_utc": "2026-12-26T14:26:36Z",
   "users": [
     {
       "username": "davegoel",
@@ -2513,16 +2513,103 @@
       ],
       "orcid": "0009-0008-7568-1943",
       "title": "One Flat-Space Blowup Profile Would Break Navier–Stokes at Any Nonempty Finite Set of Points on Every Closed Riemannian 3-Manifold",
-      "abstract": "Assume the backward discretely self-similar profile hypothesis of Alpöge and Buckmaster in Euclidean three-space. On every smooth closed Riemannian three-manifold we construct unforced incompressible Navier–Stokes flow with any prescribed nonempty finite set as its entire first singular set. This holds for both Hodge and deformation tensor viscosity. The first singular time can be any sufficiently small positive time. We can start from any smooth solenoidal background and change it only inside balls of radius comparable to the diffusion length. As the prescribed time decreases to zero, the changes tend to zero in H^s for every s < 1/2 and in L^p for 1 ≤ p < 3. We estimate the metric error on the shrinking profile directly in the equation and transfer its linearized right inverse by comparing projected heat flows in volume coordinates. This work was done with the assistance of AI tools under the author's supervision and steer; the author takes full responsibility for all contents.",
+      "abstract": "Assume the backward discretely self-similar profile hypothesis of Alpöge and Buckmaster in Euclidean three-space. On every smooth closed Riemannian three-manifold we construct unforced incompressible Navier–Stokes flow with any prescribed nonempty finite set as its entire first singular set. This holds for both Hodge and deformation tensor viscosity. The first singular time can be any sufficiently small positive time. We can start from any smooth solenoidal background and change it only inside balls of radius comparable to the diffusion length. As the prescribed time decreases to zero, the changes tend to zero in H^s for every s < 1/2 and in L^p for 1 ≤ p < 3. We estimate the metric error on the shrinking profile directly in the equation and transfer its linearized right inverse by comparing projected heat flows in volume coordinates.",
       "category": "Mathematics",
       "discipline": "Mathematics",
-      "latest_version": "MV1",
-      "version_count": 1,
+      "latest_version": "MV2",
+      "version_count": 2,
       "first_date": "2026-12-26T06:10:28Z",
-      "latest_date": "2026-12-26T06:10:28Z",
+      "latest_date": "2026-12-26T14:25:25Z",
       "published_date": "2026-12-26",
-      "pdf_url": "https://mathpreprints.org/TPTCP.CPJPF/v1.pdf",
+      "pdf_url": "https://mathpreprints.org/TPTCP.CPJPF/v2.pdf",
       "versions": [
+        {
+          "orig_version": "v2",
+          "version": "MV2",
+          "earliest_utc": "2026-12-26 14:25 UTC",
+          "earliest_utc_iso": "2026-12-26T14:25:25Z",
+          "earliest_source": "Zenodo",
+          "date": "2026-12-26",
+          "pdf_url": "https://mathpreprints.org/TPTCP.CPJPF/v2.pdf",
+          "lean4": true,
+          "lean4_status": "verified",
+          "note": "",
+          "zenodo_record_id": "25658460",
+          "zenodo_url": "https://zenodo.org/records/25658460",
+          "github_tag": "v2",
+          "github_tag_url": "https://github.com/david44hello/paper_navier_stokes_closed_manifold_singular_points/tree/v2",
+          "hexagon_status": "QUEUED",
+          "palomar_id": "",
+          "platforms": {
+            "mathfolio": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://mathpreprints.org/TPTCP.CPJPF/mv2/",
+              "utc": "2026-12-26 14:25 UTC",
+              "has_pdf": true
+            },
+            "github": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://github.com/david44hello/paper_navier_stokes_closed_manifold_singular_points/tree/v2",
+              "tag": "v2",
+              "utc": ""
+            },
+            "zenodo": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://zenodo.org/records/25658460",
+              "record_id": "25658460",
+              "doi": "10.5281/zenodo.25658460",
+              "version": "v2",
+              "utc": "2026-12-26 14:25 UTC"
+            },
+            "hexagon": {
+              "present": false,
+              "status": "QUEUED",
+              "url": "",
+              "id": "",
+              "version": "",
+              "utc": ""
+            },
+            "palomar": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "utc": ""
+            }
+          },
+          "version_slug": "mv2",
+          "authors": [
+            {
+              "name": "Dave Goel",
+              "orcid": "0009-0008-7568-1943",
+              "handle": "davegoel"
+            }
+          ],
+          "pdf_sha256": "67ce6329507c527495dcc3bb997ddbe1f66ac705771c5e109c47c91ed442975b",
+          "pdf_bytes": 420422,
+          "proofs": {
+            "has_proofs": true,
+            "sha256sums_url": "https://mathpreprints.org/TPTCP.CPJPF/proofs/v2/SHA256SUMS.txt",
+            "tsr_url": "https://mathpreprints.org/TPTCP.CPJPF/proofs/v2/navier_stokes_closed_manifold_singular_points_v2.pdf.tsr",
+            "tsr_sums_url": "https://mathpreprints.org/TPTCP.CPJPF/proofs/v2/SHA256SUMS.txt.tsr",
+            "ots_url": "https://mathpreprints.org/TPTCP.CPJPF/proofs/v2/navier_stokes_closed_manifold_singular_points_v2.pdf.ots",
+            "ots_sums_url": "https://mathpreprints.org/TPTCP.CPJPF/proofs/v2/SHA256SUMS.txt.ots",
+            "proof_doc_url": "https://mathpreprints.org/TPTCP.CPJPF/proofs/v2/TIMESTAMP_PROOF.md",
+            "github_timestamps_url": "https://github.com/david44hello/paper_navier_stokes_closed_manifold_singular_points/tree/main/timestamps/v2",
+            "files": [
+              "SHA256SUMS.txt",
+              "SHA256SUMS.txt.ots",
+              "SHA256SUMS.txt.tsr",
+              "TIMESTAMP_PROOF.md",
+              "TIMESTAMP_PROOF.txt",
+              "navier_stokes_closed_manifold_singular_points_v2.pdf.ots",
+              "navier_stokes_closed_manifold_singular_points_v2.pdf.tsr"
+            ]
+          }
+        },
         {
           "orig_version": "v1",
           "version": "MV1",
@@ -2613,24 +2700,24 @@
       ],
       "mirrors": {
         "master": {
-          "version": "MV1",
+          "version": "MV2",
           "url": "https://mathfolio.org/TPTCP.CPJPF",
           "status": "Master",
-          "pdf_url": "https://mathpreprints.org/TPTCP.CPJPF/v1.pdf"
+          "pdf_url": "https://mathpreprints.org/TPTCP.CPJPF/v2.pdf"
         },
         "zenodo": {
-          "version": "MV1",
+          "version": "MV2",
           "doi": "10.5281/zenodo.25648388",
-          "record_id": "25648389",
+          "record_id": "25658460",
           "url": "https://doi.org/10.5281/zenodo.25648388",
-          "status": "Live (MV1)"
+          "status": "Live (MV2)"
         },
         "github": {
           "repo": "david44hello/paper_navier_stokes_closed_manifold_singular_points",
-          "version": "MV1",
-          "tag": "MV1",
+          "version": "MV2",
+          "tag": "v2",
           "url": "https://github.com/david44hello/paper_navier_stokes_closed_manifold_singular_points",
-          "status": "Live (MV1)"
+          "status": "Live (MV2)"
         },
         "hexagon": {
           "id": "",
@@ -2649,17 +2736,17 @@
           "status": ""
         },
         "lean4": {
-          "status": "NONE",
-          "verified": false,
-          "label": "",
-          "summary": "",
-          "url": ""
+          "status": "VERIFIED",
+          "verified": true,
+          "label": "Lean 4",
+          "summary": "Lean 4 verified (1 checked statements)",
+          "url": "https://github.com/david44hello/paper_navier_stokes_closed_manifold_singular_points"
         },
         "lean": {
-          "status": "NONE",
-          "verified": false,
-          "label": "",
-          "url": ""
+          "status": "VERIFIED",
+          "verified": true,
+          "label": "Lean 4 verified (1 checked statements)",
+          "url": "https://github.com/david44hello/paper_navier_stokes_closed_manifold_singular_points"
         }
       }
     },
