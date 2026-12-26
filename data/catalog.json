@@ -1,7 +1,7 @@
 {
   "site_name": "MathPreprints",
   "domain": "mathpreprints.org",
-  "generated_utc": "2026-12-26T16:31:31Z",
+  "generated_utc": "2026-12-26T16:47:08Z",
   "users": [
     {
       "username": "davegoel",
@@ -9,7 +9,7 @@
       "orcid": "0009-0008-7568-1943",
       "affiliation": "Independent",
       "hosting_mode": "hosted",
-      "paper_count": 523,
+      "paper_count": 525,
       "profile_path": "/u/davegoel/",
       "scholar_url": "https://scholar.google.com/citations?user=9O2t-MoAAAAJ",
       "arxiv_url": "https://arxiv.org/a/goel_d_2.html",
@@ -37,8 +37,320 @@
       "external_works": []
     }
   ],
-  "paper_count": 523,
+  "paper_count": 525,
   "papers": [
+    {
+      "master_id": "QVTJG.JHSFC",
+      "user": "davegoel",
+      "lifecycle_state": "ACTIVE",
+      "author": "Dave Goel",
+      "authors": [
+        {
+          "name": "Dave Goel",
+          "orcid": "0009-0008-7568-1943",
+          "handle": "davegoel"
+        }
+      ],
+      "orcid": "0009-0008-7568-1943",
+      "title": "Perimeter Gives the Exact Boundary Term of Heat Trace and Riesz Means Precisely When Interior Cracks Have Negligible Capacity",
+      "abstract": "On a bounded Lipschitz domain the Dirichlet heat trace and the Riesz means ∑_j (E − λ_j)_+^σ of the Dirichlet eigenvalues λ_j, for every order σ > 0, have two-term asymptotics in which the second term is proportional to the surface area. We determine when this boundary term is correct for an open set U ⊂ ℝ^d, d ≥ 2, of finite positive volume and finite perimeter, without any regularity of its boundary. First we prove a one-sided result for every such set. As the energy tends to infinity or the time to zero, the amount by which the volume term exceeds the Riesz mean or the heat trace is, to leading order, at least the term given by the perimeter. Then we prove that it is asymptotically equal to this term if and only if the interior cracks of U have negligible capacity. By interior cracks at scale h we mean the part of the complement of U where the average of 1_U over a centered Gaussian of width h is at least 1/2 + τ, which can contain more than literal cracks. The condition is that for every fixed 0 < τ < 1/2 this part has capacity o(h) as h ↓ 0, where capacity is taken for the quadratic form ∫(|v|² + h²|∇v|²). The same condition characterizes equality for the heat trace, for the heat content and for the Riesz mean of each positive order, so equality for one of them implies equality for all. Convex sets satisfy it. Removing a closed flat disk of codimension one from the interior of a set changes neither volume nor perimeter, but the resulting set violates it. For sequences of domains whose boundary size, measured by averaged translations, is asymptotically the same at every fixed scale, convergence to the corresponding sharp value at one positive energy and one positive order implies it at all positive energies and orders. We do not obtain a sharp second term for the number of eigenvalues itself, which is the case σ = 0. For every fixed set as above, however, and all fixed b > 1 and 0 < ε < 1/2, a positive fraction of the ranks j in [N, bN], for all large N, have eigenvalues λ_j above the prediction of Weyl's law for the larger rank obtained from j by adding 1 − ε times the predicted perimeter correction to the counting function. This work was done with the...",
+      "category": "Mathematics",
+      "discipline": "Mathematics",
+      "latest_version": "MV1",
+      "version_count": 1,
+      "first_date": "2026-12-26T16:45:18Z",
+      "latest_date": "2026-12-26T16:45:18Z",
+      "published_date": "2026-12-26",
+      "pdf_url": "https://mathpreprints.org/QVTJG.JHSFC/v1.pdf",
+      "versions": [
+        {
+          "orig_version": "v1",
+          "version": "MV1",
+          "earliest_utc": "2026-12-26 16:45 UTC",
+          "earliest_utc_iso": "2026-12-26T16:45:18Z",
+          "earliest_source": "Zenodo",
+          "date": "2026-12-26",
+          "pdf_url": "https://mathpreprints.org/QVTJG.JHSFC/v1.pdf",
+          "lean4": false,
+          "lean4_status": "none",
+          "note": "",
+          "zenodo_record_id": "25661665",
+          "zenodo_url": "https://zenodo.org/records/25661665",
+          "github_tag": "",
+          "github_tag_url": "https://github.com/david44hello/paper_perimeter_boundary_term_capacity",
+          "hexagon_status": "NONE",
+          "palomar_id": "",
+          "platforms": {
+            "mathfolio": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://mathpreprints.org/QVTJG.JHSFC/mv1/",
+              "utc": "2026-12-26 16:46 UTC",
+              "has_pdf": true
+            },
+            "github": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://github.com/david44hello/paper_perimeter_boundary_term_capacity",
+              "tag": "",
+              "utc": ""
+            },
+            "zenodo": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://zenodo.org/records/25661665",
+              "record_id": "25661665",
+              "doi": "10.5281/zenodo.25661665",
+              "version": "v1",
+              "utc": "2026-12-26 16:45 UTC"
+            },
+            "hexagon": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "version": "",
+              "utc": ""
+            },
+            "palomar": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "utc": ""
+            }
+          },
+          "version_slug": "mv1",
+          "authors": [
+            {
+              "name": "Dave Goel",
+              "orcid": "0009-0008-7568-1943",
+              "handle": "davegoel"
+            }
+          ],
+          "pdf_sha256": "0487b60c9282adc9058f8675e2c158823df0ae5f644a3230cc950f6f8aee2395",
+          "pdf_bytes": 435363,
+          "proofs": {
+            "has_proofs": true,
+            "sha256sums_url": "https://mathpreprints.org/QVTJG.JHSFC/proofs/v1/SHA256SUMS.txt",
+            "tsr_url": "https://mathpreprints.org/QVTJG.JHSFC/proofs/v1/perimeter_boundary_term_capacity_v1.pdf.tsr",
+            "tsr_sums_url": "https://mathpreprints.org/QVTJG.JHSFC/proofs/v1/SHA256SUMS.txt.tsr",
+            "ots_url": "https://mathpreprints.org/QVTJG.JHSFC/proofs/v1/perimeter_boundary_term_capacity_v1.pdf.ots",
+            "ots_sums_url": "https://mathpreprints.org/QVTJG.JHSFC/proofs/v1/SHA256SUMS.txt.ots",
+            "proof_doc_url": "https://mathpreprints.org/QVTJG.JHSFC/proofs/v1/TIMESTAMP_PROOF.md",
+            "github_timestamps_url": "https://github.com/david44hello/paper_perimeter_boundary_term_capacity/tree/main/timestamps/v1",
+            "files": [
+              "SHA256SUMS.txt",
+              "SHA256SUMS.txt.ots",
+              "SHA256SUMS.txt.tsr",
+              "TIMESTAMP_PROOF.md",
+              "TIMESTAMP_PROOF.txt",
+              "perimeter_boundary_term_capacity_v1.pdf.ots",
+              "perimeter_boundary_term_capacity_v1.pdf.tsr"
+            ]
+          }
+        }
+      ],
+      "mirrors": {
+        "master": {
+          "version": "MV1",
+          "url": "https://mathfolio.org/QVTJG.JHSFC",
+          "status": "Master",
+          "pdf_url": "https://mathpreprints.org/QVTJG.JHSFC/v1.pdf"
+        },
+        "zenodo": {
+          "version": "MV1",
+          "doi": "10.5281/zenodo.25661664",
+          "record_id": "25661665",
+          "url": "https://doi.org/10.5281/zenodo.25661664",
+          "status": "Live (MV1)"
+        },
+        "github": {
+          "repo": "david44hello/paper_perimeter_boundary_term_capacity",
+          "version": "MV1",
+          "tag": "MV1",
+          "url": "https://github.com/david44hello/paper_perimeter_boundary_term_capacity",
+          "status": "Live (MV1)"
+        },
+        "hexagon": {
+          "id": "",
+          "version": "",
+          "url": "",
+          "status": "Not on Hexagon"
+        },
+        "palomar": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "arxiv": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "lean4": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "summary": "",
+          "url": ""
+        },
+        "lean": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "url": ""
+        }
+      }
+    },
+    {
+      "master_id": "JMRZQ.SLGXT",
+      "user": "davegoel",
+      "lifecycle_state": "ACTIVE",
+      "author": "Dave Goel",
+      "authors": [
+        {
+          "name": "Dave Goel",
+          "orcid": "0009-0008-7568-1943",
+          "handle": "davegoel"
+        }
+      ],
+      "orcid": "0009-0008-7568-1943",
+      "title": "Freitas and Gama's (2025) Growing Gap Conjecture Holds for Convex Domains",
+      "abstract": "List the Dirichlet eigenvalues λ_j and, when the Neumann spectrum is discrete, the Neumann eigenvalues μ_j of the Laplacian on a bounded domain in increasing order with multiplicity. Freitas and Gama conjectured in 2025 that the Neumann index can run ahead of the Dirichlet index by a growing amount p while μ_(j+p) ≤ λ_j still holds for every j: by a constant times j^(1−1/d) on every bounded domain in dimension d, with a constant depending only on d (Conjecture 1), and by an absolute constant times P √(j/(π V)) on every convex planar domain of perimeter P and area V (Conjecture 2). We prove Conjecture 2, and Conjecture 1 for convex domains, both with strict inequality. More precisely, for every bounded nonempty open convex set of volume V and surface area P in dimension d ≥ 2 and every j ≥ 1 we have μ_(j+p) < λ_j with p = ⌊c'_d P (j/V)^(1−1/d)⌋, where c'_d > 0 depends only on d. The power of j is optimal. The inequality follows from a bound for the counts on these sets: at every energy k² ≥ λ_1, k > 0, the number of Neumann eigenvalues strictly below k² exceeds the number of Dirichlet eigenvalues at most k² by at least c_d P k^(d−1), where c_d > 0 depends only on d. Conjecture 1 for arbitrary bounded domains remains open. On more general sets the Neumann count is the rank of the spectral projection of the Neumann Laplacian strictly below k², which may be infinite. With this count, for each fixed bounded nonempty open set of finite perimeter the difference is at least a positive constant times k^(d−1) at all frequencies k > 0, with a constant depending on the set. For fixed H > 0 and every bounded nonempty open set of volume V between two parallel hyperplanes at distance H/k the difference is at least c_(d,H) V k^d, where c_(d,H) > 0 depends only on d and H. The proof estimates the trace norm of the plane-wave operator of Safarov by pairing its boundary representation with its volume representation. Removing directions close to tangency converts this estimate into a lower bound for the number of its positive eigenvalues. This work was done with the assistance of AI tools under the author's supervision and steer; the author takes full responsibility for all...",
+      "category": "Mathematics",
+      "discipline": "Mathematics",
+      "latest_version": "MV1",
+      "version_count": 1,
+      "first_date": "2026-12-26T16:35:41Z",
+      "latest_date": "2026-12-26T16:35:41Z",
+      "published_date": "2026-12-26",
+      "pdf_url": "https://mathpreprints.org/JMRZQ.SLGXT/v1.pdf",
+      "versions": [
+        {
+          "orig_version": "v1",
+          "version": "MV1",
+          "earliest_utc": "2026-12-26 16:35 UTC",
+          "earliest_utc_iso": "2026-12-26T16:35:41Z",
+          "earliest_source": "Zenodo",
+          "date": "2026-12-26",
+          "pdf_url": "https://mathpreprints.org/JMRZQ.SLGXT/v1.pdf",
+          "lean4": false,
+          "lean4_status": "none",
+          "note": "",
+          "zenodo_record_id": "25661362",
+          "zenodo_url": "https://zenodo.org/records/25661362",
+          "github_tag": "",
+          "github_tag_url": "https://github.com/david44hello/paper_growing_gap_convex_domains",
+          "hexagon_status": "NONE",
+          "palomar_id": "",
+          "platforms": {
+            "mathfolio": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://mathpreprints.org/JMRZQ.SLGXT/mv1/",
+              "utc": "2026-12-26 16:46 UTC",
+              "has_pdf": true
+            },
+            "github": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://github.com/david44hello/paper_growing_gap_convex_domains",
+              "tag": "",
+              "utc": ""
+            },
+            "zenodo": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://zenodo.org/records/25661362",
+              "record_id": "25661362",
+              "doi": "10.5281/zenodo.25661362",
+              "version": "v1",
+              "utc": "2026-12-26 16:35 UTC"
+            },
+            "hexagon": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "version": "",
+              "utc": ""
+            },
+            "palomar": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "utc": ""
+            }
+          },
+          "version_slug": "mv1",
+          "authors": [
+            {
+              "name": "Dave Goel",
+              "orcid": "0009-0008-7568-1943",
+              "handle": "davegoel"
+            }
+          ],
+          "pdf_sha256": "defc4c0ba998716197ded69e0967fcd156a195eb5d8d4797944a5a10db6b9670",
+          "pdf_bytes": 362431,
+          "proofs": {
+            "has_proofs": false
+          }
+        }
+      ],
+      "mirrors": {
+        "master": {
+          "version": "MV1",
+          "url": "https://mathfolio.org/JMRZQ.SLGXT",
+          "status": "Master",
+          "pdf_url": "https://mathpreprints.org/JMRZQ.SLGXT/v1.pdf"
+        },
+        "zenodo": {
+          "version": "MV1",
+          "doi": "10.5281/zenodo.25661361",
+          "record_id": "25661362",
+          "url": "https://doi.org/10.5281/zenodo.25661361",
+          "status": "Live (MV1)"
+        },
+        "github": {
+          "repo": "david44hello/paper_growing_gap_convex_domains",
+          "version": "MV1",
+          "tag": "MV1",
+          "url": "https://github.com/david44hello/paper_growing_gap_convex_domains",
+          "status": "Live (MV1)"
+        },
+        "hexagon": {
+          "id": "",
+          "version": "",
+          "url": "",
+          "status": "Not on Hexagon"
+        },
+        "palomar": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "arxiv": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "lean4": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "summary": "",
+          "url": ""
+        },
+        "lean": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "url": ""
+        }
+      }
+    },
     {
       "master_id": "TCVLH.VTKPG",
       "user": "davegoel",
@@ -3016,7 +3328,7 @@
           "earliest_utc_iso": "2026-12-26T07:55:22Z",
           "earliest_source": "Zenodo",
           "date": "2026-12-26",
-          "pdf_url": "https://mathpreprints.org/MVDFT.VZSZH/v1.pdf",
+          "pdf_url": "https://zenodo.org/records/25650133/files/meissner_flux_repulsive_hubbard_v1.pdf",
           "lean4": false,
           "lean4_status": "none",
           "note": "",
@@ -76190,7 +76502,7 @@
           "zenodo_url": "https://zenodo.org/records/25648357",
           "github_tag": "v3",
           "github_tag_url": "https://github.com/david44hello/paper_effective-phase-space-que/tree/v3",
-          "hexagon_status": "QUEUED",
+          "hexagon_status": "MODERATION",
           "palomar_id": "",
           "platforms": {
             "mathfolio": {
@@ -76218,7 +76530,7 @@
             },
             "hexagon": {
               "present": false,
-              "status": "QUEUED",
+              "status": "MODERATION",
               "url": "https://hexagonmath.org/2612.03264",
               "id": "2612.03264",
               "version": "",
@@ -79539,7 +79851,7 @@
           "zenodo_url": "https://zenodo.org/records/25646307",
           "github_tag": "v3",
           "github_tag_url": "https://github.com/david44hello/paper_riesz-energy-homogeneous-manifolds/tree/v3",
-          "hexagon_status": "QUEUED",
+          "hexagon_status": "MODERATION",
           "palomar_id": "",
           "platforms": {
             "mathfolio": {
@@ -79567,7 +79879,7 @@
             },
             "hexagon": {
               "present": false,
-              "status": "QUEUED",
+              "status": "MODERATION",
               "url": "https://hexagonmath.org/2612.02884",
               "id": "2612.02884",
               "version": "",
@@ -98222,7 +98534,7 @@
           "zenodo_url": "https://zenodo.org/records/25567422",
           "github_tag": "v4",
           "github_tag_url": "https://github.com/david44hello/paper_inversive-distance-maxwell-capacity/tree/v4",
-          "hexagon_status": "QUEUED",
+          "hexagon_status": "MODERATION",
           "palomar_id": "PALOMAR-2026-12-18-000029",
           "platforms": {
             "mathfolio": {
@@ -98250,7 +98562,7 @@
             },
             "hexagon": {
               "present": false,
-              "status": "QUEUED",
+              "status": "MODERATION",
               "url": "https://hexagonmath.org/2612.01783",
               "id": "2612.01783",
               "version": "",
