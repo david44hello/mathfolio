@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Lean 4 Proof of Dave Goel&#x27;s (2026) Specht&#x27;s (1965) Zero-Location Problem Solved for Hermite and Laguerre Polynomials · Lean Blog · MathPreprints</title>
+  <meta name="description" content="We have proved all main theorems and corollaries of Dave Goel&#x27;s (2026) paper resolving Specht&#x27;s (1965) zero-location problem for Hermite, Laguerre, and Jacobi polynomials in Lean 4 (7 compared statements), assuming no outside result and using only Lean&#x27;s three standard axioms.">
+  <link rel="canonical" href="https://mathpreprints.org/u/davegoel/lean/specht-1965-zero-location-hermite-laguerre/">
+  <link rel="alternate" type="application/rss+xml" title="Dave Goel — Lean Blog RSS" href="https://mathpreprints.org/u/davegoel/lean/feed.xml">
+  <meta property="og:site_name" content="MathPreprints">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Lean 4 Proof of Dave Goel&#x27;s (2026) Specht&#x27;s (1965) Zero-Location Problem Solved for Hermite and Laguerre Polynomials · Lean Blog · MathPreprints">
+  <meta property="og:description" content="We have proved all main theorems and corollaries of Dave Goel&#x27;s (2026) paper resolving Specht&#x27;s (1965) zero-location problem for Hermite, Laguerre, and Jacobi polynomials in Lean 4 (7 compared statements), assuming no outside result and using only Lean&#x27;s three standard axioms.">
+  <meta property="og:url" content="https://mathpreprints.org/u/davegoel/lean/specht-1965-zero-location-hermite-laguerre/">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Lean 4 Proof of Dave Goel&#x27;s (2026) Specht&#x27;s (1965) Zero-Location Problem Solved for Hermite and Laguerre Polynomials · Lean Blog · MathPreprints">
+  <meta name="twitter:description" content="We have proved all main theorems and corollaries of Dave Goel&#x27;s (2026) paper resolving Specht&#x27;s (1965) zero-location problem for Hermite, Laguerre, and Jacobi polynomials in Lean 4 (7 compared statements), assuming no outside result and using only Lean&#x27;s three standard axioms.">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","headline":"Lean 4 Proof of Dave Goel's (2026) Specht's (1965) Zero-Location Problem Solved for Hermite and Laguerre Polynomials","description":"We have proved all main theorems and corollaries of Dave Goel's (2026) paper resolving Specht's (1965) zero-location problem for Hermite, Laguerre, and Jacobi polynomials in Lean 4 (7 compared statements), assuming no outside result and using only Lean's three standard axioms.","datePublished":"2026-12-25","dateModified":"2026-12-25","url":"https://mathpreprints.org/u/davegoel/lean/specht-1965-zero-location-hermite-laguerre/","mainEntityOfPage":{"@type":"WebPage","@id":"https://mathpreprints.org/u/davegoel/lean/specht-1965-zero-location-hermite-laguerre/"},"author":{"@type":"Person","name":"Dave Goel","url":"https://mathpreprints.org/u/davegoel/"},"publisher":{"@type":"Organization","name":"MathPreprints","url":"https://mathpreprints.org/"},"keywords":"Complex Analysis, Orthogonal Polynomials, Hermite Polynomials, Laguerre Polynomials, Lean 4, Dave Goel","about":{"@type":"ScholarlyArticle","name":"Specht's (1965) Zero-Location Problem Solved for Hermite and Laguerre Polynomials","url":"https://mathpreprints.org/RNDMK.BTBCT/"}}</script>
+  <link rel="icon" href="../../../../assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../../../../assets/style.css?v=b5d30e13">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="shell site-header-inner">
+      <a class="wordmark" href="../../../../" aria-label="MathPreprints home">
+        <span>MATHPREPRINTS</span><span class="wordmark-accent">.org</span>
+      </a>
+      <nav class="site-nav" aria-label="Primary navigation">
+        <a href="../../../../">Researchers</a>
+        <a href="../../../../u/davegoel/">Dave Goel</a>
+        <a href="../../../../u/davegoel/lean/" aria-current="page">Lean Blog</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="record-page" id="main-content" tabindex="-1">
+    <div class="shell">
+      <div class="up-nav-row">
+        <a class="btn-up" href="../../../../u/davegoel/lean/">↑ Back to Lean Blog</a>
+        <nav class="breadcrumbs" aria-label="Breadcrumb">
+          <a href="../../../../">MathPreprints</a>
+          <span class="sep">/</span>
+          <a href="../../../../u/davegoel/">Dave Goel</a>
+          <span class="sep">/</span>
+          <a href="../../../../u/davegoel/lean/">Lean Blog</a>
+          <span class="sep">/</span>
+          <span>specht-1965-zero-location-hermite-laguerre</span>
+        </nav>
+      </div>
+
+      <article class="lean-article-shell">
+        <header class="record-header-card">
+          <div class="master-id-bar">
+            <div class="lean-post-badges">
+              <span class="pill pill-live"><span class="pill-dot" aria-hidden="true"></span>Verified Proof</span><span class="pill pill-lean">Full Lean 4 Proof · 7 Compared Statements</span>
+            </div>
+            <div class="master-id-actions">
+              <button class="btn btn-sm" type="button" data-copy-text="https://mathpreprints.org/u/davegoel/lean/specht-1965-zero-location-hermite-laguerre/">Copy Post URL</button>
+              <a class="btn btn-sm" href="../../../../u/davegoel/lean/feed.xml">RSS</a>
+            </div>
+          </div>
+
+          <h1>Lean 4 Proof of Dave Goel&#x27;s (2026) Specht&#x27;s (1965) Zero-Location Problem Solved for Hermite and Laguerre Polynomials</h1>
+
+          <div class="tag-row">
+            <span class="tag">Complex Analysis</span><span class="tag">Orthogonal Polynomials</span><span class="tag">Hermite Polynomials</span><span class="tag">Laguerre Polynomials</span><span class="tag">Lean 4</span><span class="tag">Dave Goel</span>
+          </div>
+
+          <p class="record-meta-line">Published <strong>Dec 25, 2026</strong> <span aria-hidden="true">·</span> Paper by Dave Goel <span aria-hidden="true">·</span> Lean 4, nanoda &amp; con-ron · lake comparator · 7 compared statements · Lean&#x27;s 3 standard axioms only</p>
+        </header>
+
+        <div class="record-layout">
+          <div class="record-primary">
+            <section class="paper-card lean-article-card">
+              <nav class="action-bar" aria-label="Proof and paper links">
+                <a class="btn btn-primary" href="../../../../RNDMK.BTBCT/">MathPreprints Paper (RNDMK.BTBCT)</a>
+<a class="btn" href="https://github.com/david44hello/paper_specht_bounded_disk/tree/main/lean" target="_blank" rel="noopener noreferrer">Lean 4 Repository ↗</a>
+              </nav>
+
+              <div class="lean-article-body">
+                <p>We have proved <strong>all main theorems and corollaries</strong> of Dave Goel&#x27;s (2026) paper <a href="https://mathpreprints.org/RNDMK.BTBCT/" target="_blank" rel="noopener noreferrer">*Specht&#x27;s (1965) Zero-Location Problem Solved for Hermite and Laguerre Polynomials*</a> in Lean 4 — Theorem 1.1, Corollary 1.2 (for physicists&#x27; Hermite polynomials, the Hermite quadrinomial specialization, generalized Laguerre polynomials, and Jacobi polynomials), Theorem 1.4, and Corollary 1.5, as <strong>7 compared statements</strong> in <code>RegistryChallenge.lean</code>. The formalization assumes no outside result and uses only Lean&#x27;s three standard axioms (<code>propext</code>, <code>Classical.choice</code>, and <code>Quot.sound</code>), with zero custom axioms. Checked by Lean 4, <code>nanoda</code>, and <code>con-ron</code>, with statements compared by <code>lake comparator</code> (standard and <code>--paranoid</code>).</p>
+<p>In 1965, Wilhelm Specht asked whether adding high-degree orthogonal polynomial terms to a fixed low-degree polynomial always preserves zeros inside a bounded disk. Dave Goel&#x27;s (2026) paper establishes a unified $(r, s)$ bounded-disk theorem for any real polynomial Bochner system with a uniform positive spectral gap, applies it to physicists&#x27; Hermite, generalized Laguerre, and Jacobi polynomials, and proves sharp local zero-retention theorems around real centers and real roots for Hermite perturbations.</p>
+<h2>What the Lean proof establishes</h2>
+<p>All <strong>7 compared declarations</strong> in <code>RegistryChallenge.lean</code> are proved unconditionally in Lean 4 (<code>v4.37.1</code>) using only Lean&#x27;s three standard axioms (<code>propext</code>, <code>Classical.choice</code>, and <code>Quot.sound</code>), with zero external hypotheses and zero custom axioms:</p>
+<ul><li><strong>Unified Bochner bounded-disk theorem (Theorem 1.1, <code>SpechtDisk.thm_1_1_bochner_disk</code>):</strong> Proves the $(r, s)$ bounded-disk zero-location theorem for any real polynomial Bochner system <code>(e, A, B₁, lam)</code> satisfying <code>IsBochnerSystem</code> (degree condition, second-order Bochner differential equation, $A(x) &gt; 0$ on a nonempty open real interval, $\lambda_0 \ge 0$, and uniform positive spectral gap).</li><li><strong>Hermite, Laguerre, and Jacobi corollaries (Corollary 1.2, <code>cor_1_2_hermite</code>, <code>cor_1_2_hermite_quadrinomial</code>, <code>cor_1_2_laguerre</code>, <code>cor_1_2_jacobi</code>):</strong> Verifies <code>IsBochnerSystem</code> internally for physicists&#x27; Hermite polynomials (including the Hermite quadrinomial $1 + 2z + a H_n(z) + b H_m(z)$ for all $n, m \ge 2$), generalized Laguerre polynomials ($\alpha &gt; -1$), and Jacobi polynomials ($\alpha, \beta &gt; -1$), deducing the bounded-disk conclusion for each family.</li><li><strong>Local Hermite zero retention (Theorem 1.4, <code>SpechtDisk.thm_1_4_hermite_local</code>):</strong> For fixed $D \ge 1$, $s, B \ge 0$, real center $x \in \mathbb{R}$, and $0 &lt; R_0 &lt; R_1$, proves a uniform threshold $N_0$ such that for every $1 \le j \le D$ and every monic $p$ of degree $r$ with $j \le r \le D$, all roots in $\{|z| \le B\}$, and at least $j$ roots (counted with multiplicity) in $\{|z - x| \le R_0\}$, adding at most $s$ Hermite terms $H_{n_a}$ of degrees $\ge N_0$ and $&gt; r$ leaves at least $j$ zeros (counted with multiplicity) in $\{|z - x| &lt; R_1\}$.</li><li><strong>Local retention near a real root (Corollary 1.5, <code>SpechtDisk.cor_1_5_real_zero</code>):</strong> Proves that a real zero $x_0$ of multiplicity at least $m_0$ retains at least $m_0$ zeros (counted with multiplicity) in $\{|z - x_0| &lt; \varepsilon\}$ after adding at most $s$ sufficiently high-degree Hermite terms.</li></ul>
+<h2>Exact scope note</h2>
+<ul><li><strong>Not formalized:</strong> Historical summary remarks and Table 1, Remarks 1.3, 1.6, and 3.4, and the open problems of Section 4.</li></ul>
+<h2>Links</h2>
+<ul><li><strong>Preprint &amp; Permanent Record:</strong> <a href="https://mathpreprints.org/RNDMK.BTBCT/" target="_blank" rel="noopener noreferrer">Dave Goel (2026) — MathPreprints  TOK0 </a></li><li><strong>Lean Source (<code>main</code>):</strong> <a href="https://github.com/david44hello/paper_specht_bounded_disk/tree/main/lean" target="_blank" rel="noopener noreferrer">github.com/david44hello/paper_specht_bounded_disk/tree/main/lean</a></li></ul>
+              </div>
+            </section>
+          </div>
+
+          <aside class="record-sidebar">
+            <section class="side-card">
+              <h2>Verification Details</h2>
+              <dl class="identifier-list">
+                <div class="identifier-row"><dt>Published</dt><dd>Dec 25, 2026 (2026-12-25)</dd></div>
+<div class="identifier-row"><dt>Scope</dt><dd><strong>Full Lean 4 Proof · 7 Compared Statements</strong></dd></div>
+<div class="identifier-row"><dt>Paper</dt><dd><a href="../../../../RNDMK.BTBCT/">Specht&#x27;s (1965) Zero-Location Problem Solved for Hermite and Laguerre Polynomials</a></dd></div>
+<div class="identifier-row"><dt>Master ID</dt><dd><a href="../../../../RNDMK.BTBCT/">RNDMK.BTBCT</a></dd></div>
+<div class="identifier-row"><dt>Paper Authors</dt><dd>Dave Goel</dd></div>
+<div class="identifier-row"><dt>Lean 4 Code</dt><dd><a href="https://github.com/david44hello/paper_specht_bounded_disk/tree/main/lean" target="_blank" rel="noopener noreferrer">david44hello/paper_specht_bounded_disk ↗</a></dd></div>
+<div class="identifier-row"><dt>Verification</dt><dd>Lean 4, nanoda &amp; con-ron · lake comparator · 7 compared statements · Lean&#x27;s 3 standard axioms only</dd></div>
+              </dl>
+              <div class="citation-actions">
+                <button class="btn btn-primary btn-sm" type="button" data-copy-text="https://mathpreprints.org/u/davegoel/lean/specht-1965-zero-location-hermite-laguerre/">Copy Post URL</button>
+                <a class="btn btn-sm" href="../../../../u/davegoel/lean/">All Lean Posts</a>
+              </div>
+            </section>
+          </aside>
+        </div>
+      </article>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="shell site-footer-inner">
+      <span>Permanent URL: <a href="https://mathpreprints.org/u/davegoel/lean/specht-1965-zero-location-hermite-laguerre/">https://mathpreprints.org/u/davegoel/lean/specht-1965-zero-location-hermite-laguerre/</a></span>
+      <span><a href="../../../../u/davegoel/lean/feed.xml">RSS Feed</a> · Updated Dec 26, 2026</span>
+    </div>
+  </footer>
+
+  <script src="../../../../assets/app.js?v=56f8e504" defer></script>
+</body>
+</html>
