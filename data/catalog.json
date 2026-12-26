@@ -1,7 +1,7 @@
 {
   "site_name": "MathPreprints",
   "domain": "mathpreprints.org",
-  "generated_utc": "2026-12-26T19:03:09Z",
+  "generated_utc": "2026-12-26T19:26:53Z",
   "users": [
     {
       "username": "davegoel",
@@ -9,7 +9,7 @@
       "orcid": "0009-0008-7568-1943",
       "affiliation": "Independent",
       "hosting_mode": "hosted",
-      "paper_count": 526,
+      "paper_count": 527,
       "profile_path": "/u/davegoel/",
       "scholar_url": "https://scholar.google.com/citations?user=9O2t-MoAAAAJ",
       "arxiv_url": "https://arxiv.org/a/goel_d_2.html",
@@ -37,8 +37,172 @@
       "external_works": []
     }
   ],
-  "paper_count": 526,
+  "paper_count": 527,
   "papers": [
+    {
+      "master_id": "MQJSZ.MJSZH",
+      "user": "davegoel",
+      "lifecycle_state": "ACTIVE",
+      "author": "Dave Goel",
+      "authors": [
+        {
+          "name": "Dave Goel",
+          "orcid": "0009-0008-7568-1943",
+          "handle": "davegoel"
+        }
+      ],
+      "orcid": "0009-0008-7568-1943",
+      "title": "The Classical Packing Bound for Dirichlet Drum Eigenvalues Always Has Room to Spare, and Slight Overlap of the Copies Costs Little",
+      "abstract": "Pólya conjectured in 1954 that the number of Dirichlet eigenvalues of a bounded open set up to any energy is at most the leading term of Weyl's law. If rigid copies of the set pack large cubes with density $\\rho$, a classical argument proves this bound for $\\rho$ times the number of eigenvalues. In every dimension $d\\ge2$ we show that this packing bound is never attained by a bounded nonempty open set. At every positive frequency we bound the relative gain from below, up to a dimensional constant, in terms of the torsional rigidity of the set, and also in terms of the average over the set of its chord length in a fixed direction. Slight overlap of the copies costs little: if the volumes of the copies, counted with multiplicity, have density $1/2\\le\\rho\\le2$, it adds a relative error of at most a constant times a power of the overlap fraction, uniformly in the frequency. For this we extract disjoint open subsets from the overlapping copies. If we raise the frequency by a small factor, the number of eigenvalues lost is at most a constant times the Weyl term times a power of the overlap fraction, divided by the relative increase in frequency. For a bounded open set inside another one, the eigenvalue count falls below the Weyl term of the enclosing set by an amount controlled by the missing volume and the Dirichlet heat loss, up to an error linear in the heat loss of the enclosing set. When this error is negligible relative to the volume, we characterize asymptotic equality with the enclosing Weyl term at a single energy. In dimension $d\\ge3$ we apply these estimates to stacks, which are sets whose parallel sections are almost all convex or empty, here with each section in a translate of a fixed box. A stack that fills a fixed fraction of its boxes satisfies Pólya's conjecture with strict inequality at every frequency if its copies pack large cubes, or products of a bounded open set with large cubes of dimension at least two, sufficiently densely and with sufficiently small overlap, however the sections move. For packings of lower density the gain need not make up for the factor $\\rho$, and the conjecture remains open. This work was done with the assistance of AI...",
+      "category": "Mathematics",
+      "discipline": "Mathematics",
+      "latest_version": "MV1",
+      "version_count": 1,
+      "first_date": "2026-12-26T19:15:25Z",
+      "latest_date": "2026-12-26T19:15:25Z",
+      "published_date": "2026-12-26",
+      "pdf_url": "https://mathpreprints.org/MQJSZ.MJSZH/v1.pdf",
+      "versions": [
+        {
+          "orig_version": "v1",
+          "version": "MV1",
+          "earliest_utc": "2026-12-26 19:15 UTC",
+          "earliest_utc_iso": "2026-12-26T19:15:25Z",
+          "earliest_source": "Zenodo",
+          "date": "2026-12-26",
+          "pdf_url": "https://mathpreprints.org/MQJSZ.MJSZH/v1.pdf",
+          "lean4": false,
+          "lean4_status": "none",
+          "note": "",
+          "zenodo_record_id": "25665551",
+          "zenodo_url": "https://zenodo.org/records/25665551",
+          "github_tag": "",
+          "github_tag_url": "https://github.com/david44hello/paper_packing_bounds_dirichlet_overlap",
+          "hexagon_status": "NONE",
+          "palomar_id": "",
+          "platforms": {
+            "mathfolio": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://mathpreprints.org/MQJSZ.MJSZH/mv1/",
+              "utc": "2026-12-26 19:26 UTC",
+              "has_pdf": true
+            },
+            "github": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://github.com/david44hello/paper_packing_bounds_dirichlet_overlap",
+              "tag": "",
+              "utc": ""
+            },
+            "zenodo": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://zenodo.org/records/25665551",
+              "record_id": "25665551",
+              "doi": "10.5281/zenodo.25665551",
+              "version": "v1",
+              "utc": "2026-12-26 19:15 UTC"
+            },
+            "hexagon": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "version": "",
+              "utc": ""
+            },
+            "palomar": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "utc": ""
+            }
+          },
+          "version_slug": "mv1",
+          "authors": [
+            {
+              "name": "Dave Goel",
+              "orcid": "0009-0008-7568-1943",
+              "handle": "davegoel"
+            }
+          ],
+          "pdf_sha256": "39c54a1bbe9bff278fcf1c1c7c48721da8e68854dad624d36fca336c709197c7",
+          "pdf_bytes": 508068,
+          "proofs": {
+            "has_proofs": true,
+            "sha256sums_url": "https://mathpreprints.org/MQJSZ.MJSZH/proofs/v1/SHA256SUMS.txt",
+            "tsr_url": "https://mathpreprints.org/MQJSZ.MJSZH/proofs/v1/packing_bounds_overlap_v1.pdf.tsr",
+            "tsr_sums_url": "https://mathpreprints.org/MQJSZ.MJSZH/proofs/v1/SHA256SUMS.txt.tsr",
+            "ots_url": "https://mathpreprints.org/MQJSZ.MJSZH/proofs/v1/packing_bounds_overlap_v1.pdf.ots",
+            "ots_sums_url": "https://mathpreprints.org/MQJSZ.MJSZH/proofs/v1/SHA256SUMS.txt.ots",
+            "proof_doc_url": "https://mathpreprints.org/MQJSZ.MJSZH/proofs/v1/TIMESTAMP_PROOF.md",
+            "github_timestamps_url": "https://github.com/david44hello/paper_packing_bounds_dirichlet_overlap/tree/main/timestamps/v1",
+            "files": [
+              "SHA256SUMS.txt",
+              "SHA256SUMS.txt.ots",
+              "SHA256SUMS.txt.tsr",
+              "TIMESTAMP_PROOF.md",
+              "TIMESTAMP_PROOF.txt",
+              "packing_bounds_overlap_v1.pdf.ots",
+              "packing_bounds_overlap_v1.pdf.tsr"
+            ]
+          }
+        }
+      ],
+      "mirrors": {
+        "master": {
+          "version": "MV1",
+          "url": "https://mathfolio.org/MQJSZ.MJSZH",
+          "status": "Master",
+          "pdf_url": "https://mathpreprints.org/MQJSZ.MJSZH/v1.pdf"
+        },
+        "zenodo": {
+          "version": "MV1",
+          "doi": "10.5281/zenodo.25665550",
+          "record_id": "25665551",
+          "url": "https://doi.org/10.5281/zenodo.25665550",
+          "status": "Live (MV1)"
+        },
+        "github": {
+          "repo": "david44hello/paper_packing_bounds_dirichlet_overlap",
+          "version": "MV1",
+          "tag": "MV1",
+          "url": "https://github.com/david44hello/paper_packing_bounds_dirichlet_overlap",
+          "status": "Live (MV1)"
+        },
+        "hexagon": {
+          "id": "",
+          "version": "",
+          "url": "",
+          "status": "Not on Hexagon"
+        },
+        "palomar": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "arxiv": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "lean4": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "summary": "",
+          "url": ""
+        },
+        "lean": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "url": ""
+        }
+      }
+    },
     {
       "master_id": "BFKVP.XRHML",
       "user": "davegoel",
@@ -24210,16 +24374,87 @@
       ],
       "orcid": "0009-0008-7568-1943",
       "title": "For Almost Every Metric, Different Minimal Submanifolds Have Different Areas",
-      "abstract": "Can two different minimal submanifolds of a Riemannian manifold have the same area? We prove that for almost every metric on a closed connected manifold the answer is no. More precisely, the areas of the connected closed embedded minimal submanifolds, of all positive dimensions and codimensions together, are linearly independent over the rational numbers. Also two different geodesic nets with integer multiplicities have different lengths. Here almost every is meant in the sense of prevalence, and the same is true for a residual set of metrics. The proof is short. It reduces the problem to finitely many parameters and applies Sard's theorem, and it does not use White's bumpy metrics theorem. For hypersurfaces and residual sets of metrics, results of this kind are due to Marques and Neves and to Mazurowski. We apply the theorem to the min-max widths, a nonlinear analogue of the eigenvalues of the Laplacian. Uhlenbeck proved that for generic metrics all eigenvalues are simple. We prove a counterpart for the widths of curves in all dimensions, and of hypersurfaces in dimensions three to seven. For almost every metric the widths are pairwise different, and each of them is realized by exactly one geodesic net, respectively minimal hypersurface, with multiplicities. The widths are differentiable along each smooth path through such a metric, and a sequence of these unique minimal objects becomes equidistributed on average. This work was done overwhelmingly by AI models, under author's supervision and steer, variously using Anthropic's Claude, OpenAI's ChatGPT and Google's Gemini. The author stands behind every result in this paper and assumes full responsibility for its correctness. MathPreprints: https://mathpreprints.org/KNLSX.MFQGT",
+      "abstract": "Can two different minimal submanifolds of a Riemannian manifold have the same area? We prove that for almost every metric on a closed connected manifold the answer is no. More precisely, the areas of the connected closed embedded minimal submanifolds, of all positive dimensions and codimensions together, are linearly independent over the rational numbers. Also two different geodesic nets with integer multiplicities have different lengths. Here almost every is meant in the sense of prevalence, and the same is true for a residual set of metrics. The proof is short. It reduces the problem to finitely many parameters and applies Sard's theorem, and it does not use White's bumpy metrics theorem. For hypersurfaces and residual sets of metrics, results of this kind are due to Marques and Neves and to Mazurowski. We apply the theorem to the min-max widths, a nonlinear analogue of the eigenvalues of the Laplacian. Uhlenbeck proved that for generic metrics all eigenvalues are simple. We prove a counterpart for the widths of curves in all dimensions, and of hypersurfaces in dimensions three to seven. For almost every metric the widths are pairwise different, and each of them is realized by exactly one geodesic net, respectively minimal hypersurface, with multiplicities. The widths are differentiable along each smooth path through such a metric, and a sequence of these unique minimal objects becomes equidistributed on average.",
       "category": "Mathematics",
       "discipline": "Mathematics",
-      "latest_version": "MV1",
-      "version_count": 1,
+      "latest_version": "MV2",
+      "version_count": 2,
       "first_date": "2026-12-22T16:11:56Z",
-      "latest_date": "2026-12-22T16:11:56Z",
+      "latest_date": "2026-12-26T19:10:29Z",
       "published_date": "2026-12-22",
-      "pdf_url": "https://mathpreprints.org/KNLSX.MFQGT/v1.pdf",
+      "pdf_url": "https://mathpreprints.org/KNLSX.MFQGT/v2.pdf",
       "versions": [
+        {
+          "orig_version": "v2",
+          "version": "MV2",
+          "earliest_utc": "2026-12-26 19:10 UTC",
+          "earliest_utc_iso": "2026-12-26T19:10:29Z",
+          "earliest_source": "Zenodo",
+          "date": "2026-12-26",
+          "pdf_url": "https://mathpreprints.org/KNLSX.MFQGT/v2.pdf",
+          "lean4": true,
+          "lean4_status": "verified",
+          "note": "",
+          "zenodo_record_id": "25663529",
+          "zenodo_url": "https://zenodo.org/records/25663529",
+          "github_tag": "v2",
+          "github_tag_url": "https://github.com/david44hello/paper_almost_every_metric_distinct_minimal_submanifold_areas/tree/v2",
+          "hexagon_status": "QUEUED",
+          "palomar_id": "PALOMAR-2026-12-23-000154",
+          "platforms": {
+            "mathfolio": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://mathpreprints.org/KNLSX.MFQGT/mv2/",
+              "utc": "2026-12-26 19:10 UTC",
+              "has_pdf": true
+            },
+            "github": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://github.com/david44hello/paper_almost_every_metric_distinct_minimal_submanifold_areas/tree/v2",
+              "tag": "v2",
+              "utc": ""
+            },
+            "zenodo": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://zenodo.org/records/25663529",
+              "record_id": "25663529",
+              "doi": "10.5281/zenodo.25663529",
+              "version": "v2",
+              "utc": "2026-12-26 19:10 UTC"
+            },
+            "hexagon": {
+              "present": false,
+              "status": "QUEUED",
+              "url": "",
+              "id": "",
+              "version": "",
+              "utc": ""
+            },
+            "palomar": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://palomar-registry.org/entry?id=PALOMAR-2026-12-23-000154",
+              "id": "PALOMAR-2026-12-23-000154",
+              "utc": ""
+            }
+          },
+          "version_slug": "mv2",
+          "authors": [
+            {
+              "name": "Dave Goel",
+              "orcid": "0009-0008-7568-1943",
+              "handle": "davegoel"
+            }
+          ],
+          "pdf_sha256": "7a4ec6c699d0c5756ddcd57d4f0b7506a2a63cd9bfbb318aa2bd70f9f96f3537",
+          "pdf_bytes": 457075,
+          "proofs": {
+            "has_proofs": false
+          }
+        },
         {
           "orig_version": "v1",
           "version": "MV1",
@@ -24236,7 +24471,7 @@
           "github_tag": "",
           "github_tag_url": "https://github.com/david44hello/paper_almost_every_metric_distinct_minimal_submanifold_areas",
           "hexagon_status": "NONE",
-          "palomar_id": "PALOMAR-2026-12-23-000154",
+          "palomar_id": "",
           "platforms": {
             "mathfolio": {
               "present": true,
@@ -24270,10 +24505,10 @@
               "utc": ""
             },
             "palomar": {
-              "present": true,
-              "status": "LIVE",
-              "url": "https://palomar-registry.org/entry?id=PALOMAR-2026-12-23-000154",
-              "id": "PALOMAR-2026-12-23-000154",
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
               "utc": ""
             }
           },
@@ -24310,24 +24545,24 @@
       ],
       "mirrors": {
         "master": {
-          "version": "MV1",
+          "version": "MV2",
           "url": "https://mathfolio.org/KNLSX.MFQGT",
           "status": "Master",
-          "pdf_url": "https://mathpreprints.org/KNLSX.MFQGT/v1.pdf"
+          "pdf_url": "https://mathpreprints.org/KNLSX.MFQGT/v2.pdf"
         },
         "zenodo": {
-          "version": "MV1",
+          "version": "MV2",
           "doi": "10.5281/zenodo.25533820",
-          "record_id": "25533821",
+          "record_id": "25663529",
           "url": "https://doi.org/10.5281/zenodo.25533820",
-          "status": "Live (MV1)"
+          "status": "Live (MV2)"
         },
         "github": {
           "repo": "david44hello/paper_almost_every_metric_distinct_minimal_submanifold_areas",
-          "version": "MV1",
-          "tag": "MV1",
+          "version": "MV2",
+          "tag": "v2",
           "url": "https://github.com/david44hello/paper_almost_every_metric_distinct_minimal_submanifold_areas",
-          "status": "Live (MV1)"
+          "status": "Live (MV2)"
         },
         "hexagon": {
           "id": "",
@@ -24346,17 +24581,17 @@
           "status": ""
         },
         "lean4": {
-          "status": "NONE",
-          "verified": false,
-          "label": "",
-          "summary": "",
-          "url": ""
+          "status": "VERIFIED",
+          "verified": true,
+          "label": "Lean 4",
+          "summary": "Lean 4 verified (15 checked statements)",
+          "url": "https://github.com/david44hello/paper_almost_every_metric_distinct_minimal_submanifold_areas"
         },
         "lean": {
-          "status": "NONE",
-          "verified": false,
-          "label": "",
-          "url": ""
+          "status": "VERIFIED",
+          "verified": true,
+          "label": "Lean 4 verified (15 checked statements)",
+          "url": "https://github.com/david44hello/paper_almost_every_metric_distinct_minimal_submanifold_areas"
         }
       }
     },
@@ -24901,7 +25136,7 @@
           "zenodo_url": "https://zenodo.org/records/25589544",
           "github_tag": "v3",
           "github_tag_url": "https://github.com/david44hello/paper_weibel_threshold_every_amplitude/tree/v3",
-          "hexagon_status": "QUEUED",
+          "hexagon_status": "MODERATION",
           "palomar_id": "",
           "platforms": {
             "mathfolio": {
@@ -24929,7 +25164,7 @@
             },
             "hexagon": {
               "present": false,
-              "status": "QUEUED",
+              "status": "MODERATION",
               "url": "https://hexagonmath.org/2612.06693",
               "id": "2612.06693",
               "version": "",
@@ -38010,7 +38245,7 @@
           "zenodo_url": "https://zenodo.org/records/25546740",
           "github_tag": "v5",
           "github_tag_url": "https://github.com/david44hello/paper_boundary-insensitivity-quantum-thermalization/tree/v5",
-          "hexagon_status": "QUEUED",
+          "hexagon_status": "MODERATION",
           "palomar_id": "PALOMAR-2026-12-21-000073",
           "platforms": {
             "mathfolio": {
@@ -38038,7 +38273,7 @@
             },
             "hexagon": {
               "present": false,
-              "status": "QUEUED",
+              "status": "MODERATION",
               "url": "https://hexagonmath.org/2612.05196",
               "id": "2612.05196",
               "version": "",
@@ -48571,13 +48806,84 @@
       "abstract": "Hastings proved that every two-dimensional finite-range commuting quantum spin Hamiltonian has a thermally trivial Gibbs state at every nonzero temperature T > 0—meaning it is close in trace norm to a classical mixture of states prepared by polylogarithmic-range local quantum circuits from product states—and raised the open question of what happens for arbitrary noncommuting two-dimensional Hamiltonians. We establish unconditional all-temperature two-dimensional thermal triviality in two broad noncommuting model classes. (i) Arbitrary finite-range commuting spin Hamiltonians plus weak arbitrary noncommuting local perturbations have (polylog(n/ε), ε)-trivial Gibbs states at every T > 0 whenever the perturbation strength is below an explicit temperature-dependent threshold, with total circuit range O(log(n/ε)) at fixed temperature (Theorem B1). No spatial-mixing assumption on the reference is needed, so this covers weak noncommuting perturbations of critical and ordered two-dimensional Ising models at T ≤ T_c as well as perturbed two-dimensional toric codes on open squares. (ii) For arbitrary finite-range two-dimensional quadratic Majorana fermion Hamiltonians—including complex-hopping chiral Chern insulators and Bogoliubov–de Gennes superconductors—plus sufficiently weak arbitrary finite-range parity-even interactions, contact marginals on separated boundary strips satisfy a two-sided Loewner factorization with no condition-number loss, and the Gibbs state is fermionically (polylog(n/ε), ε)-trivial via explicit parity-even circuits (Theorem B2). For (ii) we develop a graded fermionic version of the global two-dimensional reduction theorem of a companion paper. The proved perturbation thresholds depend on the temperature and tend to zero as T → 0.",
       "category": "math-ph — Mathematical Physics",
       "discipline": "Mathematics",
-      "latest_version": "MV2",
-      "version_count": 2,
+      "latest_version": "MV3",
+      "version_count": 3,
       "first_date": "2026-12-18T08:00:07Z",
-      "latest_date": "2026-12-20T03:26:06Z",
+      "latest_date": "2026-12-26T19:25:29Z",
       "published_date": "2026-12-18",
-      "pdf_url": "https://mathpreprints.org/HZLFS.CCWYS/v2.pdf",
+      "pdf_url": "https://mathpreprints.org/HZLFS.CCWYS/v3.pdf",
       "versions": [
+        {
+          "orig_version": "v3",
+          "version": "MV3",
+          "earliest_utc": "2026-12-26 19:25 UTC",
+          "earliest_utc_iso": "2026-12-26T19:25:29Z",
+          "earliest_source": "Zenodo",
+          "date": "2026-12-26",
+          "pdf_url": "https://mathpreprints.org/HZLFS.CCWYS/v3.pdf",
+          "lean4": true,
+          "lean4_status": "verified",
+          "note": "",
+          "zenodo_record_id": "25662941",
+          "zenodo_url": "https://zenodo.org/records/25662941",
+          "github_tag": "v3",
+          "github_tag_url": "https://github.com/david44hello/paper_2d-thermal-triviality-perturbed-spins-fermions/tree/v3",
+          "hexagon_status": "QUEUED",
+          "palomar_id": "",
+          "platforms": {
+            "mathfolio": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://mathpreprints.org/HZLFS.CCWYS/mv3/",
+              "utc": "2026-12-26 19:25 UTC",
+              "has_pdf": true
+            },
+            "github": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://github.com/david44hello/paper_2d-thermal-triviality-perturbed-spins-fermions/tree/v3",
+              "tag": "v3",
+              "utc": ""
+            },
+            "zenodo": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://zenodo.org/records/25662941",
+              "record_id": "25662941",
+              "doi": "10.5281/zenodo.25662941",
+              "version": "v3",
+              "utc": "2026-12-26 19:25 UTC"
+            },
+            "hexagon": {
+              "present": false,
+              "status": "QUEUED",
+              "url": "https://hexagonmath.org/2612.04110",
+              "id": "2612.04110",
+              "version": "",
+              "utc": ""
+            },
+            "palomar": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "utc": ""
+            }
+          },
+          "version_slug": "mv3",
+          "authors": [
+            {
+              "name": "Dave Goel",
+              "orcid": "0009-0008-7568-1943",
+              "handle": "davegoel"
+            }
+          ],
+          "pdf_sha256": "259fb111655e63580b983f53e4e4d856bbdb356fa0180c8f8c18da2ca6240a39",
+          "pdf_bytes": 507461,
+          "proofs": {
+            "has_proofs": false
+          }
+        },
         {
           "orig_version": "v2",
           "version": "MV2",
@@ -48585,7 +48891,7 @@
           "earliest_utc_iso": "2026-12-20T03:26:06Z",
           "earliest_source": "Zenodo",
           "date": "2026-12-20",
-          "pdf_url": "https://mathpreprints.org/HZLFS.CCWYS/v2.pdf",
+          "pdf_url": "https://zenodo.org/records/25436816/files/paper_191-B_v2.pdf",
           "lean4": false,
           "lean4_status": "none",
           "note": "",
@@ -48672,7 +48978,7 @@
           "earliest_utc_iso": "2026-12-18T08:00:07Z",
           "earliest_source": "Zenodo",
           "date": "2026-12-18",
-          "pdf_url": "https://zenodo.org/records/25371886/files/paper_191-B_v1.pdf",
+          "pdf_url": "https://mathpreprints.org/HZLFS.CCWYS/v1.pdf",
           "lean4": false,
           "lean4_status": "none",
           "note": "",
@@ -48739,24 +49045,24 @@
       ],
       "mirrors": {
         "master": {
-          "version": "MV2",
+          "version": "MV3",
           "url": "https://mathfolio.org/HZLFS.CCWYS",
           "status": "Master",
-          "pdf_url": "https://mathpreprints.org/HZLFS.CCWYS/v2.pdf"
+          "pdf_url": "https://mathpreprints.org/HZLFS.CCWYS/v3.pdf"
         },
         "zenodo": {
-          "version": "MV2",
+          "version": "MV3",
           "doi": "10.5281/zenodo.25371885",
-          "record_id": "25436816",
+          "record_id": "25662941",
           "url": "https://doi.org/10.5281/zenodo.25371885",
-          "status": "Live (MV2)"
+          "status": "Live (MV3)"
         },
         "github": {
           "repo": "david44hello/paper_2d-thermal-triviality-perturbed-spins-fermions",
-          "version": "MV2",
-          "tag": "v2",
+          "version": "MV3",
+          "tag": "v3",
           "url": "https://github.com/david44hello/paper_2d-thermal-triviality-perturbed-spins-fermions",
-          "status": "Live (MV2)"
+          "status": "Live (MV3)"
         },
         "hexagon": {
           "id": "2612.04110",
@@ -48775,17 +49081,17 @@
           "status": ""
         },
         "lean4": {
-          "status": "NONE",
-          "verified": false,
-          "label": "",
-          "summary": "",
-          "url": ""
+          "status": "VERIFIED",
+          "verified": true,
+          "label": "Lean 4",
+          "summary": "Lean 4 verified (14 checked statements)",
+          "url": "https://github.com/david44hello/paper_2d-thermal-triviality-perturbed-spins-fermions"
         },
         "lean": {
-          "status": "NONE",
-          "verified": false,
-          "label": "",
-          "url": ""
+          "status": "VERIFIED",
+          "verified": true,
+          "label": "Lean 4 verified (14 checked statements)",
+          "url": "https://github.com/david44hello/paper_2d-thermal-triviality-perturbed-spins-fermions"
         }
       }
     },
@@ -88739,7 +89045,7 @@
           "zenodo_url": "https://zenodo.org/records/25548472",
           "github_tag": "v3",
           "github_tag_url": "https://github.com/david44hello/paper_unplaced-fossils-recover-speciation-extinction/tree/v3",
-          "hexagon_status": "QUEUED",
+          "hexagon_status": "MODERATION",
           "palomar_id": "",
           "platforms": {
             "mathfolio": {
@@ -88767,7 +89073,7 @@
             },
             "hexagon": {
               "present": false,
-              "status": "QUEUED",
+              "status": "MODERATION",
               "url": "https://hexagonmath.org/2612.02027",
               "id": "2612.02027",
               "version": "",
@@ -92599,7 +92905,7 @@
           "zenodo_url": "https://zenodo.org/records/25568340",
           "github_tag": "v3",
           "github_tag_url": "https://github.com/david44hello/paper_clonal-lineage-tracing-breaks-cell-death-barrier/tree/v3",
-          "hexagon_status": "QUEUED",
+          "hexagon_status": "MODERATION",
           "palomar_id": "",
           "platforms": {
             "mathfolio": {
@@ -92627,7 +92933,7 @@
             },
             "hexagon": {
               "present": false,
-              "status": "QUEUED",
+              "status": "MODERATION",
               "url": "https://hexagonmath.org/2612.01972",
               "id": "2612.01972",
               "version": "",
@@ -94094,7 +94400,7 @@
           "zenodo_url": "https://zenodo.org/records/25568339",
           "github_tag": "v3",
           "github_tag_url": "https://github.com/david44hello/paper_two-locus-contrasts-population-history-mutation-rates/tree/v3",
-          "hexagon_status": "QUEUED",
+          "hexagon_status": "MODERATION",
           "palomar_id": "",
           "platforms": {
             "mathfolio": {
@@ -94122,7 +94428,7 @@
             },
             "hexagon": {
               "present": false,
-              "status": "QUEUED",
+              "status": "MODERATION",
               "url": "https://hexagonmath.org/2612.01928",
               "id": "2612.01928",
               "version": "",
@@ -102625,7 +102931,7 @@
           "zenodo_url": "https://zenodo.org/records/25570620",
           "github_tag": "v4",
           "github_tag_url": "https://github.com/david44hello/paper_subexponential-norm-free-shafarevich-bounds/tree/v4",
-          "hexagon_status": "QUEUED",
+          "hexagon_status": "MODERATION",
           "palomar_id": "",
           "platforms": {
             "mathfolio": {
@@ -102653,7 +102959,7 @@
             },
             "hexagon": {
               "present": false,
-              "status": "QUEUED",
+              "status": "MODERATION",
               "url": "https://hexagonmath.org/2612.01683",
               "id": "2612.01683",
               "version": "",
@@ -116325,7 +116631,7 @@
           "zenodo_url": "https://zenodo.org/records/25583047",
           "github_tag": "v2",
           "github_tag_url": "https://github.com/david44hello/paper_isolated-points-curves-uniform-effective/tree/v2",
-          "hexagon_status": "QUEUED",
+          "hexagon_status": "MODERATION",
           "palomar_id": "PALOMAR-2026-12-11-000018",
           "platforms": {
             "mathfolio": {
@@ -116353,7 +116659,7 @@
             },
             "hexagon": {
               "present": false,
-              "status": "QUEUED",
+              "status": "MODERATION",
               "url": "https://hexagonmath.org/2612.00905",
               "id": "2612.00905",
               "version": "",
@@ -151237,7 +151543,7 @@
           "zenodo_url": "https://zenodo.org/records/25548483",
           "github_tag": "osserman-1990-conjecture-v5",
           "github_tag_url": "https://github.com/david44hello/papers_supporting_materials/tree/osserman-1990-conjecture-v5",
-          "hexagon_status": "QUEUED",
+          "hexagon_status": "MODERATION",
           "palomar_id": "",
           "platforms": {
             "mathfolio": {
@@ -151265,7 +151571,7 @@
             },
             "hexagon": {
               "present": false,
-              "status": "QUEUED",
+              "status": "MODERATION",
               "url": "https://hexagonmath.org/2611.00544",
               "id": "2611.00544",
               "version": "",
