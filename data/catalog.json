@@ -1,7 +1,7 @@
 {
   "site_name": "MathPreprints",
   "domain": "mathpreprints.org",
-  "generated_utc": "2026-12-26T13:21:04Z",
+  "generated_utc": "2026-12-26T13:53:06Z",
   "users": [
     {
       "username": "davegoel",
@@ -7662,7 +7662,7 @@
           "zenodo_url": "https://zenodo.org/records/25656439",
           "github_tag": "v2",
           "github_tag_url": "https://github.com/david44hello/paper_magnet_strength_law/tree/v2",
-          "hexagon_status": "QUEUED",
+          "hexagon_status": "LIVE",
           "palomar_id": "",
           "platforms": {
             "mathfolio": {
@@ -7689,12 +7689,12 @@
               "utc": "2026-12-26 12:48 UTC"
             },
             "hexagon": {
-              "present": false,
-              "status": "QUEUED",
-              "url": "",
-              "id": "",
+              "present": true,
+              "status": "LIVE",
+              "url": "https://hexagonmath.org/2612.08399",
+              "id": "2612.08399",
               "version": "",
-              "utc": ""
+              "utc": "2026-12-26 13:29 UTC"
             },
             "palomar": {
               "present": false,
@@ -7844,10 +7844,10 @@
           "status": "Live (MV2)"
         },
         "hexagon": {
-          "id": "",
-          "version": "",
-          "url": "",
-          "status": "Not on Hexagon"
+          "id": "2612.08399",
+          "version": "MV2",
+          "url": "https://hexagonmath.org/2612.08399",
+          "status": "Live (MV2)"
         },
         "palomar": {
           "id": "",
@@ -8718,16 +8718,103 @@
       ],
       "orcid": "0009-0008-7568-1943",
       "title": "Weak Magnetic Fields Create Arbitrarily Many Stable Particles in the Ordered Planar Ising Scaling Limit",
-      "abstract": "In 1978 McCoy and Wu predicted what a weak magnetic field does to the ordered phase of the planar Ising model near its critical temperature. Without a field the two-point function has a cut in momentum space starting at twice the zero-field interface mass κ. By perturbation theory they predicted that in a weak field the cut breaks up into a sequence of isolated poles corresponding to stable particles, and computed leading approximations for their positions and residues. We prove the qualitative spectral breakup and quantitative particle-counting and mass bounds for the scaling limit. For every nonzero magnetic perturbation u, the smallest mass m(u) is strictly larger than μ = 2κ, and the mass spectral measure below 2μ is purely atomic with finitely many isolated atoms, each belonging to at least one stable particle created by the field. As u → 0, every fixed open subinterval of (μ, 2μ) contains at least c log(1/u) distinct atoms of the spectral measure and at least c/u stable particles counted with multiplicity, giving a lower bound of the expected order. Moreover, for every n the nth smallest particle mass mₙ(u) is bounded above by the nth level in the Airy formula of McCoy and Wu to leading order in u^(2/3). Matching lower bounds for the masses, the individual residues, and the dynamical identification of the particles as bound pairs of walls remain open. The proofs are short. They combine inequalities of Griffiths, Ginibre, Lebowitz, Newman, and Griffiths, Hurst and Sherman with the known theory without a field, Kramers–Wannier duality, and a theorem that all states of the theory in a field consist of particles. This work was done with the assistance of AI tools under the author's supervision and steer; the author takes full responsibility for all contents.",
+      "abstract": "In 1978 McCoy and Wu predicted what a weak magnetic field does to the ordered phase of the planar Ising model near its critical temperature. Without a field the two-point function has a cut in momentum space starting at twice the zero-field interface mass κ. By perturbation theory they predicted that in a weak field the cut breaks up into a sequence of isolated poles corresponding to stable particles, and computed leading approximations for their positions and residues. We prove the qualitative spectral breakup and quantitative particle-counting and mass bounds for the scaling limit. For every nonzero magnetic perturbation u, the smallest mass m(u) is strictly larger than μ = 2κ, and the mass spectral measure below 2μ is purely atomic with finitely many isolated atoms, each belonging to at least one stable particle created by the field. As u → 0, every fixed open subinterval of (μ, 2μ) contains at least c log(1/u) distinct atoms of the spectral measure and at least c/u stable particles counted with multiplicity, giving a lower bound of the expected order. Moreover, for every n the nth smallest particle mass mₙ(u) is bounded above by the nth level in the Airy formula of McCoy and Wu to leading order in u^(2/3). Matching lower bounds for the masses, the individual residues, and the dynamical identification of the particles as bound pairs of walls remain open. The proofs are short. They combine inequalities of Griffiths, Ginibre, Lebowitz, Newman, and Griffiths, Hurst and Sherman with the known theory without a field, Kramers–Wannier duality, and a theorem that all states of the theory in a field consist of particles.",
       "category": "Mathematics",
       "discipline": "Mathematics",
-      "latest_version": "MV1",
-      "version_count": 1,
+      "latest_version": "MV2",
+      "version_count": 2,
       "first_date": "2026-12-25T13:20:18Z",
-      "latest_date": "2026-12-25T13:20:18Z",
+      "latest_date": "2026-12-26T13:51:49Z",
       "published_date": "2026-12-25",
-      "pdf_url": "https://mathpreprints.org/XMKRR.NCGDH/v1.pdf",
+      "pdf_url": "https://mathpreprints.org/XMKRR.NCGDH/v2.pdf",
       "versions": [
+        {
+          "orig_version": "v2",
+          "version": "MV2",
+          "earliest_utc": "2026-12-26 13:51 UTC",
+          "earliest_utc_iso": "2026-12-26T13:51:49Z",
+          "earliest_source": "Zenodo",
+          "date": "2026-12-26",
+          "pdf_url": "https://mathpreprints.org/XMKRR.NCGDH/v2.pdf",
+          "lean4": true,
+          "lean4_status": "verified",
+          "note": "",
+          "zenodo_record_id": "25656829",
+          "zenodo_url": "https://zenodo.org/records/25656829",
+          "github_tag": "v2",
+          "github_tag_url": "https://github.com/david44hello/paper_2d-ising-ordered-weak-field-particles/tree/v2",
+          "hexagon_status": "QUEUED",
+          "palomar_id": "",
+          "platforms": {
+            "mathfolio": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://mathpreprints.org/XMKRR.NCGDH/mv2/",
+              "utc": "2026-12-26 13:51 UTC",
+              "has_pdf": true
+            },
+            "github": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://github.com/david44hello/paper_2d-ising-ordered-weak-field-particles/tree/v2",
+              "tag": "v2",
+              "utc": ""
+            },
+            "zenodo": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://zenodo.org/records/25656829",
+              "record_id": "25656829",
+              "doi": "10.5281/zenodo.25656829",
+              "version": "v2",
+              "utc": "2026-12-26 13:51 UTC"
+            },
+            "hexagon": {
+              "present": false,
+              "status": "QUEUED",
+              "url": "",
+              "id": "",
+              "version": "",
+              "utc": ""
+            },
+            "palomar": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "utc": ""
+            }
+          },
+          "version_slug": "mv2",
+          "authors": [
+            {
+              "name": "Dave Goel",
+              "orcid": "0009-0008-7568-1943",
+              "handle": "davegoel"
+            }
+          ],
+          "pdf_sha256": "87ebb0226b815a026cdeded91ae172e04380dfff0e0835e453ebf110595ceb34",
+          "pdf_bytes": 569231,
+          "proofs": {
+            "has_proofs": true,
+            "sha256sums_url": "https://mathpreprints.org/XMKRR.NCGDH/proofs/v2/SHA256SUMS.txt",
+            "tsr_url": "https://mathpreprints.org/XMKRR.NCGDH/proofs/v2/ising_2d_ordered_weak_field_particles_v2.pdf.tsr",
+            "tsr_sums_url": "https://mathpreprints.org/XMKRR.NCGDH/proofs/v2/SHA256SUMS.txt.tsr",
+            "ots_url": "https://mathpreprints.org/XMKRR.NCGDH/proofs/v2/ising_2d_ordered_weak_field_particles_v2.pdf.ots",
+            "ots_sums_url": "https://mathpreprints.org/XMKRR.NCGDH/proofs/v2/SHA256SUMS.txt.ots",
+            "proof_doc_url": "https://mathpreprints.org/XMKRR.NCGDH/proofs/v2/TIMESTAMP_PROOF.md",
+            "github_timestamps_url": "https://github.com/david44hello/paper_2d-ising-ordered-weak-field-particles/tree/main/timestamps/v2",
+            "files": [
+              "SHA256SUMS.txt",
+              "SHA256SUMS.txt.ots",
+              "SHA256SUMS.txt.tsr",
+              "TIMESTAMP_PROOF.md",
+              "TIMESTAMP_PROOF.txt",
+              "ising_2d_ordered_weak_field_particles_v2.pdf.ots",
+              "ising_2d_ordered_weak_field_particles_v2.pdf.tsr"
+            ]
+          }
+        },
         {
           "orig_version": "v1",
           "version": "MV1",
@@ -8818,24 +8905,24 @@
       ],
       "mirrors": {
         "master": {
-          "version": "MV1",
+          "version": "MV2",
           "url": "https://mathfolio.org/XMKRR.NCGDH",
           "status": "Master",
-          "pdf_url": "https://mathpreprints.org/XMKRR.NCGDH/v1.pdf"
+          "pdf_url": "https://mathpreprints.org/XMKRR.NCGDH/v2.pdf"
         },
         "zenodo": {
-          "version": "MV1",
+          "version": "MV2",
           "doi": "10.5281/zenodo.25630119",
-          "record_id": "25630120",
+          "record_id": "25656829",
           "url": "https://doi.org/10.5281/zenodo.25630119",
-          "status": "Live (MV1)"
+          "status": "Live (MV2)"
         },
         "github": {
           "repo": "david44hello/paper_2d-ising-ordered-weak-field-particles",
-          "version": "MV1",
-          "tag": "MV1",
+          "version": "MV2",
+          "tag": "v2",
           "url": "https://github.com/david44hello/paper_2d-ising-ordered-weak-field-particles",
-          "status": "Live (MV1)"
+          "status": "Live (MV2)"
         },
         "hexagon": {
           "id": "",
@@ -8854,17 +8941,17 @@
           "status": ""
         },
         "lean4": {
-          "status": "NONE",
-          "verified": false,
-          "label": "",
-          "summary": "",
-          "url": ""
+          "status": "VERIFIED",
+          "verified": true,
+          "label": "Lean 4",
+          "summary": "Lean 4 verified (17 checked statements)",
+          "url": "https://github.com/david44hello/paper_2d-ising-ordered-weak-field-particles"
         },
         "lean": {
-          "status": "NONE",
-          "verified": false,
-          "label": "",
-          "url": ""
+          "status": "VERIFIED",
+          "verified": true,
+          "label": "Lean 4 verified (17 checked statements)",
+          "url": "https://github.com/david44hello/paper_2d-ising-ordered-weak-field-particles"
         }
       }
     },
