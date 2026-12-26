@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Lean 4 Proof of Dave Goel&#x27;s (2026) Bugeaud&#x27;s (2023) Problem on Linear Forms in Arbitrarily Many p-adic Logarithms Solved · Lean Blog · MathPreprints</title>
+  <meta name="description" content="We have proved all four main results of Dave Goel&#x27;s (2026) paper resolving Bugeaud&#x27;s (2023) Problem 1.5 on linear forms in arbitrarily many p-adic logarithms in Lean 4, assuming no outside result and using only Lean&#x27;s three standard axioms.">
+  <link rel="canonical" href="https://mathpreprints.org/u/davegoel/lean/bugeaud-2023-linear-forms-padic-logarithms/">
+  <link rel="alternate" type="application/rss+xml" title="Dave Goel — Lean Blog RSS" href="https://mathpreprints.org/u/davegoel/lean/feed.xml">
+  <meta property="og:site_name" content="MathPreprints">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Lean 4 Proof of Dave Goel&#x27;s (2026) Bugeaud&#x27;s (2023) Problem on Linear Forms in Arbitrarily Many p-adic Logarithms Solved · Lean Blog · MathPreprints">
+  <meta property="og:description" content="We have proved all four main results of Dave Goel&#x27;s (2026) paper resolving Bugeaud&#x27;s (2023) Problem 1.5 on linear forms in arbitrarily many p-adic logarithms in Lean 4, assuming no outside result and using only Lean&#x27;s three standard axioms.">
+  <meta property="og:url" content="https://mathpreprints.org/u/davegoel/lean/bugeaud-2023-linear-forms-padic-logarithms/">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Lean 4 Proof of Dave Goel&#x27;s (2026) Bugeaud&#x27;s (2023) Problem on Linear Forms in Arbitrarily Many p-adic Logarithms Solved · Lean Blog · MathPreprints">
+  <meta name="twitter:description" content="We have proved all four main results of Dave Goel&#x27;s (2026) paper resolving Bugeaud&#x27;s (2023) Problem 1.5 on linear forms in arbitrarily many p-adic logarithms in Lean 4, assuming no outside result and using only Lean&#x27;s three standard axioms.">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","headline":"Lean 4 Proof of Dave Goel's (2026) Bugeaud's (2023) Problem on Linear Forms in Arbitrarily Many p-adic Logarithms Solved","description":"We have proved all four main results of Dave Goel's (2026) paper resolving Bugeaud's (2023) Problem 1.5 on linear forms in arbitrarily many p-adic logarithms in Lean 4, assuming no outside result and using only Lean's three standard axioms.","datePublished":"2026-12-25","dateModified":"2026-12-25","url":"https://mathpreprints.org/u/davegoel/lean/bugeaud-2023-linear-forms-padic-logarithms/","mainEntityOfPage":{"@type":"WebPage","@id":"https://mathpreprints.org/u/davegoel/lean/bugeaud-2023-linear-forms-padic-logarithms/"},"author":{"@type":"Person","name":"Dave Goel","url":"https://mathpreprints.org/u/davegoel/"},"publisher":{"@type":"Organization","name":"MathPreprints","url":"https://mathpreprints.org/"},"keywords":"Number Theory, Diophantine Approximation, p-adic Logarithms, Lean 4, Dave Goel","about":{"@type":"ScholarlyArticle","name":"Bugeaud's (2023) Problem on Linear Forms in Arbitrarily Many p-adic Logarithms Solved","url":"https://mathpreprints.org/VSTTS.QSFKK/"}}</script>
+  <link rel="icon" href="../../../../assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../../../../assets/style.css?v=b5d30e13">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="shell site-header-inner">
+      <a class="wordmark" href="../../../../" aria-label="MathPreprints home">
+        <span>MATHPREPRINTS</span><span class="wordmark-accent">.org</span>
+      </a>
+      <nav class="site-nav" aria-label="Primary navigation">
+        <a href="../../../../">Researchers</a>
+        <a href="../../../../u/davegoel/">Dave Goel</a>
+        <a href="../../../../u/davegoel/lean/" aria-current="page">Lean Blog</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="record-page" id="main-content" tabindex="-1">
+    <div class="shell">
+      <div class="up-nav-row">
+        <a class="btn-up" href="../../../../u/davegoel/lean/">↑ Back to Lean Blog</a>
+        <nav class="breadcrumbs" aria-label="Breadcrumb">
+          <a href="../../../../">MathPreprints</a>
+          <span class="sep">/</span>
+          <a href="../../../../u/davegoel/">Dave Goel</a>
+          <span class="sep">/</span>
+          <a href="../../../../u/davegoel/lean/">Lean Blog</a>
+          <span class="sep">/</span>
+          <span>bugeaud-2023-linear-forms-padic-logarithms</span>
+        </nav>
+      </div>
+
+      <article class="lean-article-shell">
+        <header class="record-header-card">
+          <div class="master-id-bar">
+            <div class="lean-post-badges">
+              <span class="pill pill-live"><span class="pill-dot" aria-hidden="true"></span>Verified Proof</span><span class="pill pill-lean">Full Lean 4 Proof · 4 Compared Statements</span>
+            </div>
+            <div class="master-id-actions">
+              <button class="btn btn-sm" type="button" data-copy-text="https://mathpreprints.org/u/davegoel/lean/bugeaud-2023-linear-forms-padic-logarithms/">Copy Post URL</button>
+              <a class="btn btn-sm" href="../../../../u/davegoel/lean/feed.xml">RSS</a>
+            </div>
+          </div>
+
+          <h1>Lean 4 Proof of Dave Goel&#x27;s (2026) Bugeaud&#x27;s (2023) Problem on Linear Forms in Arbitrarily Many p-adic Logarithms Solved</h1>
+
+          <div class="tag-row">
+            <span class="tag">Number Theory</span><span class="tag">Diophantine Approximation</span><span class="tag">p-adic Logarithms</span><span class="tag">Lean 4</span><span class="tag">Dave Goel</span>
+          </div>
+
+          <p class="record-meta-line">Published <strong>Dec 25, 2026</strong> <span aria-hidden="true">·</span> Paper by Dave Goel <span aria-hidden="true">·</span> Lean 4, nanoda &amp; con-ron · lake comparator · 4 compared statements · Lean&#x27;s 3 standard axioms only</p>
+        </header>
+
+        <div class="record-layout">
+          <div class="record-primary">
+            <section class="paper-card lean-article-card">
+              <nav class="action-bar" aria-label="Proof and paper links">
+                <a class="btn btn-primary" href="../../../../VSTTS.QSFKK/">MathPreprints Paper (VSTTS.QSFKK)</a>
+<a class="btn" href="https://github.com/david44hello/paper_bugeaud_padic_logarithms/tree/main/lean" target="_blank" rel="noopener noreferrer">Lean 4 Repository ↗</a>
+              </nav>
+
+              <div class="lean-article-body">
+                <p>We have proved <strong>all four main results</strong> of Dave Goel&#x27;s (2026) paper <a href="https://mathpreprints.org/VSTTS.QSFKK/" target="_blank" rel="noopener noreferrer">*Bugeaud&#x27;s (2023) Problem on Linear Forms in Arbitrarily Many p-adic Logarithms Solved*</a> in Lean 4 — Theorems 1.1, 1.2, and 1.3 and Corollary 1.4, all four compared in <code>RegistryChallenge.lean</code>. The formalization assumes no outside result and uses only Lean&#x27;s three standard axioms (<code>propext</code>, <code>Classical.choice</code>, and <code>Quot.sound</code>), with zero custom axioms. Checked by Lean 4, <code>nanoda</code>, and <code>con-ron</code>, with statements compared by <code>lake comparator</code> (standard and <code>--paranoid</code>).</p>
+<p>In 2023, Yann Bugeaud asked (Problem 1.5) for an explicit, sharp lower bound on linear forms in arbitrarily many $p$-adic logarithms with optimal rank dependence and without extraneous local congruence or multiplicative independence hypotheses. Dave Goel&#x27;s (2026) paper establishes a general $p$-adic exponent-lattice bound with rank factor $(C_0 r^{5/2})^r$, resolves Bugeaud&#x27;s Problem 1.5 unconditionally, proves the unified Archimedean complex-place counterpart, and deduces a uniform Diophantine exponent bound.</p>
+<h2>What the Lean proof establishes</h2>
+<p>All <strong>4 compared declarations</strong> in <code>RegistryChallenge.lean</code> are proved directly in Lean 4 (<code>v4.37.1</code>) using only Lean&#x27;s three standard axioms (<code>propext</code>, <code>Classical.choice</code>, and <code>Quot.sound</code>), with zero cited hypotheses, zero custom axioms, and zero external computer checks:</p>
+<ul><li><strong>General $p$-adic exponent-lattice bound (Theorem 1.1, <code>BugeaudPadicLogs.thm_padic_lattice</code>):</strong> Establishes the rank-uniform $p$-adic exponent-lattice lower bound with rank factor $(C_0 r^{5/2})^r$, combining saturated lattice-section reduction, isolated-zero Bézout multiplicity bounds, full row rank of the higher-rank derivative interpolation determinant, $p$-adic Taylor truncation, and the product formula.</li><li><strong>Unconditional resolution of Bugeaud&#x27;s Problem 1.5 (Theorem 1.2, <code>BugeaudPadicLogs.thm_bugeaud</code>):</strong> Proves both the main bound (1.4) and the refined bound (1.5) unconditionally, with no $p$-adic unit condition and no multiplicative independence hypothesis, via weighted-lattice rescaling, valuation/residue-kernel sublattice descent, and torsion handling.</li><li><strong>Archimedean complex-place counterpart (Theorem 1.3, <code>BugeaudPadicLogs.thm_complex</code>):</strong> Proves the unified complex-place exponent-lattice bound with rank factor $(C_0 r^{5/2})^r$ by lifting into an augmented rank-$(r+2)$ lattice with nonnegative triangular column transformations.</li><li><strong>Uniform Diophantine exponent bound (Corollary 1.4, <code>BugeaudPadicLogs.cor_diophantine</code>):</strong> Proves $q \le C_{\text{eff}} h^*(A) (\log p) \log(\log p)$ for $2^m + 6^n + 1 = A p^\ell y^q$ with prime $p \ge 5$, positive rational $A$, nonnegative integers $m, n, \ell$, and integers $y, q \ge 2$.</li></ul>
+<h2>Exact scope note &amp; third-party attribution</h2>
+<ul><li><strong>Effective computability predicate:</strong> All four compared propositions encode the numerical inequalities and the stated uniform dependencies of the positive constants $C_0$, $C_1$, and $C_{\text{eff}}$; effective computability of those constants (established in the paper) is not encoded as a separate predicate in the Lean propositions.</li><li><strong>Third-party attribution:</strong> Bundled under <code>BugeaudPadicLogs/External/</code> under the Apache License 2.0 (preserving original copyright and license headers) are Minkowski successive-minima modules authored by Samuel Schlesinger, Karn Seth, and Abdulrahman Diaa (<code>External/Minkowski/</code>) and graded algebra and $p$-adic series helpers adapted from Tau Ceti (<code>External/Algebra/</code>, <code>External/Padic/</code>); see <code>NOTICE</code> in the repository.</li></ul>
+<h2>Links</h2>
+<ul><li><strong>Preprint &amp; Permanent Record:</strong> <a href="https://mathpreprints.org/VSTTS.QSFKK/" target="_blank" rel="noopener noreferrer">Dave Goel (2026) — MathPreprints  TOK0 </a></li><li><strong>Lean Source (<code>main</code>):</strong> <a href="https://github.com/david44hello/paper_bugeaud_padic_logarithms/tree/main/lean" target="_blank" rel="noopener noreferrer">github.com/david44hello/paper_bugeaud_padic_logarithms/tree/main/lean</a></li></ul>
+              </div>
+            </section>
+          </div>
+
+          <aside class="record-sidebar">
+            <section class="side-card">
+              <h2>Verification Details</h2>
+              <dl class="identifier-list">
+                <div class="identifier-row"><dt>Published</dt><dd>Dec 25, 2026 (2026-12-25)</dd></div>
+<div class="identifier-row"><dt>Scope</dt><dd><strong>Full Lean 4 Proof · 4 Compared Statements</strong></dd></div>
+<div class="identifier-row"><dt>Paper</dt><dd><a href="../../../../VSTTS.QSFKK/">Bugeaud&#x27;s (2023) Problem on Linear Forms in Arbitrarily Many p-adic Logarithms Solved</a></dd></div>
+<div class="identifier-row"><dt>Master ID</dt><dd><a href="../../../../VSTTS.QSFKK/">VSTTS.QSFKK</a></dd></div>
+<div class="identifier-row"><dt>Paper Authors</dt><dd>Dave Goel</dd></div>
+<div class="identifier-row"><dt>Lean 4 Code</dt><dd><a href="https://github.com/david44hello/paper_bugeaud_padic_logarithms/tree/main/lean" target="_blank" rel="noopener noreferrer">david44hello/paper_bugeaud_padic_logarithms ↗</a></dd></div>
+<div class="identifier-row"><dt>Verification</dt><dd>Lean 4, nanoda &amp; con-ron · lake comparator · 4 compared statements · Lean&#x27;s 3 standard axioms only</dd></div>
+              </dl>
+              <div class="citation-actions">
+                <button class="btn btn-primary btn-sm" type="button" data-copy-text="https://mathpreprints.org/u/davegoel/lean/bugeaud-2023-linear-forms-padic-logarithms/">Copy Post URL</button>
+                <a class="btn btn-sm" href="../../../../u/davegoel/lean/">All Lean Posts</a>
+              </div>
+            </section>
+          </aside>
+        </div>
+      </article>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="shell site-footer-inner">
+      <span>Permanent URL: <a href="https://mathpreprints.org/u/davegoel/lean/bugeaud-2023-linear-forms-padic-logarithms/">https://mathpreprints.org/u/davegoel/lean/bugeaud-2023-linear-forms-padic-logarithms/</a></span>
+      <span><a href="../../../../u/davegoel/lean/feed.xml">RSS Feed</a> · Updated Dec 26, 2026</span>
+    </div>
+  </footer>
+
+  <script src="../../../../assets/app.js?v=56f8e504" defer></script>
+</body>
+</html>
