@@ -1,7 +1,7 @@
 {
   "site_name": "MathPreprints",
   "domain": "mathpreprints.org",
-  "generated_utc": "2026-12-27T13:25:23Z",
+  "generated_utc": "2026-12-27T13:27:01Z",
   "users": [
     {
       "username": "davegoel",
@@ -9,7 +9,7 @@
       "orcid": "0009-0008-7568-1943",
       "affiliation": "Independent",
       "hosting_mode": "hosted",
-      "paper_count": 552,
+      "paper_count": 553,
       "profile_path": "/u/davegoel/",
       "scholar_url": "https://scholar.google.com/citations?user=9O2t-MoAAAAJ",
       "arxiv_url": "https://arxiv.org/a/goel_d_2.html",
@@ -37,8 +37,172 @@
       "external_works": []
     }
   ],
-  "paper_count": 552,
+  "paper_count": 553,
   "papers": [
+    {
+      "master_id": "MDQGS.BHJBX",
+      "user": "davegoel",
+      "lifecycle_state": "ACTIVE",
+      "author": "Dave Goel",
+      "authors": [
+        {
+          "name": "Dave Goel",
+          "orcid": "0009-0008-7568-1943",
+          "handle": "davegoel"
+        }
+      ],
+      "orcid": "0009-0008-7568-1943",
+      "title": "Yang's (1991) Second Inequality Improves Uniformly for Dirichlet Eigenvalues in 2D and Higher, with Sharp-Order Yang I and Harrell–Stubbe Remainders",
+      "abstract": "We prove quantitative improvements to H. C. Yang's first and second universal inequalities for Dirichlet eigenvalues in every dimension $d\\ge2$, allowing nonnegative locally integrable potentials. For Yang's second inequality, we reduce the classical multiplier $1+4/d$ multiplying the arithmetic mean of the first $n$ eigenvalues by the explicit, rank- and domain-uniform constant $1/(900d^2)$ on every nonempty open set $\\Omega\\subset\\mathbb{R}^d$, using Dirichlet min-max values. For Yang's first inequality on every nonempty bounded open set $\\Omega\\subset\\mathbb{R}^d$, we prove a uniform remainder of optimal order: at any threshold $s$ above the first eigenvalue, the deficit normalized by $s$ times the first Riesz mean is at least $c_d N^{-1/d}$, where $N$ counts the eigenvalues strictly below $s$ and $c_d>0$ depends only on $d$. This yields a sharp-order remainder of order $n^{-1/d}$, in units of the squared arithmetic mean of the first $n$ eigenvalues, in the Harrell–Stubbe gap inequality at every rank $n\\ge1$, including repeated eigenvalues; cubes with zero potential show that both powers of $N$ and $n$ are optimal. The two proofs start from the same coordinate trace identities: Yang's second inequality is improved by comparing a weighted spectral kernel against an approximate Gaussian equation via a spectrally filtered mixed derivative, while the sharp-order remainder in Yang's first inequality follows from a local compactness and derivative-recovery argument on neighboring cubes. This work was done with the assistance of AI tools under the author's supervision and steer; the author takes full responsibility for all contents.",
+      "category": "Mathematics",
+      "discipline": "Mathematics",
+      "latest_version": "MV1",
+      "version_count": 1,
+      "first_date": "2026-12-27T13:25:41Z",
+      "latest_date": "2026-12-27T13:25:41Z",
+      "published_date": "2026-12-27",
+      "pdf_url": "https://mathpreprints.org/MDQGS.BHJBX/v1.pdf",
+      "versions": [
+        {
+          "orig_version": "v1",
+          "version": "MV1",
+          "earliest_utc": "2026-12-27 13:25 UTC",
+          "earliest_utc_iso": "2026-12-27T13:25:41Z",
+          "earliest_source": "Zenodo",
+          "date": "2026-12-27",
+          "pdf_url": "https://mathpreprints.org/MDQGS.BHJBX/v1.pdf",
+          "lean4": false,
+          "lean4_status": "none",
+          "note": "",
+          "zenodo_record_id": "25687398",
+          "zenodo_url": "https://zenodo.org/records/25687398",
+          "github_tag": "",
+          "github_tag_url": "https://github.com/david44hello/paper_yang_inequalities_uniform",
+          "hexagon_status": "NONE",
+          "palomar_id": "",
+          "platforms": {
+            "mathfolio": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://mathpreprints.org/MDQGS.BHJBX/mv1/",
+              "utc": "2026-12-27 13:26 UTC",
+              "has_pdf": true
+            },
+            "github": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://github.com/david44hello/paper_yang_inequalities_uniform",
+              "tag": "",
+              "utc": ""
+            },
+            "zenodo": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://zenodo.org/records/25687398",
+              "record_id": "25687398",
+              "doi": "10.5281/zenodo.25687398",
+              "version": "v1",
+              "utc": "2026-12-27 13:25 UTC"
+            },
+            "hexagon": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "version": "",
+              "utc": ""
+            },
+            "palomar": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "utc": ""
+            }
+          },
+          "version_slug": "mv1",
+          "authors": [
+            {
+              "name": "Dave Goel",
+              "orcid": "0009-0008-7568-1943",
+              "handle": "davegoel"
+            }
+          ],
+          "pdf_sha256": "0b34bb91402c98f999e1d4d78286d4f3565fc44f2266dc2409ed8633fd8ac3b7",
+          "pdf_bytes": 409080,
+          "proofs": {
+            "has_proofs": true,
+            "sha256sums_url": "https://mathpreprints.org/MDQGS.BHJBX/proofs/v1/SHA256SUMS.txt",
+            "tsr_url": "https://mathpreprints.org/MDQGS.BHJBX/proofs/v1/yang_inequalities_uniform_v1.pdf.tsr",
+            "tsr_sums_url": "https://mathpreprints.org/MDQGS.BHJBX/proofs/v1/SHA256SUMS.txt.tsr",
+            "ots_url": "https://mathpreprints.org/MDQGS.BHJBX/proofs/v1/yang_inequalities_uniform_v1.pdf.ots",
+            "ots_sums_url": "https://mathpreprints.org/MDQGS.BHJBX/proofs/v1/SHA256SUMS.txt.ots",
+            "proof_doc_url": "https://mathpreprints.org/MDQGS.BHJBX/proofs/v1/TIMESTAMP_PROOF.md",
+            "github_timestamps_url": "https://github.com/david44hello/paper_yang_inequalities_uniform/tree/main/timestamps/v1",
+            "files": [
+              "SHA256SUMS.txt",
+              "SHA256SUMS.txt.ots",
+              "SHA256SUMS.txt.tsr",
+              "TIMESTAMP_PROOF.md",
+              "TIMESTAMP_PROOF.txt",
+              "yang_inequalities_uniform_v1.pdf.ots",
+              "yang_inequalities_uniform_v1.pdf.tsr"
+            ]
+          }
+        }
+      ],
+      "mirrors": {
+        "master": {
+          "version": "MV1",
+          "url": "https://mathfolio.org/MDQGS.BHJBX",
+          "status": "Master",
+          "pdf_url": "https://mathpreprints.org/MDQGS.BHJBX/v1.pdf"
+        },
+        "zenodo": {
+          "version": "MV1",
+          "doi": "10.5281/zenodo.25687397",
+          "record_id": "25687398",
+          "url": "https://doi.org/10.5281/zenodo.25687397",
+          "status": "Live (MV1)"
+        },
+        "github": {
+          "repo": "david44hello/paper_yang_inequalities_uniform",
+          "version": "MV1",
+          "tag": "MV1",
+          "url": "https://github.com/david44hello/paper_yang_inequalities_uniform",
+          "status": "Live (MV1)"
+        },
+        "hexagon": {
+          "id": "",
+          "version": "",
+          "url": "",
+          "status": "Not on Hexagon"
+        },
+        "palomar": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "arxiv": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "lean4": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "summary": "",
+          "url": ""
+        },
+        "lean": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "url": ""
+        }
+      }
+    },
     {
       "master_id": "JXWRK.BWFMS",
       "user": "davegoel",
