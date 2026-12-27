@@ -1,7 +1,7 @@
 {
   "site_name": "MathPreprints",
   "domain": "mathpreprints.org",
-  "generated_utc": "2026-12-27T14:20:17Z",
+  "generated_utc": "2026-12-27T14:33:12Z",
   "users": [
     {
       "username": "davegoel",
@@ -50635,16 +50635,103 @@
       ],
       "orcid": "0009-0008-7568-1943",
       "title": "Newtonian Hard Spheres Generate Landau-Lifshitz Fluid Noise and Giant Temperature Fluctuations",
-      "abstract": "A gas of elastic hard spheres obeys Newton's laws and is random only at time zero. At equilibrium, its fluctuations are known to follow the fluctuating hydrodynamics of Landau and Lifshitz. We prove this for a gas with a slow flow and small temperature differences. In the limit of low density, as long as the Boltzmann equation has a regular solution, the phase-space fluctuations converge as random paths to a solution of the fluctuating Boltzmann equation. In successive limits of large volume and small Knudsen number, the fluctuations of the divergence-free momentum and of the temperature satisfy the Landau-Lifshitz equations around smooth solutions of the incompressible Navier-Stokes-Fourier equations. We also find the exact order of the error in the last limit. In a gas at rest with a temperature gradient, the temperature fluctuations become giant: for a wide temperature profile at late times, the excess of their spectrum over equilibrium grows like $|k|^{-4}$ at small wave vectors $k\\ne0$, as predicted in 1982, and vanishes for $k$ along the gradient. This work was done with the assistance of AI tools under the author's supervision and steer; the author takes full responsibility for all contents (with machine-checked Lean 4 proofs linked where applicable).",
+      "abstract": "A gas of elastic hard spheres obeys Newton's laws and is random only at time zero. At equilibrium, its fluctuations are known to follow the fluctuating hydrodynamics of Landau and Lifshitz. We prove this for a gas with a slow flow and small temperature differences. In the limit of low density, as long as the Boltzmann equation has a regular solution, the phase-space fluctuations converge as random paths to a solution of the fluctuating Boltzmann equation. In successive limits of large volume and small Knudsen number, the fluctuations of the divergence-free momentum and of the temperature satisfy the Landau-Lifshitz equations around smooth solutions of the incompressible Navier-Stokes-Fourier equations. We also find the exact order of the error in the last limit. In a gas at rest with a temperature gradient, the temperature fluctuations become giant: for a wide temperature profile at late times, the excess of their spectrum over equilibrium grows like |k|^{-4} at small wave vectors k != 0, as predicted in 1982, and vanishes for k along the gradient.",
       "category": "Mathematics",
       "discipline": "Mathematics",
-      "latest_version": "MV4",
-      "version_count": 4,
+      "latest_version": "MV5",
+      "version_count": 5,
       "first_date": "2026-12-20T05:42:08Z",
-      "latest_date": "2026-12-23T21:03:49Z",
+      "latest_date": "2026-12-27T14:30:30Z",
       "published_date": "2026-12-20",
-      "pdf_url": "https://mathpreprints.org/MLOAL.KXDAX/v4.pdf",
+      "pdf_url": "https://mathpreprints.org/MLOAL.KXDAX/v5.pdf",
       "versions": [
+        {
+          "orig_version": "v5",
+          "version": "MV5",
+          "earliest_utc": "2026-12-27 14:30 UTC",
+          "earliest_utc_iso": "2026-12-27T14:30:30Z",
+          "earliest_source": "Zenodo",
+          "date": "2026-12-27",
+          "pdf_url": "https://mathpreprints.org/MLOAL.KXDAX/v5.pdf",
+          "lean4": true,
+          "lean4_status": "verified",
+          "note": "",
+          "zenodo_record_id": "25688829",
+          "zenodo_url": "https://zenodo.org/records/25688829",
+          "github_tag": "v5",
+          "github_tag_url": "https://github.com/david44hello/paper_hard-sphere-landau-lifshitz-fluctuations/tree/v5",
+          "hexagon_status": "QUEUED",
+          "palomar_id": "PALOMAR-2026-12-22-000173",
+          "platforms": {
+            "mathfolio": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://mathpreprints.org/MLOAL.KXDAX/mv5/",
+              "utc": "2026-12-27 14:30 UTC",
+              "has_pdf": true
+            },
+            "github": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://github.com/david44hello/paper_hard-sphere-landau-lifshitz-fluctuations/tree/v5",
+              "tag": "v5",
+              "utc": ""
+            },
+            "zenodo": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://zenodo.org/records/25688829",
+              "record_id": "25688829",
+              "doi": "10.5281/zenodo.25688829",
+              "version": "v5",
+              "utc": "2026-12-27 14:30 UTC"
+            },
+            "hexagon": {
+              "present": false,
+              "status": "QUEUED",
+              "url": "https://hexagonmath.org/2612.06257",
+              "id": "2612.06257",
+              "version": "",
+              "utc": ""
+            },
+            "palomar": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://palomar-registry.org/entry?id=PALOMAR-2026-12-22-000173",
+              "id": "PALOMAR-2026-12-22-000173",
+              "utc": ""
+            }
+          },
+          "version_slug": "mv5",
+          "authors": [
+            {
+              "name": "Dave Goel",
+              "orcid": "0009-0008-7568-1943",
+              "handle": "davegoel"
+            }
+          ],
+          "pdf_sha256": "6bfab4be2075a64b62825c1a4f9c7600802ee1d741a228fdb6f6a56344fed56f",
+          "pdf_bytes": 2005429,
+          "proofs": {
+            "has_proofs": true,
+            "sha256sums_url": "https://mathpreprints.org/MLOAL.KXDAX/proofs/v5/SHA256SUMS.txt",
+            "tsr_url": "https://mathpreprints.org/MLOAL.KXDAX/proofs/v5/hard_sphere_landau_lifshitz_fluctuations_v5.pdf.tsr",
+            "tsr_sums_url": "https://mathpreprints.org/MLOAL.KXDAX/proofs/v5/SHA256SUMS.txt.tsr",
+            "ots_url": "https://mathpreprints.org/MLOAL.KXDAX/proofs/v5/hard_sphere_landau_lifshitz_fluctuations_v5.pdf.ots",
+            "ots_sums_url": "https://mathpreprints.org/MLOAL.KXDAX/proofs/v5/SHA256SUMS.txt.ots",
+            "proof_doc_url": "https://mathpreprints.org/MLOAL.KXDAX/proofs/v5/TIMESTAMP_PROOF.md",
+            "github_timestamps_url": "https://github.com/david44hello/paper_hard-sphere-landau-lifshitz-fluctuations/tree/main/timestamps/v5",
+            "files": [
+              "SHA256SUMS.txt",
+              "SHA256SUMS.txt.ots",
+              "SHA256SUMS.txt.tsr",
+              "TIMESTAMP_PROOF.md",
+              "TIMESTAMP_PROOF.txt",
+              "hard_sphere_landau_lifshitz_fluctuations_v5.pdf.ots",
+              "hard_sphere_landau_lifshitz_fluctuations_v5.pdf.tsr"
+            ]
+          }
+        },
         {
           "orig_version": "v4",
           "version": "MV4",
@@ -50652,7 +50739,7 @@
           "earliest_utc_iso": "2026-12-23T21:03:49Z",
           "earliest_source": "Zenodo",
           "date": "2026-12-23",
-          "pdf_url": "https://mathpreprints.org/MLOAL.KXDAX/v4.pdf",
+          "pdf_url": "https://zenodo.org/records/25580606/files/hard_sphere_landau_lifshitz_fluctuations_v4.pdf",
           "lean4": true,
           "lean4_status": "verified",
           "note": "",
@@ -50913,7 +51000,7 @@
           "earliest_utc_iso": "2026-12-20T05:42:08Z",
           "earliest_source": "Zenodo",
           "date": "2026-12-20",
-          "pdf_url": "https://zenodo.org/records/25439912/files/paper_215_v1.pdf",
+          "pdf_url": "https://mathpreprints.org/MLOAL.KXDAX/v1.pdf",
           "lean4": false,
           "lean4_status": "none",
           "note": "",
@@ -50996,24 +51083,24 @@
       ],
       "mirrors": {
         "master": {
-          "version": "MV4",
+          "version": "MV5",
           "url": "https://mathfolio.org/MLOAL.KXDAX",
           "status": "Master",
-          "pdf_url": "https://mathpreprints.org/MLOAL.KXDAX/v4.pdf"
+          "pdf_url": "https://mathpreprints.org/MLOAL.KXDAX/v5.pdf"
         },
         "zenodo": {
-          "version": "MV4",
+          "version": "MV5",
           "doi": "10.5281/zenodo.25439911",
-          "record_id": "25580606",
+          "record_id": "25688829",
           "url": "https://doi.org/10.5281/zenodo.25439911",
-          "status": "Live (MV4)"
+          "status": "Live (MV5)"
         },
         "github": {
           "repo": "david44hello/paper_hard-sphere-landau-lifshitz-fluctuations",
-          "version": "MV4",
-          "tag": "v4",
+          "version": "MV5",
+          "tag": "v5",
           "url": "https://github.com/david44hello/paper_hard-sphere-landau-lifshitz-fluctuations",
-          "status": "Live (MV4)"
+          "status": "Live (MV5)"
         },
         "hexagon": {
           "id": "2612.06257",
@@ -72559,16 +72646,87 @@
       ],
       "orcid": "0009-0008-7568-1943",
       "title": "Cosmic Clumpiness Range Narrows Without Guessing How Galaxies Behave",
-      "abstract": "Weak-lensing surveys infer a matter-clustering amplitude S_8 that lies 2–3σ below the value inferred from the cosmic microwave background (CMB), but these analyses model galaxy intrinsic alignments (IA) and galaxy bias with low-dimensional parametric templates. We ask which constraints on the matter-power amplitude survive, at a fixed background expansion history, when every parametric IA and bias model is dropped and only positive semidefiniteness (PSD) of the three-dimensional matter–IA–galaxy cross-spectral matrices is imposed. We prove five theorems. Zero-IA cosmic shear forms a closed, pointed convex cone that contains the predictions of every nonnegative matter power spectrum on the analyzed radial range, including arbitrary baryonic feedback, and its finite polyhedral inner approximations yield Farkas-type test statistics with Gaussian concentration bounds. Fixed-template profiles in the matter-power amplitude A are convex semidefinite programs: 2×2 blocks for cosmic shear, with a closed-form dual and, for noiseless pure-shear data under an explicit pointedness hypothesis, quartic local and quadratic global loss walls; and 3×3 blocks for joint shear, galaxy–galaxy lensing and clustering (3×2pt), where opposing Cauchy–Schwarz constraints pinch the amplitude under strict lens–source separation and IA-free CMB lensing adds exact lower bounds. The PSD structure persists on the curved sky without the Limber approximation, and in disjoint tomographic bins the foreground IA contamination of the cross-bin spectra has rank at most 2B−3 at each multipole, however it varies in redshift. Applied to DES Y3, KiDS-1000, HSC Y1 and DES Y1 data with matched Monte Carlo calibration, the nonparametric 3×2pt program narrows the DES Y3 95% reference-threshold region for the linear amplitude proxy S_{8,lin} from [0.525, 0.821] (cosmic shear alone) to [0.772, 0.816], a factor of 6.8. We also find that the KiDS-1000 covariance in a public reanalysis archive is rank-deficient (rank 135 of 270) and replace it with the full-rank official release.",
+      "abstract": "Weak-lensing surveys often infer a matter-clustering amplitude S_8 lying 1.5–3σ below the cosmic microwave background value, yet standard pipelines assume parametric galaxy intrinsic-alignment (IA) and galaxy-bias templates. At a fixed expansion history and redshift distributions, we drop all parametric IA and bias models and impose finite-block positive semidefiniteness (PSD) of the three-dimensional matter–IA–galaxy cross-spectra. Five theorems establish the zero-IA pure-shear convex cone (covering arbitrary nonnegative matter spectra and baryonic feedback), convex fixed-template semidefinite programs for cosmic shear and joint 3×2pt with conditional two-sided walls and CMB-lensing lower bounds, curved-sky non-Limber operator PSD, and Stage-IV foreground-IA ranks. Applied to DES Y3, KiDS-1000, HSC Y1, and DES Y1 with matched Monte Carlo calibration, nonparametric 3×2pt narrows the DES Y3 95% benchmark region for the linear amplitude proxy S_{8,lin} from [0.525, 0.821] (cosmic shear) to [0.772, 0.816], a factor of 6.8, while uncovering and replacing a rank-135/270 KiDS-1000 covariance in a public reanalysis archive.",
       "category": "math-ph — Mathematical Physics",
       "discipline": "Physics & Science",
-      "latest_version": "MV4",
-      "version_count": 4,
+      "latest_version": "MV5",
+      "version_count": 5,
       "first_date": "2026-12-17T21:51:34Z",
-      "latest_date": "2026-12-25T20:15:19Z",
+      "latest_date": "2026-12-27T14:25:22Z",
       "published_date": "2026-12-17",
-      "pdf_url": "https://mathpreprints.org/IZMTH.HGATF/v4.pdf",
+      "pdf_url": "https://mathpreprints.org/IZMTH.HGATF/v5.pdf",
       "versions": [
+        {
+          "orig_version": "v5",
+          "version": "MV5",
+          "earliest_utc": "2026-12-27 14:25 UTC",
+          "earliest_utc_iso": "2026-12-27T14:25:22Z",
+          "earliest_source": "Zenodo",
+          "date": "2026-12-27",
+          "pdf_url": "https://mathpreprints.org/IZMTH.HGATF/v5.pdf",
+          "lean4": true,
+          "lean4_status": "verified",
+          "note": "",
+          "zenodo_record_id": "25688831",
+          "zenodo_url": "https://zenodo.org/records/25688831",
+          "github_tag": "v5",
+          "github_tag_url": "https://github.com/david44hello/paper_block-psd-intrinsic-alignment-weak-lensing/tree/v5",
+          "hexagon_status": "MODERATION",
+          "palomar_id": "",
+          "platforms": {
+            "mathfolio": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://mathpreprints.org/IZMTH.HGATF/mv5/",
+              "utc": "2026-12-27 14:25 UTC",
+              "has_pdf": true
+            },
+            "github": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://github.com/david44hello/paper_block-psd-intrinsic-alignment-weak-lensing/tree/v5",
+              "tag": "v5",
+              "utc": ""
+            },
+            "zenodo": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://zenodo.org/records/25688831",
+              "record_id": "25688831",
+              "doi": "10.5281/zenodo.25688831",
+              "version": "v5",
+              "utc": "2026-12-27 14:25 UTC"
+            },
+            "hexagon": {
+              "present": false,
+              "status": "MODERATION",
+              "url": "https://hexagonmath.org/2612.04532",
+              "id": "2612.04532",
+              "version": "",
+              "utc": ""
+            },
+            "palomar": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "utc": ""
+            }
+          },
+          "version_slug": "mv5",
+          "authors": [
+            {
+              "name": "Dave Goel",
+              "orcid": "0009-0008-7568-1943",
+              "handle": "davegoel"
+            }
+          ],
+          "pdf_sha256": "aa0e53ebaed7090637f0627850e1fa79352f3dbc60d809093d4c56ffb6fc25f2",
+          "pdf_bytes": 742499,
+          "proofs": {
+            "has_proofs": false
+          }
+        },
         {
           "orig_version": "v4",
           "version": "MV4",
@@ -72576,7 +72734,7 @@
           "earliest_utc_iso": "2026-12-25T20:15:19Z",
           "earliest_source": "Zenodo",
           "date": "2026-12-25",
-          "pdf_url": "https://mathpreprints.org/IZMTH.HGATF/v4.pdf",
+          "pdf_url": "https://zenodo.org/records/25639718/files/block_psd_intrinsic_alignment_weak_lensing_v4.pdf",
           "lean4": true,
           "lean4_status": "verified",
           "note": "",
@@ -72837,7 +72995,7 @@
           "earliest_utc_iso": "2026-12-17T21:51:34Z",
           "earliest_source": "Zenodo",
           "date": "2026-12-17",
-          "pdf_url": "https://zenodo.org/records/25325013/files/paper_S038_v1_49d01d0a.pdf",
+          "pdf_url": "https://mathpreprints.org/IZMTH.HGATF/v1.pdf",
           "lean4": false,
           "lean4_status": "none",
           "note": "",
@@ -72904,24 +73062,24 @@
       ],
       "mirrors": {
         "master": {
-          "version": "MV4",
+          "version": "MV5",
           "url": "https://mathfolio.org/IZMTH.HGATF",
           "status": "Master",
-          "pdf_url": "https://mathpreprints.org/IZMTH.HGATF/v4.pdf"
+          "pdf_url": "https://mathpreprints.org/IZMTH.HGATF/v5.pdf"
         },
         "zenodo": {
-          "version": "MV4",
+          "version": "MV5",
           "doi": "10.5281/zenodo.25325012",
-          "record_id": "25639718",
+          "record_id": "25688831",
           "url": "https://doi.org/10.5281/zenodo.25325012",
-          "status": "Live (MV4)"
+          "status": "Live (MV5)"
         },
         "github": {
           "repo": "david44hello/paper_block-psd-intrinsic-alignment-weak-lensing",
-          "version": "MV4",
-          "tag": "v4",
+          "version": "MV5",
+          "tag": "v5",
           "url": "https://github.com/david44hello/paper_block-psd-intrinsic-alignment-weak-lensing",
-          "status": "Live (MV4)"
+          "status": "Live (MV5)"
         },
         "hexagon": {
           "id": "2612.04532",
