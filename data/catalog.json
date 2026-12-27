@@ -1,7 +1,7 @@
 {
   "site_name": "MathPreprints",
   "domain": "mathpreprints.org",
-  "generated_utc": "2026-12-27T20:32:32Z",
+  "generated_utc": "2026-12-27T20:47:52Z",
   "users": [
     {
       "username": "davegoel",
@@ -7145,16 +7145,103 @@
       ],
       "orcid": "0009-0008-7568-1943",
       "title": "No Defect-Free Periodic Texture Beats Escape into the Third Dimension in Nematic Capillaries with Suitable Elastic Constants",
-      "abstract": "The elastic energy of a nematic liquid crystal has different constants for splay, twist and bend, and many sharp results on its defects are known only when the constants are equal. We construct an explicit calibration for unequal constants: after a divergence is added, the energy density is bounded from below, point by point, by a topological flux. This has three main consequences. First, it gives a short proof, without Cartesian currents, of the least energy of a pair of opposite point defects, which Giaquinta, Modica and Souček found in 1990, and it gives an explicit lower bound for every finite system of point defects. Second, in a cylindrical capillary the textures that escape into the third dimension, a mechanism found by Cladis and Kléman and by Meyer, minimize the energy among all three-dimensional textures that are periodic along the axis and free of defects, and not only among the axisymmetric ones. This holds for strong perpendicular anchoring if the splay constant is at most the twist constant, and for strong circular anchoring if it is at least the twist constant. Third, shifting the saddle-splay term gives sufficient conditions, on domains of any shape, for the stability of the uniform state in a magnetic field. We also treat colloidal particles of any genus, defect cores of finite size and chiral solitons. For flowing nematics with all six Leslie viscosities we split the viscous dissipation into independent modes and bound the dissipation and the enstrophy that a stationary active flow between no-slip walls can sustain. For two standard nematics the bound on the enstrophy is more than four times smaller than the one that uses only the smallest viscosity. This work was done with the assistance of AI tools under the author's supervision and steer; the author takes full responsibility for all contents.",
+      "abstract": "The elastic energy of a nematic liquid crystal has different constants for splay, twist and bend, and many sharp results on its defects are known only when the constants are equal. We construct an explicit calibration for unequal constants: after a divergence is added, the energy density is bounded from below, point by point, by a topological flux. This has three main consequences. First, it gives a short proof, without Cartesian currents, of the least energy of a pair of opposite point defects, which Giaquinta, Modica and Souček found in 1990, and it gives an explicit lower bound for every finite system of point defects. Second, in a cylindrical capillary the textures that escape into the third dimension, a mechanism found by Cladis and Kléman and by Meyer, minimize the energy among all three-dimensional textures that are periodic along the axis and free of defects, and not only among the axisymmetric ones. This holds for strong perpendicular anchoring if the splay constant is at most the twist constant, and for strong circular anchoring if it is at least the twist constant. Third, shifting the saddle-splay term gives sufficient conditions, on domains of any shape, for the stability of the uniform state in a magnetic field. We also treat colloidal particles of any genus, defect cores of finite size and chiral solitons. For flowing nematics with all six Leslie viscosities we split the viscous dissipation into independent modes and bound the dissipation and the enstrophy that a stationary active flow between no-slip walls can sustain. For two standard nematics the bound on the enstrophy is more than four times smaller than the one that uses only the smallest viscosity. Lean source link (when available): https://github.com/david44hello/paper_escaped_nematic_textures/tree/main/lean This work was done with the assistance of AI tools under the author's supervision and steer; the author takes full responsibility for all contents (with machine-checked Lean 4 proofs linked where applicable).",
       "category": "Liquid Crystals / Soft Matter Physics / Topological Field Theory / Nematohydrodynamics",
       "discipline": "Physics & Science",
-      "latest_version": "MV1",
-      "version_count": 1,
+      "latest_version": "MV2",
+      "version_count": 2,
       "first_date": "2026-12-26T21:30:21Z",
-      "latest_date": "2026-12-26T21:30:21Z",
+      "latest_date": "2026-12-27T20:45:23Z",
       "published_date": "2026-12-26",
-      "pdf_url": "https://mathpreprints.org/XLZKR.GQNHG/v1.pdf",
+      "pdf_url": "https://mathpreprints.org/XLZKR.GQNHG/v2.pdf",
       "versions": [
+        {
+          "orig_version": "v2",
+          "version": "MV2",
+          "earliest_utc": "2026-12-27 20:45 UTC",
+          "earliest_utc_iso": "2026-12-27T20:45:23Z",
+          "earliest_source": "Zenodo",
+          "date": "2026-12-27",
+          "pdf_url": "https://mathpreprints.org/XLZKR.GQNHG/v2.pdf",
+          "lean4": true,
+          "lean4_status": "verified",
+          "note": "",
+          "zenodo_record_id": "25697381",
+          "zenodo_url": "https://zenodo.org/records/25697381",
+          "github_tag": "v2",
+          "github_tag_url": "https://github.com/david44hello/paper_escaped_nematic_textures/tree/v2",
+          "hexagon_status": "QUEUED",
+          "palomar_id": "",
+          "platforms": {
+            "mathfolio": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://mathpreprints.org/XLZKR.GQNHG/mv2/",
+              "utc": "2026-12-27 20:45 UTC",
+              "has_pdf": true
+            },
+            "github": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://github.com/david44hello/paper_escaped_nematic_textures/tree/v2",
+              "tag": "v2",
+              "utc": ""
+            },
+            "zenodo": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://zenodo.org/records/25697381",
+              "record_id": "25697381",
+              "doi": "10.5281/zenodo.25697381",
+              "version": "v2",
+              "utc": "2026-12-27 20:45 UTC"
+            },
+            "hexagon": {
+              "present": false,
+              "status": "QUEUED",
+              "url": "",
+              "id": "",
+              "version": "",
+              "utc": ""
+            },
+            "palomar": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "utc": ""
+            }
+          },
+          "version_slug": "mv2",
+          "authors": [
+            {
+              "name": "Dave Goel",
+              "orcid": "0009-0008-7568-1943",
+              "handle": "davegoel"
+            }
+          ],
+          "pdf_sha256": "61d92df0f117cd50103fb866afcb36b81feffbb5712e658c999a6c632d9febab",
+          "pdf_bytes": 814890,
+          "proofs": {
+            "has_proofs": true,
+            "sha256sums_url": "https://mathpreprints.org/XLZKR.GQNHG/proofs/v2/SHA256SUMS.txt",
+            "tsr_url": "https://mathpreprints.org/XLZKR.GQNHG/proofs/v2/escaped_nematic_textures_and_calibrations_v2.pdf.tsr",
+            "tsr_sums_url": "https://mathpreprints.org/XLZKR.GQNHG/proofs/v2/SHA256SUMS.txt.tsr",
+            "ots_url": "https://mathpreprints.org/XLZKR.GQNHG/proofs/v2/escaped_nematic_textures_and_calibrations_v2.pdf.ots",
+            "ots_sums_url": "https://mathpreprints.org/XLZKR.GQNHG/proofs/v2/SHA256SUMS.txt.ots",
+            "proof_doc_url": "https://mathpreprints.org/XLZKR.GQNHG/proofs/v2/TIMESTAMP_PROOF.md",
+            "github_timestamps_url": "https://github.com/david44hello/paper_escaped_nematic_textures/tree/main/timestamps/v2",
+            "files": [
+              "SHA256SUMS.txt",
+              "SHA256SUMS.txt.ots",
+              "SHA256SUMS.txt.tsr",
+              "TIMESTAMP_PROOF.md",
+              "TIMESTAMP_PROOF.txt",
+              "escaped_nematic_textures_and_calibrations_v2.pdf.ots",
+              "escaped_nematic_textures_and_calibrations_v2.pdf.tsr"
+            ]
+          }
+        },
         {
           "orig_version": "v1",
           "version": "MV1",
@@ -7245,24 +7332,24 @@
       ],
       "mirrors": {
         "master": {
-          "version": "MV1",
+          "version": "MV2",
           "url": "https://mathfolio.org/XLZKR.GQNHG",
           "status": "Master",
-          "pdf_url": "https://mathpreprints.org/XLZKR.GQNHG/v1.pdf"
+          "pdf_url": "https://mathpreprints.org/XLZKR.GQNHG/v2.pdf"
         },
         "zenodo": {
-          "version": "MV1",
+          "version": "MV2",
           "doi": "10.5281/zenodo.25667732",
-          "record_id": "25667733",
+          "record_id": "25697381",
           "url": "https://doi.org/10.5281/zenodo.25667732",
-          "status": "Live (MV1)"
+          "status": "Live (MV2)"
         },
         "github": {
           "repo": "david44hello/paper_escaped_nematic_textures",
-          "version": "MV1",
-          "tag": "MV1",
+          "version": "MV2",
+          "tag": "v2",
           "url": "https://github.com/david44hello/paper_escaped_nematic_textures",
-          "status": "Live (MV1)"
+          "status": "Live (MV2)"
         },
         "hexagon": {
           "id": "",
@@ -7281,17 +7368,17 @@
           "status": ""
         },
         "lean4": {
-          "status": "NONE",
-          "verified": false,
-          "label": "",
-          "summary": "",
-          "url": ""
+          "status": "VERIFIED",
+          "verified": true,
+          "label": "Lean 4",
+          "summary": "Lean 4 verified (43 checked statements)",
+          "url": "https://github.com/david44hello/paper_escaped_nematic_textures"
         },
         "lean": {
-          "status": "NONE",
-          "verified": false,
-          "label": "",
-          "url": ""
+          "status": "VERIFIED",
+          "verified": true,
+          "label": "Lean 4 verified (43 checked statements)",
+          "url": "https://github.com/david44hello/paper_escaped_nematic_textures"
         }
       }
     },
@@ -20004,7 +20091,7 @@
           "earliest_utc_iso": "2026-12-25T19:53:02Z",
           "earliest_source": "Zenodo",
           "date": "2026-12-25",
-          "pdf_url": "https://mathpreprints.org/HJXHM.JJGFK/v1.pdf",
+          "pdf_url": "https://zenodo.org/records/25639317/files/3d_pipe_poiseuille_stability_v1.pdf",
           "lean4": false,
           "lean4_status": "none",
           "note": "",
