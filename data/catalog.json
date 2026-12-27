@@ -1,7 +1,7 @@
 {
   "site_name": "MathPreprints",
   "domain": "mathpreprints.org",
-  "generated_utc": "2026-12-27T09:33:13Z",
+  "generated_utc": "2026-12-27T09:46:43Z",
   "users": [
     {
       "username": "davegoel",
@@ -13609,7 +13609,7 @@
           "zenodo_url": "https://zenodo.org/records/25679119",
           "github_tag": "v2",
           "github_tag_url": "https://github.com/david44hello/paper_3d_elastic_adhesion_laws/tree/v2",
-          "hexagon_status": "QUEUED",
+          "hexagon_status": "NONE",
           "palomar_id": "",
           "platforms": {
             "mathfolio": {
@@ -13637,7 +13637,7 @@
             },
             "hexagon": {
               "present": false,
-              "status": "QUEUED",
+              "status": "NONE",
               "url": "",
               "id": "",
               "version": "",
@@ -39391,7 +39391,23 @@
           "pdf_sha256": "1101915962de013615ec14514780b7b73c4a376b1cf8555f85fbae8eb05427d4",
           "pdf_bytes": 750539,
           "proofs": {
-            "has_proofs": false
+            "has_proofs": true,
+            "sha256sums_url": "https://mathpreprints.org/OFZYG.PKUCT/proofs/v3/SHA256SUMS.txt",
+            "tsr_url": "https://mathpreprints.org/OFZYG.PKUCT/proofs/v3/integral_mumford_tate_arithmetic_brauer_groups_v3.pdf.tsr",
+            "tsr_sums_url": "https://mathpreprints.org/OFZYG.PKUCT/proofs/v3/SHA256SUMS.txt.tsr",
+            "ots_url": "https://mathpreprints.org/OFZYG.PKUCT/proofs/v3/integral_mumford_tate_arithmetic_brauer_groups_v3.pdf.ots",
+            "ots_sums_url": "https://mathpreprints.org/OFZYG.PKUCT/proofs/v3/SHA256SUMS.txt.ots",
+            "proof_doc_url": "https://mathpreprints.org/OFZYG.PKUCT/proofs/v3/TIMESTAMP_PROOF.md",
+            "github_timestamps_url": "https://github.com/david44hello/paper_integral-mumford-tate-arithmetic-brauer-groups/tree/main/timestamps/v3",
+            "files": [
+              "SHA256SUMS.txt",
+              "SHA256SUMS.txt.ots",
+              "SHA256SUMS.txt.tsr",
+              "TIMESTAMP_PROOF.md",
+              "TIMESTAMP_PROOF.txt",
+              "integral_mumford_tate_arithmetic_brauer_groups_v3.pdf.ots",
+              "integral_mumford_tate_arithmetic_brauer_groups_v3.pdf.tsr"
+            ]
           }
         },
         {
@@ -39488,7 +39504,7 @@
           "earliest_utc_iso": "2026-12-20T17:31:07Z",
           "earliest_source": "Zenodo",
           "date": "2026-12-20",
-          "pdf_url": "https://mathpreprints.org/OFZYG.PKUCT/v1.pdf",
+          "pdf_url": "https://zenodo.org/records/25458407/files/integral_mumford_tate_arithmetic_brauer_groups_v1.pdf",
           "lean4": false,
           "lean4_status": "none",
           "note": "",
@@ -50147,16 +50163,103 @@
       ],
       "orcid": "0009-0008-7568-1943",
       "title": "Tate-Shafarevich Groups Break the Quadratic Law in Extreme Elliptic Curve Twists",
-      "abstract": "Fix an elliptic curve E over Q. Over all rank-zero quadratic twists E_d of fundamental discriminant 0 < |d| <= X, without coprimality restrictions, we determine up to constant factors all mixed nonnegative real moments (including every positive fractional power) of the central L-value L(E_d, 1) and the normalized Tate-Shafarevich order #Sha(E_d/Q)/sqrt(|d|). For every convex combination of their logarithms, we also prove matching two-sided upper-tail bounds on the number of twists exceeding a threshold from one predicted standard deviation up to any fixed multiple of log log X above the predicted center, retaining the inverse-deviation prefactor throughout. While the large-deviation rate for log L(E_d, 1) is quadratic, the rate for log(#Sha(E_d/Q)/sqrt(|d|)) is strictly nonquadratic because of local Tamagawa factors governed by the splitting of the two-torsion polynomial. These estimates are two-sided up to constant factors; exact leading constants, a complete distribution law, and rank-one twists remain open. The proof uses the recently announced Riemann hypothesis for rational elliptic curves and the rank-zero Birch and Swinnerton-Dyer formula, comparing unweighted and central-value-weighted counts on bounded intervals of prime sums via a backwards block-by-block localized transfer lemma.",
+      "abstract": "Fix an elliptic curve E over Q. Over all rank-zero quadratic twists E_d of fundamental discriminant 0 < |d| <= X, without coprimality restrictions, we determine up to constant factors all mixed nonnegative real moments (including every positive fractional power) of the central L-value L(E_d, 1) and the normalized Tate-Shafarevich order #Sha(E_d/Q)/sqrt(|d|). For every convex combination of their logarithms, we also prove matching two-sided upper-tail bounds on the number of twists exceeding a threshold from one predicted standard deviation up to any fixed multiple of log log X above the predicted center, retaining the inverse-deviation prefactor throughout. While the large-deviation rate for log L(E_d, 1) is quadratic, the rate for log(#Sha(E_d/Q)/sqrt(|d|)) is strictly nonquadratic because of local Tamagawa factors governed by the splitting of the two-torsion polynomial. These estimates are two-sided up to constant factors; exact leading constants, a complete distribution law, and rank-one twists remain open. The proof uses the recently announced Riemann hypothesis for rational elliptic curves and the rank-zero Birch and Swinnerton-Dyer formula, comparing unweighted and central-value-weighted counts on bounded intervals of prime sums via a backwards block-by-block localized transfer lemma. Lean source link (when available): https://github.com/david44hello/paper_tate-shafarevich-quadratic-twist-tails/tree/main/lean This work was done with the assistance of AI tools under the author's supervision and steer; the author takes full responsibility for all contents.",
       "category": "Mathematics",
       "discipline": "Mathematics",
-      "latest_version": "MV1",
-      "version_count": 1,
+      "latest_version": "MV2",
+      "version_count": 2,
       "first_date": "2026-12-20T03:58:05Z",
-      "latest_date": "2026-12-20T03:58:05Z",
+      "latest_date": "2026-12-27T09:45:32Z",
       "published_date": "2026-12-20",
-      "pdf_url": "https://mathpreprints.org/THZUX.MOCPA/v1.pdf",
+      "pdf_url": "https://mathpreprints.org/THZUX.MOCPA/v2.pdf",
       "versions": [
+        {
+          "orig_version": "v2",
+          "version": "MV2",
+          "earliest_utc": "2026-12-27 09:45 UTC",
+          "earliest_utc_iso": "2026-12-27T09:45:32Z",
+          "earliest_source": "Zenodo",
+          "date": "2026-12-27",
+          "pdf_url": "https://mathpreprints.org/THZUX.MOCPA/v2.pdf",
+          "lean4": true,
+          "lean4_status": "partial",
+          "note": "",
+          "zenodo_record_id": "25680626",
+          "zenodo_url": "https://zenodo.org/records/25680626",
+          "github_tag": "v2",
+          "github_tag_url": "https://github.com/david44hello/paper_tate-shafarevich-quadratic-twist-tails/tree/v2",
+          "hexagon_status": "NONE",
+          "palomar_id": "",
+          "platforms": {
+            "mathfolio": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://mathpreprints.org/THZUX.MOCPA/mv2/",
+              "utc": "2026-12-27 09:45 UTC",
+              "has_pdf": true
+            },
+            "github": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://github.com/david44hello/paper_tate-shafarevich-quadratic-twist-tails/tree/v2",
+              "tag": "v2",
+              "utc": ""
+            },
+            "zenodo": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://zenodo.org/records/25680626",
+              "record_id": "25680626",
+              "doi": "10.5281/zenodo.25680626",
+              "version": "v2",
+              "utc": "2026-12-27 09:45 UTC"
+            },
+            "hexagon": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "version": "",
+              "utc": ""
+            },
+            "palomar": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "utc": ""
+            }
+          },
+          "version_slug": "mv2",
+          "authors": [
+            {
+              "name": "Dave Goel",
+              "orcid": "0009-0008-7568-1943",
+              "handle": "davegoel"
+            }
+          ],
+          "pdf_sha256": "d5a09307620fc46f3d6442c347a0dc7debac8a3d530e23f8b2bd2f0a8013cb3b",
+          "pdf_bytes": 460888,
+          "proofs": {
+            "has_proofs": true,
+            "sha256sums_url": "https://mathpreprints.org/THZUX.MOCPA/proofs/v2/SHA256SUMS.txt",
+            "tsr_url": "https://mathpreprints.org/THZUX.MOCPA/proofs/v2/tate_shafarevich_quadratic_twist_tails_v2.pdf.tsr",
+            "tsr_sums_url": "https://mathpreprints.org/THZUX.MOCPA/proofs/v2/SHA256SUMS.txt.tsr",
+            "ots_url": "https://mathpreprints.org/THZUX.MOCPA/proofs/v2/tate_shafarevich_quadratic_twist_tails_v2.pdf.ots",
+            "ots_sums_url": "https://mathpreprints.org/THZUX.MOCPA/proofs/v2/SHA256SUMS.txt.ots",
+            "proof_doc_url": "https://mathpreprints.org/THZUX.MOCPA/proofs/v2/TIMESTAMP_PROOF.md",
+            "github_timestamps_url": "https://github.com/david44hello/paper_tate-shafarevich-quadratic-twist-tails/tree/main/timestamps/v2",
+            "files": [
+              "SHA256SUMS.txt",
+              "SHA256SUMS.txt.ots",
+              "SHA256SUMS.txt.tsr",
+              "TIMESTAMP_PROOF.md",
+              "TIMESTAMP_PROOF.txt",
+              "tate_shafarevich_quadratic_twist_tails_v2.pdf.ots",
+              "tate_shafarevich_quadratic_twist_tails_v2.pdf.tsr"
+            ]
+          }
+        },
         {
           "orig_version": "v1",
           "version": "MV1",
@@ -50165,8 +50268,8 @@
           "earliest_source": "Zenodo",
           "date": "2026-12-20",
           "pdf_url": "https://mathpreprints.org/THZUX.MOCPA/v1.pdf",
-          "lean4": true,
-          "lean4_status": "partial",
+          "lean4": false,
+          "lean4_status": "none",
           "note": "",
           "zenodo_record_id": "25437589",
           "zenodo_url": "https://zenodo.org/records/25437589",
@@ -50247,24 +50350,24 @@
       ],
       "mirrors": {
         "master": {
-          "version": "MV1",
+          "version": "MV2",
           "url": "https://mathfolio.org/THZUX.MOCPA",
           "status": "Master",
-          "pdf_url": "https://mathpreprints.org/THZUX.MOCPA/v1.pdf"
+          "pdf_url": "https://mathpreprints.org/THZUX.MOCPA/v2.pdf"
         },
         "zenodo": {
-          "version": "MV1",
+          "version": "MV2",
           "doi": "10.5281/zenodo.25437588",
-          "record_id": "25437589",
+          "record_id": "25680626",
           "url": "https://doi.org/10.5281/zenodo.25437588",
-          "status": "Live (MV1)"
+          "status": "Live (MV2)"
         },
         "github": {
           "repo": "david44hello/paper_tate-shafarevich-quadratic-twist-tails",
-          "version": "MV1",
-          "tag": "v1",
+          "version": "MV2",
+          "tag": "v2",
           "url": "https://github.com/david44hello/paper_tate-shafarevich-quadratic-twist-tails",
-          "status": "Live (MV1)"
+          "status": "Live (MV2)"
         },
         "hexagon": {
           "id": "",
@@ -51484,7 +51587,23 @@
           "pdf_sha256": "0e2a9d221ef41e324dc97b67a9e2514944287a8020c6d9bef7cda2add2deab85",
           "pdf_bytes": 451187,
           "proofs": {
-            "has_proofs": false
+            "has_proofs": true,
+            "sha256sums_url": "https://mathpreprints.org/WEUNJ.PXCZB/proofs/v4/SHA256SUMS.txt",
+            "tsr_url": "https://mathpreprints.org/WEUNJ.PXCZB/proofs/v4/geometric_breuil_mezard_potentially_crystalline_v4.pdf.tsr",
+            "tsr_sums_url": "https://mathpreprints.org/WEUNJ.PXCZB/proofs/v4/SHA256SUMS.txt.tsr",
+            "ots_url": "https://mathpreprints.org/WEUNJ.PXCZB/proofs/v4/geometric_breuil_mezard_potentially_crystalline_v4.pdf.ots",
+            "ots_sums_url": "https://mathpreprints.org/WEUNJ.PXCZB/proofs/v4/SHA256SUMS.txt.ots",
+            "proof_doc_url": "https://mathpreprints.org/WEUNJ.PXCZB/proofs/v4/TIMESTAMP_PROOF.md",
+            "github_timestamps_url": "https://github.com/david44hello/paper_geometric-breuil-mezard-potentially-crystalline/tree/main/timestamps/v4",
+            "files": [
+              "SHA256SUMS.txt",
+              "SHA256SUMS.txt.ots",
+              "SHA256SUMS.txt.tsr",
+              "TIMESTAMP_PROOF.md",
+              "TIMESTAMP_PROOF.txt",
+              "geometric_breuil_mezard_potentially_crystalline_v4.pdf.ots",
+              "geometric_breuil_mezard_potentially_crystalline_v4.pdf.tsr"
+            ]
           }
         },
         {
@@ -51668,7 +51787,7 @@
           "earliest_utc_iso": "2026-12-20T01:02:05Z",
           "earliest_source": "Zenodo",
           "date": "2026-12-20",
-          "pdf_url": "https://mathpreprints.org/WEUNJ.PXCZB/v1.pdf",
+          "pdf_url": "https://zenodo.org/records/25434124/files/paper_176_v1.pdf",
           "lean4": false,
           "lean4_status": "none",
           "note": "",
@@ -61885,16 +62004,103 @@
       ],
       "orcid": "0009-0008-7568-1943",
       "title": "One Symplectic Member Forces Strong Irreducibility at Almost Every Prime in Rank Six",
-      "abstract": "Let F be a number field and consider a six-dimensional compatible system of Galois representations of G_F. If one member has connected derived action the standard representation of Sp₆, I prove that the members above a set of rational primes of natural density one are strongly irreducible. The same holds for SO₆ when one regular cubic attached to the system is irreducible, which is automatic in several natural cases. Regular weak compatibility then also gives residual irreducibility on G_{F(ζ_ℓ)} for a set of primes ℓ of Dirichlet density one. If one member has connected derived action SL₂ ⊗ SO₃, a spinor test gives a dichotomy: either all but finitely many members are strongly irreducible, or the completely split primes admitting even one irreducible member have upper Dirichlet density zero. Over an imaginary quadratic field the first alternative always holds. Its proof uses a two-prime potential automorphy argument, which also shows that the planes and triples of a rank-five cuspidal representation with partition 2 + 3 over an imaginary quadratic field form regular weakly compatible systems, with pure and potentially automorphic planes.",
+      "abstract": "Let F be a number field and consider a six-dimensional compatible system of Galois representations of G_F. If one member has connected derived action the standard representation of Sp₆, I prove that the members above a set of rational primes of natural density one are strongly irreducible. The same holds for SO₆ when one regular cubic attached to the system is irreducible, which is automatic in several natural cases. Regular weak compatibility then also gives residual irreducibility on G_{F(ζ_ℓ)} for a set of primes ℓ of Dirichlet density one. If one member has connected derived action SL₂ ⊗ SO₃, a spinor test gives a dichotomy: either all but finitely many members are strongly irreducible, or the completely split primes admitting even one irreducible member have upper Dirichlet density zero. Over an imaginary quadratic field the first alternative always holds. Its proof uses a two-prime potential automorphy argument, which also shows that the planes and triples of a rank-five cuspidal representation with partition 2 + 3 over an imaginary quadratic field form regular weakly compatible systems, with pure and potentially automorphic planes. Lean source link (when available): https://github.com/david44hello/paper_rank6-symplectic-member-strong-irreducibility/tree/main/lean This work was done with the assistance of AI tools under the author's supervision and steer; the author takes full responsibility for all contents.",
       "category": "Mathematics",
       "discipline": "Mathematics",
-      "latest_version": "MV1",
-      "version_count": 1,
+      "latest_version": "MV2",
+      "version_count": 2,
       "first_date": "2026-12-17T22:06:40Z",
-      "latest_date": "2026-12-17T22:06:40Z",
+      "latest_date": "2026-12-27T09:40:24Z",
       "published_date": "2026-12-17",
-      "pdf_url": "https://mathpreprints.org/LKAOT.VNLDZ/v1.pdf",
+      "pdf_url": "https://mathpreprints.org/LKAOT.VNLDZ/v2.pdf",
       "versions": [
+        {
+          "orig_version": "v2",
+          "version": "MV2",
+          "earliest_utc": "2026-12-27 09:40 UTC",
+          "earliest_utc_iso": "2026-12-27T09:40:24Z",
+          "earliest_source": "Zenodo",
+          "date": "2026-12-27",
+          "pdf_url": "https://mathpreprints.org/LKAOT.VNLDZ/v2.pdf",
+          "lean4": true,
+          "lean4_status": "partial",
+          "note": "",
+          "zenodo_record_id": "25680613",
+          "zenodo_url": "https://zenodo.org/records/25680613",
+          "github_tag": "v2",
+          "github_tag_url": "https://github.com/david44hello/paper_rank6-symplectic-member-strong-irreducibility/tree/v2",
+          "hexagon_status": "NONE",
+          "palomar_id": "",
+          "platforms": {
+            "mathfolio": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://mathpreprints.org/LKAOT.VNLDZ/mv2/",
+              "utc": "2026-12-27 09:40 UTC",
+              "has_pdf": true
+            },
+            "github": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://github.com/david44hello/paper_rank6-symplectic-member-strong-irreducibility/tree/v2",
+              "tag": "v2",
+              "utc": ""
+            },
+            "zenodo": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://zenodo.org/records/25680613",
+              "record_id": "25680613",
+              "doi": "10.5281/zenodo.25680613",
+              "version": "v2",
+              "utc": "2026-12-27 09:40 UTC"
+            },
+            "hexagon": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "version": "",
+              "utc": ""
+            },
+            "palomar": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "utc": ""
+            }
+          },
+          "version_slug": "mv2",
+          "authors": [
+            {
+              "name": "Dave Goel",
+              "orcid": "0009-0008-7568-1943",
+              "handle": "davegoel"
+            }
+          ],
+          "pdf_sha256": "a3f565a285a3550f3e9f6b43ead8d905252c32a7f8becd084f2d2c1c8f6d9fa7",
+          "pdf_bytes": 534192,
+          "proofs": {
+            "has_proofs": true,
+            "sha256sums_url": "https://mathpreprints.org/LKAOT.VNLDZ/proofs/v2/SHA256SUMS.txt",
+            "tsr_url": "https://mathpreprints.org/LKAOT.VNLDZ/proofs/v2/rank6_symplectic_member_strong_irreducibility_v2.pdf.tsr",
+            "tsr_sums_url": "https://mathpreprints.org/LKAOT.VNLDZ/proofs/v2/SHA256SUMS.txt.tsr",
+            "ots_url": "https://mathpreprints.org/LKAOT.VNLDZ/proofs/v2/rank6_symplectic_member_strong_irreducibility_v2.pdf.ots",
+            "ots_sums_url": "https://mathpreprints.org/LKAOT.VNLDZ/proofs/v2/SHA256SUMS.txt.ots",
+            "proof_doc_url": "https://mathpreprints.org/LKAOT.VNLDZ/proofs/v2/TIMESTAMP_PROOF.md",
+            "github_timestamps_url": "https://github.com/david44hello/paper_rank6-symplectic-member-strong-irreducibility/tree/main/timestamps/v2",
+            "files": [
+              "SHA256SUMS.txt",
+              "SHA256SUMS.txt.ots",
+              "SHA256SUMS.txt.tsr",
+              "TIMESTAMP_PROOF.md",
+              "TIMESTAMP_PROOF.txt",
+              "rank6_symplectic_member_strong_irreducibility_v2.pdf.ots",
+              "rank6_symplectic_member_strong_irreducibility_v2.pdf.tsr"
+            ]
+          }
+        },
         {
           "orig_version": "v1",
           "version": "MV1",
@@ -61903,8 +62109,8 @@
           "earliest_source": "Zenodo",
           "date": "2026-12-17",
           "pdf_url": "https://mathpreprints.org/LKAOT.VNLDZ/v1.pdf",
-          "lean4": true,
-          "lean4_status": "partial",
+          "lean4": false,
+          "lean4_status": "none",
           "note": "",
           "zenodo_record_id": "25327809",
           "zenodo_url": "https://zenodo.org/records/25327809",
@@ -61979,24 +62185,24 @@
       ],
       "mirrors": {
         "master": {
-          "version": "MV1",
+          "version": "MV2",
           "url": "https://mathfolio.org/LKAOT.VNLDZ",
           "status": "Master",
-          "pdf_url": "https://mathpreprints.org/LKAOT.VNLDZ/v1.pdf"
+          "pdf_url": "https://mathpreprints.org/LKAOT.VNLDZ/v2.pdf"
         },
         "zenodo": {
-          "version": "MV1",
+          "version": "MV2",
           "doi": "10.5281/zenodo.25327808",
-          "record_id": "25327809",
+          "record_id": "25680613",
           "url": "https://doi.org/10.5281/zenodo.25327808",
-          "status": "Live (MV1)"
+          "status": "Live (MV2)"
         },
         "github": {
           "repo": "david44hello/paper_rank6-symplectic-member-strong-irreducibility",
-          "version": "MV1",
-          "tag": "v1",
+          "version": "MV2",
+          "tag": "v2",
           "url": "https://github.com/david44hello/paper_rank6-symplectic-member-strong-irreducibility",
-          "status": "Live (MV1)"
+          "status": "Live (MV2)"
         },
         "hexagon": {
           "id": "",
@@ -63180,17 +63386,104 @@
         }
       ],
       "orcid": "0009-0008-7568-1943",
-      "title": "Kuznetsov and Smirnov's (2021) Conjecture Proved for the E6 Adjoint Variety",
-      "abstract": "Let X = E_6/P_2 be the adjoint homogeneous variety of type E_6, a Fano variety of dimension 21 and index 11 whose Grothendieck group has rank 72. We construct a full exceptional collection of 72 equivariant vector bundles on X. This is the first full exceptional collection on E_6/P_2, and the first on any simply-laced exceptional adjoint variety. Sixty-six of these bundles form an Aut(X)-invariant rectangular Lefschetz collection: one block of six bundles (the structure sheaf, the rank-22 extension T̃_X of the tangent bundle by O_X, the two rank-6 bundles S^{ω_1}, S^{ω_6}, and their symmetric squares), twisted by O_X(t) for 0 ≤ t ≤ 10. The other six objects are rank-56 bundles. We then prove that the residual category R of this Lefschetz collection is equivalent to D^b(E_6), the derived category of representations of a Dynkin quiver of type E_6. Its induced polarization satisfies τ_R^6 ≅ σ^*[11], where σ is the outer involution, and its Serre functor satisfies S_R^{12} ≅ [10]. This proves Conjecture 1.8 of Kuznetsov and Smirnov for type E_6, the first open exceptional simply-laced case. Fullness is proved by covering X with zero loci of non-degenerate sections of S^{ω_1}, each isomorphic to F_4/P_1, on which Smirnov's full exceptional collection is available. Elementary steps of the proofs are verified in Lean (https://github.com/david44hello/paper_exceptional-collections-e6-adjoint-grassmannian).",
+      "title": "Kuznetsov and Smirnov's (2021) Conjecture Proven for the E6 Adjoint Variety",
+      "abstract": "Let X = E_6/P_2 be the adjoint homogeneous variety of type E_6, a Fano variety of dimension 21 and index 11 whose Grothendieck group has rank 72. We construct a full exceptional collection of 72 equivariant vector bundles on X. This is the first full exceptional collection on E_6/P_2, and the first on any simply-laced exceptional adjoint variety. Sixty-six of these bundles form an Aut(X)-invariant rectangular Lefschetz collection: one block of six bundles (the structure sheaf, the rank-22 extension T̃_X of the tangent bundle by O_X, the two rank-6 bundles S^{ω_1}, S^{ω_6}, and their symmetric squares), twisted by O_X(t) for 0 ≤ t ≤ 10. The other six objects are rank-56 bundles. We then prove that the residual category R of this Lefschetz collection is equivalent to D^b(E_6), the derived category of representations of a Dynkin quiver of type E_6. Its induced polarization satisfies τ_R^6 ≅ σ^*[11], where σ is the outer involution, and its Serre functor satisfies S_R^{12} ≅ [10]. This proves Conjecture 1.8 of Kuznetsov and Smirnov for type E_6, the first open exceptional simply-laced case. Fullness is proved by covering X with zero loci of non-degenerate sections of S^{ω_1}, each isomorphic to F_4/P_1, on which Smirnov's full exceptional collection is available. Lean source link (when available): https://github.com/david44hello/paper_exceptional-collections-e6-adjoint-grassmannian/tree/main/lean This work was done with the assistance of AI tools under the author's supervision and steer; the author takes full responsibility for all contents.",
       "category": "Mathematics",
       "discipline": "Mathematics",
-      "latest_version": "MV1",
-      "version_count": 1,
+      "latest_version": "MV2",
+      "version_count": 2,
       "first_date": "2026-12-17T22:03:05Z",
-      "latest_date": "2026-12-17T22:03:05Z",
+      "latest_date": "2026-12-27T09:35:23Z",
       "published_date": "2026-12-17",
-      "pdf_url": "https://mathpreprints.org/YDGGW.OQGML/v1.pdf",
+      "pdf_url": "https://mathpreprints.org/YDGGW.OQGML/v2.pdf",
       "versions": [
+        {
+          "orig_version": "v2",
+          "version": "MV2",
+          "earliest_utc": "2026-12-27 09:35 UTC",
+          "earliest_utc_iso": "2026-12-27T09:35:23Z",
+          "earliest_source": "Zenodo",
+          "date": "2026-12-27",
+          "pdf_url": "https://mathpreprints.org/YDGGW.OQGML/v2.pdf",
+          "lean4": true,
+          "lean4_status": "partial",
+          "note": "",
+          "zenodo_record_id": "25680587",
+          "zenodo_url": "https://zenodo.org/records/25680587",
+          "github_tag": "v2",
+          "github_tag_url": "https://github.com/david44hello/paper_exceptional-collections-e6-adjoint-grassmannian/tree/v2",
+          "hexagon_status": "NONE",
+          "palomar_id": "",
+          "platforms": {
+            "mathfolio": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://mathpreprints.org/YDGGW.OQGML/mv2/",
+              "utc": "2026-12-27 09:35 UTC",
+              "has_pdf": true
+            },
+            "github": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://github.com/david44hello/paper_exceptional-collections-e6-adjoint-grassmannian/tree/v2",
+              "tag": "v2",
+              "utc": ""
+            },
+            "zenodo": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://zenodo.org/records/25680587",
+              "record_id": "25680587",
+              "doi": "10.5281/zenodo.25680587",
+              "version": "v2",
+              "utc": "2026-12-27 09:35 UTC"
+            },
+            "hexagon": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "version": "",
+              "utc": ""
+            },
+            "palomar": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "utc": ""
+            }
+          },
+          "version_slug": "mv2",
+          "authors": [
+            {
+              "name": "Dave Goel",
+              "orcid": "0009-0008-7568-1943",
+              "handle": "davegoel"
+            }
+          ],
+          "pdf_sha256": "db407240150a232bd5bb1330209f864790e31ebb7a36700a952b04317ac74fa1",
+          "pdf_bytes": 729824,
+          "proofs": {
+            "has_proofs": true,
+            "sha256sums_url": "https://mathpreprints.org/YDGGW.OQGML/proofs/v2/SHA256SUMS.txt",
+            "tsr_url": "https://mathpreprints.org/YDGGW.OQGML/proofs/v2/exceptional_collections_e6_adjoint_grassmannian_v2.pdf.tsr",
+            "tsr_sums_url": "https://mathpreprints.org/YDGGW.OQGML/proofs/v2/SHA256SUMS.txt.tsr",
+            "ots_url": "https://mathpreprints.org/YDGGW.OQGML/proofs/v2/exceptional_collections_e6_adjoint_grassmannian_v2.pdf.ots",
+            "ots_sums_url": "https://mathpreprints.org/YDGGW.OQGML/proofs/v2/SHA256SUMS.txt.ots",
+            "proof_doc_url": "https://mathpreprints.org/YDGGW.OQGML/proofs/v2/TIMESTAMP_PROOF.md",
+            "github_timestamps_url": "https://github.com/david44hello/paper_exceptional-collections-e6-adjoint-grassmannian/tree/main/timestamps/v2",
+            "files": [
+              "SHA256SUMS.txt",
+              "SHA256SUMS.txt.ots",
+              "SHA256SUMS.txt.tsr",
+              "TIMESTAMP_PROOF.md",
+              "TIMESTAMP_PROOF.txt",
+              "exceptional_collections_e6_adjoint_grassmannian_v2.pdf.ots",
+              "exceptional_collections_e6_adjoint_grassmannian_v2.pdf.tsr"
+            ]
+          }
+        },
         {
           "orig_version": "v1",
           "version": "MV1",
@@ -63199,8 +63492,8 @@
           "earliest_source": "Zenodo",
           "date": "2026-12-17",
           "pdf_url": "https://mathpreprints.org/YDGGW.OQGML/v1.pdf",
-          "lean4": true,
-          "lean4_status": "partial",
+          "lean4": false,
+          "lean4_status": "none",
           "note": "",
           "zenodo_record_id": "25328340",
           "zenodo_url": "https://zenodo.org/records/25328340",
@@ -63275,24 +63568,24 @@
       ],
       "mirrors": {
         "master": {
-          "version": "MV1",
+          "version": "MV2",
           "url": "https://mathfolio.org/YDGGW.OQGML",
           "status": "Master",
-          "pdf_url": "https://mathpreprints.org/YDGGW.OQGML/v1.pdf"
+          "pdf_url": "https://mathpreprints.org/YDGGW.OQGML/v2.pdf"
         },
         "zenodo": {
-          "version": "MV1",
+          "version": "MV2",
           "doi": "10.5281/zenodo.25328339",
-          "record_id": "25328340",
+          "record_id": "25680587",
           "url": "https://doi.org/10.5281/zenodo.25328339",
-          "status": "Live (MV1)"
+          "status": "Live (MV2)"
         },
         "github": {
           "repo": "david44hello/paper_exceptional-collections-e6-adjoint-grassmannian",
-          "version": "MV1",
-          "tag": "v1",
+          "version": "MV2",
+          "tag": "v2",
           "url": "https://github.com/david44hello/paper_exceptional-collections-e6-adjoint-grassmannian",
-          "status": "Live (MV1)"
+          "status": "Live (MV2)"
         },
         "hexagon": {
           "id": "",
@@ -64909,7 +65202,7 @@
           "earliest_utc_iso": "2026-12-17T22:00:29Z",
           "earliest_source": "Zenodo",
           "date": "2026-12-17",
-          "pdf_url": "https://mathpreprints.org/HQNAS.EJVEL/v1.pdf",
+          "pdf_url": "https://zenodo.org/records/25325288/files/paper_102-3M_v1_384eace2.pdf",
           "lean4": false,
           "lean4_status": "none",
           "note": "",
@@ -115921,7 +116214,7 @@
           "zenodo_url": "https://zenodo.org/records/25548848",
           "github_tag": "v4",
           "github_tag_url": "https://github.com/david44hello/paper_goluskin-bottom-heat-loss-conjecture/tree/v4",
-          "hexagon_status": "QUEUED",
+          "hexagon_status": "MODERATION",
           "palomar_id": "",
           "platforms": {
             "mathfolio": {
@@ -115949,7 +116242,7 @@
             },
             "hexagon": {
               "present": false,
-              "status": "QUEUED",
+              "status": "MODERATION",
               "url": "https://hexagonmath.org/2612.01598",
               "id": "2612.01598",
               "version": "",
@@ -136749,7 +137042,7 @@
           "zenodo_url": "https://zenodo.org/records/25521350",
           "github_tag": "v4",
           "github_tag_url": "https://github.com/david44hello/paper_bermond-1978-conjecture-cartesian-products/tree/v4",
-          "hexagon_status": "QUEUED",
+          "hexagon_status": "MODERATION",
           "palomar_id": "PALOMAR-2026-12-05-000024",
           "platforms": {
             "mathfolio": {
@@ -136777,7 +137070,7 @@
             },
             "hexagon": {
               "present": false,
-              "status": "QUEUED",
+              "status": "MODERATION",
               "url": "https://hexagonmath.org/2612.00350",
               "id": "2612.00350",
               "version": "",
