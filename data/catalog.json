@@ -1,7 +1,7 @@
 {
   "site_name": "MathPreprints",
   "domain": "mathpreprints.org",
-  "generated_utc": "2026-12-27T13:27:01Z",
+  "generated_utc": "2026-12-27T13:48:01Z",
   "users": [
     {
       "username": "davegoel",
@@ -8492,16 +8492,103 @@
       ],
       "orcid": "0009-0008-7568-1943",
       "title": "High-Dimensional Drums of Any Shape Obey Pólya's (1954) Conjecture at Every Tone up to a Superexponential Rank",
-      "abstract": "Pólya conjectured in 1954 that every Dirichlet eigenvalue of a domain in R^d is at least the value that Weyl's law predicts from its rank and the volume of the domain. We prove this with strict inequality for every open set of finite positive volume and every rank up to (1.825√d)^d, when d exceeds a threshold independent of the set. The proof uses operator-valued Lieb–Thirring inequalities and monotonicity of normalized Riesz means to reduce the count to heat traces on random sections, and samples a Brownian bridge at finitely many times. For 1 ≤ p < d, move a uniformly random point of U by finitely many centered jointly Gaussian displacements in a uniformly random p-plane, with covariance blocks Q_ij I_p in orthonormal coordinates, where plane and displacements are chosen independently of the point. The probability that all moved points lie in U is at most that for the equal-volume ball, for every open U of finite positive volume, if and only if rank Q ≤ d. In large dimensions, combining the general bound with Neumann cuts in four directions gives the range (cd)^d for bounded convex domains, with an absolute constant c > 0, and (c√(dm))^d for bounded open sets whose parallel sections of dimension 1 ≤ m < d are convex or empty almost everywhere. We also study the infimum of the volumes of open sets with at least j eigenvalues not exceeding one. Pólya's conjecture bounds it below by (2π)^d j/ω_d, where ω_d is the volume of the unit ball. In every dimension d ≥ 2 we prove that it increases from j to j+1 by at least c_d j^(−(d−1)/2), where c_d > 0 depends only on d. Hence at fixed volume the infimum of the (j+1)st eigenvalue is strictly larger than that of the jth. We assume neither existence nor regularity of optimal sets. This work was done with the assistance of AI tools under the author's supervision and steer; the author takes full responsibility for all contents.",
+      "abstract": "Pólya conjectured in 1954 that every Dirichlet eigenvalue of a domain in R^d is at least the value that Weyl's law predicts from its rank and the volume of the domain. We prove this with strict inequality for every open set of finite positive volume and every rank up to (1.825√d)^d, when d exceeds a threshold independent of the set. The proof uses operator-valued Lieb–Thirring inequalities and monotonicity of normalized Riesz means to reduce the count to heat traces on random sections, and samples a Brownian bridge at finitely many times. For 1 ≤ p < d, move a uniformly random point of U by finitely many centered jointly Gaussian displacements in a uniformly random p-plane, with covariance blocks Q_ij I_p in orthonormal coordinates, where plane and displacements are chosen independently of the point. The probability that all moved points lie in U is at most that for the equal-volume ball, for every open U of finite positive volume, if and only if rank Q ≤ d. In large dimensions, combining the general bound with Neumann cuts in four directions gives the range (cd)^d for bounded convex domains, with an absolute constant c > 0, and (c√(dm))^d for bounded open sets whose parallel sections of dimension 1 ≤ m < d are convex or empty almost everywhere. We also study the infimum of the volumes of open sets with at least j eigenvalues not exceeding one. Pólya's conjecture bounds it below by (2π)^d j/ω_d, where ω_d is the volume of the unit ball. In every dimension d ≥ 2 we prove that it increases from j to j+1 by at least c_d j^(−(d−1)/2), where c_d > 0 depends only on d. Hence at fixed volume the infimum of the (j+1)st eigenvalue is strictly larger than that of the jth. We assume neither existence nor regularity of optimal sets. Lean source link (when available): https://github.com/david44hello/paper_polya_initial_ranks_high_dimension/tree/main/lean This work was done with the assistance of AI tools under the author's supervision and steer; the author takes full responsibility for all contents.",
       "category": "Mathematics",
       "discipline": "Mathematics",
-      "latest_version": "MV2",
-      "version_count": 2,
+      "latest_version": "MV3",
+      "version_count": 3,
       "first_date": "2026-12-26T10:35:29Z",
-      "latest_date": "2026-12-27T06:50:19Z",
+      "latest_date": "2026-12-27T13:45:22Z",
       "published_date": "2026-12-26",
-      "pdf_url": "https://mathpreprints.org/LTHJV.NZZDV/v2.pdf",
+      "pdf_url": "https://mathpreprints.org/LTHJV.NZZDV/v3.pdf",
       "versions": [
+        {
+          "orig_version": "v3",
+          "version": "MV3",
+          "earliest_utc": "2026-12-27 13:45 UTC",
+          "earliest_utc_iso": "2026-12-27T13:45:22Z",
+          "earliest_source": "Zenodo",
+          "date": "2026-12-27",
+          "pdf_url": "https://mathpreprints.org/LTHJV.NZZDV/v3.pdf",
+          "lean4": true,
+          "lean4_status": "partial",
+          "note": "",
+          "zenodo_record_id": "25688167",
+          "zenodo_url": "https://zenodo.org/records/25688167",
+          "github_tag": "v3",
+          "github_tag_url": "https://github.com/david44hello/paper_polya_initial_ranks_high_dimension/tree/v3",
+          "hexagon_status": "QUEUED",
+          "palomar_id": "",
+          "platforms": {
+            "mathfolio": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://mathpreprints.org/LTHJV.NZZDV/mv3/",
+              "utc": "2026-12-27 13:45 UTC",
+              "has_pdf": true
+            },
+            "github": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://github.com/david44hello/paper_polya_initial_ranks_high_dimension/tree/v3",
+              "tag": "v3",
+              "utc": ""
+            },
+            "zenodo": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://zenodo.org/records/25688167",
+              "record_id": "25688167",
+              "doi": "10.5281/zenodo.25688167",
+              "version": "v3",
+              "utc": "2026-12-27 13:45 UTC"
+            },
+            "hexagon": {
+              "present": false,
+              "status": "QUEUED",
+              "url": "",
+              "id": "",
+              "version": "",
+              "utc": ""
+            },
+            "palomar": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "utc": ""
+            }
+          },
+          "version_slug": "mv3",
+          "authors": [
+            {
+              "name": "Dave Goel",
+              "orcid": "0009-0008-7568-1943",
+              "handle": "davegoel"
+            }
+          ],
+          "pdf_sha256": "8824125ca3816e74ffcba4b752e160ca81cbf73afef3371f8dc1c9a5014e260e",
+          "pdf_bytes": 528398,
+          "proofs": {
+            "has_proofs": true,
+            "sha256sums_url": "https://mathpreprints.org/LTHJV.NZZDV/proofs/v3/SHA256SUMS.txt",
+            "tsr_url": "https://mathpreprints.org/LTHJV.NZZDV/proofs/v3/polya_initial_ranks_high_dimension_v3.pdf.tsr",
+            "tsr_sums_url": "https://mathpreprints.org/LTHJV.NZZDV/proofs/v3/SHA256SUMS.txt.tsr",
+            "ots_url": "https://mathpreprints.org/LTHJV.NZZDV/proofs/v3/polya_initial_ranks_high_dimension_v3.pdf.ots",
+            "ots_sums_url": "https://mathpreprints.org/LTHJV.NZZDV/proofs/v3/SHA256SUMS.txt.ots",
+            "proof_doc_url": "https://mathpreprints.org/LTHJV.NZZDV/proofs/v3/TIMESTAMP_PROOF.md",
+            "github_timestamps_url": "https://github.com/david44hello/paper_polya_initial_ranks_high_dimension/tree/main/timestamps/v3",
+            "files": [
+              "SHA256SUMS.txt",
+              "SHA256SUMS.txt.ots",
+              "SHA256SUMS.txt.tsr",
+              "TIMESTAMP_PROOF.md",
+              "TIMESTAMP_PROOF.txt",
+              "polya_initial_ranks_high_dimension_v3.pdf.ots",
+              "polya_initial_ranks_high_dimension_v3.pdf.tsr"
+            ]
+          }
+        },
         {
           "orig_version": "v2",
           "version": "MV2",
@@ -8509,9 +8596,9 @@
           "earliest_utc_iso": "2026-12-27T06:50:19Z",
           "earliest_source": "Zenodo",
           "date": "2026-12-27",
-          "pdf_url": "https://mathpreprints.org/LTHJV.NZZDV/v2.pdf",
-          "lean4": true,
-          "lean4_status": "partial",
+          "pdf_url": "https://zenodo.org/records/25677791/files/polya_initial_ranks_high_dimension_v2.pdf",
+          "lean4": false,
+          "lean4_status": "none",
           "note": "",
           "zenodo_record_id": "25677791",
           "zenodo_url": "https://zenodo.org/records/25677791",
@@ -8596,7 +8683,7 @@
           "earliest_utc_iso": "2026-12-26T10:35:29Z",
           "earliest_source": "Zenodo",
           "date": "2026-12-26",
-          "pdf_url": "https://zenodo.org/records/25653674/files/polya_initial_ranks_high_dimension_v1.pdf",
+          "pdf_url": "https://mathpreprints.org/LTHJV.NZZDV/v1.pdf",
           "lean4": false,
           "lean4_status": "none",
           "note": "",
@@ -8679,24 +8766,24 @@
       ],
       "mirrors": {
         "master": {
-          "version": "MV2",
+          "version": "MV3",
           "url": "https://mathfolio.org/LTHJV.NZZDV",
           "status": "Master",
-          "pdf_url": "https://mathpreprints.org/LTHJV.NZZDV/v2.pdf"
+          "pdf_url": "https://mathpreprints.org/LTHJV.NZZDV/v3.pdf"
         },
         "zenodo": {
-          "version": "MV2",
+          "version": "MV3",
           "doi": "10.5281/zenodo.25653673",
-          "record_id": "25677791",
+          "record_id": "25688167",
           "url": "https://doi.org/10.5281/zenodo.25653673",
-          "status": "Live (MV2)"
+          "status": "Live (MV3)"
         },
         "github": {
           "repo": "david44hello/paper_polya_initial_ranks_high_dimension",
-          "version": "MV2",
-          "tag": "v2",
+          "version": "MV3",
+          "tag": "v3",
           "url": "https://github.com/david44hello/paper_polya_initial_ranks_high_dimension",
-          "status": "Live (MV2)"
+          "status": "Live (MV3)"
         },
         "hexagon": {
           "id": "",

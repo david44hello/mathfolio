@@ -309,20 +309,20 @@ main {
 .user-list-divider {
   display: flex;
   align-items: center;
-  gap: 14px;
-  margin: 12px 0 2px;
-  color: var(--muted);
-  font-family: var(--font-sans);
-  font-size: 13.5px;
-  font-weight: 500;
-  letter-spacing: 0.01em;
+  gap: 16px;
+  margin: 22px 0 14px;
+  color: var(--ink-soft);
+  font-family: var(--font-serif);
+  font-size: 17px;
+  font-weight: 600;
+  letter-spacing: 0.005em;
 }
 
 .user-list-divider::before,
 .user-list-divider::after {
   content: "";
   flex: 1 1 auto;
-  height: 1px;
+  height: 1.5px;
   background: var(--line-strong);
 }
 
