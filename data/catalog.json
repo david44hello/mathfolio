@@ -1,7 +1,7 @@
 {
   "site_name": "MathPreprints",
   "domain": "mathpreprints.org",
-  "generated_utc": "2026-12-27T19:53:00Z",
+  "generated_utc": "2026-12-27T20:18:01Z",
   "users": [
     {
       "username": "davegoel",
@@ -9,7 +9,7 @@
       "orcid": "0009-0008-7568-1943",
       "affiliation": "Independent",
       "hosting_mode": "hosted",
-      "paper_count": 564,
+      "paper_count": 565,
       "profile_path": "/u/davegoel/",
       "scholar_url": "https://scholar.google.com/citations?user=9O2t-MoAAAAJ",
       "arxiv_url": "https://arxiv.org/a/goel_d_2.html",
@@ -37,8 +37,172 @@
       "external_works": []
     }
   ],
-  "paper_count": 564,
+  "paper_count": 565,
   "papers": [
+    {
+      "master_id": "ZPJWQ.FKXWM",
+      "user": "davegoel",
+      "lifecycle_state": "ACTIVE",
+      "author": "Dave Goel",
+      "authors": [
+        {
+          "name": "Dave Goel",
+          "orcid": "0009-0008-7568-1943",
+          "handle": "davegoel"
+        }
+      ],
+      "orcid": "0009-0008-7568-1943",
+      "title": "Absorbing All Incoming Single-Frequency Sound Kills 3D Acoustic Trapping Stiffness for Any Passive Object",
+      "abstract": "We establish five unified three-dimensional theorems bounding monochromatic passive acoustic scattering (valid non-perturbatively at all $ka \\in (0,\\infty)$ in Theorems 1, 2A, 3, and 4, and in the leading-order Rayleigh Gor'kov limit in Theorem 2B) and prescribed-forcing reduced viscothermal streaming models at arbitrary streaming Reynolds numbers $\\mathrm{Re}_s \\in [0,\\infty)$ (Theorem 5). Sharpness statements in Theorems 1, 2A, and 3 hold within the abstract passive scattering-channel class ($\\tilde{S}^\\dagger\\tilde{S}\\le I$). First, for any passive $L$-multipole scatterer supported on complete azimuthal blocks in a single-angle non-diffracting conical or Bessel beam of half-cone angle $\\beta$ and minimum active azimuthal order $m_{\\min}$, pulling is impossible below $\\beta_c(L,m_{\\min}) = \\arccos \\xi_{L+1}^{(m_{\\min})}$ (recovering $\\beta_c(1,0) = \\arccos(1/\\sqrt{3}) \\approx 54.74^\\circ < 60^\\circ$), breaking axisymmetry in vortex beams by opening active channels down to $m_{\\min}=0$ (e.g., $W=V_L$) lowers this necessary threshold to $\\beta_c(L,0)$, and a passive trust-region secular law bounds the maximum pulling force. Second, for arbitrary passive 3D scatterers at all $ka \\in (0,\\infty)$ in any finite-power $L^2(S^2)$ field, an exact operator-commutator Jacobian yields the sharp Pythagorean stiffness–curl trade-off $(\\nabla\\cdot\\mathbf{F})^2 + |\\nabla\\times\\mathbf{F}|^2 \\le (2k/c_0)^2 P_{\\mathrm{in}}(P_{\\mathrm{in}}-P_{\\mathrm{abs}})$, a companion Frobenius budget, and coherent-perfect-absorber anti-trapping ($P_{\\mathrm{abs}}(\\mathbf{0})=P_{\\mathrm{in}} \\implies J(\\mathbf{0})=0$). In the Rayleigh Gor'kov limit, the trapping Hessian of any finite-power Herglotz array reduces strictly to the $16$ modes $\\ell \\le 3$: for $f_2 > 0$ and $f_1/f_2 \\in [r_-, r_+]$, circularly polarized $(\\ell=1,3)$ vortex traps attain the global $16$-mode isotropic ceiling ($+23.19\\%$ over pure dipole) and beat every real pressure-node standing wave ($a_0 = 0$) by $(7+\\sqrt{105})/(7+\\sqrt{70}) \\approx 1.1224$; for density-matched particles ($f_2=0, f_1>0$), no $K \\succ 0$ 3D trap exists at any pressure node, no local minimum exists at any nonzero pressure point of a real...",
+      "category": "Acoustics / Continuum Wave Physics / Fluid Mechanics / Viscothermal Acoustic Streaming",
+      "discipline": "Physics & Science",
+      "latest_version": "MV1",
+      "version_count": 1,
+      "first_date": "2026-12-27T20:15:24Z",
+      "latest_date": "2026-12-27T20:15:24Z",
+      "published_date": "2026-12-27",
+      "pdf_url": "https://mathpreprints.org/ZPJWQ.FKXWM/v1.pdf",
+      "versions": [
+        {
+          "orig_version": "v1",
+          "version": "MV1",
+          "earliest_utc": "2026-12-27 20:15 UTC",
+          "earliest_utc_iso": "2026-12-27T20:15:24Z",
+          "earliest_source": "Zenodo",
+          "date": "2026-12-27",
+          "pdf_url": "https://mathpreprints.org/ZPJWQ.FKXWM/v1.pdf",
+          "lean4": false,
+          "lean4_status": "none",
+          "note": "",
+          "zenodo_record_id": "25696529",
+          "zenodo_url": "https://zenodo.org/records/25696529",
+          "github_tag": "",
+          "github_tag_url": "https://github.com/david44hello/paper_acoustic_radiation_law",
+          "hexagon_status": "NONE",
+          "palomar_id": "",
+          "platforms": {
+            "mathfolio": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://mathpreprints.org/ZPJWQ.FKXWM/mv1/",
+              "utc": "2026-12-27 20:17 UTC",
+              "has_pdf": true
+            },
+            "github": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://github.com/david44hello/paper_acoustic_radiation_law",
+              "tag": "",
+              "utc": ""
+            },
+            "zenodo": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://zenodo.org/records/25696529",
+              "record_id": "25696529",
+              "doi": "10.5281/zenodo.25696529",
+              "version": "v1",
+              "utc": "2026-12-27 20:15 UTC"
+            },
+            "hexagon": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "version": "",
+              "utc": ""
+            },
+            "palomar": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "utc": ""
+            }
+          },
+          "version_slug": "mv1",
+          "authors": [
+            {
+              "name": "Dave Goel",
+              "orcid": "0009-0008-7568-1943",
+              "handle": "davegoel"
+            }
+          ],
+          "pdf_sha256": "0bd3f8b96ddeb6622c62df898c58318d5a326daad9d2c9fd4a9d4786634eaf18",
+          "pdf_bytes": 1076435,
+          "proofs": {
+            "has_proofs": true,
+            "sha256sums_url": "https://mathpreprints.org/ZPJWQ.FKXWM/proofs/v1/SHA256SUMS.txt",
+            "tsr_url": "https://mathpreprints.org/ZPJWQ.FKXWM/proofs/v1/acoustic_radiation_law_v1.pdf.tsr",
+            "tsr_sums_url": "https://mathpreprints.org/ZPJWQ.FKXWM/proofs/v1/SHA256SUMS.txt.tsr",
+            "ots_url": "https://mathpreprints.org/ZPJWQ.FKXWM/proofs/v1/acoustic_radiation_law_v1.pdf.ots",
+            "ots_sums_url": "https://mathpreprints.org/ZPJWQ.FKXWM/proofs/v1/SHA256SUMS.txt.ots",
+            "proof_doc_url": "https://mathpreprints.org/ZPJWQ.FKXWM/proofs/v1/TIMESTAMP_PROOF.md",
+            "github_timestamps_url": "https://github.com/david44hello/paper_acoustic_radiation_law/tree/main/timestamps/v1",
+            "files": [
+              "SHA256SUMS.txt",
+              "SHA256SUMS.txt.ots",
+              "SHA256SUMS.txt.tsr",
+              "TIMESTAMP_PROOF.md",
+              "TIMESTAMP_PROOF.txt",
+              "acoustic_radiation_law_v1.pdf.ots",
+              "acoustic_radiation_law_v1.pdf.tsr"
+            ]
+          }
+        }
+      ],
+      "mirrors": {
+        "master": {
+          "version": "MV1",
+          "url": "https://mathfolio.org/ZPJWQ.FKXWM",
+          "status": "Master",
+          "pdf_url": "https://mathpreprints.org/ZPJWQ.FKXWM/v1.pdf"
+        },
+        "zenodo": {
+          "version": "MV1",
+          "doi": "10.5281/zenodo.25696528",
+          "record_id": "25696529",
+          "url": "https://doi.org/10.5281/zenodo.25696528",
+          "status": "Live (MV1)"
+        },
+        "github": {
+          "repo": "david44hello/paper_acoustic_radiation_law",
+          "version": "MV1",
+          "tag": "MV1",
+          "url": "https://github.com/david44hello/paper_acoustic_radiation_law",
+          "status": "Live (MV1)"
+        },
+        "hexagon": {
+          "id": "",
+          "version": "",
+          "url": "",
+          "status": "Not on Hexagon"
+        },
+        "palomar": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "arxiv": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "lean4": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "summary": "",
+          "url": ""
+        },
+        "lean": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "url": ""
+        }
+      }
+    },
     {
       "master_id": "SCVVS.RKKZW",
       "user": "davegoel",
@@ -9061,16 +9225,87 @@
       ],
       "orcid": "0009-0008-7568-1943",
       "title": "Hill's Spherical Vortex Dissipates Less Energy Than Any Rival of Equal Impulse in the Same Ball",
-      "abstract": "How little kinetic energy can a flow in unbounded three-dimensional space have when its hydrodynamic impulse is given, and how little viscous dissipation? We answer both questions exactly for divergence-free velocity fields whose vorticity lies in a prescribed bounded Lipschitz set Ω. When the exterior of Ω is connected and simply connected, the least energy is a quadratic form in the linear and angular impulse, and its matrix is half the inverse of the classical virtual-mass tensor of a rigid body of shape Ω. For tori, knotted tubes and links we find the least energy at given impulse and circulations: the circulations add an inductance term and shift the impulse. The least dissipation at given linear impulse is governed in the same way by the difference between the inertia tensors of a frozen and of an ideal liquid that fills a cavity of shape Ω. On a ball the unique minimizer of the dissipation is Hill's spherical vortex; this extends a theorem of Parker on electric currents. When the angular impulse is prescribed as well, the unique minimizer on a ball is an explicit swirling Hill vortex. For unforced viscous flows, whose vorticity does not stay in a bounded set, two further sharp inequalities replace the support condition by a moment of the vorticity or by a cutoff of the impulse. All these bounds are kinematic: they hold at each instant, without symmetry or steadiness. Together with the energy balance they give lower bounds for the work that sets a viscous fluid in motion. In fourteen three-dimensional Navier-Stokes simulations the two inequalities for spreading vorticity hold in all saved states, and the explicit minimizers reach the least dissipation up to the error of the grid. This work was done with the assistance of AI tools under the author's supervision and steer; the author takes full responsibility for all contents.",
+      "abstract": "How little kinetic energy can a flow in unbounded three-dimensional space have when its hydrodynamic impulse is given, and how little viscous dissipation? We answer both questions exactly for divergence-free velocity fields whose vorticity lies in a prescribed bounded Lipschitz set Ω. When the exterior of Ω is connected and simply connected, the least energy is a quadratic form in the linear and angular impulse, and its matrix is half the inverse of the classical virtual-mass tensor of a rigid body of shape Ω. For tori, knotted tubes and links we find the least energy at given impulse and circulations: the circulations add an inductance term and shift the impulse. The least dissipation at given linear impulse is governed in the same way by the difference between the inertia tensors of a frozen and of an ideal liquid that fills a cavity of shape Ω. On a ball the unique minimizer of the dissipation is Hill's spherical vortex; this extends a theorem of Parker on electric currents. When the angular impulse is prescribed as well, the unique minimizer on a ball is an explicit swirling Hill vortex. For unforced viscous flows, whose vorticity does not stay in a bounded set, two further sharp inequalities replace the support condition by a moment of the vorticity or by a cutoff of the impulse. All these bounds are kinematic: they hold at each instant, without symmetry or steadiness. Together with the energy balance they give lower bounds for the work that sets a viscous fluid in motion. In fourteen three-dimensional Navier-Stokes simulations the two inequalities for spreading vorticity hold in all saved states, and the explicit minimizers reach the least dissipation up to the error of the grid. Lean source link (when available): https://github.com/david44hello/paper_least_energy_and_dissipation_at_given_impulse/tree/main/lean This work was done with the assistance of AI tools under the author's supervision and steer; the author takes full responsibility for all contents (with machine-checked Lean 4 proofs linked where applicable).",
       "category": "Fluid Dynamics / Hydrodynamic Propulsion / Vortex Mechanics",
       "discipline": "Physics & Science",
-      "latest_version": "MV1",
-      "version_count": 1,
+      "latest_version": "MV2",
+      "version_count": 2,
       "first_date": "2026-12-26T16:00:19Z",
-      "latest_date": "2026-12-26T16:00:19Z",
+      "latest_date": "2026-12-27T20:15:22Z",
       "published_date": "2026-12-26",
-      "pdf_url": "https://mathpreprints.org/SDCPC.NZFMM/v1.pdf",
+      "pdf_url": "https://mathpreprints.org/SDCPC.NZFMM/v2.pdf",
       "versions": [
+        {
+          "orig_version": "v2",
+          "version": "MV2",
+          "earliest_utc": "2026-12-27 20:15 UTC",
+          "earliest_utc_iso": "2026-12-27T20:15:22Z",
+          "earliest_source": "Zenodo",
+          "date": "2026-12-27",
+          "pdf_url": "https://mathpreprints.org/SDCPC.NZFMM/v2.pdf",
+          "lean4": true,
+          "lean4_status": "verified",
+          "note": "",
+          "zenodo_record_id": "25696674",
+          "zenodo_url": "https://zenodo.org/records/25696674",
+          "github_tag": "v2",
+          "github_tag_url": "https://github.com/david44hello/paper_least_energy_and_dissipation_at_given_impulse/tree/v2",
+          "hexagon_status": "QUEUED",
+          "palomar_id": "",
+          "platforms": {
+            "mathfolio": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://mathpreprints.org/SDCPC.NZFMM/mv2/",
+              "utc": "2026-12-27 20:15 UTC",
+              "has_pdf": true
+            },
+            "github": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://github.com/david44hello/paper_least_energy_and_dissipation_at_given_impulse/tree/v2",
+              "tag": "v2",
+              "utc": ""
+            },
+            "zenodo": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://zenodo.org/records/25696674",
+              "record_id": "25696674",
+              "doi": "10.5281/zenodo.25696674",
+              "version": "v2",
+              "utc": "2026-12-27 20:15 UTC"
+            },
+            "hexagon": {
+              "present": false,
+              "status": "QUEUED",
+              "url": "",
+              "id": "",
+              "version": "",
+              "utc": ""
+            },
+            "palomar": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "utc": ""
+            }
+          },
+          "version_slug": "mv2",
+          "authors": [
+            {
+              "name": "Dave Goel",
+              "orcid": "0009-0008-7568-1943",
+              "handle": "davegoel"
+            }
+          ],
+          "pdf_sha256": "cdea3d840b04311978481360b69dc91a00cab032f5a771ab2f3bfa6b6ee50f7a",
+          "pdf_bytes": 689278,
+          "proofs": {
+            "has_proofs": false
+          }
+        },
         {
           "orig_version": "v1",
           "version": "MV1",
@@ -9161,24 +9396,24 @@
       ],
       "mirrors": {
         "master": {
-          "version": "MV1",
+          "version": "MV2",
           "url": "https://mathfolio.org/SDCPC.NZFMM",
           "status": "Master",
-          "pdf_url": "https://mathpreprints.org/SDCPC.NZFMM/v1.pdf"
+          "pdf_url": "https://mathpreprints.org/SDCPC.NZFMM/v2.pdf"
         },
         "zenodo": {
-          "version": "MV1",
+          "version": "MV2",
           "doi": "10.5281/zenodo.25660631",
-          "record_id": "25660632",
+          "record_id": "25696674",
           "url": "https://doi.org/10.5281/zenodo.25660631",
-          "status": "Live (MV1)"
+          "status": "Live (MV2)"
         },
         "github": {
           "repo": "david44hello/paper_least_energy_and_dissipation_at_given_impulse",
-          "version": "MV1",
-          "tag": "MV1",
+          "version": "MV2",
+          "tag": "v2",
           "url": "https://github.com/david44hello/paper_least_energy_and_dissipation_at_given_impulse",
-          "status": "Live (MV1)"
+          "status": "Live (MV2)"
         },
         "hexagon": {
           "id": "",
@@ -9197,17 +9432,17 @@
           "status": ""
         },
         "lean4": {
-          "status": "NONE",
-          "verified": false,
-          "label": "",
-          "summary": "",
-          "url": ""
+          "status": "VERIFIED",
+          "verified": true,
+          "label": "Lean 4",
+          "summary": "Lean 4 verified (21 checked statements)",
+          "url": "https://github.com/david44hello/paper_least_energy_and_dissipation_at_given_impulse"
         },
         "lean": {
-          "status": "NONE",
-          "verified": false,
-          "label": "",
-          "url": ""
+          "status": "VERIFIED",
+          "verified": true,
+          "label": "Lean 4 verified (21 checked statements)",
+          "url": "https://github.com/david44hello/paper_least_energy_and_dissipation_at_given_impulse"
         }
       }
     },
@@ -18850,7 +19085,7 @@
           "zenodo_url": "https://zenodo.org/records/25680199",
           "github_tag": "v2",
           "github_tag_url": "https://github.com/david44hello/paper_quantum_scattering_causal_limits/tree/v2",
-          "hexagon_status": "NONE",
+          "hexagon_status": "QUEUED",
           "palomar_id": "",
           "platforms": {
             "mathfolio": {
@@ -18878,7 +19113,7 @@
             },
             "hexagon": {
               "present": false,
-              "status": "NONE",
+              "status": "QUEUED",
               "url": "",
               "id": "",
               "version": "",
@@ -68159,7 +68394,7 @@
           "zenodo_url": "https://zenodo.org/records/25680587",
           "github_tag": "v2",
           "github_tag_url": "https://github.com/david44hello/paper_exceptional-collections-e6-adjoint-grassmannian/tree/v2",
-          "hexagon_status": "QUEUED",
+          "hexagon_status": "NONE",
           "palomar_id": "",
           "platforms": {
             "mathfolio": {
@@ -68187,7 +68422,7 @@
             },
             "hexagon": {
               "present": false,
-              "status": "QUEUED",
+              "status": "NONE",
               "url": "",
               "id": "",
               "version": "",
