@@ -1,7 +1,7 @@
 {
   "site_name": "MathPreprints",
   "domain": "mathpreprints.org",
-  "generated_utc": "2026-12-27T02:06:27Z",
+  "generated_utc": "2026-12-27T02:36:17Z",
   "users": [
     {
       "username": "davegoel",
@@ -2660,16 +2660,103 @@
       ],
       "orcid": "0009-0008-7568-1943",
       "title": "Quantum Particles Can Form One Round Drop without a Container, with the Surface Tension of van der Waals",
-      "abstract": "We consider N identical quantum particles, bosons or fermions, in the whole space of d ≥ 2 dimensions, without a container. They have a hard core and a weak attractive pair force that depends only on the distance and has a long but finite range R, and they are described by the Schrödinger equation. If the attraction is strong enough (its strength is its integral over the space), then for almost every strength they hold together at a positive density, provided that R is large enough, depending on the strength. A recent paper of ours shows that for large R and N ≥ R^d their lowest energy is a volume term proportional to N plus a surface term between two constants times R N^((d−1)/d). We determine the surface term and the shape of the clusters. For each given accuracy the following holds if R and N/R^d are large enough, depending on the accuracy and on the strength. The surface term is the energy of the surface of a round ball that contains N particles at the density of the matter, and the energy per area is the surface tension that the theory of van der Waals gives, R times the minimum of a variational problem in one dimension. In every state of N particles whose energy is close enough to the lowest one the particles form one round drop: with a probability close to one the density, averaged over a small fraction of the range, is nearly constant in one ball and nearly zero outside of it, except on a small part of the volume. If the attraction depends also on the direction, then the surface tension may depend on it, too, and in general the ball is replaced by the body of Wulff that belongs to this surface tension. For R and N as above there is also a bound cluster with almost N particles, and to divide a cluster into two large parts costs an energy of the order of its surface. Nothing is assumed about the structure of the matter in the drop. It may be superfluid, normal or crystalline. The proof compares a cluster with matter that is glued together from pieces of independent copies of the cluster, and so it reduces the Schrödinger equation of N particles to a variational problem for the density alone. This work was done with the assistance of AI tools under the...",
+      "abstract": "We consider N identical quantum particles, bosons or fermions, in the whole space of d ≥ 2 dimensions, without a container. They have a hard core and a weak attractive pair force that depends only on the distance and has a long but finite range R, and they are described by the Schrödinger equation. If the attraction is strong enough (its strength is its integral over the space), then for almost every strength they hold together at a positive density, provided that R is large enough, depending on the strength. A recent paper of ours shows that for large R and N ≥ R^d their lowest energy is a volume term proportional to N plus a surface term between two constants times R N^((d−1)/d). We determine the surface term and the shape of the clusters. For each given accuracy the following holds if R and N/R^d are large enough, depending on the accuracy and on the strength. The surface term is the energy of the surface of a round ball that contains N particles at the density of the matter, and the energy per area is the surface tension that the theory of van der Waals gives, R times the minimum of a variational problem in one dimension. In every state of N particles whose energy is close enough to the lowest one the particles form one round drop: with a probability close to one the density, averaged over a small fraction of the range, is nearly constant in one ball and nearly zero outside of it, except on a small part of the volume. If the attraction depends also on the direction, then the surface tension may depend on it, too, and in general the ball is replaced by the body of Wulff that belongs to this surface tension. For R and N as above there is also a bound cluster with almost N particles, and to divide a cluster into two large parts costs an energy of the order of its surface. Nothing is assumed about the structure of the matter in the drop. It may be superfluid, normal or crystalline. The proof compares a cluster with matter that is glued together from pieces of independent copies of the cluster, and so it reduces the Schrödinger equation of N particles to a variational problem for the density alone.",
       "category": "Mathematics",
       "discipline": "Mathematics",
-      "latest_version": "MV1",
-      "version_count": 1,
+      "latest_version": "MV2",
+      "version_count": 2,
       "first_date": "2026-12-26T16:15:28Z",
-      "latest_date": "2026-12-26T16:15:28Z",
+      "latest_date": "2026-12-27T02:35:18Z",
       "published_date": "2026-12-26",
-      "pdf_url": "https://mathpreprints.org/QSSKS.GFCFS/v1.pdf",
+      "pdf_url": "https://mathpreprints.org/QSSKS.GFCFS/v2.pdf",
       "versions": [
+        {
+          "orig_version": "v2",
+          "version": "MV2",
+          "earliest_utc": "2026-12-27 02:35 UTC",
+          "earliest_utc_iso": "2026-12-27T02:35:18Z",
+          "earliest_source": "Zenodo",
+          "date": "2026-12-27",
+          "pdf_url": "https://mathpreprints.org/QSSKS.GFCFS/v2.pdf",
+          "lean4": true,
+          "lean4_status": "verified",
+          "note": "",
+          "zenodo_record_id": "25673302",
+          "zenodo_url": "https://zenodo.org/records/25673302",
+          "github_tag": "v2",
+          "github_tag_url": "https://github.com/david44hello/paper_round_quantum_drops/tree/v2",
+          "hexagon_status": "QUEUED",
+          "palomar_id": "",
+          "platforms": {
+            "mathfolio": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://mathpreprints.org/QSSKS.GFCFS/mv2/",
+              "utc": "2026-12-27 02:35 UTC",
+              "has_pdf": true
+            },
+            "github": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://github.com/david44hello/paper_round_quantum_drops/tree/v2",
+              "tag": "v2",
+              "utc": ""
+            },
+            "zenodo": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://zenodo.org/records/25673302",
+              "record_id": "25673302",
+              "doi": "10.5281/zenodo.25673302",
+              "version": "v2",
+              "utc": "2026-12-27 02:35 UTC"
+            },
+            "hexagon": {
+              "present": false,
+              "status": "QUEUED",
+              "url": "",
+              "id": "",
+              "version": "",
+              "utc": ""
+            },
+            "palomar": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "utc": ""
+            }
+          },
+          "version_slug": "mv2",
+          "authors": [
+            {
+              "name": "Dave Goel",
+              "orcid": "0009-0008-7568-1943",
+              "handle": "davegoel"
+            }
+          ],
+          "pdf_sha256": "816935207536f4dcb2279dbf24694e9face455679b7cff6618d05e502aa0e157",
+          "pdf_bytes": 537762,
+          "proofs": {
+            "has_proofs": true,
+            "sha256sums_url": "https://mathpreprints.org/QSSKS.GFCFS/proofs/v2/SHA256SUMS.txt",
+            "tsr_url": "https://mathpreprints.org/QSSKS.GFCFS/proofs/v2/round_quantum_drops_v2.pdf.tsr",
+            "tsr_sums_url": "https://mathpreprints.org/QSSKS.GFCFS/proofs/v2/SHA256SUMS.txt.tsr",
+            "ots_url": "https://mathpreprints.org/QSSKS.GFCFS/proofs/v2/round_quantum_drops_v2.pdf.ots",
+            "ots_sums_url": "https://mathpreprints.org/QSSKS.GFCFS/proofs/v2/SHA256SUMS.txt.ots",
+            "proof_doc_url": "https://mathpreprints.org/QSSKS.GFCFS/proofs/v2/TIMESTAMP_PROOF.md",
+            "github_timestamps_url": "https://github.com/david44hello/paper_round_quantum_drops/tree/main/timestamps/v2",
+            "files": [
+              "SHA256SUMS.txt",
+              "SHA256SUMS.txt.ots",
+              "SHA256SUMS.txt.tsr",
+              "TIMESTAMP_PROOF.md",
+              "TIMESTAMP_PROOF.txt",
+              "round_quantum_drops_v2.pdf.ots",
+              "round_quantum_drops_v2.pdf.tsr"
+            ]
+          }
+        },
         {
           "orig_version": "v1",
           "version": "MV1",
@@ -2760,24 +2847,24 @@
       ],
       "mirrors": {
         "master": {
-          "version": "MV1",
+          "version": "MV2",
           "url": "https://mathfolio.org/QSSKS.GFCFS",
           "status": "Master",
-          "pdf_url": "https://mathpreprints.org/QSSKS.GFCFS/v1.pdf"
+          "pdf_url": "https://mathpreprints.org/QSSKS.GFCFS/v2.pdf"
         },
         "zenodo": {
-          "version": "MV1",
+          "version": "MV2",
           "doi": "10.5281/zenodo.25661062",
-          "record_id": "25661063",
+          "record_id": "25673302",
           "url": "https://doi.org/10.5281/zenodo.25661062",
-          "status": "Live (MV1)"
+          "status": "Live (MV2)"
         },
         "github": {
           "repo": "david44hello/paper_round_quantum_drops",
-          "version": "MV1",
-          "tag": "MV1",
+          "version": "MV2",
+          "tag": "v2",
           "url": "https://github.com/david44hello/paper_round_quantum_drops",
-          "status": "Live (MV1)"
+          "status": "Live (MV2)"
         },
         "hexagon": {
           "id": "",
@@ -2796,17 +2883,17 @@
           "status": ""
         },
         "lean4": {
-          "status": "NONE",
-          "verified": false,
-          "label": "",
-          "summary": "",
-          "url": ""
+          "status": "VERIFIED",
+          "verified": true,
+          "label": "Lean 4",
+          "summary": "Lean 4 verified (3 checked statements)",
+          "url": "https://github.com/david44hello/paper_round_quantum_drops"
         },
         "lean": {
-          "status": "NONE",
-          "verified": false,
-          "label": "",
-          "url": ""
+          "status": "VERIFIED",
+          "verified": true,
+          "label": "Lean 4 verified (3 checked statements)",
+          "url": "https://github.com/david44hello/paper_round_quantum_drops"
         }
       }
     },
