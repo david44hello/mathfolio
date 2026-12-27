@@ -1,7 +1,7 @@
 {
   "site_name": "MathPreprints",
   "domain": "mathpreprints.org",
-  "generated_utc": "2026-12-27T11:08:03Z",
+  "generated_utc": "2026-12-27T11:32:23Z",
   "users": [
     {
       "username": "davegoel",
@@ -9,7 +9,7 @@
       "orcid": "0009-0008-7568-1943",
       "affiliation": "Independent",
       "hosting_mode": "hosted",
-      "paper_count": 548,
+      "paper_count": 549,
       "profile_path": "/u/davegoel/",
       "scholar_url": "https://scholar.google.com/citations?user=9O2t-MoAAAAJ",
       "arxiv_url": "https://arxiv.org/a/goel_d_2.html",
@@ -37,8 +37,172 @@
       "external_works": []
     }
   ],
-  "paper_count": 548,
+  "paper_count": 549,
   "papers": [
+    {
+      "master_id": "NGXKM.SZPNB",
+      "user": "davegoel",
+      "lifecycle_state": "ACTIVE",
+      "author": "Dave Goel",
+      "authors": [
+        {
+          "name": "Dave Goel",
+          "orcid": "0009-0008-7568-1943",
+          "handle": "davegoel"
+        }
+      ],
+      "orcid": "0009-0008-7568-1943",
+      "title": "One Spin Component Detects the Full Transfer Gap in the Square-Lattice O(N) Model for N ≥ 3",
+      "abstract": "For the classical nearest-neighbor bilinear O(N) ferromagnet of unit spins on the square lattice at zero field, in its periodic plane state, we prove that for every N ≥ 3 and every positive finite temperature the full transfer gap equals the axial spin mass (the inverse axial exponential spin correlation length). The spectral gap above the constants in the SO(N)-invariant sector lies between this mass and twice this mass; these bounds apply to the invariant sector as a whole, without asserting that any single observable attains either endpoint. Combined with our earlier charged-sector asymptotics for N ≥ 4, this establishes Polyakov's one-loop mass-gap law with exponent 2π/(N-2) for both the full transfer gap and the rotation-invariant sector for every N ≥ 4, supplying the missing lower bound on the rotation-invariant gap when N ≥ 5. As the main finite-volume ingredient, on every finite undirected graph of zero-field ferromagnetic unit spins with N ≥ 2, we bound the magnitude of the covariance of any two nonempty spin monomials by 64^n n! times the largest magnitude of the single-component spin two-point function between their supports, where n is the total degree. The proof combines the polynomial Lee–Yang theorem for classical rotors with a weighted sign-averaging comparison for real stable polynomials. Lean source link (when available): https://github.com/david44hello/paper_transfer_gap_2d_on_models/tree/main/lean This work was done with the assistance of AI tools under the author's supervision and steer; the author takes full responsibility for all contents.",
+      "category": "Mathematics",
+      "discipline": "Mathematics",
+      "latest_version": "MV1",
+      "version_count": 1,
+      "first_date": "2026-12-27T11:30:22Z",
+      "latest_date": "2026-12-27T11:30:22Z",
+      "published_date": "2026-12-27",
+      "pdf_url": "https://mathpreprints.org/NGXKM.SZPNB/v1.pdf",
+      "versions": [
+        {
+          "orig_version": "v1",
+          "version": "MV1",
+          "earliest_utc": "2026-12-27 11:30 UTC",
+          "earliest_utc_iso": "2026-12-27T11:30:22Z",
+          "earliest_source": "Zenodo",
+          "date": "2026-12-27",
+          "pdf_url": "https://mathpreprints.org/NGXKM.SZPNB/v1.pdf",
+          "lean4": false,
+          "lean4_status": "none",
+          "note": "",
+          "zenodo_record_id": "25684615",
+          "zenodo_url": "https://zenodo.org/records/25684615",
+          "github_tag": "",
+          "github_tag_url": "https://github.com/david44hello/paper_transfer_gap_2d_on_models",
+          "hexagon_status": "NONE",
+          "palomar_id": "",
+          "platforms": {
+            "mathfolio": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://mathpreprints.org/NGXKM.SZPNB/mv1/",
+              "utc": "2026-12-27 11:31 UTC",
+              "has_pdf": true
+            },
+            "github": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://github.com/david44hello/paper_transfer_gap_2d_on_models",
+              "tag": "",
+              "utc": ""
+            },
+            "zenodo": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://zenodo.org/records/25684615",
+              "record_id": "25684615",
+              "doi": "10.5281/zenodo.25684615",
+              "version": "v1",
+              "utc": "2026-12-27 11:30 UTC"
+            },
+            "hexagon": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "version": "",
+              "utc": ""
+            },
+            "palomar": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "utc": ""
+            }
+          },
+          "version_slug": "mv1",
+          "authors": [
+            {
+              "name": "Dave Goel",
+              "orcid": "0009-0008-7568-1943",
+              "handle": "davegoel"
+            }
+          ],
+          "pdf_sha256": "72f82b3ddcc089ab0cdcbaa7c19b7c85f5c1f6dfc718b7486b824007e17a277f",
+          "pdf_bytes": 403743,
+          "proofs": {
+            "has_proofs": true,
+            "sha256sums_url": "https://mathpreprints.org/NGXKM.SZPNB/proofs/v1/SHA256SUMS.txt",
+            "tsr_url": "https://mathpreprints.org/NGXKM.SZPNB/proofs/v1/transfer_gap_2d_on_models_v1.pdf.tsr",
+            "tsr_sums_url": "https://mathpreprints.org/NGXKM.SZPNB/proofs/v1/SHA256SUMS.txt.tsr",
+            "ots_url": "https://mathpreprints.org/NGXKM.SZPNB/proofs/v1/transfer_gap_2d_on_models_v1.pdf.ots",
+            "ots_sums_url": "https://mathpreprints.org/NGXKM.SZPNB/proofs/v1/SHA256SUMS.txt.ots",
+            "proof_doc_url": "https://mathpreprints.org/NGXKM.SZPNB/proofs/v1/TIMESTAMP_PROOF.md",
+            "github_timestamps_url": "https://github.com/david44hello/paper_transfer_gap_2d_on_models/tree/main/timestamps/v1",
+            "files": [
+              "SHA256SUMS.txt",
+              "SHA256SUMS.txt.ots",
+              "SHA256SUMS.txt.tsr",
+              "TIMESTAMP_PROOF.md",
+              "TIMESTAMP_PROOF.txt",
+              "transfer_gap_2d_on_models_v1.pdf.ots",
+              "transfer_gap_2d_on_models_v1.pdf.tsr"
+            ]
+          }
+        }
+      ],
+      "mirrors": {
+        "master": {
+          "version": "MV1",
+          "url": "https://mathfolio.org/NGXKM.SZPNB",
+          "status": "Master",
+          "pdf_url": "https://mathpreprints.org/NGXKM.SZPNB/v1.pdf"
+        },
+        "zenodo": {
+          "version": "MV1",
+          "doi": "10.5281/zenodo.25684614",
+          "record_id": "25684615",
+          "url": "https://doi.org/10.5281/zenodo.25684614",
+          "status": "Live (MV1)"
+        },
+        "github": {
+          "repo": "david44hello/paper_transfer_gap_2d_on_models",
+          "version": "MV1",
+          "tag": "MV1",
+          "url": "https://github.com/david44hello/paper_transfer_gap_2d_on_models",
+          "status": "Live (MV1)"
+        },
+        "hexagon": {
+          "id": "",
+          "version": "",
+          "url": "",
+          "status": "Not on Hexagon"
+        },
+        "palomar": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "arxiv": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "lean4": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "summary": "",
+          "url": ""
+        },
+        "lean": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "url": ""
+        }
+      }
+    },
     {
       "master_id": "LMVKN.ZHSGG",
       "user": "davegoel",
@@ -3086,16 +3250,87 @@
       ],
       "orcid": "0009-0008-7568-1943",
       "title": "The Critical 3D Quartic Quantum Field Never Becomes Gaussian, However Far You Zoom Out",
-      "abstract": "We study the three-dimensional continuum quartic field (φ⁴₃) at its critical mass and at zero external field, for every fixed positive coupling. At large distances r, the density of its two-point covariance decays almost everywhere strictly faster than 1/r and strictly slower than 1/r^(3/2). On both sides we gain a positive power, which may depend on the coupling. This follows from two-sided bounds on the ratio of cube averages of the covariance at any two scales 1 ≤ s ≤ R. We also find the order of the fourth cumulant at every scale. For four fixed smooth compactly supported probability profiles dilated to scale r, minus the fourth cumulant of the four averages of the field, divided by the squared variance of one reference average, is comparable to min(r, 1). Hence, when the field is rescaled and normalized to unit variance on a reference profile, every subsequential limit at large scales is non-Gaussian. The proof combines critical lattice estimates with a four-point inequality that retains the local quartic term. To improve on the power 1, we show that no such limit has an exact Coulomb covariance near the origin, by testing the field against three averages near a line segment. This work was done with the assistance of AI tools under the author's supervision and steer; the author takes full responsibility for all contents.",
+      "abstract": "We study the three-dimensional continuum quartic field (φ⁴₃) at its critical mass and at zero external field, for every fixed positive coupling. At large distances r, the density of its two-point covariance decays almost everywhere strictly faster than 1/r and strictly slower than 1/r^(3/2). On both sides we gain a positive power, which may depend on the coupling. This follows from two-sided bounds on the ratio of cube averages of the covariance at any two scales 1 ≤ s ≤ R. We also find the order of the fourth cumulant at every scale. For four fixed smooth compactly supported probability profiles dilated to scale r, minus the fourth cumulant of the four averages of the field, divided by the squared variance of one reference average, is comparable to min(r, 1). Hence, when the field is rescaled and normalized to unit variance on a reference profile, every subsequential limit at large scales is non-Gaussian. The proof combines critical lattice estimates with a four-point inequality that retains the local quartic term. To improve on the power 1, we show that no such limit has an exact Coulomb covariance near the origin, by testing the field against three averages near a line segment. Lean source link (when available): https://github.com/david44hello/paper_critical_quartic_field_correlations/tree/main/lean This work was done with the assistance of AI tools under the author's supervision and steer; the author takes full responsibility for all contents.",
       "category": "Mathematics",
       "discipline": "Mathematics",
-      "latest_version": "MV1",
-      "version_count": 1,
+      "latest_version": "MV2",
+      "version_count": 2,
       "first_date": "2026-12-27T01:50:16Z",
-      "latest_date": "2026-12-27T01:50:16Z",
+      "latest_date": "2026-12-27T11:20:27Z",
       "published_date": "2026-12-27",
-      "pdf_url": "https://mathpreprints.org/PKBXM.FKVCQ/v1.pdf",
+      "pdf_url": "https://mathpreprints.org/PKBXM.FKVCQ/v2.pdf",
       "versions": [
+        {
+          "orig_version": "v2",
+          "version": "MV2",
+          "earliest_utc": "2026-12-27 11:20 UTC",
+          "earliest_utc_iso": "2026-12-27T11:20:27Z",
+          "earliest_source": "Zenodo",
+          "date": "2026-12-27",
+          "pdf_url": "https://mathpreprints.org/PKBXM.FKVCQ/v2.pdf",
+          "lean4": true,
+          "lean4_status": "partial",
+          "note": "",
+          "zenodo_record_id": "25684553",
+          "zenodo_url": "https://zenodo.org/records/25684553",
+          "github_tag": "v2",
+          "github_tag_url": "https://github.com/david44hello/paper_critical_quartic_field_correlations/tree/v2",
+          "hexagon_status": "QUEUED",
+          "palomar_id": "",
+          "platforms": {
+            "mathfolio": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://mathpreprints.org/PKBXM.FKVCQ/mv2/",
+              "utc": "2026-12-27 11:20 UTC",
+              "has_pdf": true
+            },
+            "github": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://github.com/david44hello/paper_critical_quartic_field_correlations/tree/v2",
+              "tag": "v2",
+              "utc": ""
+            },
+            "zenodo": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://zenodo.org/records/25684553",
+              "record_id": "25684553",
+              "doi": "10.5281/zenodo.25684553",
+              "version": "v2",
+              "utc": "2026-12-27 11:20 UTC"
+            },
+            "hexagon": {
+              "present": false,
+              "status": "QUEUED",
+              "url": "",
+              "id": "",
+              "version": "",
+              "utc": ""
+            },
+            "palomar": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "utc": ""
+            }
+          },
+          "version_slug": "mv2",
+          "authors": [
+            {
+              "name": "Dave Goel",
+              "orcid": "0009-0008-7568-1943",
+              "handle": "davegoel"
+            }
+          ],
+          "pdf_sha256": "200c188ea4526daf82e2e1d7e97c6999afec3eed8676574de0d58f146857f174",
+          "pdf_bytes": 359534,
+          "proofs": {
+            "has_proofs": false
+          }
+        },
         {
           "orig_version": "v1",
           "version": "MV1",
@@ -3104,8 +3339,8 @@
           "earliest_source": "Zenodo",
           "date": "2026-12-27",
           "pdf_url": "https://mathpreprints.org/PKBXM.FKVCQ/v1.pdf",
-          "lean4": true,
-          "lean4_status": "partial",
+          "lean4": false,
+          "lean4_status": "none",
           "note": "",
           "zenodo_record_id": "25672578",
           "zenodo_url": "https://zenodo.org/records/25672578",
@@ -3186,24 +3421,24 @@
       ],
       "mirrors": {
         "master": {
-          "version": "MV1",
+          "version": "MV2",
           "url": "https://mathfolio.org/PKBXM.FKVCQ",
           "status": "Master",
-          "pdf_url": "https://mathpreprints.org/PKBXM.FKVCQ/v1.pdf"
+          "pdf_url": "https://mathpreprints.org/PKBXM.FKVCQ/v2.pdf"
         },
         "zenodo": {
-          "version": "MV1",
+          "version": "MV2",
           "doi": "10.5281/zenodo.25672577",
-          "record_id": "25672578",
+          "record_id": "25684553",
           "url": "https://doi.org/10.5281/zenodo.25672577",
-          "status": "Live (MV1)"
+          "status": "Live (MV2)"
         },
         "github": {
           "repo": "david44hello/paper_critical_quartic_field_correlations",
-          "version": "MV1",
-          "tag": "MV1",
+          "version": "MV2",
+          "tag": "v2",
           "url": "https://github.com/david44hello/paper_critical_quartic_field_correlations",
-          "status": "Live (MV1)"
+          "status": "Live (MV2)"
         },
         "hexagon": {
           "id": "",
@@ -62460,7 +62695,7 @@
           "zenodo_url": "https://zenodo.org/records/25674274",
           "github_tag": "v4",
           "github_tag_url": "https://github.com/david44hello/paper_uhecr-airshower-transport/tree/v4",
-          "hexagon_status": "QUEUED",
+          "hexagon_status": "MODERATION",
           "palomar_id": "",
           "platforms": {
             "mathfolio": {
@@ -62488,7 +62723,7 @@
             },
             "hexagon": {
               "present": false,
-              "status": "QUEUED",
+              "status": "MODERATION",
               "url": "https://hexagonmath.org/2612.05132",
               "id": "2612.05132",
               "version": "",
@@ -107745,7 +107980,7 @@
           "zenodo_url": "https://zenodo.org/records/25553533",
           "github_tag": "v4",
           "github_tag_url": "https://github.com/david44hello/paper_single-signal-stochastic-clock-bounds/tree/v4",
-          "hexagon_status": "QUEUED",
+          "hexagon_status": "MODERATION",
           "palomar_id": "PALOMAR-2026-12-18-000044",
           "platforms": {
             "mathfolio": {
@@ -107773,7 +108008,7 @@
             },
             "hexagon": {
               "present": false,
-              "status": "QUEUED",
+              "status": "MODERATION",
               "url": "https://hexagonmath.org/2612.01799",
               "id": "2612.01799",
               "version": "",
