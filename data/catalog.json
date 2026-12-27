@@ -1,7 +1,7 @@
 {
   "site_name": "MathPreprints",
   "domain": "mathpreprints.org",
-  "generated_utc": "2026-12-27T00:38:02Z",
+  "generated_utc": "2026-12-27T01:21:23Z",
   "users": [
     {
       "username": "davegoel",
@@ -9,7 +9,7 @@
       "orcid": "0009-0008-7568-1943",
       "affiliation": "Independent",
       "hosting_mode": "hosted",
-      "paper_count": 528,
+      "paper_count": 530,
       "profile_path": "/u/davegoel/",
       "scholar_url": "https://scholar.google.com/citations?user=9O2t-MoAAAAJ",
       "arxiv_url": "https://arxiv.org/a/goel_d_2.html",
@@ -37,8 +37,320 @@
       "external_works": []
     }
   ],
-  "paper_count": 528,
+  "paper_count": 530,
   "papers": [
+    {
+      "master_id": "QXVHV.KWZXC",
+      "user": "davegoel",
+      "lifecycle_state": "ACTIVE",
+      "author": "Dave Goel",
+      "authors": [
+        {
+          "name": "Dave Goel",
+          "orcid": "0009-0008-7568-1943",
+          "handle": "davegoel"
+        }
+      ],
+      "orcid": "0009-0008-7568-1943",
+      "title": "One Infinite Sum Decides How Small a Set Containing Punctured Planes through Every Point Can Be",
+      "abstract": "A gauge h measures a set in ℝ^n through covers in which a piece of diameter r costs h(r). For 1 ≤ k < n we determine the gauges for which a set of zero h-measure can contain, for every point x of ℝ^n, an affine k-plane through x with only the point x removed. This is possible exactly when an explicit series formed from h diverges. When the series converges, sets of σ-finite h-measure are already too small in a much stronger sense: for almost every point x, every k-plane through x meets the set in zero k-volume. For the gauges r^n (log(1/r))^a (log log(1/r))^b, zero measure is possible exactly when a < n − k, or a = n − k and b ≤ n − k. For lines, we extend the series criterion for planar Kakeya sets to every dimension. We also consider compact Kakeya sets, and compact sets that contain, for each point of the unit cube, at least one unit of k-volume of some k-plane through that point, within distance 10√n of it. For each of these two classes we find, up to factors depending only on n, the least cost of a cover by balls whose diameters come from a prescribed set of small numbers; here the covered set may be chosen to suit these diameters. The lower bounds rest on Lewko's sharp Kakeya maximal inequality, in dimension n − k + 1. The constructions choose in monotone order the places at which the binary digits of the slope are focused, and this lets planes pass through every required point. This work was done with the assistance of AI tools under the author's supervision and steer; the author takes full responsibility for all contents.",
+      "category": "Mathematics",
+      "discipline": "Mathematics",
+      "latest_version": "MV1",
+      "version_count": 1,
+      "first_date": "2026-12-27T01:20:17Z",
+      "latest_date": "2026-12-27T01:20:17Z",
+      "published_date": "2026-12-27",
+      "pdf_url": "https://mathpreprints.org/QXVHV.KWZXC/v1.pdf",
+      "versions": [
+        {
+          "orig_version": "v1",
+          "version": "MV1",
+          "earliest_utc": "2026-12-27 01:20 UTC",
+          "earliest_utc_iso": "2026-12-27T01:20:17Z",
+          "earliest_source": "Zenodo",
+          "date": "2026-12-27",
+          "pdf_url": "https://mathpreprints.org/QXVHV.KWZXC/v1.pdf",
+          "lean4": false,
+          "lean4_status": "none",
+          "note": "",
+          "zenodo_record_id": "25672152",
+          "zenodo_url": "https://zenodo.org/records/25672152",
+          "github_tag": "",
+          "github_tag_url": "https://github.com/david44hello/paper_hausdorff_gauges_nikodym_kakeya",
+          "hexagon_status": "NONE",
+          "palomar_id": "",
+          "platforms": {
+            "mathfolio": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://mathpreprints.org/QXVHV.KWZXC/mv1/",
+              "utc": "2026-12-27 01:20 UTC",
+              "has_pdf": true
+            },
+            "github": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://github.com/david44hello/paper_hausdorff_gauges_nikodym_kakeya",
+              "tag": "",
+              "utc": ""
+            },
+            "zenodo": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://zenodo.org/records/25672152",
+              "record_id": "25672152",
+              "doi": "10.5281/zenodo.25672152",
+              "version": "v1",
+              "utc": "2026-12-27 01:20 UTC"
+            },
+            "hexagon": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "version": "",
+              "utc": ""
+            },
+            "palomar": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "utc": ""
+            }
+          },
+          "version_slug": "mv1",
+          "authors": [
+            {
+              "name": "Dave Goel",
+              "orcid": "0009-0008-7568-1943",
+              "handle": "davegoel"
+            }
+          ],
+          "pdf_sha256": "fbb60cf4711a246544a8785e5feaae1758eb65ba6ea79337bef5e327491618c4",
+          "pdf_bytes": 447050,
+          "proofs": {
+            "has_proofs": true,
+            "sha256sums_url": "https://mathpreprints.org/QXVHV.KWZXC/proofs/v1/SHA256SUMS.txt",
+            "tsr_url": "https://mathpreprints.org/QXVHV.KWZXC/proofs/v1/hausdorff_gauges_nikodym_kakeya_v1.pdf.tsr",
+            "tsr_sums_url": "https://mathpreprints.org/QXVHV.KWZXC/proofs/v1/SHA256SUMS.txt.tsr",
+            "ots_url": "https://mathpreprints.org/QXVHV.KWZXC/proofs/v1/hausdorff_gauges_nikodym_kakeya_v1.pdf.ots",
+            "ots_sums_url": "https://mathpreprints.org/QXVHV.KWZXC/proofs/v1/SHA256SUMS.txt.ots",
+            "proof_doc_url": "https://mathpreprints.org/QXVHV.KWZXC/proofs/v1/TIMESTAMP_PROOF.md",
+            "github_timestamps_url": "https://github.com/david44hello/paper_hausdorff_gauges_nikodym_kakeya/tree/main/timestamps/v1",
+            "files": [
+              "SHA256SUMS.txt",
+              "SHA256SUMS.txt.ots",
+              "SHA256SUMS.txt.tsr",
+              "TIMESTAMP_PROOF.md",
+              "TIMESTAMP_PROOF.txt",
+              "hausdorff_gauges_nikodym_kakeya_v1.pdf.ots",
+              "hausdorff_gauges_nikodym_kakeya_v1.pdf.tsr"
+            ]
+          }
+        }
+      ],
+      "mirrors": {
+        "master": {
+          "version": "MV1",
+          "url": "https://mathfolio.org/QXVHV.KWZXC",
+          "status": "Master",
+          "pdf_url": "https://mathpreprints.org/QXVHV.KWZXC/v1.pdf"
+        },
+        "zenodo": {
+          "version": "MV1",
+          "doi": "10.5281/zenodo.25672151",
+          "record_id": "25672152",
+          "url": "https://doi.org/10.5281/zenodo.25672151",
+          "status": "Live (MV1)"
+        },
+        "github": {
+          "repo": "david44hello/paper_hausdorff_gauges_nikodym_kakeya",
+          "version": "MV1",
+          "tag": "MV1",
+          "url": "https://github.com/david44hello/paper_hausdorff_gauges_nikodym_kakeya",
+          "status": "Live (MV1)"
+        },
+        "hexagon": {
+          "id": "",
+          "version": "",
+          "url": "",
+          "status": "Not on Hexagon"
+        },
+        "palomar": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "arxiv": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "lean4": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "summary": "",
+          "url": ""
+        },
+        "lean": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "url": ""
+        }
+      }
+    },
+    {
+      "master_id": "WGDCS.SSWPH",
+      "user": "davegoel",
+      "lifecycle_state": "ACTIVE",
+      "author": "Dave Goel",
+      "authors": [
+        {
+          "name": "Dave Goel",
+          "orcid": "0009-0008-7568-1943",
+          "handle": "davegoel"
+        }
+      ],
+      "orcid": "0009-0008-7568-1943",
+      "title": "Radial Velocity in Linearized Pipe Flow Can Grow by the Cube Root of the Reynolds Number at Prescribed Times",
+      "abstract": "We study small disturbances of laminar flow in a circular pipe with no-slip walls at high Reynolds number Re. For every fixed nonzero axial frequency and every fixed a > 0 we construct axisymmetric initial disturbances without swirl, of unit L² norm, for which the radial velocity of the linearized flow has L² norm at least c Re^(1/3) at time a Re^(1/3), for all sufficiently large Re and with c > 0 independent of Re. This disproves the bound on the radial velocity, uniform in the Reynolds number, that we conjectured in an earlier paper. The bound conjectured there for the full velocity remains open. For each axial frequency k we test ik times the azimuthal vorticity amplitude against a fixed smooth function supported away from the axis and the wall. We compute the leading term of the operator norm of this observation, and for oscillatory initial data we expand it to arbitrary order. The estimates are uniform on compact sets of nonzero axial frequencies and give examples of finite energy in an infinite pipe. The growth comes from the classical Orr mechanism, in which the shear undoes an initial tilt of the disturbance. The proof tests the vorticity equation in the interior of the pipe against localized solutions of the adjoint problem, and it needs no boundary condition for the vorticity. For comparison, we give a short proof that, by the classical lift-up effect, solutions of the full nonlinear equations that do not depend on the axial variable can make an excursion of fixed L² size from smooth data of size C/Re and then decay. This work was done with the assistance of AI tools under the author's supervision and steer; the author takes full responsibility for all contents.",
+      "category": "Mathematics",
+      "discipline": "Mathematics",
+      "latest_version": "MV1",
+      "version_count": 1,
+      "first_date": "2026-12-27T01:15:17Z",
+      "latest_date": "2026-12-27T01:15:17Z",
+      "published_date": "2026-12-27",
+      "pdf_url": "https://mathpreprints.org/WGDCS.SSWPH/v1.pdf",
+      "versions": [
+        {
+          "orig_version": "v1",
+          "version": "MV1",
+          "earliest_utc": "2026-12-27 01:15 UTC",
+          "earliest_utc_iso": "2026-12-27T01:15:17Z",
+          "earliest_source": "Zenodo",
+          "date": "2026-12-27",
+          "pdf_url": "https://mathpreprints.org/WGDCS.SSWPH/v1.pdf",
+          "lean4": false,
+          "lean4_status": "none",
+          "note": "",
+          "zenodo_record_id": "25672146",
+          "zenodo_url": "https://zenodo.org/records/25672146",
+          "github_tag": "",
+          "github_tag_url": "https://github.com/david44hello/paper_pipe_flow_radial_growth",
+          "hexagon_status": "NONE",
+          "palomar_id": "",
+          "platforms": {
+            "mathfolio": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://mathpreprints.org/WGDCS.SSWPH/mv1/",
+              "utc": "2026-12-27 01:20 UTC",
+              "has_pdf": true
+            },
+            "github": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://github.com/david44hello/paper_pipe_flow_radial_growth",
+              "tag": "",
+              "utc": ""
+            },
+            "zenodo": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://zenodo.org/records/25672146",
+              "record_id": "25672146",
+              "doi": "10.5281/zenodo.25672146",
+              "version": "v1",
+              "utc": "2026-12-27 01:15 UTC"
+            },
+            "hexagon": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "version": "",
+              "utc": ""
+            },
+            "palomar": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "utc": ""
+            }
+          },
+          "version_slug": "mv1",
+          "authors": [
+            {
+              "name": "Dave Goel",
+              "orcid": "0009-0008-7568-1943",
+              "handle": "davegoel"
+            }
+          ],
+          "pdf_sha256": "1e90da7b9a9ef827f1b579c8083723a821409b94177597ecaaea7c8643a7dd09",
+          "pdf_bytes": 359694,
+          "proofs": {
+            "has_proofs": false
+          }
+        }
+      ],
+      "mirrors": {
+        "master": {
+          "version": "MV1",
+          "url": "https://mathfolio.org/WGDCS.SSWPH",
+          "status": "Master",
+          "pdf_url": "https://mathpreprints.org/WGDCS.SSWPH/v1.pdf"
+        },
+        "zenodo": {
+          "version": "MV1",
+          "doi": "10.5281/zenodo.25672145",
+          "record_id": "25672146",
+          "url": "https://doi.org/10.5281/zenodo.25672145",
+          "status": "Live (MV1)"
+        },
+        "github": {
+          "repo": "david44hello/paper_pipe_flow_radial_growth",
+          "version": "MV1",
+          "tag": "MV1",
+          "url": "https://github.com/david44hello/paper_pipe_flow_radial_growth",
+          "status": "Live (MV1)"
+        },
+        "hexagon": {
+          "id": "",
+          "version": "",
+          "url": "",
+          "status": "Not on Hexagon"
+        },
+        "palomar": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "arxiv": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "lean4": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "summary": "",
+          "url": ""
+        },
+        "lean": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "url": ""
+        }
+      }
+    },
     {
       "master_id": "BCZCM.CQVCS",
       "user": "davegoel",
@@ -13700,7 +14012,7 @@
           "date": "2026-12-26",
           "pdf_url": "https://mathpreprints.org/SMTNR.QVMTK/v2.pdf",
           "lean4": true,
-          "lean4_status": "verified",
+          "lean4_status": "partial",
           "note": "",
           "zenodo_record_id": "25643520",
           "zenodo_url": "https://zenodo.org/records/25643520",
@@ -13904,16 +14216,16 @@
           "status": ""
         },
         "lean4": {
-          "status": "VERIFIED",
-          "verified": true,
-          "label": "Lean 4",
-          "summary": "Lean 4 verified (34 checked statements)",
+          "status": "PARTIAL",
+          "verified": false,
+          "label": "Lean 4 (partial)",
+          "summary": "Partial Lean 4 companion (selected steps; see paper footnote)",
           "url": "https://github.com/david44hello/paper_wave_amplification_laws"
         },
         "lean": {
-          "status": "VERIFIED",
-          "verified": true,
-          "label": "Lean 4 verified (34 checked statements)",
+          "status": "PARTIAL",
+          "verified": false,
+          "label": "Partial Lean 4 companion (selected steps; see paper footnote)",
           "url": "https://github.com/david44hello/paper_wave_amplification_laws"
         }
       }
