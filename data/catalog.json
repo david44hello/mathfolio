@@ -1,7 +1,7 @@
 {
   "site_name": "MathPreprints",
   "domain": "mathpreprints.org",
-  "generated_utc": "2026-12-27T12:49:18Z",
+  "generated_utc": "2026-12-27T12:52:36Z",
   "users": [
     {
       "username": "davegoel",
@@ -9,7 +9,7 @@
       "orcid": "0009-0008-7568-1943",
       "affiliation": "Independent",
       "hosting_mode": "hosted",
-      "paper_count": 549,
+      "paper_count": 550,
       "profile_path": "/u/davegoel/",
       "scholar_url": "https://scholar.google.com/citations?user=9O2t-MoAAAAJ",
       "arxiv_url": "https://arxiv.org/a/goel_d_2.html",
@@ -37,8 +37,172 @@
       "external_works": []
     }
   ],
-  "paper_count": 549,
+  "paper_count": 550,
   "papers": [
+    {
+      "master_id": "KLMFX.BSDQZ",
+      "user": "davegoel",
+      "lifecycle_state": "ACTIVE",
+      "author": "Dave Goel",
+      "authors": [
+        {
+          "name": "Dave Goel",
+          "orcid": "0009-0008-7568-1943",
+          "handle": "davegoel"
+        }
+      ],
+      "orcid": "0009-0008-7568-1943",
+      "title": "Real $L_p$-Subspace Unit Balls Through Exponent Four Uniformly Beat the Cube's Isotropic Constant from Dimension Three",
+      "abstract": "For every real $n$-dimensional subspace of $L_p$ with $1\\le p\\le 4$ and $n\\ge 3$, we show that the isotropic constant of its unit ball is strictly below $e^{-10^{-6}}/\\sqrt{12}$. This gives a uniform strict improvement on the cube constant, in particular for the polars of all full-dimensional origin-symmetric zonoids and all central sections of crosspolytopes in these dimensions. The theorem also allows mixtures of different exponents in $[1,4]$ and two explicit classes of convex functions. The proof compares one-dimensional moments and uses spherical averages of the gauge; in dimensions three through six it further bounds the variance of central section volumes by using isotropy to control the degree-two spherical harmonics. The proof in low dimensions is computer-assisted: finitely many inequalities in exact rational arithmetic—including interval-subdivision checks in dimensions three through ten and direct rational verifications through dimension fourteen—are specified in full in Section 5. For the corresponding exponential densities in every dimension $n\\ge 1$, we prove by comparison with a scaled Gaussian that the whitened differential entropy per coordinate is at least $\\frac{1}{2}\\log(2\\pi e)-\\frac{1}{4}\\log(5/3)>1.2912$, strictly exceeding the cube constant $\\frac{1}{2}\\log 12$. This work was done with the assistance of AI tools under the author's supervision and steer; the author takes full responsibility for all contents.",
+      "category": "Mathematics",
+      "discipline": "Mathematics",
+      "latest_version": "MV1",
+      "version_count": 1,
+      "first_date": "2026-12-27T12:50:47Z",
+      "latest_date": "2026-12-27T12:50:47Z",
+      "published_date": "2026-12-27",
+      "pdf_url": "https://mathpreprints.org/KLMFX.BSDQZ/v1.pdf",
+      "versions": [
+        {
+          "orig_version": "v1",
+          "version": "MV1",
+          "earliest_utc": "2026-12-27 12:50 UTC",
+          "earliest_utc_iso": "2026-12-27T12:50:47Z",
+          "earliest_source": "Zenodo",
+          "date": "2026-12-27",
+          "pdf_url": "https://mathpreprints.org/KLMFX.BSDQZ/v1.pdf",
+          "lean4": false,
+          "lean4_status": "none",
+          "note": "",
+          "zenodo_record_id": "25686558",
+          "zenodo_url": "https://zenodo.org/records/25686558",
+          "github_tag": "",
+          "github_tag_url": "https://github.com/david44hello/paper_lp_subspaces_slicing_constant",
+          "hexagon_status": "NONE",
+          "palomar_id": "",
+          "platforms": {
+            "mathfolio": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://mathpreprints.org/KLMFX.BSDQZ/mv1/",
+              "utc": "2026-12-27 12:51 UTC",
+              "has_pdf": true
+            },
+            "github": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://github.com/david44hello/paper_lp_subspaces_slicing_constant",
+              "tag": "",
+              "utc": ""
+            },
+            "zenodo": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://zenodo.org/records/25686558",
+              "record_id": "25686558",
+              "doi": "10.5281/zenodo.25686558",
+              "version": "v1",
+              "utc": "2026-12-27 12:50 UTC"
+            },
+            "hexagon": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "version": "",
+              "utc": ""
+            },
+            "palomar": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "utc": ""
+            }
+          },
+          "version_slug": "mv1",
+          "authors": [
+            {
+              "name": "Dave Goel",
+              "orcid": "0009-0008-7568-1943",
+              "handle": "davegoel"
+            }
+          ],
+          "pdf_sha256": "a6d3602d676336d8b70fe0eb839d5e4f4fbe7fdd95f6423c686709f6938c7fed",
+          "pdf_bytes": 473571,
+          "proofs": {
+            "has_proofs": true,
+            "sha256sums_url": "https://mathpreprints.org/KLMFX.BSDQZ/proofs/v1/SHA256SUMS.txt",
+            "tsr_url": "https://mathpreprints.org/KLMFX.BSDQZ/proofs/v1/lp_subspaces_slicing_constant_v1.pdf.tsr",
+            "tsr_sums_url": "https://mathpreprints.org/KLMFX.BSDQZ/proofs/v1/SHA256SUMS.txt.tsr",
+            "ots_url": "https://mathpreprints.org/KLMFX.BSDQZ/proofs/v1/lp_subspaces_slicing_constant_v1.pdf.ots",
+            "ots_sums_url": "https://mathpreprints.org/KLMFX.BSDQZ/proofs/v1/SHA256SUMS.txt.ots",
+            "proof_doc_url": "https://mathpreprints.org/KLMFX.BSDQZ/proofs/v1/TIMESTAMP_PROOF.md",
+            "github_timestamps_url": "https://github.com/david44hello/paper_lp_subspaces_slicing_constant/tree/main/timestamps/v1",
+            "files": [
+              "SHA256SUMS.txt",
+              "SHA256SUMS.txt.ots",
+              "SHA256SUMS.txt.tsr",
+              "TIMESTAMP_PROOF.md",
+              "TIMESTAMP_PROOF.txt",
+              "lp_subspaces_slicing_constant_v1.pdf.ots",
+              "lp_subspaces_slicing_constant_v1.pdf.tsr"
+            ]
+          }
+        }
+      ],
+      "mirrors": {
+        "master": {
+          "version": "MV1",
+          "url": "https://mathfolio.org/KLMFX.BSDQZ",
+          "status": "Master",
+          "pdf_url": "https://mathpreprints.org/KLMFX.BSDQZ/v1.pdf"
+        },
+        "zenodo": {
+          "version": "MV1",
+          "doi": "10.5281/zenodo.25686557",
+          "record_id": "25686558",
+          "url": "https://doi.org/10.5281/zenodo.25686557",
+          "status": "Live (MV1)"
+        },
+        "github": {
+          "repo": "david44hello/paper_lp_subspaces_slicing_constant",
+          "version": "MV1",
+          "tag": "MV1",
+          "url": "https://github.com/david44hello/paper_lp_subspaces_slicing_constant",
+          "status": "Live (MV1)"
+        },
+        "hexagon": {
+          "id": "",
+          "version": "",
+          "url": "",
+          "status": "Not on Hexagon"
+        },
+        "palomar": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "arxiv": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "lean4": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "summary": "",
+          "url": ""
+        },
+        "lean": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "url": ""
+        }
+      }
+    },
     {
       "master_id": "NGXKM.SZPNB",
       "user": "davegoel",
