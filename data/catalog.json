@@ -1,7 +1,7 @@
 {
   "site_name": "MathPreprints",
   "domain": "mathpreprints.org",
-  "generated_utc": "2026-12-27T15:57:16Z",
+  "generated_utc": "2026-12-27T16:21:43Z",
   "users": [
     {
       "username": "davegoel",
@@ -4034,7 +4034,7 @@
           "zenodo_url": "https://zenodo.org/records/25682286",
           "github_tag": "v2",
           "github_tag_url": "https://github.com/david44hello/paper_pipe_flow_energy_growth/tree/v2",
-          "hexagon_status": "NONE",
+          "hexagon_status": "QUEUED",
           "palomar_id": "",
           "platforms": {
             "mathfolio": {
@@ -4062,7 +4062,7 @@
             },
             "hexagon": {
               "present": false,
-              "status": "NONE",
+              "status": "QUEUED",
               "url": "",
               "id": "",
               "version": "",
@@ -18187,8 +18187,8 @@
           "earliest_source": "Zenodo",
           "date": "2026-12-26",
           "pdf_url": "https://mathpreprints.org/HJXHM.JJGFK/v2.pdf",
-          "lean4": false,
-          "lean4_status": "none",
+          "lean4": true,
+          "lean4_status": "partial",
           "note": "",
           "zenodo_record_id": "25664026",
           "zenodo_url": "https://zenodo.org/records/25664026",
@@ -18392,17 +18392,17 @@
           "status": ""
         },
         "lean4": {
-          "status": "NONE",
+          "status": "PARTIAL",
           "verified": false,
-          "label": "",
-          "summary": "",
-          "url": ""
+          "label": "Lean 4 (partial)",
+          "summary": "Partial Lean 4 companion (selected steps; see paper footnote)",
+          "url": "https://github.com/david44hello/paper_3d_pipe_poiseuille_stability"
         },
         "lean": {
-          "status": "NONE",
+          "status": "PARTIAL",
           "verified": false,
-          "label": "",
-          "url": ""
+          "label": "Partial Lean 4 companion (selected steps; see paper footnote)",
+          "url": "https://github.com/david44hello/paper_3d_pipe_poiseuille_stability"
         }
       }
     },
@@ -19449,7 +19449,7 @@
           "zenodo_url": "https://zenodo.org/records/25680190",
           "github_tag": "v3",
           "github_tag_url": "https://github.com/david44hello/paper_3d-phi4-hard-disk-slow-scattering/tree/v3",
-          "hexagon_status": "NONE",
+          "hexagon_status": "QUEUED",
           "palomar_id": "",
           "platforms": {
             "mathfolio": {
@@ -19477,7 +19477,7 @@
             },
             "hexagon": {
               "present": false,
-              "status": "NONE",
+              "status": "QUEUED",
               "url": "",
               "id": "",
               "version": "",
@@ -109293,7 +109293,7 @@
           "date": "2026-12-24",
           "pdf_url": "https://mathpreprints.org/GMILA.TNVWB/v4.pdf",
           "lean4": true,
-          "lean4_status": "partial",
+          "lean4_status": "verified",
           "note": "",
           "zenodo_record_id": "25586773",
           "zenodo_url": "https://zenodo.org/records/25586773",
@@ -109639,16 +109639,16 @@
           "status": ""
         },
         "lean4": {
-          "status": "PARTIAL",
-          "verified": false,
-          "label": "Lean 4 (partial)",
-          "summary": "Partial Lean 4 companion (selected steps; see paper footnote)",
+          "status": "VERIFIED",
+          "verified": true,
+          "label": "Lean 4",
+          "summary": "Lean 4 verified (20 checked statements)",
           "url": "https://github.com/david44hello/paper_j1-j2-heisenberg-neel-lro"
         },
         "lean": {
-          "status": "PARTIAL",
-          "verified": false,
-          "label": "Partial Lean 4 companion (selected steps; see paper footnote)",
+          "status": "VERIFIED",
+          "verified": true,
+          "label": "Lean 4 verified (20 checked statements)",
           "url": "https://github.com/david44hello/paper_j1-j2-heisenberg-neel-lro"
         }
       }
