@@ -1,7 +1,7 @@
 {
   "site_name": "MathPreprints",
   "domain": "mathpreprints.org",
-  "generated_utc": "2026-12-27T10:17:16Z",
+  "generated_utc": "2026-12-27T10:47:51Z",
   "users": [
     {
       "username": "davegoel",
@@ -1201,16 +1201,103 @@
       ],
       "orcid": "0009-0008-7568-1943",
       "title": "Two Exponentials Suffice to Bound 3D Navier–Stokes Speed in Terms of the Critical Lebesgue Norm",
-      "abstract": "We consider the unforced incompressible Navier–Stokes equations on ℝ³ with viscosity one. If the velocity u of a classical solution satisfies ‖u(s)‖_{L³} ≤ A for 0 ≤ s ≤ t, where A ≥ 2, we prove that √t ‖u(t)‖_{L∞} ≤ exp(exp(C A^C)) with an absolute constant C. This removes one exponential from Tao's bound for the same solutions. A double exponential was known before under axial symmetry or with spatial weights. The same bound holds in the interior of a space-time cylinder, using only a bound on the spatial L³ norm of the velocity uniform in time on a larger cylinder. No bound on the pressure is needed. Suppose now that a classical solution breaks down at a first singular time T. Then, for some absolute constants θ, β > 0, the integral of |u|³/(log log(e^e + |u|))^θ over ℝ³ is not bounded by any constant multiple of (log log(1/(T − t)))^β as t → T. Near a singular point, one whole-space measurement of the kinetic energy carried at high speed at an earlier time determines a lower bound for the energy in an annulus around the point, at all times close to T and, for the weak L² trace, at T. The number of singular points at time T is at most a constant times the cube of the lower limit of the weak L³ norm as t → T. The proof of the speed bound finds a box in which the flow is regular. It moves from one exceptional unit cube to the next so that one coordinate increases at every move, and then it propagates vorticity through the box with a weight that is convex in time. This work was done with the assistance of AI tools under the author's supervision and steer; the author takes full responsibility for all contents.",
+      "abstract": "We consider the unforced incompressible Navier–Stokes equations on ℝ³ with viscosity one. If the velocity u of a classical solution satisfies ‖u(s)‖_{L³} ≤ A for 0 ≤ s ≤ t, where A ≥ 2, we prove that √t ‖u(t)‖_{L∞} ≤ exp(exp(C A^C)) with an absolute constant C. This removes one exponential from Tao's bound for the same solutions. A double exponential was known before under axial symmetry or with spatial weights. The same bound holds in the interior of a space-time cylinder, using only a bound on the spatial L³ norm of the velocity uniform in time on a larger cylinder. No bound on the pressure is needed. Suppose now that a classical solution breaks down at a first singular time T. Then, for some absolute constants θ, β > 0, the integral of |u|³/(log log(e^e + |u|))^θ over ℝ³ is not bounded by any constant multiple of (log log(1/(T − t)))^β as t → T. Near a singular point, one whole-space measurement of the kinetic energy carried at high speed at an earlier time determines a lower bound for the energy in an annulus around the point, at all times close to T and, for the weak L² trace, at T. The number of singular points at time T is at most a constant times the cube of the lower limit of the weak L³ norm as t → T. The proof of the speed bound finds a box in which the flow is regular. It moves from one exceptional unit cube to the next so that one coordinate increases at every move, and then it propagates vorticity through the box with a weight that is convex in time. Lean source link (when available): https://github.com/david44hello/paper_navier_stokes_double_exponential/tree/main/lean This work was done with the assistance of AI tools under the author's supervision and steer; the author takes full responsibility for all contents (with machine-checked Lean 4 proofs linked where applicable).",
       "category": "Mathematics",
       "discipline": "Mathematics",
-      "latest_version": "MV1",
-      "version_count": 1,
+      "latest_version": "MV2",
+      "version_count": 2,
       "first_date": "2026-12-27T04:50:18Z",
-      "latest_date": "2026-12-27T04:50:18Z",
+      "latest_date": "2026-12-27T10:40:26Z",
       "published_date": "2026-12-27",
-      "pdf_url": "https://mathpreprints.org/MDZGX.RCMCJ/v1.pdf",
+      "pdf_url": "https://mathpreprints.org/MDZGX.RCMCJ/v2.pdf",
       "versions": [
+        {
+          "orig_version": "v2",
+          "version": "MV2",
+          "earliest_utc": "2026-12-27 10:40 UTC",
+          "earliest_utc_iso": "2026-12-27T10:40:26Z",
+          "earliest_source": "Zenodo",
+          "date": "2026-12-27",
+          "pdf_url": "https://mathpreprints.org/MDZGX.RCMCJ/v2.pdf",
+          "lean4": true,
+          "lean4_status": "verified",
+          "note": "",
+          "zenodo_record_id": "25683350",
+          "zenodo_url": "https://zenodo.org/records/25683350",
+          "github_tag": "v2",
+          "github_tag_url": "https://github.com/david44hello/paper_navier_stokes_double_exponential/tree/v2",
+          "hexagon_status": "QUEUED",
+          "palomar_id": "",
+          "platforms": {
+            "mathfolio": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://mathpreprints.org/MDZGX.RCMCJ/mv2/",
+              "utc": "2026-12-27 10:40 UTC",
+              "has_pdf": true
+            },
+            "github": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://github.com/david44hello/paper_navier_stokes_double_exponential/tree/v2",
+              "tag": "v2",
+              "utc": ""
+            },
+            "zenodo": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://zenodo.org/records/25683350",
+              "record_id": "25683350",
+              "doi": "10.5281/zenodo.25683350",
+              "version": "v2",
+              "utc": "2026-12-27 10:40 UTC"
+            },
+            "hexagon": {
+              "present": false,
+              "status": "QUEUED",
+              "url": "",
+              "id": "",
+              "version": "",
+              "utc": ""
+            },
+            "palomar": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "utc": ""
+            }
+          },
+          "version_slug": "mv2",
+          "authors": [
+            {
+              "name": "Dave Goel",
+              "orcid": "0009-0008-7568-1943",
+              "handle": "davegoel"
+            }
+          ],
+          "pdf_sha256": "5389e81712ceef0f6dfd0c5395e6401b481dae977469938a5253441d48df94df",
+          "pdf_bytes": 538376,
+          "proofs": {
+            "has_proofs": true,
+            "sha256sums_url": "https://mathpreprints.org/MDZGX.RCMCJ/proofs/v2/SHA256SUMS.txt",
+            "tsr_url": "https://mathpreprints.org/MDZGX.RCMCJ/proofs/v2/navier_stokes_double_exponential_v2.pdf.tsr",
+            "tsr_sums_url": "https://mathpreprints.org/MDZGX.RCMCJ/proofs/v2/SHA256SUMS.txt.tsr",
+            "ots_url": "https://mathpreprints.org/MDZGX.RCMCJ/proofs/v2/navier_stokes_double_exponential_v2.pdf.ots",
+            "ots_sums_url": "https://mathpreprints.org/MDZGX.RCMCJ/proofs/v2/SHA256SUMS.txt.ots",
+            "proof_doc_url": "https://mathpreprints.org/MDZGX.RCMCJ/proofs/v2/TIMESTAMP_PROOF.md",
+            "github_timestamps_url": "https://github.com/david44hello/paper_navier_stokes_double_exponential/tree/main/timestamps/v2",
+            "files": [
+              "SHA256SUMS.txt",
+              "SHA256SUMS.txt.ots",
+              "SHA256SUMS.txt.tsr",
+              "TIMESTAMP_PROOF.md",
+              "TIMESTAMP_PROOF.txt",
+              "navier_stokes_double_exponential_v2.pdf.ots",
+              "navier_stokes_double_exponential_v2.pdf.tsr"
+            ]
+          }
+        },
         {
           "orig_version": "v1",
           "version": "MV1",
@@ -1301,24 +1388,24 @@
       ],
       "mirrors": {
         "master": {
-          "version": "MV1",
+          "version": "MV2",
           "url": "https://mathfolio.org/MDZGX.RCMCJ",
           "status": "Master",
-          "pdf_url": "https://mathpreprints.org/MDZGX.RCMCJ/v1.pdf"
+          "pdf_url": "https://mathpreprints.org/MDZGX.RCMCJ/v2.pdf"
         },
         "zenodo": {
-          "version": "MV1",
+          "version": "MV2",
           "doi": "10.5281/zenodo.25675590",
-          "record_id": "25675591",
+          "record_id": "25683350",
           "url": "https://doi.org/10.5281/zenodo.25675590",
-          "status": "Live (MV1)"
+          "status": "Live (MV2)"
         },
         "github": {
           "repo": "david44hello/paper_navier_stokes_double_exponential",
-          "version": "MV1",
-          "tag": "MV1",
+          "version": "MV2",
+          "tag": "v2",
           "url": "https://github.com/david44hello/paper_navier_stokes_double_exponential",
-          "status": "Live (MV1)"
+          "status": "Live (MV2)"
         },
         "hexagon": {
           "id": "",
@@ -1337,17 +1424,17 @@
           "status": ""
         },
         "lean4": {
-          "status": "NONE",
-          "verified": false,
-          "label": "",
-          "summary": "",
-          "url": ""
+          "status": "VERIFIED",
+          "verified": true,
+          "label": "Lean 4",
+          "summary": "Lean 4 verified (6 checked statements)",
+          "url": "https://github.com/david44hello/paper_navier_stokes_double_exponential"
         },
         "lean": {
-          "status": "NONE",
-          "verified": false,
-          "label": "",
-          "url": ""
+          "status": "VERIFIED",
+          "verified": true,
+          "label": "Lean 4 verified (6 checked statements)",
+          "url": "https://github.com/david44hello/paper_navier_stokes_double_exponential"
         }
       }
     },
@@ -6581,16 +6668,103 @@
       ],
       "orcid": "0009-0008-7568-1943",
       "title": "Weak Attraction of Long but Finite Range Makes the Density of Hard Spheres Jump, as in the Theory of van der Waals",
-      "abstract": "Hard spheres with a weak attraction of long range should have a transition between a gas and a liquid. Lebowitz and Penrose derived the theory of van der Waals and Maxwell in 1966, in the limit in which the range of the attraction is infinite. We prove that the transition of this theory is there at finite range. For hard spheres in two or more dimensions with a weak attractive pair force of long but finite range, for example a wide and shallow square well, the pressure as a function of the chemical potential has a kink, and the free energy is exactly affine between two densities that are close to those of Maxwell's rule. This holds at almost every temperature at which the theory of van der Waals and Maxwell has a jump of the density, if the range is long enough, depending on the temperature. For each closed and bounded interval of such temperatures and each η > 0 there is one force with a fixed finite range that has the transition at all temperatures of the interval, except for a set of measure at most η. We assume nothing about the hard spheres alone, and no expansion and no decay of correlations is used. So we do not know whether the dense phase is a liquid or a crystal. The forces act only between pairs, and all particles are of the same kind. The new step in the proof is to compare an equilibrium state with states that are glued together from pieces of independent copies of the same state.",
+      "abstract": "Hard spheres with a weak attraction of long range should have a transition between a gas and a liquid. Lebowitz and Penrose derived the theory of van der Waals and Maxwell in 1966, in the Kac limit in which the range of the attraction tends to infinity while its strength weakens with fixed integral. We prove that a density jump of this theory persists at finite range. For hard spheres in two or more dimensions with a Kac attractive pair potential of long but finite range, for example a wide and shallow square well of fixed integral, the pressure as a function of the chemical potential has a kink, and the free energy is exactly affine between two densities that are close to those of Maxwell's rule. This holds at almost every temperature at which the theory of van der Waals and Maxwell has a jump of the density, if the range is long enough, depending on the temperature and the closeness to Maxwell's rule. For each closed and bounded interval of such temperatures and each η > 0 there is one such force with a fixed finite range that has a density jump at all temperatures of the interval, except for a set of measure at most η. We assume nothing about the hard spheres alone, and no expansion and no decay of correlations is used. So we prove nothing about the structure of either phase, and the dense phase may be a crystal. The forces act only between pairs, and all particles are of the same kind. The new step in the proof is to compare an equilibrium state with states that are glued together from pieces of independent copies of the same state.",
       "category": "Mathematics",
       "discipline": "Mathematics",
-      "latest_version": "MV2",
-      "version_count": 2,
+      "latest_version": "MV3",
+      "version_count": 3,
       "first_date": "2026-12-26T11:25:18Z",
-      "latest_date": "2026-12-26T15:30:42Z",
+      "latest_date": "2026-12-27T10:40:26Z",
       "published_date": "2026-12-26",
-      "pdf_url": "https://mathpreprints.org/MGTJT.GJFMH/v2.pdf",
+      "pdf_url": "https://mathpreprints.org/MGTJT.GJFMH/v3.pdf",
       "versions": [
+        {
+          "orig_version": "v3",
+          "version": "MV3",
+          "earliest_utc": "2026-12-27 10:40 UTC",
+          "earliest_utc_iso": "2026-12-27T10:40:26Z",
+          "earliest_source": "Zenodo",
+          "date": "2026-12-27",
+          "pdf_url": "https://mathpreprints.org/MGTJT.GJFMH/v3.pdf",
+          "lean4": true,
+          "lean4_status": "verified",
+          "note": "",
+          "zenodo_record_id": "25683335",
+          "zenodo_url": "https://zenodo.org/records/25683335",
+          "github_tag": "v3",
+          "github_tag_url": "https://github.com/david44hello/paper_van_der_waals_finite_range/tree/v3",
+          "hexagon_status": "NONE",
+          "palomar_id": "",
+          "platforms": {
+            "mathfolio": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://mathpreprints.org/MGTJT.GJFMH/mv3/",
+              "utc": "2026-12-27 10:40 UTC",
+              "has_pdf": true
+            },
+            "github": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://github.com/david44hello/paper_van_der_waals_finite_range/tree/v3",
+              "tag": "v3",
+              "utc": ""
+            },
+            "zenodo": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://zenodo.org/records/25683335",
+              "record_id": "25683335",
+              "doi": "10.5281/zenodo.25683335",
+              "version": "v3",
+              "utc": "2026-12-27 10:40 UTC"
+            },
+            "hexagon": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "version": "",
+              "utc": ""
+            },
+            "palomar": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "utc": ""
+            }
+          },
+          "version_slug": "mv3",
+          "authors": [
+            {
+              "name": "Dave Goel",
+              "orcid": "0009-0008-7568-1943",
+              "handle": "davegoel"
+            }
+          ],
+          "pdf_sha256": "aaaa0a057a0259396c4de24c484ea1d7d71b9d7fd1fb7bad09becec0ba3c5ed2",
+          "pdf_bytes": 734193,
+          "proofs": {
+            "has_proofs": true,
+            "sha256sums_url": "https://mathpreprints.org/MGTJT.GJFMH/proofs/v3/SHA256SUMS.txt",
+            "tsr_url": "https://mathpreprints.org/MGTJT.GJFMH/proofs/v3/van_der_waals_transition_finite_range_v3.pdf.tsr",
+            "tsr_sums_url": "https://mathpreprints.org/MGTJT.GJFMH/proofs/v3/SHA256SUMS.txt.tsr",
+            "ots_url": "https://mathpreprints.org/MGTJT.GJFMH/proofs/v3/van_der_waals_transition_finite_range_v3.pdf.ots",
+            "ots_sums_url": "https://mathpreprints.org/MGTJT.GJFMH/proofs/v3/SHA256SUMS.txt.ots",
+            "proof_doc_url": "https://mathpreprints.org/MGTJT.GJFMH/proofs/v3/TIMESTAMP_PROOF.md",
+            "github_timestamps_url": "https://github.com/david44hello/paper_van_der_waals_finite_range/tree/main/timestamps/v3",
+            "files": [
+              "SHA256SUMS.txt",
+              "SHA256SUMS.txt.ots",
+              "SHA256SUMS.txt.tsr",
+              "TIMESTAMP_PROOF.md",
+              "TIMESTAMP_PROOF.txt",
+              "van_der_waals_transition_finite_range_v3.pdf.ots",
+              "van_der_waals_transition_finite_range_v3.pdf.tsr"
+            ]
+          }
+        },
         {
           "orig_version": "v2",
           "version": "MV2",
@@ -6598,7 +6772,7 @@
           "earliest_utc_iso": "2026-12-26T15:30:42Z",
           "earliest_source": "Zenodo",
           "date": "2026-12-26",
-          "pdf_url": "https://mathpreprints.org/MGTJT.GJFMH/v2.pdf",
+          "pdf_url": "https://zenodo.org/records/25659803/files/van_der_waals_transition_finite_range_v2.pdf",
           "lean4": true,
           "lean4_status": "verified",
           "note": "",
@@ -6685,7 +6859,7 @@
           "earliest_utc_iso": "2026-12-26T11:25:18Z",
           "earliest_source": "Zenodo",
           "date": "2026-12-26",
-          "pdf_url": "https://zenodo.org/records/25654638/files/van_der_waals_transition_finite_range_v1.pdf",
+          "pdf_url": "https://mathpreprints.org/MGTJT.GJFMH/v1.pdf",
           "lean4": false,
           "lean4_status": "none",
           "note": "",
@@ -6768,24 +6942,24 @@
       ],
       "mirrors": {
         "master": {
-          "version": "MV2",
+          "version": "MV3",
           "url": "https://mathfolio.org/MGTJT.GJFMH",
           "status": "Master",
-          "pdf_url": "https://mathpreprints.org/MGTJT.GJFMH/v2.pdf"
+          "pdf_url": "https://mathpreprints.org/MGTJT.GJFMH/v3.pdf"
         },
         "zenodo": {
-          "version": "MV2",
+          "version": "MV3",
           "doi": "10.5281/zenodo.25654637",
-          "record_id": "25659803",
+          "record_id": "25683335",
           "url": "https://doi.org/10.5281/zenodo.25654637",
-          "status": "Live (MV2)"
+          "status": "Live (MV3)"
         },
         "github": {
           "repo": "david44hello/paper_van_der_waals_finite_range",
-          "version": "MV2",
-          "tag": "v2",
+          "version": "MV3",
+          "tag": "v3",
           "url": "https://github.com/david44hello/paper_van_der_waals_finite_range",
-          "status": "Live (MV2)"
+          "status": "Live (MV3)"
         },
         "hexagon": {
           "id": "",
@@ -12339,16 +12513,103 @@
       ],
       "orcid": "0009-0008-7568-1943",
       "title": "Every Periodic Planar Triangulation Admits a Fixed Linear Chart for Cardy's Formula in Fair Site Percolation",
-      "abstract": "For each doubly periodic planar triangulation, we prove that a single orientation-preserving real-linear change of coordinates gives Cardy's crossing formula in the scaling limit of independent fair site percolation. The chart is determined by stationary microscopic energies. In this chart the exploration interface, the loop collection and the quad-crossing configuration each converge in law along the full sequence of mesh sizes tending to zero. The new estimate controls the squared norm of a weighted orthogonal field on rims leaving a disk, even after maximizing over exterior colorings. We obtain bounds of every finite order. The proof represents a deep excursion of a rim, up to its exact directed edges in a smaller disk, using two fans on a sphere. Three-arm estimates control failure of this representation in a collar independent of the smaller disks used in a recursion. This eliminates the possible loss of energy on rare configurations in the previously known subsequential limits.",
+      "abstract": "For each locally finite, doubly periodic straight-line planar triangulation with finitely many face orbits, we prove that a single orientation-preserving real-linear change of coordinates yields Cardy's crossing formula in the scaling limit of independent fair site percolation. Up to complex similarity, stationary microscopic energies determine this chart. In this chart the chordal exploration interface with Dobrushin boundary conditions in bounded Jordan domains, the full-plane loop collection and the quad-crossing configuration each converge in law as the mesh shrinks to zero. For deterministic weights supported inside a disk, we establish bounds of every finite order on the l^2 norm of a weighted orthogonal field over rims leaving a concentric larger disk, maximized over finite-cluster exterior colorings outside an intermediate frozen disk. Outside two local three-arm exclusions in an outer collar of that disk, we represent each deep rim excursion inside the weight disk using two fans on a sphere. Independence of the collar event from child maxima yields the second-moment bound by recursion, which amplifies to all finite moments and rules out loss of uniform integrability along bulk-transport subsequences.",
       "category": "Mathematics",
       "discipline": "Mathematics",
-      "latest_version": "MV2",
-      "version_count": 2,
+      "latest_version": "MV3",
+      "version_count": 3,
       "first_date": "2026-12-26T02:16:28Z",
-      "latest_date": "2026-12-26T10:27:53Z",
+      "latest_date": "2026-12-27T10:40:25Z",
       "published_date": "2026-12-26",
-      "pdf_url": "https://mathpreprints.org/VGXSN.GLHZX/v2.pdf",
+      "pdf_url": "https://mathpreprints.org/VGXSN.GLHZX/v3.pdf",
       "versions": [
+        {
+          "orig_version": "v3",
+          "version": "MV3",
+          "earliest_utc": "2026-12-27 10:40 UTC",
+          "earliest_utc_iso": "2026-12-27T10:40:25Z",
+          "earliest_source": "Zenodo",
+          "date": "2026-12-27",
+          "pdf_url": "https://mathpreprints.org/VGXSN.GLHZX/v3.pdf",
+          "lean4": true,
+          "lean4_status": "verified",
+          "note": "",
+          "zenodo_record_id": "25683558",
+          "zenodo_url": "https://zenodo.org/records/25683558",
+          "github_tag": "v3",
+          "github_tag_url": "https://github.com/david44hello/paper_fixed_linear_chart_percolation_triangulations/tree/v3",
+          "hexagon_status": "MODERATION",
+          "palomar_id": "",
+          "platforms": {
+            "mathfolio": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://mathpreprints.org/VGXSN.GLHZX/mv3/",
+              "utc": "2026-12-27 10:40 UTC",
+              "has_pdf": true
+            },
+            "github": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://github.com/david44hello/paper_fixed_linear_chart_percolation_triangulations/tree/v3",
+              "tag": "v3",
+              "utc": ""
+            },
+            "zenodo": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://zenodo.org/records/25683558",
+              "record_id": "25683558",
+              "doi": "10.5281/zenodo.25683558",
+              "version": "v3",
+              "utc": "2026-12-27 10:40 UTC"
+            },
+            "hexagon": {
+              "present": false,
+              "status": "MODERATION",
+              "url": "https://hexagonmath.org/2612.08325",
+              "id": "2612.08325",
+              "version": "",
+              "utc": ""
+            },
+            "palomar": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "utc": ""
+            }
+          },
+          "version_slug": "mv3",
+          "authors": [
+            {
+              "name": "Dave Goel",
+              "orcid": "0009-0008-7568-1943",
+              "handle": "davegoel"
+            }
+          ],
+          "pdf_sha256": "d3f10746bb97bd027f7f63a90a735e5c16b205f61de7b934f56aa9b3216008e2",
+          "pdf_bytes": 536780,
+          "proofs": {
+            "has_proofs": true,
+            "sha256sums_url": "https://mathpreprints.org/VGXSN.GLHZX/proofs/v3/SHA256SUMS.txt",
+            "tsr_url": "https://mathpreprints.org/VGXSN.GLHZX/proofs/v3/fixed_linear_chart_percolation_triangulations_v3.pdf.tsr",
+            "tsr_sums_url": "https://mathpreprints.org/VGXSN.GLHZX/proofs/v3/SHA256SUMS.txt.tsr",
+            "ots_url": "https://mathpreprints.org/VGXSN.GLHZX/proofs/v3/fixed_linear_chart_percolation_triangulations_v3.pdf.ots",
+            "ots_sums_url": "https://mathpreprints.org/VGXSN.GLHZX/proofs/v3/SHA256SUMS.txt.ots",
+            "proof_doc_url": "https://mathpreprints.org/VGXSN.GLHZX/proofs/v3/TIMESTAMP_PROOF.md",
+            "github_timestamps_url": "https://github.com/david44hello/paper_fixed_linear_chart_percolation_triangulations/tree/main/timestamps/v3",
+            "files": [
+              "SHA256SUMS.txt",
+              "SHA256SUMS.txt.ots",
+              "SHA256SUMS.txt.tsr",
+              "TIMESTAMP_PROOF.md",
+              "TIMESTAMP_PROOF.txt",
+              "fixed_linear_chart_percolation_triangulations_v3.pdf.ots",
+              "fixed_linear_chart_percolation_triangulations_v3.pdf.tsr"
+            ]
+          }
+        },
         {
           "orig_version": "v2",
           "version": "MV2",
@@ -12356,7 +12617,7 @@
           "earliest_utc_iso": "2026-12-26T10:27:53Z",
           "earliest_source": "Zenodo",
           "date": "2026-12-26",
-          "pdf_url": "https://mathpreprints.org/VGXSN.GLHZX/v2.pdf",
+          "pdf_url": "https://zenodo.org/records/25653072/files/fixed_linear_chart_percolation_triangulations_v2.pdf",
           "lean4": true,
           "lean4_status": "verified",
           "note": "",
@@ -12443,7 +12704,7 @@
           "earliest_utc_iso": "2026-12-26T02:16:28Z",
           "earliest_source": "Zenodo",
           "date": "2026-12-26",
-          "pdf_url": "https://zenodo.org/records/25644996/files/fixed_linear_chart_percolation_triangulations_v1.pdf",
+          "pdf_url": "https://mathpreprints.org/VGXSN.GLHZX/v1.pdf",
           "lean4": false,
           "lean4_status": "none",
           "note": "",
@@ -12526,24 +12787,24 @@
       ],
       "mirrors": {
         "master": {
-          "version": "MV2",
+          "version": "MV3",
           "url": "https://mathfolio.org/VGXSN.GLHZX",
           "status": "Master",
-          "pdf_url": "https://mathpreprints.org/VGXSN.GLHZX/v2.pdf"
+          "pdf_url": "https://mathpreprints.org/VGXSN.GLHZX/v3.pdf"
         },
         "zenodo": {
-          "version": "MV2",
+          "version": "MV3",
           "doi": "10.5281/zenodo.25644995",
-          "record_id": "25653072",
+          "record_id": "25683558",
           "url": "https://doi.org/10.5281/zenodo.25644995",
-          "status": "Live (MV2)"
+          "status": "Live (MV3)"
         },
         "github": {
           "repo": "david44hello/paper_fixed_linear_chart_percolation_triangulations",
-          "version": "MV2",
-          "tag": "v2",
+          "version": "MV3",
+          "tag": "v3",
           "url": "https://github.com/david44hello/paper_fixed_linear_chart_percolation_triangulations",
-          "status": "Live (MV2)"
+          "status": "Live (MV3)"
         },
         "hexagon": {
           "id": "2612.08325",
@@ -31964,16 +32225,87 @@
       ],
       "orcid": "0009-0008-7568-1943",
       "title": "Random Projections Break the Dimension Barrier in the Michael-Simon-Sobolev (1973) Inequality",
-      "abstract": "We investigate the sharp Euclidean Michael–Simon–Sobolev inequality for compact smooth immersed n-dimensional submanifolds in arbitrary dimension n ≥ 2 and codimension m ≥ 1. While the general scalar conjecture for n ≥ 3 and m ≥ 5 remains open, we establish four bodies of unconditional theorems and sharp obstructions. First, we prove a sharp rank-loss anisotropic tensor inequality in dimension n = 2 for all codimensions m ≥ 1 (extending the sharp square-root inequality to non-orientable surfaces and characterizing equality with zeros of the weight) and in all dimensions n ≥ 2 for codimension m ≤ 4. An exact cylindrical lift extends the sharp all-codimension inequality unconditionally to arbitrary compact domains in Rn−2 × Σ2 with varying weights, and Haar-uniform (n+4)-plane projections yield an unconditional Michael–Simon–Sobolev and tensor inequality across all n ≥ 3 and m ≥ 5 (and in ℓ2) with closed-form constants κn,m > κn,∞ > e−1/2 ≈ 0.60653 uniform in both dimension and codimension (e.g., κ3,5 ≈ 0.98096, κ3,∞ ≈ 0.87841). Second, for smooth local minima of the scalar quotient under joint immersion-weight variations (without assuming existence of minimizers), ellipsoidal Fourier blowup and Gaussian comparison exclude every closed smooth weakly convex hypersurface in Rn+1 (n ≥ 2), every closed smooth immersion with RicΣ ≥ 0 in every finite codimension for 2 ≤ n ≤ 73, and all round spheres, matching our codimension-2 point data for n ≥ 74, optimal normal-derivative bound, and exact weight-minimum Hessian ranks. Third, polar-free Schauder boundary regularity proves all-order interior-force flatness at ∂Σ, one-component flat-ball rigidity, unconditional free-boundary fold instability across critical catenoids, the critical Möbius band in B4, O(p+1)×O(q+1) hypersurfaces, product/rotational/trigonometric boundary arcs, and narrow spectral bands, plus the all-codimension Morse index bound indFB ≥ n+2. Fourth, we prove strict (t,q)-convexity of the flat-cap Neumann potential in all n ≥ 2 and −1 8π, and conditional graph capacity Cn(BD) = ωn (n ≥ 3) under limiting first moments and diffuse truncated mean o((log T / log log T)2) (including weak L1), together with...",
+      "abstract": "We investigate the sharp Euclidean Michael–Simon–Sobolev inequality for compact smooth immersed n-dimensional submanifolds in arbitrary dimension n ≥ 2 and codimension m ≥ 1. While the general scalar conjecture for n ≥ 3 and m ≥ 5 remains open, we establish four bodies of unconditional theorems and sharp obstructions. First, we prove a sharp rank-loss anisotropic tensor inequality in dimension n = 2 for all codimensions m ≥ 1 (extending the sharp square-root inequality to non-orientable surfaces and characterizing equality with zeros of the weight) and in all dimensions n ≥ 2 for codimension m ≤ 4. An exact cylindrical lift extends the sharp all-codimension inequality unconditionally to arbitrary compact domains in ℝ^(n−2) × Σ² with varying weights, and Haar-uniform (n+4)-plane projections yield an unconditional Michael–Simon–Sobolev and tensor inequality across all n ≥ 3 and m ≥ 5 (and in ℓ²) with closed-form constants κ_{n,m} > κ_{n,∞} > e^(−1/2) ≈ 0.60653 uniform in both dimension and codimension (e.g., κ_{3,5} ≈ 0.98096, κ_{3,∞} ≈ 0.87841). Second, for smooth local minima of the scalar quotient under joint immersion-weight variations (without assuming existence of minimizers), ellipsoidal Fourier blowup and Gaussian comparison exclude every closed smooth weakly convex hypersurface in ℝ^(n+1) (n ≥ 2), every closed smooth immersion with Ric_Σ ≥ 0 in every finite codimension for 2 ≤ n ≤ 73, and all round spheres, matching our codimension-2 point data for n ≥ 74, optimal normal-derivative bound, and exact weight-minimum Hessian ranks. Third, polar-free Schauder boundary regularity proves all-order interior-force flatness at ∂Σ, one-component flat-ball rigidity, unconditional free-boundary fold instability across critical catenoids, the critical Möbius band in B⁴, O(p+1) × O(q+1) hypersurfaces, product/rotational/trigonometric boundary arcs, and narrow spectral bands, plus the all-codimension Morse index bound ind_FB ≥ n+2. Fourth, we prove strict (t,q)-convexity of the flat-cap Neumann potential in all n ≥ 2 and −1 < s < 0 (yielding the sharp all-codimension spherical-cap varifold area bound and flat-section rigidity), unconditional finite convex-partition...",
       "category": "Mathematics",
       "discipline": "Mathematics",
-      "latest_version": "MV1",
-      "version_count": 1,
+      "latest_version": "MV2",
+      "version_count": 2,
       "first_date": "2026-12-22T10:31:05Z",
-      "latest_date": "2026-12-22T10:31:05Z",
+      "latest_date": "2026-12-27T10:45:23Z",
       "published_date": "2026-12-22",
       "pdf_url": "https://mathpreprints.org/SDXTM.GZXXL/v1.pdf",
       "versions": [
+        {
+          "orig_version": "v2",
+          "version": "MV2",
+          "earliest_utc": "2026-12-27 10:45 UTC",
+          "earliest_utc_iso": "2026-12-27T10:45:23Z",
+          "earliest_source": "Zenodo",
+          "date": "2026-12-27",
+          "pdf_url": "https://mathpreprints.org/SDXTM.GZXXL/v1.pdf",
+          "lean4": true,
+          "lean4_status": "partial",
+          "note": "",
+          "zenodo_record_id": "25683501",
+          "zenodo_url": "https://zenodo.org/records/25683501",
+          "github_tag": "v2",
+          "github_tag_url": "https://github.com/david44hello/paper_michael-simon-sobolev-projection-bounds/tree/v2",
+          "hexagon_status": "NONE",
+          "palomar_id": "",
+          "platforms": {
+            "mathfolio": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://mathpreprints.org/SDXTM.GZXXL/mv2/",
+              "utc": "2026-12-27 10:47 UTC",
+              "has_pdf": true
+            },
+            "github": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://github.com/david44hello/paper_michael-simon-sobolev-projection-bounds/tree/v2",
+              "tag": "v2",
+              "utc": ""
+            },
+            "zenodo": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://zenodo.org/records/25683501",
+              "record_id": "25683501",
+              "doi": "10.5281/zenodo.25683501",
+              "version": "v2",
+              "utc": "2026-12-27 10:45 UTC"
+            },
+            "hexagon": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "version": "",
+              "utc": ""
+            },
+            "palomar": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "utc": ""
+            }
+          },
+          "version_slug": "mv2",
+          "authors": [
+            {
+              "name": "Dave Goel",
+              "orcid": "0009-0008-7568-1943",
+              "handle": "davegoel"
+            }
+          ],
+          "pdf_sha256": "cb76fea4121e037adade00eb5ec300b724dcdd5af43d1992f128c65cc24480fa",
+          "pdf_bytes": 1192651,
+          "proofs": {
+            "has_proofs": false
+          }
+        },
         {
           "orig_version": "v1",
           "version": "MV1",
@@ -31982,8 +32314,8 @@
           "earliest_source": "Zenodo",
           "date": "2026-12-22",
           "pdf_url": "https://mathpreprints.org/SDXTM.GZXXL/v1.pdf",
-          "lean4": true,
-          "lean4_status": "partial",
+          "lean4": false,
+          "lean4_status": "none",
           "note": "",
           "zenodo_record_id": "25522576",
           "zenodo_url": "https://zenodo.org/records/25522576",
@@ -32064,24 +32396,24 @@
       ],
       "mirrors": {
         "master": {
-          "version": "MV1",
+          "version": "MV2",
           "url": "https://mathfolio.org/SDXTM.GZXXL",
           "status": "Master",
           "pdf_url": "https://mathpreprints.org/SDXTM.GZXXL/v1.pdf"
         },
         "zenodo": {
-          "version": "MV1",
+          "version": "MV2",
           "doi": "10.5281/zenodo.25522575",
-          "record_id": "25522576",
+          "record_id": "25683501",
           "url": "https://doi.org/10.5281/zenodo.25522575",
-          "status": "Live (MV1)"
+          "status": "Live (MV2)"
         },
         "github": {
           "repo": "david44hello/paper_michael-simon-sobolev-projection-bounds",
-          "version": "MV1",
-          "tag": "MV1",
+          "version": "MV2",
+          "tag": "v2",
           "url": "https://github.com/david44hello/paper_michael-simon-sobolev-projection-bounds",
-          "status": "Live (MV1)"
+          "status": "Live (MV2)"
         },
         "hexagon": {
           "id": "",
@@ -124928,7 +125260,7 @@
           "zenodo_url": "https://zenodo.org/records/25565693",
           "github_tag": "v2",
           "github_tag_url": "https://github.com/david44hello/paper_confocal-conics-stationary-points/tree/v2",
-          "hexagon_status": "QUEUED",
+          "hexagon_status": "MODERATION",
           "palomar_id": "PALOMAR-2026-12-14-000038",
           "platforms": {
             "mathfolio": {
@@ -124956,7 +125288,7 @@
             },
             "hexagon": {
               "present": false,
-              "status": "QUEUED",
+              "status": "MODERATION",
               "url": "https://hexagonmath.org/2612.00926",
               "id": "2612.00926",
               "version": "",
@@ -126132,7 +126464,7 @@
           "zenodo_url": "https://zenodo.org/records/25551208",
           "github_tag": "v3",
           "github_tag_url": "https://github.com/david44hello/paper_aldous-fill-cover-time-conjecture/tree/v3",
-          "hexagon_status": "QUEUED",
+          "hexagon_status": "MODERATION",
           "palomar_id": "",
           "platforms": {
             "mathfolio": {
@@ -126160,7 +126492,7 @@
             },
             "hexagon": {
               "present": false,
-              "status": "QUEUED",
+              "status": "MODERATION",
               "url": "https://hexagonmath.org/2612.00837",
               "id": "2612.00837",
               "version": "",
@@ -128476,7 +128808,7 @@
           "zenodo_url": "https://zenodo.org/records/25567861",
           "github_tag": "v2",
           "github_tag_url": "https://github.com/david44hello/paper_petrunin-2018-shortcut-problem/tree/v2",
-          "hexagon_status": "QUEUED",
+          "hexagon_status": "MODERATION",
           "palomar_id": "PALOMAR-2026-12-12-000028",
           "platforms": {
             "mathfolio": {
@@ -128504,7 +128836,7 @@
             },
             "hexagon": {
               "present": false,
-              "status": "QUEUED",
+              "status": "MODERATION",
               "url": "https://hexagonmath.org/2612.00689",
               "id": "2612.00689",
               "version": "",
@@ -129033,7 +129365,7 @@
           "zenodo_url": "https://zenodo.org/records/25550559",
           "github_tag": "v3",
           "github_tag_url": "https://github.com/david44hello/paper_bergweiler-rempe-2025-escaping-set-borel/tree/v3",
-          "hexagon_status": "QUEUED",
+          "hexagon_status": "MODERATION",
           "palomar_id": "",
           "platforms": {
             "mathfolio": {
@@ -129061,7 +129393,7 @@
             },
             "hexagon": {
               "present": false,
-              "status": "QUEUED",
+              "status": "MODERATION",
               "url": "https://hexagonmath.org/2612.00665",
               "id": "2612.00665",
               "version": "",
