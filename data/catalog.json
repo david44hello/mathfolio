@@ -1,7 +1,7 @@
 {
   "site_name": "MathPreprints",
   "domain": "mathpreprints.org",
-  "generated_utc": "2026-12-27T07:44:34Z",
+  "generated_utc": "2026-12-27T07:52:18Z",
   "users": [
     {
       "username": "davegoel",
@@ -9,7 +9,7 @@
       "orcid": "0009-0008-7568-1943",
       "affiliation": "Independent",
       "hosting_mode": "hosted",
-      "paper_count": 542,
+      "paper_count": 543,
       "profile_path": "/u/davegoel/",
       "scholar_url": "https://scholar.google.com/citations?user=9O2t-MoAAAAJ",
       "arxiv_url": "https://arxiv.org/a/goel_d_2.html",
@@ -37,8 +37,172 @@
       "external_works": []
     }
   ],
-  "paper_count": 542,
+  "paper_count": 543,
   "papers": [
+    {
+      "master_id": "HDXSQ.FCQJP",
+      "user": "davegoel",
+      "lifecycle_state": "ACTIVE",
+      "author": "Dave Goel",
+      "authors": [
+        {
+          "name": "Dave Goel",
+          "orcid": "0009-0008-7568-1943",
+          "handle": "davegoel"
+        }
+      ],
+      "orcid": "0009-0008-7568-1943",
+      "title": "A Convex Body Almost Equal to a High-Dimensional Cube Can Be Almost Disjoint from Every Parallelepiped with the Same Covariance",
+      "abstract": "Let d be the infimum of the total variation distances from a centered full-dimensional log-concave law on R^n to the uniform laws on centered parallelepipeds, and let d_c be the infimum over those parallelepipeds only whose uniform law has the same covariance as the given law. We show that d_c ≤ C √n d min(n, log(e/d)) with an absolute constant C, and that this order is sharp up to the trivial bound d_c ≤ 1. In particular there are origin-symmetric convex bodies with d → 0 and d_c → 1 as n → ∞. They almost coincide with a parallelepiped and are almost disjoint from every centered parallelepiped with the same covariance. When √n d log(1/d) tends to a positive limit b and d → 0, we express the largest possible limit of d_c by a variational formula for Gaussian vectors. For b ≤ 1 this limit is 1 - E exp(-b|g|/(2√3)) with a standard normal variable g. It is attained by cubes without two suitable opposite caps. We characterize all sequences that attain it. The entropy of these laws exceeds that of a uniform parallelepiped with the same covariance by at least (2/5 - o(1)) d log(1/d), and the constant 2/5 is sharp. The second moment estimates behind these results also solve an extremal problem in the cube [-1, 1]^n for n ≥ 2. Among all convex bodies that fill a given, sufficiently small fraction of the cube, exactly the centered strips {|x_i ± x_j| ≤ s} along a diagonal of a coordinate square have the largest trace of the covariance matrix. The threshold for the fraction does not depend on the dimension, no symmetry is assumed, and we prove stability with sharp powers. If the covariance matrix of a centered log-concave law is a multiple of the identity, then its total variation distance to a given centered cube with the same covariance is comparable to its probability of lying outside that cube. Lean source link (when available): https://github.com/david44hello/paper_covariance_matching_near_cube/tree/main/lean This work was done with the assistance of AI tools under the author's supervision and steer; the author takes full responsibility for all contents.",
+      "category": "Mathematics",
+      "discipline": "Mathematics",
+      "latest_version": "MV1",
+      "version_count": 1,
+      "first_date": "2026-12-27T07:50:25Z",
+      "latest_date": "2026-12-27T07:50:25Z",
+      "published_date": "2026-12-27",
+      "pdf_url": "https://mathpreprints.org/HDXSQ.FCQJP/v1.pdf",
+      "versions": [
+        {
+          "orig_version": "v1",
+          "version": "MV1",
+          "earliest_utc": "2026-12-27 07:50 UTC",
+          "earliest_utc_iso": "2026-12-27T07:50:25Z",
+          "earliest_source": "Zenodo",
+          "date": "2026-12-27",
+          "pdf_url": "https://mathpreprints.org/HDXSQ.FCQJP/v1.pdf",
+          "lean4": false,
+          "lean4_status": "none",
+          "note": "",
+          "zenodo_record_id": "25678900",
+          "zenodo_url": "https://zenodo.org/records/25678900",
+          "github_tag": "",
+          "github_tag_url": "https://github.com/david44hello/paper_covariance_matching_near_cube",
+          "hexagon_status": "NONE",
+          "palomar_id": "",
+          "platforms": {
+            "mathfolio": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://mathpreprints.org/HDXSQ.FCQJP/mv1/",
+              "utc": "2026-12-27 07:51 UTC",
+              "has_pdf": true
+            },
+            "github": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://github.com/david44hello/paper_covariance_matching_near_cube",
+              "tag": "",
+              "utc": ""
+            },
+            "zenodo": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://zenodo.org/records/25678900",
+              "record_id": "25678900",
+              "doi": "10.5281/zenodo.25678900",
+              "version": "v1",
+              "utc": "2026-12-27 07:50 UTC"
+            },
+            "hexagon": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "version": "",
+              "utc": ""
+            },
+            "palomar": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "utc": ""
+            }
+          },
+          "version_slug": "mv1",
+          "authors": [
+            {
+              "name": "Dave Goel",
+              "orcid": "0009-0008-7568-1943",
+              "handle": "davegoel"
+            }
+          ],
+          "pdf_sha256": "54169614d1eef21428482699279a9db6c02f3809a9bd0390e7158cd105d920d6",
+          "pdf_bytes": 659687,
+          "proofs": {
+            "has_proofs": true,
+            "sha256sums_url": "https://mathpreprints.org/HDXSQ.FCQJP/proofs/v1/SHA256SUMS.txt",
+            "tsr_url": "https://mathpreprints.org/HDXSQ.FCQJP/proofs/v1/covariance_matching_near_cube_v1.pdf.tsr",
+            "tsr_sums_url": "https://mathpreprints.org/HDXSQ.FCQJP/proofs/v1/SHA256SUMS.txt.tsr",
+            "ots_url": "https://mathpreprints.org/HDXSQ.FCQJP/proofs/v1/covariance_matching_near_cube_v1.pdf.ots",
+            "ots_sums_url": "https://mathpreprints.org/HDXSQ.FCQJP/proofs/v1/SHA256SUMS.txt.ots",
+            "proof_doc_url": "https://mathpreprints.org/HDXSQ.FCQJP/proofs/v1/TIMESTAMP_PROOF.md",
+            "github_timestamps_url": "https://github.com/david44hello/paper_covariance_matching_near_cube/tree/main/timestamps/v1",
+            "files": [
+              "SHA256SUMS.txt",
+              "SHA256SUMS.txt.ots",
+              "SHA256SUMS.txt.tsr",
+              "TIMESTAMP_PROOF.md",
+              "TIMESTAMP_PROOF.txt",
+              "covariance_matching_near_cube_v1.pdf.ots",
+              "covariance_matching_near_cube_v1.pdf.tsr"
+            ]
+          }
+        }
+      ],
+      "mirrors": {
+        "master": {
+          "version": "MV1",
+          "url": "https://mathfolio.org/HDXSQ.FCQJP",
+          "status": "Master",
+          "pdf_url": "https://mathpreprints.org/HDXSQ.FCQJP/v1.pdf"
+        },
+        "zenodo": {
+          "version": "MV1",
+          "doi": "10.5281/zenodo.25678899",
+          "record_id": "25678900",
+          "url": "https://doi.org/10.5281/zenodo.25678899",
+          "status": "Live (MV1)"
+        },
+        "github": {
+          "repo": "david44hello/paper_covariance_matching_near_cube",
+          "version": "MV1",
+          "tag": "MV1",
+          "url": "https://github.com/david44hello/paper_covariance_matching_near_cube",
+          "status": "Live (MV1)"
+        },
+        "hexagon": {
+          "id": "",
+          "version": "",
+          "url": "",
+          "status": "Not on Hexagon"
+        },
+        "palomar": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "arxiv": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "lean4": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "summary": "",
+          "url": ""
+        },
+        "lean": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "url": ""
+        }
+      }
+    },
     {
       "master_id": "XDBXM.KFGSW",
       "user": "davegoel",
@@ -16663,16 +16827,87 @@
       ],
       "orcid": "0009-0008-7568-1943",
       "title": "Pólya's (1954) Conjecture Holds for Sums of Dirichlet Eigenvalues on Every Finite-Volume Open Set",
-      "abstract": "In 1954 Pólya conjectured that the k-th Dirichlet eigenvalue λ_k of the Laplacian in an open set O ⊂ R^d is not smaller than the number P_k that the leading term of Weyl's law gives for it. We prove this for the sums: λ_1 + ... + λ_n ≥ P_1 + ... + P_n for every n, every d ≥ 2 and every open set O of finite volume. This is stronger than the inequality of Li and Yau. For the sums of the first n Neumann eigenvalues (the numbers of the min-max principle, if the spectrum is not discrete) we prove the opposite inequality for all n ≥ 5d if d ≥ 3, and for all n ≥ 50 if d = 2. The proof gives more than the sums: for every such set infinitely many Dirichlet eigenvalues satisfy the bound in Pólya's conjecture, and also infinitely many Neumann eigenvalues, if the Neumann spectrum is discrete. The reason is a second term. We improve the inequality of Berezin, Li and Yau, and the one of Kröger for the Neumann problem, by a term of the order of the second term in Weyl's law, for all Riesz means of the order σ ≥ 1 and without any condition on the boundary. Such a term was known for convex sets, and for Dirichlet conditions and σ ≥ 3/2; for general sets the range 1 ≤ σ < 3/2 had remained open until our companion preprint established a non-explicit optimal-order Dirichlet remainder, while the present paper gives explicit resolvent and volume constants, Pólya's conjecture for sums for all n ≥ 1, and the corresponding Neumann, perimeter, magnetic, and lattice bounds. As the energy goes to infinity, the new term contains the perimeter of O, with one quarter (Dirichlet) and the part 2/π^2 (Neumann) of Weyl's constant, in every dimension. The proofs are short: the plane waves inside and outside of the Fermi ball are not orthogonal in L^2(O), and this costs energy. The same argument gives a term of the right order in the inequality of Erdős, Loss and Vougalter for a constant magnetic field in the plane, and a proof of one page for a theorem of Freericks, Lieb and Ueltschi on sums of eigenvalues on the lattice, with a much better constant.",
+      "abstract": "In 1954 Pólya conjectured that the k-th Dirichlet eigenvalue λ_k of the Laplacian in a nonempty open set O ⊂ R^d (d ≥ 2) of finite volume is not smaller than the number P_k that the leading term of Weyl's law gives for it. We prove this for the sums: λ_1 + ... + λ_n ≥ P_1 + ... + P_n for every n ≥ 1, every d ≥ 2 and every nonempty open set O of finite volume. This is stronger than the inequality of Li and Yau. For the sums of the first n Neumann eigenvalues (the numbers of the min-max principle, if the spectrum is not discrete) we prove μ_1 + ... + μ_n ≤ P_0 + ... + P_{n-1} for all n ≥ 5d if d ≥ 3, and for all n ≥ 50 if d = 2. The proof gives more than the sums: for every such set infinitely many Dirichlet eigenvalues satisfy the bound in Pólya's conjecture, and also infinitely many Neumann eigenvalues, if the Neumann spectrum is discrete. The reason is a second term. We improve the inequality of Berezin, Li and Yau, and the one of Kröger for the Neumann problem, by a term of the order of the second term in Weyl's law, for all Riesz means of the order σ ≥ 1 and without any condition on the boundary. Such a term was known for convex sets, and for Dirichlet conditions and σ ≥ 3/2; for general sets with Dirichlet conditions the range 1 ≤ σ < 3/2 had remained open until our companion preprint established a non-explicit optimal-order Dirichlet remainder, while the present paper gives explicit Dirichlet resolvent and volume constants, Pólya's conjecture for Dirichlet sums for all n ≥ 1, and the corresponding Neumann, perimeter, magnetic, and lattice bounds. As the energy goes to infinity, the new term yields a liminf lower bound containing the De Giorgi perimeter of O, with at least one quarter (Dirichlet) and the part 2/π^2 (Neumann) of Weyl's second coefficient, in every dimension d ≥ 2. The idea is simple: the families of plane waves inside and outside the Fermi ball are not mutually orthogonal in L^2(O), and this costs energy. The same argument gives a term of the right order in the inequality of Erdős, Loss and Vougalter for a constant magnetic field in the plane, and a proof of about one page for a theorem of Freericks, Lieb and Ueltschi on sums of...",
       "category": "Mathematics",
       "discipline": "Mathematics",
-      "latest_version": "MV2",
-      "version_count": 2,
+      "latest_version": "MV3",
+      "version_count": 3,
       "first_date": "2026-12-25T11:55:18Z",
-      "latest_date": "2026-12-26T01:20:22Z",
+      "latest_date": "2026-12-27T07:45:22Z",
       "published_date": "2026-12-25",
-      "pdf_url": "https://mathpreprints.org/ZKVKP.CFLVJ/v2.pdf",
+      "pdf_url": "https://mathpreprints.org/ZKVKP.CFLVJ/v3.pdf",
       "versions": [
+        {
+          "orig_version": "v3",
+          "version": "MV3",
+          "earliest_utc": "2026-12-27 07:45 UTC",
+          "earliest_utc_iso": "2026-12-27T07:45:22Z",
+          "earliest_source": "Zenodo",
+          "date": "2026-12-27",
+          "pdf_url": "https://mathpreprints.org/ZKVKP.CFLVJ/v3.pdf",
+          "lean4": true,
+          "lean4_status": "verified",
+          "note": "",
+          "zenodo_record_id": "25678838",
+          "zenodo_url": "https://zenodo.org/records/25678838",
+          "github_tag": "v3",
+          "github_tag_url": "https://github.com/david44hello/paper_polya-conjecture-dirichlet-eigenvalue-sums/tree/v3",
+          "hexagon_status": "QUEUED",
+          "palomar_id": "",
+          "platforms": {
+            "mathfolio": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://mathpreprints.org/ZKVKP.CFLVJ/mv3/",
+              "utc": "2026-12-27 07:45 UTC",
+              "has_pdf": true
+            },
+            "github": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://github.com/david44hello/paper_polya-conjecture-dirichlet-eigenvalue-sums/tree/v3",
+              "tag": "v3",
+              "utc": ""
+            },
+            "zenodo": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://zenodo.org/records/25678838",
+              "record_id": "25678838",
+              "doi": "10.5281/zenodo.25678838",
+              "version": "v3",
+              "utc": "2026-12-27 07:45 UTC"
+            },
+            "hexagon": {
+              "present": false,
+              "status": "QUEUED",
+              "url": "https://hexagonmath.org/2612.08079",
+              "id": "2612.08079",
+              "version": "",
+              "utc": ""
+            },
+            "palomar": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "utc": ""
+            }
+          },
+          "version_slug": "mv3",
+          "authors": [
+            {
+              "name": "Dave Goel",
+              "orcid": "0009-0008-7568-1943",
+              "handle": "davegoel"
+            }
+          ],
+          "pdf_sha256": "cf68c99b312714425f84cd39f0ba97e8c69715c30e15e92aac1ce85823ea9873",
+          "pdf_bytes": 754600,
+          "proofs": {
+            "has_proofs": false
+          }
+        },
         {
           "orig_version": "v2",
           "version": "MV2",
@@ -16680,7 +16915,7 @@
           "earliest_utc_iso": "2026-12-26T01:20:22Z",
           "earliest_source": "Zenodo",
           "date": "2026-12-26",
-          "pdf_url": "https://mathpreprints.org/ZKVKP.CFLVJ/v2.pdf",
+          "pdf_url": "https://zenodo.org/records/25643703/files/polya_eigenvalue_sums_v2.pdf",
           "lean4": true,
           "lean4_status": "verified",
           "note": "",
@@ -16767,7 +17002,7 @@
           "earliest_utc_iso": "2026-12-25T11:55:18Z",
           "earliest_source": "Zenodo",
           "date": "2026-12-25",
-          "pdf_url": "https://zenodo.org/records/25628498/files/polya_eigenvalue_sums_v1.pdf",
+          "pdf_url": "https://mathpreprints.org/ZKVKP.CFLVJ/v1.pdf",
           "lean4": false,
           "lean4_status": "none",
           "note": "",
@@ -16850,24 +17085,24 @@
       ],
       "mirrors": {
         "master": {
-          "version": "MV2",
+          "version": "MV3",
           "url": "https://mathfolio.org/ZKVKP.CFLVJ",
           "status": "Master",
-          "pdf_url": "https://mathpreprints.org/ZKVKP.CFLVJ/v2.pdf"
+          "pdf_url": "https://mathpreprints.org/ZKVKP.CFLVJ/v3.pdf"
         },
         "zenodo": {
-          "version": "MV2",
+          "version": "MV3",
           "doi": "10.5281/zenodo.25628497",
-          "record_id": "25643703",
+          "record_id": "25678838",
           "url": "https://doi.org/10.5281/zenodo.25628497",
-          "status": "Live (MV2)"
+          "status": "Live (MV3)"
         },
         "github": {
           "repo": "david44hello/paper_polya-conjecture-dirichlet-eigenvalue-sums",
-          "version": "MV2",
-          "tag": "v2",
+          "version": "MV3",
+          "tag": "v3",
           "url": "https://github.com/david44hello/paper_polya-conjecture-dirichlet-eigenvalue-sums",
-          "status": "Live (MV2)"
+          "status": "Live (MV3)"
         },
         "hexagon": {
           "id": "2612.08079",
@@ -17995,16 +18230,87 @@
       ],
       "orcid": "0009-0008-7568-1943",
       "title": "Ilmanen's (1995) Multiplicity One Conjecture Holds for Surface Mean Curvature Flow in Bounded-Geometry 3-Manifolds Over Finite Time",
-      "abstract": "Bamler and Kleiner settled Ilmanen's (1995) Multiplicity One Conjecture for bounded almost-regular surface mean curvature flows in flat ℝ³, leaving curved three-manifolds open. We prove Ilmanen's Multiplicity One Conjecture over every finite time interval [0, T) (0 < T < ∞) for bounded almost-regular mean curvature flows starting from a smooth compact embedded surface in any connected complete smooth Riemannian three-manifold (N³, g) of bounded geometry. We also establish a curved version of Bamler and Kleiner's local-scale integral lower bound, compactness for blow-ups of a fixed flow and for fixed-ambient sequences with smoothly converging compact initial surfaces and uniformly bounded genus, nonexistence of nontrivial static minimal blow-ups, finitely many separated conical or cylindrical ends for every backward tangent flow, and interior-time singular-set dimension bounds with countable backward-isolated nongeneric singularities on (0, T). For these flows, combining our results with prior curved uniqueness theory yields backward tangent-flow uniqueness at every singular time t₀ ∈ (0, T] without a priori assumptions on the shrinker model, together with polynomial convergence rates in rescaled time (for the localized Gaussian area excess and L² graph norm on a compact core) and spacetime isolation of compact-shrinker singularities (two-sided for t₀ < T, backward at t₀ = T). In general curved three-manifolds, our local-scale bound cannot be independent of T, as seen on the stationary sphere in S² × ℝ and consistent with Chen's higher-multiplicity infinite-time limits in S² × [-ℓ, ℓ]. We overcome three obstructions arising from ambient curvature via a two-point Jacobi boundary value problem for sheet separation, a quartically deformed conjugate-heat supersolution kernel that absorbs mean-curvature cutoff terms, and a dyadically averaged recursion for the excess to control cutoff-annulus tails. This work was done with the assistance of AI tools under the author's supervision and steer; the author takes full responsibility for all contents (with machine-checked Lean 4 proofs linked where applicable).",
+      "abstract": "Bamler and Kleiner settled Ilmanen's (1995) Multiplicity One Conjecture for bounded almost-regular surface mean curvature flows in flat ℝ³, leaving curved three-manifolds open. We prove Ilmanen's Multiplicity One Conjecture over every finite time interval [0, T) (0 < T < ∞) for bounded almost-regular mean curvature flows starting from a smooth compact embedded surface in any connected complete smooth Riemannian three-manifold (N³, g) of bounded geometry. We also establish a curved version of Bamler and Kleiner's local-scale integral lower bound, compactness for blow-ups of a fixed flow and for fixed-ambient sequences with smoothly converging compact initial surfaces and uniformly bounded genus, nonexistence of nontrivial static minimal blow-ups, finitely many separated conical or cylindrical ends for every backward tangent flow, and interior-time singular-set dimension bounds with countable backward-isolated nongeneric singularities on (0, T). For these flows, combining our results with prior curved uniqueness theory yields backward tangent-flow uniqueness at every singular time t₀ ∈ (0, T] without a priori assumptions on the shrinker model, together with polynomial convergence rates in rescaled time (for the localized Gaussian area excess and L² graph norm on a compact core) and spacetime isolation of compact-shrinker singularities (two-sided for t₀ < T, backward at t₀ = T). In general curved three-manifolds, our local-scale bound cannot be independent of T, as seen on the stationary sphere in S² × ℝ and consistent with Chen's higher-multiplicity infinite-time limits in S² × [-ℓ, ℓ]. We overcome three obstructions arising from ambient curvature via a two-point Jacobi boundary value problem for sheet separation, a quartically deformed conjugate-heat supersolution kernel that absorbs mean-curvature cutoff terms, and a dyadically averaged recursion for the excess to control cutoff-annulus tails. Lean source link (when available): https://github.com/david44hello/paper_curved-mcf-multiplicity-one/tree/main/lean This work was done with the assistance of AI tools under the author's supervision and steer; the author takes full responsibility for all contents.",
       "category": "Mathematics",
       "discipline": "Mathematics",
-      "latest_version": "MV2",
-      "version_count": 2,
+      "latest_version": "MV3",
+      "version_count": 3,
       "first_date": "2026-12-24T21:35:11Z",
-      "latest_date": "2026-12-26T00:08:28Z",
+      "latest_date": "2026-12-27T07:50:28Z",
       "published_date": "2026-12-24",
-      "pdf_url": "https://mathpreprints.org/WSBXM.GNMPJ/v2.pdf",
+      "pdf_url": "https://mathpreprints.org/WSBXM.GNMPJ/v3.pdf",
       "versions": [
+        {
+          "orig_version": "v3",
+          "version": "MV3",
+          "earliest_utc": "2026-12-27 07:50 UTC",
+          "earliest_utc_iso": "2026-12-27T07:50:28Z",
+          "earliest_source": "Zenodo",
+          "date": "2026-12-27",
+          "pdf_url": "https://mathpreprints.org/WSBXM.GNMPJ/v3.pdf",
+          "lean4": true,
+          "lean4_status": "partial",
+          "note": "",
+          "zenodo_record_id": "25679106",
+          "zenodo_url": "https://zenodo.org/records/25679106",
+          "github_tag": "v3",
+          "github_tag_url": "https://github.com/david44hello/paper_curved-mcf-multiplicity-one/tree/v3",
+          "hexagon_status": "QUEUED",
+          "palomar_id": "",
+          "platforms": {
+            "mathfolio": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://mathpreprints.org/WSBXM.GNMPJ/mv3/",
+              "utc": "2026-12-27 07:50 UTC",
+              "has_pdf": true
+            },
+            "github": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://github.com/david44hello/paper_curved-mcf-multiplicity-one/tree/v3",
+              "tag": "v3",
+              "utc": ""
+            },
+            "zenodo": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://zenodo.org/records/25679106",
+              "record_id": "25679106",
+              "doi": "10.5281/zenodo.25679106",
+              "version": "v3",
+              "utc": "2026-12-27 07:50 UTC"
+            },
+            "hexagon": {
+              "present": false,
+              "status": "QUEUED",
+              "url": "",
+              "id": "",
+              "version": "",
+              "utc": ""
+            },
+            "palomar": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "utc": ""
+            }
+          },
+          "version_slug": "mv3",
+          "authors": [
+            {
+              "name": "Dave Goel",
+              "orcid": "0009-0008-7568-1943",
+              "handle": "davegoel"
+            }
+          ],
+          "pdf_sha256": "79831e3474e3d5040e47c7dd0f42f805e77c3090d5414ebceeb81fdc9a0c8cab",
+          "pdf_bytes": 1437314,
+          "proofs": {
+            "has_proofs": false
+          }
+        },
         {
           "orig_version": "v2",
           "version": "MV2",
@@ -18012,7 +18318,7 @@
           "earliest_utc_iso": "2026-12-26T00:08:28Z",
           "earliest_source": "Zenodo",
           "date": "2026-12-26",
-          "pdf_url": "https://mathpreprints.org/WSBXM.GNMPJ/v2.pdf",
+          "pdf_url": "https://zenodo.org/records/25643140/files/curved_mcf_mult1_263A.pdf",
           "lean4": false,
           "lean4_status": "none",
           "note": "",
@@ -18099,7 +18405,7 @@
           "earliest_utc_iso": "2026-12-24T21:35:11Z",
           "earliest_source": "Zenodo",
           "date": "2026-12-24",
-          "pdf_url": "https://zenodo.org/records/25614219/files/curved_mcf_mult1_263A.pdf",
+          "pdf_url": "https://mathpreprints.org/WSBXM.GNMPJ/v1.pdf",
           "lean4": false,
           "lean4_status": "none",
           "note": "",
@@ -18182,24 +18488,24 @@
       ],
       "mirrors": {
         "master": {
-          "version": "MV2",
+          "version": "MV3",
           "url": "https://mathfolio.org/WSBXM.GNMPJ",
           "status": "Master",
-          "pdf_url": "https://mathpreprints.org/WSBXM.GNMPJ/v2.pdf"
+          "pdf_url": "https://mathpreprints.org/WSBXM.GNMPJ/v3.pdf"
         },
         "zenodo": {
-          "version": "MV2",
+          "version": "MV3",
           "doi": "10.5281/zenodo.25614218",
-          "record_id": "25643140",
+          "record_id": "25679106",
           "url": "https://doi.org/10.5281/zenodo.25614218",
-          "status": "Live (MV2)"
+          "status": "Live (MV3)"
         },
         "github": {
           "repo": "david44hello/paper_curved-mcf-multiplicity-one",
-          "version": "MV2",
-          "tag": "v2",
+          "version": "MV3",
+          "tag": "v3",
           "url": "https://github.com/david44hello/paper_curved-mcf-multiplicity-one",
-          "status": "Live (MV2)"
+          "status": "Live (MV3)"
         },
         "hexagon": {
           "id": "",
@@ -18218,17 +18524,17 @@
           "status": ""
         },
         "lean4": {
-          "status": "NONE",
+          "status": "PARTIAL",
           "verified": false,
-          "label": "",
-          "summary": "",
-          "url": ""
+          "label": "Lean 4 (partial)",
+          "summary": "Partial Lean 4 companion (selected steps; see paper footnote)",
+          "url": "https://github.com/david44hello/paper_curved-mcf-multiplicity-one"
         },
         "lean": {
-          "status": "NONE",
+          "status": "PARTIAL",
           "verified": false,
-          "label": "",
-          "url": ""
+          "label": "Partial Lean 4 companion (selected steps; see paper footnote)",
+          "url": "https://github.com/david44hello/paper_curved-mcf-multiplicity-one"
         }
       }
     },
@@ -22652,16 +22958,87 @@
       ],
       "orcid": "0009-0008-7568-1943",
       "title": "Particles Account for Every State at Every Energy in High-Temperature 3D Ising Field Theory",
-      "abstract": "We prove that the massive scaling limit of the three-dimensional Ising model, approached from high temperature at zero field, is asymptotically complete. At every energy each state is a superposition of scattering states of stable particles, incoming as well as outgoing. So the scattering matrix is unitary on the Fock space of all particles of the theory. It is not the identity, because the lightest particles scatter. There is no small parameter and no restriction on the number of particles. Besides the compactness of local states two facts replace the missing expansion. Correlations of the Ising model decay exponentially also when arbitrary spins are held fixed. This splits every state of bounded energy into a bounded number of separated clusters, each of which is again a state of the theory. And in a relativistic theory the centre of energy of a separated cluster moves on a straight line, although its parts interact. This gives a convex function of the positions of the clusters whose second derivative along the motion is not negative, whatever the forces inside the clusters are. For even states below four times the mass gap, and for all states below three times the gap, we also give a second proof, which counts states: on a large torus the even states are as many as the pairs of odd states, up to an error of the order of the area.",
+      "abstract": "We prove that the massive scaling limit of the three-dimensional Ising model, approached from high temperature at zero field, is asymptotically complete. At every energy each state is a superposition of scattering states of stable particles, incoming as well as outgoing. So the scattering matrix is unitary on the Fock space of all particles of the theory. It is not the identity, because the lightest particles scatter. There is no small parameter and no restriction on the number of particles. Besides the compactness of local states two facts replace the missing expansion. Connected correlations of the Ising model decay exponentially also when arbitrary spins are held fixed. This splits every state of bounded energy into a bounded number of separated clusters, each of which is again a state of the theory. And in a relativistic theory the centre of energy of a separated cluster moves on a straight line, although its parts interact. This gives a convex function of the positions of the clusters whose second derivative along the motion is not negative, whatever the forces inside the clusters are. For even states of invariant mass below four times the mass gap, and for all states of invariant mass below three times the gap, we also give a second proof, which counts states: for each smooth energy cutoff below four times the gap on a large torus, the weighted count of even states agrees with that of unordered pairs of odd states, up to an error of the order of the area.",
       "category": "Mathematics",
       "discipline": "Mathematics",
-      "latest_version": "MV3",
-      "version_count": 3,
+      "latest_version": "MV4",
+      "version_count": 4,
       "first_date": "2026-12-24T12:00:16Z",
-      "latest_date": "2026-12-25T20:25:22Z",
+      "latest_date": "2026-12-27T07:45:26Z",
       "published_date": "2026-12-24",
-      "pdf_url": "https://mathpreprints.org/DZTBS.SMRJV/v3.pdf",
+      "pdf_url": "https://mathpreprints.org/DZTBS.SMRJV/v4.pdf",
       "versions": [
+        {
+          "orig_version": "v4",
+          "version": "MV4",
+          "earliest_utc": "2026-12-27 07:45 UTC",
+          "earliest_utc_iso": "2026-12-27T07:45:26Z",
+          "earliest_source": "Zenodo",
+          "date": "2026-12-27",
+          "pdf_url": "https://mathpreprints.org/DZTBS.SMRJV/v4.pdf",
+          "lean4": true,
+          "lean4_status": "verified",
+          "note": "",
+          "zenodo_record_id": "25678842",
+          "zenodo_url": "https://zenodo.org/records/25678842",
+          "github_tag": "v4",
+          "github_tag_url": "https://github.com/david44hello/paper_3d-ising-completeness-all-energies/tree/v4",
+          "hexagon_status": "QUEUED",
+          "palomar_id": "",
+          "platforms": {
+            "mathfolio": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://mathpreprints.org/DZTBS.SMRJV/mv4/",
+              "utc": "2026-12-27 07:45 UTC",
+              "has_pdf": true
+            },
+            "github": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://github.com/david44hello/paper_3d-ising-completeness-all-energies/tree/v4",
+              "tag": "v4",
+              "utc": ""
+            },
+            "zenodo": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://zenodo.org/records/25678842",
+              "record_id": "25678842",
+              "doi": "10.5281/zenodo.25678842",
+              "version": "v4",
+              "utc": "2026-12-27 07:45 UTC"
+            },
+            "hexagon": {
+              "present": false,
+              "status": "QUEUED",
+              "url": "https://hexagonmath.org/2612.08012",
+              "id": "2612.08012",
+              "version": "",
+              "utc": ""
+            },
+            "palomar": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "utc": ""
+            }
+          },
+          "version_slug": "mv4",
+          "authors": [
+            {
+              "name": "Dave Goel",
+              "orcid": "0009-0008-7568-1943",
+              "handle": "davegoel"
+            }
+          ],
+          "pdf_sha256": "f8b315adb1211d3d04143f3f6af01a134c3512f03375f5ccb2ca28e6fa3c755f",
+          "pdf_bytes": 1313673,
+          "proofs": {
+            "has_proofs": false
+          }
+        },
         {
           "orig_version": "v3",
           "version": "MV3",
@@ -22669,7 +23046,7 @@
           "earliest_utc_iso": "2026-12-25T20:25:22Z",
           "earliest_source": "Zenodo",
           "date": "2026-12-25",
-          "pdf_url": "https://mathpreprints.org/DZTBS.SMRJV/v3.pdf",
+          "pdf_url": "https://zenodo.org/records/25639621/files/3d_ising_completeness_all_energies_v3.pdf",
           "lean4": true,
           "lean4_status": "verified",
           "note": "",
@@ -22843,7 +23220,7 @@
           "earliest_utc_iso": "2026-12-24T12:00:16Z",
           "earliest_source": "Zenodo",
           "date": "2026-12-24",
-          "pdf_url": "https://zenodo.org/records/25599032/files/3d_ising_completeness_all_energies_v1.pdf",
+          "pdf_url": "https://mathpreprints.org/DZTBS.SMRJV/v1.pdf",
           "lean4": false,
           "lean4_status": "none",
           "note": "",
@@ -22926,24 +23303,24 @@
       ],
       "mirrors": {
         "master": {
-          "version": "MV3",
+          "version": "MV4",
           "url": "https://mathfolio.org/DZTBS.SMRJV",
           "status": "Master",
-          "pdf_url": "https://mathpreprints.org/DZTBS.SMRJV/v3.pdf"
+          "pdf_url": "https://mathpreprints.org/DZTBS.SMRJV/v4.pdf"
         },
         "zenodo": {
-          "version": "MV3",
+          "version": "MV4",
           "doi": "10.5281/zenodo.25599031",
-          "record_id": "25639621",
+          "record_id": "25678842",
           "url": "https://doi.org/10.5281/zenodo.25599031",
-          "status": "Live (MV3)"
+          "status": "Live (MV4)"
         },
         "github": {
           "repo": "david44hello/paper_3d-ising-completeness-all-energies",
-          "version": "MV3",
-          "tag": "v3",
+          "version": "MV4",
+          "tag": "v4",
           "url": "https://github.com/david44hello/paper_3d-ising-completeness-all-energies",
-          "status": "Live (MV3)"
+          "status": "Live (MV4)"
         },
         "hexagon": {
           "id": "2612.08012",
@@ -52115,7 +52492,7 @@
           "zenodo_url": "https://zenodo.org/records/25670523",
           "github_tag": "v6",
           "github_tag_url": "https://github.com/david44hello/paper_serre-uniformity-abelian-surfaces/tree/v6",
-          "hexagon_status": "QUEUED",
+          "hexagon_status": "MODERATION",
           "palomar_id": "",
           "platforms": {
             "mathfolio": {
@@ -52143,7 +52520,7 @@
             },
             "hexagon": {
               "present": false,
-              "status": "QUEUED",
+              "status": "MODERATION",
               "url": "https://hexagonmath.org/2612.04096",
               "id": "2612.04096",
               "version": "",
