@@ -1,7 +1,7 @@
 {
   "site_name": "MathPreprints",
   "domain": "mathpreprints.org",
-  "generated_utc": "2026-12-27T07:03:10Z",
+  "generated_utc": "2026-12-27T07:22:00Z",
   "users": [
     {
       "username": "davegoel",
@@ -9,7 +9,7 @@
       "orcid": "0009-0008-7568-1943",
       "affiliation": "Independent",
       "hosting_mode": "hosted",
-      "paper_count": 541,
+      "paper_count": 542,
       "profile_path": "/u/davegoel/",
       "scholar_url": "https://scholar.google.com/citations?user=9O2t-MoAAAAJ",
       "arxiv_url": "https://arxiv.org/a/goel_d_2.html",
@@ -37,8 +37,172 @@
       "external_works": []
     }
   ],
-  "paper_count": 541,
+  "paper_count": 542,
   "papers": [
+    {
+      "master_id": "XDBXM.KFGSW",
+      "user": "davegoel",
+      "lifecycle_state": "ACTIVE",
+      "author": "Dave Goel",
+      "authors": [
+        {
+          "name": "Dave Goel",
+          "orcid": "0009-0008-7568-1943",
+          "handle": "davegoel"
+        }
+      ],
+      "orcid": "0009-0008-7568-1943",
+      "title": "Symmetric Convex Bodies within a Small Dimension-Free Total Variation Distance of the Cube Satisfy the Sharp Slicing Conjecture",
+      "abstract": "The sharp slicing conjecture for symmetric convex bodies says that no origin-symmetric convex body has a larger isotropic constant than the cube. Its entropy form says that a random vector Z in ℝ^n with an even log-concave density has at least the entropy of the uniform law on a parallelepiped with the same covariance. We prove both statements in a neighborhood of the cube whose size does not depend on the dimension. Let d be the infimum of the total variation distances between the law of Z and the uniform laws on centered parallelepipeds. If d ≤ δ, then the entropy of Z exceeds that of the uniform parallelepiped with the same covariance by at least c d, where δ > 0 and c > 0 are absolute constants. In this neighborhood the two entropies agree only for the uniform laws on centered parallelepipeds. No bound on the distance between the supports or the level sets is assumed. The proof estimates the second moment that is lost when a convex set K fills almost all of the cube [−1, 1]^n. This estimate needs no symmetry of K. Let n ≥ 2 and consider all origin-symmetric convex subsets of the cube that miss a given fraction a of it. The infimum of the integral of 3|x|² − n over the missing part, with respect to the uniform probability on the cube, is 2a − 4a² + O(a³) as a → 0, uniformly in n. We also prove that among all convex bodies in the cube with a given positive volume that are symmetric under every coordinate reflection, exactly the strips {x ∈ [−1, 1]^n : |x_i| ≤ s} have the largest mean squared radius. Both conjectures remain open in general. This work was done with the assistance of AI tools under the author's supervision and steer; the author takes full responsibility for all contents.",
+      "category": "Mathematics",
+      "discipline": "Mathematics",
+      "latest_version": "MV1",
+      "version_count": 1,
+      "first_date": "2026-12-27T07:20:19Z",
+      "latest_date": "2026-12-27T07:20:19Z",
+      "published_date": "2026-12-27",
+      "pdf_url": "https://mathpreprints.org/XDBXM.KFGSW/v1.pdf",
+      "versions": [
+        {
+          "orig_version": "v1",
+          "version": "MV1",
+          "earliest_utc": "2026-12-27 07:20 UTC",
+          "earliest_utc_iso": "2026-12-27T07:20:19Z",
+          "earliest_source": "Zenodo",
+          "date": "2026-12-27",
+          "pdf_url": "https://mathpreprints.org/XDBXM.KFGSW/v1.pdf",
+          "lean4": false,
+          "lean4_status": "none",
+          "note": "",
+          "zenodo_record_id": "25678434",
+          "zenodo_url": "https://zenodo.org/records/25678434",
+          "github_tag": "",
+          "github_tag_url": "https://github.com/david44hello/paper_cube_total_variation_neighborhood_slicing",
+          "hexagon_status": "NONE",
+          "palomar_id": "",
+          "platforms": {
+            "mathfolio": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://mathpreprints.org/XDBXM.KFGSW/mv1/",
+              "utc": "2026-12-27 07:21 UTC",
+              "has_pdf": true
+            },
+            "github": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://github.com/david44hello/paper_cube_total_variation_neighborhood_slicing",
+              "tag": "",
+              "utc": ""
+            },
+            "zenodo": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://zenodo.org/records/25678434",
+              "record_id": "25678434",
+              "doi": "10.5281/zenodo.25678434",
+              "version": "v1",
+              "utc": "2026-12-27 07:20 UTC"
+            },
+            "hexagon": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "version": "",
+              "utc": ""
+            },
+            "palomar": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "utc": ""
+            }
+          },
+          "version_slug": "mv1",
+          "authors": [
+            {
+              "name": "Dave Goel",
+              "orcid": "0009-0008-7568-1943",
+              "handle": "davegoel"
+            }
+          ],
+          "pdf_sha256": "afb13ca885845bf61baf4c5dfaef2c39a14f2aa13466dd276ff86aea3501abfe",
+          "pdf_bytes": 550818,
+          "proofs": {
+            "has_proofs": true,
+            "sha256sums_url": "https://mathpreprints.org/XDBXM.KFGSW/proofs/v1/SHA256SUMS.txt",
+            "tsr_url": "https://mathpreprints.org/XDBXM.KFGSW/proofs/v1/cube_total_variation_neighborhood_slicing_v1.pdf.tsr",
+            "tsr_sums_url": "https://mathpreprints.org/XDBXM.KFGSW/proofs/v1/SHA256SUMS.txt.tsr",
+            "ots_url": "https://mathpreprints.org/XDBXM.KFGSW/proofs/v1/cube_total_variation_neighborhood_slicing_v1.pdf.ots",
+            "ots_sums_url": "https://mathpreprints.org/XDBXM.KFGSW/proofs/v1/SHA256SUMS.txt.ots",
+            "proof_doc_url": "https://mathpreprints.org/XDBXM.KFGSW/proofs/v1/TIMESTAMP_PROOF.md",
+            "github_timestamps_url": "https://github.com/david44hello/paper_cube_total_variation_neighborhood_slicing/tree/main/timestamps/v1",
+            "files": [
+              "SHA256SUMS.txt",
+              "SHA256SUMS.txt.ots",
+              "SHA256SUMS.txt.tsr",
+              "TIMESTAMP_PROOF.md",
+              "TIMESTAMP_PROOF.txt",
+              "cube_total_variation_neighborhood_slicing_v1.pdf.ots",
+              "cube_total_variation_neighborhood_slicing_v1.pdf.tsr"
+            ]
+          }
+        }
+      ],
+      "mirrors": {
+        "master": {
+          "version": "MV1",
+          "url": "https://mathfolio.org/XDBXM.KFGSW",
+          "status": "Master",
+          "pdf_url": "https://mathpreprints.org/XDBXM.KFGSW/v1.pdf"
+        },
+        "zenodo": {
+          "version": "MV1",
+          "doi": "10.5281/zenodo.25678433",
+          "record_id": "25678434",
+          "url": "https://doi.org/10.5281/zenodo.25678433",
+          "status": "Live (MV1)"
+        },
+        "github": {
+          "repo": "david44hello/paper_cube_total_variation_neighborhood_slicing",
+          "version": "MV1",
+          "tag": "MV1",
+          "url": "https://github.com/david44hello/paper_cube_total_variation_neighborhood_slicing",
+          "status": "Live (MV1)"
+        },
+        "hexagon": {
+          "id": "",
+          "version": "",
+          "url": "",
+          "status": "Not on Hexagon"
+        },
+        "palomar": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "arxiv": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "lean4": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "summary": "",
+          "url": ""
+        },
+        "lean": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "url": ""
+        }
+      }
+    },
     {
       "master_id": "RNPXB.CGVZW",
       "user": "davegoel",
@@ -31657,16 +31821,87 @@
       ],
       "orcid": "0009-0008-7568-1943",
       "title": "Tate–Shafarevich Finiteness Breaks on Number-Field Curves, Yet the Discrete Selmer Conjecture Holds",
-      "abstract": "Let K be the function field of a smooth geometrically integral variety of positive dimension over a finitely generated field k of characteristic zero. We use completions only at the prime divisors of this variety. We prove that the localization map on torsors has finite fibres for every algebraic group with solvable identity component if and only if the transcendence degree of K over the rationals is at least two. On every curve over a number field, for each m>1 we construct a norm-one torus whose Tate–Shafarevich group contains infinitely many independent classes of order m. This answers a question of Harari and Szamuely negatively even over Q(t). For abelian varieties finiteness holds in every positive dimension. In fact specialization of abelian torsors at any one closed point of a smooth base of good reduction has finite kernel. We deduce the discrete Selmer conjecture of Saïdi and Tamagawa and simultaneous specialization for the full Tate module over finitely generated fields of characteristic zero. 10 pages. MSC 2020: 11G35, 14G25, 11E72, 14K15.",
+      "abstract": "Let K be the function field of a smooth geometrically integral variety of positive dimension over a finitely generated field k of characteristic zero. We use completions only at the prime divisors of this variety. We prove that the localization map on torsors has finite fibres for every algebraic group with solvable identity component if and only if the transcendence degree of K over the rationals is at least two. On every curve over a number field, for each m>1 we construct a norm-one torus whose Tate–Shafarevich group contains infinitely many independent classes of order m. This answers a question of Harari and Szamuely negatively even over Q(t). For abelian varieties finiteness holds in every positive dimension. In fact specialization of abelian torsors at any one closed point of a smooth base of good reduction has finite kernel. We deduce the discrete Selmer conjecture of Saïdi and Tamagawa and simultaneous specialization for the full Tate module over finitely generated fields of characteristic zero. Lean source link (when available): https://github.com/david44hello/paper_tate-shafarevich-number-field-curves-discrete-selmer/tree/main/lean This work was done with the assistance of AI tools under the author's supervision and steer; the author takes full responsibility for all contents.",
       "category": "Mathematics",
       "discipline": "Mathematics",
-      "latest_version": "MV1",
-      "version_count": 1,
+      "latest_version": "MV2",
+      "version_count": 2,
       "first_date": "2026-12-21T13:11:54Z",
-      "latest_date": "2026-12-21T13:11:54Z",
+      "latest_date": "2026-12-27T07:20:18Z",
       "published_date": "2026-12-21",
-      "pdf_url": "https://mathpreprints.org/WSTAR.KKJAC/v1.pdf",
+      "pdf_url": "https://mathpreprints.org/WSTAR.KKJAC/v2.pdf",
       "versions": [
+        {
+          "orig_version": "v2",
+          "version": "MV2",
+          "earliest_utc": "2026-12-27 07:20 UTC",
+          "earliest_utc_iso": "2026-12-27T07:20:18Z",
+          "earliest_source": "Zenodo",
+          "date": "2026-12-27",
+          "pdf_url": "https://mathpreprints.org/WSTAR.KKJAC/v2.pdf",
+          "lean4": true,
+          "lean4_status": "partial",
+          "note": "",
+          "zenodo_record_id": "25678633",
+          "zenodo_url": "https://zenodo.org/records/25678633",
+          "github_tag": "v2",
+          "github_tag_url": "https://github.com/david44hello/paper_tate-shafarevich-number-field-curves-discrete-selmer/tree/v2",
+          "hexagon_status": "QUEUED",
+          "palomar_id": "",
+          "platforms": {
+            "mathfolio": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://mathpreprints.org/WSTAR.KKJAC/mv2/",
+              "utc": "2026-12-27 07:20 UTC",
+              "has_pdf": true
+            },
+            "github": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://github.com/david44hello/paper_tate-shafarevich-number-field-curves-discrete-selmer/tree/v2",
+              "tag": "v2",
+              "utc": ""
+            },
+            "zenodo": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://zenodo.org/records/25678633",
+              "record_id": "25678633",
+              "doi": "10.5281/zenodo.25678633",
+              "version": "v2",
+              "utc": "2026-12-27 07:20 UTC"
+            },
+            "hexagon": {
+              "present": false,
+              "status": "QUEUED",
+              "url": "",
+              "id": "",
+              "version": "",
+              "utc": ""
+            },
+            "palomar": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "utc": ""
+            }
+          },
+          "version_slug": "mv2",
+          "authors": [
+            {
+              "name": "Dave Goel",
+              "orcid": "0009-0008-7568-1943",
+              "handle": "davegoel"
+            }
+          ],
+          "pdf_sha256": "753099da39a68b4478a0a15880ede8d659e614b45285deb15bc5fc07455752cc",
+          "pdf_bytes": 417237,
+          "proofs": {
+            "has_proofs": false
+          }
+        },
         {
           "orig_version": "v1",
           "version": "MV1",
@@ -31675,8 +31910,8 @@
           "earliest_source": "Zenodo",
           "date": "2026-12-21",
           "pdf_url": "https://mathpreprints.org/WSTAR.KKJAC/v1.pdf",
-          "lean4": true,
-          "lean4_status": "partial",
+          "lean4": false,
+          "lean4_status": "none",
           "note": "",
           "zenodo_record_id": "25489762",
           "zenodo_url": "https://zenodo.org/records/25489762",
@@ -31757,24 +31992,24 @@
       ],
       "mirrors": {
         "master": {
-          "version": "MV1",
+          "version": "MV2",
           "url": "https://mathfolio.org/WSTAR.KKJAC",
           "status": "Master",
-          "pdf_url": "https://mathpreprints.org/WSTAR.KKJAC/v1.pdf"
+          "pdf_url": "https://mathpreprints.org/WSTAR.KKJAC/v2.pdf"
         },
         "zenodo": {
-          "version": "MV1",
+          "version": "MV2",
           "doi": "10.5281/zenodo.25489761",
-          "record_id": "25489762",
+          "record_id": "25678633",
           "url": "https://doi.org/10.5281/zenodo.25489761",
-          "status": "Live (MV1)"
+          "status": "Live (MV2)"
         },
         "github": {
           "repo": "david44hello/paper_tate-shafarevich-number-field-curves-discrete-selmer",
-          "version": "MV1",
-          "tag": "v1",
+          "version": "MV2",
+          "tag": "v2",
           "url": "https://github.com/david44hello/paper_tate-shafarevich-number-field-curves-discrete-selmer",
-          "status": "Live (MV1)"
+          "status": "Live (MV2)"
         },
         "hexagon": {
           "id": "",
