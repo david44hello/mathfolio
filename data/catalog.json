@@ -1,7 +1,7 @@
 {
   "site_name": "MathPreprints",
   "domain": "mathpreprints.org",
-  "generated_utc": "2026-12-27T09:46:43Z",
+  "generated_utc": "2026-12-27T10:08:44Z",
   "users": [
     {
       "username": "davegoel",
@@ -1944,16 +1944,103 @@
       ],
       "orcid": "0009-0008-7568-1943",
       "title": "Worst-Case Energy Growth in Linearized Pipe Flow Proven to Scale as the Reynolds Number Squared",
-      "abstract": "We study small disturbances of laminar flow in a circular pipe with no-slip walls, driven by a fixed pressure gradient (Hagen–Poiseuille flow), at high Reynolds number R. For the linearized equations we prove that the supremum of the kinetic energy gain over all times and all initial disturbances is of order R²: it lies between cR² and CR² with absolute constants c, C > 0. The L² norm of the velocity disturbance is amplified at most by the factor CR exp(−ct/R) at time t. The largest velocity response to a time-harmonic force, that is, the supremum of the resolvent norm on the imaginary axis, is of order R² as well. These bounds hold with the same constants on the infinite pipe and on all periodic pipes whose axial period is at least one pipe radius. The upper bounds are uniform in all wave numbers, and the lower bounds concern the suprema over all disturbances and forces. The proof subtracts the transported Stokes flow and estimates the two factors of energy production separately, using a cancellation in the wall corrector. For waves of length comparable to R or longer it passes to a singular limit and takes computer-assisted results of Chandler as an input. For the nonlinear Navier–Stokes equations, real divergence-free initial disturbances that vanish on the wall and have H¹ norm at most cR⁻⁴ give unique global strong solutions, and the flow returns exponentially to the laminar profile, again uniformly in the length of the pipe. This work was done with the assistance of AI tools under the author's supervision and steer; the author takes full responsibility for all contents.",
+      "abstract": "We study small disturbances of laminar flow in a circular pipe with no-slip walls, driven by a fixed pressure gradient (Hagen–Poiseuille flow), at high Reynolds number R. For the linearized equations we prove that the supremum of the kinetic energy gain over all times and all initial disturbances is of order R²: it lies between cR² and CR² with absolute constants c, C > 0. The L² norm of the velocity disturbance is amplified at most by the factor CR exp(−ct/R) at time t. The largest velocity response to a time-harmonic force, that is, the supremum of the resolvent norm on the imaginary axis, is of order R² as well. These bounds hold with the same constants on the infinite pipe and on all periodic pipes whose axial period is at least one pipe radius. The upper bounds are uniform in all wave numbers, and the lower bounds concern the suprema over all disturbances and forces. The proof subtracts the transported Stokes flow and estimates the two factors of energy production separately, using a cancellation in the wall corrector. For waves of length comparable to R or longer it passes to a singular limit and takes computer-assisted results of Chandler as an input. For the nonlinear Navier–Stokes equations, real divergence-free initial disturbances that vanish on the wall and have H¹ norm at most cR⁻⁴ give unique global strong solutions, and the flow returns exponentially to the laminar profile, again uniformly in the length of the pipe. Lean source link (when available): https://github.com/david44hello/paper_pipe_flow_energy_growth/tree/main/lean This work was done with the assistance of AI tools under the author's supervision and steer; the author takes full responsibility for all contents.",
       "category": "Mathematics",
       "discipline": "Mathematics",
-      "latest_version": "MV1",
-      "version_count": 1,
+      "latest_version": "MV2",
+      "version_count": 2,
       "first_date": "2026-12-27T02:45:17Z",
-      "latest_date": "2026-12-27T02:45:17Z",
+      "latest_date": "2026-12-27T10:05:18Z",
       "published_date": "2026-12-27",
-      "pdf_url": "https://mathpreprints.org/LWDDW.XSPQS/v1.pdf",
+      "pdf_url": "https://mathpreprints.org/LWDDW.XSPQS/v2.pdf",
       "versions": [
+        {
+          "orig_version": "v2",
+          "version": "MV2",
+          "earliest_utc": "2026-12-27 10:05 UTC",
+          "earliest_utc_iso": "2026-12-27T10:05:18Z",
+          "earliest_source": "Zenodo",
+          "date": "2026-12-27",
+          "pdf_url": "https://mathpreprints.org/LWDDW.XSPQS/v2.pdf",
+          "lean4": true,
+          "lean4_status": "partial",
+          "note": "",
+          "zenodo_record_id": "25682286",
+          "zenodo_url": "https://zenodo.org/records/25682286",
+          "github_tag": "v2",
+          "github_tag_url": "https://github.com/david44hello/paper_pipe_flow_energy_growth/tree/v2",
+          "hexagon_status": "QUEUED",
+          "palomar_id": "",
+          "platforms": {
+            "mathfolio": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://mathpreprints.org/LWDDW.XSPQS/mv2/",
+              "utc": "2026-12-27 10:05 UTC",
+              "has_pdf": true
+            },
+            "github": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://github.com/david44hello/paper_pipe_flow_energy_growth/tree/v2",
+              "tag": "v2",
+              "utc": ""
+            },
+            "zenodo": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://zenodo.org/records/25682286",
+              "record_id": "25682286",
+              "doi": "10.5281/zenodo.25682286",
+              "version": "v2",
+              "utc": "2026-12-27 10:05 UTC"
+            },
+            "hexagon": {
+              "present": false,
+              "status": "QUEUED",
+              "url": "",
+              "id": "",
+              "version": "",
+              "utc": ""
+            },
+            "palomar": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "utc": ""
+            }
+          },
+          "version_slug": "mv2",
+          "authors": [
+            {
+              "name": "Dave Goel",
+              "orcid": "0009-0008-7568-1943",
+              "handle": "davegoel"
+            }
+          ],
+          "pdf_sha256": "572899b92ab4564755146173eb014d88f4102857f5059b382c7578629942389a",
+          "pdf_bytes": 457790,
+          "proofs": {
+            "has_proofs": true,
+            "sha256sums_url": "https://mathpreprints.org/LWDDW.XSPQS/proofs/v2/SHA256SUMS.txt",
+            "tsr_url": "https://mathpreprints.org/LWDDW.XSPQS/proofs/v2/pipe_flow_energy_growth_v2.pdf.tsr",
+            "tsr_sums_url": "https://mathpreprints.org/LWDDW.XSPQS/proofs/v2/SHA256SUMS.txt.tsr",
+            "ots_url": "https://mathpreprints.org/LWDDW.XSPQS/proofs/v2/pipe_flow_energy_growth_v2.pdf.ots",
+            "ots_sums_url": "https://mathpreprints.org/LWDDW.XSPQS/proofs/v2/SHA256SUMS.txt.ots",
+            "proof_doc_url": "https://mathpreprints.org/LWDDW.XSPQS/proofs/v2/TIMESTAMP_PROOF.md",
+            "github_timestamps_url": "https://github.com/david44hello/paper_pipe_flow_energy_growth/tree/main/timestamps/v2",
+            "files": [
+              "SHA256SUMS.txt",
+              "SHA256SUMS.txt.ots",
+              "SHA256SUMS.txt.tsr",
+              "TIMESTAMP_PROOF.md",
+              "TIMESTAMP_PROOF.txt",
+              "pipe_flow_energy_growth_v2.pdf.ots",
+              "pipe_flow_energy_growth_v2.pdf.tsr"
+            ]
+          }
+        },
         {
           "orig_version": "v1",
           "version": "MV1",
@@ -1962,8 +2049,8 @@
           "earliest_source": "Zenodo",
           "date": "2026-12-27",
           "pdf_url": "https://mathpreprints.org/LWDDW.XSPQS/v1.pdf",
-          "lean4": true,
-          "lean4_status": "partial",
+          "lean4": false,
+          "lean4_status": "none",
           "note": "",
           "zenodo_record_id": "25673498",
           "zenodo_url": "https://zenodo.org/records/25673498",
@@ -2044,24 +2131,24 @@
       ],
       "mirrors": {
         "master": {
-          "version": "MV1",
+          "version": "MV2",
           "url": "https://mathfolio.org/LWDDW.XSPQS",
           "status": "Master",
-          "pdf_url": "https://mathpreprints.org/LWDDW.XSPQS/v1.pdf"
+          "pdf_url": "https://mathpreprints.org/LWDDW.XSPQS/v2.pdf"
         },
         "zenodo": {
-          "version": "MV1",
+          "version": "MV2",
           "doi": "10.5281/zenodo.25673497",
-          "record_id": "25673498",
+          "record_id": "25682286",
           "url": "https://doi.org/10.5281/zenodo.25673497",
-          "status": "Live (MV1)"
+          "status": "Live (MV2)"
         },
         "github": {
           "repo": "david44hello/paper_pipe_flow_energy_growth",
-          "version": "MV1",
-          "tag": "MV1",
+          "version": "MV2",
+          "tag": "v2",
           "url": "https://github.com/david44hello/paper_pipe_flow_energy_growth",
-          "status": "Live (MV1)"
+          "status": "Live (MV2)"
         },
         "hexagon": {
           "id": "",
@@ -5828,16 +5915,87 @@
       ],
       "orcid": "0009-0008-7568-1943",
       "title": "Bosons and Fermions with a Weak Attraction of Long but Finite Range Can Jump in Density and, at Temperature Zero, Hold Themselves Together",
-      "abstract": "We prove that identical quantum particles, bosons or fermions, with a hard core and a weak attractive pair force of long but finite range have a transition of first order between a thin and a dense phase, at positive temperature and in the ground state, in two or more dimensions. Lieb proved in 1966 that the theory of van der Waals and Maxwell is exact for quantum particles in the limit of infinite range. We show that the transition is there at finite range: the pressure as a function of the chemical potential has a kink, and the free energy is exactly affine between two densities. This holds for almost every strength of the attraction for which the limit theory has a jump, if the range is long enough, depending on the strength. In the ground state more is true if there is no other attraction between the particles, for almost every strength of the attraction that is large enough. Then the thin phase is empty, and the particles form self-bound matter: they hold together without a container, and at pressure zero the density jumps from zero to a positive value. The lowest energy of N particles in the whole space is a negative volume term proportional to N plus a surface term that lies, for large N, between two positive constants times N^((d−1)/d), as in the drop model of nuclei, and there are bound clusters of arbitrarily large size. For bosons that are hard disks all these statements on the ground state hold for almost every strength of the attraction, however small, if the range is long enough. Nothing is assumed about the structure of the phases. They may be superfluid, normal or crystalline. The proof compares an equilibrium state with states that are glued together from pieces of independent copies of itself. The new step is a way to find the domains of a quantum state from the positions of the particles at a mean cost of kinetic energy that is at most a small constant times the mean volume of the walls between the domains. This work was done with the assistance of AI tools under the author's supervision and steer; the author takes full responsibility for all contents.",
+      "abstract": "We prove that identical quantum particles, bosons or fermions, with a hard core and a weak attractive pair force of long but finite range have a transition of first order between a thin and a dense phase, at positive temperature and in the ground state, in two or more dimensions. Lieb proved in 1966 that the theory of van der Waals and Maxwell is exact for quantum particles in the limit of infinite range. We show that the transition is there at finite range: the pressure as a function of the chemical potential has a kink, and the free energy is exactly affine between two densities. This holds for almost every strength of the attraction for which the limit theory has a jump, if the range is long enough, depending on the strength. In the ground state more is true if there is no other attraction between the particles, for almost every strength of the attraction that is large enough. Then the thin phase is empty, and the particles form self-bound matter: they hold together without a container, and at pressure zero the density jumps from zero to a positive value. The lowest energy of N particles in the whole space is a negative volume term proportional to N plus a surface term that lies, for large N, between two positive constants times N^((d−1)/d), as in the drop model of nuclei, and there are bound clusters of arbitrarily large size. For bosons that are hard disks all these statements on the ground state hold for almost every strength of the attraction, however small, if the range is long enough. Nothing is assumed about the structure of the phases. They may be superfluid, normal or crystalline. The proof compares an equilibrium state with states that are glued together from pieces of independent copies of itself. The new step is a way to find the domains of a quantum state from the positions of the particles at a mean cost of kinetic energy that is at most a small constant times the mean volume of the walls between the domains. Lean source link (when available): https://github.com/david44hello/paper_quantum_van_der_waals_self_bound/tree/main/lean This work was done with the assistance of AI tools under the author's supervision and steer; the author takes full...",
       "category": "Mathematics",
       "discipline": "Mathematics",
-      "latest_version": "MV1",
-      "version_count": 1,
+      "latest_version": "MV2",
+      "version_count": 2,
       "first_date": "2026-12-26T13:20:19Z",
-      "latest_date": "2026-12-26T13:20:19Z",
+      "latest_date": "2026-12-27T10:00:20Z",
       "published_date": "2026-12-26",
-      "pdf_url": "https://mathpreprints.org/DLDCR.KKLTR/v1.pdf",
+      "pdf_url": "https://mathpreprints.org/DLDCR.KKLTR/v2.pdf",
       "versions": [
+        {
+          "orig_version": "v2",
+          "version": "MV2",
+          "earliest_utc": "2026-12-27 10:00 UTC",
+          "earliest_utc_iso": "2026-12-27T10:00:20Z",
+          "earliest_source": "Zenodo",
+          "date": "2026-12-27",
+          "pdf_url": "https://mathpreprints.org/DLDCR.KKLTR/v2.pdf",
+          "lean4": true,
+          "lean4_status": "verified",
+          "note": "",
+          "zenodo_record_id": "25681821",
+          "zenodo_url": "https://zenodo.org/records/25681821",
+          "github_tag": "v2",
+          "github_tag_url": "https://github.com/david44hello/paper_quantum_van_der_waals_self_bound/tree/v2",
+          "hexagon_status": "QUEUED",
+          "palomar_id": "",
+          "platforms": {
+            "mathfolio": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://mathpreprints.org/DLDCR.KKLTR/mv2/",
+              "utc": "2026-12-27 10:00 UTC",
+              "has_pdf": true
+            },
+            "github": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://github.com/david44hello/paper_quantum_van_der_waals_self_bound/tree/v2",
+              "tag": "v2",
+              "utc": ""
+            },
+            "zenodo": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://zenodo.org/records/25681821",
+              "record_id": "25681821",
+              "doi": "10.5281/zenodo.25681821",
+              "version": "v2",
+              "utc": "2026-12-27 10:00 UTC"
+            },
+            "hexagon": {
+              "present": false,
+              "status": "QUEUED",
+              "url": "",
+              "id": "",
+              "version": "",
+              "utc": ""
+            },
+            "palomar": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "utc": ""
+            }
+          },
+          "version_slug": "mv2",
+          "authors": [
+            {
+              "name": "Dave Goel",
+              "orcid": "0009-0008-7568-1943",
+              "handle": "davegoel"
+            }
+          ],
+          "pdf_sha256": "053a62afb90743226087a1e78c4f19a61aa3877d22c3f28b15f219e437f205c7",
+          "pdf_bytes": 643697,
+          "proofs": {
+            "has_proofs": false
+          }
+        },
         {
           "orig_version": "v1",
           "version": "MV1",
@@ -5928,24 +6086,24 @@
       ],
       "mirrors": {
         "master": {
-          "version": "MV1",
+          "version": "MV2",
           "url": "https://mathfolio.org/DLDCR.KKLTR",
           "status": "Master",
-          "pdf_url": "https://mathpreprints.org/DLDCR.KKLTR/v1.pdf"
+          "pdf_url": "https://mathpreprints.org/DLDCR.KKLTR/v2.pdf"
         },
         "zenodo": {
-          "version": "MV1",
+          "version": "MV2",
           "doi": "10.5281/zenodo.25657238",
-          "record_id": "25657239",
+          "record_id": "25681821",
           "url": "https://doi.org/10.5281/zenodo.25657238",
-          "status": "Live (MV1)"
+          "status": "Live (MV2)"
         },
         "github": {
           "repo": "david44hello/paper_quantum_van_der_waals_self_bound",
-          "version": "MV1",
-          "tag": "MV1",
+          "version": "MV2",
+          "tag": "v2",
           "url": "https://github.com/david44hello/paper_quantum_van_der_waals_self_bound",
-          "status": "Live (MV1)"
+          "status": "Live (MV2)"
         },
         "hexagon": {
           "id": "",
@@ -5964,17 +6122,17 @@
           "status": ""
         },
         "lean4": {
-          "status": "NONE",
-          "verified": false,
-          "label": "",
-          "summary": "",
-          "url": ""
+          "status": "VERIFIED",
+          "verified": true,
+          "label": "Lean 4",
+          "summary": "Lean 4 verified (4 checked statements)",
+          "url": "https://github.com/david44hello/paper_quantum_van_der_waals_self_bound"
         },
         "lean": {
-          "status": "NONE",
-          "verified": false,
-          "label": "",
-          "url": ""
+          "status": "VERIFIED",
+          "verified": true,
+          "label": "Lean 4 verified (4 checked statements)",
+          "url": "https://github.com/david44hello/paper_quantum_van_der_waals_self_bound"
         }
       }
     },
@@ -16862,7 +17020,7 @@
           "zenodo_url": "https://zenodo.org/records/25680190",
           "github_tag": "v3",
           "github_tag_url": "https://github.com/david44hello/paper_3d-phi4-hard-disk-slow-scattering/tree/v3",
-          "hexagon_status": "QUEUED",
+          "hexagon_status": "NONE",
           "palomar_id": "",
           "platforms": {
             "mathfolio": {
@@ -16890,7 +17048,7 @@
             },
             "hexagon": {
               "present": false,
-              "status": "QUEUED",
+              "status": "NONE",
               "url": "",
               "id": "",
               "version": "",
@@ -18684,13 +18842,84 @@
       "abstract": "Building on the curved multiplicity-one, compactness, local-scale, and tangent-flow-uniqueness framework established in the companion paper (doi:10.5281/zenodo.25614218), we prove global non-fattening well-posedness, curved Huisken genericity, almost-regularity of innermost and outermost flows, and equality of the fattening and discrepancy times for compactly separating closed surfaces evolving by mean curvature flow in any connected complete smooth Riemannian three-manifold (N^3, g) of bounded geometry (Theorems 1.1–1.3). Specifically: (i) for every smoothly embedded two-sphere bounding a compact smooth domain in (N^3, g), the level-set flow on [0, ∞) is non-fattening, coincides with the innermost and outermost flows M^±, is bounded almost-regular on every finite [0, T), is the unique bounded almost-regular flow starting from Σ, and has only multiplicity-one round spherical or round cylindrical finite-time singularities; (ii) for every smooth nested one-parameter normal foliation of compactly separating closed orientable surfaces in (N^3, g), all but at most countably many slices have non-fattening, uniquely determined bounded almost-regular flows on [0, ∞) with only multiplicity-one spherical or cylindrical finite-time singularities, and the corresponding generic sets are open and dense on every finite horizon [0, T] and comeager (dense G-delta) on [0, ∞); and (iii) for every compactly separating closed orientable surface in (N^3, g) of arbitrary genus, both M^+ and M^- are bounded almost-regular on every finite [0, T) (so all multiplicity-one, end-structure, stratification, and tangent-flow-uniqueness theorems of the companion paper apply unconditionally to M^±), and the fattening and discrepancy times satisfy T_fat = T_disc on [0, ∞). Our proof avoids global Euclidean entropy, finite extinction, compactness, and orientability of (N^3, g) via intrinsic curved Z/2Z-cyclic elliptic regularization with a canonical open BV representative and 4-dimensional product quartic-kernel clearing-out, quantitative buffered neck transitions and homological genus monotonicity up to the first nongeneric time T_gen, a curved transfer of the one-sided density drop along...",
       "category": "Mathematics",
       "discipline": "Mathematics",
-      "latest_version": "MV1",
-      "version_count": 1,
+      "latest_version": "MV2",
+      "version_count": 2,
       "first_date": "2026-12-25T11:10:19Z",
-      "latest_date": "2026-12-25T11:10:19Z",
+      "latest_date": "2026-12-27T09:55:23Z",
       "published_date": "2026-12-25",
-      "pdf_url": "https://mathpreprints.org/GNBQQ.BSWVH/v1.pdf",
+      "pdf_url": "https://mathpreprints.org/GNBQQ.BSWVH/v2.pdf",
       "versions": [
+        {
+          "orig_version": "v2",
+          "version": "MV2",
+          "earliest_utc": "2026-12-27 09:55 UTC",
+          "earliest_utc_iso": "2026-12-27T09:55:23Z",
+          "earliest_source": "Zenodo",
+          "date": "2026-12-27",
+          "pdf_url": "https://mathpreprints.org/GNBQQ.BSWVH/v2.pdf",
+          "lean4": true,
+          "lean4_status": "partial",
+          "note": "",
+          "zenodo_record_id": "25680862",
+          "zenodo_url": "https://zenodo.org/records/25680862",
+          "github_tag": "v2",
+          "github_tag_url": "https://github.com/david44hello/paper_curved-mcf-generic-nonfattening/tree/v2",
+          "hexagon_status": "QUEUED",
+          "palomar_id": "",
+          "platforms": {
+            "mathfolio": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://mathpreprints.org/GNBQQ.BSWVH/mv2/",
+              "utc": "2026-12-27 09:55 UTC",
+              "has_pdf": true
+            },
+            "github": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://github.com/david44hello/paper_curved-mcf-generic-nonfattening/tree/v2",
+              "tag": "v2",
+              "utc": ""
+            },
+            "zenodo": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://zenodo.org/records/25680862",
+              "record_id": "25680862",
+              "doi": "10.5281/zenodo.25680862",
+              "version": "v2",
+              "utc": "2026-12-27 09:55 UTC"
+            },
+            "hexagon": {
+              "present": false,
+              "status": "QUEUED",
+              "url": "",
+              "id": "",
+              "version": "",
+              "utc": ""
+            },
+            "palomar": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "utc": ""
+            }
+          },
+          "version_slug": "mv2",
+          "authors": [
+            {
+              "name": "Dave Goel",
+              "orcid": "0009-0008-7568-1943",
+              "handle": "davegoel"
+            }
+          ],
+          "pdf_sha256": "3663500bdabbf5c8999e5c4ecd1f893c1f3fab5064466db227202abff91fa1df",
+          "pdf_bytes": 898037,
+          "proofs": {
+            "has_proofs": false
+          }
+        },
         {
           "orig_version": "v1",
           "version": "MV1",
@@ -18781,24 +19010,24 @@
       ],
       "mirrors": {
         "master": {
-          "version": "MV1",
+          "version": "MV2",
           "url": "https://mathfolio.org/GNBQQ.BSWVH",
           "status": "Master",
-          "pdf_url": "https://mathpreprints.org/GNBQQ.BSWVH/v1.pdf"
+          "pdf_url": "https://mathpreprints.org/GNBQQ.BSWVH/v2.pdf"
         },
         "zenodo": {
-          "version": "MV1",
+          "version": "MV2",
           "doi": "10.5281/zenodo.25627321",
-          "record_id": "25627322",
+          "record_id": "25680862",
           "url": "https://doi.org/10.5281/zenodo.25627321",
-          "status": "Live (MV1)"
+          "status": "Live (MV2)"
         },
         "github": {
           "repo": "david44hello/paper_curved-mcf-generic-nonfattening",
-          "version": "MV1",
-          "tag": "MV1",
+          "version": "MV2",
+          "tag": "v2",
           "url": "https://github.com/david44hello/paper_curved-mcf-generic-nonfattening",
-          "status": "Live (MV1)"
+          "status": "Live (MV2)"
         },
         "hexagon": {
           "id": "",
@@ -18817,17 +19046,17 @@
           "status": ""
         },
         "lean4": {
-          "status": "NONE",
+          "status": "PARTIAL",
           "verified": false,
-          "label": "",
-          "summary": "",
-          "url": ""
+          "label": "Lean 4 (partial)",
+          "summary": "Partial Lean 4 companion (selected steps; see paper footnote)",
+          "url": "https://github.com/david44hello/paper_curved-mcf-generic-nonfattening"
         },
         "lean": {
-          "status": "NONE",
+          "status": "PARTIAL",
           "verified": false,
-          "label": "",
-          "url": ""
+          "label": "Partial Lean 4 companion (selected steps; see paper footnote)",
+          "url": "https://github.com/david44hello/paper_curved-mcf-generic-nonfattening"
         }
       }
     },
@@ -50188,7 +50417,7 @@
           "zenodo_url": "https://zenodo.org/records/25680626",
           "github_tag": "v2",
           "github_tag_url": "https://github.com/david44hello/paper_tate-shafarevich-quadratic-twist-tails/tree/v2",
-          "hexagon_status": "NONE",
+          "hexagon_status": "QUEUED",
           "palomar_id": "",
           "platforms": {
             "mathfolio": {
@@ -50216,7 +50445,7 @@
             },
             "hexagon": {
               "present": false,
-              "status": "NONE",
+              "status": "QUEUED",
               "url": "",
               "id": "",
               "version": "",
@@ -50267,7 +50496,7 @@
           "earliest_utc_iso": "2026-12-20T03:58:05Z",
           "earliest_source": "Zenodo",
           "date": "2026-12-20",
-          "pdf_url": "https://mathpreprints.org/THZUX.MOCPA/v1.pdf",
+          "pdf_url": "https://zenodo.org/records/25437589/files/paper_207_v1.pdf",
           "lean4": false,
           "lean4_status": "none",
           "note": "",
@@ -55820,7 +56049,7 @@
           "zenodo_url": "https://zenodo.org/records/25648073",
           "github_tag": "v5",
           "github_tag_url": "https://github.com/david44hello/paper_2d-thermal-triviality-joint-separability-barriers/tree/v5",
-          "hexagon_status": "MODERATION",
+          "hexagon_status": "LIVE",
           "palomar_id": "",
           "platforms": {
             "mathfolio": {
@@ -55847,12 +56076,12 @@
               "utc": "2026-12-26 05:55 UTC"
             },
             "hexagon": {
-              "present": false,
-              "status": "MODERATION",
+              "present": true,
+              "status": "LIVE",
               "url": "https://hexagonmath.org/2612.04111",
               "id": "2612.04111",
               "version": "",
-              "utc": ""
+              "utc": "2026-12-26 16:50 UTC"
             },
             "palomar": {
               "present": false,
@@ -56232,9 +56461,9 @@
         },
         "hexagon": {
           "id": "2612.04111",
-          "version": "MV4",
+          "version": "MV5",
           "url": "https://hexagonmath.org/2612.04111",
-          "status": "Live (MV4)"
+          "status": "Live (MV5)"
         },
         "palomar": {
           "id": "PALOMAR-2026-12-20-000117",
@@ -62029,7 +62258,7 @@
           "zenodo_url": "https://zenodo.org/records/25680613",
           "github_tag": "v2",
           "github_tag_url": "https://github.com/david44hello/paper_rank6-symplectic-member-strong-irreducibility/tree/v2",
-          "hexagon_status": "NONE",
+          "hexagon_status": "QUEUED",
           "palomar_id": "",
           "platforms": {
             "mathfolio": {
@@ -62057,7 +62286,7 @@
             },
             "hexagon": {
               "present": false,
-              "status": "NONE",
+              "status": "QUEUED",
               "url": "",
               "id": "",
               "version": "",
@@ -62108,7 +62337,7 @@
           "earliest_utc_iso": "2026-12-17T22:06:40Z",
           "earliest_source": "Zenodo",
           "date": "2026-12-17",
-          "pdf_url": "https://mathpreprints.org/LKAOT.VNLDZ/v1.pdf",
+          "pdf_url": "https://zenodo.org/records/25327809/files/paper_102-1D-B_v1_f00c027d.pdf",
           "lean4": false,
           "lean4_status": "none",
           "note": "",
@@ -62739,16 +62968,87 @@
       ],
       "orcid": "0009-0008-7568-1943",
       "title": "Galois Representations of Siegel Modular Forms of Weight (k,2) Are Irreducible at Every Odd Prime",
-      "abstract": "Let π be a cuspidal automorphic representation of GSp4 over Q, holomorphic of Blattner weight (k,2) (k ≥ 2), with finite-order unitary central character and cuspidal weak spin transfer to GL4. I prove absolute irreducibility of its four-dimensional Galois representation at every odd prime, including primes of arbitrary ramification, extending Weiss's Dirichlet-density-one theorem. The main obstruction is a hypothetical decomposition into two planes, neither known to be de Rham. I show that any crystalline period of slope below k−1 after finite local extension forces at least one plane to be de Rham, contradicting two-dimensional modularity via a square-class test on the common Hecke polynomials. Totally real base change to one place above p, Iwahori-level approximation with bounded trace-field degrees, and semistable specialization produce a period of slope at most (k−1)/2. At p = 2, any split gives a de Rham plane with solvable residual image, and a recent dyadic Fontaine–Mazur modularity theorem yields irreducibility. Selected algebraic, arithmetic and valuation steps of the proofs are verified in Lean (https://github.com/david44hello/paper_siegel-weight-k-2).",
+      "abstract": "Let π be a cuspidal automorphic representation of GSp4 over Q, holomorphic of Blattner weight (k,2) (k ≥ 2), with finite-order unitary central character and cuspidal weak spin transfer to GL4. I prove absolute irreducibility of its four-dimensional Galois representation at every odd prime, including primes of arbitrary ramification, extending Weiss's Dirichlet-density-one theorem. The main obstruction is a hypothetical decomposition into two planes, neither known to be de Rham. I show that any crystalline period of slope below k−1 after finite local extension forces at least one plane to be de Rham, contradicting two-dimensional modularity via a square-class test on the common Hecke polynomials. Totally real base change to one place above p, Iwahori-level approximation with bounded trace-field degrees, and semistable specialization produce a period of slope at most (k−1)/2. At p = 2, any split gives a de Rham plane with solvable residual image, and a recent dyadic Fontaine–Mazur modularity theorem yields irreducibility. Lean source link (when available): https://github.com/david44hello/paper_siegel-weight-k-2/tree/main/lean This work was done with the assistance of AI tools under the author's supervision and steer; the author takes full responsibility for all contents.",
       "category": "Mathematics",
       "discipline": "Mathematics",
-      "latest_version": "MV1",
-      "version_count": 1,
+      "latest_version": "MV2",
+      "version_count": 2,
       "first_date": "2026-12-17T22:05:22Z",
-      "latest_date": "2026-12-17T22:05:22Z",
+      "latest_date": "2026-12-27T09:50:24Z",
       "published_date": "2026-12-17",
-      "pdf_url": "https://mathpreprints.org/ZSCFY.MHACE/v1.pdf",
+      "pdf_url": "https://mathpreprints.org/ZSCFY.MHACE/v2.pdf",
       "versions": [
+        {
+          "orig_version": "v2",
+          "version": "MV2",
+          "earliest_utc": "2026-12-27 09:50 UTC",
+          "earliest_utc_iso": "2026-12-27T09:50:24Z",
+          "earliest_source": "Zenodo",
+          "date": "2026-12-27",
+          "pdf_url": "https://mathpreprints.org/ZSCFY.MHACE/v2.pdf",
+          "lean4": true,
+          "lean4_status": "partial",
+          "note": "",
+          "zenodo_record_id": "25680637",
+          "zenodo_url": "https://zenodo.org/records/25680637",
+          "github_tag": "v2",
+          "github_tag_url": "https://github.com/david44hello/paper_siegel-weight-k-2/tree/v2",
+          "hexagon_status": "QUEUED",
+          "palomar_id": "",
+          "platforms": {
+            "mathfolio": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://mathpreprints.org/ZSCFY.MHACE/mv2/",
+              "utc": "2026-12-27 09:50 UTC",
+              "has_pdf": true
+            },
+            "github": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://github.com/david44hello/paper_siegel-weight-k-2/tree/v2",
+              "tag": "v2",
+              "utc": ""
+            },
+            "zenodo": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://zenodo.org/records/25680637",
+              "record_id": "25680637",
+              "doi": "10.5281/zenodo.25680637",
+              "version": "v2",
+              "utc": "2026-12-27 09:50 UTC"
+            },
+            "hexagon": {
+              "present": false,
+              "status": "QUEUED",
+              "url": "",
+              "id": "",
+              "version": "",
+              "utc": ""
+            },
+            "palomar": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "utc": ""
+            }
+          },
+          "version_slug": "mv2",
+          "authors": [
+            {
+              "name": "Dave Goel",
+              "orcid": "0009-0008-7568-1943",
+              "handle": "davegoel"
+            }
+          ],
+          "pdf_sha256": "13afa6867897a0e63be8613e00c71eb78b818137dd0e731c06403f9031fc2a6a",
+          "pdf_bytes": 664642,
+          "proofs": {
+            "has_proofs": false
+          }
+        },
         {
           "orig_version": "v1",
           "version": "MV1",
@@ -62757,8 +63057,8 @@
           "earliest_source": "Zenodo",
           "date": "2026-12-17",
           "pdf_url": "https://mathpreprints.org/ZSCFY.MHACE/v1.pdf",
-          "lean4": true,
-          "lean4_status": "partial",
+          "lean4": false,
+          "lean4_status": "none",
           "note": "",
           "zenodo_record_id": "25326735",
           "zenodo_url": "https://zenodo.org/records/25326735",
@@ -62833,24 +63133,24 @@
       ],
       "mirrors": {
         "master": {
-          "version": "MV1",
+          "version": "MV2",
           "url": "https://mathfolio.org/ZSCFY.MHACE",
           "status": "Master",
-          "pdf_url": "https://mathpreprints.org/ZSCFY.MHACE/v1.pdf"
+          "pdf_url": "https://mathpreprints.org/ZSCFY.MHACE/v2.pdf"
         },
         "zenodo": {
-          "version": "MV1",
+          "version": "MV2",
           "doi": "10.5281/zenodo.25326734",
-          "record_id": "25326735",
+          "record_id": "25680637",
           "url": "https://doi.org/10.5281/zenodo.25326734",
-          "status": "Live (MV1)"
+          "status": "Live (MV2)"
         },
         "github": {
           "repo": "david44hello/paper_siegel-weight-k-2",
-          "version": "MV1",
-          "tag": "v1",
+          "version": "MV2",
+          "tag": "v2",
           "url": "https://github.com/david44hello/paper_siegel-weight-k-2",
-          "status": "Live (MV1)"
+          "status": "Live (MV2)"
         },
         "hexagon": {
           "id": "",
@@ -63412,7 +63712,7 @@
           "zenodo_url": "https://zenodo.org/records/25680587",
           "github_tag": "v2",
           "github_tag_url": "https://github.com/david44hello/paper_exceptional-collections-e6-adjoint-grassmannian/tree/v2",
-          "hexagon_status": "NONE",
+          "hexagon_status": "QUEUED",
           "palomar_id": "",
           "platforms": {
             "mathfolio": {
@@ -63440,7 +63740,7 @@
             },
             "hexagon": {
               "present": false,
-              "status": "NONE",
+              "status": "QUEUED",
               "url": "",
               "id": "",
               "version": "",
@@ -63491,7 +63791,7 @@
           "earliest_utc_iso": "2026-12-17T22:03:05Z",
           "earliest_source": "Zenodo",
           "date": "2026-12-17",
-          "pdf_url": "https://mathpreprints.org/YDGGW.OQGML/v1.pdf",
+          "pdf_url": "https://zenodo.org/records/25328340/files/paper_102-3N_v1_2698a34c.pdf",
           "lean4": false,
           "lean4_status": "none",
           "note": "",
@@ -69987,7 +70287,7 @@
           "zenodo_url": "https://zenodo.org/records/25639718",
           "github_tag": "v4",
           "github_tag_url": "https://github.com/david44hello/paper_block-psd-intrinsic-alignment-weak-lensing/tree/v4",
-          "hexagon_status": "MODERATION",
+          "hexagon_status": "LIVE",
           "palomar_id": "",
           "platforms": {
             "mathfolio": {
@@ -70014,12 +70314,12 @@
               "utc": "2026-12-25 20:15 UTC"
             },
             "hexagon": {
-              "present": false,
-              "status": "MODERATION",
+              "present": true,
+              "status": "LIVE",
               "url": "https://hexagonmath.org/2612.04532",
               "id": "2612.04532",
               "version": "",
-              "utc": ""
+              "utc": "2026-12-26 16:56 UTC"
             },
             "palomar": {
               "present": false,
@@ -70328,9 +70628,9 @@
         },
         "hexagon": {
           "id": "2612.04532",
-          "version": "MV3",
+          "version": "MV4",
           "url": "https://hexagonmath.org/2612.04532",
-          "status": "Live (MV3)"
+          "status": "Live (MV4)"
         },
         "palomar": {
           "id": "",
@@ -85797,7 +86097,7 @@
           "zenodo_url": "https://zenodo.org/records/25648357",
           "github_tag": "v3",
           "github_tag_url": "https://github.com/david44hello/paper_effective-phase-space-que/tree/v3",
-          "hexagon_status": "MODERATION",
+          "hexagon_status": "LIVE",
           "palomar_id": "",
           "platforms": {
             "mathfolio": {
@@ -85824,12 +86124,12 @@
               "utc": "2026-12-26 07:40 UTC"
             },
             "hexagon": {
-              "present": false,
-              "status": "MODERATION",
+              "present": true,
+              "status": "LIVE",
               "url": "https://hexagonmath.org/2612.03264",
               "id": "2612.03264",
               "version": "",
-              "utc": ""
+              "utc": "2026-12-26 16:43 UTC"
             },
             "palomar": {
               "present": false,
@@ -86051,9 +86351,9 @@
         },
         "hexagon": {
           "id": "2612.03264",
-          "version": "MV2",
+          "version": "MV3",
           "url": "https://hexagonmath.org/2612.03264",
-          "status": "Live (MV2)"
+          "status": "Live (MV3)"
         },
         "palomar": {
           "id": "",
@@ -89146,7 +89446,7 @@
           "zenodo_url": "https://zenodo.org/records/25646307",
           "github_tag": "v3",
           "github_tag_url": "https://github.com/david44hello/paper_riesz-energy-homogeneous-manifolds/tree/v3",
-          "hexagon_status": "MODERATION",
+          "hexagon_status": "LIVE",
           "palomar_id": "",
           "platforms": {
             "mathfolio": {
@@ -89173,12 +89473,12 @@
               "utc": "2026-12-26 05:10 UTC"
             },
             "hexagon": {
-              "present": false,
-              "status": "MODERATION",
+              "present": true,
+              "status": "LIVE",
               "url": "https://hexagonmath.org/2612.02884",
               "id": "2612.02884",
               "version": "",
-              "utc": ""
+              "utc": "2026-12-26 16:40 UTC"
             },
             "palomar": {
               "present": false,
@@ -89410,9 +89710,9 @@
         },
         "hexagon": {
           "id": "2612.02884",
-          "version": "MV2",
+          "version": "MV3",
           "url": "https://hexagonmath.org/2612.02884",
-          "status": "Live (MV2)"
+          "status": "Live (MV3)"
         },
         "palomar": {
           "id": "",
@@ -91280,7 +91580,7 @@
           "zenodo_url": "https://zenodo.org/records/25662686",
           "github_tag": "v5",
           "github_tag_url": "https://github.com/david44hello/paper_relativistic-vlasov-maxwell-unbounded/tree/v5",
-          "hexagon_status": "MODERATION",
+          "hexagon_status": "LIVE",
           "palomar_id": "",
           "platforms": {
             "mathfolio": {
@@ -91307,12 +91607,12 @@
               "utc": "2026-12-26 17:30 UTC"
             },
             "hexagon": {
-              "present": false,
-              "status": "MODERATION",
+              "present": true,
+              "status": "LIVE",
               "url": "https://hexagonmath.org/2612.02451",
               "id": "2612.02451",
               "version": "",
-              "utc": ""
+              "utc": "2026-12-26 17:33 UTC"
             },
             "palomar": {
               "present": false,
@@ -91628,7 +91928,7 @@
           "zenodo_url": "https://zenodo.org/records/25250260",
           "github_tag": "v1.11",
           "github_tag_url": "https://github.com/david44hello/paper_relativistic-vlasov-maxwell-unbounded/tree/v1.11",
-          "hexagon_status": "LIVE",
+          "hexagon_status": "NONE",
           "palomar_id": "",
           "platforms": {
             "mathfolio": {
@@ -91655,11 +91955,11 @@
               "utc": "2026-12-15 18:27 UTC"
             },
             "hexagon": {
-              "present": true,
-              "status": "LIVE",
-              "url": "https://hexagonmath.org/2612.02451v1",
-              "id": "2612.02451",
-              "version": "v1",
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "version": "",
               "utc": ""
             },
             "palomar": {
@@ -91718,9 +92018,9 @@
         },
         "hexagon": {
           "id": "2612.02451",
-          "version": "MV1",
+          "version": "MV5",
           "url": "https://hexagonmath.org/2612.02451",
-          "status": "Live (MV1)"
+          "status": "Live (MV5)"
         },
         "palomar": {
           "id": "",
@@ -100145,7 +100445,7 @@
           "zenodo_url": "https://zenodo.org/records/25549538",
           "github_tag": "v5",
           "github_tag_url": "https://github.com/david44hello/paper_dark-matter-rotation-identifiability/tree/v5",
-          "hexagon_status": "MODERATION",
+          "hexagon_status": "LIVE",
           "palomar_id": "PALOMAR-2026-12-24-000231",
           "platforms": {
             "mathfolio": {
@@ -100172,12 +100472,12 @@
               "utc": "2026-12-23 02:47 UTC"
             },
             "hexagon": {
-              "present": false,
-              "status": "MODERATION",
+              "present": true,
+              "status": "LIVE",
               "url": "https://hexagonmath.org/2612.01986",
               "id": "2612.01986",
               "version": "",
-              "utc": ""
+              "utc": "2026-12-26 17:16 UTC"
             },
             "palomar": {
               "present": true,
@@ -100477,7 +100777,7 @@
           "zenodo_url": "https://zenodo.org/records/25181466",
           "github_tag": "",
           "github_tag_url": "",
-          "hexagon_status": "LIVE",
+          "hexagon_status": "NONE",
           "palomar_id": "",
           "platforms": {
             "mathfolio": {
@@ -100504,11 +100804,11 @@
               "utc": "2026-12-14 07:53 UTC"
             },
             "hexagon": {
-              "present": true,
-              "status": "LIVE",
-              "url": "https://hexagonmath.org/2612.01986v1",
-              "id": "2612.01986",
-              "version": "v1",
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "version": "",
               "utc": ""
             },
             "palomar": {
@@ -100557,9 +100857,9 @@
         },
         "hexagon": {
           "id": "2612.01986",
-          "version": "MV1",
+          "version": "MV5",
           "url": "https://hexagonmath.org/2612.01986",
-          "status": "Live (MV1)"
+          "status": "Live (MV5)"
         },
         "palomar": {
           "id": "PALOMAR-2026-12-24-000231",
@@ -104685,7 +104985,7 @@
           "zenodo_url": "https://zenodo.org/records/25451936",
           "github_tag": "v4",
           "github_tag_url": "https://github.com/david44hello/paper_converse-no-pumping-dynamic-catalysis/tree/v4",
-          "hexagon_status": "MODERATION",
+          "hexagon_status": "LIVE",
           "palomar_id": "PALOMAR-2026-12-18-000030",
           "platforms": {
             "mathfolio": {
@@ -104712,12 +105012,12 @@
               "utc": "2026-12-24 05:18 UTC"
             },
             "hexagon": {
-              "present": false,
-              "status": "MODERATION",
+              "present": true,
+              "status": "LIVE",
               "url": "https://hexagonmath.org/2612.01839",
               "id": "2612.01839",
               "version": "",
-              "utc": ""
+              "utc": "2026-12-26 17:07 UTC"
             },
             "palomar": {
               "present": true,
@@ -104843,7 +105143,7 @@
           "zenodo_url": "https://zenodo.org/records/25169472",
           "github_tag": "v1.02",
           "github_tag_url": "https://github.com/david44hello/paper_converse-no-pumping-dynamic-catalysis/tree/v1.02",
-          "hexagon_status": "LIVE",
+          "hexagon_status": "NONE",
           "palomar_id": "",
           "platforms": {
             "mathfolio": {
@@ -104870,11 +105170,11 @@
               "utc": "2026-12-13 23:55 UTC"
             },
             "hexagon": {
-              "present": true,
-              "status": "LIVE",
-              "url": "https://hexagonmath.org/2612.01839v1",
-              "id": "2612.01839",
-              "version": "v1",
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "version": "",
               "utc": ""
             },
             "palomar": {
@@ -104923,9 +105223,9 @@
         },
         "hexagon": {
           "id": "2612.01839",
-          "version": "MV1",
+          "version": "MV3",
           "url": "https://hexagonmath.org/2612.01839",
-          "status": "Live (MV1)"
+          "status": "Live (MV3)"
         },
         "palomar": {
           "id": "PALOMAR-2026-12-18-000030",
@@ -104991,7 +105291,7 @@
           "zenodo_url": "https://zenodo.org/records/25645242",
           "github_tag": "v5",
           "github_tag_url": "https://github.com/david44hello/paper_weak-local-disorder-amoeba-ronkin-spectral-law/tree/v5",
-          "hexagon_status": "MODERATION",
+          "hexagon_status": "LIVE",
           "palomar_id": "",
           "platforms": {
             "mathfolio": {
@@ -105018,12 +105318,12 @@
               "utc": "2026-12-26 02:25 UTC"
             },
             "hexagon": {
-              "present": false,
-              "status": "MODERATION",
+              "present": true,
+              "status": "LIVE",
               "url": "https://hexagonmath.org/2612.01825",
               "id": "2612.01825",
               "version": "",
-              "utc": ""
+              "utc": "2026-12-26 16:53 UTC"
             },
             "palomar": {
               "present": false,
@@ -105323,7 +105623,7 @@
           "zenodo_url": "https://zenodo.org/records/25168454",
           "github_tag": "v1.03",
           "github_tag_url": "https://github.com/david44hello/paper_weak-local-disorder-amoeba-ronkin-spectral-law/tree/v1.03",
-          "hexagon_status": "LIVE",
+          "hexagon_status": "NONE",
           "palomar_id": "",
           "platforms": {
             "mathfolio": {
@@ -105350,11 +105650,11 @@
               "utc": "2026-12-13 22:55 UTC"
             },
             "hexagon": {
-              "present": true,
-              "status": "LIVE",
-              "url": "https://hexagonmath.org/2612.01825v1",
-              "id": "2612.01825",
-              "version": "v1",
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "version": "",
               "utc": ""
             },
             "palomar": {
@@ -105403,9 +105703,9 @@
         },
         "hexagon": {
           "id": "2612.01825",
-          "version": "MV1",
+          "version": "MV5",
           "url": "https://hexagonmath.org/2612.01825",
-          "status": "Live (MV1)"
+          "status": "Live (MV5)"
         },
         "palomar": {
           "id": "PALOMAR-2026-12-18-000026",
@@ -107916,7 +108216,7 @@
           "zenodo_url": "https://zenodo.org/records/25567422",
           "github_tag": "v4",
           "github_tag_url": "https://github.com/david44hello/paper_inversive-distance-maxwell-capacity/tree/v4",
-          "hexagon_status": "MODERATION",
+          "hexagon_status": "LIVE",
           "palomar_id": "PALOMAR-2026-12-18-000029",
           "platforms": {
             "mathfolio": {
@@ -107943,12 +108243,12 @@
               "utc": "2026-12-23 20:55 UTC"
             },
             "hexagon": {
-              "present": false,
-              "status": "MODERATION",
+              "present": true,
+              "status": "LIVE",
               "url": "https://hexagonmath.org/2612.01783",
               "id": "2612.01783",
               "version": "",
-              "utc": ""
+              "utc": "2026-12-26 16:45 UTC"
             },
             "palomar": {
               "present": true,
@@ -108161,7 +108461,7 @@
           "zenodo_url": "https://zenodo.org/records/25162745",
           "github_tag": "v1.06",
           "github_tag_url": "https://github.com/david44hello/paper_inversive-distance-maxwell-capacity/tree/v1.06",
-          "hexagon_status": "LIVE",
+          "hexagon_status": "NONE",
           "palomar_id": "",
           "platforms": {
             "mathfolio": {
@@ -108188,11 +108488,11 @@
               "utc": "2026-12-13 18:08 UTC"
             },
             "hexagon": {
-              "present": true,
-              "status": "LIVE",
-              "url": "https://hexagonmath.org/2612.01783v1",
-              "id": "2612.01783",
-              "version": "v1",
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "version": "",
               "utc": ""
             },
             "palomar": {
@@ -108241,9 +108541,9 @@
         },
         "hexagon": {
           "id": "2612.01783",
-          "version": "MV1",
+          "version": "MV4",
           "url": "https://hexagonmath.org/2612.01783",
-          "status": "Live (MV1)"
+          "status": "Live (MV4)"
         },
         "palomar": {
           "id": "PALOMAR-2026-12-18-000029",
@@ -108309,7 +108609,7 @@
           "zenodo_url": "https://zenodo.org/records/25567425",
           "github_tag": "v5",
           "github_tag_url": "https://github.com/david44hello/paper_depolarizing-capacity-quadratic-criterion/tree/v5",
-          "hexagon_status": "MODERATION",
+          "hexagon_status": "LIVE",
           "palomar_id": "",
           "platforms": {
             "mathfolio": {
@@ -108336,12 +108636,12 @@
               "utc": "2026-12-24 05:06 UTC"
             },
             "hexagon": {
-              "present": false,
-              "status": "MODERATION",
+              "present": true,
+              "status": "LIVE",
               "url": "https://hexagonmath.org/2612.01781",
               "id": "2612.01781",
               "version": "",
-              "utc": ""
+              "utc": "2026-12-26 16:48 UTC"
             },
             "palomar": {
               "present": false,
@@ -108641,7 +108941,7 @@
           "zenodo_url": "https://zenodo.org/records/25162753",
           "github_tag": "v1.04",
           "github_tag_url": "https://github.com/david44hello/paper_depolarizing-capacity-quadratic-criterion/tree/v1.04",
-          "hexagon_status": "LIVE",
+          "hexagon_status": "NONE",
           "palomar_id": "",
           "platforms": {
             "mathfolio": {
@@ -108668,11 +108968,11 @@
               "utc": "2026-12-13 18:07 UTC"
             },
             "hexagon": {
-              "present": true,
-              "status": "LIVE",
-              "url": "https://hexagonmath.org/2612.01781v1",
-              "id": "2612.01781",
-              "version": "v1",
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "version": "",
               "utc": ""
             },
             "palomar": {
@@ -108721,9 +109021,9 @@
         },
         "hexagon": {
           "id": "2612.01781",
-          "version": "MV1",
+          "version": "MV5",
           "url": "https://hexagonmath.org/2612.01781",
-          "status": "Live (MV1)"
+          "status": "Live (MV5)"
         },
         "palomar": {
           "id": "PALOMAR-2026-12-18-000027",
@@ -109707,7 +110007,7 @@
           "zenodo_url": "https://zenodo.org/records/25551204",
           "github_tag": "v4",
           "github_tag_url": "https://github.com/david44hello/paper_werner-isotropic-steering-bell/tree/v4",
-          "hexagon_status": "QUEUED",
+          "hexagon_status": "MODERATION",
           "palomar_id": "",
           "platforms": {
             "mathfolio": {
@@ -109735,7 +110035,7 @@
             },
             "hexagon": {
               "present": false,
-              "status": "QUEUED",
+              "status": "MODERATION",
               "url": "https://hexagonmath.org/2612.01720",
               "id": "2612.01720",
               "version": "",
@@ -111508,7 +111808,7 @@
           "zenodo_url": "https://zenodo.org/records/25452021",
           "github_tag": "v4",
           "github_tag_url": "https://github.com/david44hello/paper_honeycomb-quantum-xy-order/tree/v4",
-          "hexagon_status": "MODERATION",
+          "hexagon_status": "LIVE",
           "palomar_id": "PALOMAR-2026-12-18-000043",
           "platforms": {
             "mathfolio": {
@@ -111535,12 +111835,12 @@
               "utc": "2026-12-24 04:06 UTC"
             },
             "hexagon": {
-              "present": false,
-              "status": "MODERATION",
+              "present": true,
+              "status": "LIVE",
               "url": "https://hexagonmath.org/2612.01675",
               "id": "2612.01675",
               "version": "",
-              "utc": ""
+              "utc": "2026-12-26 17:05 UTC"
             },
             "palomar": {
               "present": true,
@@ -111666,7 +111966,7 @@
           "zenodo_url": "https://zenodo.org/records/25153412",
           "github_tag": "v1.05",
           "github_tag_url": "https://github.com/david44hello/paper_honeycomb-quantum-xy-order/tree/v1.05",
-          "hexagon_status": "LIVE",
+          "hexagon_status": "NONE",
           "palomar_id": "",
           "platforms": {
             "mathfolio": {
@@ -111693,11 +111993,11 @@
               "utc": "2026-12-13 12:34 UTC"
             },
             "hexagon": {
-              "present": true,
-              "status": "LIVE",
-              "url": "https://hexagonmath.org/2612.01675v1",
-              "id": "2612.01675",
-              "version": "v1",
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "version": "",
               "utc": ""
             },
             "palomar": {
@@ -111746,9 +112046,9 @@
         },
         "hexagon": {
           "id": "2612.01675",
-          "version": "MV1",
+          "version": "MV3",
           "url": "https://hexagonmath.org/2612.01675",
-          "status": "Live (MV1)"
+          "status": "Live (MV3)"
         },
         "palomar": {
           "id": "PALOMAR-2026-12-18-000043",
@@ -117622,7 +117922,7 @@
           "zenodo_url": "https://zenodo.org/records/25639955",
           "github_tag": "v4",
           "github_tag_url": "https://github.com/david44hello/paper_de-guzman-halo-conjecture-false/tree/v4",
-          "hexagon_status": "MODERATION",
+          "hexagon_status": "LIVE",
           "palomar_id": "",
           "platforms": {
             "mathfolio": {
@@ -117649,12 +117949,12 @@
               "utc": "2026-12-26 00:55 UTC"
             },
             "hexagon": {
-              "present": false,
-              "status": "MODERATION",
+              "present": true,
+              "status": "LIVE",
               "url": "https://hexagonmath.org/2612.01576",
               "id": "2612.01576",
               "version": "",
-              "utc": ""
+              "utc": "2026-12-26 17:02 UTC"
             },
             "palomar": {
               "present": false,
@@ -117877,7 +118177,7 @@
           "zenodo_url": "https://zenodo.org/records/25142368",
           "github_tag": "v1.01",
           "github_tag_url": "https://github.com/david44hello/paper_de-guzman-halo-conjecture-false/tree/v1.01",
-          "hexagon_status": "LIVE",
+          "hexagon_status": "NONE",
           "palomar_id": "",
           "platforms": {
             "mathfolio": {
@@ -117904,11 +118204,11 @@
               "utc": "2026-12-13 03:59 UTC"
             },
             "hexagon": {
-              "present": true,
-              "status": "LIVE",
-              "url": "https://hexagonmath.org/2612.01576v1",
-              "id": "2612.01576",
-              "version": "v1",
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "version": "",
               "utc": ""
             },
             "palomar": {
@@ -117957,9 +118257,9 @@
         },
         "hexagon": {
           "id": "2612.01576",
-          "version": "MV1",
+          "version": "MV4",
           "url": "https://hexagonmath.org/2612.01576",
-          "status": "Live (MV1)"
+          "status": "Live (MV4)"
         },
         "palomar": {
           "id": "",
@@ -118428,7 +118728,7 @@
           "zenodo_url": "https://zenodo.org/records/25550726",
           "github_tag": "v4",
           "github_tag_url": "https://github.com/david44hello/paper_mobius-lifts/tree/v4",
-          "hexagon_status": "MODERATION",
+          "hexagon_status": "LIVE",
           "palomar_id": "PALOMAR-2026-12-24-000237",
           "platforms": {
             "mathfolio": {
@@ -118455,12 +118755,12 @@
               "utc": "2026-12-23 03:38 UTC"
             },
             "hexagon": {
-              "present": false,
-              "status": "MODERATION",
+              "present": true,
+              "status": "LIVE",
               "url": "https://hexagonmath.org/2612.01480",
               "id": "2612.01480",
               "version": "",
-              "utc": ""
+              "utc": "2026-12-26 17:13 UTC"
             },
             "palomar": {
               "present": true,
@@ -118673,7 +118973,7 @@
           "zenodo_url": "https://zenodo.org/records/25136767",
           "github_tag": "v1.00",
           "github_tag_url": "https://github.com/david44hello/paper_mobius-lifts/tree/v1.00",
-          "hexagon_status": "LIVE",
+          "hexagon_status": "NONE",
           "palomar_id": "",
           "platforms": {
             "mathfolio": {
@@ -118700,11 +119000,11 @@
               "utc": "2026-12-12 21:38 UTC"
             },
             "hexagon": {
-              "present": true,
-              "status": "LIVE",
-              "url": "https://hexagonmath.org/2612.01480v1",
-              "id": "2612.01480",
-              "version": "v1",
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "version": "",
               "utc": ""
             },
             "palomar": {
@@ -118753,9 +119053,9 @@
         },
         "hexagon": {
           "id": "2612.01480",
-          "version": "MV1",
+          "version": "MV4",
           "url": "https://hexagonmath.org/2612.01480",
-          "status": "Live (MV1)"
+          "status": "Live (MV4)"
         },
         "palomar": {
           "id": "PALOMAR-2026-12-24-000237",
@@ -118821,7 +119121,7 @@
           "zenodo_url": "https://zenodo.org/records/25587213",
           "github_tag": "v2",
           "github_tag_url": "https://github.com/david44hello/paper_tight-frame-zones/tree/v2",
-          "hexagon_status": "MODERATION",
+          "hexagon_status": "LIVE",
           "palomar_id": "PALOMAR-2026-12-24-000281",
           "platforms": {
             "mathfolio": {
@@ -118848,12 +119148,12 @@
               "utc": "2026-12-24 03:48 UTC"
             },
             "hexagon": {
-              "present": false,
-              "status": "MODERATION",
+              "present": true,
+              "status": "LIVE",
               "url": "https://hexagonmath.org/2612.01417",
               "id": "2612.01417",
               "version": "",
-              "utc": ""
+              "utc": "2026-12-26 17:41 UTC"
             },
             "palomar": {
               "present": true,
@@ -118908,7 +119208,7 @@
           "zenodo_url": "https://zenodo.org/records/25128821",
           "github_tag": "v1.00",
           "github_tag_url": "https://github.com/david44hello/paper_tight-frame-zones/tree/v1.00",
-          "hexagon_status": "LIVE",
+          "hexagon_status": "NONE",
           "palomar_id": "",
           "platforms": {
             "mathfolio": {
@@ -118935,11 +119235,11 @@
               "utc": "2026-12-12 15:35 UTC"
             },
             "hexagon": {
-              "present": true,
-              "status": "LIVE",
-              "url": "https://hexagonmath.org/2612.01417v1",
-              "id": "2612.01417",
-              "version": "v1",
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "version": "",
               "utc": ""
             },
             "palomar": {
@@ -118988,9 +119288,9 @@
         },
         "hexagon": {
           "id": "2612.01417",
-          "version": "MV1",
+          "version": "MV2",
           "url": "https://hexagonmath.org/2612.01417",
-          "status": "Live (MV1)"
+          "status": "Live (MV2)"
         },
         "palomar": {
           "id": "PALOMAR-2026-12-24-000281",
@@ -119056,7 +119356,7 @@
           "zenodo_url": "https://zenodo.org/records/25600949",
           "github_tag": "v2",
           "github_tag_url": "https://github.com/david44hello/paper_five-spherical-zones/tree/v2",
-          "hexagon_status": "MODERATION",
+          "hexagon_status": "LIVE",
           "palomar_id": "PALOMAR-2026-12-24-000329",
           "platforms": {
             "mathfolio": {
@@ -119083,12 +119383,12 @@
               "utc": "2026-12-24 12:42 UTC"
             },
             "hexagon": {
-              "present": false,
-              "status": "MODERATION",
+              "present": true,
+              "status": "LIVE",
               "url": "https://hexagonmath.org/2612.01411",
               "id": "2612.01411",
               "version": "",
-              "utc": ""
+              "utc": "2026-12-26 17:44 UTC"
             },
             "palomar": {
               "present": true,
@@ -119143,7 +119443,7 @@
           "zenodo_url": "https://zenodo.org/records/25127862",
           "github_tag": "v1.00",
           "github_tag_url": "https://github.com/david44hello/paper_five-spherical-zones/tree/v1.00",
-          "hexagon_status": "LIVE",
+          "hexagon_status": "NONE",
           "palomar_id": "",
           "platforms": {
             "mathfolio": {
@@ -119170,12 +119470,12 @@
               "utc": "2026-12-12 15:02 UTC"
             },
             "hexagon": {
-              "present": true,
-              "status": "LIVE",
-              "url": "https://hexagonmath.org/2612.01411v1",
-              "id": "2612.01411",
-              "version": "v1",
-              "utc": "2026-12-12 UTC"
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "version": "",
+              "utc": ""
             },
             "palomar": {
               "present": false,
@@ -119223,9 +119523,9 @@
         },
         "hexagon": {
           "id": "2612.01411",
-          "version": "MV1",
+          "version": "MV2",
           "url": "https://hexagonmath.org/2612.01411",
-          "status": "Live (MV1)"
+          "status": "Live (MV2)"
         },
         "palomar": {
           "id": "PALOMAR-2026-12-24-000329",
@@ -119439,7 +119739,7 @@
           "zenodo_url": "https://zenodo.org/records/25529639",
           "github_tag": "v5",
           "github_tag_url": "https://github.com/david44hello/paper_quadratic-mass-action-limit-cycles/tree/v5",
-          "hexagon_status": "MODERATION",
+          "hexagon_status": "LIVE",
           "palomar_id": "PALOMAR-2026-12-21-000004",
           "platforms": {
             "mathfolio": {
@@ -119466,12 +119766,12 @@
               "utc": "2026-12-23 03:35 UTC"
             },
             "hexagon": {
-              "present": false,
-              "status": "MODERATION",
+              "present": true,
+              "status": "LIVE",
               "url": "https://hexagonmath.org/2612.01344",
               "id": "2612.01344",
               "version": "",
-              "utc": ""
+              "utc": "2026-12-26 17:36 UTC"
             },
             "palomar": {
               "present": true,
@@ -119771,7 +120071,7 @@
           "zenodo_url": "https://zenodo.org/records/25110918",
           "github_tag": "v1.91",
           "github_tag_url": "https://github.com/david44hello/paper_quadratic-mass-action-limit-cycles/tree/v1.91",
-          "hexagon_status": "LIVE",
+          "hexagon_status": "NONE",
           "palomar_id": "",
           "platforms": {
             "mathfolio": {
@@ -119798,11 +120098,11 @@
               "utc": "2026-12-12 03:10 UTC"
             },
             "hexagon": {
-              "present": true,
-              "status": "LIVE",
-              "url": "https://hexagonmath.org/2612.01344v1",
-              "id": "2612.01344",
-              "version": "v1",
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "version": "",
               "utc": ""
             },
             "palomar": {
@@ -119851,9 +120151,9 @@
         },
         "hexagon": {
           "id": "2612.01344",
-          "version": "MV1",
+          "version": "MV5",
           "url": "https://hexagonmath.org/2612.01344",
-          "status": "Live (MV1)"
+          "status": "Live (MV5)"
         },
         "palomar": {
           "id": "PALOMAR-2026-12-21-000004",
@@ -119919,7 +120219,7 @@
           "zenodo_url": "https://zenodo.org/records/25531797",
           "github_tag": "v4",
           "github_tag_url": "https://github.com/david44hello/paper_quantum-codes-particle-loss/tree/v4",
-          "hexagon_status": "MODERATION",
+          "hexagon_status": "LIVE",
           "palomar_id": "PALOMAR-2026-12-25-000185",
           "platforms": {
             "mathfolio": {
@@ -119946,12 +120246,12 @@
               "utc": "2026-12-23 04:10 UTC"
             },
             "hexagon": {
-              "present": false,
-              "status": "MODERATION",
+              "present": true,
+              "status": "LIVE",
               "url": "https://hexagonmath.org/2612.01338",
               "id": "2612.01338",
               "version": "",
-              "utc": ""
+              "utc": "2026-12-26 17:30 UTC"
             },
             "palomar": {
               "present": true,
@@ -120164,7 +120464,7 @@
           "zenodo_url": "https://zenodo.org/records/25109690",
           "github_tag": "v0.90",
           "github_tag_url": "https://github.com/david44hello/paper_quantum-codes-particle-loss/tree/v0.90",
-          "hexagon_status": "LIVE",
+          "hexagon_status": "NONE",
           "palomar_id": "",
           "platforms": {
             "mathfolio": {
@@ -120191,11 +120491,11 @@
               "utc": "2026-12-12 01:29 UTC"
             },
             "hexagon": {
-              "present": true,
-              "status": "LIVE",
-              "url": "https://hexagonmath.org/2612.01338v1",
-              "id": "2612.01338",
-              "version": "v1",
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "version": "",
               "utc": ""
             },
             "palomar": {
@@ -120244,9 +120544,9 @@
         },
         "hexagon": {
           "id": "2612.01338",
-          "version": "MV1",
+          "version": "MV4",
           "url": "https://hexagonmath.org/2612.01338",
-          "status": "Live (MV1)"
+          "status": "Live (MV4)"
         },
         "palomar": {
           "id": "PALOMAR-2026-12-25-000185",
@@ -120312,7 +120612,7 @@
           "zenodo_url": "https://zenodo.org/records/25550900",
           "github_tag": "v5",
           "github_tag_url": "https://github.com/david44hello/paper_spherical-zone-inradius/tree/v5",
-          "hexagon_status": "MODERATION",
+          "hexagon_status": "LIVE",
           "palomar_id": "",
           "platforms": {
             "mathfolio": {
@@ -120339,12 +120639,12 @@
               "utc": "2026-12-23 03:42 UTC"
             },
             "hexagon": {
-              "present": false,
-              "status": "MODERATION",
+              "present": true,
+              "status": "LIVE",
               "url": "https://hexagonmath.org/2612.01316",
               "id": "2612.01316",
               "version": "",
-              "utc": ""
+              "utc": "2026-12-26 17:39 UTC"
             },
             "palomar": {
               "present": false,
@@ -120660,7 +120960,7 @@
           "zenodo_url": "https://zenodo.org/records/25108767",
           "github_tag": "v1.00",
           "github_tag_url": "https://github.com/david44hello/paper_spherical-zone-inradius/tree/v1.00",
-          "hexagon_status": "LIVE",
+          "hexagon_status": "NONE",
           "palomar_id": "",
           "platforms": {
             "mathfolio": {
@@ -120687,12 +120987,12 @@
               "utc": "2026-12-12 00:07 UTC"
             },
             "hexagon": {
-              "present": true,
-              "status": "LIVE",
-              "url": "https://hexagonmath.org/2612.01316v1",
-              "id": "2612.01316",
-              "version": "v1",
-              "utc": "2026-12-12 UTC"
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "version": "",
+              "utc": ""
             },
             "palomar": {
               "present": false,
@@ -120740,9 +121040,9 @@
         },
         "hexagon": {
           "id": "2612.01316",
-          "version": "MV1",
+          "version": "MV5",
           "url": "https://hexagonmath.org/2612.01316",
-          "status": "Live (MV1)"
+          "status": "Live (MV5)"
         },
         "palomar": {
           "id": "PALOMAR-2026-12-14-000031",
@@ -127117,7 +127417,7 @@
           "zenodo_url": "https://zenodo.org/records/25550724",
           "github_tag": "v3",
           "github_tag_url": "https://github.com/david44hello/paper_boyle-handelman-1993-generalized-spectral-conjecture/tree/v3",
-          "hexagon_status": "MODERATION",
+          "hexagon_status": "LIVE",
           "palomar_id": "",
           "platforms": {
             "mathfolio": {
@@ -127144,12 +127444,12 @@
               "utc": "2026-12-23 03:36 UTC"
             },
             "hexagon": {
-              "present": false,
-              "status": "MODERATION",
+              "present": true,
+              "status": "LIVE",
               "url": "https://hexagonmath.org/2612.00797",
               "id": "2612.00797",
               "version": "",
-              "utc": ""
+              "utc": "2026-12-26 16:59 UTC"
             },
             "palomar": {
               "present": false,
@@ -127291,7 +127591,7 @@
           "zenodo_url": "https://zenodo.org/records/24970313",
           "github_tag": "v1.13",
           "github_tag_url": "https://github.com/david44hello/paper_boyle-handelman-1993-generalized-spectral-conjecture/tree/v1.13",
-          "hexagon_status": "LIVE",
+          "hexagon_status": "NONE",
           "palomar_id": "",
           "platforms": {
             "mathfolio": {
@@ -127318,11 +127618,11 @@
               "utc": "2026-12-08 10:10 UTC"
             },
             "hexagon": {
-              "present": true,
-              "status": "LIVE",
-              "url": "https://hexagonmath.org/2612.00797v1",
-              "id": "2612.00797",
-              "version": "v1",
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "version": "",
               "utc": ""
             },
             "palomar": {
@@ -127371,9 +127671,9 @@
         },
         "hexagon": {
           "id": "2612.00797",
-          "version": "MV1",
+          "version": "MV3",
           "url": "https://hexagonmath.org/2612.00797",
-          "status": "Live (MV1)"
+          "status": "Live (MV3)"
         },
         "palomar": {
           "id": "PALOMAR-2026-12-11-000063",
@@ -128363,7 +128663,7 @@
           "zenodo_url": "https://zenodo.org/records/25531200",
           "github_tag": "v3",
           "github_tag_url": "https://github.com/david44hello/paper_minimal-apolar-regularity/tree/v3",
-          "hexagon_status": "MODERATION",
+          "hexagon_status": "LIVE",
           "palomar_id": "",
           "platforms": {
             "mathfolio": {
@@ -128390,12 +128690,12 @@
               "utc": "2026-12-22 15:44 UTC"
             },
             "hexagon": {
-              "present": false,
-              "status": "MODERATION",
+              "present": true,
+              "status": "LIVE",
               "url": "https://hexagonmath.org/2612.00669",
               "id": "2612.00669",
               "version": "",
-              "utc": ""
+              "utc": "2026-12-26 17:22 UTC"
             },
             "palomar": {
               "present": false,
@@ -128537,7 +128837,7 @@
           "zenodo_url": "https://zenodo.org/records/24923879",
           "github_tag": "v1.02",
           "github_tag_url": "https://github.com/david44hello/paper_minimal-apolar-regularity/tree/v1.02",
-          "hexagon_status": "LIVE",
+          "hexagon_status": "NONE",
           "palomar_id": "",
           "platforms": {
             "mathfolio": {
@@ -128564,11 +128864,11 @@
               "utc": "2026-12-07 09:36 UTC"
             },
             "hexagon": {
-              "present": true,
-              "status": "LIVE",
-              "url": "https://hexagonmath.org/2612.00669v1",
-              "id": "2612.00669",
-              "version": "v1",
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "version": "",
               "utc": ""
             },
             "palomar": {
@@ -128617,9 +128917,9 @@
         },
         "hexagon": {
           "id": "2612.00669",
-          "version": "MV1",
+          "version": "MV3",
           "url": "https://hexagonmath.org/2612.00669",
-          "status": "Live (MV1)"
+          "status": "Live (MV3)"
         },
         "palomar": {
           "id": "PALOMAR-2026-12-10-000061",
@@ -129951,7 +130251,7 @@
           "zenodo_url": "https://zenodo.org/records/25531344",
           "github_tag": "v3",
           "github_tag_url": "https://github.com/david44hello/paper_andruskiewitsch-2023-trivial-cocycle-nichols-algebra/tree/v3",
-          "hexagon_status": "MODERATION",
+          "hexagon_status": "LIVE",
           "palomar_id": "PALOMAR-2026-12-09-000038",
           "platforms": {
             "mathfolio": {
@@ -129978,12 +130278,12 @@
               "utc": "2026-12-23 03:40 UTC"
             },
             "hexagon": {
-              "present": false,
-              "status": "MODERATION",
+              "present": true,
+              "status": "LIVE",
               "url": "https://hexagonmath.org/2612.00639",
               "id": "2612.00639",
               "version": "",
-              "utc": ""
+              "utc": "2026-12-26 17:24 UTC"
             },
             "palomar": {
               "present": true,
@@ -130125,7 +130425,7 @@
           "zenodo_url": "https://zenodo.org/records/24912621",
           "github_tag": "v1.12",
           "github_tag_url": "https://github.com/david44hello/paper_andruskiewitsch-2023-trivial-cocycle-nichols-algebra/tree/v1.12",
-          "hexagon_status": "LIVE",
+          "hexagon_status": "NONE",
           "palomar_id": "",
           "platforms": {
             "mathfolio": {
@@ -130152,11 +130452,11 @@
               "utc": "2026-12-07 02:31 UTC"
             },
             "hexagon": {
-              "present": true,
-              "status": "LIVE",
-              "url": "https://hexagonmath.org/2612.00639v1",
-              "id": "2612.00639",
-              "version": "v1",
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "version": "",
               "utc": ""
             },
             "palomar": {
@@ -130205,9 +130505,9 @@
         },
         "hexagon": {
           "id": "2612.00639",
-          "version": "MV1",
+          "version": "MV3",
           "url": "https://hexagonmath.org/2612.00639",
-          "status": "Live (MV1)"
+          "status": "Live (MV3)"
         },
         "palomar": {
           "id": "PALOMAR-2026-12-09-000038",
@@ -130579,7 +130879,7 @@
           "zenodo_url": "https://zenodo.org/records/25553790",
           "github_tag": "v5",
           "github_tag_url": "https://github.com/david44hello/paper_felsner-fishburn-trotter-ellipse-orders/tree/v5",
-          "hexagon_status": "MODERATION",
+          "hexagon_status": "LIVE",
           "palomar_id": "PALOMAR-2026-12-10-000024",
           "platforms": {
             "mathfolio": {
@@ -130606,12 +130906,12 @@
               "utc": "2026-12-23 05:54 UTC"
             },
             "hexagon": {
-              "present": false,
-              "status": "MODERATION",
+              "present": true,
+              "status": "LIVE",
               "url": "https://hexagonmath.org/2612.00626",
               "id": "2612.00626",
               "version": "",
-              "utc": ""
+              "utc": "2026-12-26 17:19 UTC"
             },
             "palomar": {
               "present": true,
@@ -130927,7 +131227,7 @@
           "zenodo_url": "https://zenodo.org/records/24910680",
           "github_tag": "v1.01",
           "github_tag_url": "https://github.com/david44hello/paper_felsner-fishburn-trotter-ellipse-orders/tree/v1.01",
-          "hexagon_status": "LIVE",
+          "hexagon_status": "NONE",
           "palomar_id": "",
           "platforms": {
             "mathfolio": {
@@ -130954,11 +131254,11 @@
               "utc": "2026-12-07 00:40 UTC"
             },
             "hexagon": {
-              "present": true,
-              "status": "LIVE",
-              "url": "https://hexagonmath.org/2612.00626v1",
-              "id": "2612.00626",
-              "version": "v1",
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "version": "",
               "utc": ""
             },
             "palomar": {
@@ -131007,9 +131307,9 @@
         },
         "hexagon": {
           "id": "2612.00626",
-          "version": "MV1",
+          "version": "MV5",
           "url": "https://hexagonmath.org/2612.00626",
-          "status": "Live (MV1)"
+          "status": "Live (MV5)"
         },
         "palomar": {
           "id": "PALOMAR-2026-12-10-000024",
@@ -140274,7 +140574,7 @@
           "zenodo_url": "https://zenodo.org/records/25614737",
           "github_tag": "v5",
           "github_tag_url": "https://github.com/david44hello/paper_cohomological-k-consistency-group-csps/tree/v5",
-          "hexagon_status": "QUEUED",
+          "hexagon_status": "MODERATION",
           "palomar_id": "",
           "platforms": {
             "mathfolio": {
@@ -140302,7 +140602,7 @@
             },
             "hexagon": {
               "present": false,
-              "status": "QUEUED",
+              "status": "MODERATION",
               "url": "https://hexagonmath.org/2612.00186",
               "id": "2612.00186",
               "version": "",
@@ -151851,7 +152151,7 @@
           "zenodo_url": "https://zenodo.org/records/25549379",
           "github_tag": "v7",
           "github_tag_url": "https://github.com/david44hello/paper_turan-1967-hermite-strip/tree/v7",
-          "hexagon_status": "QUEUED",
+          "hexagon_status": "MODERATION",
           "palomar_id": "",
           "platforms": {
             "mathfolio": {
@@ -151879,7 +152179,7 @@
             },
             "hexagon": {
               "present": false,
-              "status": "QUEUED",
+              "status": "MODERATION",
               "url": "https://hexagonmath.org/2611.01106",
               "id": "2611.01106",
               "version": "",
@@ -156582,7 +156882,7 @@
           "zenodo_url": "https://zenodo.org/records/25551213",
           "github_tag": "v5",
           "github_tag_url": "https://github.com/david44hello/paper_sheil-small-1974-covering/tree/v5",
-          "hexagon_status": "MODERATION",
+          "hexagon_status": "LIVE",
           "palomar_id": "PALOMAR-2026-12-24-000239",
           "platforms": {
             "mathfolio": {
@@ -156609,12 +156909,12 @@
               "utc": "2026-12-23 04:13 UTC"
             },
             "hexagon": {
-              "present": false,
-              "status": "MODERATION",
+              "present": true,
+              "status": "LIVE",
               "url": "https://hexagonmath.org/2611.00154",
               "id": "2611.00154",
               "version": "",
-              "utc": ""
+              "utc": "2026-12-26 17:27 UTC"
             },
             "palomar": {
               "present": true,
@@ -156756,7 +157056,7 @@
           "zenodo_url": "https://zenodo.org/records/24324735",
           "github_tag": "",
           "github_tag_url": "",
-          "hexagon_status": "LIVE",
+          "hexagon_status": "NONE",
           "palomar_id": "",
           "platforms": {
             "mathfolio": {
@@ -156783,11 +157083,11 @@
               "utc": "2026-11-17 20:54 UTC"
             },
             "hexagon": {
-              "present": true,
-              "status": "LIVE",
-              "url": "https://hexagonmath.org/2611.00154v2",
-              "id": "2611.00154",
-              "version": "v2",
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "version": "",
               "utc": ""
             },
             "palomar": {
@@ -156827,7 +157127,7 @@
           "zenodo_url": "https://zenodo.org/records/23908507",
           "github_tag": "",
           "github_tag_url": "",
-          "hexagon_status": "LIVE",
+          "hexagon_status": "NONE",
           "palomar_id": "",
           "platforms": {
             "mathfolio": {
@@ -156854,11 +157154,11 @@
               "utc": "2026-11-06 09:36 UTC"
             },
             "hexagon": {
-              "present": true,
-              "status": "LIVE",
-              "url": "https://hexagonmath.org/2611.00154v1",
-              "id": "2611.00154",
-              "version": "v1",
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "version": "",
               "utc": ""
             },
             "palomar": {
@@ -156907,9 +157207,9 @@
         },
         "hexagon": {
           "id": "2611.00154",
-          "version": "MV2",
+          "version": "MV4",
           "url": "https://hexagonmath.org/2611.00154",
-          "status": "Live (MV2)"
+          "status": "Live (MV4)"
         },
         "palomar": {
           "id": "PALOMAR-2026-12-24-000239",
@@ -160033,7 +160333,7 @@
           "zenodo_url": "https://zenodo.org/records/25643139",
           "github_tag": "v3",
           "github_tag_url": "https://github.com/david44hello/paper_diameters-order-chain-polytopes/tree/v3",
-          "hexagon_status": "MODERATION",
+          "hexagon_status": "LIVE",
           "palomar_id": "PALOMAR-2026-12-25-000156",
           "platforms": {
             "mathfolio": {
@@ -160060,12 +160360,12 @@
               "utc": "2026-12-26 00:15 UTC"
             },
             "hexagon": {
-              "present": false,
-              "status": "MODERATION",
+              "present": true,
+              "status": "LIVE",
               "url": "https://hexagonmath.org/2611.00523",
               "id": "2611.00523",
               "version": "",
-              "utc": ""
+              "utc": "2026-12-26 17:33 UTC"
             },
             "palomar": {
               "present": true,
@@ -160175,7 +160475,7 @@
           "zenodo_url": "https://zenodo.org/records/23716603",
           "github_tag": "",
           "github_tag_url": "https://github.com/david44hello/paper_diameters-order-chain-polytopes",
-          "hexagon_status": "LIVE",
+          "hexagon_status": "NONE",
           "palomar_id": "",
           "platforms": {
             "mathfolio": {
@@ -160202,11 +160502,11 @@
               "utc": "2026-10-28 21:27 UTC"
             },
             "hexagon": {
-              "present": true,
-              "status": "LIVE",
-              "url": "https://hexagonmath.org/2611.00523v1",
-              "id": "2611.00523",
-              "version": "v1",
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "version": "",
               "utc": ""
             },
             "palomar": {
@@ -160255,9 +160555,9 @@
         },
         "hexagon": {
           "id": "2611.00523",
-          "version": "MV1",
+          "version": "MV3",
           "url": "https://hexagonmath.org/2611.00523",
-          "status": "Live (MV1)"
+          "status": "Live (MV3)"
         },
         "palomar": {
           "id": "PALOMAR-2026-12-25-000156",
