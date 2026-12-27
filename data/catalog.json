@@ -1,7 +1,7 @@
 {
   "site_name": "MathPreprints",
   "domain": "mathpreprints.org",
-  "generated_utc": "2026-12-27T04:11:30Z",
+  "generated_utc": "2026-12-27T04:41:15Z",
   "users": [
     {
       "username": "davegoel",
@@ -9,7 +9,7 @@
       "orcid": "0009-0008-7568-1943",
       "affiliation": "Independent",
       "hosting_mode": "hosted",
-      "paper_count": 535,
+      "paper_count": 537,
       "profile_path": "/u/davegoel/",
       "scholar_url": "https://scholar.google.com/citations?user=9O2t-MoAAAAJ",
       "arxiv_url": "https://arxiv.org/a/goel_d_2.html",
@@ -37,8 +37,320 @@
       "external_works": []
     }
   ],
-  "paper_count": 535,
+  "paper_count": 537,
   "papers": [
+    {
+      "master_id": "KSFRP.KDWHP",
+      "user": "davegoel",
+      "lifecycle_state": "ACTIVE",
+      "author": "Dave Goel",
+      "authors": [
+        {
+          "name": "Dave Goel",
+          "orcid": "0009-0008-7568-1943",
+          "handle": "davegoel"
+        }
+      ],
+      "orcid": "0009-0008-7568-1943",
+      "title": "From Dimension Nine On, Every Closed Riemannian Manifold Contains Infinitely Many Minimal Hypersurfaces of Optimal Regularity",
+      "abstract": "We prove that every nonempty closed smooth Riemannian manifold of dimension D ≥ 9 contains infinitely many distinct connected closed minimal hypersurfaces of optimal regularity, that is, smoothly embedded outside a closed singular set of Hausdorff dimension at most D − 8. No curvature, genericity or orientability assumption is made. Together with Song's theorem in dimensions three through seven and our earlier result in dimension eight, this gives the optimal-regularity form of Yau's infinitude conjecture for all smooth metrics in all dimensions at least three. From dimension nine on, singular points need not be isolated. We follow the strategy of Song, but with regions whose boundaries may be singular. A finite cover, defined by the parity of crossings, turns the region between minimal hypersurfaces into a domain in a smooth closed manifold. A one-sided variational scheme with a distance penalty exhausts this domain by smaller regions. A distance comparison shows that, in each such region, the support of every nonzero stationary hypersurface varifold meets the closure of a fixed inner region. Finite warped ends and a variation of the metric near the singular set then recover the full min-max width. This work was done with the assistance of AI tools under the author's supervision and steer; the author takes full responsibility for all contents.",
+      "category": "Mathematics",
+      "discipline": "Mathematics",
+      "latest_version": "MV1",
+      "version_count": 1,
+      "first_date": "2026-12-27T04:40:20Z",
+      "latest_date": "2026-12-27T04:40:20Z",
+      "published_date": "2026-12-27",
+      "pdf_url": "https://mathpreprints.org/KSFRP.KDWHP/v1.pdf",
+      "versions": [
+        {
+          "orig_version": "v1",
+          "version": "MV1",
+          "earliest_utc": "2026-12-27 04:40 UTC",
+          "earliest_utc_iso": "2026-12-27T04:40:20Z",
+          "earliest_source": "Zenodo",
+          "date": "2026-12-27",
+          "pdf_url": "https://mathpreprints.org/KSFRP.KDWHP/v1.pdf",
+          "lean4": false,
+          "lean4_status": "none",
+          "note": "",
+          "zenodo_record_id": "25675823",
+          "zenodo_url": "https://zenodo.org/records/25675823",
+          "github_tag": "",
+          "github_tag_url": "https://github.com/david44hello/paper_minimal_hypersurfaces_dimension_nine_and_higher",
+          "hexagon_status": "NONE",
+          "palomar_id": "",
+          "platforms": {
+            "mathfolio": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://mathpreprints.org/KSFRP.KDWHP/mv1/",
+              "utc": "2026-12-27 04:40 UTC",
+              "has_pdf": true
+            },
+            "github": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://github.com/david44hello/paper_minimal_hypersurfaces_dimension_nine_and_higher",
+              "tag": "",
+              "utc": ""
+            },
+            "zenodo": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://zenodo.org/records/25675823",
+              "record_id": "25675823",
+              "doi": "10.5281/zenodo.25675823",
+              "version": "v1",
+              "utc": "2026-12-27 04:40 UTC"
+            },
+            "hexagon": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "version": "",
+              "utc": ""
+            },
+            "palomar": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "utc": ""
+            }
+          },
+          "version_slug": "mv1",
+          "authors": [
+            {
+              "name": "Dave Goel",
+              "orcid": "0009-0008-7568-1943",
+              "handle": "davegoel"
+            }
+          ],
+          "pdf_sha256": "ea239384bfd9bdc16a89a15b7fdc935e2f4c5d24fd7ce96c3df0a5fe2207413e",
+          "pdf_bytes": 520662,
+          "proofs": {
+            "has_proofs": true,
+            "sha256sums_url": "https://mathpreprints.org/KSFRP.KDWHP/proofs/v1/SHA256SUMS.txt",
+            "tsr_url": "https://mathpreprints.org/KSFRP.KDWHP/proofs/v1/minimal_hypersurfaces_dimension_nine_and_higher_v1.pdf.tsr",
+            "tsr_sums_url": "https://mathpreprints.org/KSFRP.KDWHP/proofs/v1/SHA256SUMS.txt.tsr",
+            "ots_url": "https://mathpreprints.org/KSFRP.KDWHP/proofs/v1/minimal_hypersurfaces_dimension_nine_and_higher_v1.pdf.ots",
+            "ots_sums_url": "https://mathpreprints.org/KSFRP.KDWHP/proofs/v1/SHA256SUMS.txt.ots",
+            "proof_doc_url": "https://mathpreprints.org/KSFRP.KDWHP/proofs/v1/TIMESTAMP_PROOF.md",
+            "github_timestamps_url": "https://github.com/david44hello/paper_minimal_hypersurfaces_dimension_nine_and_higher/tree/main/timestamps/v1",
+            "files": [
+              "SHA256SUMS.txt",
+              "SHA256SUMS.txt.ots",
+              "SHA256SUMS.txt.tsr",
+              "TIMESTAMP_PROOF.md",
+              "TIMESTAMP_PROOF.txt",
+              "minimal_hypersurfaces_dimension_nine_and_higher_v1.pdf.ots",
+              "minimal_hypersurfaces_dimension_nine_and_higher_v1.pdf.tsr"
+            ]
+          }
+        }
+      ],
+      "mirrors": {
+        "master": {
+          "version": "MV1",
+          "url": "https://mathfolio.org/KSFRP.KDWHP",
+          "status": "Master",
+          "pdf_url": "https://mathpreprints.org/KSFRP.KDWHP/v1.pdf"
+        },
+        "zenodo": {
+          "version": "MV1",
+          "doi": "10.5281/zenodo.25675822",
+          "record_id": "25675823",
+          "url": "https://doi.org/10.5281/zenodo.25675822",
+          "status": "Live (MV1)"
+        },
+        "github": {
+          "repo": "david44hello/paper_minimal_hypersurfaces_dimension_nine_and_higher",
+          "version": "MV1",
+          "tag": "MV1",
+          "url": "https://github.com/david44hello/paper_minimal_hypersurfaces_dimension_nine_and_higher",
+          "status": "Live (MV1)"
+        },
+        "hexagon": {
+          "id": "",
+          "version": "",
+          "url": "",
+          "status": "Not on Hexagon"
+        },
+        "palomar": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "arxiv": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "lean4": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "summary": "",
+          "url": ""
+        },
+        "lean": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "url": ""
+        }
+      }
+    },
+    {
+      "master_id": "GXCJV.TMJBD",
+      "user": "davegoel",
+      "lifecycle_state": "ACTIVE",
+      "author": "Dave Goel",
+      "authors": [
+        {
+          "name": "Dave Goel",
+          "orcid": "0009-0008-7568-1943",
+          "handle": "davegoel"
+        }
+      ],
+      "orcid": "0009-0008-7568-1943",
+      "title": "Every Hyperplane Slice Through a Cube's Center Satisfies the Sharp Slicing Conjecture",
+      "abstract": "The sharp slicing conjecture for origin-symmetric convex bodies states that no such body has a larger isotropic constant than the cube, that is, L_K ≤ 1/√12. We prove this bound for every central hyperplane section of a cube, in every dimension n ≥ 1 of the section and for every direction of the normal. Equality holds exactly when the section is a parallelepiped. This happens precisely when one coordinate of the normal, measured along the axes of the cube, is in absolute value at least the sum of the absolute values of the others. Equivalently, every origin-symmetric polytope of dimension n with at most 2n + 2 facets satisfies the bound, again with equality exactly for parallelepipeds. We treat the section as an n-dimensional cube from which a hyperplane and its reflection cut off two opposite caps. We estimate how much these caps contribute to the trace of the covariance matrix, and we keep the variances in a few chosen directions when we bound its determinant. A Fourier comparison handles sums with small coefficients, and a random radius in three dimensions handles larger ones. The proof is computer-assisted. It includes finite checks in exact rational arithmetic, specified in full in the paper. For central sections of arbitrary codimension the bound is equivalent to the full conjecture and remains open. This work was done with the assistance of AI tools under the author's supervision and steer; the author takes full responsibility for all contents.",
+      "category": "Mathematics",
+      "discipline": "Mathematics",
+      "latest_version": "MV1",
+      "version_count": 1,
+      "first_date": "2026-12-27T04:35:19Z",
+      "latest_date": "2026-12-27T04:35:19Z",
+      "published_date": "2026-12-27",
+      "pdf_url": "https://mathpreprints.org/GXCJV.TMJBD/v1.pdf",
+      "versions": [
+        {
+          "orig_version": "v1",
+          "version": "MV1",
+          "earliest_utc": "2026-12-27 04:35 UTC",
+          "earliest_utc_iso": "2026-12-27T04:35:19Z",
+          "earliest_source": "Zenodo",
+          "date": "2026-12-27",
+          "pdf_url": "https://mathpreprints.org/GXCJV.TMJBD/v1.pdf",
+          "lean4": false,
+          "lean4_status": "none",
+          "note": "",
+          "zenodo_record_id": "25675736",
+          "zenodo_url": "https://zenodo.org/records/25675736",
+          "github_tag": "",
+          "github_tag_url": "https://github.com/david44hello/paper_cube_hyperplane_sections_slicing",
+          "hexagon_status": "NONE",
+          "palomar_id": "",
+          "platforms": {
+            "mathfolio": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://mathpreprints.org/GXCJV.TMJBD/mv1/",
+              "utc": "2026-12-27 04:40 UTC",
+              "has_pdf": true
+            },
+            "github": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://github.com/david44hello/paper_cube_hyperplane_sections_slicing",
+              "tag": "",
+              "utc": ""
+            },
+            "zenodo": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://zenodo.org/records/25675736",
+              "record_id": "25675736",
+              "doi": "10.5281/zenodo.25675736",
+              "version": "v1",
+              "utc": "2026-12-27 04:35 UTC"
+            },
+            "hexagon": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "version": "",
+              "utc": ""
+            },
+            "palomar": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "utc": ""
+            }
+          },
+          "version_slug": "mv1",
+          "authors": [
+            {
+              "name": "Dave Goel",
+              "orcid": "0009-0008-7568-1943",
+              "handle": "davegoel"
+            }
+          ],
+          "pdf_sha256": "782e657d780d38cd84c02bdc8f09d4031483f96d86580f02ce6b90d838c8ee73",
+          "pdf_bytes": 573684,
+          "proofs": {
+            "has_proofs": false
+          }
+        }
+      ],
+      "mirrors": {
+        "master": {
+          "version": "MV1",
+          "url": "https://mathfolio.org/GXCJV.TMJBD",
+          "status": "Master",
+          "pdf_url": "https://mathpreprints.org/GXCJV.TMJBD/v1.pdf"
+        },
+        "zenodo": {
+          "version": "MV1",
+          "doi": "10.5281/zenodo.25675735",
+          "record_id": "25675736",
+          "url": "https://doi.org/10.5281/zenodo.25675735",
+          "status": "Live (MV1)"
+        },
+        "github": {
+          "repo": "david44hello/paper_cube_hyperplane_sections_slicing",
+          "version": "MV1",
+          "tag": "MV1",
+          "url": "https://github.com/david44hello/paper_cube_hyperplane_sections_slicing",
+          "status": "Live (MV1)"
+        },
+        "hexagon": {
+          "id": "",
+          "version": "",
+          "url": "",
+          "status": "Not on Hexagon"
+        },
+        "palomar": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "arxiv": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "lean4": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "summary": "",
+          "url": ""
+        },
+        "lean": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "url": ""
+        }
+      }
+    },
     {
       "master_id": "QLDCC.HDSVR",
       "user": "davegoel",
@@ -11190,13 +11502,13 @@
           "date": "2026-12-26",
           "pdf_url": "https://mathpreprints.org/NSHZH.SBZND/v2.pdf",
           "lean4": true,
-          "lean4_status": "partial",
+          "lean4_status": "verified",
           "note": "",
           "zenodo_record_id": "25664770",
           "zenodo_url": "https://zenodo.org/records/25664770",
           "github_tag": "v2",
           "github_tag_url": "https://github.com/david44hello/paper_polyhedral_billiards_weak_mixing/tree/v2",
-          "hexagon_status": "NONE",
+          "hexagon_status": "QUEUED",
           "palomar_id": "",
           "platforms": {
             "mathfolio": {
@@ -11224,7 +11536,7 @@
             },
             "hexagon": {
               "present": false,
-              "status": "NONE",
+              "status": "QUEUED",
               "url": "",
               "id": "",
               "version": "",
