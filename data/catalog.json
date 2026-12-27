@@ -1,7 +1,7 @@
 {
   "site_name": "MathPreprints",
   "domain": "mathpreprints.org",
-  "generated_utc": "2026-12-26T23:56:42Z",
+  "generated_utc": "2026-12-27T00:07:32Z",
   "users": [
     {
       "username": "davegoel",
@@ -3383,7 +3383,7 @@
           "zenodo_url": "https://zenodo.org/records/25659803",
           "github_tag": "v2",
           "github_tag_url": "https://github.com/david44hello/paper_van_der_waals_finite_range/tree/v2",
-          "hexagon_status": "QUEUED",
+          "hexagon_status": "MODERATION",
           "palomar_id": "",
           "platforms": {
             "mathfolio": {
@@ -3411,7 +3411,7 @@
             },
             "hexagon": {
               "present": false,
-              "status": "QUEUED",
+              "status": "MODERATION",
               "url": "",
               "id": "",
               "version": "",
@@ -5965,7 +5965,7 @@
           "zenodo_url": "https://zenodo.org/records/25658460",
           "github_tag": "v2",
           "github_tag_url": "https://github.com/david44hello/paper_navier_stokes_closed_manifold_singular_points/tree/v2",
-          "hexagon_status": "QUEUED",
+          "hexagon_status": "MODERATION",
           "palomar_id": "",
           "platforms": {
             "mathfolio": {
@@ -5993,7 +5993,7 @@
             },
             "hexagon": {
               "present": false,
-              "status": "QUEUED",
+              "status": "MODERATION",
               "url": "",
               "id": "",
               "version": "",
@@ -13700,7 +13700,7 @@
           "date": "2026-12-26",
           "pdf_url": "https://mathpreprints.org/SMTNR.QVMTK/v2.pdf",
           "lean4": true,
-          "lean4_status": "partial",
+          "lean4_status": "verified",
           "note": "",
           "zenodo_record_id": "25643520",
           "zenodo_url": "https://zenodo.org/records/25643520",
@@ -13904,16 +13904,16 @@
           "status": ""
         },
         "lean4": {
-          "status": "PARTIAL",
-          "verified": false,
-          "label": "Lean 4 (partial)",
-          "summary": "Partial Lean 4 companion (selected steps; see paper footnote)",
+          "status": "VERIFIED",
+          "verified": true,
+          "label": "Lean 4",
+          "summary": "Lean 4 verified (34 checked statements)",
           "url": "https://github.com/david44hello/paper_wave_amplification_laws"
         },
         "lean": {
-          "status": "PARTIAL",
-          "verified": false,
-          "label": "Partial Lean 4 companion (selected steps; see paper footnote)",
+          "status": "VERIFIED",
+          "verified": true,
+          "label": "Lean 4 verified (34 checked statements)",
           "url": "https://github.com/david44hello/paper_wave_amplification_laws"
         }
       }
@@ -26457,7 +26457,7 @@
           "zenodo_url": "https://zenodo.org/records/25663529",
           "github_tag": "v2",
           "github_tag_url": "https://github.com/david44hello/paper_almost_every_metric_distinct_minimal_submanifold_areas/tree/v2",
-          "hexagon_status": "QUEUED",
+          "hexagon_status": "MODERATION",
           "palomar_id": "PALOMAR-2026-12-23-000154",
           "platforms": {
             "mathfolio": {
@@ -26485,7 +26485,7 @@
             },
             "hexagon": {
               "present": false,
-              "status": "QUEUED",
+              "status": "MODERATION",
               "url": "",
               "id": "",
               "version": "",
@@ -47845,7 +47845,23 @@
           "pdf_sha256": "cd6294103202a1a123348bf446b9abfdce39e47e80aa3c57d8931c71badb614d",
           "pdf_bytes": 604567,
           "proofs": {
-            "has_proofs": false
+            "has_proofs": true,
+            "sha256sums_url": "https://mathpreprints.org/TLLYN.CMGBA/proofs/v5/SHA256SUMS.txt",
+            "tsr_url": "https://mathpreprints.org/TLLYN.CMGBA/proofs/v5/hilbert_tenth_problem_function_fields_char_p_v5.pdf.tsr",
+            "tsr_sums_url": "https://mathpreprints.org/TLLYN.CMGBA/proofs/v5/SHA256SUMS.txt.tsr",
+            "ots_url": "https://mathpreprints.org/TLLYN.CMGBA/proofs/v5/hilbert_tenth_problem_function_fields_char_p_v5.pdf.ots",
+            "ots_sums_url": "https://mathpreprints.org/TLLYN.CMGBA/proofs/v5/SHA256SUMS.txt.ots",
+            "proof_doc_url": "https://mathpreprints.org/TLLYN.CMGBA/proofs/v5/TIMESTAMP_PROOF.md",
+            "github_timestamps_url": "https://github.com/david44hello/paper_hilbert-tenth-problem-function-fields-char-p/tree/main/timestamps/v5",
+            "files": [
+              "SHA256SUMS.txt",
+              "SHA256SUMS.txt.ots",
+              "SHA256SUMS.txt.tsr",
+              "TIMESTAMP_PROOF.md",
+              "TIMESTAMP_PROOF.txt",
+              "hilbert_tenth_problem_function_fields_char_p_v5.pdf.ots",
+              "hilbert_tenth_problem_function_fields_char_p_v5.pdf.tsr"
+            ]
           }
         },
         {
@@ -78490,7 +78506,23 @@
           "pdf_sha256": "a8dbfd1dd3a217f829da2453fae82a6ffcfcf2df722244c6bfa78b1889e83d7f",
           "pdf_bytes": 1058820,
           "proofs": {
-            "has_proofs": false
+            "has_proofs": true,
+            "sha256sums_url": "https://mathpreprints.org/IARSP.RWQGY/proofs/v4/SHA256SUMS.txt",
+            "tsr_url": "https://mathpreprints.org/IARSP.RWQGY/proofs/v4/beatty_chowla_elliott_v4.pdf.tsr",
+            "tsr_sums_url": "https://mathpreprints.org/IARSP.RWQGY/proofs/v4/SHA256SUMS.txt.tsr",
+            "ots_url": "https://mathpreprints.org/IARSP.RWQGY/proofs/v4/beatty_chowla_elliott_v4.pdf.ots",
+            "ots_sums_url": "https://mathpreprints.org/IARSP.RWQGY/proofs/v4/SHA256SUMS.txt.ots",
+            "proof_doc_url": "https://mathpreprints.org/IARSP.RWQGY/proofs/v4/TIMESTAMP_PROOF.md",
+            "github_timestamps_url": "https://github.com/david44hello/paper_beatty-chowla-elliott/tree/main/timestamps/v4",
+            "files": [
+              "SHA256SUMS.txt",
+              "SHA256SUMS.txt.ots",
+              "SHA256SUMS.txt.tsr",
+              "TIMESTAMP_PROOF.md",
+              "TIMESTAMP_PROOF.txt",
+              "beatty_chowla_elliott_v4.pdf.ots",
+              "beatty_chowla_elliott_v4.pdf.tsr"
+            ]
           }
         },
         {

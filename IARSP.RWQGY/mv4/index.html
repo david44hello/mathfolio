@@ -99,9 +99,16 @@
               <span class="card-heading-note">Self-contained verification artifacts for MV4</span>
             </div>
             <div class="sha256-panel"><div><div class="proof-strip-label">PDF SHA-256 (v4.pdf · 1,058,820 bytes (1.01 MB))</div><div class="sha256-code">a8dbfd1dd3a217f829da2453fae82a6ffcfcf2df722244c6bfa78b1889e83d7f</div></div><button class="btn btn-sm" type="button" data-copy-text="a8dbfd1dd3a217f829da2453fae82a6ffcfcf2df722244c6bfa78b1889e83d7f">Copy SHA-256</button></div>
+<div class="proof-downloads-grid"><a class="btn btn-sm" href="../proofs/v4/beatty_chowla_elliott_v4.pdf.tsr" download>Download RFC 3161 (.tsr)</a><a class="btn btn-sm" href="../proofs/v4/SHA256SUMS.txt.tsr" download>Download SHA256SUMS.tsr</a><a class="btn btn-sm" href="../proofs/v4/beatty_chowla_elliott_v4.pdf.ots" download>Download Bitcoin OTS (.ots)</a><a class="btn btn-sm" href="../proofs/v4/SHA256SUMS.txt.ots" download>Download SHA256SUMS.ots</a><a class="btn btn-sm" href="../proofs/v4/SHA256SUMS.txt" target="_blank" rel="noopener noreferrer">View SHA256SUMS.txt</a><a class="btn btn-sm" href="../proofs/v4/TIMESTAMP_PROOF.md" target="_blank" rel="noopener noreferrer">Read TIMESTAMP_PROOF.txt</a><a class="btn btn-sm" href="https://github.com/david44hello/paper_beatty-chowla-elliott/tree/main/timestamps/v4" target="_blank" rel="noopener noreferrer">GitHub timestamps/ ↗</a></div>
 <p class="verify-heading">Offline Verification Commands</p>
 <pre class="citation-box" id="verify-cmds"># 1. Verify PDF SHA-256 digest (v4.pdf)
-echo &quot;a8dbfd1dd3a217f829da2453fae82a6ffcfcf2df722244c6bfa78b1889e83d7f  v4.pdf&quot; | sha256sum -c -</pre>
+sha256sum -c SHA256SUMS.txt
+
+# 2. Verify RFC 3161 trusted timestamp token (DigiCert / FreeTSA CA bundle)
+openssl ts -verify -in beatty_chowla_elliott_v4.pdf.tsr -data v4.pdf -CAfile /etc/ssl/certs/ca-certificates.crt
+
+# 3. Verify Bitcoin OpenTimestamps anchor (requires opentimestamps-client)
+ots verify beatty_chowla_elliott_v4.pdf.ots</pre>
 <button class="btn btn-sm" type="button" data-copy-target="verify-cmds">Copy verification commands</button>
           </section>
 
@@ -154,7 +161,7 @@ echo &quot;a8dbfd1dd3a217f829da2453fae82a6ffcfcf2df722244c6bfa78b1889e83d7f  v4.
   <footer class="site-footer">
     <div class="shell site-footer-inner">
       <span>Permanent Version URL: <a href="https://mathpreprints.org/IARSP.RWQGY/mv4/">https://mathpreprints.org/IARSP.RWQGY/mv4/</a></span>
-      <span>Index updated Dec 26, 2026</span>
+      <span>Index updated Dec 27, 2026</span>
     </div>
   </footer>
 
