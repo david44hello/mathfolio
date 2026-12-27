@@ -1,7 +1,7 @@
 {
   "site_name": "MathPreprints",
   "domain": "mathpreprints.org",
-  "generated_utc": "2026-12-27T20:54:46Z",
+  "generated_utc": "2026-12-27T21:03:09Z",
   "users": [
     {
       "username": "davegoel",
@@ -2377,8 +2377,8 @@
           "earliest_source": "Zenodo",
           "date": "2026-12-27",
           "pdf_url": "https://mathpreprints.org/KGCHQ.PSPMZ/v1.pdf",
-          "lean4": false,
-          "lean4_status": "none",
+          "lean4": true,
+          "lean4_status": "verified",
           "note": "",
           "zenodo_record_id": "25686368",
           "zenodo_url": "https://zenodo.org/records/25686368",
@@ -2495,17 +2495,17 @@
           "status": ""
         },
         "lean4": {
-          "status": "NONE",
-          "verified": false,
-          "label": "",
-          "summary": "",
-          "url": ""
+          "status": "VERIFIED",
+          "verified": true,
+          "label": "Lean 4",
+          "summary": "Lean 4 verified (215 checked statements)",
+          "url": "https://github.com/david44hello/paper_micromagnetic_dynamics_law"
         },
         "lean": {
-          "status": "NONE",
-          "verified": false,
-          "label": "",
-          "url": ""
+          "status": "VERIFIED",
+          "verified": true,
+          "label": "Lean 4 verified (215 checked statements)",
+          "url": "https://github.com/david44hello/paper_micromagnetic_dynamics_law"
         }
       }
     },
@@ -7724,16 +7724,103 @@
       ],
       "orcid": "0009-0008-7568-1943",
       "title": "The Sharp Slicing Conjecture for Symmetric Convex Bodies and Its Entropy Form Stand or Fall Together, Equality Cases Included",
-      "abstract": "We prove that Var(X^T M X) ≤ 5.49 tr M² for every isotropic log-concave random vector X in ℝ^n with an even law and every real symmetric n × n matrix M. Letwin proved this bound with the constant 8 for all isotropic log-concave laws, and 8 is attained there by products of centered exponential laws. For even laws the products of symmetric exponential laws show that the constant cannot be smaller than 5. We apply our bound to the slicing problem. Its sharp form for origin-symmetric convex bodies conjectures that the cube has the largest isotropic constant. Its entropy form conjectures that Φ(f) = n log 12 + log det Cov(f) − 2h(f) ≤ 0 for every even log-concave probability density f on ℝ^n, where h is the differential entropy. For every nonuniform f, a normalized power f^t or an explicit even log-concave density in one more dimension has a strictly larger value of Φ. This argument needs a variance constant below 6. We also prove that the geometric inequality in dimension n + 11 alone implies the entropy inequality in dimension n, strictly for nonuniform densities. We construct an origin-symmetric convex body B in ℝ^(n+11) for which Φ(U_B) − Φ(f) is at least an absolute positive constant times (h(f) + log ‖f‖_∞)/n + log(1 + Var(log f(X))), where X has density f and U_B is uniform on B. Consequently the two conjectures, each stated in all dimensions and together with its equality cases, are equivalent. We prove neither of them. For the variance bound we estimate the Stein kernel that is obtained from the optimal transport of the Gaussian measure and the Ornstein–Uhlenbeck resolvent. The main new step tests the transport identity both with the fourth power of the derivative of the transport map and with a mixed matrix polynomial. This work was done with the assistance of AI tools under the author's supervision and steer; the author takes full responsibility for all contents.",
+      "abstract": "We prove that Var(X^T M X) ≤ 5.49 tr M² for every isotropic log-concave random vector X in ℝ^n with an even law and every real symmetric n × n matrix M. Letwin proved this bound with the constant 8 for all isotropic log-concave laws, and 8 is attained there by products of centered exponential laws. For even laws the products of symmetric exponential laws show that the constant cannot be smaller than 5. We apply our bound to the slicing problem. Its sharp form for origin-symmetric convex bodies conjectures that the cube has the largest isotropic constant. Its entropy form conjectures that Φ(f) = n log 12 + log det Cov(f) − 2h(f) ≤ 0 for every even log-concave probability density f on ℝ^n, where h is the differential entropy. For every nonuniform f, a normalized power f^t or an explicit even log-concave density in one more dimension has a strictly larger value of Φ. This argument needs a variance constant below 6. We also prove that the geometric inequality in dimension n + 11 alone implies the entropy inequality in dimension n, strictly for nonuniform densities. We construct an origin-symmetric convex body B in ℝ^(n+11) for which Φ(U_B) − Φ(f) is at least an absolute positive constant times (h(f) + log ‖f‖_∞)/n + log(1 + Var(log f(X))), where X has density f and U_B is uniform on B. Consequently the two conjectures, each stated in all dimensions and together with its equality cases, are equivalent. We prove neither of them. For the variance bound we estimate the Stein kernel that is obtained from the optimal transport of the Gaussian measure and the Ornstein–Uhlenbeck resolvent. The main new step tests the transport identity both with the fourth power of the derivative of the transport map and with a mixed matrix polynomial. Lean source link (when available): https://github.com/david44hello/paper_even_log_concave_quadratic_variance/tree/main/lean This work was done with the assistance of AI tools under the author's supervision and steer; the author takes full responsibility for all contents (with machine-checked Lean 4 proofs linked where applicable).",
       "category": "Mathematics",
       "discipline": "Mathematics",
-      "latest_version": "MV2",
-      "version_count": 2,
+      "latest_version": "MV3",
+      "version_count": 3,
       "first_date": "2026-12-26T18:05:28Z",
-      "latest_date": "2026-12-27T06:50:21Z",
+      "latest_date": "2026-12-27T21:00:25Z",
       "published_date": "2026-12-26",
-      "pdf_url": "https://mathpreprints.org/BFKVP.XRHML/v2.pdf",
+      "pdf_url": "https://mathpreprints.org/BFKVP.XRHML/v3.pdf",
       "versions": [
+        {
+          "orig_version": "v3",
+          "version": "MV3",
+          "earliest_utc": "2026-12-27 21:00 UTC",
+          "earliest_utc_iso": "2026-12-27T21:00:25Z",
+          "earliest_source": "Zenodo",
+          "date": "2026-12-27",
+          "pdf_url": "https://mathpreprints.org/BFKVP.XRHML/v3.pdf",
+          "lean4": true,
+          "lean4_status": "verified",
+          "note": "",
+          "zenodo_record_id": "25697686",
+          "zenodo_url": "https://zenodo.org/records/25697686",
+          "github_tag": "v3",
+          "github_tag_url": "https://github.com/david44hello/paper_even_log_concave_quadratic_variance/tree/v3",
+          "hexagon_status": "QUEUED",
+          "palomar_id": "",
+          "platforms": {
+            "mathfolio": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://mathpreprints.org/BFKVP.XRHML/mv3/",
+              "utc": "2026-12-27 21:00 UTC",
+              "has_pdf": true
+            },
+            "github": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://github.com/david44hello/paper_even_log_concave_quadratic_variance/tree/v3",
+              "tag": "v3",
+              "utc": ""
+            },
+            "zenodo": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://zenodo.org/records/25697686",
+              "record_id": "25697686",
+              "doi": "10.5281/zenodo.25697686",
+              "version": "v3",
+              "utc": "2026-12-27 21:00 UTC"
+            },
+            "hexagon": {
+              "present": false,
+              "status": "QUEUED",
+              "url": "",
+              "id": "",
+              "version": "",
+              "utc": ""
+            },
+            "palomar": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "utc": ""
+            }
+          },
+          "version_slug": "mv3",
+          "authors": [
+            {
+              "name": "Dave Goel",
+              "orcid": "0009-0008-7568-1943",
+              "handle": "davegoel"
+            }
+          ],
+          "pdf_sha256": "e8ed80be55032dea5c21956ee0dd9f4256b09624cd11161af5d1b66629b649b6",
+          "pdf_bytes": 454089,
+          "proofs": {
+            "has_proofs": true,
+            "sha256sums_url": "https://mathpreprints.org/BFKVP.XRHML/proofs/v3/SHA256SUMS.txt",
+            "tsr_url": "https://mathpreprints.org/BFKVP.XRHML/proofs/v3/even_log_concave_quadratic_variance_v3.pdf.tsr",
+            "tsr_sums_url": "https://mathpreprints.org/BFKVP.XRHML/proofs/v3/SHA256SUMS.txt.tsr",
+            "ots_url": "https://mathpreprints.org/BFKVP.XRHML/proofs/v3/even_log_concave_quadratic_variance_v3.pdf.ots",
+            "ots_sums_url": "https://mathpreprints.org/BFKVP.XRHML/proofs/v3/SHA256SUMS.txt.ots",
+            "proof_doc_url": "https://mathpreprints.org/BFKVP.XRHML/proofs/v3/TIMESTAMP_PROOF.md",
+            "github_timestamps_url": "https://github.com/david44hello/paper_even_log_concave_quadratic_variance/tree/main/timestamps/v3",
+            "files": [
+              "SHA256SUMS.txt",
+              "SHA256SUMS.txt.ots",
+              "SHA256SUMS.txt.tsr",
+              "TIMESTAMP_PROOF.md",
+              "TIMESTAMP_PROOF.txt",
+              "even_log_concave_quadratic_variance_v3.pdf.ots",
+              "even_log_concave_quadratic_variance_v3.pdf.tsr"
+            ]
+          }
+        },
         {
           "orig_version": "v2",
           "version": "MV2",
@@ -7741,7 +7828,7 @@
           "earliest_utc_iso": "2026-12-27T06:50:21Z",
           "earliest_source": "Zenodo",
           "date": "2026-12-27",
-          "pdf_url": "https://mathpreprints.org/BFKVP.XRHML/v2.pdf",
+          "pdf_url": "https://zenodo.org/records/25677927/files/even_log_concave_quadratic_variance_v2.pdf",
           "lean4": false,
           "lean4_status": "none",
           "note": "",
@@ -7828,7 +7915,7 @@
           "earliest_utc_iso": "2026-12-26T18:05:28Z",
           "earliest_source": "Zenodo",
           "date": "2026-12-26",
-          "pdf_url": "https://zenodo.org/records/25664166/files/even_log_concave_quadratic_variance_v1.pdf",
+          "pdf_url": "https://mathpreprints.org/BFKVP.XRHML/v1.pdf",
           "lean4": false,
           "lean4_status": "none",
           "note": "",
@@ -7911,24 +7998,24 @@
       ],
       "mirrors": {
         "master": {
-          "version": "MV2",
+          "version": "MV3",
           "url": "https://mathfolio.org/BFKVP.XRHML",
           "status": "Master",
-          "pdf_url": "https://mathpreprints.org/BFKVP.XRHML/v2.pdf"
+          "pdf_url": "https://mathpreprints.org/BFKVP.XRHML/v3.pdf"
         },
         "zenodo": {
-          "version": "MV2",
+          "version": "MV3",
           "doi": "10.5281/zenodo.25664165",
-          "record_id": "25677927",
+          "record_id": "25697686",
           "url": "https://doi.org/10.5281/zenodo.25664165",
-          "status": "Live (MV2)"
+          "status": "Live (MV3)"
         },
         "github": {
           "repo": "david44hello/paper_even_log_concave_quadratic_variance",
-          "version": "MV2",
-          "tag": "v2",
+          "version": "MV3",
+          "tag": "v3",
           "url": "https://github.com/david44hello/paper_even_log_concave_quadratic_variance",
-          "status": "Live (MV2)"
+          "status": "Live (MV3)"
         },
         "hexagon": {
           "id": "",
@@ -7947,17 +8034,17 @@
           "status": ""
         },
         "lean4": {
-          "status": "NONE",
-          "verified": false,
-          "label": "",
-          "summary": "",
-          "url": ""
+          "status": "VERIFIED",
+          "verified": true,
+          "label": "Lean 4",
+          "summary": "Lean 4 verified (7 checked statements)",
+          "url": "https://github.com/david44hello/paper_even_log_concave_quadratic_variance"
         },
         "lean": {
-          "status": "NONE",
-          "verified": false,
-          "label": "",
-          "url": ""
+          "status": "VERIFIED",
+          "verified": true,
+          "label": "Lean 4 verified (7 checked statements)",
+          "url": "https://github.com/david44hello/paper_even_log_concave_quadratic_variance"
         }
       }
     },
@@ -17441,7 +17528,7 @@
           "zenodo_url": "https://zenodo.org/records/25679270",
           "github_tag": "v2",
           "github_tag_url": "https://github.com/david44hello/paper_planar-ising-mccoy-wu-airy-mass/tree/v2",
-          "hexagon_status": "NONE",
+          "hexagon_status": "QUEUED",
           "palomar_id": "",
           "platforms": {
             "mathfolio": {
@@ -17469,7 +17556,7 @@
             },
             "hexagon": {
               "present": false,
-              "status": "NONE",
+              "status": "QUEUED",
               "url": "",
               "id": "",
               "version": "",
@@ -54793,7 +54880,7 @@
           "zenodo_url": "https://zenodo.org/records/25680626",
           "github_tag": "v2",
           "github_tag_url": "https://github.com/david44hello/paper_tate-shafarevich-quadratic-twist-tails/tree/v2",
-          "hexagon_status": "NONE",
+          "hexagon_status": "QUEUED",
           "palomar_id": "",
           "platforms": {
             "mathfolio": {
@@ -54821,7 +54908,7 @@
             },
             "hexagon": {
               "present": false,
-              "status": "NONE",
+              "status": "QUEUED",
               "url": "",
               "id": "",
               "version": "",
