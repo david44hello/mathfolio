@@ -1,7 +1,7 @@
 {
   "site_name": "MathPreprints",
   "domain": "mathpreprints.org",
-  "generated_utc": "2026-12-27T03:16:18Z",
+  "generated_utc": "2026-12-27T03:46:29Z",
   "users": [
     {
       "username": "davegoel",
@@ -11394,16 +11394,16 @@
           "status": ""
         },
         "lean4": {
-          "status": "PARTIAL",
-          "verified": false,
-          "label": "Lean 4 (partial)",
-          "summary": "Partial Lean 4 companion (selected steps; see paper footnote)",
+          "status": "VERIFIED",
+          "verified": true,
+          "label": "Lean 4",
+          "summary": "Lean 4 verified (31 checked statements)",
           "url": "https://github.com/david44hello/paper_polyhedral_billiards_weak_mixing"
         },
         "lean": {
-          "status": "PARTIAL",
-          "verified": false,
-          "label": "Partial Lean 4 companion (selected steps; see paper footnote)",
+          "status": "VERIFIED",
+          "verified": true,
+          "label": "Lean 4 verified (31 checked statements)",
           "url": "https://github.com/david44hello/paper_polyhedral_billiards_weak_mixing"
         }
       }
@@ -57625,13 +57625,100 @@
       "abstract": "On the 56-element simplex of nuclear masses, the variance of the shower-maximum depth X_max is unchanged by additive hadronic depth shifts and is concave in the mass weights. That concavity gives closed-form upper bounds on the proton fraction of ultra-high-energy cosmic rays (10^17.7–10^20.2 eV). Because additive shifts cancel out, these bounds avoid both the ±20–35 g cm⁻² spread in mean depth ⟨X_max⟩ across post-LHC simulators and the 30–60% shortfall of simulated muons on the ground (the Muon Puzzle). On the May 2026 Pierre Auger fluorescence data (58,453 events), these variance cones rule out pure protons above 10^18.7 eV at 10.94σ conservative (11.57σ calibrated) across all five post-LHC models, and keep protons below 16.7% at 10^19.15 eV and below 17.3% at 10^19.71 eV. Inside a linear cascade polytope for arbitrary extragalactic sources rather than power-law templates, the same bounds cut upper limits on high-rigidity luminosity, and in a modeled design benchmark next-generation neutrino detectors lower multi-messenger blindness by 66.5%.",
       "category": "math.OC — Optimization and Control",
       "discipline": "Physics & Science",
-      "latest_version": "MV3",
-      "version_count": 3,
+      "latest_version": "MV4",
+      "version_count": 4,
       "first_date": "2026-12-17T22:07:32Z",
-      "latest_date": "2026-12-22T15:34:52Z",
+      "latest_date": "2026-12-27T03:45:20Z",
       "published_date": "2026-12-17",
-      "pdf_url": "https://mathpreprints.org/RMNZW.YRYAG/v3.pdf",
+      "pdf_url": "https://mathpreprints.org/RMNZW.YRYAG/v4.pdf",
       "versions": [
+        {
+          "orig_version": "v4",
+          "version": "MV4",
+          "earliest_utc": "2026-12-27 03:45 UTC",
+          "earliest_utc_iso": "2026-12-27T03:45:20Z",
+          "earliest_source": "Zenodo",
+          "date": "2026-12-27",
+          "pdf_url": "https://mathpreprints.org/RMNZW.YRYAG/v4.pdf",
+          "lean4": true,
+          "lean4_status": "verified",
+          "note": "",
+          "zenodo_record_id": "25674274",
+          "zenodo_url": "https://zenodo.org/records/25674274",
+          "github_tag": "v4",
+          "github_tag_url": "https://github.com/david44hello/paper_uhecr-airshower-transport/tree/v4",
+          "hexagon_status": "QUEUED",
+          "palomar_id": "",
+          "platforms": {
+            "mathfolio": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://mathpreprints.org/RMNZW.YRYAG/mv4/",
+              "utc": "2026-12-27 03:45 UTC",
+              "has_pdf": true
+            },
+            "github": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://github.com/david44hello/paper_uhecr-airshower-transport/tree/v4",
+              "tag": "v4",
+              "utc": ""
+            },
+            "zenodo": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://zenodo.org/records/25674274",
+              "record_id": "25674274",
+              "doi": "10.5281/zenodo.25674274",
+              "version": "v4",
+              "utc": "2026-12-27 03:45 UTC"
+            },
+            "hexagon": {
+              "present": false,
+              "status": "QUEUED",
+              "url": "https://hexagonmath.org/2612.05132",
+              "id": "2612.05132",
+              "version": "",
+              "utc": ""
+            },
+            "palomar": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "utc": ""
+            }
+          },
+          "version_slug": "mv4",
+          "authors": [
+            {
+              "name": "Dave Goel",
+              "orcid": "0009-0008-7568-1943",
+              "handle": "davegoel"
+            }
+          ],
+          "pdf_sha256": "2bce3adda3d380d7c68452dc88ef508041658f10a3e6e5ba13abad1ffa828a86",
+          "pdf_bytes": 809652,
+          "proofs": {
+            "has_proofs": true,
+            "sha256sums_url": "https://mathpreprints.org/RMNZW.YRYAG/proofs/v4/SHA256SUMS.txt",
+            "tsr_url": "https://mathpreprints.org/RMNZW.YRYAG/proofs/v4/uhecr_airshower_transport_v4.pdf.tsr",
+            "tsr_sums_url": "https://mathpreprints.org/RMNZW.YRYAG/proofs/v4/SHA256SUMS.txt.tsr",
+            "ots_url": "https://mathpreprints.org/RMNZW.YRYAG/proofs/v4/uhecr_airshower_transport_v4.pdf.ots",
+            "ots_sums_url": "https://mathpreprints.org/RMNZW.YRYAG/proofs/v4/SHA256SUMS.txt.ots",
+            "proof_doc_url": "https://mathpreprints.org/RMNZW.YRYAG/proofs/v4/TIMESTAMP_PROOF.md",
+            "github_timestamps_url": "https://github.com/david44hello/paper_uhecr-airshower-transport/tree/main/timestamps/v4",
+            "files": [
+              "SHA256SUMS.txt",
+              "SHA256SUMS.txt.ots",
+              "SHA256SUMS.txt.tsr",
+              "TIMESTAMP_PROOF.md",
+              "TIMESTAMP_PROOF.txt",
+              "uhecr_airshower_transport_v4.pdf.ots",
+              "uhecr_airshower_transport_v4.pdf.tsr"
+            ]
+          }
+        },
         {
           "orig_version": "v3",
           "version": "MV3",
@@ -57639,7 +57726,7 @@
           "earliest_utc_iso": "2026-12-22T15:34:52Z",
           "earliest_source": "Zenodo",
           "date": "2026-12-22",
-          "pdf_url": "https://mathpreprints.org/RMNZW.YRYAG/v3.pdf",
+          "pdf_url": "https://zenodo.org/records/25531921/files/uhecr_airshower_transport_v3.pdf",
           "lean4": true,
           "lean4_status": "verified",
           "note": "",
@@ -57813,7 +57900,7 @@
           "earliest_utc_iso": "2026-12-17T22:07:32Z",
           "earliest_source": "Zenodo",
           "date": "2026-12-17",
-          "pdf_url": "https://zenodo.org/records/25327495/files/paper_S041_v1_b406f490.pdf",
+          "pdf_url": "https://mathpreprints.org/RMNZW.YRYAG/v1.pdf",
           "lean4": false,
           "lean4_status": "none",
           "note": "",
@@ -57880,24 +57967,24 @@
       ],
       "mirrors": {
         "master": {
-          "version": "MV3",
+          "version": "MV4",
           "url": "https://mathfolio.org/RMNZW.YRYAG",
           "status": "Master",
-          "pdf_url": "https://mathpreprints.org/RMNZW.YRYAG/v3.pdf"
+          "pdf_url": "https://mathpreprints.org/RMNZW.YRYAG/v4.pdf"
         },
         "zenodo": {
-          "version": "MV3",
+          "version": "MV4",
           "doi": "10.5281/zenodo.25327494",
-          "record_id": "25531921",
+          "record_id": "25674274",
           "url": "https://doi.org/10.5281/zenodo.25327494",
-          "status": "Live (MV3)"
+          "status": "Live (MV4)"
         },
         "github": {
           "repo": "david44hello/paper_uhecr-airshower-transport",
-          "version": "MV3",
-          "tag": "v3",
+          "version": "MV4",
+          "tag": "v4",
           "url": "https://github.com/david44hello/paper_uhecr-airshower-transport",
-          "status": "Live (MV3)"
+          "status": "Live (MV4)"
         },
         "hexagon": {
           "id": "2612.05132",
