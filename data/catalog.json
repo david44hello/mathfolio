@@ -1,7 +1,7 @@
 {
   "site_name": "MathPreprints",
   "domain": "mathpreprints.org",
-  "generated_utc": "2026-12-27T10:48:52Z",
+  "generated_utc": "2026-12-27T11:02:14Z",
   "users": [
     {
       "username": "davegoel",
@@ -9,7 +9,7 @@
       "orcid": "0009-0008-7568-1943",
       "affiliation": "Independent",
       "hosting_mode": "hosted",
-      "paper_count": 545,
+      "paper_count": 547,
       "profile_path": "/u/davegoel/",
       "scholar_url": "https://scholar.google.com/citations?user=9O2t-MoAAAAJ",
       "arxiv_url": "https://arxiv.org/a/goel_d_2.html",
@@ -37,8 +37,320 @@
       "external_works": []
     }
   ],
-  "paper_count": 545,
+  "paper_count": 547,
   "papers": [
+    {
+      "master_id": "RFNLP.JBNHF",
+      "user": "davegoel",
+      "lifecycle_state": "ACTIVE",
+      "author": "Dave Goel",
+      "authors": [
+        {
+          "name": "Dave Goel",
+          "orcid": "0009-0008-7568-1943",
+          "handle": "davegoel"
+        }
+      ],
+      "orcid": "0009-0008-7568-1943",
+      "title": "Cross-Section Areas Set Sharp Transmission Limits Through Bounded Open Slabs Below the Free-Slab Cutoff",
+      "abstract": "We study the transmission operator mapping Dirichlet data on one opening of a bounded open slab to inward normal derivatives on the opposite opening, with zero Dirichlet data elsewhere. At every real energy strictly below the first vertical Dirichlet eigenvalue of the free slab, we bound the products of the leading singular values in terms of the intervening horizontal cross-sectional areas. This yields sharp Schatten-power bounds for every positive order using the essential supremum of the intervening area, with constants given by the free slab. For every positive integer order we also prove a sharp bound depending only on the geometric mean of the two end areas; for orders below one no finite bound in terms of the two end areas alone can hold, while noninteger orders above one admit a Hölder-interpolated upper bound. The proofs track the Gram determinant of horizontal traces against the free-slab minimum energy on each remaining slab, and factor the operator across the middle plane. No regularity, connectedness, or convexity of the lateral boundary is assumed. This work was done with the assistance of AI tools under the author's supervision and steer; the author takes full responsibility for all contents.",
+      "category": "Mathematics",
+      "discipline": "Mathematics",
+      "latest_version": "MV1",
+      "version_count": 1,
+      "first_date": "2026-12-27T11:00:43Z",
+      "latest_date": "2026-12-27T11:00:43Z",
+      "published_date": "2026-12-27",
+      "pdf_url": "https://mathpreprints.org/RFNLP.JBNHF/v1.pdf",
+      "versions": [
+        {
+          "orig_version": "v1",
+          "version": "MV1",
+          "earliest_utc": "2026-12-27 11:00 UTC",
+          "earliest_utc_iso": "2026-12-27T11:00:43Z",
+          "earliest_source": "Zenodo",
+          "date": "2026-12-27",
+          "pdf_url": "https://mathpreprints.org/RFNLP.JBNHF/v1.pdf",
+          "lean4": false,
+          "lean4_status": "none",
+          "note": "",
+          "zenodo_record_id": "25684025",
+          "zenodo_url": "https://zenodo.org/records/25684025",
+          "github_tag": "",
+          "github_tag_url": "https://github.com/david44hello/paper_slab_transmission_singular_values",
+          "hexagon_status": "NONE",
+          "palomar_id": "",
+          "platforms": {
+            "mathfolio": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://mathpreprints.org/RFNLP.JBNHF/mv1/",
+              "utc": "2026-12-27 11:01 UTC",
+              "has_pdf": true
+            },
+            "github": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://github.com/david44hello/paper_slab_transmission_singular_values",
+              "tag": "",
+              "utc": ""
+            },
+            "zenodo": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://zenodo.org/records/25684025",
+              "record_id": "25684025",
+              "doi": "10.5281/zenodo.25684025",
+              "version": "v1",
+              "utc": "2026-12-27 11:00 UTC"
+            },
+            "hexagon": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "version": "",
+              "utc": ""
+            },
+            "palomar": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "utc": ""
+            }
+          },
+          "version_slug": "mv1",
+          "authors": [
+            {
+              "name": "Dave Goel",
+              "orcid": "0009-0008-7568-1943",
+              "handle": "davegoel"
+            }
+          ],
+          "pdf_sha256": "59ab8800cffac055c683667b12e12709b1c58ca6bee9c1019914cc296727ac3d",
+          "pdf_bytes": 366120,
+          "proofs": {
+            "has_proofs": false
+          }
+        }
+      ],
+      "mirrors": {
+        "master": {
+          "version": "MV1",
+          "url": "https://mathfolio.org/RFNLP.JBNHF",
+          "status": "Master",
+          "pdf_url": "https://mathpreprints.org/RFNLP.JBNHF/v1.pdf"
+        },
+        "zenodo": {
+          "version": "MV1",
+          "doi": "10.5281/zenodo.25684024",
+          "record_id": "25684025",
+          "url": "https://doi.org/10.5281/zenodo.25684024",
+          "status": "Live (MV1)"
+        },
+        "github": {
+          "repo": "david44hello/paper_slab_transmission_singular_values",
+          "version": "MV1",
+          "tag": "MV1",
+          "url": "https://github.com/david44hello/paper_slab_transmission_singular_values",
+          "status": "Live (MV1)"
+        },
+        "hexagon": {
+          "id": "",
+          "version": "",
+          "url": "",
+          "status": "Not on Hexagon"
+        },
+        "palomar": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "arxiv": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "lean4": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "summary": "",
+          "url": ""
+        },
+        "lean": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "url": ""
+        }
+      }
+    },
+    {
+      "master_id": "SBGJD.LFLKZ",
+      "user": "davegoel",
+      "lifecycle_state": "ACTIVE",
+      "author": "Dave Goel",
+      "authors": [
+        {
+          "name": "Dave Goel",
+          "orcid": "0009-0008-7568-1943",
+          "handle": "davegoel"
+        }
+      ],
+      "orcid": "0009-0008-7568-1943",
+      "title": "Rotated Cubes Attain Sharp Rates for Entropy Deficit Loss Under Projection and Entropy Gain Under Subgaussian Noise",
+      "abstract": "Let $X$ have an isotropic log-concave density $f$ on $\\mathbb R^n$, taken to be upper semicontinuous. We show that the integral of the supremum of $f$ along the fibers of any orthogonal projection of codimension $k$ ($1\\le k\\le n$) is at most $(C\\sqrt{n/k})^k$ for an absolute constant $C$. Consequently projection decreases the entropy deficit relative to the standard Gaussian by at most $(k/2)\\log(n/k)+Ck$. Rotated cubes require the coefficient $1/2$. We determine up to absolute factors the modulus of continuity of entropy in every Wasserstein distance $W_p$, uniformly for $1\\le p\\le\\infty$. In particular the sharp exponent for the entropy per coordinate in $W_2/\\sqrt n$ is $2/3$. We also determine the order of the largest entropy gain from independent subgaussian noise for each prescribed matrix bound on its log moment generating function. Gaussian noise on rotated cubes realizes the order for every spectrum. The proof uses a boundary inequality for linear vector fields applied to the convex body of pairs of points in a common fiber. This work was done with the assistance of AI tools under the author's supervision and steer; the author takes full responsibility for all contents.",
+      "category": "Mathematics",
+      "discipline": "Mathematics",
+      "latest_version": "MV1",
+      "version_count": 1,
+      "first_date": "2026-12-27T11:00:24Z",
+      "latest_date": "2026-12-27T11:00:24Z",
+      "published_date": "2026-12-27",
+      "pdf_url": "https://mathpreprints.org/SBGJD.LFLKZ/v1.pdf",
+      "versions": [
+        {
+          "orig_version": "v1",
+          "version": "MV1",
+          "earliest_utc": "2026-12-27 11:00 UTC",
+          "earliest_utc_iso": "2026-12-27T11:00:24Z",
+          "earliest_source": "Zenodo",
+          "date": "2026-12-27",
+          "pdf_url": "https://mathpreprints.org/SBGJD.LFLKZ/v1.pdf",
+          "lean4": false,
+          "lean4_status": "none",
+          "note": "",
+          "zenodo_record_id": "25681778",
+          "zenodo_url": "https://zenodo.org/records/25681778",
+          "github_tag": "",
+          "github_tag_url": "https://github.com/david44hello/paper_isotropic_log_concave_projection_entropy",
+          "hexagon_status": "NONE",
+          "palomar_id": "",
+          "platforms": {
+            "mathfolio": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://mathpreprints.org/SBGJD.LFLKZ/mv1/",
+              "utc": "2026-12-27 11:01 UTC",
+              "has_pdf": true
+            },
+            "github": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://github.com/david44hello/paper_isotropic_log_concave_projection_entropy",
+              "tag": "",
+              "utc": ""
+            },
+            "zenodo": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://zenodo.org/records/25681778",
+              "record_id": "25681778",
+              "doi": "10.5281/zenodo.25681778",
+              "version": "v1",
+              "utc": "2026-12-27 11:00 UTC"
+            },
+            "hexagon": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "version": "",
+              "utc": ""
+            },
+            "palomar": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "utc": ""
+            }
+          },
+          "version_slug": "mv1",
+          "authors": [
+            {
+              "name": "Dave Goel",
+              "orcid": "0009-0008-7568-1943",
+              "handle": "davegoel"
+            }
+          ],
+          "pdf_sha256": "3a3d92fa5e66d3426703e455194061826abe40e22d7a890b5ac309a9310ab621",
+          "pdf_bytes": 491249,
+          "proofs": {
+            "has_proofs": true,
+            "sha256sums_url": "https://mathpreprints.org/SBGJD.LFLKZ/proofs/v1/SHA256SUMS.txt",
+            "tsr_url": "https://mathpreprints.org/SBGJD.LFLKZ/proofs/v1/isotropic_log_concave_projection_entropy_v1.pdf.tsr",
+            "tsr_sums_url": "https://mathpreprints.org/SBGJD.LFLKZ/proofs/v1/SHA256SUMS.txt.tsr",
+            "ots_url": "https://mathpreprints.org/SBGJD.LFLKZ/proofs/v1/isotropic_log_concave_projection_entropy_v1.pdf.ots",
+            "ots_sums_url": "https://mathpreprints.org/SBGJD.LFLKZ/proofs/v1/SHA256SUMS.txt.ots",
+            "proof_doc_url": "https://mathpreprints.org/SBGJD.LFLKZ/proofs/v1/TIMESTAMP_PROOF.md",
+            "github_timestamps_url": "https://github.com/david44hello/paper_isotropic_log_concave_projection_entropy/tree/main/timestamps/v1",
+            "files": [
+              "SHA256SUMS.txt",
+              "SHA256SUMS.txt.ots",
+              "SHA256SUMS.txt.tsr",
+              "TIMESTAMP_PROOF.md",
+              "TIMESTAMP_PROOF.txt",
+              "isotropic_log_concave_projection_entropy_v1.pdf.ots",
+              "isotropic_log_concave_projection_entropy_v1.pdf.tsr"
+            ]
+          }
+        }
+      ],
+      "mirrors": {
+        "master": {
+          "version": "MV1",
+          "url": "https://mathfolio.org/SBGJD.LFLKZ",
+          "status": "Master",
+          "pdf_url": "https://mathpreprints.org/SBGJD.LFLKZ/v1.pdf"
+        },
+        "zenodo": {
+          "version": "MV1",
+          "doi": "10.5281/zenodo.25681777",
+          "record_id": "25681778",
+          "url": "https://doi.org/10.5281/zenodo.25681777",
+          "status": "Live (MV1)"
+        },
+        "github": {
+          "repo": "david44hello/paper_isotropic_log_concave_projection_entropy",
+          "version": "MV1",
+          "tag": "MV1",
+          "url": "https://github.com/david44hello/paper_isotropic_log_concave_projection_entropy",
+          "status": "Live (MV1)"
+        },
+        "hexagon": {
+          "id": "",
+          "version": "",
+          "url": "",
+          "status": "Not on Hexagon"
+        },
+        "palomar": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "arxiv": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "lean4": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "summary": "",
+          "url": ""
+        },
+        "lean": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "url": ""
+        }
+      }
+    },
     {
       "master_id": "GZPPQ.QSLHQ",
       "user": "davegoel",
@@ -1226,7 +1538,7 @@
           "zenodo_url": "https://zenodo.org/records/25683350",
           "github_tag": "v2",
           "github_tag_url": "https://github.com/david44hello/paper_navier_stokes_double_exponential/tree/v2",
-          "hexagon_status": "QUEUED",
+          "hexagon_status": "MODERATION",
           "palomar_id": "",
           "platforms": {
             "mathfolio": {
@@ -1254,7 +1566,7 @@
             },
             "hexagon": {
               "present": false,
-              "status": "QUEUED",
+              "status": "MODERATION",
               "url": "",
               "id": "",
               "version": "",
@@ -2628,8 +2940,8 @@
           "earliest_source": "Zenodo",
           "date": "2026-12-27",
           "pdf_url": "https://mathpreprints.org/PKBXM.FKVCQ/v1.pdf",
-          "lean4": false,
-          "lean4_status": "none",
+          "lean4": true,
+          "lean4_status": "partial",
           "note": "",
           "zenodo_record_id": "25672578",
           "zenodo_url": "https://zenodo.org/records/25672578",
@@ -2746,17 +3058,17 @@
           "status": ""
         },
         "lean4": {
-          "status": "NONE",
+          "status": "PARTIAL",
           "verified": false,
-          "label": "",
-          "summary": "",
-          "url": ""
+          "label": "Lean 4 (partial)",
+          "summary": "Partial Lean 4 companion (selected steps; see paper footnote)",
+          "url": "https://github.com/david44hello/paper_critical_quartic_field_correlations"
         },
         "lean": {
-          "status": "NONE",
+          "status": "PARTIAL",
           "verified": false,
-          "label": "",
-          "url": ""
+          "label": "Partial Lean 4 companion (selected steps; see paper footnote)",
+          "url": "https://github.com/david44hello/paper_critical_quartic_field_correlations"
         }
       }
     },
@@ -32329,7 +32641,7 @@
           "earliest_utc_iso": "2026-12-22T10:31:05Z",
           "earliest_source": "Zenodo",
           "date": "2026-12-22",
-          "pdf_url": "https://mathpreprints.org/SDXTM.GZXXL/v1.pdf",
+          "pdf_url": "https://zenodo.org/records/25522576/files/michael-simon-sobolev-projection-bounds_v1.pdf",
           "lean4": false,
           "lean4_status": "none",
           "note": "",
@@ -124954,7 +125266,7 @@
           "zenodo_url": "https://zenodo.org/records/25551211",
           "github_tag": "v3",
           "github_tag_url": "https://github.com/david44hello/paper_busemann-3area-lp/tree/v3",
-          "hexagon_status": "QUEUED",
+          "hexagon_status": "MODERATION",
           "palomar_id": "",
           "platforms": {
             "mathfolio": {
@@ -124982,7 +125294,7 @@
             },
             "hexagon": {
               "present": false,
-              "status": "QUEUED",
+              "status": "MODERATION",
               "url": "https://hexagonmath.org/2612.00934",
               "id": "2612.00934",
               "version": "",
@@ -126802,7 +127114,7 @@
           "zenodo_url": "https://zenodo.org/records/25551212",
           "github_tag": "v3",
           "github_tag_url": "https://github.com/david44hello/paper_ntalampekos-topological-schottky-problem/tree/v3",
-          "hexagon_status": "QUEUED",
+          "hexagon_status": "MODERATION",
           "palomar_id": "",
           "platforms": {
             "mathfolio": {
@@ -126830,7 +127142,7 @@
             },
             "hexagon": {
               "present": false,
-              "status": "QUEUED",
+              "status": "MODERATION",
               "url": "https://hexagonmath.org/2612.00831",
               "id": "2612.00831",
               "version": "",
