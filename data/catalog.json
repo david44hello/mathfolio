@@ -1,7 +1,7 @@
 {
   "site_name": "MathPreprints",
   "domain": "mathpreprints.org",
-  "generated_utc": "2026-12-27T17:22:44Z",
+  "generated_utc": "2026-12-27T17:47:24Z",
   "users": [
     {
       "username": "davegoel",
@@ -9,7 +9,7 @@
       "orcid": "0009-0008-7568-1943",
       "affiliation": "Independent",
       "hosting_mode": "hosted",
-      "paper_count": 556,
+      "paper_count": 557,
       "profile_path": "/u/davegoel/",
       "scholar_url": "https://scholar.google.com/citations?user=9O2t-MoAAAAJ",
       "arxiv_url": "https://arxiv.org/a/goel_d_2.html",
@@ -37,8 +37,172 @@
       "external_works": []
     }
   ],
-  "paper_count": 556,
+  "paper_count": 557,
   "papers": [
+    {
+      "master_id": "RHHTF.MVNTG",
+      "user": "davegoel",
+      "lifecycle_state": "ACTIVE",
+      "author": "Dave Goel",
+      "authors": [
+        {
+          "name": "Dave Goel",
+          "orcid": "0009-0008-7568-1943",
+          "handle": "davegoel"
+        }
+      ],
+      "orcid": "0009-0008-7568-1943",
+      "title": "A Computation Gives 350 and 379 for the Schur–van der Waerden Numbers at Lengths 13 and 14",
+      "abstract": "Let $\\mathrm{SW}(t)$ be the least positive integer $N$ such that every red–blue coloring of $\\{1,\\ldots,N\\}$ contains a red solution of $x+y=z$, allowing $x=y$, or a blue $t$-term arithmetic progression of positive common difference. Subject to the computer-assisted checks reported in Section 3, $\\mathrm{SW}(13)=350$ and $\\mathrm{SW}(14)=379$. At both thresholds we partitioned the unrestricted problem into cases and verified a refutation of each case with two different checker implementations. It follows that $29$ is the largest admissible cyclic modulus for both lengths, with no modulus cutoff. On the intervals of lengths $349$ and $378$, respectively, exactly two and nine admissible colorings have the shortest possible period, $29$. We specify both base formulas in full. The proof files are not distributed, so independent verification of the upper bounds requires fresh refutations. This work was done with the assistance of AI tools under the author's supervision and steer; the author takes full responsibility for all contents.",
+      "category": "Mathematics",
+      "discipline": "Mathematics",
+      "latest_version": "MV1",
+      "version_count": 1,
+      "first_date": "2026-12-27T17:45:50Z",
+      "latest_date": "2026-12-27T17:45:50Z",
+      "published_date": "2026-12-27",
+      "pdf_url": "https://mathpreprints.org/RHHTF.MVNTG/v1.pdf",
+      "versions": [
+        {
+          "orig_version": "v1",
+          "version": "MV1",
+          "earliest_utc": "2026-12-27 17:45 UTC",
+          "earliest_utc_iso": "2026-12-27T17:45:50Z",
+          "earliest_source": "Zenodo",
+          "date": "2026-12-27",
+          "pdf_url": "https://mathpreprints.org/RHHTF.MVNTG/v1.pdf",
+          "lean4": false,
+          "lean4_status": "none",
+          "note": "",
+          "zenodo_record_id": "25693339",
+          "zenodo_url": "https://zenodo.org/records/25693339",
+          "github_tag": "",
+          "github_tag_url": "https://github.com/david44hello/paper_schur-van-der-waerden-13-14",
+          "hexagon_status": "NONE",
+          "palomar_id": "",
+          "platforms": {
+            "mathfolio": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://mathpreprints.org/RHHTF.MVNTG/mv1/",
+              "utc": "2026-12-27 17:46 UTC",
+              "has_pdf": true
+            },
+            "github": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://github.com/david44hello/paper_schur-van-der-waerden-13-14",
+              "tag": "",
+              "utc": ""
+            },
+            "zenodo": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://zenodo.org/records/25693339",
+              "record_id": "25693339",
+              "doi": "10.5281/zenodo.25693339",
+              "version": "v1",
+              "utc": "2026-12-27 17:45 UTC"
+            },
+            "hexagon": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "version": "",
+              "utc": ""
+            },
+            "palomar": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "utc": ""
+            }
+          },
+          "version_slug": "mv1",
+          "authors": [
+            {
+              "name": "Dave Goel",
+              "orcid": "0009-0008-7568-1943",
+              "handle": "davegoel"
+            }
+          ],
+          "pdf_sha256": "4e1e13db1edfcea93ffdf7e00acfcded48f0513dbd35d26a83f8121dcf9a1214",
+          "pdf_bytes": 402484,
+          "proofs": {
+            "has_proofs": true,
+            "sha256sums_url": "https://mathpreprints.org/RHHTF.MVNTG/proofs/v1/SHA256SUMS.txt",
+            "tsr_url": "https://mathpreprints.org/RHHTF.MVNTG/proofs/v1/schur_van_der_waerden_13_14_v1.pdf.tsr",
+            "tsr_sums_url": "https://mathpreprints.org/RHHTF.MVNTG/proofs/v1/SHA256SUMS.txt.tsr",
+            "ots_url": "https://mathpreprints.org/RHHTF.MVNTG/proofs/v1/schur_van_der_waerden_13_14_v1.pdf.ots",
+            "ots_sums_url": "https://mathpreprints.org/RHHTF.MVNTG/proofs/v1/SHA256SUMS.txt.ots",
+            "proof_doc_url": "https://mathpreprints.org/RHHTF.MVNTG/proofs/v1/TIMESTAMP_PROOF.md",
+            "github_timestamps_url": "https://github.com/david44hello/paper_schur-van-der-waerden-13-14/tree/main/timestamps/v1",
+            "files": [
+              "SHA256SUMS.txt",
+              "SHA256SUMS.txt.ots",
+              "SHA256SUMS.txt.tsr",
+              "TIMESTAMP_PROOF.md",
+              "TIMESTAMP_PROOF.txt",
+              "schur_van_der_waerden_13_14_v1.pdf.ots",
+              "schur_van_der_waerden_13_14_v1.pdf.tsr"
+            ]
+          }
+        }
+      ],
+      "mirrors": {
+        "master": {
+          "version": "MV1",
+          "url": "https://mathfolio.org/RHHTF.MVNTG",
+          "status": "Master",
+          "pdf_url": "https://mathpreprints.org/RHHTF.MVNTG/v1.pdf"
+        },
+        "zenodo": {
+          "version": "MV1",
+          "doi": "10.5281/zenodo.25693338",
+          "record_id": "25693339",
+          "url": "https://doi.org/10.5281/zenodo.25693338",
+          "status": "Live (MV1)"
+        },
+        "github": {
+          "repo": "david44hello/paper_schur-van-der-waerden-13-14",
+          "version": "MV1",
+          "tag": "MV1",
+          "url": "https://github.com/david44hello/paper_schur-van-der-waerden-13-14",
+          "status": "Live (MV1)"
+        },
+        "hexagon": {
+          "id": "",
+          "version": "",
+          "url": "",
+          "status": "Not on Hexagon"
+        },
+        "palomar": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "arxiv": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "lean4": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "summary": "",
+          "url": ""
+        },
+        "lean": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "url": ""
+        }
+      }
+    },
     {
       "master_id": "BXPHB.KBZBM",
       "user": "davegoel",
@@ -4777,7 +4941,7 @@
           "zenodo_url": "https://zenodo.org/records/25684553",
           "github_tag": "v2",
           "github_tag_url": "https://github.com/david44hello/paper_critical_quartic_field_correlations/tree/v2",
-          "hexagon_status": "NONE",
+          "hexagon_status": "QUEUED",
           "palomar_id": "",
           "platforms": {
             "mathfolio": {
@@ -4805,7 +4969,7 @@
             },
             "hexagon": {
               "present": false,
-              "status": "NONE",
+              "status": "QUEUED",
               "url": "",
               "id": "",
               "version": "",
@@ -8922,7 +9086,7 @@
           "zenodo_url": "https://zenodo.org/records/25683335",
           "github_tag": "v3",
           "github_tag_url": "https://github.com/david44hello/paper_van_der_waals_finite_range/tree/v3",
-          "hexagon_status": "NONE",
+          "hexagon_status": "QUEUED",
           "palomar_id": "",
           "platforms": {
             "mathfolio": {
@@ -8950,9 +9114,9 @@
             },
             "hexagon": {
               "present": false,
-              "status": "NONE",
-              "url": "",
-              "id": "",
+              "status": "QUEUED",
+              "url": "https://hexagonmath.org/2612.08787",
+              "id": "2612.08787",
               "version": "",
               "utc": ""
             },
