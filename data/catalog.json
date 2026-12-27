@@ -1,7 +1,7 @@
 {
   "site_name": "MathPreprints",
   "domain": "mathpreprints.org",
-  "generated_utc": "2026-12-27T12:52:36Z",
+  "generated_utc": "2026-12-27T13:20:03Z",
   "users": [
     {
       "username": "davegoel",
@@ -9,7 +9,7 @@
       "orcid": "0009-0008-7568-1943",
       "affiliation": "Independent",
       "hosting_mode": "hosted",
-      "paper_count": 550,
+      "paper_count": 551,
       "profile_path": "/u/davegoel/",
       "scholar_url": "https://scholar.google.com/citations?user=9O2t-MoAAAAJ",
       "arxiv_url": "https://arxiv.org/a/goel_d_2.html",
@@ -37,8 +37,172 @@
       "external_works": []
     }
   ],
-  "paper_count": 550,
+  "paper_count": 551,
   "papers": [
+    {
+      "master_id": "KGCHQ.PSPMZ",
+      "user": "davegoel",
+      "lifecycle_state": "ACTIVE",
+      "author": "Dave Goel",
+      "authors": [
+        {
+          "name": "Dave Goel",
+          "orcid": "0009-0008-7568-1943",
+          "handle": "davegoel"
+        }
+      ],
+      "orcid": "0009-0008-7568-1943",
+      "title": "Exact Speed and Switching Limits Survive Even When 3D Magnetic Patterns Deform",
+      "abstract": "We prove five exact, ansatz-free dynamical inequalities for the three-dimensional Landau–Lifshitz–Gilbert (LLG) equation across domain walls, deforming skyrmions, finite-time magnetization switching, and two-sublattice ferrimagnets, all from one geometric framework pairing exact translation, spin-rotation, and topological conservation identities with complex-structure Bessel and 3 × 3 Hermitian Gram–Schur inequalities on the sphere tangent bundle. First, on laterally periodic films with equal-energy equilibrium endpoints and finite excess energy, a completed-square mobility floor retains the Pontryagin phase-slip flux P_top under pure constant axial fields H_z > 0 (bounding energy-shifted velocity on finite windows and long-time velocity for global solutions with sublinear energy change) and proves the conditional implication that vanishing mean Pontryagin flux forces vanishing mean dissipation and velocity under longitudinal pure adiabatic spin-transfer torque (u = u_x e_x, finite mean width). Second, an all-field-strength quadratic torque-capacity velocity envelope paired with the sharp demagnetizing operator norm ‖P_∇ − (1/2)I‖ = 1/2 bounds the in-plane nonlocal stray-field torque universally by (1/2) μ_0 M_s^2 ∫ (1 − m_z^2) d³x (asymptotically sharp as h/Δ → ∞ in perpendicular-anisotropy slabs and in thin in-plane easy-axis films), classifies the interior-L² surface-charge cross-term (approaching ln 2 along a thick twisted-wall family), and gives exact 3D interfacial and bulk Dzyaloshinskii–Moriya torque ceilings. Third, on R² × (−h/2, h/2) or T² × (−h/2, h/2), a 3 × 3 Hermitian Gram–Schur inequality bounds velocity and dissipation for charged skyrmions (Q ≠ 0, via seam-free unfolded guiding-center velocity) and neutral textures (Q = 0, via pseudoinverse Schur splitting), enforces no-stall motion and mandatory Hall deflection for unpinned Q ≠ 0 skyrmions under nonzero planar pure adiabatic STT with static uniform field and vanishing total excess-energy rate, and yields √(|tan θ_1 tan θ_2|) ≤ 1/α for steady rigid force-driven motion (Q ≠ 0) along principal axes of a common dissipation tensor. Fourth, for field-only dynamics on any bounded 3D inhomogeneous...",
+      "category": "Condensed Matter / Micromagnetics / Spintronics / Mathematical Physics",
+      "discipline": "Physics & Science",
+      "latest_version": "MV1",
+      "version_count": 1,
+      "first_date": "2026-12-27T13:15:25Z",
+      "latest_date": "2026-12-27T13:15:25Z",
+      "published_date": "2026-12-27",
+      "pdf_url": "https://mathpreprints.org/KGCHQ.PSPMZ/v1.pdf",
+      "versions": [
+        {
+          "orig_version": "v1",
+          "version": "MV1",
+          "earliest_utc": "2026-12-27 13:15 UTC",
+          "earliest_utc_iso": "2026-12-27T13:15:25Z",
+          "earliest_source": "Zenodo",
+          "date": "2026-12-27",
+          "pdf_url": "https://mathpreprints.org/KGCHQ.PSPMZ/v1.pdf",
+          "lean4": false,
+          "lean4_status": "none",
+          "note": "",
+          "zenodo_record_id": "25686368",
+          "zenodo_url": "https://zenodo.org/records/25686368",
+          "github_tag": "",
+          "github_tag_url": "https://github.com/david44hello/paper_micromagnetic_dynamics_law",
+          "hexagon_status": "NONE",
+          "palomar_id": "",
+          "platforms": {
+            "mathfolio": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://mathpreprints.org/KGCHQ.PSPMZ/mv1/",
+              "utc": "2026-12-27 13:19 UTC",
+              "has_pdf": true
+            },
+            "github": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://github.com/david44hello/paper_micromagnetic_dynamics_law",
+              "tag": "",
+              "utc": ""
+            },
+            "zenodo": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://zenodo.org/records/25686368",
+              "record_id": "25686368",
+              "doi": "10.5281/zenodo.25686368",
+              "version": "v1",
+              "utc": "2026-12-27 13:15 UTC"
+            },
+            "hexagon": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "version": "",
+              "utc": ""
+            },
+            "palomar": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "utc": ""
+            }
+          },
+          "version_slug": "mv1",
+          "authors": [
+            {
+              "name": "Dave Goel",
+              "orcid": "0009-0008-7568-1943",
+              "handle": "davegoel"
+            }
+          ],
+          "pdf_sha256": "e2deb9d475e40e9621dd363b5fcf337ff18c88371d4624197bd35aae8d0c714d",
+          "pdf_bytes": 1032238,
+          "proofs": {
+            "has_proofs": true,
+            "sha256sums_url": "https://mathpreprints.org/KGCHQ.PSPMZ/proofs/v1/SHA256SUMS.txt",
+            "tsr_url": "https://mathpreprints.org/KGCHQ.PSPMZ/proofs/v1/micromagnetic_dynamics_law_v1.pdf.tsr",
+            "tsr_sums_url": "https://mathpreprints.org/KGCHQ.PSPMZ/proofs/v1/SHA256SUMS.txt.tsr",
+            "ots_url": "https://mathpreprints.org/KGCHQ.PSPMZ/proofs/v1/micromagnetic_dynamics_law_v1.pdf.ots",
+            "ots_sums_url": "https://mathpreprints.org/KGCHQ.PSPMZ/proofs/v1/SHA256SUMS.txt.ots",
+            "proof_doc_url": "https://mathpreprints.org/KGCHQ.PSPMZ/proofs/v1/TIMESTAMP_PROOF.md",
+            "github_timestamps_url": "https://github.com/david44hello/paper_micromagnetic_dynamics_law/tree/main/timestamps/v1",
+            "files": [
+              "SHA256SUMS.txt",
+              "SHA256SUMS.txt.ots",
+              "SHA256SUMS.txt.tsr",
+              "TIMESTAMP_PROOF.md",
+              "TIMESTAMP_PROOF.txt",
+              "micromagnetic_dynamics_law_v1.pdf.ots",
+              "micromagnetic_dynamics_law_v1.pdf.tsr"
+            ]
+          }
+        }
+      ],
+      "mirrors": {
+        "master": {
+          "version": "MV1",
+          "url": "https://mathfolio.org/KGCHQ.PSPMZ",
+          "status": "Master",
+          "pdf_url": "https://mathpreprints.org/KGCHQ.PSPMZ/v1.pdf"
+        },
+        "zenodo": {
+          "version": "MV1",
+          "doi": "10.5281/zenodo.25686367",
+          "record_id": "25686368",
+          "url": "https://doi.org/10.5281/zenodo.25686367",
+          "status": "Live (MV1)"
+        },
+        "github": {
+          "repo": "david44hello/paper_micromagnetic_dynamics_law",
+          "version": "MV1",
+          "tag": "MV1",
+          "url": "https://github.com/david44hello/paper_micromagnetic_dynamics_law",
+          "status": "Live (MV1)"
+        },
+        "hexagon": {
+          "id": "",
+          "version": "",
+          "url": "",
+          "status": "Not on Hexagon"
+        },
+        "palomar": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "arxiv": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "lean4": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "summary": "",
+          "url": ""
+        },
+        "lean": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "url": ""
+        }
+      }
+    },
     {
       "master_id": "KLMFX.BSDQZ",
       "user": "davegoel",
@@ -545,16 +709,103 @@
       ],
       "orcid": "0009-0008-7568-1943",
       "title": "Cross-Section Areas Set Sharp Transmission Limits Through Bounded Open Slabs Below the Free-Slab Cutoff",
-      "abstract": "We study the transmission operator mapping Dirichlet data on one opening of a bounded open slab to inward normal derivatives on the opposite opening, with zero Dirichlet data elsewhere. At every real energy strictly below the first vertical Dirichlet eigenvalue of the free slab, we bound the products of the leading singular values in terms of the intervening horizontal cross-sectional areas. This yields sharp Schatten-power bounds for every positive order using the essential supremum of the intervening area, with constants given by the free slab. For every positive integer order we also prove a sharp bound depending only on the geometric mean of the two end areas; for orders below one no finite bound in terms of the two end areas alone can hold, while noninteger orders above one admit a Hölder-interpolated upper bound. The proofs track the Gram determinant of horizontal traces against the free-slab minimum energy on each remaining slab, and factor the operator across the middle plane. No regularity, connectedness, or convexity of the lateral boundary is assumed. This work was done with the assistance of AI tools under the author's supervision and steer; the author takes full responsibility for all contents.",
+      "abstract": "We study the transmission operator mapping Dirichlet data on one opening of a bounded open slab to inward normal derivatives on the opposite opening, with zero Dirichlet data elsewhere, at real energies strictly below the first vertical Dirichlet eigenvalue of the free slab. We bound the products of the leading singular values in terms of the intervening horizontal cross-sectional areas, yielding sharp Schatten-power bounds for every positive order using the essential supremum of the intervening area, with constants given by the free slab. For every positive integer order—and, in the plane, for every real order at least one—we also prove a sharp bound depending only on the geometric mean of the two end areas; for orders below one no finite bound in terms of the two end areas alone can hold, while noninteger orders above one in higher dimensions admit a Hölder-interpolated upper bound. We further classify monotonicity of the leading singular products and Schatten power sums under domain enlargement between fixed cutting planes, as well as monotonicity and log-convexity in energy. In the plane, every leading singular product and every positive power sum is nondecreasing under enlargement and nondecreasing and log-convex in energy. In higher dimensions, precisely the largest singular value and the positive even integer power sums enjoy universal monotonicity under inclusion or energy, or universal log-convexity in energy. At every other positive power order, moving a single side wall outward can decrease the singular sum; with any prescribed nonempty end openings, widening passages on one interior screen can decrease any other product or power sum by an arbitrarily large factor, while local strict reversals occur in energy on every open subinterval below the cutoff. After a common rescaling in higher dimensions, transmission operators in one box approximate any finite family of nonnegative matrices, preserving entrywise order by domain inclusion. No regularity, connectedness, or convexity of the lateral boundary is assumed. Lean source link (when available): https://github.com/david44hello/paper_slab_transmission_singular_values/tree/main/lean This work was done...",
       "category": "Mathematics",
       "discipline": "Mathematics",
-      "latest_version": "MV1",
-      "version_count": 1,
+      "latest_version": "MV2",
+      "version_count": 2,
       "first_date": "2026-12-27T11:00:43Z",
-      "latest_date": "2026-12-27T11:00:43Z",
+      "latest_date": "2026-12-27T12:55:35Z",
       "published_date": "2026-12-27",
-      "pdf_url": "https://mathpreprints.org/RFNLP.JBNHF/v1.pdf",
+      "pdf_url": "https://mathpreprints.org/RFNLP.JBNHF/v2.pdf",
       "versions": [
+        {
+          "orig_version": "v2",
+          "version": "MV2",
+          "earliest_utc": "2026-12-27 12:55 UTC",
+          "earliest_utc_iso": "2026-12-27T12:55:35Z",
+          "earliest_source": "Zenodo",
+          "date": "2026-12-27",
+          "pdf_url": "https://mathpreprints.org/RFNLP.JBNHF/v2.pdf",
+          "lean4": false,
+          "lean4_status": "none",
+          "note": "",
+          "zenodo_record_id": "25686319",
+          "zenodo_url": "https://zenodo.org/records/25686319",
+          "github_tag": "v2",
+          "github_tag_url": "https://github.com/david44hello/paper_slab_transmission_singular_values/tree/v2",
+          "hexagon_status": "NONE",
+          "palomar_id": "",
+          "platforms": {
+            "mathfolio": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://mathpreprints.org/RFNLP.JBNHF/mv2/",
+              "utc": "2026-12-27 12:55 UTC",
+              "has_pdf": true
+            },
+            "github": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://github.com/david44hello/paper_slab_transmission_singular_values/tree/v2",
+              "tag": "v2",
+              "utc": ""
+            },
+            "zenodo": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://zenodo.org/records/25686319",
+              "record_id": "25686319",
+              "doi": "10.5281/zenodo.25686319",
+              "version": "v2",
+              "utc": "2026-12-27 12:55 UTC"
+            },
+            "hexagon": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "version": "",
+              "utc": ""
+            },
+            "palomar": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "utc": ""
+            }
+          },
+          "version_slug": "mv2",
+          "authors": [
+            {
+              "name": "Dave Goel",
+              "orcid": "0009-0008-7568-1943",
+              "handle": "davegoel"
+            }
+          ],
+          "pdf_sha256": "b26a36f0f769326f8eb0e1a71217b6f9840319f4d788d51f7db43f480be2e497",
+          "pdf_bytes": 491670,
+          "proofs": {
+            "has_proofs": true,
+            "sha256sums_url": "https://mathpreprints.org/RFNLP.JBNHF/proofs/v2/SHA256SUMS.txt",
+            "tsr_url": "https://mathpreprints.org/RFNLP.JBNHF/proofs/v2/slab_transmission_singular_values_v2.pdf.tsr",
+            "tsr_sums_url": "https://mathpreprints.org/RFNLP.JBNHF/proofs/v2/SHA256SUMS.txt.tsr",
+            "ots_url": "https://mathpreprints.org/RFNLP.JBNHF/proofs/v2/slab_transmission_singular_values_v2.pdf.ots",
+            "ots_sums_url": "https://mathpreprints.org/RFNLP.JBNHF/proofs/v2/SHA256SUMS.txt.ots",
+            "proof_doc_url": "https://mathpreprints.org/RFNLP.JBNHF/proofs/v2/TIMESTAMP_PROOF.md",
+            "github_timestamps_url": "https://github.com/david44hello/paper_slab_transmission_singular_values/tree/main/timestamps/v2",
+            "files": [
+              "SHA256SUMS.txt",
+              "SHA256SUMS.txt.ots",
+              "SHA256SUMS.txt.tsr",
+              "TIMESTAMP_PROOF.md",
+              "TIMESTAMP_PROOF.txt",
+              "slab_transmission_singular_values_v2.pdf.ots",
+              "slab_transmission_singular_values_v2.pdf.tsr"
+            ]
+          }
+        },
         {
           "orig_version": "v1",
           "version": "MV1",
@@ -645,24 +896,24 @@
       ],
       "mirrors": {
         "master": {
-          "version": "MV1",
+          "version": "MV2",
           "url": "https://mathfolio.org/RFNLP.JBNHF",
           "status": "Master",
-          "pdf_url": "https://mathpreprints.org/RFNLP.JBNHF/v1.pdf"
+          "pdf_url": "https://mathpreprints.org/RFNLP.JBNHF/v2.pdf"
         },
         "zenodo": {
-          "version": "MV1",
+          "version": "MV2",
           "doi": "10.5281/zenodo.25684024",
-          "record_id": "25684025",
+          "record_id": "25686319",
           "url": "https://doi.org/10.5281/zenodo.25684024",
-          "status": "Live (MV1)"
+          "status": "Live (MV2)"
         },
         "github": {
           "repo": "david44hello/paper_slab_transmission_singular_values",
-          "version": "MV1",
-          "tag": "MV1",
+          "version": "MV2",
+          "tag": "v2",
           "url": "https://github.com/david44hello/paper_slab_transmission_singular_values",
-          "status": "Live (MV1)"
+          "status": "Live (MV2)"
         },
         "hexagon": {
           "id": "",
@@ -46199,7 +46450,7 @@
           "zenodo_url": "https://zenodo.org/records/25679703",
           "github_tag": "v4",
           "github_tag_url": "https://github.com/david44hello/paper_mixed-hodge-zilber-pink-conjecture/tree/v4",
-          "hexagon_status": "QUEUED",
+          "hexagon_status": "MODERATION",
           "palomar_id": "",
           "platforms": {
             "mathfolio": {
@@ -46227,7 +46478,7 @@
             },
             "hexagon": {
               "present": false,
-              "status": "QUEUED",
+              "status": "MODERATION",
               "url": "",
               "id": "",
               "version": "",
