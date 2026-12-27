@@ -1,7 +1,7 @@
 {
   "site_name": "MathPreprints",
   "domain": "mathpreprints.org",
-  "generated_utc": "2026-12-27T01:31:06Z",
+  "generated_utc": "2026-12-27T01:35:34Z",
   "users": [
     {
       "username": "davegoel",
@@ -100537,7 +100537,7 @@
           "date": "2026-12-24",
           "pdf_url": "https://mathpreprints.org/GMILA.TNVWB/v4.pdf",
           "lean4": true,
-          "lean4_status": "verified",
+          "lean4_status": "partial",
           "note": "",
           "zenodo_record_id": "25586773",
           "zenodo_url": "https://zenodo.org/records/25586773",
@@ -100883,16 +100883,16 @@
           "status": ""
         },
         "lean4": {
-          "status": "VERIFIED",
-          "verified": true,
-          "label": "Lean 4",
-          "summary": "Lean 4 verified (20 checked statements)",
+          "status": "PARTIAL",
+          "verified": false,
+          "label": "Lean 4 (partial)",
+          "summary": "Partial Lean 4 companion (selected steps; see paper footnote)",
           "url": "https://github.com/david44hello/paper_j1-j2-heisenberg-neel-lro"
         },
         "lean": {
-          "status": "VERIFIED",
-          "verified": true,
-          "label": "Lean 4 verified (20 checked statements)",
+          "status": "PARTIAL",
+          "verified": false,
+          "label": "Partial Lean 4 companion (selected steps; see paper footnote)",
           "url": "https://github.com/david44hello/paper_j1-j2-heisenberg-neel-lro"
         }
       }
