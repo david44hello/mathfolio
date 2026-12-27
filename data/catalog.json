@@ -1,7 +1,7 @@
 {
   "site_name": "MathPreprints",
   "domain": "mathpreprints.org",
-  "generated_utc": "2026-12-27T19:38:03Z",
+  "generated_utc": "2026-12-27T19:53:00Z",
   "users": [
     {
       "username": "davegoel",
@@ -9,7 +9,7 @@
       "orcid": "0009-0008-7568-1943",
       "affiliation": "Independent",
       "hosting_mode": "hosted",
-      "paper_count": 563,
+      "paper_count": 564,
       "profile_path": "/u/davegoel/",
       "scholar_url": "https://scholar.google.com/citations?user=9O2t-MoAAAAJ",
       "arxiv_url": "https://arxiv.org/a/goel_d_2.html",
@@ -37,8 +37,172 @@
       "external_works": []
     }
   ],
-  "paper_count": 563,
+  "paper_count": 564,
   "papers": [
+    {
+      "master_id": "SCVVS.RKKZW",
+      "user": "davegoel",
+      "lifecycle_state": "ACTIVE",
+      "author": "Dave Goel",
+      "authors": [
+        {
+          "name": "Dave Goel",
+          "orcid": "0009-0008-7568-1943",
+          "handle": "davegoel"
+        }
+      ],
+      "orcid": "0009-0008-7568-1943",
+      "title": "Products of Cubes Uniquely Maximize the Isotropic Constant Among Convex Bodies Determined by Sup Norms of Sufficiently Large Coordinate Blocks",
+      "abstract": "We prove the sharp symmetric slicing bound for convex bodies defined by arbitrary convex, coordinatewise downward closed constraints on the maximum absolute coordinates of disjoint blocks. Each block must have at least an absolute constant number of coordinates. Their sizes may differ, and their number is unrestricted. The isotropic constant is at most $1/\\sqrt{12}$, with equality precisely for products of cubes in the blocks. A quantitative gain follows from noisy observations of the block radii. For arbitrary numbers of sufficiently large blocks we also prove that the expected logarithmic deficit of the intersection of opposite translates by a random midpoint is at most twice the original deficit. Both the gap here and twice the entropy excess of the normalized sum over its cube value are bounded below by a weighted sum of variances of the permitted radii (each normalized to mean one) with a double logarithmic factor of sharp order. For a fixed number of sufficiently large equal blocks, after normalizing the constraint set so that the product of radii is maximized at the all-ones vector, we estimate separately the entropy of the normalized sum and the expected log-determinant of the conditional covariance of the difference up to an additive error depending only on the number of blocks, using the covariance of the block radii. Neither the single-coordinate unconditional case nor the general symmetric cube conjecture is settled. This work was done with the assistance of AI tools under the author's supervision and steer; the author takes full responsibility for all contents.",
+      "category": "Mathematics",
+      "discipline": "Mathematics",
+      "latest_version": "MV1",
+      "version_count": 1,
+      "first_date": "2026-12-27T19:50:22Z",
+      "latest_date": "2026-12-27T19:50:22Z",
+      "published_date": "2026-12-27",
+      "pdf_url": "https://mathpreprints.org/SCVVS.RKKZW/v1.pdf",
+      "versions": [
+        {
+          "orig_version": "v1",
+          "version": "MV1",
+          "earliest_utc": "2026-12-27 19:50 UTC",
+          "earliest_utc_iso": "2026-12-27T19:50:22Z",
+          "earliest_source": "Zenodo",
+          "date": "2026-12-27",
+          "pdf_url": "https://mathpreprints.org/SCVVS.RKKZW/v1.pdf",
+          "lean4": false,
+          "lean4_status": "none",
+          "note": "",
+          "zenodo_record_id": "25696097",
+          "zenodo_url": "https://zenodo.org/records/25696097",
+          "github_tag": "",
+          "github_tag_url": "https://github.com/david44hello/paper_block_maxima_cube_slicing",
+          "hexagon_status": "NONE",
+          "palomar_id": "",
+          "platforms": {
+            "mathfolio": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://mathpreprints.org/SCVVS.RKKZW/mv1/",
+              "utc": "2026-12-27 19:52 UTC",
+              "has_pdf": true
+            },
+            "github": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://github.com/david44hello/paper_block_maxima_cube_slicing",
+              "tag": "",
+              "utc": ""
+            },
+            "zenodo": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://zenodo.org/records/25696097",
+              "record_id": "25696097",
+              "doi": "10.5281/zenodo.25696097",
+              "version": "v1",
+              "utc": "2026-12-27 19:50 UTC"
+            },
+            "hexagon": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "version": "",
+              "utc": ""
+            },
+            "palomar": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "utc": ""
+            }
+          },
+          "version_slug": "mv1",
+          "authors": [
+            {
+              "name": "Dave Goel",
+              "orcid": "0009-0008-7568-1943",
+              "handle": "davegoel"
+            }
+          ],
+          "pdf_sha256": "6b5fa8961fc4fa3c7dd9c72b1566a21c86fcec037123ac4b246d765ac58d2c11",
+          "pdf_bytes": 468457,
+          "proofs": {
+            "has_proofs": true,
+            "sha256sums_url": "https://mathpreprints.org/SCVVS.RKKZW/proofs/v1/SHA256SUMS.txt",
+            "tsr_url": "https://mathpreprints.org/SCVVS.RKKZW/proofs/v1/block_maxima_cube_slicing_v1.pdf.tsr",
+            "tsr_sums_url": "https://mathpreprints.org/SCVVS.RKKZW/proofs/v1/SHA256SUMS.txt.tsr",
+            "ots_url": "https://mathpreprints.org/SCVVS.RKKZW/proofs/v1/block_maxima_cube_slicing_v1.pdf.ots",
+            "ots_sums_url": "https://mathpreprints.org/SCVVS.RKKZW/proofs/v1/SHA256SUMS.txt.ots",
+            "proof_doc_url": "https://mathpreprints.org/SCVVS.RKKZW/proofs/v1/TIMESTAMP_PROOF.md",
+            "github_timestamps_url": "https://github.com/david44hello/paper_block_maxima_cube_slicing/tree/main/timestamps/v1",
+            "files": [
+              "SHA256SUMS.txt",
+              "SHA256SUMS.txt.ots",
+              "SHA256SUMS.txt.tsr",
+              "TIMESTAMP_PROOF.md",
+              "TIMESTAMP_PROOF.txt",
+              "block_maxima_cube_slicing_v1.pdf.ots",
+              "block_maxima_cube_slicing_v1.pdf.tsr"
+            ]
+          }
+        }
+      ],
+      "mirrors": {
+        "master": {
+          "version": "MV1",
+          "url": "https://mathfolio.org/SCVVS.RKKZW",
+          "status": "Master",
+          "pdf_url": "https://mathpreprints.org/SCVVS.RKKZW/v1.pdf"
+        },
+        "zenodo": {
+          "version": "MV1",
+          "doi": "10.5281/zenodo.25696096",
+          "record_id": "25696097",
+          "url": "https://doi.org/10.5281/zenodo.25696096",
+          "status": "Live (MV1)"
+        },
+        "github": {
+          "repo": "david44hello/paper_block_maxima_cube_slicing",
+          "version": "MV1",
+          "tag": "MV1",
+          "url": "https://github.com/david44hello/paper_block_maxima_cube_slicing",
+          "status": "Live (MV1)"
+        },
+        "hexagon": {
+          "id": "",
+          "version": "",
+          "url": "",
+          "status": "Not on Hexagon"
+        },
+        "palomar": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "arxiv": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "lean4": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "summary": "",
+          "url": ""
+        },
+        "lean": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "url": ""
+        }
+      }
+    },
     {
       "master_id": "HKJLP.QKRGW",
       "user": "davegoel",
@@ -18271,7 +18435,7 @@
           "zenodo_url": "https://zenodo.org/records/25679256",
           "github_tag": "v2",
           "github_tag_url": "https://github.com/david44hello/paper_superconductor_current_law/tree/v2",
-          "hexagon_status": "NONE",
+          "hexagon_status": "QUEUED",
           "palomar_id": "",
           "platforms": {
             "mathfolio": {
@@ -18299,7 +18463,7 @@
             },
             "hexagon": {
               "present": false,
-              "status": "NONE",
+              "status": "QUEUED",
               "url": "",
               "id": "",
               "version": "",
