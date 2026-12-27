@@ -69,9 +69,8 @@
         <h1>Wills&#x27; (1981) conjecture holds if and only if the dimension is at most 4, and other miscellanea</h1>
 
         <div class="tag-row">
-          <span class="tag tag-gold">MV2 (Latest)</span>
+          <span class="tag tag-gold">MV2 (Archived Version)</span>
 <a class="tag" href="../../u/davegoel/?subject=math.CO">math.CO — Combinatorics</a>
-<span class="pill pill-lean"><span class="pill-dot" aria-hidden="true"></span>Lean 4 (partial)</span>
         </div>
 
         <p class="record-authors-line">Author: <a href="../../u/davegoel/">Dave Goel</a> <a href="https://orcid.org/0009-0008-7568-1943" target="_blank" rel="noopener noreferrer" aria-label="Dave Goel ORCID">↗</a></p>
@@ -99,9 +98,16 @@
               <span class="card-heading-note">Self-contained verification artifacts for MV2</span>
             </div>
             <div class="sha256-panel"><div><div class="proof-strip-label">PDF SHA-256 (v3.33.pdf · 612,642 bytes (598 KB))</div><div class="sha256-code">279bddefa741b1887a3350e696c6ae489781aff4e3b6b001c2e432ed6d59d16f</div></div><button class="btn btn-sm" type="button" data-copy-text="279bddefa741b1887a3350e696c6ae489781aff4e3b6b001c2e432ed6d59d16f">Copy SHA-256</button></div>
+<div class="proof-downloads-grid"><a class="btn btn-sm" href="../proofs/v3.33/wills_1981_conjecture_v3.33.pdf.tsr" download>Download RFC 3161 (.tsr)</a><a class="btn btn-sm" href="../proofs/v3.33/SHA256SUMS.txt.tsr" download>Download SHA256SUMS.tsr</a><a class="btn btn-sm" href="../proofs/v3.33/wills_1981_conjecture_v3.33.pdf.ots" download>Download Bitcoin OTS (.ots)</a><a class="btn btn-sm" href="../proofs/v3.33/SHA256SUMS.txt.ots" download>Download SHA256SUMS.ots</a><a class="btn btn-sm" href="../proofs/v3.33/SHA256SUMS.txt" target="_blank" rel="noopener noreferrer">View SHA256SUMS.txt</a><a class="btn btn-sm" href="../proofs/v3.33/TIMESTAMP_PROOF.md" target="_blank" rel="noopener noreferrer">Read TIMESTAMP_PROOF.txt</a><a class="btn btn-sm" href="https://github.com/david44hello/paper_wills-1981-conjecture/tree/main/timestamps/v3.33" target="_blank" rel="noopener noreferrer">GitHub timestamps/ ↗</a></div>
 <p class="verify-heading">Offline Verification Commands</p>
 <pre class="citation-box" id="verify-cmds"># 1. Verify PDF SHA-256 digest (v3.33.pdf)
-echo &quot;279bddefa741b1887a3350e696c6ae489781aff4e3b6b001c2e432ed6d59d16f  v3.33.pdf&quot; | sha256sum -c -</pre>
+sha256sum -c SHA256SUMS.txt
+
+# 2. Verify RFC 3161 trusted timestamp token (DigiCert / FreeTSA CA bundle)
+openssl ts -verify -in wills_1981_conjecture_v3.33.pdf.tsr -data v3.33.pdf -CAfile /etc/ssl/certs/ca-certificates.crt
+
+# 3. Verify Bitcoin OpenTimestamps anchor (requires opentimestamps-client)
+ots verify wills_1981_conjecture_v3.33.pdf.ots</pre>
 <button class="btn btn-sm" type="button" data-copy-target="verify-cmds">Copy verification commands</button>
           </section>
 
@@ -111,7 +117,7 @@ echo &quot;279bddefa741b1887a3350e696c6ae489781aff4e3b6b001c2e432ed6d59d16f  v3.
               <span class="card-heading-note">Exact version-specific locations &amp; timestamps</span>
             </div>
             <div class="table-scroll">
-              <table class="data-table"><thead><tr><th>Platform</th><th>Status</th><th>Timestamp (UTC)</th><th>Immutable Link</th></tr></thead><tbody><tr><td class="mirror-name">MathPreprints</td><td><span class="pill pill-master"><span class="pill-dot" aria-hidden="true"></span>LIVE</span></td><td class="mono" style="white-space:nowrap">2026-12-27 18:52 UTC</td><td class="mono"><a href="https://mathpreprints.org/SVRDD.QZCTZ/mv2/">mathpreprints.org/SVRDD.QZCTZ/mv2/</a></td></tr><tr><td class="mirror-name">GitHub</td><td><span class="pill pill-live"><span class="pill-dot" aria-hidden="true"></span>LIVE</span></td><td class="mono" style="white-space:nowrap">—</td><td class="mono"><a href="https://github.com/david44hello/paper_wills-1981-conjecture/tree/v3.33" target="_blank" rel="noopener noreferrer">v3.33 ↗</a></td></tr><tr><td class="mirror-name">Zenodo</td><td><span class="pill pill-live"><span class="pill-dot" aria-hidden="true"></span>LIVE</span></td><td class="mono" style="white-space:nowrap">2026-11-24 05:07 UTC</td><td class="mono"><a href="https://zenodo.org/records/24487322" target="_blank" rel="noopener noreferrer">10.5281/zenodo.24487322 ↗</a></td></tr><tr><td class="mirror-name">HexagonMath</td><td><span class="pill pill-live"><span class="pill-dot" aria-hidden="true"></span>LIVE</span></td><td class="mono" style="white-space:nowrap">—</td><td class="mono"><a href="https://hexagonmath.org/2611.00541v2" target="_blank" rel="noopener noreferrer">2611.00541 ↗</a></td></tr><tr><td class="mirror-name">Palomar</td><td><span class="pill pill-absent">Not posted</span></td><td class="mono" style="white-space:nowrap">—</td><td class="mono">—</td></tr><tr><td class="mirror-name">Lean 4</td><td><span class="pill pill-lean"><span class="pill-dot" aria-hidden="true"></span>Partial</span></td><td class="mono">Selected steps; see paper footnote</td><td class="mono"><a href="https://github.com/david44hello/paper_wills-1981-conjecture/tree/v3.33" target="_blank" rel="noopener noreferrer">Lean 4 source ↗</a></td></tr></tbody></table>
+              <table class="data-table"><thead><tr><th>Platform</th><th>Status</th><th>Timestamp (UTC)</th><th>Immutable Link</th></tr></thead><tbody><tr><td class="mirror-name">MathPreprints</td><td><span class="pill pill-master"><span class="pill-dot" aria-hidden="true"></span>LIVE</span></td><td class="mono" style="white-space:nowrap">2026-12-27 18:52 UTC</td><td class="mono"><a href="https://mathpreprints.org/SVRDD.QZCTZ/mv2/">mathpreprints.org/SVRDD.QZCTZ/mv2/</a></td></tr><tr><td class="mirror-name">GitHub</td><td><span class="pill pill-live"><span class="pill-dot" aria-hidden="true"></span>LIVE</span></td><td class="mono" style="white-space:nowrap">—</td><td class="mono"><a href="https://github.com/david44hello/paper_wills-1981-conjecture/tree/v3.33" target="_blank" rel="noopener noreferrer">v3.33 ↗</a></td></tr><tr><td class="mirror-name">Zenodo</td><td><span class="pill pill-live"><span class="pill-dot" aria-hidden="true"></span>LIVE</span></td><td class="mono" style="white-space:nowrap">2026-11-24 05:07 UTC</td><td class="mono"><a href="https://zenodo.org/records/24487322" target="_blank" rel="noopener noreferrer">10.5281/zenodo.24487322 ↗</a></td></tr><tr><td class="mirror-name">HexagonMath</td><td><span class="pill pill-live"><span class="pill-dot" aria-hidden="true"></span>LIVE</span></td><td class="mono" style="white-space:nowrap">—</td><td class="mono"><a href="https://hexagonmath.org/2611.00541v2" target="_blank" rel="noopener noreferrer">2611.00541 ↗</a></td></tr><tr><td class="mirror-name">Palomar</td><td><span class="pill pill-absent">Not posted</span></td><td class="mono" style="white-space:nowrap">—</td><td class="mono">—</td></tr></tbody></table>
             </div>
           </section>
         </div>
@@ -146,7 +152,7 @@ echo &quot;279bddefa741b1887a3350e696c6ae489781aff4e3b6b001c2e432ed6d59d16f  v3.
             </div>
           </section>
 
-          <section class="side-card"><h2>All Versions</h2><ul class="other-versions-list"><li class="is-current-ver"><span>MV2 (current page)</span><span>2026-11-24 05:07</span></li><li><a href="../mv1/">MV1</a><span>2026-11-16 22:53</span></li></ul></section>
+          <section class="side-card"><h2>All Versions</h2><ul class="other-versions-list"><li><a href="../mv3/">MV3 · Latest</a><span>2026-12-27 19:13</span></li><li class="is-current-ver"><span>MV2 (current page)</span><span>2026-11-24 05:07</span></li><li><a href="../mv1/">MV1</a><span>2026-11-16 22:53</span></li></ul></section>
         </aside>
       </div>
     </div>

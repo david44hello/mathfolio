@@ -1,7 +1,7 @@
 {
   "site_name": "MathPreprints",
   "domain": "mathpreprints.org",
-  "generated_utc": "2026-12-27T19:03:03Z",
+  "generated_utc": "2026-12-27T19:25:58Z",
   "users": [
     {
       "username": "davegoel",
@@ -459,7 +459,23 @@
           "pdf_sha256": "005bc94a2607eb1a201943588eb1c245e1608134992b7b17337c4f1e44cc4383",
           "pdf_bytes": 558954,
           "proofs": {
-            "has_proofs": false
+            "has_proofs": true,
+            "sha256sums_url": "https://mathpreprints.org/GQZWH.FDLBM/proofs/v2/SHA256SUMS.txt",
+            "tsr_url": "https://mathpreprints.org/GQZWH.FDLBM/proofs/v2/random_intersections_cube_conjecture_v2.pdf.tsr",
+            "tsr_sums_url": "https://mathpreprints.org/GQZWH.FDLBM/proofs/v2/SHA256SUMS.txt.tsr",
+            "ots_url": "https://mathpreprints.org/GQZWH.FDLBM/proofs/v2/random_intersections_cube_conjecture_v2.pdf.ots",
+            "ots_sums_url": "https://mathpreprints.org/GQZWH.FDLBM/proofs/v2/SHA256SUMS.txt.ots",
+            "proof_doc_url": "https://mathpreprints.org/GQZWH.FDLBM/proofs/v2/TIMESTAMP_PROOF.md",
+            "github_timestamps_url": "https://github.com/david44hello/paper_random_intersections_cube_conjecture/tree/main/timestamps/v2",
+            "files": [
+              "SHA256SUMS.txt",
+              "SHA256SUMS.txt.ots",
+              "SHA256SUMS.txt.tsr",
+              "TIMESTAMP_PROOF.md",
+              "TIMESTAMP_PROOF.txt",
+              "random_intersections_cube_conjecture_v2.pdf.ots",
+              "random_intersections_cube_conjecture_v2.pdf.tsr"
+            ]
           }
         },
         {
@@ -469,7 +485,7 @@
           "earliest_utc_iso": "2026-12-27T18:21:27Z",
           "earliest_source": "Zenodo",
           "date": "2026-12-27",
-          "pdf_url": "https://mathpreprints.org/GQZWH.FDLBM/v1.pdf",
+          "pdf_url": "https://zenodo.org/records/25694151/files/random_intersections_cube_conjecture_v1.pdf",
           "lean4": false,
           "lean4_status": "none",
           "note": "",
@@ -6162,7 +6178,7 @@
           "earliest_utc_iso": "2026-12-26T23:55:19Z",
           "earliest_source": "Zenodo",
           "date": "2026-12-26",
-          "pdf_url": "https://mathpreprints.org/BCZCM.CQVCS/v1.pdf",
+          "pdf_url": "https://zenodo.org/records/25671062/files/cube_local_maximizer_isotropic_constant_v1.pdf",
           "lean4": false,
           "lean4_status": "none",
           "note": "",
@@ -158703,13 +158719,94 @@
       "abstract": "Let P be a lattice polytope in ℝn that is symmetric about the origin and has the origin as its only interior lattice point. In 1981 Wills conjectured that each coefficient gi(P) of the Ehrhart polynomial of P is at most the corresponding coefficient of the cube [−1,1]n, that is, gi(P) ≤ 2i·(n choose i). Wills proved this for n ≤ 3, and Henze showed in 2014 that it fails for every n ≥ 7; the dimensions 4, 5 and 6 remained open. We settle them. In dimension 4 the conjecture holds; the new bounds are g1(P) ≤ 8 and g2(P) ≤ 24, and, up to unimodular equivalence, g1(P) = 8 only for the cube, one explicit 24-cell and one explicit cross-polytope. In dimension 5 we give a polytope with 50 vertices in [−1,1]5 whose linear Ehrhart coefficient is 101/10 > 10; products with segments then give counterexamples in every dimension n ≥ 6. Hence Wills' conjecture holds in ℝn if and only if n ≤ 4. The proof in dimension 4 combines Ehrhart reciprocity, the lower bound theorem for triangulated 3-spheres and an exhaustive computer enumeration of about three million sets of lattice points, listed up to symmetry. This expanded version also gives a second proof of the case in which the integer functionals bounded by 1 on P do not span ℝ4, determines the second largest value of g2 in dimension 4, discusses a width-two approach, describes the computer search for the counterexample, and describes all computations used in the proofs.",
       "category": "math.CO — Combinatorics",
       "discipline": "Mathematics",
-      "latest_version": "MV2",
-      "version_count": 2,
+      "latest_version": "MV3",
+      "version_count": 3,
       "first_date": "2026-11-16T22:53:25Z",
-      "latest_date": "2026-11-24T05:07:45Z",
+      "latest_date": "2026-12-27T19:13:17Z",
       "published_date": "2026-11-16",
-      "pdf_url": "https://mathpreprints.org/SVRDD.QZCTZ/v3.33.pdf",
+      "pdf_url": "https://mathpreprints.org/SVRDD.QZCTZ/v3.pdf",
       "versions": [
+        {
+          "orig_version": "v3",
+          "version": "MV3",
+          "earliest_utc": "2026-12-27 19:13 UTC",
+          "earliest_utc_iso": "2026-12-27T19:13:17Z",
+          "earliest_source": "Zenodo",
+          "date": "2026-12-27",
+          "pdf_url": "https://mathpreprints.org/SVRDD.QZCTZ/v3.pdf",
+          "lean4": true,
+          "lean4_status": "partial",
+          "note": "",
+          "zenodo_record_id": "25695849",
+          "zenodo_url": "https://zenodo.org/records/25695849",
+          "github_tag": "",
+          "github_tag_url": "",
+          "hexagon_status": "QUEUED",
+          "palomar_id": "",
+          "platforms": {
+            "mathfolio": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://mathpreprints.org/SVRDD.QZCTZ/mv3/",
+              "utc": "2026-12-27 19:13 UTC",
+              "has_pdf": true
+            },
+            "github": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "tag": "",
+              "utc": ""
+            },
+            "zenodo": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://zenodo.org/records/25695849",
+              "record_id": "25695849",
+              "doi": "10.5281/zenodo.25695849",
+              "version": "v3",
+              "utc": "2026-12-27 19:13 UTC"
+            },
+            "hexagon": {
+              "present": false,
+              "status": "QUEUED",
+              "url": "https://hexagonmath.org/2611.00541",
+              "id": "2611.00541",
+              "version": "",
+              "utc": ""
+            },
+            "palomar": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "utc": ""
+            }
+          },
+          "version_slug": "mv3",
+          "authors": [
+            {
+              "name": "Dave Goel",
+              "orcid": "0009-0008-7568-1943",
+              "handle": "davegoel"
+            }
+          ],
+          "pdf_sha256": "8f419b85fe9477f9704c233262eea42977b442f4df72efadcca25c7a82469fad",
+          "pdf_bytes": 611607,
+          "proofs": {
+            "has_proofs": true,
+            "sha256sums_url": "https://mathpreprints.org/SVRDD.QZCTZ/proofs/v3/SHA256SUMS.txt",
+            "tsr_url": "",
+            "tsr_sums_url": "",
+            "ots_url": "",
+            "ots_sums_url": "",
+            "proof_doc_url": "",
+            "github_timestamps_url": "https://github.com/david44hello/paper_wills-1981-conjecture/blob/main/SHA256SUMS",
+            "files": [
+              "SHA256SUMS.txt"
+            ]
+          }
+        },
         {
           "orig_version": "v3.33",
           "version": "MV2",
@@ -158718,8 +158815,8 @@
           "earliest_source": "Zenodo",
           "date": "2026-11-24",
           "pdf_url": "https://mathpreprints.org/SVRDD.QZCTZ/v3.33.pdf",
-          "lean4": true,
-          "lean4_status": "partial",
+          "lean4": false,
+          "lean4_status": "none",
           "note": "",
           "zenodo_record_id": "24487322",
           "zenodo_url": "https://zenodo.org/records/24487322",
@@ -158778,7 +158875,23 @@
           "pdf_sha256": "279bddefa741b1887a3350e696c6ae489781aff4e3b6b001c2e432ed6d59d16f",
           "pdf_bytes": 612642,
           "proofs": {
-            "has_proofs": false
+            "has_proofs": true,
+            "sha256sums_url": "https://mathpreprints.org/SVRDD.QZCTZ/proofs/v3.33/SHA256SUMS.txt",
+            "tsr_url": "https://mathpreprints.org/SVRDD.QZCTZ/proofs/v3.33/wills_1981_conjecture_v3.33.pdf.tsr",
+            "tsr_sums_url": "https://mathpreprints.org/SVRDD.QZCTZ/proofs/v3.33/SHA256SUMS.txt.tsr",
+            "ots_url": "https://mathpreprints.org/SVRDD.QZCTZ/proofs/v3.33/wills_1981_conjecture_v3.33.pdf.ots",
+            "ots_sums_url": "https://mathpreprints.org/SVRDD.QZCTZ/proofs/v3.33/SHA256SUMS.txt.ots",
+            "proof_doc_url": "https://mathpreprints.org/SVRDD.QZCTZ/proofs/v3.33/TIMESTAMP_PROOF.md",
+            "github_timestamps_url": "https://github.com/david44hello/paper_wills-1981-conjecture/tree/main/timestamps/v3.33",
+            "files": [
+              "SHA256SUMS.txt",
+              "SHA256SUMS.txt.ots",
+              "SHA256SUMS.txt.tsr",
+              "TIMESTAMP_PROOF.md",
+              "TIMESTAMP_PROOF.txt",
+              "wills_1981_conjecture_v3.33.pdf.ots",
+              "wills_1981_conjecture_v3.33.pdf.tsr"
+            ]
           }
         },
         {
@@ -158788,7 +158901,7 @@
           "earliest_utc_iso": "2026-11-16T22:53:25Z",
           "earliest_source": "Zenodo",
           "date": "2026-11-16",
-          "pdf_url": "",
+          "pdf_url": "https://zenodo.org/records/23955455/files/wills_1981_conjecture_miscellanea_v3.32.pdf",
           "lean4": false,
           "lean4_status": "none",
           "note": "",
@@ -158804,7 +158917,7 @@
               "status": "LIVE",
               "url": "https://mathpreprints.org/SVRDD.QZCTZ/mv1/",
               "utc": "2026-12-27 18:52 UTC",
-              "has_pdf": false
+              "has_pdf": true
             },
             "github": {
               "present": true,
@@ -158846,8 +158959,8 @@
               "handle": "davegoel"
             }
           ],
-          "pdf_sha256": "",
-          "pdf_bytes": 0,
+          "pdf_sha256": "b96eba35f2fddc059ce1ce131f2ff7d209d9a078b880578cbc9a2a4c720e0ad6",
+          "pdf_bytes": 611073,
           "proofs": {
             "has_proofs": false
           }
@@ -158855,17 +158968,17 @@
       ],
       "mirrors": {
         "master": {
-          "version": "MV2",
+          "version": "MV3",
           "url": "https://mathfolio.org/SVRDD.QZCTZ",
           "status": "Master",
-          "pdf_url": "https://mathpreprints.org/SVRDD.QZCTZ/v3.33.pdf"
+          "pdf_url": "https://mathpreprints.org/SVRDD.QZCTZ/v3.pdf"
         },
         "zenodo": {
-          "version": "MV2",
+          "version": "MV3",
           "doi": "10.5281/zenodo.23955454",
-          "record_id": "24487322",
+          "record_id": "25695849",
           "url": "https://doi.org/10.5281/zenodo.23955454",
-          "status": "Live (MV2)"
+          "status": "Live (MV3)"
         },
         "github": {
           "repo": "david44hello/paper_wills-1981-conjecture",
@@ -165081,13 +165194,100 @@
       "abstract": "The Matsaev (1971) conjecture asserts that for 1 < p < ∞, every contraction T on an Lp space and every polynomial P satisfy ‖P(T)‖ ≤ ‖P(S)‖, where S is the shift on ℓp(ℕ). We prove that it fails for every p ∈ (1, ∞) ∖ {2}, already for a real 2×2 matrix and a real quadratic, without numerical computation, and that it holds for every quadratic whose constant and leading coefficients have equal modulus; these results and their proofs also form the short paper \"The Matsaev (1971) conjecture is false for every p ≠ 2\". This expanded version adds an explicit quadratic and an explicit family of scaled rotations that violate the conjecture on a whole punctured neighbourhood of p = 2, with a proof by hand; an exact rational re-proof of Drury's counterexample at p = 4; upper bounds, certified in exact rational arithmetic, for the shift norms of Drury's polynomial at p = 3, 4, 6, …, 20; explicit counterexamples, certified by computer, for every p ∈ [40/39, 40], p ≠ 2; and conditions that every 2×2 counterexample must satisfy.",
       "category": "math.FA — Functional Analysis",
       "discipline": "Mathematics",
-      "latest_version": "MV5",
-      "version_count": 5,
+      "latest_version": "MV6",
+      "version_count": 6,
       "first_date": "2026-10-28T11:52:51Z",
-      "latest_date": "2026-11-24T05:09:21Z",
+      "latest_date": "2026-12-27T19:19:18Z",
       "published_date": "2026-10-28",
-      "pdf_url": "https://mathpreprints.org/XNBWD.HHRGJ/v2.10.pdf",
+      "pdf_url": "https://mathpreprints.org/XNBWD.HHRGJ/v3.pdf",
       "versions": [
+        {
+          "orig_version": "v3",
+          "version": "MV6",
+          "earliest_utc": "2026-12-27 19:19 UTC",
+          "earliest_utc_iso": "2026-12-27T19:19:18Z",
+          "earliest_source": "Zenodo",
+          "date": "2026-12-27",
+          "pdf_url": "https://mathpreprints.org/XNBWD.HHRGJ/v3.pdf",
+          "lean4": true,
+          "lean4_status": "partial",
+          "note": "",
+          "zenodo_record_id": "25695892",
+          "zenodo_url": "https://zenodo.org/records/25695892",
+          "github_tag": "v3",
+          "github_tag_url": "https://github.com/david44hello/paper_matsaev-1971-conjecture/tree/v3",
+          "hexagon_status": "QUEUED",
+          "palomar_id": "",
+          "platforms": {
+            "mathfolio": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://mathpreprints.org/XNBWD.HHRGJ/mv6/",
+              "utc": "2026-12-27 19:19 UTC",
+              "has_pdf": true
+            },
+            "github": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://github.com/david44hello/paper_matsaev-1971-conjecture/tree/v3",
+              "tag": "v3",
+              "utc": ""
+            },
+            "zenodo": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://zenodo.org/records/25695892",
+              "record_id": "25695892",
+              "doi": "10.5281/zenodo.25695892",
+              "version": "v3",
+              "utc": "2026-12-27 19:19 UTC"
+            },
+            "hexagon": {
+              "present": false,
+              "status": "QUEUED",
+              "url": "https://hexagonmath.org/2611.00548",
+              "id": "2611.00548",
+              "version": "",
+              "utc": ""
+            },
+            "palomar": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "utc": ""
+            }
+          },
+          "version_slug": "mv6",
+          "authors": [
+            {
+              "name": "Dave Goel",
+              "orcid": "0009-0008-7568-1943",
+              "handle": "davegoel"
+            }
+          ],
+          "pdf_sha256": "40849539c382dade251611e8166ea42bc680a509c762e403425a3682efe1d5e9",
+          "pdf_bytes": 665525,
+          "proofs": {
+            "has_proofs": true,
+            "sha256sums_url": "https://mathpreprints.org/XNBWD.HHRGJ/proofs/v3/SHA256SUMS.txt",
+            "tsr_url": "https://mathpreprints.org/XNBWD.HHRGJ/proofs/v3/Goel_Matsaev_1971_conjecture_is_false_v3.pdf.tsr",
+            "tsr_sums_url": "https://mathpreprints.org/XNBWD.HHRGJ/proofs/v3/SHA256SUMS.txt.tsr",
+            "ots_url": "https://mathpreprints.org/XNBWD.HHRGJ/proofs/v3/Goel_Matsaev_1971_conjecture_is_false_v3.pdf.ots",
+            "ots_sums_url": "https://mathpreprints.org/XNBWD.HHRGJ/proofs/v3/SHA256SUMS.txt.ots",
+            "proof_doc_url": "https://mathpreprints.org/XNBWD.HHRGJ/proofs/v3/TIMESTAMP_PROOF.md",
+            "github_timestamps_url": "https://github.com/david44hello/paper_matsaev-1971-conjecture/tree/main/timestamps/v3",
+            "files": [
+              "Goel_Matsaev_1971_conjecture_is_false_v3.pdf.ots",
+              "Goel_Matsaev_1971_conjecture_is_false_v3.pdf.tsr",
+              "SHA256SUMS.txt",
+              "SHA256SUMS.txt.ots",
+              "SHA256SUMS.txt.tsr",
+              "TIMESTAMP_PROOF.md",
+              "TIMESTAMP_PROOF.txt"
+            ]
+          }
+        },
         {
           "orig_version": "v2.10",
           "version": "MV5",
@@ -165096,8 +165296,8 @@
           "earliest_source": "Zenodo",
           "date": "2026-11-24",
           "pdf_url": "https://mathpreprints.org/XNBWD.HHRGJ/v2.10.pdf",
-          "lean4": true,
-          "lean4_status": "partial",
+          "lean4": false,
+          "lean4_status": "none",
           "note": "",
           "zenodo_record_id": "24487485",
           "zenodo_url": "https://zenodo.org/records/24487485",
@@ -165166,7 +165366,7 @@
           "earliest_utc_iso": "2026-11-16T19:38:06Z",
           "earliest_source": "Zenodo",
           "date": "2026-11-16",
-          "pdf_url": "",
+          "pdf_url": "https://mathpreprints.org/XNBWD.HHRGJ/v2.pdf",
           "lean4": false,
           "lean4_status": "none",
           "note": "",
@@ -165182,7 +165382,7 @@
               "status": "LIVE",
               "url": "https://mathpreprints.org/XNBWD.HHRGJ/mv4/",
               "utc": "2026-12-27 18:52 UTC",
-              "has_pdf": false
+              "has_pdf": true
             },
             "github": {
               "present": false,
@@ -165224,8 +165424,8 @@
               "handle": "davegoel"
             }
           ],
-          "pdf_sha256": "",
-          "pdf_bytes": 0,
+          "pdf_sha256": "75ba384e85410d8d67e4630cf66ae64e25859eb11f042f256c2ab3c960bc0d65",
+          "pdf_bytes": 665650,
           "proofs": {
             "has_proofs": false
           }
@@ -165379,7 +165579,7 @@
           "earliest_utc_iso": "2026-10-28T11:52:51Z",
           "earliest_source": "Zenodo",
           "date": "2026-10-28",
-          "pdf_url": "",
+          "pdf_url": "https://zenodo.org/records/23691817/files/Goel_Matsaev_1971_conjecture_is_false_and_other_miscellanea.pdf",
           "lean4": false,
           "lean4_status": "none",
           "note": "",
@@ -165395,7 +165595,7 @@
               "status": "LIVE",
               "url": "https://mathpreprints.org/XNBWD.HHRGJ/mv1/",
               "utc": "2026-12-27 18:52 UTC",
-              "has_pdf": false
+              "has_pdf": true
             },
             "github": {
               "present": false,
@@ -165437,8 +165637,8 @@
               "handle": "davegoel"
             }
           ],
-          "pdf_sha256": "",
-          "pdf_bytes": 0,
+          "pdf_sha256": "44ffe0cf3a7196d3cbf87faa3a2d832d7193e72aa83cea77126f98c8b5b080a2",
+          "pdf_bytes": 644026,
           "proofs": {
             "has_proofs": false
           }
@@ -165446,24 +165646,24 @@
       ],
       "mirrors": {
         "master": {
-          "version": "MV5",
+          "version": "MV6",
           "url": "https://mathfolio.org/XNBWD.HHRGJ",
           "status": "Master",
-          "pdf_url": "https://mathpreprints.org/XNBWD.HHRGJ/v2.10.pdf"
+          "pdf_url": "https://mathpreprints.org/XNBWD.HHRGJ/v3.pdf"
         },
         "zenodo": {
-          "version": "MV5",
+          "version": "MV6",
           "doi": "10.5281/zenodo.23691816",
-          "record_id": "24487485",
+          "record_id": "25695892",
           "url": "https://doi.org/10.5281/zenodo.23691816",
-          "status": "Live (MV5)"
+          "status": "Live (MV6)"
         },
         "github": {
           "repo": "david44hello/paper_matsaev-1971-conjecture",
-          "version": "",
-          "tag": "",
+          "version": "MV6",
+          "tag": "v3",
           "url": "https://github.com/david44hello/paper_matsaev-1971-conjecture",
-          "status": "Live ()"
+          "status": "Live (MV6)"
         },
         "hexagon": {
           "id": "2611.00548",
@@ -166477,13 +166677,84 @@
       "abstract": "We prove that Smale's mean value constant exceeds 1.1559837, improving the bound 1.1018 of Jatar and Ng; after the first version of this paper, the author proved that it equals 4. Smale proved in 1981 that for every complex polynomial P of degree at least 2 and every point z with P′(z) ≠ 0, some critical point ζ of P satisfies |P(z) − P(ζ)| ≤ K |z − ζ| |P′(z)| with K = 4, and he conjectured that K = 1 suffices; K* is the best constant, called Smale's mean value constant. That conjecture was disproved in 2026. Jatar and Ng showed that K* equals the supremum of 1/B(0) over the admissible pairs (W, B): W is a normalised univalent map of the unit disk, B is a finite Blaschke product with B(0) > 0, and the derivative of the product WB has no zero in the disk. We construct such a pair explicitly, with B of degree two, from a polynomial of degree 18 with Gaussian rational coefficients, and we verify the required properties by a computation in exact arithmetic. Writing ℬd for this supremum restricted to deg B ≤ d, we prove, partly with certified computation, that 1.1363375 < ℬ1 < 1.177801, ℬ2 < 100/61, and ℬd ≤ 4 − 0.00597/(d log d) for every d ≥ 2, which improves the bound of Jatar and Ng for d ≥ 452. If a pair attains ℬd with d ≥ 1, then W does not extend holomorphically to any neighbourhood of the closed disk and is not rational. If 1/Bn(0) → 4 along a sequence of admissible pairs (Wn, Bn) (such sequences exist, since K* = 4), then after rotation Wn tends to the Koebe function, as Jatar and Ng observed, and the zeros a of Bn, weighted by log(1/|a|), have an explicit limit distribution. Every admissible pair (W, B) with W meromorphic on a neighbourhood of the closed disk has deg B ≤ wt(W), a weighted count of the points of the circle where |W| is stationary and arg W decreases.",
       "category": "math.CV — Complex Variables",
       "discipline": "Mathematics",
-      "latest_version": "MV4",
-      "version_count": 4,
+      "latest_version": "MV5",
+      "version_count": 5,
       "first_date": "2026-10-24T05:30:03Z",
-      "latest_date": "2026-11-24T05:12:11Z",
+      "latest_date": "2026-12-27T19:22:22Z",
       "published_date": "2026-10-24",
-      "pdf_url": "https://mathpreprints.org/NYZMF.VRMIB/v9.78.pdf",
+      "pdf_url": "https://mathpreprints.org/NYZMF.VRMIB/v3.pdf",
       "versions": [
+        {
+          "orig_version": "v3",
+          "version": "MV5",
+          "earliest_utc": "2026-12-27 19:22 UTC",
+          "earliest_utc_iso": "2026-12-27T19:22:22Z",
+          "earliest_source": "Zenodo",
+          "date": "2026-12-27",
+          "pdf_url": "https://mathpreprints.org/NYZMF.VRMIB/v3.pdf",
+          "lean4": true,
+          "lean4_status": "partial",
+          "note": "",
+          "zenodo_record_id": "25696007",
+          "zenodo_url": "https://zenodo.org/records/25696007",
+          "github_tag": "",
+          "github_tag_url": "https://github.com/david44hello/paper_smale-mean-value-constant-exceeds-1-1559",
+          "hexagon_status": "QUEUED",
+          "palomar_id": "",
+          "platforms": {
+            "mathfolio": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://mathpreprints.org/NYZMF.VRMIB/mv5/",
+              "utc": "2026-12-27 19:22 UTC",
+              "has_pdf": true
+            },
+            "github": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://github.com/david44hello/paper_smale-mean-value-constant-exceeds-1-1559",
+              "tag": "",
+              "utc": ""
+            },
+            "zenodo": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://zenodo.org/records/25696007",
+              "record_id": "25696007",
+              "doi": "10.5281/zenodo.25696007",
+              "version": "v3",
+              "utc": "2026-12-27 19:22 UTC"
+            },
+            "hexagon": {
+              "present": false,
+              "status": "QUEUED",
+              "url": "https://hexagonmath.org/2611.00306",
+              "id": "2611.00306",
+              "version": "",
+              "utc": ""
+            },
+            "palomar": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "utc": ""
+            }
+          },
+          "version_slug": "mv5",
+          "authors": [
+            {
+              "name": "Dave Goel",
+              "orcid": "0009-0008-7568-1943",
+              "handle": "davegoel"
+            }
+          ],
+          "pdf_sha256": "c71b2503200cabce67e34537f8eed1c27bc94cf29683437a5546701a72203188",
+          "pdf_bytes": 992592,
+          "proofs": {
+            "has_proofs": false
+          }
+        },
         {
           "orig_version": "v9.78",
           "version": "MV4",
@@ -166492,8 +166763,8 @@
           "earliest_source": "Zenodo",
           "date": "2026-11-24",
           "pdf_url": "https://mathpreprints.org/NYZMF.VRMIB/v9.78.pdf",
-          "lean4": true,
-          "lean4_status": "partial",
+          "lean4": false,
+          "lean4_status": "none",
           "note": "",
           "zenodo_record_id": "24488632",
           "zenodo_url": "https://zenodo.org/records/24488632",
@@ -166549,8 +166820,8 @@
               "handle": "davegoel"
             }
           ],
-          "pdf_sha256": "e1ed4259c6dfa66a49621af1922b31c121c7315388d7ca1f9234fd86ac26a256",
-          "pdf_bytes": 947986,
+          "pdf_sha256": "a6605080edd1f69edd89427972784627e0575e0fe105ab02b35dc6407f70c08f",
+          "pdf_bytes": 986404,
           "proofs": {
             "has_proofs": false
           }
@@ -166704,14 +166975,14 @@
           "earliest_utc_iso": "2026-10-24T05:30:03Z",
           "earliest_source": "Zenodo",
           "date": "2026-10-24",
-          "pdf_url": "",
+          "pdf_url": "https://zenodo.org/records/23597021/files/Goel_Smale_mean_value_constant.pdf",
           "lean4": false,
           "lean4_status": "none",
           "note": "",
           "zenodo_record_id": "23597021",
           "zenodo_url": "https://zenodo.org/records/23597021",
           "github_tag": "",
-          "github_tag_url": "https://github.com/david44hello/paper_smale-mean-value-constant-exceeds-1-1559",
+          "github_tag_url": "",
           "hexagon_status": "LIVE",
           "palomar_id": "",
           "platforms": {
@@ -166720,12 +166991,12 @@
               "status": "LIVE",
               "url": "https://mathpreprints.org/NYZMF.VRMIB/mv1/",
               "utc": "2026-12-21 23:22 UTC",
-              "has_pdf": false
+              "has_pdf": true
             },
             "github": {
-              "present": true,
-              "status": "LIVE",
-              "url": "https://github.com/david44hello/paper_smale-mean-value-constant-exceeds-1-1559",
+              "present": false,
+              "status": "NONE",
+              "url": "",
               "tag": "",
               "utc": ""
             },
@@ -166762,8 +167033,8 @@
               "handle": "davegoel"
             }
           ],
-          "pdf_sha256": "",
-          "pdf_bytes": 0,
+          "pdf_sha256": "08dbb2d0d8937b931e673c385120f1b7ef54600a88586db6b71d83337f4e267a",
+          "pdf_bytes": 862442,
           "proofs": {
             "has_proofs": false
           }
@@ -166771,24 +167042,24 @@
       ],
       "mirrors": {
         "master": {
-          "version": "MV4",
+          "version": "MV5",
           "url": "https://mathfolio.org/NYZMF.VRMIB",
           "status": "Master",
-          "pdf_url": "https://mathpreprints.org/NYZMF.VRMIB/v9.78.pdf"
+          "pdf_url": "https://mathpreprints.org/NYZMF.VRMIB/v3.pdf"
         },
         "zenodo": {
-          "version": "MV4",
+          "version": "MV5",
           "doi": "10.5281/zenodo.23597020",
-          "record_id": "24488632",
+          "record_id": "25696007",
           "url": "https://doi.org/10.5281/zenodo.23597020",
-          "status": "Live (MV4)"
+          "status": "Live (MV5)"
         },
         "github": {
           "repo": "david44hello/papers_supporting_materials",
-          "version": "MV1",
-          "tag": "MV1",
+          "version": "MV5",
+          "tag": "MV5",
           "url": "https://github.com/david44hello/papers_supporting_materials/tree/main/smale-mean-value-constant",
-          "status": "Live (MV1)"
+          "status": "Live (MV5)"
         },
         "hexagon": {
           "id": "2611.00306",
