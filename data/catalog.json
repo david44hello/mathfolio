@@ -1,7 +1,7 @@
 {
   "site_name": "MathPreprints",
   "domain": "mathpreprints.org",
-  "generated_utc": "2026-12-27T21:03:09Z",
+  "generated_utc": "2026-12-27T21:19:02Z",
   "users": [
     {
       "username": "davegoel",
@@ -9,7 +9,7 @@
       "orcid": "0009-0008-7568-1943",
       "affiliation": "Independent",
       "hosting_mode": "hosted",
-      "paper_count": 565,
+      "paper_count": 566,
       "profile_path": "/u/davegoel/",
       "scholar_url": "https://scholar.google.com/citations?user=9O2t-MoAAAAJ",
       "arxiv_url": "https://arxiv.org/a/goel_d_2.html",
@@ -37,8 +37,172 @@
       "external_works": []
     }
   ],
-  "paper_count": 565,
+  "paper_count": 566,
   "papers": [
+    {
+      "master_id": "RDFHQ.NCWTW",
+      "user": "davegoel",
+      "lifecycle_state": "ACTIVE",
+      "author": "Dave Goel",
+      "authors": [
+        {
+          "name": "Dave Goel",
+          "orcid": "0009-0008-7568-1943",
+          "handle": "davegoel"
+        }
+      ],
+      "orcid": "0009-0008-7568-1943",
+      "title": "Active Stokesian Suspensions Obey a Carnot-Like Efficiency Ceiling as Tight Tubes Raise Spherical Confined-Drag Efficiency Limits Sixfold",
+      "abstract": "Using Helmholtz–Lorentz orthogonal decompositions across admissible three-dimensional configurations of mutually disjoint bounded Lipschitz particles separated by positive clearance with connected fluid complement, we prove five exact non-perturbative laws of active hydrodynamics. First, for force- and torque-free tangential-swimmer suspensions, total dissipation obeys the kinematic floor $\\Phi_{\\mathrm{tot}} \\ge \\Phi_{\\mathrm{ps}}$ at all Reynolds numbers $\\mathrm{Re} \\ge 0$; under steady Stokes dynamics ($\\Phi_{\\mathrm{ns}} > \\Phi_{\\mathrm{ps}}$), superfluidity ($P_{\\mathrm{ext}} \\le 0$) requires active dissipation $\\Phi_{\\mathrm{act}} \\ge \\Phi_{\\mathrm{ns}}^2/(\\Phi_{\\mathrm{ns}} - \\Phi_{\\mathrm{ps}})$ and work extraction ($P_{\\mathrm{out}} > 0$) obeys the sharp Stokes–Carnot ceiling $\\eta_{\\mathrm{mech}} \\le (\\sqrt{\\Phi_{\\mathrm{ns}}} - \\sqrt{\\Phi_{\\mathrm{ps}}})/(\\sqrt{\\Phi_{\\mathrm{ns}}} + \\sqrt{\\Phi_{\\mathrm{ps}}})$, extending to finite-window, ensemble, and infinite-time Cesàro averages (with distinct attainment criteria). Volume-preserving normal deformation replaces $\\Phi_{\\mathrm{ps}}$ by $\\Phi_{\\mathrm{void}}$, lowering the dilute non-clustered spherical superfluidity floor by the exact factor $25/9$ despite yielding zero gain for an isolated sphere. Second, closed-form cell bounds, isotropic Hashin–Shtrikman bounds (for isotropic periodic cells and homogenized limits), an exact spheroid longitudinal-shear cavity identity inducing a discontinuous orientation-averaged viscosity jump from $+1$ to $-1/15$ as $r \\to 1^\\pm$, and coercive near-contact lubrication prove an $O(r^2/\\ln r)$ dilute non-clustered slender-rod advantage ($\\phi \\to 0^+$ at fixed $r$, then $r \\to \\infty$) and an interior concentration optimum along continuous coercive near-jamming periodic-sphere families under fixed strain. Third, collective $6N \\times 6N$ confined-swimming bounds prove that zero-flux tight-tube confinement drives a coaxial spherical tangential squirmer's confined-drag Lighthill ceiling to the exact asymptotic limit $300\\%$ ($D_{\\mathrm{ns}}/D_{\\mathrm{ps}} \\to 4$, sixfold the unbounded $50\\%$ limit, with spectral numerics exceeding $300\\%$ on sampled $a/R \\in...",
+      "category": "Fluid Dynamics / Soft Matter / Active Suspensions / Low-Reynolds-Number Hydrodynamics / Nonlinear Advection-Diffusion",
+      "discipline": "Physics & Science",
+      "latest_version": "MV1",
+      "version_count": 1,
+      "first_date": "2026-12-27T21:15:50Z",
+      "latest_date": "2026-12-27T21:15:50Z",
+      "published_date": "2026-12-27",
+      "pdf_url": "https://mathpreprints.org/RDFHQ.NCWTW/v1.pdf",
+      "versions": [
+        {
+          "orig_version": "v1",
+          "version": "MV1",
+          "earliest_utc": "2026-12-27 21:15 UTC",
+          "earliest_utc_iso": "2026-12-27T21:15:50Z",
+          "earliest_source": "Zenodo",
+          "date": "2026-12-27",
+          "pdf_url": "https://mathpreprints.org/RDFHQ.NCWTW/v1.pdf",
+          "lean4": false,
+          "lean4_status": "none",
+          "note": "",
+          "zenodo_record_id": "25697834",
+          "zenodo_url": "https://zenodo.org/records/25697834",
+          "github_tag": "",
+          "github_tag_url": "https://github.com/david44hello/paper_stokesian_active_laws",
+          "hexagon_status": "NONE",
+          "palomar_id": "",
+          "platforms": {
+            "mathfolio": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://mathpreprints.org/RDFHQ.NCWTW/mv1/",
+              "utc": "2026-12-27 21:17 UTC",
+              "has_pdf": true
+            },
+            "github": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://github.com/david44hello/paper_stokesian_active_laws",
+              "tag": "",
+              "utc": ""
+            },
+            "zenodo": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://zenodo.org/records/25697834",
+              "record_id": "25697834",
+              "doi": "10.5281/zenodo.25697834",
+              "version": "v1",
+              "utc": "2026-12-27 21:15 UTC"
+            },
+            "hexagon": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "version": "",
+              "utc": ""
+            },
+            "palomar": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "utc": ""
+            }
+          },
+          "version_slug": "mv1",
+          "authors": [
+            {
+              "name": "Dave Goel",
+              "orcid": "0009-0008-7568-1943",
+              "handle": "davegoel"
+            }
+          ],
+          "pdf_sha256": "5da77f2d27bed5881c55f138e942e4965a28215c187e4821ae7c5c0091987476",
+          "pdf_bytes": 1152380,
+          "proofs": {
+            "has_proofs": true,
+            "sha256sums_url": "https://mathpreprints.org/RDFHQ.NCWTW/proofs/v1/SHA256SUMS.txt",
+            "tsr_url": "https://mathpreprints.org/RDFHQ.NCWTW/proofs/v1/stokesian_active_laws_v1.pdf.tsr",
+            "tsr_sums_url": "https://mathpreprints.org/RDFHQ.NCWTW/proofs/v1/SHA256SUMS.txt.tsr",
+            "ots_url": "https://mathpreprints.org/RDFHQ.NCWTW/proofs/v1/stokesian_active_laws_v1.pdf.ots",
+            "ots_sums_url": "https://mathpreprints.org/RDFHQ.NCWTW/proofs/v1/SHA256SUMS.txt.ots",
+            "proof_doc_url": "https://mathpreprints.org/RDFHQ.NCWTW/proofs/v1/TIMESTAMP_PROOF.md",
+            "github_timestamps_url": "https://github.com/david44hello/paper_stokesian_active_laws/tree/main/timestamps/v1",
+            "files": [
+              "SHA256SUMS.txt",
+              "SHA256SUMS.txt.ots",
+              "SHA256SUMS.txt.tsr",
+              "TIMESTAMP_PROOF.md",
+              "TIMESTAMP_PROOF.txt",
+              "stokesian_active_laws_v1.pdf.ots",
+              "stokesian_active_laws_v1.pdf.tsr"
+            ]
+          }
+        }
+      ],
+      "mirrors": {
+        "master": {
+          "version": "MV1",
+          "url": "https://mathfolio.org/RDFHQ.NCWTW",
+          "status": "Master",
+          "pdf_url": "https://mathpreprints.org/RDFHQ.NCWTW/v1.pdf"
+        },
+        "zenodo": {
+          "version": "MV1",
+          "doi": "10.5281/zenodo.25697833",
+          "record_id": "25697834",
+          "url": "https://doi.org/10.5281/zenodo.25697833",
+          "status": "Live (MV1)"
+        },
+        "github": {
+          "repo": "david44hello/paper_stokesian_active_laws",
+          "version": "MV1",
+          "tag": "MV1",
+          "url": "https://github.com/david44hello/paper_stokesian_active_laws",
+          "status": "Live (MV1)"
+        },
+        "hexagon": {
+          "id": "",
+          "version": "",
+          "url": "",
+          "status": "Not on Hexagon"
+        },
+        "palomar": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "arxiv": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "lean4": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "summary": "",
+          "url": ""
+        },
+        "lean": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "url": ""
+        }
+      }
+    },
     {
       "master_id": "ZPJWQ.FKXWM",
       "user": "davegoel",
@@ -7915,7 +8079,7 @@
           "earliest_utc_iso": "2026-12-26T18:05:28Z",
           "earliest_source": "Zenodo",
           "date": "2026-12-26",
-          "pdf_url": "https://mathpreprints.org/BFKVP.XRHML/v1.pdf",
+          "pdf_url": "https://zenodo.org/records/25664166/files/even_log_concave_quadratic_variance_v1.pdf",
           "lean4": false,
           "lean4_status": "none",
           "note": "",
