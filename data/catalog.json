@@ -1,7 +1,7 @@
 {
   "site_name": "MathPreprints",
   "domain": "mathpreprints.org",
-  "generated_utc": "2026-12-27T18:24:33Z",
+  "generated_utc": "2026-12-27T18:33:14Z",
   "users": [
     {
       "username": "davegoel",
@@ -9,7 +9,7 @@
       "orcid": "0009-0008-7568-1943",
       "affiliation": "Independent",
       "hosting_mode": "hosted",
-      "paper_count": 558,
+      "paper_count": 560,
       "profile_path": "/u/davegoel/",
       "scholar_url": "https://scholar.google.com/citations?user=9O2t-MoAAAAJ",
       "arxiv_url": "https://arxiv.org/a/goel_d_2.html",
@@ -37,8 +37,320 @@
       "external_works": []
     }
   ],
-  "paper_count": 558,
+  "paper_count": 560,
   "papers": [
+    {
+      "master_id": "WLXPR.FQMMR",
+      "user": "davegoel",
+      "lifecycle_state": "ACTIVE",
+      "author": "Dave Goel",
+      "authors": [
+        {
+          "name": "Dave Goel",
+          "orcid": "0009-0008-7568-1943",
+          "handle": "davegoel"
+        }
+      ],
+      "orcid": "0009-0008-7568-1943",
+      "title": "Graphical Zonotopes of Unweighted High-Girth Graphs of Minimum Degree at Least Three or Unweighted Cubic Triangle Expansions Have Smaller Isotropic Constants Than Cubes",
+      "abstract": "We prove the sharp symmetric slicing inequality, with a strict gain, for the graphical zonotope of every connected simple unweighted graph of minimum degree at least three and sufficiently large girth. The girth threshold is absolute, without an upper degree bound. For simple unweighted cubic graphs girth eleven suffices. We also prove the inequality for every graph obtained by replacing each vertex of a connected loopless cubic multigraph by a triangle, using unit weights. The two arguments compare closed walks with their lifts to a tree and quantify the change of covariance under electrical elimination, respectively. The sharp factor for collapsing a unit triangle with three outgoing edges of weights at most one, one per corner, is $25/27$. No positive weighting of a complete graph on at least three vertices locally maximizes the isotropic constant. This work was done with the assistance of AI tools under the author's supervision and steer; the author takes full responsibility for all contents.",
+      "category": "Mathematics",
+      "discipline": "Mathematics",
+      "latest_version": "MV1",
+      "version_count": 1,
+      "first_date": "2026-12-27T18:30:42Z",
+      "latest_date": "2026-12-27T18:30:42Z",
+      "published_date": "2026-12-27",
+      "pdf_url": "https://mathpreprints.org/WLXPR.FQMMR/v1.pdf",
+      "versions": [
+        {
+          "orig_version": "v1",
+          "version": "MV1",
+          "earliest_utc": "2026-12-27 18:30 UTC",
+          "earliest_utc_iso": "2026-12-27T18:30:42Z",
+          "earliest_source": "Zenodo",
+          "date": "2026-12-27",
+          "pdf_url": "https://mathpreprints.org/WLXPR.FQMMR/v1.pdf",
+          "lean4": false,
+          "lean4_status": "none",
+          "note": "",
+          "zenodo_record_id": "25694141",
+          "zenodo_url": "https://zenodo.org/records/25694141",
+          "github_tag": "",
+          "github_tag_url": "https://github.com/david44hello/paper_graphical_zonotopes_girth_triangles",
+          "hexagon_status": "NONE",
+          "palomar_id": "",
+          "platforms": {
+            "mathfolio": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://mathpreprints.org/WLXPR.FQMMR/mv1/",
+              "utc": "2026-12-27 18:32 UTC",
+              "has_pdf": true
+            },
+            "github": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://github.com/david44hello/paper_graphical_zonotopes_girth_triangles",
+              "tag": "",
+              "utc": ""
+            },
+            "zenodo": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://zenodo.org/records/25694141",
+              "record_id": "25694141",
+              "doi": "10.5281/zenodo.25694141",
+              "version": "v1",
+              "utc": "2026-12-27 18:30 UTC"
+            },
+            "hexagon": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "version": "",
+              "utc": ""
+            },
+            "palomar": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "utc": ""
+            }
+          },
+          "version_slug": "mv1",
+          "authors": [
+            {
+              "name": "Dave Goel",
+              "orcid": "0009-0008-7568-1943",
+              "handle": "davegoel"
+            }
+          ],
+          "pdf_sha256": "c67226b3962e27d297e52a62a595fcd2652bc34c94ffecfcb79cfb1c9e5956a9",
+          "pdf_bytes": 584223,
+          "proofs": {
+            "has_proofs": false
+          }
+        }
+      ],
+      "mirrors": {
+        "master": {
+          "version": "MV1",
+          "url": "https://mathfolio.org/WLXPR.FQMMR",
+          "status": "Master",
+          "pdf_url": "https://mathpreprints.org/WLXPR.FQMMR/v1.pdf"
+        },
+        "zenodo": {
+          "version": "MV1",
+          "doi": "10.5281/zenodo.25694140",
+          "record_id": "25694141",
+          "url": "https://doi.org/10.5281/zenodo.25694140",
+          "status": "Live (MV1)"
+        },
+        "github": {
+          "repo": "david44hello/paper_graphical_zonotopes_girth_triangles",
+          "version": "MV1",
+          "tag": "MV1",
+          "url": "https://github.com/david44hello/paper_graphical_zonotopes_girth_triangles",
+          "status": "Live (MV1)"
+        },
+        "hexagon": {
+          "id": "",
+          "version": "",
+          "url": "",
+          "status": "Not on Hexagon"
+        },
+        "palomar": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "arxiv": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "lean4": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "summary": "",
+          "url": ""
+        },
+        "lean": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "url": ""
+        }
+      }
+    },
+    {
+      "master_id": "SKFNT.KSHFQ",
+      "user": "davegoel",
+      "lifecycle_state": "ACTIVE",
+      "author": "Dave Goel",
+      "authors": [
+        {
+          "name": "Dave Goel",
+          "orcid": "0009-0008-7568-1943",
+          "handle": "davegoel"
+        }
+      ],
+      "orcid": "0009-0008-7568-1943",
+      "title": "Small Two-Step Returns Force Graphical Zonotopes of Simple Unweighted Graphs Strictly Below the Cube's Isotropic Constant Without a Spectral Gap Assumption",
+      "abstract": "We prove the sharp symmetric slicing bound for the graphical zonotope of every connected simple unweighted graph with sufficiently small maximum two-step return probability $\\mu$. In particular this includes every such graph of sufficiently large minimum degree, without a size or spectral gap condition. In intrinsic dimension $h$ we obtain $(\\sqrt{12}L_Z)^{2h}\\le\\exp(-c/\\sqrt\\mu)$, where $L_Z$ is the isotropic constant and $c>0$ is absolute. We also prove the cube inequality for every unweighted complete multipartite graph, with equality precisely for stars. For three or more parts this second proof is computer-assisted: finitely many inequalities are checked in exact rational arithmetic, with full reproduction instructions given in Section 7. For positive edge weights we give a return criterion, an exact description of the covariance as a graph Laplacian, and a reduction at two-vertex cuts. The latter follows from an inequality for sums of symmetric convex bodies whose ambient spaces share a line. This work was done with the assistance of AI tools under the author's supervision and steer; the author takes full responsibility for all contents.",
+      "category": "Mathematics",
+      "discipline": "Mathematics",
+      "latest_version": "MV1",
+      "version_count": 1,
+      "first_date": "2026-12-27T18:25:34Z",
+      "latest_date": "2026-12-27T18:25:34Z",
+      "published_date": "2026-12-27",
+      "pdf_url": "https://mathpreprints.org/SKFNT.KSHFQ/v1.pdf",
+      "versions": [
+        {
+          "orig_version": "v1",
+          "version": "MV1",
+          "earliest_utc": "2026-12-27 18:25 UTC",
+          "earliest_utc_iso": "2026-12-27T18:25:34Z",
+          "earliest_source": "Zenodo",
+          "date": "2026-12-27",
+          "pdf_url": "https://mathpreprints.org/SKFNT.KSHFQ/v1.pdf",
+          "lean4": false,
+          "lean4_status": "none",
+          "note": "",
+          "zenodo_record_id": "25694195",
+          "zenodo_url": "https://zenodo.org/records/25694195",
+          "github_tag": "",
+          "github_tag_url": "https://github.com/david44hello/paper_graphical_zonotopes_returns_multipartite",
+          "hexagon_status": "NONE",
+          "palomar_id": "",
+          "platforms": {
+            "mathfolio": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://mathpreprints.org/SKFNT.KSHFQ/mv1/",
+              "utc": "2026-12-27 18:32 UTC",
+              "has_pdf": true
+            },
+            "github": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://github.com/david44hello/paper_graphical_zonotopes_returns_multipartite",
+              "tag": "",
+              "utc": ""
+            },
+            "zenodo": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://zenodo.org/records/25694195",
+              "record_id": "25694195",
+              "doi": "10.5281/zenodo.25694195",
+              "version": "v1",
+              "utc": "2026-12-27 18:25 UTC"
+            },
+            "hexagon": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "version": "",
+              "utc": ""
+            },
+            "palomar": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "utc": ""
+            }
+          },
+          "version_slug": "mv1",
+          "authors": [
+            {
+              "name": "Dave Goel",
+              "orcid": "0009-0008-7568-1943",
+              "handle": "davegoel"
+            }
+          ],
+          "pdf_sha256": "0bbcc07f153d438fda903ce6b0790add267313c9dced43dc4d849ee97f7adc4c",
+          "pdf_bytes": 479455,
+          "proofs": {
+            "has_proofs": true,
+            "sha256sums_url": "https://mathpreprints.org/SKFNT.KSHFQ/proofs/v1/SHA256SUMS.txt",
+            "tsr_url": "https://mathpreprints.org/SKFNT.KSHFQ/proofs/v1/graphical_zonotopes_returns_multipartite_v1.pdf.tsr",
+            "tsr_sums_url": "https://mathpreprints.org/SKFNT.KSHFQ/proofs/v1/SHA256SUMS.txt.tsr",
+            "ots_url": "https://mathpreprints.org/SKFNT.KSHFQ/proofs/v1/graphical_zonotopes_returns_multipartite_v1.pdf.ots",
+            "ots_sums_url": "https://mathpreprints.org/SKFNT.KSHFQ/proofs/v1/SHA256SUMS.txt.ots",
+            "proof_doc_url": "https://mathpreprints.org/SKFNT.KSHFQ/proofs/v1/TIMESTAMP_PROOF.md",
+            "github_timestamps_url": "https://github.com/david44hello/paper_graphical_zonotopes_returns_multipartite/tree/main/timestamps/v1",
+            "files": [
+              "SHA256SUMS.txt",
+              "SHA256SUMS.txt.ots",
+              "SHA256SUMS.txt.tsr",
+              "TIMESTAMP_PROOF.md",
+              "TIMESTAMP_PROOF.txt",
+              "graphical_zonotopes_returns_multipartite_v1.pdf.ots",
+              "graphical_zonotopes_returns_multipartite_v1.pdf.tsr"
+            ]
+          }
+        }
+      ],
+      "mirrors": {
+        "master": {
+          "version": "MV1",
+          "url": "https://mathfolio.org/SKFNT.KSHFQ",
+          "status": "Master",
+          "pdf_url": "https://mathpreprints.org/SKFNT.KSHFQ/v1.pdf"
+        },
+        "zenodo": {
+          "version": "MV1",
+          "doi": "10.5281/zenodo.25694194",
+          "record_id": "25694195",
+          "url": "https://doi.org/10.5281/zenodo.25694194",
+          "status": "Live (MV1)"
+        },
+        "github": {
+          "repo": "david44hello/paper_graphical_zonotopes_returns_multipartite",
+          "version": "MV1",
+          "tag": "MV1",
+          "url": "https://github.com/david44hello/paper_graphical_zonotopes_returns_multipartite",
+          "status": "Live (MV1)"
+        },
+        "hexagon": {
+          "id": "",
+          "version": "",
+          "url": "",
+          "status": "Not on Hexagon"
+        },
+        "palomar": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "arxiv": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "lean4": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "summary": "",
+          "url": ""
+        },
+        "lean": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "url": ""
+        }
+      }
+    },
     {
       "master_id": "GQZWH.FDLBM",
       "user": "davegoel",
