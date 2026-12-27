@@ -1,7 +1,7 @@
 {
   "site_name": "MathPreprints",
   "domain": "mathpreprints.org",
-  "generated_utc": "2026-12-27T02:56:20Z",
+  "generated_utc": "2026-12-27T03:16:18Z",
   "users": [
     {
       "username": "davegoel",
@@ -9,7 +9,7 @@
       "orcid": "0009-0008-7568-1943",
       "affiliation": "Independent",
       "hosting_mode": "hosted",
-      "paper_count": 534,
+      "paper_count": 535,
       "profile_path": "/u/davegoel/",
       "scholar_url": "https://scholar.google.com/citations?user=9O2t-MoAAAAJ",
       "arxiv_url": "https://arxiv.org/a/goel_d_2.html",
@@ -37,8 +37,172 @@
       "external_works": []
     }
   ],
-  "paper_count": 534,
+  "paper_count": 535,
   "papers": [
+    {
+      "master_id": "QLDCC.HDSVR",
+      "user": "davegoel",
+      "lifecycle_state": "ACTIVE",
+      "author": "Dave Goel",
+      "authors": [
+        {
+          "name": "Dave Goel",
+          "orcid": "0009-0008-7568-1943",
+          "handle": "davegoel"
+        }
+      ],
+      "orcid": "0009-0008-7568-1943",
+      "title": "No Misfit Strain, However Large, Can Stop Spinodal Decomposition in a Large Enough Free-Standing Crystal",
+      "abstract": "When a solid separates into two phases on one coherent crystal lattice, the misfit between the phases costs elastic energy. In an unbounded isotropic solid with equal misfit in all directions this energy depends only on the variance of the composition (Bitter, Crum, Cahn), and a large misfit can suppress spinodal decomposition altogether. We study finite bodies with a free surface, in three-dimensional linear elasticity with a misfit strain proportional to the composition. A composition that varies linearly in space costs no elastic energy, whatever the shape of the body and whatever its elastic constants. Therefore the misfit, however large, can raise the critical size for spinodal decomposition at most by a factor that depends only on the shape and on the gradient energy. For a ball with isotropic gradient energy the increase is at most 7.43 percent, and for isotropic elasticity and equal misfit in all directions we derive the exact equation for its threshold. In this isotropic case the strain cannot be removed completely, however: every two-phase pattern in a ball keeps at least the fraction 19(1 − ν)/(64(7 + 5ν)) of the Bitter–Crum energy, where ν is Poisson's ratio. The proof starts from an exact splitting of the isotropic energy on every bounded Lipschitz domain, by which only the harmonic part of the composition can relax at the surface. We determine this relaxation for half-spaces, balls and spherical cavities, prove bounds for anisotropic and two-phase crystals, and show for stiffness independent of composition that the uniform state attracts every energy-dissipating solution of the Cahn–Hilliard–Larché equations exponentially fast, if the second derivative of the chemical energy stays above the negative of the threshold at all admissible compositions. This work was done with the assistance of AI tools under the author's supervision and steer; the author takes full responsibility for all contents.",
+      "category": "Solid-State Materials Physics / Continuum Elasticity / Phase Transitions",
+      "discipline": "Physics & Science",
+      "latest_version": "MV1",
+      "version_count": 1,
+      "first_date": "2026-12-27T03:15:20Z",
+      "latest_date": "2026-12-27T03:15:20Z",
+      "published_date": "2026-12-27",
+      "pdf_url": "https://mathpreprints.org/QLDCC.HDSVR/v1.pdf",
+      "versions": [
+        {
+          "orig_version": "v1",
+          "version": "MV1",
+          "earliest_utc": "2026-12-27 03:15 UTC",
+          "earliest_utc_iso": "2026-12-27T03:15:20Z",
+          "earliest_source": "Zenodo",
+          "date": "2026-12-27",
+          "pdf_url": "https://mathpreprints.org/QLDCC.HDSVR/v1.pdf",
+          "lean4": false,
+          "lean4_status": "none",
+          "note": "",
+          "zenodo_record_id": "25673936",
+          "zenodo_url": "https://zenodo.org/records/25673936",
+          "github_tag": "",
+          "github_tag_url": "https://github.com/david44hello/paper_coherent_phase_separation_finite_solids",
+          "hexagon_status": "NONE",
+          "palomar_id": "",
+          "platforms": {
+            "mathfolio": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://mathpreprints.org/QLDCC.HDSVR/mv1/",
+              "utc": "2026-12-27 03:15 UTC",
+              "has_pdf": true
+            },
+            "github": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://github.com/david44hello/paper_coherent_phase_separation_finite_solids",
+              "tag": "",
+              "utc": ""
+            },
+            "zenodo": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://zenodo.org/records/25673936",
+              "record_id": "25673936",
+              "doi": "10.5281/zenodo.25673936",
+              "version": "v1",
+              "utc": "2026-12-27 03:15 UTC"
+            },
+            "hexagon": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "version": "",
+              "utc": ""
+            },
+            "palomar": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "utc": ""
+            }
+          },
+          "version_slug": "mv1",
+          "authors": [
+            {
+              "name": "Dave Goel",
+              "orcid": "0009-0008-7568-1943",
+              "handle": "davegoel"
+            }
+          ],
+          "pdf_sha256": "e60f0d87eab3ca92847bbb77a619d712ce18a3fc05f4852cbf6f4d6d306bcdce",
+          "pdf_bytes": 943556,
+          "proofs": {
+            "has_proofs": true,
+            "sha256sums_url": "https://mathpreprints.org/QLDCC.HDSVR/proofs/v1/SHA256SUMS.txt",
+            "tsr_url": "https://mathpreprints.org/QLDCC.HDSVR/proofs/v1/coherent_phase_separation_in_finite_solids_v1.pdf.tsr",
+            "tsr_sums_url": "https://mathpreprints.org/QLDCC.HDSVR/proofs/v1/SHA256SUMS.txt.tsr",
+            "ots_url": "https://mathpreprints.org/QLDCC.HDSVR/proofs/v1/coherent_phase_separation_in_finite_solids_v1.pdf.ots",
+            "ots_sums_url": "https://mathpreprints.org/QLDCC.HDSVR/proofs/v1/SHA256SUMS.txt.ots",
+            "proof_doc_url": "https://mathpreprints.org/QLDCC.HDSVR/proofs/v1/TIMESTAMP_PROOF.md",
+            "github_timestamps_url": "https://github.com/david44hello/paper_coherent_phase_separation_finite_solids/tree/main/timestamps/v1",
+            "files": [
+              "SHA256SUMS.txt",
+              "SHA256SUMS.txt.ots",
+              "SHA256SUMS.txt.tsr",
+              "TIMESTAMP_PROOF.md",
+              "TIMESTAMP_PROOF.txt",
+              "coherent_phase_separation_in_finite_solids_v1.pdf.ots",
+              "coherent_phase_separation_in_finite_solids_v1.pdf.tsr"
+            ]
+          }
+        }
+      ],
+      "mirrors": {
+        "master": {
+          "version": "MV1",
+          "url": "https://mathfolio.org/QLDCC.HDSVR",
+          "status": "Master",
+          "pdf_url": "https://mathpreprints.org/QLDCC.HDSVR/v1.pdf"
+        },
+        "zenodo": {
+          "version": "MV1",
+          "doi": "10.5281/zenodo.25673935",
+          "record_id": "25673936",
+          "url": "https://doi.org/10.5281/zenodo.25673935",
+          "status": "Live (MV1)"
+        },
+        "github": {
+          "repo": "david44hello/paper_coherent_phase_separation_finite_solids",
+          "version": "MV1",
+          "tag": "MV1",
+          "url": "https://github.com/david44hello/paper_coherent_phase_separation_finite_solids",
+          "status": "Live (MV1)"
+        },
+        "hexagon": {
+          "id": "",
+          "version": "",
+          "url": "",
+          "status": "Not on Hexagon"
+        },
+        "palomar": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "arxiv": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "lean4": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "summary": "",
+          "url": ""
+        },
+        "lean": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "url": ""
+        }
+      }
+    },
     {
       "master_id": "LWDDW.XSPQS",
       "user": "davegoel",
