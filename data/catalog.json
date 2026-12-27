@@ -1,7 +1,7 @@
 {
   "site_name": "MathPreprints",
   "domain": "mathpreprints.org",
-  "generated_utc": "2026-12-27T23:26:52Z",
+  "generated_utc": "2026-12-27T23:57:13Z",
   "users": [
     {
       "username": "davegoel",
@@ -9,7 +9,7 @@
       "orcid": "0009-0008-7568-1943",
       "affiliation": "Independent",
       "hosting_mode": "hosted",
-      "paper_count": 566,
+      "paper_count": 567,
       "profile_path": "/u/davegoel/",
       "scholar_url": "https://scholar.google.com/citations?user=9O2t-MoAAAAJ",
       "arxiv_url": "https://arxiv.org/a/goel_d_2.html",
@@ -37,8 +37,172 @@
       "external_works": []
     }
   ],
-  "paper_count": 566,
+  "paper_count": 567,
   "papers": [
+    {
+      "master_id": "XLTPZ.CMCLQ",
+      "user": "davegoel",
+      "lifecycle_state": "ACTIVE",
+      "author": "Dave Goel",
+      "authors": [
+        {
+          "name": "Dave Goel",
+          "orcid": "0009-0008-7568-1943",
+          "handle": "davegoel"
+        }
+      ],
+      "orcid": "0009-0008-7568-1943",
+      "title": "Pressure-Stable 3D Hanging Drops Strictly Beat Tate's 1864 Law and Hydrophobic Cylindrical Pores Obey Path-Independent Wetting-Barrier Bounds",
+      "abstract": "Equilibrium capillary phenomena—superomniphobic breakthrough, Cassie-to-Wenzel barriers, sessile and pendant drops, capillary bridges, and droplet pinning—obey the three-dimensional Gauss–Capillary functional, yet classical criteria assume axial symmetry, small slopes, or heuristic pathways. We prove five non-perturbative three-dimensional variational and stability theorems without symmetry or small-slope assumptions (with exact regularity and domain hypotheses stated in Theorems 1–5). First, for $C^2$ menisci trapping gas pockets at $p_{\\mathrm{top}}>0$ under smooth-facet or two-facet-ridge contact-point admissibility, we prove non-graph overhang necessity ($\\sup_\\Sigma(\\theta_Y^+ + \\psi_+) > \\pi$), a universal horizontal-projection traction bound ($|(\\mathbf{m}_M\\cdot\\mathbf{e}_z)\\,ds| \\le d\\sigma_{xy}$) giving sharp local Tier II–III smooth-facet ceilings at $g=0$, and a rigid-transport pore-throat ceiling ($\\Delta p \\le 2\\gamma/R_{\\mathrm{throat}}$ at $g=0$ with prescribed liquid and gas reservoirs). Second, at $g=0$ in vertical cylindrical pores $D_0\\times(-H,0)$ with hydrophobic floors ($\\theta_b\\in[\\pi/2,\\pi]$, proved sharp by a two-wedge counterexample), BV vertical rearrangement, Bregman calibration around a regular pinned meniscus ($\\delta_{\\mathrm{pin}}\\ge 0$), and coarea reduction prove three-dimensional floor-free ($a_B=0$) Cassie uniqueness ($\\theta_w\\in(\\pi/2,\\pi]$, $0\\le\\Delta p<\\Delta p_{\\mathrm{crit}}$, $d_{\\max}<H$), a path-independent one-dimensional Beltrami minimax floor on the three-dimensional nucleation barrier ($\\theta_w\\in[\\pi/2,\\pi]$), and conditional strict barrier positivity $\\Delta E^\\ddagger>0$ under $\\theta_w\\in(\\pi/2,\\pi]$, $0\\le\\Delta p<\\Delta p_{\\mathrm{crit}}$, $h_C\\in W^{1,\\infty}$ ($\\delta_{\\mathrm{pin}}\\ge 0$), and positive floor clearance. Third, on homogeneous flat plates with free contact lines (the vertical virial holding pinned or patterned), we prove all-Bond-number three-dimensional sessile equipartition $U_{\\mathrm{grav}}=\\mathcal{F}_{\\mathrm{cap}}-\\frac{3}{2}\\gamma\\int_M(1-\\nu_z^2)\\,d\\mathcal{H}^2<\\mathcal{F}_{\\mathrm{cap}}$, with $U_{\\mathrm{grav}}/\\mathcal{F}_{\\mathrm{cap}}\\to 1$ and...",
+      "category": "Soft Matter / Fluid Dynamics / Capillary Free-Boundary Physics / Geometric Calculus of Variations",
+      "discipline": "Physics & Science",
+      "latest_version": "MV1",
+      "version_count": 1,
+      "first_date": "2026-12-27T23:55:26Z",
+      "latest_date": "2026-12-27T23:55:26Z",
+      "published_date": "2026-12-27",
+      "pdf_url": "https://mathpreprints.org/XLTPZ.CMCLQ/v1.pdf",
+      "versions": [
+        {
+          "orig_version": "v1",
+          "version": "MV1",
+          "earliest_utc": "2026-12-27 23:55 UTC",
+          "earliest_utc_iso": "2026-12-27T23:55:26Z",
+          "earliest_source": "Zenodo",
+          "date": "2026-12-27",
+          "pdf_url": "https://mathpreprints.org/XLTPZ.CMCLQ/v1.pdf",
+          "lean4": false,
+          "lean4_status": "none",
+          "note": "",
+          "zenodo_record_id": "25700491",
+          "zenodo_url": "https://zenodo.org/records/25700491",
+          "github_tag": "",
+          "github_tag_url": "https://github.com/david44hello/paper_capillary_wetting_laws",
+          "hexagon_status": "NONE",
+          "palomar_id": "",
+          "platforms": {
+            "mathfolio": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://mathpreprints.org/XLTPZ.CMCLQ/mv1/",
+              "utc": "2026-12-27 23:56 UTC",
+              "has_pdf": true
+            },
+            "github": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://github.com/david44hello/paper_capillary_wetting_laws",
+              "tag": "",
+              "utc": ""
+            },
+            "zenodo": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://zenodo.org/records/25700491",
+              "record_id": "25700491",
+              "doi": "10.5281/zenodo.25700491",
+              "version": "v1",
+              "utc": "2026-12-27 23:55 UTC"
+            },
+            "hexagon": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "version": "",
+              "utc": ""
+            },
+            "palomar": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "utc": ""
+            }
+          },
+          "version_slug": "mv1",
+          "authors": [
+            {
+              "name": "Dave Goel",
+              "orcid": "0009-0008-7568-1943",
+              "handle": "davegoel"
+            }
+          ],
+          "pdf_sha256": "d804a5004108ff433d70c1f52689298c15869ca25d7fa47af25e4d73a9c0e6e6",
+          "pdf_bytes": 1089312,
+          "proofs": {
+            "has_proofs": true,
+            "sha256sums_url": "https://mathpreprints.org/XLTPZ.CMCLQ/proofs/v1/SHA256SUMS.txt",
+            "tsr_url": "https://mathpreprints.org/XLTPZ.CMCLQ/proofs/v1/capillary_wetting_laws_v1.pdf.tsr",
+            "tsr_sums_url": "https://mathpreprints.org/XLTPZ.CMCLQ/proofs/v1/SHA256SUMS.txt.tsr",
+            "ots_url": "https://mathpreprints.org/XLTPZ.CMCLQ/proofs/v1/capillary_wetting_laws_v1.pdf.ots",
+            "ots_sums_url": "https://mathpreprints.org/XLTPZ.CMCLQ/proofs/v1/SHA256SUMS.txt.ots",
+            "proof_doc_url": "https://mathpreprints.org/XLTPZ.CMCLQ/proofs/v1/TIMESTAMP_PROOF.md",
+            "github_timestamps_url": "https://github.com/david44hello/paper_capillary_wetting_laws/tree/main/timestamps/v1",
+            "files": [
+              "SHA256SUMS.txt",
+              "SHA256SUMS.txt.ots",
+              "SHA256SUMS.txt.tsr",
+              "TIMESTAMP_PROOF.md",
+              "TIMESTAMP_PROOF.txt",
+              "capillary_wetting_laws_v1.pdf.ots",
+              "capillary_wetting_laws_v1.pdf.tsr"
+            ]
+          }
+        }
+      ],
+      "mirrors": {
+        "master": {
+          "version": "MV1",
+          "url": "https://mathfolio.org/XLTPZ.CMCLQ",
+          "status": "Master",
+          "pdf_url": "https://mathpreprints.org/XLTPZ.CMCLQ/v1.pdf"
+        },
+        "zenodo": {
+          "version": "MV1",
+          "doi": "10.5281/zenodo.25700490",
+          "record_id": "25700491",
+          "url": "https://doi.org/10.5281/zenodo.25700490",
+          "status": "Live (MV1)"
+        },
+        "github": {
+          "repo": "david44hello/paper_capillary_wetting_laws",
+          "version": "MV1",
+          "tag": "MV1",
+          "url": "https://github.com/david44hello/paper_capillary_wetting_laws",
+          "status": "Live (MV1)"
+        },
+        "hexagon": {
+          "id": "",
+          "version": "",
+          "url": "",
+          "status": "Not on Hexagon"
+        },
+        "palomar": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "arxiv": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "lean4": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "summary": "",
+          "url": ""
+        },
+        "lean": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "url": ""
+        }
+      }
+    },
     {
       "master_id": "RDFHQ.NCWTW",
       "user": "davegoel",
@@ -2523,16 +2687,103 @@
       ],
       "orcid": "0009-0008-7568-1943",
       "title": "Exact Speed and Switching Limits Survive Even When 3D Magnetic Patterns Deform",
-      "abstract": "We prove five exact, ansatz-free dynamical inequalities for the three-dimensional Landau–Lifshitz–Gilbert (LLG) equation across domain walls, deforming skyrmions, finite-time magnetization switching, and two-sublattice ferrimagnets, all from one geometric framework pairing exact translation, spin-rotation, and topological conservation identities with complex-structure Bessel and 3 × 3 Hermitian Gram–Schur inequalities on the sphere tangent bundle. First, on laterally periodic films with equal-energy equilibrium endpoints and finite excess energy, a completed-square mobility floor retains the Pontryagin phase-slip flux P_top under pure constant axial fields H_z > 0 (bounding energy-shifted velocity on finite windows and long-time velocity for global solutions with sublinear energy change) and proves the conditional implication that vanishing mean Pontryagin flux forces vanishing mean dissipation and velocity under longitudinal pure adiabatic spin-transfer torque (u = u_x e_x, finite mean width). Second, an all-field-strength quadratic torque-capacity velocity envelope paired with the sharp demagnetizing operator norm ‖P_∇ − (1/2)I‖ = 1/2 bounds the in-plane nonlocal stray-field torque universally by (1/2) μ_0 M_s^2 ∫ (1 − m_z^2) d³x (asymptotically sharp as h/Δ → ∞ in perpendicular-anisotropy slabs and in thin in-plane easy-axis films), classifies the interior-L² surface-charge cross-term (approaching ln 2 along a thick twisted-wall family), and gives exact 3D interfacial and bulk Dzyaloshinskii–Moriya torque ceilings. Third, on R² × (−h/2, h/2) or T² × (−h/2, h/2), a 3 × 3 Hermitian Gram–Schur inequality bounds velocity and dissipation for charged skyrmions (Q ≠ 0, via seam-free unfolded guiding-center velocity) and neutral textures (Q = 0, via pseudoinverse Schur splitting), enforces no-stall motion and mandatory Hall deflection for unpinned Q ≠ 0 skyrmions under nonzero planar pure adiabatic STT with static uniform field and vanishing total excess-energy rate, and yields √(|tan θ_1 tan θ_2|) ≤ 1/α for steady rigid force-driven motion (Q ≠ 0) along principal axes of a common dissipation tensor. Fourth, for field-only dynamics on any bounded 3D inhomogeneous...",
+      "abstract": "We prove five exact, ansatz-free dynamical inequalities for the three-dimensional Landau–Lifshitz–Gilbert (LLG) equation across domain walls, deforming skyrmions, finite-time magnetization switching, and two-sublattice ferrimagnets, all from one geometric framework pairing exact translation, spin-rotation, and topological conservation identities with complex-structure Bessel and 3 × 3 Hermitian Gram–Schur inequalities on the sphere tangent bundle. First, on laterally periodic films with equal-energy equilibrium endpoints and finite excess energy, a completed-square mobility floor retains the Pontryagin phase-slip flux P_top under pure constant axial fields H_z > 0 (bounding energy-shifted velocity on finite windows and long-time velocity for global solutions with sublinear energy change) and proves the conditional implication that vanishing mean Pontryagin flux forces vanishing mean dissipation and velocity under longitudinal pure adiabatic spin-transfer torque (u = u_x e_x, finite mean width). Second, an all-field-strength quadratic velocity envelope paired with the sharp demagnetizing operator norm ‖P_∇ − (1/2)I‖ = 1/2 bounds the transverse nonlocal stray-field torque universally by (1/2) μ_0 M_s^2 ∫ (1 − m_a^2) d³x for the chosen easy axis a (a = z in thick perpendicular-axis slabs as h/Δ → ∞; a = y in thin in-plane-axis films, both asymptotically sharp), classifies the interior-L² surface-charge cross-term (whose normalized signed value for the specified twisted walls tends to ln 2 as twist scale δ → 0⁺ first, then h/Δ → ∞), and gives exact 3D interfacial and bulk Dzyaloshinskii–Moriya torque ceilings. Third, on R² × (−h/2, h/2) or T² × (−h/2, h/2), a 3 × 3 Hermitian Gram–Schur inequality bounds guiding-center velocity and dissipation for charged skyrmions (Q ≠ 0, unfolded guiding-center velocity) and controls correlations and dissipation for neutral textures (Q = 0, pseudoinverse Schur splitting); with α > 0, nonzero planar pure adiabatic STT (u = (u_x, u_y, 0)), static uniform field, and the stated common limits and energy condition, an unpinned Q ≠ 0 skyrmion's limiting mean velocity cannot vanish or align with u (no-stall and mandatory Hall...",
       "category": "Condensed Matter / Micromagnetics / Spintronics / Mathematical Physics",
       "discipline": "Physics & Science",
-      "latest_version": "MV1",
-      "version_count": 1,
+      "latest_version": "MV2",
+      "version_count": 2,
       "first_date": "2026-12-27T13:15:35Z",
-      "latest_date": "2026-12-27T13:15:35Z",
+      "latest_date": "2026-12-27T23:55:25Z",
       "published_date": "2026-12-27",
-      "pdf_url": "https://mathpreprints.org/KGCHQ.PSPMZ/v1.pdf",
+      "pdf_url": "https://mathpreprints.org/KGCHQ.PSPMZ/v2.pdf",
       "versions": [
+        {
+          "orig_version": "v2",
+          "version": "MV2",
+          "earliest_utc": "2026-12-27 23:55 UTC",
+          "earliest_utc_iso": "2026-12-27T23:55:25Z",
+          "earliest_source": "Zenodo",
+          "date": "2026-12-27",
+          "pdf_url": "https://mathpreprints.org/KGCHQ.PSPMZ/v2.pdf",
+          "lean4": true,
+          "lean4_status": "verified",
+          "note": "",
+          "zenodo_record_id": "25700618",
+          "zenodo_url": "https://zenodo.org/records/25700618",
+          "github_tag": "v2",
+          "github_tag_url": "https://github.com/david44hello/paper_micromagnetic_dynamics_law/tree/v2",
+          "hexagon_status": "NONE",
+          "palomar_id": "",
+          "platforms": {
+            "mathfolio": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://mathpreprints.org/KGCHQ.PSPMZ/mv2/",
+              "utc": "2026-12-27 23:55 UTC",
+              "has_pdf": true
+            },
+            "github": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://github.com/david44hello/paper_micromagnetic_dynamics_law/tree/v2",
+              "tag": "v2",
+              "utc": ""
+            },
+            "zenodo": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://zenodo.org/records/25700618",
+              "record_id": "25700618",
+              "doi": "10.5281/zenodo.25700618",
+              "version": "v2",
+              "utc": "2026-12-27 23:55 UTC"
+            },
+            "hexagon": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "version": "",
+              "utc": ""
+            },
+            "palomar": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "utc": ""
+            }
+          },
+          "version_slug": "mv2",
+          "authors": [
+            {
+              "name": "Dave Goel",
+              "orcid": "0009-0008-7568-1943",
+              "handle": "davegoel"
+            }
+          ],
+          "pdf_sha256": "5aa0ab49c3a37a0572174a63ea8f5a1396361a6413add35ff4ea3037c8ec6f0c",
+          "pdf_bytes": 1034575,
+          "proofs": {
+            "has_proofs": true,
+            "sha256sums_url": "https://mathpreprints.org/KGCHQ.PSPMZ/proofs/v2/SHA256SUMS.txt",
+            "tsr_url": "https://mathpreprints.org/KGCHQ.PSPMZ/proofs/v2/micromagnetic_dynamics_law_v2.pdf.tsr",
+            "tsr_sums_url": "https://mathpreprints.org/KGCHQ.PSPMZ/proofs/v2/SHA256SUMS.txt.tsr",
+            "ots_url": "https://mathpreprints.org/KGCHQ.PSPMZ/proofs/v2/micromagnetic_dynamics_law_v2.pdf.ots",
+            "ots_sums_url": "https://mathpreprints.org/KGCHQ.PSPMZ/proofs/v2/SHA256SUMS.txt.ots",
+            "proof_doc_url": "https://mathpreprints.org/KGCHQ.PSPMZ/proofs/v2/TIMESTAMP_PROOF.md",
+            "github_timestamps_url": "https://github.com/david44hello/paper_micromagnetic_dynamics_law/tree/main/timestamps/v2",
+            "files": [
+              "SHA256SUMS.txt",
+              "SHA256SUMS.txt.ots",
+              "SHA256SUMS.txt.tsr",
+              "TIMESTAMP_PROOF.md",
+              "TIMESTAMP_PROOF.txt",
+              "micromagnetic_dynamics_law_v2.pdf.ots",
+              "micromagnetic_dynamics_law_v2.pdf.tsr"
+            ]
+          }
+        },
         {
           "orig_version": "v1",
           "version": "MV1",
@@ -2623,24 +2874,24 @@
       ],
       "mirrors": {
         "master": {
-          "version": "MV1",
+          "version": "MV2",
           "url": "https://mathfolio.org/KGCHQ.PSPMZ",
           "status": "Master",
-          "pdf_url": "https://mathpreprints.org/KGCHQ.PSPMZ/v1.pdf"
+          "pdf_url": "https://mathpreprints.org/KGCHQ.PSPMZ/v2.pdf"
         },
         "zenodo": {
-          "version": "MV1",
+          "version": "MV2",
           "doi": "10.5281/zenodo.25686367",
-          "record_id": "25686368",
+          "record_id": "25700618",
           "url": "https://doi.org/10.5281/zenodo.25686367",
-          "status": "Live (MV1)"
+          "status": "Live (MV2)"
         },
         "github": {
           "repo": "david44hello/paper_micromagnetic_dynamics_law",
-          "version": "MV1",
-          "tag": "MV1",
+          "version": "MV2",
+          "tag": "v2",
           "url": "https://github.com/david44hello/paper_micromagnetic_dynamics_law",
-          "status": "Live (MV1)"
+          "status": "Live (MV2)"
         },
         "hexagon": {
           "id": "",
@@ -20192,7 +20443,7 @@
           "zenodo_url": "https://zenodo.org/records/25697063",
           "github_tag": "v3",
           "github_tag_url": "https://github.com/david44hello/paper_3d_pipe_poiseuille_stability/tree/v3",
-          "hexagon_status": "NONE",
+          "hexagon_status": "QUEUED",
           "palomar_id": "",
           "platforms": {
             "mathfolio": {
@@ -20220,7 +20471,7 @@
             },
             "hexagon": {
               "present": false,
-              "status": "NONE",
+              "status": "QUEUED",
               "url": "",
               "id": "",
               "version": "",
@@ -26181,16 +26432,103 @@
       ],
       "orcid": "0009-0008-7568-1943",
       "title": "Ordered 3D Ising Magnets Become a Gapped Quantum Field Theory Made Only of Particles",
-      "abstract": "Whether the zero-field ordered phases of the nearest-neighbor Ising model on ℤ3 have a gapped scaling limit made only of particles as temperature T approaches the critical temperature Tc from below has remained open. Using the energy-response length scale and critical spin normalization, we prove that the plus phase converges without passing to subsequences to a Euclidean-invariant, reflection-positive field with positive mean whose (2+1)-dimensional relativistic quantum field theory has one vacuum and a mass gap m ∈ (0, ∞); the minus phase reverses the field sign. Near Tc, we prove exponential decay of plus- and minus-phase truncated pair correlations uniformly at that scale, comparability of the correlation length to it, and regular variation as T ↑ Tc of the spontaneous magnetization and pure-phase susceptibility. We prove asymptotic completeness at all energies, with a unitary scattering matrix, a particle of mass m, and mass accumulation only at multi-particle sums. Together with earlier results above Tc at zero field and for nonzero rescaled fields, this proves completeness for the massive scaling limits of all translation-invariant pure states of this model at zero field or nonzero rescaled field. This work was done with the assistance of AI tools under the author's supervision and steer; the author takes full responsibility for all contents.",
+      "abstract": "Whether the zero-field ordered phases of the nearest-neighbor Ising model on Z^3 have a gapped scaling limit made only of particles as temperature T approaches the critical temperature T_c from below has remained open. Using the energy-response length scale and critical spin normalization, we prove that the plus phase converges without passing to subsequences to a Euclidean-invariant, reflection-positive field with positive mean whose (2+1)-dimensional relativistic quantum field theory has one vacuum and a mass gap m in (0, infinity); the minus phase reverses the field sign. Near T_c, we prove exponential decay of plus- and minus-phase truncated pair correlations uniformly at that scale, comparability of the correlation length to it, and regular variation as T approaches T_c from below of the spontaneous magnetization and pure-phase susceptibility. We prove asymptotic completeness at all energies, with a unitary scattering matrix, a particle of mass m, and mass accumulation only at multi-particle sums. Together with earlier results for T > T_c at zero field and for nonzero rescaled fields, this proves completeness for the massive scaling limits of all translation-invariant pure states of this model at zero field or nonzero rescaled field. Lean source link (when available): https://github.com/david44hello/paper_3d-ising-ordered-phase-mass-gap/tree/main/lean This work was done with the assistance of AI tools under the author's supervision and steer; the author takes full responsibility for all contents.",
       "category": "Mathematics",
       "discipline": "Mathematics",
-      "latest_version": "MV3",
-      "version_count": 3,
+      "latest_version": "MV4",
+      "version_count": 4,
       "first_date": "2026-12-24T15:32:20Z",
-      "latest_date": "2026-12-25T10:20:15Z",
+      "latest_date": "2026-12-27T23:50:25Z",
       "published_date": "2026-12-24",
-      "pdf_url": "https://mathpreprints.org/LSQHQ.RCZLB/v3.pdf",
+      "pdf_url": "https://mathpreprints.org/LSQHQ.RCZLB/v4.pdf",
       "versions": [
+        {
+          "orig_version": "v4",
+          "version": "MV4",
+          "earliest_utc": "2026-12-27 23:50 UTC",
+          "earliest_utc_iso": "2026-12-27T23:50:25Z",
+          "earliest_source": "Zenodo",
+          "date": "2026-12-27",
+          "pdf_url": "https://mathpreprints.org/LSQHQ.RCZLB/v4.pdf",
+          "lean4": true,
+          "lean4_status": "partial",
+          "note": "",
+          "zenodo_record_id": "25700544",
+          "zenodo_url": "https://zenodo.org/records/25700544",
+          "github_tag": "v4",
+          "github_tag_url": "https://github.com/david44hello/paper_3d-ising-ordered-phase-mass-gap/tree/v4",
+          "hexagon_status": "QUEUED",
+          "palomar_id": "",
+          "platforms": {
+            "mathfolio": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://mathpreprints.org/LSQHQ.RCZLB/mv4/",
+              "utc": "2026-12-27 23:50 UTC",
+              "has_pdf": true
+            },
+            "github": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://github.com/david44hello/paper_3d-ising-ordered-phase-mass-gap/tree/v4",
+              "tag": "v4",
+              "utc": ""
+            },
+            "zenodo": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://zenodo.org/records/25700544",
+              "record_id": "25700544",
+              "doi": "10.5281/zenodo.25700544",
+              "version": "v4",
+              "utc": "2026-12-27 23:50 UTC"
+            },
+            "hexagon": {
+              "present": false,
+              "status": "QUEUED",
+              "url": "",
+              "id": "",
+              "version": "",
+              "utc": ""
+            },
+            "palomar": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "utc": ""
+            }
+          },
+          "version_slug": "mv4",
+          "authors": [
+            {
+              "name": "Dave Goel",
+              "orcid": "0009-0008-7568-1943",
+              "handle": "davegoel"
+            }
+          ],
+          "pdf_sha256": "0afa076da488e6a9826265debc6158dc73b4c564ecf39605acbf6e1224d40280",
+          "pdf_bytes": 1270410,
+          "proofs": {
+            "has_proofs": true,
+            "sha256sums_url": "https://mathpreprints.org/LSQHQ.RCZLB/proofs/v4/SHA256SUMS.txt",
+            "tsr_url": "https://mathpreprints.org/LSQHQ.RCZLB/proofs/v4/3d_ising_ordered_phase_mass_gap_v4.pdf.tsr",
+            "tsr_sums_url": "https://mathpreprints.org/LSQHQ.RCZLB/proofs/v4/SHA256SUMS.txt.tsr",
+            "ots_url": "https://mathpreprints.org/LSQHQ.RCZLB/proofs/v4/3d_ising_ordered_phase_mass_gap_v4.pdf.ots",
+            "ots_sums_url": "https://mathpreprints.org/LSQHQ.RCZLB/proofs/v4/SHA256SUMS.txt.ots",
+            "proof_doc_url": "https://mathpreprints.org/LSQHQ.RCZLB/proofs/v4/TIMESTAMP_PROOF.md",
+            "github_timestamps_url": "https://github.com/david44hello/paper_3d-ising-ordered-phase-mass-gap/tree/main/timestamps/v4",
+            "files": [
+              "3d_ising_ordered_phase_mass_gap_v4.pdf.ots",
+              "3d_ising_ordered_phase_mass_gap_v4.pdf.tsr",
+              "SHA256SUMS.txt",
+              "SHA256SUMS.txt.ots",
+              "SHA256SUMS.txt.tsr",
+              "TIMESTAMP_PROOF.md",
+              "TIMESTAMP_PROOF.txt"
+            ]
+          }
+        },
         {
           "orig_version": "v3",
           "version": "MV3",
@@ -26198,9 +26536,9 @@
           "earliest_utc_iso": "2026-12-25T10:20:15Z",
           "earliest_source": "Zenodo",
           "date": "2026-12-25",
-          "pdf_url": "https://mathpreprints.org/LSQHQ.RCZLB/v3.pdf",
-          "lean4": true,
-          "lean4_status": "partial",
+          "pdf_url": "https://zenodo.org/records/25626609/files/3d_ising_ordered_phase_mass_gap_v3.pdf",
+          "lean4": false,
+          "lean4_status": "none",
           "note": "",
           "zenodo_record_id": "25626609",
           "zenodo_url": "https://zenodo.org/records/25626609",
@@ -26372,7 +26710,7 @@
           "earliest_utc_iso": "2026-12-24T15:32:20Z",
           "earliest_source": "Zenodo",
           "date": "2026-12-24",
-          "pdf_url": "https://zenodo.org/records/25605183/files/3d_ising_ordered_phase_mass_gap_v1.pdf",
+          "pdf_url": "https://mathpreprints.org/LSQHQ.RCZLB/v1.pdf",
           "lean4": false,
           "lean4_status": "none",
           "note": "",
@@ -26455,24 +26793,24 @@
       ],
       "mirrors": {
         "master": {
-          "version": "MV3",
+          "version": "MV4",
           "url": "https://mathfolio.org/LSQHQ.RCZLB",
           "status": "Master",
-          "pdf_url": "https://mathpreprints.org/LSQHQ.RCZLB/v3.pdf"
+          "pdf_url": "https://mathpreprints.org/LSQHQ.RCZLB/v4.pdf"
         },
         "zenodo": {
-          "version": "MV3",
+          "version": "MV4",
           "doi": "10.5281/zenodo.25605182",
-          "record_id": "25626609",
+          "record_id": "25700544",
           "url": "https://doi.org/10.5281/zenodo.25605182",
-          "status": "Live (MV3)"
+          "status": "Live (MV4)"
         },
         "github": {
           "repo": "david44hello/paper_3d-ising-ordered-phase-mass-gap",
-          "version": "MV3",
-          "tag": "v3",
+          "version": "MV4",
+          "tag": "v4",
           "url": "https://github.com/david44hello/paper_3d-ising-ordered-phase-mass-gap",
-          "status": "Live (MV3)"
+          "status": "Live (MV4)"
         },
         "hexagon": {
           "id": "",
