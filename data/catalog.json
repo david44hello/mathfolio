@@ -1,7 +1,7 @@
 {
   "site_name": "MathPreprints",
   "domain": "mathpreprints.org",
-  "generated_utc": "2026-12-27T08:45:40Z",
+  "generated_utc": "2026-12-27T09:03:18Z",
   "users": [
     {
       "username": "davegoel",
@@ -44335,7 +44335,7 @@
           "zenodo_url": "https://zenodo.org/records/25679703",
           "github_tag": "v4",
           "github_tag_url": "https://github.com/david44hello/paper_mixed-hodge-zilber-pink-conjecture/tree/v4",
-          "hexagon_status": "NONE",
+          "hexagon_status": "QUEUED",
           "palomar_id": "",
           "platforms": {
             "mathfolio": {
@@ -44363,7 +44363,7 @@
             },
             "hexagon": {
               "present": false,
-              "status": "NONE",
+              "status": "QUEUED",
               "url": "",
               "id": "",
               "version": "",
@@ -44588,7 +44588,7 @@
           "earliest_utc_iso": "2026-12-20T09:38:06Z",
           "earliest_source": "Zenodo",
           "date": "2026-12-20",
-          "pdf_url": "https://mathpreprints.org/POSZE.ZJPBV/v1.pdf",
+          "pdf_url": "https://zenodo.org/records/25445789/files/paper_194_v1.pdf",
           "lean4": false,
           "lean4_status": "none",
           "note": "",
@@ -47109,7 +47109,7 @@
       "first_date": "2026-12-20T05:56:05Z",
       "latest_date": "2026-12-27T08:45:20Z",
       "published_date": "2026-12-20",
-      "pdf_url": "https://mathpreprints.org/AAOIO.BKZWW/v1.pdf",
+      "pdf_url": "https://mathpreprints.org/AAOIO.BKZWW/v3.pdf",
       "versions": [
         {
           "orig_version": "v3",
@@ -47118,7 +47118,7 @@
           "earliest_utc_iso": "2026-12-27T08:45:20Z",
           "earliest_source": "Zenodo",
           "date": "2026-12-27",
-          "pdf_url": "https://mathpreprints.org/AAOIO.BKZWW/v1.pdf",
+          "pdf_url": "https://mathpreprints.org/AAOIO.BKZWW/v3.pdf",
           "lean4": true,
           "lean4_status": "partial",
           "note": "",
@@ -47126,7 +47126,7 @@
           "zenodo_url": "https://zenodo.org/records/25679717",
           "github_tag": "v3",
           "github_tag_url": "https://github.com/david44hello/paper_3d-anderson-uniform-disorder-wigner-dyson/tree/v3",
-          "hexagon_status": "NONE",
+          "hexagon_status": "QUEUED",
           "palomar_id": "",
           "platforms": {
             "mathfolio": {
@@ -47154,7 +47154,7 @@
             },
             "hexagon": {
               "present": false,
-              "status": "NONE",
+              "status": "QUEUED",
               "url": "",
               "id": "",
               "version": "",
@@ -47176,8 +47176,8 @@
               "handle": "davegoel"
             }
           ],
-          "pdf_sha256": "27db182c2fe246b558007d66121e7ee18d75a73ed6312bd048b8a7e8bbb8b279",
-          "pdf_bytes": 522556,
+          "pdf_sha256": "c6577889cbadaa3743c629c48483c9007a67947186aa8868d3396cf56c98856e",
+          "pdf_bytes": 621651,
           "proofs": {
             "has_proofs": false
           }
@@ -47189,7 +47189,7 @@
           "earliest_utc_iso": "2026-12-20T12:21:40Z",
           "earliest_source": "Zenodo",
           "date": "2026-12-20",
-          "pdf_url": "https://mathpreprints.org/AAOIO.BKZWW/v2.pdf",
+          "pdf_url": "https://zenodo.org/records/25448798/files/paper_184_v2.pdf",
           "lean4": false,
           "lean4_status": "none",
           "note": "",
@@ -47362,7 +47362,7 @@
           "version": "MV3",
           "url": "https://mathfolio.org/AAOIO.BKZWW",
           "status": "Master",
-          "pdf_url": "https://mathpreprints.org/AAOIO.BKZWW/v1.pdf"
+          "pdf_url": "https://mathpreprints.org/AAOIO.BKZWW/v3.pdf"
         },
         "zenodo": {
           "version": "MV3",
@@ -49963,16 +49963,103 @@
       ],
       "orcid": "0009-0008-7568-1943",
       "title": "Farrell-Jones Surgery Injectivity Proven for Every Discrete Group Away from Two",
-      "abstract": "For every discrete group G, the quadratic surgery assembly map from the family of virtually cyclic subgroups to the L-theory of ZG admits a spectrum retraction after inverting 2. Assembly followed by change of scalars to the real Banach group algebra l^1(G, R) is an equivalence at this localization. We also prove the completed comparison over the family of finite subgroups for l^1 crossed products with arbitrary real or complex G-C*-algebra coefficients. The proof uses Gu's integral Hermitian transfer; we identify the Bott multiplier, establish the clutching identity integrally, and keep the entire finite-subgroup diagram through real descent. In particular, for torsion-free groups we obtain split injectivity on periodic L-homology of BG, including odd torsion. The normal invariant of an orientation-preserving homotopy equivalence of closed connected oriented aspherical topological manifolds of dimension at least five has 2-primary order. Lean formalization forthcoming. This work was done overwhelmingly by AI models, under author's supervision and steer, variously using Anthropic's Claude, OpenAI's ChatGPT and Google's Gemini. The author assumes full responsibility for the correctness of this manuscript.",
+      "abstract": "For every discrete group G, the quadratic surgery assembly map from the family of virtually cyclic subgroups to the L-theory of ZG admits a spectrum retraction after inverting 2. Assembly followed by change of scalars to the real Banach group algebra l^1(G, R) is an equivalence at this localization. We also prove the completed comparison over the family of finite subgroups for l^1 crossed products with arbitrary real or complex G-C*-algebra coefficients. The proof uses Gu's integral Hermitian transfer; we identify the Bott multiplier, establish the clutching identity integrally, and keep the entire finite-subgroup diagram through real descent. In particular, for torsion-free groups we obtain split injectivity on periodic L-homology of BG, including odd torsion. The normal invariant of an orientation-preserving homotopy equivalence of closed connected oriented aspherical topological manifolds of dimension at least five has 2-primary order. Lean source link (when available): https://github.com/david44hello/paper_farrell-jones-surgery-injectivity-away-from-two/tree/main/lean This work was done with the assistance of AI tools under the author's supervision and steer; the author takes full responsibility for all contents.",
       "category": "Mathematics",
       "discipline": "Mathematics",
-      "latest_version": "MV3",
-      "version_count": 3,
+      "latest_version": "MV4",
+      "version_count": 4,
       "first_date": "2026-12-20T03:54:05Z",
-      "latest_date": "2026-12-24T14:00:13Z",
+      "latest_date": "2026-12-27T09:00:20Z",
       "published_date": "2026-12-20",
-      "pdf_url": "https://mathpreprints.org/NSJYZ.JWSLA/v3.pdf",
+      "pdf_url": "https://mathpreprints.org/NSJYZ.JWSLA/v4.pdf",
       "versions": [
+        {
+          "orig_version": "v4",
+          "version": "MV4",
+          "earliest_utc": "2026-12-27 09:00 UTC",
+          "earliest_utc_iso": "2026-12-27T09:00:20Z",
+          "earliest_source": "Zenodo",
+          "date": "2026-12-27",
+          "pdf_url": "https://mathpreprints.org/NSJYZ.JWSLA/v4.pdf",
+          "lean4": true,
+          "lean4_status": "partial",
+          "note": "",
+          "zenodo_record_id": "25679946",
+          "zenodo_url": "https://zenodo.org/records/25679946",
+          "github_tag": "v4",
+          "github_tag_url": "https://github.com/david44hello/paper_farrell-jones-surgery-injectivity-away-from-two/tree/v4",
+          "hexagon_status": "QUEUED",
+          "palomar_id": "",
+          "platforms": {
+            "mathfolio": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://mathpreprints.org/NSJYZ.JWSLA/mv4/",
+              "utc": "2026-12-27 09:00 UTC",
+              "has_pdf": true
+            },
+            "github": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://github.com/david44hello/paper_farrell-jones-surgery-injectivity-away-from-two/tree/v4",
+              "tag": "v4",
+              "utc": ""
+            },
+            "zenodo": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://zenodo.org/records/25679946",
+              "record_id": "25679946",
+              "doi": "10.5281/zenodo.25679946",
+              "version": "v4",
+              "utc": "2026-12-27 09:00 UTC"
+            },
+            "hexagon": {
+              "present": false,
+              "status": "QUEUED",
+              "url": "https://hexagonmath.org/2612.04025",
+              "id": "2612.04025",
+              "version": "",
+              "utc": ""
+            },
+            "palomar": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "utc": ""
+            }
+          },
+          "version_slug": "mv4",
+          "authors": [
+            {
+              "name": "Dave Goel",
+              "orcid": "0009-0008-7568-1943",
+              "handle": "davegoel"
+            }
+          ],
+          "pdf_sha256": "0b502c8efe5697dc4fdae69ca6c423023a1c5a49709318888207abcaa0bdb0d4",
+          "pdf_bytes": 449083,
+          "proofs": {
+            "has_proofs": true,
+            "sha256sums_url": "https://mathpreprints.org/NSJYZ.JWSLA/proofs/v4/SHA256SUMS.txt",
+            "tsr_url": "https://mathpreprints.org/NSJYZ.JWSLA/proofs/v4/farrell_jones_surgery_injectivity_away_from_two_v4.pdf.tsr",
+            "tsr_sums_url": "https://mathpreprints.org/NSJYZ.JWSLA/proofs/v4/SHA256SUMS.txt.tsr",
+            "ots_url": "https://mathpreprints.org/NSJYZ.JWSLA/proofs/v4/farrell_jones_surgery_injectivity_away_from_two_v4.pdf.ots",
+            "ots_sums_url": "https://mathpreprints.org/NSJYZ.JWSLA/proofs/v4/SHA256SUMS.txt.ots",
+            "proof_doc_url": "https://mathpreprints.org/NSJYZ.JWSLA/proofs/v4/TIMESTAMP_PROOF.md",
+            "github_timestamps_url": "https://github.com/david44hello/paper_farrell-jones-surgery-injectivity-away-from-two/tree/main/timestamps/v4",
+            "files": [
+              "SHA256SUMS.txt",
+              "SHA256SUMS.txt.ots",
+              "SHA256SUMS.txt.tsr",
+              "TIMESTAMP_PROOF.md",
+              "TIMESTAMP_PROOF.txt",
+              "farrell_jones_surgery_injectivity_away_from_two_v4.pdf.ots",
+              "farrell_jones_surgery_injectivity_away_from_two_v4.pdf.tsr"
+            ]
+          }
+        },
         {
           "orig_version": "v3",
           "version": "MV3",
@@ -49980,7 +50067,7 @@
           "earliest_utc_iso": "2026-12-24T14:00:13Z",
           "earliest_source": "Zenodo",
           "date": "2026-12-24",
-          "pdf_url": "https://mathpreprints.org/NSJYZ.JWSLA/v3.pdf",
+          "pdf_url": "https://zenodo.org/records/25603144/files/farrell_jones_surgery_injectivity_away_from_two_v3.pdf",
           "lean4": true,
           "lean4_status": "partial",
           "note": "",
@@ -50154,7 +50241,7 @@
           "earliest_utc_iso": "2026-12-20T03:54:05Z",
           "earliest_source": "Zenodo",
           "date": "2026-12-20",
-          "pdf_url": "https://zenodo.org/records/25437534/files/paper_209_v1.pdf",
+          "pdf_url": "https://mathpreprints.org/NSJYZ.JWSLA/v1.pdf",
           "lean4": false,
           "lean4_status": "none",
           "note": "",
@@ -50237,24 +50324,24 @@
       ],
       "mirrors": {
         "master": {
-          "version": "MV3",
+          "version": "MV4",
           "url": "https://mathfolio.org/NSJYZ.JWSLA",
           "status": "Master",
-          "pdf_url": "https://mathpreprints.org/NSJYZ.JWSLA/v3.pdf"
+          "pdf_url": "https://mathpreprints.org/NSJYZ.JWSLA/v4.pdf"
         },
         "zenodo": {
-          "version": "MV3",
+          "version": "MV4",
           "doi": "10.5281/zenodo.25437533",
-          "record_id": "25603144",
+          "record_id": "25679946",
           "url": "https://doi.org/10.5281/zenodo.25437533",
-          "status": "Live (MV3)"
+          "status": "Live (MV4)"
         },
         "github": {
           "repo": "david44hello/paper_farrell-jones-surgery-injectivity-away-from-two",
-          "version": "MV3",
-          "tag": "v3",
+          "version": "MV4",
+          "tag": "v4",
           "url": "https://github.com/david44hello/paper_farrell-jones-surgery-injectivity-away-from-two",
-          "status": "Live (MV3)"
+          "status": "Live (MV4)"
         },
         "hexagon": {
           "id": "2612.04025",
@@ -61134,16 +61221,87 @@
       ],
       "orcid": "0009-0008-7568-1943",
       "title": "Trace Zero Decides Strong Irreducibility and Full Adelic Image for Non-Self-Dual GL(3) and GL(4)",
-      "abstract": "Let π be a regular algebraic cuspidal automorphic representation of GL_n, with n = 3 or 4, over a totally real or CM field F, and suppose that π is not essentially self-dual. I prove a zero-trace dichotomy: either the good places at which the Frobenius trace vanishes have positive density and every attached Galois representation is induced from a proper open subgroup, or this density is zero and every attached Galois representation is strongly irreducible with connected derived group SL_n. In the second case I determine the simultaneous projective image of the closed commutator subgroup of G_F over the adjoint trace field: outside a finite set of rational primes it is the full product, over the places u of that field, of the integral points of the corresponding forms of PGL_n whose reductions lie in the image of the simply connected cover. At retained primes split completely in a sufficiently large coefficient field, the image on each standard lattice is SL_n(ℤ_ℓ).",
+      "abstract": "Let π be a regular algebraic cuspidal automorphic representation of GL_n, with n = 3 or 4, over a totally real or CM field F, and suppose that π is not essentially self-dual. I prove a zero-trace dichotomy: either the good places at which the Frobenius trace vanishes have positive density and every attached Galois representation is induced from a proper open subgroup, or this density is zero and every attached Galois representation is strongly irreducible with connected derived group SL_n. In the second case I determine the simultaneous projective image of the closed commutator subgroup of G_F over the adjoint trace field: outside a finite set of rational primes it is the full product, over the places u of that field, of the integral points of the corresponding forms of PGL_n whose reductions lie in the image of the simply connected cover. At retained primes split completely in a sufficiently large coefficient field, the image on each standard lattice is SL_n(ℤ_ℓ). Lean source link (when available): https://github.com/david44hello/paper_trace-zero-gl3-gl4-adelic-image/tree/main/lean This work was done with the assistance of AI tools under the author's supervision and steer; the author takes full responsibility for all contents.",
       "category": "Mathematics",
       "discipline": "Mathematics",
-      "latest_version": "MV1",
-      "version_count": 1,
+      "latest_version": "MV2",
+      "version_count": 2,
       "first_date": "2026-12-17T22:07:06Z",
-      "latest_date": "2026-12-17T22:07:06Z",
+      "latest_date": "2026-12-27T08:50:22Z",
       "published_date": "2026-12-17",
-      "pdf_url": "https://mathpreprints.org/XVVEI.LJSNV/v1.pdf",
+      "pdf_url": "https://mathpreprints.org/XVVEI.LJSNV/v2.pdf",
       "versions": [
+        {
+          "orig_version": "v2",
+          "version": "MV2",
+          "earliest_utc": "2026-12-27 08:50 UTC",
+          "earliest_utc_iso": "2026-12-27T08:50:22Z",
+          "earliest_source": "Zenodo",
+          "date": "2026-12-27",
+          "pdf_url": "https://mathpreprints.org/XVVEI.LJSNV/v2.pdf",
+          "lean4": true,
+          "lean4_status": "partial",
+          "note": "",
+          "zenodo_record_id": "25679724",
+          "zenodo_url": "https://zenodo.org/records/25679724",
+          "github_tag": "v2",
+          "github_tag_url": "https://github.com/david44hello/paper_trace-zero-gl3-gl4-adelic-image/tree/v2",
+          "hexagon_status": "QUEUED",
+          "palomar_id": "",
+          "platforms": {
+            "mathfolio": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://mathpreprints.org/XVVEI.LJSNV/mv2/",
+              "utc": "2026-12-27 08:50 UTC",
+              "has_pdf": true
+            },
+            "github": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://github.com/david44hello/paper_trace-zero-gl3-gl4-adelic-image/tree/v2",
+              "tag": "v2",
+              "utc": ""
+            },
+            "zenodo": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://zenodo.org/records/25679724",
+              "record_id": "25679724",
+              "doi": "10.5281/zenodo.25679724",
+              "version": "v2",
+              "utc": "2026-12-27 08:50 UTC"
+            },
+            "hexagon": {
+              "present": false,
+              "status": "QUEUED",
+              "url": "",
+              "id": "",
+              "version": "",
+              "utc": ""
+            },
+            "palomar": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "utc": ""
+            }
+          },
+          "version_slug": "mv2",
+          "authors": [
+            {
+              "name": "Dave Goel",
+              "orcid": "0009-0008-7568-1943",
+              "handle": "davegoel"
+            }
+          ],
+          "pdf_sha256": "29aa70360e0ca0ad6d29d7516571159ae81fc18fe604bfa3ea03453bba408b8d",
+          "pdf_bytes": 444371,
+          "proofs": {
+            "has_proofs": false
+          }
+        },
         {
           "orig_version": "v1",
           "version": "MV1",
@@ -61152,8 +61310,8 @@
           "earliest_source": "Zenodo",
           "date": "2026-12-17",
           "pdf_url": "https://mathpreprints.org/XVVEI.LJSNV/v1.pdf",
-          "lean4": true,
-          "lean4_status": "partial",
+          "lean4": false,
+          "lean4_status": "none",
           "note": "",
           "zenodo_record_id": "25327849",
           "zenodo_url": "https://zenodo.org/records/25327849",
@@ -61228,24 +61386,24 @@
       ],
       "mirrors": {
         "master": {
-          "version": "MV1",
+          "version": "MV2",
           "url": "https://mathfolio.org/XVVEI.LJSNV",
           "status": "Master",
-          "pdf_url": "https://mathpreprints.org/XVVEI.LJSNV/v1.pdf"
+          "pdf_url": "https://mathpreprints.org/XVVEI.LJSNV/v2.pdf"
         },
         "zenodo": {
-          "version": "MV1",
+          "version": "MV2",
           "doi": "10.5281/zenodo.25327848",
-          "record_id": "25327849",
+          "record_id": "25679724",
           "url": "https://doi.org/10.5281/zenodo.25327848",
-          "status": "Live (MV1)"
+          "status": "Live (MV2)"
         },
         "github": {
           "repo": "david44hello/paper_trace-zero-gl3-gl4-adelic-image",
-          "version": "MV1",
-          "tag": "v1",
+          "version": "MV2",
+          "tag": "v2",
           "url": "https://github.com/david44hello/paper_trace-zero-gl3-gl4-adelic-image",
-          "status": "Live (MV1)"
+          "status": "Live (MV2)"
         },
         "hexagon": {
           "id": "",
@@ -61450,16 +61608,87 @@
       ],
       "orcid": "0009-0008-7568-1943",
       "title": "Exterior Cubes Break the Rank-Six Galois Irreducibility Barrier",
-      "abstract": "For every regular algebraic polarized cuspidal automorphic representation of GL₆ over ℚ or an imaginary quadratic field, I prove that every attached Galois representation at an odd prime is irreducible; at p = 2 the conclusion follows from a known modularity theorem at the prime 2. Over totally real and CM fields, every member is irreducible for orthogonal cusps whose discriminant is trivial or cuts out a totally real or CM extension, including all exterior-square transfers from GL₄. For an arbitrary cusp no member contains a line; without ordinary essential self-duality the constituent dimensions are independent of the coefficient prime; and a single good polynomial whose Galois group on its six roots contains a five-cycle or acts primitively forces irreducibility at every prime. Finally, if some member of a polarized cusp were reducible, it would contain a plane whose adjoint Frobenius traces generate a field of infinite degree over ℚ. Selected algebraic and combinatorial steps of the proofs are verified in Lean (https://github.com/david44hello/paper_rank6-big-image).",
+      "abstract": "For every regular algebraic polarized cuspidal automorphic representation of GL₆ over ℚ or an imaginary quadratic field, I prove that every attached Galois representation at an odd prime is irreducible; at p = 2 the conclusion follows from a known modularity theorem at the prime 2. Over totally real and CM fields, every member is irreducible for orthogonal cusps whose discriminant is trivial or cuts out a totally real or CM extension, including all exterior-square transfers from GL₄. For an arbitrary cusp no member contains a line; without ordinary essential self-duality the constituent dimensions are independent of the coefficient prime; and a single good polynomial whose Galois group on its six roots contains a five-cycle or acts primitively forces irreducibility at every prime. Finally, if some member of a polarized cusp were reducible, it would contain a plane whose adjoint Frobenius traces generate a field of infinite degree over ℚ. Lean source link (when available): https://github.com/david44hello/paper_rank6-big-image/tree/main/lean This work was done with the assistance of AI tools under the author's supervision and steer; the author takes full responsibility for all contents.",
       "category": "Mathematics",
       "discipline": "Mathematics",
-      "latest_version": "MV1",
-      "version_count": 1,
+      "latest_version": "MV2",
+      "version_count": 2,
       "first_date": "2026-12-17T22:06:14Z",
-      "latest_date": "2026-12-17T22:06:14Z",
+      "latest_date": "2026-12-27T08:55:24Z",
       "published_date": "2026-12-17",
-      "pdf_url": "https://mathpreprints.org/OLUAD.LXNNZ/v1.pdf",
+      "pdf_url": "https://mathpreprints.org/OLUAD.LXNNZ/v2.pdf",
       "versions": [
+        {
+          "orig_version": "v2",
+          "version": "MV2",
+          "earliest_utc": "2026-12-27 08:55 UTC",
+          "earliest_utc_iso": "2026-12-27T08:55:24Z",
+          "earliest_source": "Zenodo",
+          "date": "2026-12-27",
+          "pdf_url": "https://mathpreprints.org/OLUAD.LXNNZ/v2.pdf",
+          "lean4": true,
+          "lean4_status": "partial",
+          "note": "",
+          "zenodo_record_id": "25679729",
+          "zenodo_url": "https://zenodo.org/records/25679729",
+          "github_tag": "v2",
+          "github_tag_url": "https://github.com/david44hello/paper_rank6-big-image/tree/v2",
+          "hexagon_status": "QUEUED",
+          "palomar_id": "",
+          "platforms": {
+            "mathfolio": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://mathpreprints.org/OLUAD.LXNNZ/mv2/",
+              "utc": "2026-12-27 08:55 UTC",
+              "has_pdf": true
+            },
+            "github": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://github.com/david44hello/paper_rank6-big-image/tree/v2",
+              "tag": "v2",
+              "utc": ""
+            },
+            "zenodo": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://zenodo.org/records/25679729",
+              "record_id": "25679729",
+              "doi": "10.5281/zenodo.25679729",
+              "version": "v2",
+              "utc": "2026-12-27 08:55 UTC"
+            },
+            "hexagon": {
+              "present": false,
+              "status": "QUEUED",
+              "url": "",
+              "id": "",
+              "version": "",
+              "utc": ""
+            },
+            "palomar": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "utc": ""
+            }
+          },
+          "version_slug": "mv2",
+          "authors": [
+            {
+              "name": "Dave Goel",
+              "orcid": "0009-0008-7568-1943",
+              "handle": "davegoel"
+            }
+          ],
+          "pdf_sha256": "06b92ddf63a181b26ed87f553a36cac625d59db0ff9436971e6ee3bfe67d588e",
+          "pdf_bytes": 685538,
+          "proofs": {
+            "has_proofs": false
+          }
+        },
         {
           "orig_version": "v1",
           "version": "MV1",
@@ -61468,8 +61697,8 @@
           "earliest_source": "Zenodo",
           "date": "2026-12-17",
           "pdf_url": "https://mathpreprints.org/OLUAD.LXNNZ/v1.pdf",
-          "lean4": true,
-          "lean4_status": "partial",
+          "lean4": false,
+          "lean4_status": "none",
           "note": "",
           "zenodo_record_id": "25327605",
           "zenodo_url": "https://zenodo.org/records/25327605",
@@ -61544,24 +61773,24 @@
       ],
       "mirrors": {
         "master": {
-          "version": "MV1",
+          "version": "MV2",
           "url": "https://mathfolio.org/OLUAD.LXNNZ",
           "status": "Master",
-          "pdf_url": "https://mathpreprints.org/OLUAD.LXNNZ/v1.pdf"
+          "pdf_url": "https://mathpreprints.org/OLUAD.LXNNZ/v2.pdf"
         },
         "zenodo": {
-          "version": "MV1",
+          "version": "MV2",
           "doi": "10.5281/zenodo.25327604",
-          "record_id": "25327605",
+          "record_id": "25679729",
           "url": "https://doi.org/10.5281/zenodo.25327604",
-          "status": "Live (MV1)"
+          "status": "Live (MV2)"
         },
         "github": {
           "repo": "david44hello/paper_rank6-big-image",
-          "version": "MV1",
-          "tag": "v1",
+          "version": "MV2",
+          "tag": "v2",
           "url": "https://github.com/david44hello/paper_rank6-big-image",
-          "status": "Live (MV1)"
+          "status": "Live (MV2)"
         },
         "hexagon": {
           "id": "",
@@ -105033,7 +105262,7 @@
           "zenodo_url": "https://zenodo.org/records/25551199",
           "github_tag": "v4",
           "github_tag_url": "https://github.com/david44hello/paper_chsh-violation-one-way-distillation/tree/v4",
-          "hexagon_status": "QUEUED",
+          "hexagon_status": "MODERATION",
           "palomar_id": "",
           "platforms": {
             "mathfolio": {
@@ -105061,7 +105290,7 @@
             },
             "hexagon": {
               "present": false,
-              "status": "QUEUED",
+              "status": "MODERATION",
               "url": "https://hexagonmath.org/2612.01805",
               "id": "2612.01805",
               "version": "",
@@ -135283,7 +135512,7 @@
           "zenodo_url": "https://zenodo.org/records/25568115",
           "github_tag": "v3",
           "github_tag_url": "https://github.com/david44hello/paper_burns-matveev-2021-lorentzian-3-sphere/tree/v3",
-          "hexagon_status": "QUEUED",
+          "hexagon_status": "MODERATION",
           "palomar_id": "",
           "platforms": {
             "mathfolio": {
@@ -135311,7 +135540,7 @@
             },
             "hexagon": {
               "present": false,
-              "status": "QUEUED",
+              "status": "MODERATION",
               "url": "https://hexagonmath.org/2612.00415",
               "id": "2612.00415",
               "version": "",
@@ -135589,7 +135818,7 @@
           "zenodo_url": "https://zenodo.org/records/25568117",
           "github_tag": "expanded-v3",
           "github_tag_url": "https://github.com/david44hello/paper_burns-matveev-2021-lorentzian-3-sphere/tree/expanded-v3",
-          "hexagon_status": "QUEUED",
+          "hexagon_status": "MODERATION",
           "palomar_id": "",
           "platforms": {
             "mathfolio": {
@@ -135617,7 +135846,7 @@
             },
             "hexagon": {
               "present": false,
-              "status": "QUEUED",
+              "status": "MODERATION",
               "url": "https://hexagonmath.org/2612.00416",
               "id": "2612.00416",
               "version": "",
