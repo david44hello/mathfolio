@@ -1,7 +1,7 @@
 {
   "site_name": "MathPreprints",
   "domain": "mathpreprints.org",
-  "generated_utc": "2026-12-27T16:21:43Z",
+  "generated_utc": "2026-12-27T16:49:16Z",
   "users": [
     {
       "username": "davegoel",
@@ -39,6 +39,170 @@
   ],
   "paper_count": 556,
   "papers": [
+    {
+      "master_id": "BXPHB.KBZBM",
+      "user": "davegoel",
+      "lifecycle_state": "ACTIVE",
+      "author": "Dave Goel",
+      "authors": [
+        {
+          "name": "Dave Goel",
+          "orcid": "0009-0008-7568-1943",
+          "handle": "davegoel"
+        }
+      ],
+      "orcid": "0009-0008-7568-1943",
+      "title": "Isotropic Zonotopes Mimic the Cube's Radius Distribution Whenever Extra Generators Are Far Fewer Than Dimensions",
+      "abstract": "For uniform probability on an isotropic zonotope in dimension $h\\ge1$ with $h+k$ generators, we compare the Euclidean radius with that of the isotropic cube. The total variation distance is at most $Ck/h$, of sharp order for $1\\le k\\le h/2$, and the variance of the squared radius is $4h/5+O(k)$. Weighting by any nonnegative concave function of mean one changes the mean squared radius by at most $C\\sqrt{1+\\min(h,k)}$. For large $\\min(h,k)$ we attain this order even with the density induced by projecting uniform probability on a zonotope one dimension higher. The construction uses independent Gaussian heights on the edges of a sparse random multigraph. As an application we determine the order of the infimum of volume fractions remaining after deleting one generator at a stationary length for which the normalized covariance determinant can decrease upon projection. In dimension $n$ with at most $n+k$ generators the order is $1/\\sqrt{\\min(n,k)}$ as $\\min(n,k)$ tends to infinity, even at a unique global maximum over the length of the generator. This work was done with the assistance of AI tools under the author's supervision and steer; the author takes full responsibility for all contents.",
+      "category": "Mathematics",
+      "discipline": "Mathematics",
+      "latest_version": "MV1",
+      "version_count": 1,
+      "first_date": "2026-12-27T16:45:29Z",
+      "latest_date": "2026-12-27T16:45:29Z",
+      "published_date": "2026-12-27",
+      "pdf_url": "https://mathpreprints.org/BXPHB.KBZBM/v1.pdf",
+      "versions": [
+        {
+          "orig_version": "v1",
+          "version": "MV1",
+          "earliest_utc": "2026-12-27 16:45 UTC",
+          "earliest_utc_iso": "2026-12-27T16:45:29Z",
+          "earliest_source": "Zenodo",
+          "date": "2026-12-27",
+          "pdf_url": "https://mathpreprints.org/BXPHB.KBZBM/v1.pdf",
+          "lean4": false,
+          "lean4_status": "none",
+          "note": "",
+          "zenodo_record_id": "25692127",
+          "zenodo_url": "https://zenodo.org/records/25692127",
+          "github_tag": "",
+          "github_tag_url": "https://github.com/david44hello/paper_zonotope_radii_stationary_threshold",
+          "hexagon_status": "NONE",
+          "palomar_id": "",
+          "platforms": {
+            "mathfolio": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://mathpreprints.org/BXPHB.KBZBM/mv1/",
+              "utc": "2026-12-27 16:47 UTC",
+              "has_pdf": true
+            },
+            "github": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://github.com/david44hello/paper_zonotope_radii_stationary_threshold",
+              "tag": "",
+              "utc": ""
+            },
+            "zenodo": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://zenodo.org/records/25692127",
+              "record_id": "25692127",
+              "doi": "10.5281/zenodo.25692127",
+              "version": "v1",
+              "utc": "2026-12-27 16:45 UTC"
+            },
+            "hexagon": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "version": "",
+              "utc": ""
+            },
+            "palomar": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "utc": ""
+            }
+          },
+          "version_slug": "mv1",
+          "authors": [
+            {
+              "name": "Dave Goel",
+              "orcid": "0009-0008-7568-1943",
+              "handle": "davegoel"
+            }
+          ],
+          "pdf_sha256": "46deec04bfd5729245a6e654410dde38401e91bfadeea61edf0571dc28ee9c46",
+          "pdf_bytes": 481292,
+          "proofs": {
+            "has_proofs": true,
+            "sha256sums_url": "https://mathpreprints.org/BXPHB.KBZBM/proofs/v1/SHA256SUMS.txt",
+            "tsr_url": "https://mathpreprints.org/BXPHB.KBZBM/proofs/v1/zonotope_radii_stationary_threshold_v1.pdf.tsr",
+            "tsr_sums_url": "https://mathpreprints.org/BXPHB.KBZBM/proofs/v1/SHA256SUMS.txt.tsr",
+            "ots_url": "https://mathpreprints.org/BXPHB.KBZBM/proofs/v1/zonotope_radii_stationary_threshold_v1.pdf.ots",
+            "ots_sums_url": "https://mathpreprints.org/BXPHB.KBZBM/proofs/v1/SHA256SUMS.txt.ots",
+            "proof_doc_url": "https://mathpreprints.org/BXPHB.KBZBM/proofs/v1/TIMESTAMP_PROOF.md",
+            "github_timestamps_url": "https://github.com/david44hello/paper_zonotope_radii_stationary_threshold/tree/main/timestamps/v1",
+            "files": [
+              "SHA256SUMS.txt",
+              "SHA256SUMS.txt.ots",
+              "SHA256SUMS.txt.tsr",
+              "TIMESTAMP_PROOF.md",
+              "TIMESTAMP_PROOF.txt",
+              "zonotope_radii_stationary_threshold_v1.pdf.ots",
+              "zonotope_radii_stationary_threshold_v1.pdf.tsr"
+            ]
+          }
+        }
+      ],
+      "mirrors": {
+        "master": {
+          "version": "MV1",
+          "url": "https://mathfolio.org/BXPHB.KBZBM",
+          "status": "Master",
+          "pdf_url": "https://mathpreprints.org/BXPHB.KBZBM/v1.pdf"
+        },
+        "zenodo": {
+          "version": "MV1",
+          "doi": "10.5281/zenodo.25692126",
+          "record_id": "25692127",
+          "url": "https://doi.org/10.5281/zenodo.25692126",
+          "status": "Live (MV1)"
+        },
+        "github": {
+          "repo": "david44hello/paper_zonotope_radii_stationary_threshold",
+          "version": "MV1",
+          "tag": "MV1",
+          "url": "https://github.com/david44hello/paper_zonotope_radii_stationary_threshold",
+          "status": "Live (MV1)"
+        },
+        "hexagon": {
+          "id": "",
+          "version": "",
+          "url": "",
+          "status": "Not on Hexagon"
+        },
+        "palomar": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "arxiv": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "lean4": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "summary": "",
+          "url": ""
+        },
+        "lean": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "url": ""
+        }
+      }
+    },
     {
       "master_id": "NBVRK.RJQBH",
       "user": "davegoel",
@@ -31969,7 +32133,7 @@
           "zenodo_url": "https://zenodo.org/records/25626908",
           "github_tag": "v4",
           "github_tag_url": "https://github.com/david44hello/paper_shear_flows_beyond_energy_limit/tree/v4",
-          "hexagon_status": "MODERATION",
+          "hexagon_status": "LIVE",
           "palomar_id": "PALOMAR-2026-12-24-000137",
           "platforms": {
             "mathfolio": {
@@ -31996,12 +32160,12 @@
               "utc": "2026-12-25 10:50 UTC"
             },
             "hexagon": {
-              "present": false,
-              "status": "MODERATION",
+              "present": true,
+              "status": "LIVE",
               "url": "https://hexagonmath.org/2612.07008",
               "id": "2612.07008",
               "version": "",
-              "utc": ""
+              "utc": "2026-12-26 18:42 UTC"
             },
             "palomar": {
               "present": true,
@@ -32326,9 +32490,9 @@
         },
         "hexagon": {
           "id": "2612.07008",
-          "version": "MV3",
+          "version": "MV4",
           "url": "https://hexagonmath.org/2612.07008",
-          "status": "Live (MV3)"
+          "status": "Live (MV4)"
         },
         "palomar": {
           "id": "PALOMAR-2026-12-24-000137",
@@ -45667,7 +45831,7 @@
           "zenodo_url": "https://zenodo.org/records/25649589",
           "github_tag": "v4",
           "github_tag_url": "https://github.com/david44hello/paper_mordell-lang-ordinary-semiabelian-varieties/tree/v4",
-          "hexagon_status": "MODERATION",
+          "hexagon_status": "LIVE",
           "palomar_id": "",
           "platforms": {
             "mathfolio": {
@@ -45694,12 +45858,12 @@
               "utc": "2026-12-26 07:50 UTC"
             },
             "hexagon": {
-              "present": false,
-              "status": "MODERATION",
+              "present": true,
+              "status": "LIVE",
               "url": "https://hexagonmath.org/2612.05467",
               "id": "2612.05467",
               "version": "",
-              "utc": ""
+              "utc": "2026-12-26 18:17 UTC"
             },
             "palomar": {
               "present": false,
@@ -46024,9 +46188,9 @@
         },
         "hexagon": {
           "id": "2612.05467",
-          "version": "MV2",
+          "version": "MV4",
           "url": "https://hexagonmath.org/2612.05467",
-          "status": "Live (MV2)"
+          "status": "Live (MV4)"
         },
         "palomar": {
           "id": "",
@@ -46430,7 +46594,7 @@
           "zenodo_url": "https://zenodo.org/records/25663433",
           "github_tag": "v5",
           "github_tag_url": "https://github.com/david44hello/paper_optical-cavity-chemistry-paradox/tree/v5",
-          "hexagon_status": "MODERATION",
+          "hexagon_status": "LIVE",
           "palomar_id": "",
           "platforms": {
             "mathfolio": {
@@ -46457,12 +46621,12 @@
               "utc": "2026-12-26 18:41 UTC"
             },
             "hexagon": {
-              "present": false,
-              "status": "MODERATION",
+              "present": true,
+              "status": "LIVE",
               "url": "https://hexagonmath.org/2612.05924",
               "id": "2612.05924",
               "version": "",
-              "utc": ""
+              "utc": "2026-12-26 18:43 UTC"
             },
             "palomar": {
               "present": false,
@@ -46874,9 +47038,9 @@
         },
         "hexagon": {
           "id": "2612.05924",
-          "version": "MV2",
+          "version": "MV5",
           "url": "https://hexagonmath.org/2612.05924",
-          "status": "Live (MV2)"
+          "status": "Live (MV5)"
         },
         "palomar": {
           "id": "PALOMAR-2026-12-23-000096",
@@ -50921,7 +51085,7 @@
           "zenodo_url": "https://zenodo.org/records/25580606",
           "github_tag": "v4",
           "github_tag_url": "https://github.com/david44hello/paper_hard-sphere-landau-lifshitz-fluctuations/tree/v4",
-          "hexagon_status": "MODERATION",
+          "hexagon_status": "LIVE",
           "palomar_id": "PALOMAR-2026-12-22-000173",
           "platforms": {
             "mathfolio": {
@@ -50948,12 +51112,12 @@
               "utc": "2026-12-23 21:03 UTC"
             },
             "hexagon": {
-              "present": false,
-              "status": "MODERATION",
+              "present": true,
+              "status": "LIVE",
               "url": "https://hexagonmath.org/2612.06257",
               "id": "2612.06257",
               "version": "",
-              "utc": ""
+              "utc": "2026-12-26 18:39 UTC"
             },
             "palomar": {
               "present": true,
@@ -51278,9 +51442,9 @@
         },
         "hexagon": {
           "id": "2612.06257",
-          "version": "MV3",
+          "version": "MV4",
           "url": "https://hexagonmath.org/2612.06257",
-          "status": "Live (MV3)"
+          "status": "Live (MV4)"
         },
         "palomar": {
           "id": "PALOMAR-2026-12-22-000173",
@@ -90121,7 +90285,7 @@
           "zenodo_url": "https://zenodo.org/records/25612353",
           "github_tag": "v3",
           "github_tag_url": "https://github.com/david44hello/paper_mcf-all-times-uniqueness/tree/v3",
-          "hexagon_status": "MODERATION",
+          "hexagon_status": "LIVE",
           "palomar_id": "",
           "platforms": {
             "mathfolio": {
@@ -90148,12 +90312,12 @@
               "utc": "2026-12-24 19:38 UTC"
             },
             "hexagon": {
-              "present": false,
-              "status": "MODERATION",
+              "present": true,
+              "status": "LIVE",
               "url": "https://hexagonmath.org/2612.03106",
               "id": "2612.03106",
               "version": "",
-              "utc": ""
+              "utc": "2026-12-26 18:33 UTC"
             },
             "palomar": {
               "present": false,
@@ -90385,9 +90549,9 @@
         },
         "hexagon": {
           "id": "2612.03106",
-          "version": "MV2",
+          "version": "MV3",
           "url": "https://hexagonmath.org/2612.03106",
-          "status": "Live (MV2)"
+          "status": "Live (MV3)"
         },
         "palomar": {
           "id": "",
@@ -97712,7 +97876,7 @@
           "zenodo_url": "https://zenodo.org/records/25550603",
           "github_tag": "v3",
           "github_tag_url": "https://github.com/david44hello/paper_riemannian-varifold-regularity/tree/v3",
-          "hexagon_status": "MODERATION",
+          "hexagon_status": "LIVE",
           "palomar_id": "",
           "platforms": {
             "mathfolio": {
@@ -97739,12 +97903,12 @@
               "utc": "2026-12-23 03:24 UTC"
             },
             "hexagon": {
-              "present": false,
-              "status": "MODERATION",
+              "present": true,
+              "status": "LIVE",
               "url": "https://hexagonmath.org/2612.02328",
               "id": "2612.02328",
               "version": "",
-              "utc": ""
+              "utc": "2026-12-26 18:28 UTC"
             },
             "palomar": {
               "present": false,
@@ -97880,7 +98044,7 @@
           "zenodo_url": "https://zenodo.org/records/25230904",
           "github_tag": "",
           "github_tag_url": "",
-          "hexagon_status": "LIVE",
+          "hexagon_status": "NONE",
           "palomar_id": "",
           "platforms": {
             "mathfolio": {
@@ -97907,11 +98071,11 @@
               "utc": "2026-12-15 09:46 UTC"
             },
             "hexagon": {
-              "present": true,
-              "status": "LIVE",
-              "url": "https://hexagonmath.org/2612.02328v1",
-              "id": "2612.02328",
-              "version": "v1",
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "version": "",
               "utc": ""
             },
             "palomar": {
@@ -97960,9 +98124,9 @@
         },
         "hexagon": {
           "id": "2612.02328",
-          "version": "MV1",
+          "version": "MV3",
           "url": "https://hexagonmath.org/2612.02328",
-          "status": "Live (MV1)"
+          "status": "Live (MV3)"
         },
         "palomar": {
           "id": "",
@@ -98650,7 +98814,7 @@
           "zenodo_url": "https://zenodo.org/records/25550608",
           "github_tag": "v3",
           "github_tag_url": "https://github.com/david44hello/paper_mezard-parisi-regular-graphs/tree/v3",
-          "hexagon_status": "MODERATION",
+          "hexagon_status": "LIVE",
           "palomar_id": "",
           "platforms": {
             "mathfolio": {
@@ -98677,12 +98841,12 @@
               "utc": "2026-12-23 03:25 UTC"
             },
             "hexagon": {
-              "present": false,
-              "status": "MODERATION",
+              "present": true,
+              "status": "LIVE",
               "url": "https://hexagonmath.org/2612.02323",
               "id": "2612.02323",
               "version": "",
-              "utc": ""
+              "utc": "2026-12-26 18:36 UTC"
             },
             "palomar": {
               "present": false,
@@ -98818,7 +98982,7 @@
           "zenodo_url": "https://zenodo.org/records/25230914",
           "github_tag": "v1.08",
           "github_tag_url": "https://github.com/david44hello/paper_mezard-parisi-regular-graphs/tree/v1.08",
-          "hexagon_status": "LIVE",
+          "hexagon_status": "NONE",
           "palomar_id": "",
           "platforms": {
             "mathfolio": {
@@ -98845,11 +99009,11 @@
               "utc": "2026-12-15 09:40 UTC"
             },
             "hexagon": {
-              "present": true,
-              "status": "LIVE",
-              "url": "https://hexagonmath.org/2612.02323v1",
-              "id": "2612.02323",
-              "version": "v1",
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "version": "",
               "utc": ""
             },
             "palomar": {
@@ -98898,9 +99062,9 @@
         },
         "hexagon": {
           "id": "2612.02323",
-          "version": "MV1",
+          "version": "MV3",
           "url": "https://hexagonmath.org/2612.02323",
-          "status": "Live (MV1)"
+          "status": "Live (MV3)"
         },
         "palomar": {
           "id": "",
@@ -100435,7 +100599,7 @@
           "zenodo_url": "https://zenodo.org/records/25561996",
           "github_tag": "v3",
           "github_tag_url": "https://github.com/david44hello/paper_hopkins-exotic-picard-conjecture/tree/v3",
-          "hexagon_status": "MODERATION",
+          "hexagon_status": "LIVE",
           "palomar_id": "",
           "platforms": {
             "mathfolio": {
@@ -100462,12 +100626,12 @@
               "utc": "2026-12-23 10:57 UTC"
             },
             "hexagon": {
-              "present": false,
-              "status": "MODERATION",
+              "present": true,
+              "status": "LIVE",
               "url": "https://hexagonmath.org/2612.02046",
               "id": "2612.02046",
               "version": "",
-              "utc": ""
+              "utc": "2026-12-26 18:31 UTC"
             },
             "palomar": {
               "present": false,
@@ -100593,7 +100757,7 @@
           "zenodo_url": "https://zenodo.org/records/25195397",
           "github_tag": "v1.02",
           "github_tag_url": "https://github.com/david44hello/paper_hopkins-exotic-picard-conjecture/tree/v1.02",
-          "hexagon_status": "LIVE",
+          "hexagon_status": "NONE",
           "palomar_id": "",
           "platforms": {
             "mathfolio": {
@@ -100620,11 +100784,11 @@
               "utc": "2026-12-14 13:50 UTC"
             },
             "hexagon": {
-              "present": true,
-              "status": "LIVE",
-              "url": "https://hexagonmath.org/2612.02046v1",
-              "id": "2612.02046",
-              "version": "v1",
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "version": "",
               "utc": ""
             },
             "palomar": {
@@ -100673,9 +100837,9 @@
         },
         "hexagon": {
           "id": "2612.02046",
-          "version": "MV1",
+          "version": "MV3",
           "url": "https://hexagonmath.org/2612.02046",
-          "status": "Live (MV1)"
+          "status": "Live (MV3)"
         },
         "palomar": {
           "id": "",
@@ -103351,7 +103515,7 @@
           "zenodo_url": "https://zenodo.org/records/25561200",
           "github_tag": "v3",
           "github_tag_url": "https://github.com/david44hello/paper_kontsevich-zagier-period-field-hilbert-tenth-problem/tree/v3",
-          "hexagon_status": "MODERATION",
+          "hexagon_status": "LIVE",
           "palomar_id": "",
           "platforms": {
             "mathfolio": {
@@ -103378,12 +103542,12 @@
               "utc": "2026-12-23 10:26 UTC"
             },
             "hexagon": {
-              "present": false,
-              "status": "MODERATION",
+              "present": true,
+              "status": "LIVE",
               "url": "https://hexagonmath.org/2612.01990",
               "id": "2612.01990",
               "version": "",
-              "utc": ""
+              "utc": "2026-12-26 18:22 UTC"
             },
             "palomar": {
               "present": false,
@@ -103509,7 +103673,7 @@
           "zenodo_url": "https://zenodo.org/records/25182069",
           "github_tag": "v1.08",
           "github_tag_url": "https://github.com/david44hello/paper_kontsevich-zagier-period-field-hilbert-tenth-problem/tree/v1.08",
-          "hexagon_status": "LIVE",
+          "hexagon_status": "NONE",
           "palomar_id": "",
           "platforms": {
             "mathfolio": {
@@ -103536,11 +103700,11 @@
               "utc": "2026-12-14 07:57 UTC"
             },
             "hexagon": {
-              "present": true,
-              "status": "LIVE",
-              "url": "https://hexagonmath.org/2612.01990v1",
-              "id": "2612.01990",
-              "version": "v1",
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "version": "",
               "utc": ""
             },
             "palomar": {
@@ -103589,9 +103753,9 @@
         },
         "hexagon": {
           "id": "2612.01990",
-          "version": "MV1",
+          "version": "MV3",
           "url": "https://hexagonmath.org/2612.01990",
-          "status": "Live (MV1)"
+          "status": "Live (MV3)"
         },
         "palomar": {
           "id": "",
@@ -105223,7 +105387,7 @@
           "zenodo_url": "https://zenodo.org/records/25550558",
           "github_tag": "v4",
           "github_tag_url": "https://github.com/david44hello/paper_reversible-finsler-geodesics/tree/v4",
-          "hexagon_status": "MODERATION",
+          "hexagon_status": "LIVE",
           "palomar_id": "",
           "platforms": {
             "mathfolio": {
@@ -105250,12 +105414,12 @@
               "utc": "2026-12-23 03:21 UTC"
             },
             "hexagon": {
-              "present": false,
-              "status": "MODERATION",
+              "present": true,
+              "status": "LIVE",
               "url": "https://hexagonmath.org/2612.01952",
               "id": "2612.01952",
               "version": "",
-              "utc": ""
+              "utc": "2026-12-26 18:25 UTC"
             },
             "palomar": {
               "present": false,
@@ -105468,7 +105632,7 @@
           "zenodo_url": "https://zenodo.org/records/25177381",
           "github_tag": "v1.02",
           "github_tag_url": "https://github.com/david44hello/paper_reversible-finsler-geodesics/tree/v1.02",
-          "hexagon_status": "LIVE",
+          "hexagon_status": "NONE",
           "palomar_id": "",
           "platforms": {
             "mathfolio": {
@@ -105495,11 +105659,11 @@
               "utc": "2026-12-14 05:29 UTC"
             },
             "hexagon": {
-              "present": true,
-              "status": "LIVE",
-              "url": "https://hexagonmath.org/2612.01952v1",
-              "id": "2612.01952",
-              "version": "v1",
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "version": "",
               "utc": ""
             },
             "palomar": {
@@ -105548,9 +105712,9 @@
         },
         "hexagon": {
           "id": "2612.01952",
-          "version": "MV1",
+          "version": "MV4",
           "url": "https://hexagonmath.org/2612.01952",
-          "status": "Live (MV1)"
+          "status": "Live (MV4)"
         },
         "palomar": {
           "id": "PALOMAR-2026-12-18-000052",
@@ -113918,7 +114082,7 @@
           "zenodo_url": "https://zenodo.org/records/25561199",
           "github_tag": "v4",
           "github_tag_url": "https://github.com/david44hello/paper_morton-silverman-projective-plane-dynamical-lang/tree/v4",
-          "hexagon_status": "MODERATION",
+          "hexagon_status": "LIVE",
           "palomar_id": "",
           "platforms": {
             "mathfolio": {
@@ -113945,12 +114109,12 @@
               "utc": "2026-12-23 10:26 UTC"
             },
             "hexagon": {
-              "present": false,
-              "status": "MODERATION",
+              "present": true,
+              "status": "LIVE",
               "url": "https://hexagonmath.org/2612.01690",
               "id": "2612.01690",
               "version": "",
-              "utc": ""
+              "utc": "2026-12-26 18:20 UTC"
             },
             "palomar": {
               "present": false,
@@ -114163,7 +114327,7 @@
           "zenodo_url": "https://zenodo.org/records/25156016",
           "github_tag": "v1.04",
           "github_tag_url": "https://github.com/david44hello/paper_morton-silverman-projective-plane-dynamical-lang/tree/v1.04",
-          "hexagon_status": "LIVE",
+          "hexagon_status": "NONE",
           "palomar_id": "",
           "platforms": {
             "mathfolio": {
@@ -114190,11 +114354,11 @@
               "utc": "2026-12-13 13:44 UTC"
             },
             "hexagon": {
-              "present": true,
-              "status": "LIVE",
-              "url": "https://hexagonmath.org/2612.01690v1",
-              "id": "2612.01690",
-              "version": "v1",
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "version": "",
               "utc": ""
             },
             "palomar": {
@@ -114243,9 +114407,9 @@
         },
         "hexagon": {
           "id": "2612.01690",
-          "version": "MV1",
+          "version": "MV4",
           "url": "https://hexagonmath.org/2612.01690",
-          "status": "Live (MV1)"
+          "status": "Live (MV4)"
         },
         "palomar": {
           "id": "PALOMAR-2026-12-18-000020",
@@ -143748,557 +143912,6 @@
       }
     },
     {
-      "master_id": "FPAKI.GLFVW",
-      "user": "davegoel",
-      "lifecycle_state": "ACTIVE",
-      "author": "Dave Goel",
-      "authors": [
-        {
-          "name": "Dave Goel",
-          "orcid": "0009-0008-7568-1943",
-          "handle": "davegoel"
-        }
-      ],
-      "orcid": "0009-0008-7568-1943",
-      "title": "Cohomological k-Consistency Decides Coset CSPs over All Finite Solvable Groups",
-      "abstract": "Bulatov and Zhuk proved that every finite-domain constraint satisfaction problem (CSP) is either solvable in polynomial time or NP-complete. A central open question since then is whether a single, simple, uniform polynomial-time algorithm solves all tractable CSPs. Coset CSPs over finite groups are a key test case: recent results rule out the major competing linear and affine hierarchies there. Ó Conghaile's cohomological k-consistency (Cohk) is a leading remaining candidate, previously established only for abelian groups, nilpotent groups, and a restricted solvable subclass. We prove that Cohk decides every coset CSP over any finite family of finite solvable groups, with a constant k depending only on the groups and the constraint arity, not on the instance. The proof does not use the Classification of Finite Simple Groups. Together with prior lower bounds, it separates Cohk from non-singleton saturated affine consistency on every non-nilpotent solvable group. An expanded version extends this result to sporadic simple groups, exceptional groups of Lie type, and classical and alternating groups of low dimension and degree.",
-      "category": "cs.CC — Computational Complexity",
-      "discipline": "Mathematics",
-      "latest_version": "MV6",
-      "version_count": 6,
-      "first_date": "2026-12-02T05:00:36Z",
-      "latest_date": "2026-12-24T21:50:11Z",
-      "published_date": "2026-12-02",
-      "pdf_url": "https://mathpreprints.org/FPAKI.GLFVW/v5.pdf",
-      "versions": [
-        {
-          "orig_version": "v5",
-          "version": "MV6",
-          "earliest_utc": "2026-12-24 21:50 UTC",
-          "earliest_utc_iso": "2026-12-24T21:50:11Z",
-          "earliest_source": "Zenodo",
-          "date": "2026-12-24",
-          "pdf_url": "https://mathpreprints.org/FPAKI.GLFVW/v5.pdf",
-          "lean4": true,
-          "lean4_status": "verified",
-          "note": "",
-          "zenodo_record_id": "25614737",
-          "zenodo_url": "https://zenodo.org/records/25614737",
-          "github_tag": "v5",
-          "github_tag_url": "https://github.com/david44hello/paper_cohomological-k-consistency-group-csps/tree/v5",
-          "hexagon_status": "MODERATION",
-          "palomar_id": "",
-          "platforms": {
-            "mathfolio": {
-              "present": true,
-              "status": "LIVE",
-              "url": "https://mathpreprints.org/FPAKI.GLFVW/mv6/",
-              "utc": "2026-12-24 21:50 UTC",
-              "has_pdf": true
-            },
-            "github": {
-              "present": true,
-              "status": "LIVE",
-              "url": "https://github.com/david44hello/paper_cohomological-k-consistency-group-csps/tree/v5",
-              "tag": "v5",
-              "utc": ""
-            },
-            "zenodo": {
-              "present": true,
-              "status": "LIVE",
-              "url": "https://zenodo.org/records/25614737",
-              "record_id": "25614737",
-              "doi": "10.5281/zenodo.25614737",
-              "version": "v5",
-              "utc": "2026-12-24 21:50 UTC"
-            },
-            "hexagon": {
-              "present": false,
-              "status": "MODERATION",
-              "url": "https://hexagonmath.org/2612.00186",
-              "id": "2612.00186",
-              "version": "",
-              "utc": ""
-            },
-            "palomar": {
-              "present": false,
-              "status": "NONE",
-              "url": "",
-              "id": "",
-              "utc": ""
-            }
-          },
-          "version_slug": "mv6",
-          "authors": [
-            {
-              "name": "Dave Goel",
-              "orcid": "0009-0008-7568-1943",
-              "handle": "davegoel"
-            }
-          ],
-          "pdf_sha256": "47297710ccbbc9312b37a71a9d49d15ca615d9df503f35a1d386f83bbfa94fbc",
-          "pdf_bytes": 787117,
-          "proofs": {
-            "has_proofs": true,
-            "sha256sums_url": "https://mathpreprints.org/FPAKI.GLFVW/proofs/v5/SHA256SUMS.txt",
-            "tsr_url": "https://mathpreprints.org/FPAKI.GLFVW/proofs/v5/coset_csp_solvable_focused_v5.pdf.tsr",
-            "tsr_sums_url": "https://mathpreprints.org/FPAKI.GLFVW/proofs/v5/SHA256SUMS.txt.tsr",
-            "ots_url": "https://mathpreprints.org/FPAKI.GLFVW/proofs/v5/coset_csp_solvable_focused_v5.pdf.ots",
-            "ots_sums_url": "https://mathpreprints.org/FPAKI.GLFVW/proofs/v5/SHA256SUMS.txt.ots",
-            "proof_doc_url": "https://mathpreprints.org/FPAKI.GLFVW/proofs/v5/TIMESTAMP_PROOF.md",
-            "github_timestamps_url": "https://github.com/david44hello/paper_cohomological-k-consistency-group-csps/tree/main/timestamps/v5",
-            "files": [
-              "SHA256SUMS.txt",
-              "SHA256SUMS.txt.ots",
-              "SHA256SUMS.txt.tsr",
-              "TIMESTAMP_PROOF.md",
-              "TIMESTAMP_PROOF.txt",
-              "coset_csp_solvable_focused_v5.pdf.ots",
-              "coset_csp_solvable_focused_v5.pdf.tsr"
-            ]
-          }
-        },
-        {
-          "orig_version": "v4",
-          "version": "MV5",
-          "earliest_utc": "2026-12-23 22:15 UTC",
-          "earliest_utc_iso": "2026-12-23T22:15:17Z",
-          "earliest_source": "Zenodo",
-          "date": "2026-12-23",
-          "pdf_url": "https://zenodo.org/records/25582444/files/coset_csp_solvable_focused_v4.pdf",
-          "lean4": true,
-          "lean4_status": "verified",
-          "note": "",
-          "zenodo_record_id": "25582444",
-          "zenodo_url": "https://zenodo.org/records/25582444",
-          "github_tag": "v4",
-          "github_tag_url": "https://github.com/david44hello/paper_cohomological-k-consistency-group-csps/tree/v4",
-          "hexagon_status": "LIVE",
-          "palomar_id": "PALOMAR-2026-12-03-000068",
-          "platforms": {
-            "mathfolio": {
-              "present": true,
-              "status": "LIVE",
-              "url": "https://mathpreprints.org/FPAKI.GLFVW/mv5/",
-              "utc": "2026-12-23 22:15 UTC",
-              "has_pdf": true
-            },
-            "github": {
-              "present": true,
-              "status": "LIVE",
-              "url": "https://github.com/david44hello/paper_cohomological-k-consistency-group-csps/tree/v4",
-              "tag": "v4",
-              "utc": ""
-            },
-            "zenodo": {
-              "present": true,
-              "status": "LIVE",
-              "url": "https://zenodo.org/records/25582444",
-              "record_id": "25582444",
-              "doi": "10.5281/zenodo.25582444",
-              "version": "v4",
-              "utc": "2026-12-23 22:15 UTC"
-            },
-            "hexagon": {
-              "present": true,
-              "status": "LIVE",
-              "url": "https://hexagonmath.org/2612.00186",
-              "id": "2612.00186",
-              "version": "",
-              "utc": "2026-12-24 11:00 UTC"
-            },
-            "palomar": {
-              "present": true,
-              "status": "LIVE",
-              "url": "https://palomar-registry.org/entry?id=PALOMAR-2026-12-03-000068",
-              "id": "PALOMAR-2026-12-03-000068",
-              "utc": ""
-            }
-          },
-          "version_slug": "mv5",
-          "authors": [
-            {
-              "name": "Dave Goel",
-              "orcid": "0009-0008-7568-1943",
-              "handle": "davegoel"
-            }
-          ],
-          "pdf_sha256": "b2298890bc5e21ac3abe9840c81ce5cc5e695382f950d41b7a5e72718d38c20b",
-          "pdf_bytes": 813115,
-          "proofs": {
-            "has_proofs": true,
-            "sha256sums_url": "https://mathpreprints.org/FPAKI.GLFVW/proofs/v4/SHA256SUMS.txt",
-            "tsr_url": "https://mathpreprints.org/FPAKI.GLFVW/proofs/v4/coset_csp_solvable_focused_v4.pdf.tsr",
-            "tsr_sums_url": "https://mathpreprints.org/FPAKI.GLFVW/proofs/v4/SHA256SUMS.txt.tsr",
-            "ots_url": "https://mathpreprints.org/FPAKI.GLFVW/proofs/v4/coset_csp_solvable_focused_v4.pdf.ots",
-            "ots_sums_url": "https://mathpreprints.org/FPAKI.GLFVW/proofs/v4/SHA256SUMS.txt.ots",
-            "proof_doc_url": "https://mathpreprints.org/FPAKI.GLFVW/proofs/v4/TIMESTAMP_PROOF.md",
-            "github_timestamps_url": "https://github.com/david44hello/paper_cohomological-k-consistency-group-csps/tree/main/timestamps/v4",
-            "files": [
-              "SHA256SUMS.txt",
-              "SHA256SUMS.txt.ots",
-              "SHA256SUMS.txt.tsr",
-              "TIMESTAMP_PROOF.md",
-              "TIMESTAMP_PROOF.txt",
-              "coset_csp_solvable_focused_v4.pdf.ots",
-              "coset_csp_solvable_focused_v4.pdf.tsr"
-            ]
-          }
-        },
-        {
-          "orig_version": "v3",
-          "version": "MV4",
-          "earliest_utc": "2026-12-20 15:48 UTC",
-          "earliest_utc_iso": "2026-12-20T15:48:40Z",
-          "earliest_source": "Zenodo",
-          "date": "2026-12-20",
-          "pdf_url": "https://zenodo.org/records/25455360/files/coset_csp_solvable_focused_v3.pdf",
-          "lean4": true,
-          "lean4_status": "verified",
-          "note": "",
-          "zenodo_record_id": "25455360",
-          "zenodo_url": "https://zenodo.org/records/25455360",
-          "github_tag": "v3",
-          "github_tag_url": "https://github.com/david44hello/paper_cohomological-k-consistency-group-csps/tree/v3",
-          "hexagon_status": "NONE",
-          "palomar_id": "PALOMAR-2026-12-03-000068",
-          "platforms": {
-            "mathfolio": {
-              "present": true,
-              "status": "LIVE",
-              "url": "https://mathpreprints.org/FPAKI.GLFVW/mv4/",
-              "utc": "2026-12-21 23:22 UTC",
-              "has_pdf": true
-            },
-            "github": {
-              "present": true,
-              "status": "LIVE",
-              "url": "https://github.com/david44hello/paper_cohomological-k-consistency-group-csps/tree/v3",
-              "tag": "v3",
-              "utc": ""
-            },
-            "zenodo": {
-              "present": true,
-              "status": "LIVE",
-              "url": "https://zenodo.org/records/25455360",
-              "record_id": "25455360",
-              "doi": "10.5281/zenodo.25455360",
-              "version": "v3",
-              "utc": "2026-12-20 15:48 UTC"
-            },
-            "hexagon": {
-              "present": false,
-              "status": "NONE",
-              "url": "",
-              "id": "",
-              "version": "",
-              "utc": ""
-            },
-            "palomar": {
-              "present": true,
-              "status": "LIVE",
-              "url": "https://palomar-registry.org/entry?id=PALOMAR-2026-12-03-000068",
-              "id": "PALOMAR-2026-12-03-000068",
-              "utc": ""
-            }
-          },
-          "version_slug": "mv4",
-          "authors": [
-            {
-              "name": "Dave Goel",
-              "orcid": "0009-0008-7568-1943",
-              "handle": "davegoel"
-            }
-          ],
-          "pdf_sha256": "96b8727e041f4178bc278637c2a2d39e3a6ece3e1cbddb76039d0ee5f29cc035",
-          "pdf_bytes": 783353,
-          "proofs": {
-            "has_proofs": true,
-            "sha256sums_url": "https://mathpreprints.org/FPAKI.GLFVW/proofs/v3/SHA256SUMS.txt",
-            "tsr_url": "https://mathpreprints.org/FPAKI.GLFVW/proofs/v3/coset_csp_solvable_focused_v3.pdf.tsr",
-            "tsr_sums_url": "https://mathpreprints.org/FPAKI.GLFVW/proofs/v3/SHA256SUMS.txt.tsr",
-            "ots_url": "https://mathpreprints.org/FPAKI.GLFVW/proofs/v3/coset_csp_solvable_focused_v3.pdf.ots",
-            "ots_sums_url": "https://mathpreprints.org/FPAKI.GLFVW/proofs/v3/SHA256SUMS.txt.ots",
-            "proof_doc_url": "https://mathpreprints.org/FPAKI.GLFVW/proofs/v3/TIMESTAMP_PROOF.md",
-            "github_timestamps_url": "https://github.com/david44hello/paper_cohomological-k-consistency-group-csps/tree/main/timestamps/v3",
-            "files": [
-              "SHA256SUMS.txt",
-              "SHA256SUMS.txt.ots",
-              "SHA256SUMS.txt.tsr",
-              "TIMESTAMP_PROOF.md",
-              "TIMESTAMP_PROOF.txt",
-              "coset_csp_solvable_focused_v3.pdf.ots",
-              "coset_csp_solvable_focused_v3.pdf.tsr"
-            ]
-          }
-        },
-        {
-          "orig_version": "v2.11",
-          "version": "MV3",
-          "earliest_utc": "2026-12-04 17:24 UTC",
-          "earliest_utc_iso": "2026-12-04T17:24:50Z",
-          "earliest_source": "Zenodo",
-          "date": "2026-12-04",
-          "pdf_url": "https://zenodo.org/records/24839961/files/Goel_cohomological_k_consistency_decides_coset_csps_over_all_finite_solvable_groups.pdf",
-          "lean4": false,
-          "lean4_status": "none",
-          "note": "",
-          "zenodo_record_id": "24839961",
-          "zenodo_url": "https://zenodo.org/records/24839961",
-          "github_tag": "",
-          "github_tag_url": "",
-          "hexagon_status": "NONE",
-          "palomar_id": "",
-          "platforms": {
-            "mathfolio": {
-              "present": true,
-              "status": "LIVE",
-              "url": "https://mathpreprints.org/FPAKI.GLFVW/mv3/",
-              "utc": "2026-12-21 23:22 UTC",
-              "has_pdf": true
-            },
-            "github": {
-              "present": false,
-              "status": "NONE",
-              "url": "",
-              "tag": "",
-              "utc": ""
-            },
-            "zenodo": {
-              "present": true,
-              "status": "LIVE",
-              "url": "https://zenodo.org/records/24839961",
-              "record_id": "24839961",
-              "doi": "10.5281/zenodo.24839961",
-              "version": "2.11",
-              "utc": "2026-12-04 17:24 UTC"
-            },
-            "hexagon": {
-              "present": false,
-              "status": "NONE",
-              "url": "",
-              "id": "",
-              "version": "",
-              "utc": ""
-            },
-            "palomar": {
-              "present": false,
-              "status": "NONE",
-              "url": "",
-              "id": "",
-              "utc": ""
-            }
-          },
-          "version_slug": "mv3",
-          "authors": [
-            {
-              "name": "Dave Goel",
-              "orcid": "0009-0008-7568-1943",
-              "handle": "davegoel"
-            }
-          ],
-          "pdf_sha256": "3b118c1762d3d217f0919f47ac9201b79db3732ebe9aecc6b6d68cdb79f85998",
-          "pdf_bytes": 783633,
-          "proofs": {
-            "has_proofs": false
-          }
-        },
-        {
-          "orig_version": "v2",
-          "version": "MV2",
-          "earliest_utc": "2026-12-02 20:52 UTC",
-          "earliest_utc_iso": "2026-12-02T20:52:30Z",
-          "earliest_source": "Zenodo",
-          "date": "2026-12-02",
-          "pdf_url": "https://mathpreprints.org/FPAKI.GLFVW/v2.pdf",
-          "lean4": false,
-          "lean4_status": "none",
-          "note": "",
-          "zenodo_record_id": "24761289",
-          "zenodo_url": "https://zenodo.org/records/24761289",
-          "github_tag": "v2.00",
-          "github_tag_url": "https://github.com/david44hello/paper_cohomological-k-consistency-group-csps/tree/v2.00",
-          "hexagon_status": "NONE",
-          "palomar_id": "",
-          "platforms": {
-            "mathfolio": {
-              "present": true,
-              "status": "LIVE",
-              "url": "https://mathpreprints.org/FPAKI.GLFVW/mv2/",
-              "utc": "2026-12-21 23:22 UTC",
-              "has_pdf": true
-            },
-            "github": {
-              "present": true,
-              "status": "LIVE",
-              "url": "https://github.com/david44hello/paper_cohomological-k-consistency-group-csps/tree/v2.00",
-              "tag": "v2.00",
-              "utc": ""
-            },
-            "zenodo": {
-              "present": true,
-              "status": "LIVE",
-              "url": "https://zenodo.org/records/24761289",
-              "record_id": "24761289",
-              "doi": "10.5281/zenodo.24761289",
-              "version": "2.00",
-              "utc": "2026-12-02 20:52 UTC"
-            },
-            "hexagon": {
-              "present": false,
-              "status": "NONE",
-              "url": "",
-              "id": "",
-              "version": "",
-              "utc": ""
-            },
-            "palomar": {
-              "present": false,
-              "status": "NONE",
-              "url": "",
-              "id": "",
-              "utc": ""
-            }
-          },
-          "version_slug": "mv2",
-          "authors": [
-            {
-              "name": "Dave Goel",
-              "orcid": "0009-0008-7568-1943",
-              "handle": "davegoel"
-            }
-          ],
-          "pdf_sha256": "c4a89adc5876fac8c35d387be2fb24f723cdcc6d45e8e3f5c6ac7f62dbcad224",
-          "pdf_bytes": 1239049,
-          "proofs": {
-            "has_proofs": false
-          }
-        },
-        {
-          "orig_version": "v1.1",
-          "version": "MV1",
-          "earliest_utc": "2026-12-02 05:00 UTC",
-          "earliest_utc_iso": "2026-12-02T05:00:36Z",
-          "earliest_source": "Zenodo",
-          "date": "2026-12-02",
-          "pdf_url": "https://zenodo.org/records/24738346/files/Goel_cohomological_k_consistency_decides_coset_csps_over_all_finite_solvable_groups.pdf",
-          "lean4": false,
-          "lean4_status": "none",
-          "note": "",
-          "zenodo_record_id": "24738346",
-          "zenodo_url": "https://zenodo.org/records/24738346",
-          "github_tag": "",
-          "github_tag_url": "",
-          "hexagon_status": "NONE",
-          "palomar_id": "",
-          "platforms": {
-            "mathfolio": {
-              "present": true,
-              "status": "LIVE",
-              "url": "https://mathpreprints.org/FPAKI.GLFVW/mv1/",
-              "utc": "2026-12-21 23:22 UTC",
-              "has_pdf": true
-            },
-            "github": {
-              "present": false,
-              "status": "NONE",
-              "url": "",
-              "tag": "",
-              "utc": ""
-            },
-            "zenodo": {
-              "present": true,
-              "status": "LIVE",
-              "url": "https://zenodo.org/records/24738346",
-              "record_id": "24738346",
-              "doi": "10.5281/zenodo.24738346",
-              "version": "1.01",
-              "utc": "2026-12-02 05:00 UTC"
-            },
-            "hexagon": {
-              "present": false,
-              "status": "NONE",
-              "url": "",
-              "id": "",
-              "version": "",
-              "utc": ""
-            },
-            "palomar": {
-              "present": false,
-              "status": "NONE",
-              "url": "",
-              "id": "",
-              "utc": ""
-            }
-          },
-          "version_slug": "mv1",
-          "authors": [
-            {
-              "name": "Dave Goel",
-              "orcid": "0009-0008-7568-1943",
-              "handle": "davegoel"
-            }
-          ],
-          "pdf_sha256": "5c30aa8b02cbd1fe0f7cd9aba3122f52a9dcc4173ea25ed5d930c0844e1d5d8e",
-          "pdf_bytes": 805391,
-          "proofs": {
-            "has_proofs": false
-          }
-        }
-      ],
-      "mirrors": {
-        "master": {
-          "version": "MV6",
-          "url": "https://mathfolio.org/FPAKI.GLFVW",
-          "status": "Master",
-          "pdf_url": "https://mathpreprints.org/FPAKI.GLFVW/v5.pdf"
-        },
-        "zenodo": {
-          "version": "MV6",
-          "doi": "10.5281/zenodo.24738345",
-          "record_id": "25614737",
-          "url": "https://doi.org/10.5281/zenodo.24738345",
-          "status": "Live (MV6)"
-        },
-        "github": {
-          "repo": "david44hello/paper_cohomological-k-consistency-group-csps",
-          "version": "MV6",
-          "tag": "v5",
-          "url": "https://github.com/david44hello/paper_cohomological-k-consistency-group-csps",
-          "status": "Live (MV6)"
-        },
-        "hexagon": {
-          "id": "2612.00186",
-          "version": "MV5",
-          "url": "https://hexagonmath.org/2612.00186",
-          "status": "Live (MV5)"
-        },
-        "palomar": {
-          "id": "PALOMAR-2026-12-03-000068",
-          "url": "https://palomar-registry.org/entry?id=PALOMAR-2026-12-03-000068",
-          "status": "Live (PALOMAR-2026-12-03-000068)"
-        },
-        "arxiv": {
-          "id": "",
-          "url": "",
-          "status": ""
-        },
-        "lean4": {
-          "status": "VERIFIED",
-          "verified": true,
-          "label": "Lean 4",
-          "summary": "Lean 4 verified (23 checked statements)",
-          "url": "https://github.com/david44hello/paper_cohomological-k-consistency-group-csps"
-        },
-        "lean": {
-          "status": "VERIFIED",
-          "verified": true,
-          "label": "Lean 4 verified (23 checked statements)",
-          "url": "https://github.com/david44hello/paper_cohomological-k-consistency-group-csps"
-        }
-      }
-    },
-    {
       "master_id": "OFBUN.PUBCP",
       "user": "davegoel",
       "lifecycle_state": "ACTIVE",
@@ -157976,7 +157589,7 @@
           "zenodo_url": "https://zenodo.org/records/25663222",
           "github_tag": "v4",
           "github_tag_url": "https://github.com/david44hello/paper_wills-1981-conjecture/tree/v4",
-          "hexagon_status": "MODERATION",
+          "hexagon_status": "LIVE",
           "palomar_id": "",
           "platforms": {
             "mathfolio": {
@@ -158003,12 +157616,12 @@
               "utc": "2026-12-26 18:25 UTC"
             },
             "hexagon": {
-              "present": false,
-              "status": "MODERATION",
+              "present": true,
+              "status": "LIVE",
               "url": "https://hexagonmath.org/2611.00540",
               "id": "2611.00540",
               "version": "",
-              "utc": ""
+              "utc": "2026-12-26 18:27 UTC"
             },
             "palomar": {
               "present": false,
@@ -158150,7 +157763,7 @@
           "zenodo_url": "https://zenodo.org/records/23956181",
           "github_tag": "v3.32",
           "github_tag_url": "https://github.com/david44hello/paper_wills-1981-conjecture/tree/v3.32",
-          "hexagon_status": "LIVE",
+          "hexagon_status": "NONE",
           "palomar_id": "",
           "platforms": {
             "mathfolio": {
@@ -158177,11 +157790,11 @@
               "utc": "2026-11-16 22:54 UTC"
             },
             "hexagon": {
-              "present": true,
-              "status": "LIVE",
-              "url": "https://hexagonmath.org/2611.00540v1",
-              "id": "2611.00540",
-              "version": "v1",
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "version": "",
               "utc": ""
             },
             "palomar": {
@@ -158230,9 +157843,9 @@
         },
         "hexagon": {
           "id": "2611.00540",
-          "version": "MV1",
+          "version": "MV3",
           "url": "https://hexagonmath.org/2611.00540",
-          "status": "Live (MV1)"
+          "status": "Live (MV3)"
         },
         "palomar": {
           "id": "",
