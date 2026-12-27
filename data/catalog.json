@@ -1,7 +1,7 @@
 {
   "site_name": "MathPreprints",
   "domain": "mathpreprints.org",
-  "generated_utc": "2026-12-27T04:41:15Z",
+  "generated_utc": "2026-12-27T05:03:13Z",
   "users": [
     {
       "username": "davegoel",
@@ -9,7 +9,7 @@
       "orcid": "0009-0008-7568-1943",
       "affiliation": "Independent",
       "hosting_mode": "hosted",
-      "paper_count": 537,
+      "paper_count": 540,
       "profile_path": "/u/davegoel/",
       "scholar_url": "https://scholar.google.com/citations?user=9O2t-MoAAAAJ",
       "arxiv_url": "https://arxiv.org/a/goel_d_2.html",
@@ -37,8 +37,468 @@
       "external_works": []
     }
   ],
-  "paper_count": 537,
+  "paper_count": 540,
   "papers": [
+    {
+      "master_id": "PWRFP.PZNXV",
+      "user": "davegoel",
+      "lifecycle_state": "ACTIVE",
+      "author": "Dave Goel",
+      "authors": [
+        {
+          "name": "Dave Goel",
+          "orcid": "0009-0008-7568-1943",
+          "handle": "davegoel"
+        }
+      ],
+      "orcid": "0009-0008-7568-1943",
+      "title": "A Nearly Uniform Cube Projection Carries the Sharp Slicing Bound from the Sections to the Whole Symmetric Convex Body",
+      "abstract": "The entropy form of the sharp slicing conjecture for symmetric convex bodies states that the gap G(Z) = 2h(Z) − n log 12 − log det Cov(Z) is never negative when the random vector Z in ℝ^n has an even log-concave density, where h is the differential entropy. The gap is zero for the uniform law on a cube. We split Z = (X, Y) and compare its gap with the gap of X plus the average gap of the conditional laws of Y given X. The difference between this sum and G(Z) is a nonnegative loss. It equals the log determinant of the covariance left after linear regression of Y on X minus the mean log determinant of the conditional covariance of Y given X. Suppose that X is supported on a cube, with density ρ relative to the uniform probability there, and let ε be the uniform mean of log ρ minus its infimum over the interior of the cube. We prove that for 0 < ε ≤ ε_* the loss is at most C ε log^4(2/ε) G(X), where the constants ε_* > 0 and C do not depend on the dimensions of X and Y. The order of this bound is best possible already for densities in the plane. It follows that the gap of Z is at least the average conditional gap, and strictly larger unless X is uniform and Y − LX is independent of X for some linear map L. The conditional laws need not be symmetric, and their gaps may be negative. For uniform laws on centrally symmetric convex bodies with such a projection we also obtain linear stability, when the sections are products of planar convex bodies and ellipsoids in fixed complementary subspaces. The gap minus that of the corresponding product P of a cube and Euclidean balls is then at least an absolute constant times the total variation distance to the uniform laws on linear images of P. The planar factors need not be centrally symmetric. The conjecture remains open in general. This work was done with the assistance of AI tools under the author's supervision and steer; the author takes full responsibility for all contents.",
+      "category": "Mathematics",
+      "discipline": "Mathematics",
+      "latest_version": "MV1",
+      "version_count": 1,
+      "first_date": "2026-12-27T05:00:18Z",
+      "latest_date": "2026-12-27T05:00:18Z",
+      "published_date": "2026-12-27",
+      "pdf_url": "https://mathpreprints.org/PWRFP.PZNXV/v1.pdf",
+      "versions": [
+        {
+          "orig_version": "v1",
+          "version": "MV1",
+          "earliest_utc": "2026-12-27 05:00 UTC",
+          "earliest_utc_iso": "2026-12-27T05:00:18Z",
+          "earliest_source": "Zenodo",
+          "date": "2026-12-27",
+          "pdf_url": "https://mathpreprints.org/PWRFP.PZNXV/v1.pdf",
+          "lean4": false,
+          "lean4_status": "none",
+          "note": "",
+          "zenodo_record_id": "25675795",
+          "zenodo_url": "https://zenodo.org/records/25675795",
+          "github_tag": "",
+          "github_tag_url": "https://github.com/david44hello/paper_nearly_uniform_cube_marginal",
+          "hexagon_status": "NONE",
+          "palomar_id": "",
+          "platforms": {
+            "mathfolio": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://mathpreprints.org/PWRFP.PZNXV/mv1/",
+              "utc": "2026-12-27 05:02 UTC",
+              "has_pdf": true
+            },
+            "github": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://github.com/david44hello/paper_nearly_uniform_cube_marginal",
+              "tag": "",
+              "utc": ""
+            },
+            "zenodo": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://zenodo.org/records/25675795",
+              "record_id": "25675795",
+              "doi": "10.5281/zenodo.25675795",
+              "version": "v1",
+              "utc": "2026-12-27 05:00 UTC"
+            },
+            "hexagon": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "version": "",
+              "utc": ""
+            },
+            "palomar": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "utc": ""
+            }
+          },
+          "version_slug": "mv1",
+          "authors": [
+            {
+              "name": "Dave Goel",
+              "orcid": "0009-0008-7568-1943",
+              "handle": "davegoel"
+            }
+          ],
+          "pdf_sha256": "705e4ff1bddbef69049ed5a5ebf43732f5e97e82b61babd091835fed08e0a7a9",
+          "pdf_bytes": 520339,
+          "proofs": {
+            "has_proofs": false
+          }
+        }
+      ],
+      "mirrors": {
+        "master": {
+          "version": "MV1",
+          "url": "https://mathfolio.org/PWRFP.PZNXV",
+          "status": "Master",
+          "pdf_url": "https://mathpreprints.org/PWRFP.PZNXV/v1.pdf"
+        },
+        "zenodo": {
+          "version": "MV1",
+          "doi": "10.5281/zenodo.25675794",
+          "record_id": "25675795",
+          "url": "https://doi.org/10.5281/zenodo.25675794",
+          "status": "Live (MV1)"
+        },
+        "github": {
+          "repo": "david44hello/paper_nearly_uniform_cube_marginal",
+          "version": "MV1",
+          "tag": "MV1",
+          "url": "https://github.com/david44hello/paper_nearly_uniform_cube_marginal",
+          "status": "Live (MV1)"
+        },
+        "hexagon": {
+          "id": "",
+          "version": "",
+          "url": "",
+          "status": "Not on Hexagon"
+        },
+        "palomar": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "arxiv": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "lean4": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "summary": "",
+          "url": ""
+        },
+        "lean": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "url": ""
+        }
+      }
+    },
+    {
+      "master_id": "WGMJR.PRZQR",
+      "user": "davegoel",
+      "lifecycle_state": "ACTIVE",
+      "author": "Dave Goel",
+      "authors": [
+        {
+          "name": "Dave Goel",
+          "orcid": "0009-0008-7568-1943",
+          "handle": "davegoel"
+        }
+      ],
+      "orcid": "0009-0008-7568-1943",
+      "title": "No Symmetric Convex Body with Parallel Box or Ellipsoid Sections Centered on a Line Beats the Cube's Isotropic Constant",
+      "abstract": "The sharp slicing conjecture states that no origin-symmetric convex body has a larger isotropic constant than the cube, that is, L_K ≤ 1/√12. We prove this bound for every origin-symmetric convex body K of dimension at least two whose sections perpendicular to one fixed axis are parallelepipeds with centers on one line. Equality holds exactly when K is a parallelepiped. If the sections are ellipsoids with centers on one line, then L_K is at most the isotropic constant of the cylinder of the same dimension over a Euclidean ball, even when the principal axes vary. Both bounds have entropy forms, which allow an even log-concave weight along the axis that is positive over the interior of the body. For sections that are parallelepipeds the entropy gap also controls the shape: the total variation distance to the set of uniform laws on centered parallelepipeds is at most an absolute constant times the gap, in every dimension. This remains true when the centers leave the line, as long as in common edge coordinates their second derivatives, as measures, are in absolute value at most a small absolute fraction of those of the half-widths. The proof compares a matrix of conditional second moments with its averages over the tails of the axis. For the uniform law and arbitrary motions of the centers that keep the body convex and symmetric, we prove the sharp bound when the half-widths of the parallelepipeds are constant up to a common distance from the middle and affine beyond it. A separate formula for Minkowski sums along a common line proves it for sums of symmetric planar convex bodies joined along a tree, again with equality exactly for parallelepipeds. The proof is computer-assisted: the signs of finitely many integer coefficients of explicit polynomials are checked by exact multiplication, as specified in full. The conjecture and its entropy form remain open in general. This work was done with the assistance of AI tools under the author's supervision and steer; the author takes full responsibility for all contents.",
+      "category": "Mathematics",
+      "discipline": "Mathematics",
+      "latest_version": "MV1",
+      "version_count": 1,
+      "first_date": "2026-12-27T04:55:18Z",
+      "latest_date": "2026-12-27T04:55:18Z",
+      "published_date": "2026-12-27",
+      "pdf_url": "https://mathpreprints.org/WGMJR.PRZQR/v1.pdf",
+      "versions": [
+        {
+          "orig_version": "v1",
+          "version": "MV1",
+          "earliest_utc": "2026-12-27 04:55 UTC",
+          "earliest_utc_iso": "2026-12-27T04:55:18Z",
+          "earliest_source": "Zenodo",
+          "date": "2026-12-27",
+          "pdf_url": "https://mathpreprints.org/WGMJR.PRZQR/v1.pdf",
+          "lean4": false,
+          "lean4_status": "none",
+          "note": "",
+          "zenodo_record_id": "25675608",
+          "zenodo_url": "https://zenodo.org/records/25675608",
+          "github_tag": "",
+          "github_tag_url": "https://github.com/david44hello/paper_parallel_box_ellipsoid_sections_slicing",
+          "hexagon_status": "NONE",
+          "palomar_id": "",
+          "platforms": {
+            "mathfolio": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://mathpreprints.org/WGMJR.PRZQR/mv1/",
+              "utc": "2026-12-27 05:02 UTC",
+              "has_pdf": true
+            },
+            "github": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://github.com/david44hello/paper_parallel_box_ellipsoid_sections_slicing",
+              "tag": "",
+              "utc": ""
+            },
+            "zenodo": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://zenodo.org/records/25675608",
+              "record_id": "25675608",
+              "doi": "10.5281/zenodo.25675608",
+              "version": "v1",
+              "utc": "2026-12-27 04:55 UTC"
+            },
+            "hexagon": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "version": "",
+              "utc": ""
+            },
+            "palomar": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "utc": ""
+            }
+          },
+          "version_slug": "mv1",
+          "authors": [
+            {
+              "name": "Dave Goel",
+              "orcid": "0009-0008-7568-1943",
+              "handle": "davegoel"
+            }
+          ],
+          "pdf_sha256": "b790e3833e2c63de4514359defe965c6678ca72873cc15d2329e0fe49ee944ce",
+          "pdf_bytes": 484648,
+          "proofs": {
+            "has_proofs": false
+          }
+        }
+      ],
+      "mirrors": {
+        "master": {
+          "version": "MV1",
+          "url": "https://mathfolio.org/WGMJR.PRZQR",
+          "status": "Master",
+          "pdf_url": "https://mathpreprints.org/WGMJR.PRZQR/v1.pdf"
+        },
+        "zenodo": {
+          "version": "MV1",
+          "doi": "10.5281/zenodo.25675607",
+          "record_id": "25675608",
+          "url": "https://doi.org/10.5281/zenodo.25675607",
+          "status": "Live (MV1)"
+        },
+        "github": {
+          "repo": "david44hello/paper_parallel_box_ellipsoid_sections_slicing",
+          "version": "MV1",
+          "tag": "MV1",
+          "url": "https://github.com/david44hello/paper_parallel_box_ellipsoid_sections_slicing",
+          "status": "Live (MV1)"
+        },
+        "hexagon": {
+          "id": "",
+          "version": "",
+          "url": "",
+          "status": "Not on Hexagon"
+        },
+        "palomar": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "arxiv": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "lean4": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "summary": "",
+          "url": ""
+        },
+        "lean": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "url": ""
+        }
+      }
+    },
+    {
+      "master_id": "MDZGX.RCMCJ",
+      "user": "davegoel",
+      "lifecycle_state": "ACTIVE",
+      "author": "Dave Goel",
+      "authors": [
+        {
+          "name": "Dave Goel",
+          "orcid": "0009-0008-7568-1943",
+          "handle": "davegoel"
+        }
+      ],
+      "orcid": "0009-0008-7568-1943",
+      "title": "Two Exponentials Suffice to Bound 3D Navier–Stokes Speed in Terms of the Critical Lebesgue Norm",
+      "abstract": "We consider the unforced incompressible Navier–Stokes equations on ℝ³ with viscosity one. If the velocity u of a classical solution satisfies ‖u(s)‖_{L³} ≤ A for 0 ≤ s ≤ t, where A ≥ 2, we prove that √t ‖u(t)‖_{L∞} ≤ exp(exp(C A^C)) with an absolute constant C. This removes one exponential from Tao's bound for the same solutions. A double exponential was known before under axial symmetry or with spatial weights. The same bound holds in the interior of a space-time cylinder, using only a bound on the spatial L³ norm of the velocity uniform in time on a larger cylinder. No bound on the pressure is needed. Suppose now that a classical solution breaks down at a first singular time T. Then, for some absolute constants θ, β > 0, the integral of |u|³/(log log(e^e + |u|))^θ over ℝ³ is not bounded by any constant multiple of (log log(1/(T − t)))^β as t → T. Near a singular point, one whole-space measurement of the kinetic energy carried at high speed at an earlier time determines a lower bound for the energy in an annulus around the point, at all times close to T and, for the weak L² trace, at T. The number of singular points at time T is at most a constant times the cube of the lower limit of the weak L³ norm as t → T. The proof of the speed bound finds a box in which the flow is regular. It moves from one exceptional unit cube to the next so that one coordinate increases at every move, and then it propagates vorticity through the box with a weight that is convex in time. This work was done with the assistance of AI tools under the author's supervision and steer; the author takes full responsibility for all contents.",
+      "category": "Mathematics",
+      "discipline": "Mathematics",
+      "latest_version": "MV1",
+      "version_count": 1,
+      "first_date": "2026-12-27T04:50:18Z",
+      "latest_date": "2026-12-27T04:50:18Z",
+      "published_date": "2026-12-27",
+      "pdf_url": "https://mathpreprints.org/MDZGX.RCMCJ/v1.pdf",
+      "versions": [
+        {
+          "orig_version": "v1",
+          "version": "MV1",
+          "earliest_utc": "2026-12-27 04:50 UTC",
+          "earliest_utc_iso": "2026-12-27T04:50:18Z",
+          "earliest_source": "Zenodo",
+          "date": "2026-12-27",
+          "pdf_url": "https://mathpreprints.org/MDZGX.RCMCJ/v1.pdf",
+          "lean4": false,
+          "lean4_status": "none",
+          "note": "",
+          "zenodo_record_id": "25675591",
+          "zenodo_url": "https://zenodo.org/records/25675591",
+          "github_tag": "",
+          "github_tag_url": "https://github.com/david44hello/paper_navier_stokes_double_exponential",
+          "hexagon_status": "NONE",
+          "palomar_id": "",
+          "platforms": {
+            "mathfolio": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://mathpreprints.org/MDZGX.RCMCJ/mv1/",
+              "utc": "2026-12-27 05:02 UTC",
+              "has_pdf": true
+            },
+            "github": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://github.com/david44hello/paper_navier_stokes_double_exponential",
+              "tag": "",
+              "utc": ""
+            },
+            "zenodo": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://zenodo.org/records/25675591",
+              "record_id": "25675591",
+              "doi": "10.5281/zenodo.25675591",
+              "version": "v1",
+              "utc": "2026-12-27 04:50 UTC"
+            },
+            "hexagon": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "version": "",
+              "utc": ""
+            },
+            "palomar": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "utc": ""
+            }
+          },
+          "version_slug": "mv1",
+          "authors": [
+            {
+              "name": "Dave Goel",
+              "orcid": "0009-0008-7568-1943",
+              "handle": "davegoel"
+            }
+          ],
+          "pdf_sha256": "6aa89c4530c5d440ddbc99df0c260e862fd04f2971b30a19077e6046104ec4d7",
+          "pdf_bytes": 537958,
+          "proofs": {
+            "has_proofs": true,
+            "sha256sums_url": "https://mathpreprints.org/MDZGX.RCMCJ/proofs/v1/SHA256SUMS.txt",
+            "tsr_url": "https://mathpreprints.org/MDZGX.RCMCJ/proofs/v1/navier_stokes_double_exponential_v1.pdf.tsr",
+            "tsr_sums_url": "https://mathpreprints.org/MDZGX.RCMCJ/proofs/v1/SHA256SUMS.txt.tsr",
+            "ots_url": "https://mathpreprints.org/MDZGX.RCMCJ/proofs/v1/navier_stokes_double_exponential_v1.pdf.ots",
+            "ots_sums_url": "https://mathpreprints.org/MDZGX.RCMCJ/proofs/v1/SHA256SUMS.txt.ots",
+            "proof_doc_url": "https://mathpreprints.org/MDZGX.RCMCJ/proofs/v1/TIMESTAMP_PROOF.md",
+            "github_timestamps_url": "https://github.com/david44hello/paper_navier_stokes_double_exponential/tree/main/timestamps/v1",
+            "files": [
+              "SHA256SUMS.txt",
+              "SHA256SUMS.txt.ots",
+              "SHA256SUMS.txt.tsr",
+              "TIMESTAMP_PROOF.md",
+              "TIMESTAMP_PROOF.txt",
+              "navier_stokes_double_exponential_v1.pdf.ots",
+              "navier_stokes_double_exponential_v1.pdf.tsr"
+            ]
+          }
+        }
+      ],
+      "mirrors": {
+        "master": {
+          "version": "MV1",
+          "url": "https://mathfolio.org/MDZGX.RCMCJ",
+          "status": "Master",
+          "pdf_url": "https://mathpreprints.org/MDZGX.RCMCJ/v1.pdf"
+        },
+        "zenodo": {
+          "version": "MV1",
+          "doi": "10.5281/zenodo.25675590",
+          "record_id": "25675591",
+          "url": "https://doi.org/10.5281/zenodo.25675590",
+          "status": "Live (MV1)"
+        },
+        "github": {
+          "repo": "david44hello/paper_navier_stokes_double_exponential",
+          "version": "MV1",
+          "tag": "MV1",
+          "url": "https://github.com/david44hello/paper_navier_stokes_double_exponential",
+          "status": "Live (MV1)"
+        },
+        "hexagon": {
+          "id": "",
+          "version": "",
+          "url": "",
+          "status": "Not on Hexagon"
+        },
+        "palomar": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "arxiv": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "lean4": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "summary": "",
+          "url": ""
+        },
+        "lean": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "url": ""
+        }
+      }
+    },
     {
       "master_id": "KSFRP.KDWHP",
       "user": "davegoel",
@@ -11508,7 +11968,7 @@
           "zenodo_url": "https://zenodo.org/records/25664770",
           "github_tag": "v2",
           "github_tag_url": "https://github.com/david44hello/paper_polyhedral_billiards_weak_mixing/tree/v2",
-          "hexagon_status": "QUEUED",
+          "hexagon_status": "MODERATION",
           "palomar_id": "",
           "platforms": {
             "mathfolio": {
@@ -11536,7 +11996,7 @@
             },
             "hexagon": {
               "present": false,
-              "status": "QUEUED",
+              "status": "MODERATION",
               "url": "",
               "id": "",
               "version": "",
