@@ -1,7 +1,7 @@
 {
   "site_name": "MathPreprints",
   "domain": "mathpreprints.org",
-  "generated_utc": "2026-12-27T15:51:23Z",
+  "generated_utc": "2026-12-27T15:57:16Z",
   "users": [
     {
       "username": "davegoel",
@@ -9,7 +9,7 @@
       "orcid": "0009-0008-7568-1943",
       "affiliation": "Independent",
       "hosting_mode": "hosted",
-      "paper_count": 555,
+      "paper_count": 556,
       "profile_path": "/u/davegoel/",
       "scholar_url": "https://scholar.google.com/citations?user=9O2t-MoAAAAJ",
       "arxiv_url": "https://arxiv.org/a/goel_d_2.html",
@@ -37,8 +37,172 @@
       "external_works": []
     }
   ],
-  "paper_count": 555,
+  "paper_count": 556,
   "papers": [
+    {
+      "master_id": "NBVRK.RJQBH",
+      "user": "davegoel",
+      "lifecycle_state": "ACTIVE",
+      "author": "Dave Goel",
+      "authors": [
+        {
+          "name": "Dave Goel",
+          "orcid": "0009-0008-7568-1943",
+          "handle": "davegoel"
+        }
+      ],
+      "orcid": "0009-0008-7568-1943",
+      "title": "Two Extra Generators Let Zonotopes Beat Stationary-Segment Projections in Normalized Covariance Determinant Linearly with Dimension",
+      "abstract": "For an $n$-dimensional convex body $K$ write $\\mathcal{I}(K)=12^n\\det\\operatorname{Cov}(U_K)/|K|^2$, where $U_K$ is the uniform law. Suppose $K$ is origin-symmetric and stationary for $\\mathcal{I}$ under changes of the length of a segment summand. Compare $\\mathcal{I}(K)$ to $\\mathcal{I}(B)$ for the quotient $B$ along the segment. We determine the order of the infimum of volume fractions remaining after segment deletion for which a nonprism can satisfy $\\mathcal{I}(K)\\ge\\mathcal{I}(B)$. It is $n^{-1/2}$, with asymptotic lower and upper constants $2.064$ and $4.38$. A perturbed cube gives strict reversal even at a strict global maximum over the segment length. The supremum of the ratio $\\mathcal{I}(K)/\\mathcal{I}(B)$ has order $n$. Zonotopes with only two more generators than the dimension already achieve this order, and one extra generator cannot give strict reversal at a stationary length of a generator. We also give a covariance derivative estimate for symmetric sections that retains the variance of a quadratic form within the section. This work was done with the assistance of AI tools under the author's supervision and steer; the author takes full responsibility for all contents.",
+      "category": "Mathematics",
+      "discipline": "Mathematics",
+      "latest_version": "MV1",
+      "version_count": 1,
+      "first_date": "2026-12-27T15:55:53Z",
+      "latest_date": "2026-12-27T15:55:53Z",
+      "published_date": "2026-12-27",
+      "pdf_url": "https://mathpreprints.org/NBVRK.RJQBH/v1.pdf",
+      "versions": [
+        {
+          "orig_version": "v1",
+          "version": "MV1",
+          "earliest_utc": "2026-12-27 15:55 UTC",
+          "earliest_utc_iso": "2026-12-27T15:55:53Z",
+          "earliest_source": "Zenodo",
+          "date": "2026-12-27",
+          "pdf_url": "https://mathpreprints.org/NBVRK.RJQBH/v1.pdf",
+          "lean4": false,
+          "lean4_status": "none",
+          "note": "",
+          "zenodo_record_id": "25690862",
+          "zenodo_url": "https://zenodo.org/records/25690862",
+          "github_tag": "",
+          "github_tag_url": "https://github.com/david44hello/paper_stationary_segment_projection",
+          "hexagon_status": "NONE",
+          "palomar_id": "",
+          "platforms": {
+            "mathfolio": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://mathpreprints.org/NBVRK.RJQBH/mv1/",
+              "utc": "2026-12-27 15:56 UTC",
+              "has_pdf": true
+            },
+            "github": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://github.com/david44hello/paper_stationary_segment_projection",
+              "tag": "",
+              "utc": ""
+            },
+            "zenodo": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://zenodo.org/records/25690862",
+              "record_id": "25690862",
+              "doi": "10.5281/zenodo.25690862",
+              "version": "v1",
+              "utc": "2026-12-27 15:55 UTC"
+            },
+            "hexagon": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "version": "",
+              "utc": ""
+            },
+            "palomar": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "utc": ""
+            }
+          },
+          "version_slug": "mv1",
+          "authors": [
+            {
+              "name": "Dave Goel",
+              "orcid": "0009-0008-7568-1943",
+              "handle": "davegoel"
+            }
+          ],
+          "pdf_sha256": "1767bfe6366db38d8b9200486a01aebb6be9da9228e45a4d45b6e25837201711",
+          "pdf_bytes": 434067,
+          "proofs": {
+            "has_proofs": true,
+            "sha256sums_url": "https://mathpreprints.org/NBVRK.RJQBH/proofs/v1/SHA256SUMS.txt",
+            "tsr_url": "https://mathpreprints.org/NBVRK.RJQBH/proofs/v1/stationary_segment_projection_v1.pdf.tsr",
+            "tsr_sums_url": "https://mathpreprints.org/NBVRK.RJQBH/proofs/v1/SHA256SUMS.txt.tsr",
+            "ots_url": "https://mathpreprints.org/NBVRK.RJQBH/proofs/v1/stationary_segment_projection_v1.pdf.ots",
+            "ots_sums_url": "https://mathpreprints.org/NBVRK.RJQBH/proofs/v1/SHA256SUMS.txt.ots",
+            "proof_doc_url": "https://mathpreprints.org/NBVRK.RJQBH/proofs/v1/TIMESTAMP_PROOF.md",
+            "github_timestamps_url": "https://github.com/david44hello/paper_stationary_segment_projection/tree/main/timestamps/v1",
+            "files": [
+              "SHA256SUMS.txt",
+              "SHA256SUMS.txt.ots",
+              "SHA256SUMS.txt.tsr",
+              "TIMESTAMP_PROOF.md",
+              "TIMESTAMP_PROOF.txt",
+              "stationary_segment_projection_v1.pdf.ots",
+              "stationary_segment_projection_v1.pdf.tsr"
+            ]
+          }
+        }
+      ],
+      "mirrors": {
+        "master": {
+          "version": "MV1",
+          "url": "https://mathfolio.org/NBVRK.RJQBH",
+          "status": "Master",
+          "pdf_url": "https://mathpreprints.org/NBVRK.RJQBH/v1.pdf"
+        },
+        "zenodo": {
+          "version": "MV1",
+          "doi": "10.5281/zenodo.25690861",
+          "record_id": "25690862",
+          "url": "https://doi.org/10.5281/zenodo.25690861",
+          "status": "Live (MV1)"
+        },
+        "github": {
+          "repo": "david44hello/paper_stationary_segment_projection",
+          "version": "MV1",
+          "tag": "MV1",
+          "url": "https://github.com/david44hello/paper_stationary_segment_projection",
+          "status": "Live (MV1)"
+        },
+        "hexagon": {
+          "id": "",
+          "version": "",
+          "url": "",
+          "status": "Not on Hexagon"
+        },
+        "palomar": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "arxiv": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "lean4": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "summary": "",
+          "url": ""
+        },
+        "lean": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "url": ""
+        }
+      }
+    },
     {
       "master_id": "TQNRG.GHTQQ",
       "user": "davegoel",
