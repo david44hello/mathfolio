@@ -1,7 +1,7 @@
 {
   "site_name": "MathPreprints",
   "domain": "mathpreprints.org",
-  "generated_utc": "2026-12-27T19:33:04Z",
+  "generated_utc": "2026-12-27T19:38:03Z",
   "users": [
     {
       "username": "davegoel",
@@ -9,7 +9,7 @@
       "orcid": "0009-0008-7568-1943",
       "affiliation": "Independent",
       "hosting_mode": "hosted",
-      "paper_count": 562,
+      "paper_count": 563,
       "profile_path": "/u/davegoel/",
       "scholar_url": "https://scholar.google.com/citations?user=9O2t-MoAAAAJ",
       "arxiv_url": "https://arxiv.org/a/goel_d_2.html",
@@ -37,8 +37,172 @@
       "external_works": []
     }
   ],
-  "paper_count": 562,
+  "paper_count": 563,
   "papers": [
+    {
+      "master_id": "HKJLP.QKRGW",
+      "user": "davegoel",
+      "lifecycle_state": "ACTIVE",
+      "author": "Dave Goel",
+      "authors": [
+        {
+          "name": "Dave Goel",
+          "orcid": "0009-0008-7568-1943",
+          "handle": "davegoel"
+        }
+      ],
+      "orcid": "0009-0008-7568-1943",
+      "title": "Coordinate Boxes Uniquely Maximize the Isotropic Constant Among Unconditional Bodies with Long Sections and Small or Rare Excess",
+      "abstract": "We prove the sharp cube bound $1/\\sqrt{12}$ on the isotropic constant for unconditional convex bodies whose nonempty coordinate sections all contain $[-1,1]$, provided each coordinate has absolute value at most $17/16$ or exceeds one in absolute value with probability at most $1/33$ under the uniform law on the body, with the choice allowed to vary by coordinate. Equality holds precisely for coordinate boxes. This result requires no bound on dimension or on the fraction of a surrounding box that is retained; the proof uses a relative entropy contraction for indicators of central intervals. For origin-symmetric convex bodies contained in an axis-aligned cube with a small missing volume fraction, we also prove a logarithmically weighted estimate for the effect of intersecting opposite translates by a random midpoint. It holds separately for the entropy of the normalized sum and the mean log determinant of the conditional covariance of the difference, and yields strict comparison outside coordinate boxes when short sections carry a sufficiently small share of the squared deviation. For cross-polytopes in high dimension the normalized sum has less entropy than for the cube, while the combined gap stays positive. For a family with two coupled blocks in even dimension $n$, the two terms, centered at the cube values with entropy doubled, both grow as $\\log\\log n+O(1)$. Neither the symmetric cube conjecture nor the random intersection comparison is settled in general. This work was done with the assistance of AI tools under the author's supervision and steer; the author takes full responsibility for all contents.",
+      "category": "Mathematics",
+      "discipline": "Mathematics",
+      "latest_version": "MV1",
+      "version_count": 1,
+      "first_date": "2026-12-27T19:35:21Z",
+      "latest_date": "2026-12-27T19:35:21Z",
+      "published_date": "2026-12-27",
+      "pdf_url": "https://mathpreprints.org/HKJLP.QKRGW/v1.pdf",
+      "versions": [
+        {
+          "orig_version": "v1",
+          "version": "MV1",
+          "earliest_utc": "2026-12-27 19:35 UTC",
+          "earliest_utc_iso": "2026-12-27T19:35:21Z",
+          "earliest_source": "Zenodo",
+          "date": "2026-12-27",
+          "pdf_url": "https://mathpreprints.org/HKJLP.QKRGW/v1.pdf",
+          "lean4": false,
+          "lean4_status": "none",
+          "note": "",
+          "zenodo_record_id": "25695673",
+          "zenodo_url": "https://zenodo.org/records/25695673",
+          "github_tag": "",
+          "github_tag_url": "https://github.com/david44hello/paper_long_coordinate_sections_cube_slicing",
+          "hexagon_status": "NONE",
+          "palomar_id": "",
+          "platforms": {
+            "mathfolio": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://mathpreprints.org/HKJLP.QKRGW/mv1/",
+              "utc": "2026-12-27 19:37 UTC",
+              "has_pdf": true
+            },
+            "github": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://github.com/david44hello/paper_long_coordinate_sections_cube_slicing",
+              "tag": "",
+              "utc": ""
+            },
+            "zenodo": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://zenodo.org/records/25695673",
+              "record_id": "25695673",
+              "doi": "10.5281/zenodo.25695673",
+              "version": "v1",
+              "utc": "2026-12-27 19:35 UTC"
+            },
+            "hexagon": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "version": "",
+              "utc": ""
+            },
+            "palomar": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "utc": ""
+            }
+          },
+          "version_slug": "mv1",
+          "authors": [
+            {
+              "name": "Dave Goel",
+              "orcid": "0009-0008-7568-1943",
+              "handle": "davegoel"
+            }
+          ],
+          "pdf_sha256": "90483c4f433eb2b071b652dff0f3c3a574438dd6ea3609f314e9c8eff60d60d9",
+          "pdf_bytes": 467189,
+          "proofs": {
+            "has_proofs": true,
+            "sha256sums_url": "https://mathpreprints.org/HKJLP.QKRGW/proofs/v1/SHA256SUMS.txt",
+            "tsr_url": "https://mathpreprints.org/HKJLP.QKRGW/proofs/v1/long_coordinate_sections_cube_slicing_v1.pdf.tsr",
+            "tsr_sums_url": "https://mathpreprints.org/HKJLP.QKRGW/proofs/v1/SHA256SUMS.txt.tsr",
+            "ots_url": "https://mathpreprints.org/HKJLP.QKRGW/proofs/v1/long_coordinate_sections_cube_slicing_v1.pdf.ots",
+            "ots_sums_url": "https://mathpreprints.org/HKJLP.QKRGW/proofs/v1/SHA256SUMS.txt.ots",
+            "proof_doc_url": "https://mathpreprints.org/HKJLP.QKRGW/proofs/v1/TIMESTAMP_PROOF.md",
+            "github_timestamps_url": "https://github.com/david44hello/paper_long_coordinate_sections_cube_slicing/tree/main/timestamps/v1",
+            "files": [
+              "SHA256SUMS.txt",
+              "SHA256SUMS.txt.ots",
+              "SHA256SUMS.txt.tsr",
+              "TIMESTAMP_PROOF.md",
+              "TIMESTAMP_PROOF.txt",
+              "long_coordinate_sections_cube_slicing_v1.pdf.ots",
+              "long_coordinate_sections_cube_slicing_v1.pdf.tsr"
+            ]
+          }
+        }
+      ],
+      "mirrors": {
+        "master": {
+          "version": "MV1",
+          "url": "https://mathfolio.org/HKJLP.QKRGW",
+          "status": "Master",
+          "pdf_url": "https://mathpreprints.org/HKJLP.QKRGW/v1.pdf"
+        },
+        "zenodo": {
+          "version": "MV1",
+          "doi": "10.5281/zenodo.25695672",
+          "record_id": "25695673",
+          "url": "https://doi.org/10.5281/zenodo.25695672",
+          "status": "Live (MV1)"
+        },
+        "github": {
+          "repo": "david44hello/paper_long_coordinate_sections_cube_slicing",
+          "version": "MV1",
+          "tag": "MV1",
+          "url": "https://github.com/david44hello/paper_long_coordinate_sections_cube_slicing",
+          "status": "Live (MV1)"
+        },
+        "hexagon": {
+          "id": "",
+          "version": "",
+          "url": "",
+          "status": "Not on Hexagon"
+        },
+        "palomar": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "arxiv": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "lean4": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "summary": "",
+          "url": ""
+        },
+        "lean": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "url": ""
+        }
+      }
+    },
     {
       "master_id": "WLXPR.FQMMR",
       "user": "davegoel",
@@ -16439,7 +16603,7 @@
           "earliest_utc_iso": "2026-12-26T01:15:21Z",
           "earliest_source": "Zenodo",
           "date": "2026-12-26",
-          "pdf_url": "https://mathpreprints.org/VNTSF.DSBSG/v1.pdf",
+          "pdf_url": "https://zenodo.org/records/25643897/files/zero_loss_local_smoothing_d3_v1.pdf",
           "lean4": false,
           "lean4_status": "none",
           "note": "",
