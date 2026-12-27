@@ -1,7 +1,7 @@
 {
   "site_name": "MathPreprints",
   "domain": "mathpreprints.org",
-  "generated_utc": "2026-12-27T01:21:23Z",
+  "generated_utc": "2026-12-27T01:27:41Z",
   "users": [
     {
       "username": "davegoel",
@@ -295,7 +295,23 @@
           "pdf_sha256": "1e90da7b9a9ef827f1b579c8083723a821409b94177597ecaaea7c8643a7dd09",
           "pdf_bytes": 359694,
           "proofs": {
-            "has_proofs": false
+            "has_proofs": true,
+            "sha256sums_url": "https://mathpreprints.org/WGDCS.SSWPH/proofs/v1/SHA256SUMS.txt",
+            "tsr_url": "https://mathpreprints.org/WGDCS.SSWPH/proofs/v1/pipe_radial_growth_v1.pdf.tsr",
+            "tsr_sums_url": "https://mathpreprints.org/WGDCS.SSWPH/proofs/v1/SHA256SUMS.txt.tsr",
+            "ots_url": "https://mathpreprints.org/WGDCS.SSWPH/proofs/v1/pipe_radial_growth_v1.pdf.ots",
+            "ots_sums_url": "https://mathpreprints.org/WGDCS.SSWPH/proofs/v1/SHA256SUMS.txt.ots",
+            "proof_doc_url": "https://mathpreprints.org/WGDCS.SSWPH/proofs/v1/TIMESTAMP_PROOF.md",
+            "github_timestamps_url": "https://github.com/david44hello/paper_pipe_flow_radial_growth/tree/main/timestamps/v1",
+            "files": [
+              "SHA256SUMS.txt",
+              "SHA256SUMS.txt.ots",
+              "SHA256SUMS.txt.tsr",
+              "TIMESTAMP_PROOF.md",
+              "TIMESTAMP_PROOF.txt",
+              "pipe_radial_growth_v1.pdf.ots",
+              "pipe_radial_growth_v1.pdf.tsr"
+            ]
           }
         }
       ],
