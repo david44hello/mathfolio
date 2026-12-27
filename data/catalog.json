@@ -1,7 +1,7 @@
 {
   "site_name": "MathPreprints",
   "domain": "mathpreprints.org",
-  "generated_utc": "2026-12-27T02:46:14Z",
+  "generated_utc": "2026-12-27T02:56:20Z",
   "users": [
     {
       "username": "davegoel",
@@ -459,7 +459,23 @@
           "pdf_sha256": "ef40cf97720b7ea97b1204d47d673a4efc5e82990ee0e08244209bf1e2f2ae0f",
           "pdf_bytes": 358430,
           "proofs": {
-            "has_proofs": false
+            "has_proofs": true,
+            "sha256sums_url": "https://mathpreprints.org/NGLFH.FHBVK/proofs/v1/SHA256SUMS.txt",
+            "tsr_url": "https://mathpreprints.org/NGLFH.FHBVK/proofs/v1/viterbo_parallelotopes_v1.pdf.tsr",
+            "tsr_sums_url": "https://mathpreprints.org/NGLFH.FHBVK/proofs/v1/SHA256SUMS.txt.tsr",
+            "ots_url": "https://mathpreprints.org/NGLFH.FHBVK/proofs/v1/viterbo_parallelotopes_v1.pdf.ots",
+            "ots_sums_url": "https://mathpreprints.org/NGLFH.FHBVK/proofs/v1/SHA256SUMS.txt.ots",
+            "proof_doc_url": "https://mathpreprints.org/NGLFH.FHBVK/proofs/v1/TIMESTAMP_PROOF.md",
+            "github_timestamps_url": "https://github.com/david44hello/paper_viterbo_inequality_parallelotopes/tree/main/timestamps/v1",
+            "files": [
+              "SHA256SUMS.txt",
+              "SHA256SUMS.txt.ots",
+              "SHA256SUMS.txt.tsr",
+              "TIMESTAMP_PROOF.md",
+              "TIMESTAMP_PROOF.txt",
+              "viterbo_parallelotopes_v1.pdf.ots",
+              "viterbo_parallelotopes_v1.pdf.tsr"
+            ]
           }
         }
       ],
@@ -607,7 +623,23 @@
           "pdf_sha256": "c0da4a39c5c60c0704dbd6e1600a82b67642e6358c5ea16e48a2e0076a29f759",
           "pdf_bytes": 358896,
           "proofs": {
-            "has_proofs": false
+            "has_proofs": true,
+            "sha256sums_url": "https://mathpreprints.org/PKBXM.FKVCQ/proofs/v1/SHA256SUMS.txt",
+            "tsr_url": "https://mathpreprints.org/PKBXM.FKVCQ/proofs/v1/critical_quartic_field_correlations_v1.pdf.tsr",
+            "tsr_sums_url": "https://mathpreprints.org/PKBXM.FKVCQ/proofs/v1/SHA256SUMS.txt.tsr",
+            "ots_url": "https://mathpreprints.org/PKBXM.FKVCQ/proofs/v1/critical_quartic_field_correlations_v1.pdf.ots",
+            "ots_sums_url": "https://mathpreprints.org/PKBXM.FKVCQ/proofs/v1/SHA256SUMS.txt.ots",
+            "proof_doc_url": "https://mathpreprints.org/PKBXM.FKVCQ/proofs/v1/TIMESTAMP_PROOF.md",
+            "github_timestamps_url": "https://github.com/david44hello/paper_critical_quartic_field_correlations/tree/main/timestamps/v1",
+            "files": [
+              "SHA256SUMS.txt",
+              "SHA256SUMS.txt.ots",
+              "SHA256SUMS.txt.tsr",
+              "TIMESTAMP_PROOF.md",
+              "TIMESTAMP_PROOF.txt",
+              "critical_quartic_field_correlations_v1.pdf.ots",
+              "critical_quartic_field_correlations_v1.pdf.tsr"
+            ]
           }
         }
       ],
@@ -2849,7 +2881,7 @@
           "zenodo_url": "https://zenodo.org/records/25673302",
           "github_tag": "v2",
           "github_tag_url": "https://github.com/david44hello/paper_round_quantum_drops/tree/v2",
-          "hexagon_status": "QUEUED",
+          "hexagon_status": "MODERATION",
           "palomar_id": "",
           "platforms": {
             "mathfolio": {
@@ -2877,7 +2909,7 @@
             },
             "hexagon": {
               "present": false,
-              "status": "QUEUED",
+              "status": "MODERATION",
               "url": "",
               "id": "",
               "version": "",
