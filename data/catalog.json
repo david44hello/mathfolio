@@ -1,7 +1,7 @@
 {
   "site_name": "MathPreprints",
   "domain": "mathpreprints.org",
-  "generated_utc": "2026-12-27T15:41:36Z",
+  "generated_utc": "2026-12-27T15:51:23Z",
   "users": [
     {
       "username": "davegoel",
@@ -321,7 +321,7 @@
           "earliest_utc_iso": "2026-12-27T13:55:20Z",
           "earliest_source": "Zenodo",
           "date": "2026-12-27",
-          "pdf_url": "https://mathpreprints.org/BZXTL.TFDXT/v1.pdf",
+          "pdf_url": "https://zenodo.org/records/25688163/files/stationary_segments_zonotopes_v1.pdf",
           "lean4": false,
           "lean4_status": "none",
           "note": "",
@@ -4449,7 +4449,7 @@
           "zenodo_url": "https://zenodo.org/records/25684553",
           "github_tag": "v2",
           "github_tag_url": "https://github.com/david44hello/paper_critical_quartic_field_correlations/tree/v2",
-          "hexagon_status": "QUEUED",
+          "hexagon_status": "NONE",
           "palomar_id": "",
           "platforms": {
             "mathfolio": {
@@ -4477,7 +4477,7 @@
             },
             "hexagon": {
               "present": false,
-              "status": "QUEUED",
+              "status": "NONE",
               "url": "",
               "id": "",
               "version": "",
@@ -28846,7 +28846,23 @@
           "pdf_sha256": "a9b2e23cad6a1ad57bb41f55520e41c6354ee711e379b6aa02e76b35bd90aab3",
           "pdf_bytes": 595490,
           "proofs": {
-            "has_proofs": false
+            "has_proofs": true,
+            "sha256sums_url": "https://mathpreprints.org/QFPLX.JKBDS/proofs/v2/SHA256SUMS.txt",
+            "tsr_url": "https://mathpreprints.org/QFPLX.JKBDS/proofs/v2/one_connected_region_hubbard_model_v2.pdf.tsr",
+            "tsr_sums_url": "https://mathpreprints.org/QFPLX.JKBDS/proofs/v2/SHA256SUMS.txt.tsr",
+            "ots_url": "https://mathpreprints.org/QFPLX.JKBDS/proofs/v2/one_connected_region_hubbard_model_v2.pdf.ots",
+            "ots_sums_url": "https://mathpreprints.org/QFPLX.JKBDS/proofs/v2/SHA256SUMS.txt.ots",
+            "proof_doc_url": "https://mathpreprints.org/QFPLX.JKBDS/proofs/v2/TIMESTAMP_PROOF.md",
+            "github_timestamps_url": "https://github.com/david44hello/paper_one-connected-region-hubbard-model/tree/main/timestamps/v2",
+            "files": [
+              "SHA256SUMS.txt",
+              "SHA256SUMS.txt.ots",
+              "SHA256SUMS.txt.tsr",
+              "TIMESTAMP_PROOF.md",
+              "TIMESTAMP_PROOF.txt",
+              "one_connected_region_hubbard_model_v2.pdf.ots",
+              "one_connected_region_hubbard_model_v2.pdf.tsr"
+            ]
           }
         },
         {
@@ -28856,7 +28872,7 @@
           "earliest_utc_iso": "2026-12-24T04:12:17Z",
           "earliest_source": "Zenodo",
           "date": "2026-12-24",
-          "pdf_url": "https://mathpreprints.org/QFPLX.JKBDS/v1.pdf",
+          "pdf_url": "https://zenodo.org/records/25587910/files/one_connected_region_hubbard_model_v1.pdf",
           "lean4": false,
           "lean4_status": "none",
           "note": "",
