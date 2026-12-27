@@ -1,7 +1,7 @@
 {
   "site_name": "MathPreprints",
   "domain": "mathpreprints.org",
-  "generated_utc": "2026-12-27T11:02:14Z",
+  "generated_utc": "2026-12-27T11:08:03Z",
   "users": [
     {
       "username": "davegoel",
@@ -9,7 +9,7 @@
       "orcid": "0009-0008-7568-1943",
       "affiliation": "Independent",
       "hosting_mode": "hosted",
-      "paper_count": 547,
+      "paper_count": 548,
       "profile_path": "/u/davegoel/",
       "scholar_url": "https://scholar.google.com/citations?user=9O2t-MoAAAAJ",
       "arxiv_url": "https://arxiv.org/a/goel_d_2.html",
@@ -37,8 +37,172 @@
       "external_works": []
     }
   ],
-  "paper_count": 547,
+  "paper_count": 548,
   "papers": [
+    {
+      "master_id": "LMVKN.ZHSGG",
+      "user": "davegoel",
+      "lifecycle_state": "ACTIVE",
+      "author": "Dave Goel",
+      "authors": [
+        {
+          "name": "Dave Goel",
+          "orcid": "0009-0008-7568-1943",
+          "handle": "davegoel"
+        }
+      ],
+      "orcid": "0009-0008-7568-1943",
+      "title": "Conserved Wave Flux Determines the Logarithmic Coefficient of Entanglement Entropy for Free Fermions in Stationary Ergodic Dirichlet Tubes",
+      "abstract": "We determine the logarithmic coefficient of the entanglement entropy of a free Fermi gas in a stationary ergodic Dirichlet tube. At a positive Fermi energy assume a finite upper right slope of the mean counting function per unit length. We allow a jump at that energy. On the space of Helmholtz solutions whose mass and energy grow at most linearly, almost surely the conserved axial flux form has finite even rank 2m. For a deterministic segment of length L the Rényi entropy of any order q > 0, divided by log L, tends in mean absolute error to m(1 + 1/q)/6. The number variance has coefficient m/π^2. We give the corresponding formula for deterministic unions of a uniformly bounded number of bounded intervals with varying gaps, and a constant-order limit in mean absolute error for mutual entropy at macroscopic separation of fixed base sets whose component closures are pairwise disjoint. The proof relates the part of a coordinate sum concentrated at vanishing energy differences to the flux of stationary waves. Lean source link (when available): https://github.com/david44hello/paper_ergodic_tube_entanglement_entropy/tree/main/lean This work was done with the assistance of AI tools under the author's supervision and steer; the author takes full responsibility for all contents.",
+      "category": "Mathematics",
+      "discipline": "Mathematics",
+      "latest_version": "MV1",
+      "version_count": 1,
+      "first_date": "2026-12-27T11:05:20Z",
+      "latest_date": "2026-12-27T11:05:20Z",
+      "published_date": "2026-12-27",
+      "pdf_url": "https://mathpreprints.org/LMVKN.ZHSGG/v1.pdf",
+      "versions": [
+        {
+          "orig_version": "v1",
+          "version": "MV1",
+          "earliest_utc": "2026-12-27 11:05 UTC",
+          "earliest_utc_iso": "2026-12-27T11:05:20Z",
+          "earliest_source": "Zenodo",
+          "date": "2026-12-27",
+          "pdf_url": "https://mathpreprints.org/LMVKN.ZHSGG/v1.pdf",
+          "lean4": false,
+          "lean4_status": "none",
+          "note": "",
+          "zenodo_record_id": "25683811",
+          "zenodo_url": "https://zenodo.org/records/25683811",
+          "github_tag": "",
+          "github_tag_url": "https://github.com/david44hello/paper_ergodic_tube_entanglement_entropy",
+          "hexagon_status": "NONE",
+          "palomar_id": "",
+          "platforms": {
+            "mathfolio": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://mathpreprints.org/LMVKN.ZHSGG/mv1/",
+              "utc": "2026-12-27 11:07 UTC",
+              "has_pdf": true
+            },
+            "github": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://github.com/david44hello/paper_ergodic_tube_entanglement_entropy",
+              "tag": "",
+              "utc": ""
+            },
+            "zenodo": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://zenodo.org/records/25683811",
+              "record_id": "25683811",
+              "doi": "10.5281/zenodo.25683811",
+              "version": "v1",
+              "utc": "2026-12-27 11:05 UTC"
+            },
+            "hexagon": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "version": "",
+              "utc": ""
+            },
+            "palomar": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "utc": ""
+            }
+          },
+          "version_slug": "mv1",
+          "authors": [
+            {
+              "name": "Dave Goel",
+              "orcid": "0009-0008-7568-1943",
+              "handle": "davegoel"
+            }
+          ],
+          "pdf_sha256": "3666dbd02f26b733d34c6c2930480ddc71b1decb65c9cc0ce96cb4199c7b1bf6",
+          "pdf_bytes": 502940,
+          "proofs": {
+            "has_proofs": true,
+            "sha256sums_url": "https://mathpreprints.org/LMVKN.ZHSGG/proofs/v1/SHA256SUMS.txt",
+            "tsr_url": "https://mathpreprints.org/LMVKN.ZHSGG/proofs/v1/ergodic_tube_entanglement_entropy_v1.pdf.tsr",
+            "tsr_sums_url": "https://mathpreprints.org/LMVKN.ZHSGG/proofs/v1/SHA256SUMS.txt.tsr",
+            "ots_url": "https://mathpreprints.org/LMVKN.ZHSGG/proofs/v1/ergodic_tube_entanglement_entropy_v1.pdf.ots",
+            "ots_sums_url": "https://mathpreprints.org/LMVKN.ZHSGG/proofs/v1/SHA256SUMS.txt.ots",
+            "proof_doc_url": "https://mathpreprints.org/LMVKN.ZHSGG/proofs/v1/TIMESTAMP_PROOF.md",
+            "github_timestamps_url": "https://github.com/david44hello/paper_ergodic_tube_entanglement_entropy/tree/main/timestamps/v1",
+            "files": [
+              "SHA256SUMS.txt",
+              "SHA256SUMS.txt.ots",
+              "SHA256SUMS.txt.tsr",
+              "TIMESTAMP_PROOF.md",
+              "TIMESTAMP_PROOF.txt",
+              "ergodic_tube_entanglement_entropy_v1.pdf.ots",
+              "ergodic_tube_entanglement_entropy_v1.pdf.tsr"
+            ]
+          }
+        }
+      ],
+      "mirrors": {
+        "master": {
+          "version": "MV1",
+          "url": "https://mathfolio.org/LMVKN.ZHSGG",
+          "status": "Master",
+          "pdf_url": "https://mathpreprints.org/LMVKN.ZHSGG/v1.pdf"
+        },
+        "zenodo": {
+          "version": "MV1",
+          "doi": "10.5281/zenodo.25683810",
+          "record_id": "25683811",
+          "url": "https://doi.org/10.5281/zenodo.25683810",
+          "status": "Live (MV1)"
+        },
+        "github": {
+          "repo": "david44hello/paper_ergodic_tube_entanglement_entropy",
+          "version": "MV1",
+          "tag": "MV1",
+          "url": "https://github.com/david44hello/paper_ergodic_tube_entanglement_entropy",
+          "status": "Live (MV1)"
+        },
+        "hexagon": {
+          "id": "",
+          "version": "",
+          "url": "",
+          "status": "Not on Hexagon"
+        },
+        "palomar": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "arxiv": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "lean4": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "summary": "",
+          "url": ""
+        },
+        "lean": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "url": ""
+        }
+      }
+    },
     {
       "master_id": "RFNLP.JBNHF",
       "user": "davegoel",
@@ -163733,7 +163897,7 @@
           "zenodo_url": "https://zenodo.org/records/25610364",
           "github_tag": "expanded-v4",
           "github_tag_url": "https://github.com/david44hello/paper_hibi-li-conjecture/tree/expanded-v4",
-          "hexagon_status": "QUEUED",
+          "hexagon_status": "MODERATION",
           "palomar_id": "",
           "platforms": {
             "mathfolio": {
@@ -163761,7 +163925,7 @@
             },
             "hexagon": {
               "present": false,
-              "status": "QUEUED",
+              "status": "MODERATION",
               "url": "https://hexagonmath.org/2611.00513",
               "id": "2611.00513",
               "version": "",
