@@ -1,7 +1,7 @@
 {
   "site_name": "MathPreprints",
   "domain": "mathpreprints.org",
-  "generated_utc": "2026-12-27T08:21:48Z",
+  "generated_utc": "2026-12-27T08:39:49Z",
   "users": [
     {
       "username": "davegoel",
@@ -9,7 +9,7 @@
       "orcid": "0009-0008-7568-1943",
       "affiliation": "Independent",
       "hosting_mode": "hosted",
-      "paper_count": 543,
+      "paper_count": 545,
       "profile_path": "/u/davegoel/",
       "scholar_url": "https://scholar.google.com/citations?user=9O2t-MoAAAAJ",
       "arxiv_url": "https://arxiv.org/a/goel_d_2.html",
@@ -37,8 +37,320 @@
       "external_works": []
     }
   ],
-  "paper_count": 543,
+  "paper_count": 545,
   "papers": [
+    {
+      "master_id": "GZPPQ.QSLHQ",
+      "user": "davegoel",
+      "lifecycle_state": "ACTIVE",
+      "author": "Dave Goel",
+      "authors": [
+        {
+          "name": "Dave Goel",
+          "orcid": "0009-0008-7568-1943",
+          "handle": "davegoel"
+        }
+      ],
+      "orcid": "0009-0008-7568-1943",
+      "title": "Every Higher Dirichlet Eigenvalue Locally Minimized on a Smooth Bounded Fixed-Volume Shape in 2D and Up Equals the Preceding One",
+      "abstract": "In every dimension d ≥ 2, any smooth bounded nonempty open set locally minimizing its j-th Dirichlet eigenvalue at fixed volume, j ≥ 2, satisfies λ_j = λ_{j-1}. The set need not be convex or connected. If λ_{j-1} < λ_j, the first variation forces λ_j to be simple, and stability then gives a Robin inequality for every real H¹ solution of the Helmholtz equation at that energy. We test this inequality on the spatial derivatives of a preceding eigenfunction after a correction by dilation and a Dirichlet resolvent. In the plane we combine a directional refinement of the spectral sum rule with a second test using quadratic conformal vector fields. For j ≥ 2 the same conclusion holds without boundary regularity if the minimizer is convex and competes globally against all bounded nonempty open sets whose sections perpendicular to some direction are convex or empty at almost every height. The direction may vary with the competitor. Our results do not cover unrestricted nonsmooth minimizers or minimization among convex competitors alone. This work was done with the assistance of AI tools under the author's supervision and steer; the author takes full responsibility for all contents.",
+      "category": "Mathematics",
+      "discipline": "Mathematics",
+      "latest_version": "MV1",
+      "version_count": 1,
+      "first_date": "2026-12-27T08:35:21Z",
+      "latest_date": "2026-12-27T08:35:21Z",
+      "published_date": "2026-12-27",
+      "pdf_url": "https://mathpreprints.org/GZPPQ.QSLHQ/v1.pdf",
+      "versions": [
+        {
+          "orig_version": "v1",
+          "version": "MV1",
+          "earliest_utc": "2026-12-27 08:35 UTC",
+          "earliest_utc_iso": "2026-12-27T08:35:21Z",
+          "earliest_source": "Zenodo",
+          "date": "2026-12-27",
+          "pdf_url": "https://mathpreprints.org/GZPPQ.QSLHQ/v1.pdf",
+          "lean4": false,
+          "lean4_status": "none",
+          "note": "",
+          "zenodo_record_id": "25679836",
+          "zenodo_url": "https://zenodo.org/records/25679836",
+          "github_tag": "",
+          "github_tag_url": "https://github.com/david44hello/paper_dirichlet_eigenvalue_multiplicity_minimizers",
+          "hexagon_status": "NONE",
+          "palomar_id": "",
+          "platforms": {
+            "mathfolio": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://mathpreprints.org/GZPPQ.QSLHQ/mv1/",
+              "utc": "2026-12-27 08:39 UTC",
+              "has_pdf": true
+            },
+            "github": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://github.com/david44hello/paper_dirichlet_eigenvalue_multiplicity_minimizers",
+              "tag": "",
+              "utc": ""
+            },
+            "zenodo": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://zenodo.org/records/25679836",
+              "record_id": "25679836",
+              "doi": "10.5281/zenodo.25679836",
+              "version": "v1",
+              "utc": "2026-12-27 08:35 UTC"
+            },
+            "hexagon": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "version": "",
+              "utc": ""
+            },
+            "palomar": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "utc": ""
+            }
+          },
+          "version_slug": "mv1",
+          "authors": [
+            {
+              "name": "Dave Goel",
+              "orcid": "0009-0008-7568-1943",
+              "handle": "davegoel"
+            }
+          ],
+          "pdf_sha256": "712b8730333f05fd378dc08e76d070ff8e612fe08903768ff245c1ef2998cdb6",
+          "pdf_bytes": 403380,
+          "proofs": {
+            "has_proofs": true,
+            "sha256sums_url": "https://mathpreprints.org/GZPPQ.QSLHQ/proofs/v1/SHA256SUMS.txt",
+            "tsr_url": "https://mathpreprints.org/GZPPQ.QSLHQ/proofs/v1/dirichlet_eigenvalue_multiplicity_minimizers_v1.pdf.tsr",
+            "tsr_sums_url": "https://mathpreprints.org/GZPPQ.QSLHQ/proofs/v1/SHA256SUMS.txt.tsr",
+            "ots_url": "https://mathpreprints.org/GZPPQ.QSLHQ/proofs/v1/dirichlet_eigenvalue_multiplicity_minimizers_v1.pdf.ots",
+            "ots_sums_url": "https://mathpreprints.org/GZPPQ.QSLHQ/proofs/v1/SHA256SUMS.txt.ots",
+            "proof_doc_url": "https://mathpreprints.org/GZPPQ.QSLHQ/proofs/v1/TIMESTAMP_PROOF.md",
+            "github_timestamps_url": "https://github.com/david44hello/paper_dirichlet_eigenvalue_multiplicity_minimizers/tree/main/timestamps/v1",
+            "files": [
+              "SHA256SUMS.txt",
+              "SHA256SUMS.txt.ots",
+              "SHA256SUMS.txt.tsr",
+              "TIMESTAMP_PROOF.md",
+              "TIMESTAMP_PROOF.txt",
+              "dirichlet_eigenvalue_multiplicity_minimizers_v1.pdf.ots",
+              "dirichlet_eigenvalue_multiplicity_minimizers_v1.pdf.tsr"
+            ]
+          }
+        }
+      ],
+      "mirrors": {
+        "master": {
+          "version": "MV1",
+          "url": "https://mathfolio.org/GZPPQ.QSLHQ",
+          "status": "Master",
+          "pdf_url": "https://mathpreprints.org/GZPPQ.QSLHQ/v1.pdf"
+        },
+        "zenodo": {
+          "version": "MV1",
+          "doi": "10.5281/zenodo.25679835",
+          "record_id": "25679836",
+          "url": "https://doi.org/10.5281/zenodo.25679835",
+          "status": "Live (MV1)"
+        },
+        "github": {
+          "repo": "david44hello/paper_dirichlet_eigenvalue_multiplicity_minimizers",
+          "version": "MV1",
+          "tag": "MV1",
+          "url": "https://github.com/david44hello/paper_dirichlet_eigenvalue_multiplicity_minimizers",
+          "status": "Live (MV1)"
+        },
+        "hexagon": {
+          "id": "",
+          "version": "",
+          "url": "",
+          "status": "Not on Hexagon"
+        },
+        "palomar": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "arxiv": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "lean4": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "summary": "",
+          "url": ""
+        },
+        "lean": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "url": ""
+        }
+      }
+    },
+    {
+      "master_id": "FSGSL.HTWDH",
+      "user": "davegoel",
+      "lifecycle_state": "ACTIVE",
+      "author": "Dave Goel",
+      "authors": [
+        {
+          "name": "Dave Goel",
+          "orcid": "0009-0008-7568-1943",
+          "handle": "davegoel"
+        }
+      ],
+      "orcid": "0009-0008-7568-1943",
+      "title": "The Hardy Constant of Simply Connected Proper Planar Domains Has Lower Bound 3/40, Improving Ancona's 1/16",
+      "abstract": "We raise Ancona's universal lower bound for the distance-to-boundary Hardy constant of simply connected proper planar domains from 1/16 to 3/40. No boundedness or boundary regularity is assumed. This narrows the interval in Problem 1 of Barbatis's review. We use the area theorem for univalent functions to control the divergence of a vector field built from the conformal radius. A second correction to the hyperbolic Hardy field cancels a first derivative term. Lean source link (when available): https://github.com/david44hello/paper_planar_hardy_constant/tree/main/lean This work was done with the assistance of AI tools under the author's supervision and steer; the author takes full responsibility for all contents.",
+      "category": "Mathematics",
+      "discipline": "Mathematics",
+      "latest_version": "MV1",
+      "version_count": 1,
+      "first_date": "2026-12-27T08:25:20Z",
+      "latest_date": "2026-12-27T08:25:20Z",
+      "published_date": "2026-12-27",
+      "pdf_url": "https://mathpreprints.org/FSGSL.HTWDH/v1.pdf",
+      "versions": [
+        {
+          "orig_version": "v1",
+          "version": "MV1",
+          "earliest_utc": "2026-12-27 08:25 UTC",
+          "earliest_utc_iso": "2026-12-27T08:25:20Z",
+          "earliest_source": "Zenodo",
+          "date": "2026-12-27",
+          "pdf_url": "https://mathpreprints.org/FSGSL.HTWDH/v1.pdf",
+          "lean4": false,
+          "lean4_status": "none",
+          "note": "",
+          "zenodo_record_id": "25679807",
+          "zenodo_url": "https://zenodo.org/records/25679807",
+          "github_tag": "",
+          "github_tag_url": "https://github.com/david44hello/paper_planar_hardy_constant",
+          "hexagon_status": "NONE",
+          "palomar_id": "",
+          "platforms": {
+            "mathfolio": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://mathpreprints.org/FSGSL.HTWDH/mv1/",
+              "utc": "2026-12-27 08:39 UTC",
+              "has_pdf": true
+            },
+            "github": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://github.com/david44hello/paper_planar_hardy_constant",
+              "tag": "",
+              "utc": ""
+            },
+            "zenodo": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://zenodo.org/records/25679807",
+              "record_id": "25679807",
+              "doi": "10.5281/zenodo.25679807",
+              "version": "v1",
+              "utc": "2026-12-27 08:25 UTC"
+            },
+            "hexagon": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "version": "",
+              "utc": ""
+            },
+            "palomar": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "utc": ""
+            }
+          },
+          "version_slug": "mv1",
+          "authors": [
+            {
+              "name": "Dave Goel",
+              "orcid": "0009-0008-7568-1943",
+              "handle": "davegoel"
+            }
+          ],
+          "pdf_sha256": "66eee74568563585e901d64e285cc54b0214e98b4c70e7fbb49e979bb9e4de6d",
+          "pdf_bytes": 328877,
+          "proofs": {
+            "has_proofs": false
+          }
+        }
+      ],
+      "mirrors": {
+        "master": {
+          "version": "MV1",
+          "url": "https://mathfolio.org/FSGSL.HTWDH",
+          "status": "Master",
+          "pdf_url": "https://mathpreprints.org/FSGSL.HTWDH/v1.pdf"
+        },
+        "zenodo": {
+          "version": "MV1",
+          "doi": "10.5281/zenodo.25679806",
+          "record_id": "25679807",
+          "url": "https://doi.org/10.5281/zenodo.25679806",
+          "status": "Live (MV1)"
+        },
+        "github": {
+          "repo": "david44hello/paper_planar_hardy_constant",
+          "version": "MV1",
+          "tag": "MV1",
+          "url": "https://github.com/david44hello/paper_planar_hardy_constant",
+          "status": "Live (MV1)"
+        },
+        "hexagon": {
+          "id": "",
+          "version": "",
+          "url": "",
+          "status": "Not on Hexagon"
+        },
+        "palomar": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "arxiv": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "lean4": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "summary": "",
+          "url": ""
+        },
+        "lean": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "url": ""
+        }
+      }
+    },
     {
       "master_id": "HDXSQ.FCQJP",
       "user": "davegoel",
@@ -12754,16 +13066,87 @@
       ],
       "orcid": "0009-0008-7568-1943",
       "title": "McCoy and Wu's (1978) Leading Airy Law Holds for the Lightest Particle in the Ordered Planar Ising Scaling Limit",
-      "abstract": "In 1978 McCoy and Wu predicted that turning on a weak magnetic field u > 0 in the ordered phase of the planar Ising scaling limit (β = βc + 1/R, h = u R^(-15/8), R → ∞) confines pairs of domain walls by a linear string tension 2 M₀ u, breaking the zero-field two-wall cut at μ = 2κ = 8 into a tower of stable meson states whose masses follow the zeros -zₙ of the Airy function: mₙ(u) = μ + λₙ u^(2/3) + o(u^(2/3)) as u ↓ 0, where λₙ = zₙ (2 M₀)^(2/3) κ^(-1/3) and M₀ = (8√2)^(1/8). The matching upper bounds mₙ(u) ≤ μ + (λₙ + o(1)) u^(2/3) were proved in a companion paper (doi:10.5281/zenodo.25630120). Here we prove the matching lower bound for the lightest particle mass, m(u) ≥ μ + (λ₁ - o(1)) u^(2/3) as u ↓ 0, establishing the exact leading McCoy–Wu Airy asymptotic m(u) = μ + λ₁ u^(2/3) + o(u^(2/3)). The proof avoids any perturbative expansion around u = 0 in infinite volume by combining four nonperturbative ingredients uniform in the lattice scale R: (1) an exact free-fermion and Bogoliubov–Wick analysis of the narrow-strip transfer matrix giving the sharp Airy lower bound on strips of width up to W_max = u^(-5/4) ≫ u^(-1/3); (2) an exact wall-pinning estimate bounding the cost of inserting plus boundary conditions around a 2D_W-padded tile tube; (3) an exterior-square (Λ²) zigzag-tube transfer-matrix bound with exact tensor-product spectral gaps, an entrywise FKG denominator lower bound, and a multi-leg Edwards–Sokal/Newman seam estimate; and (4) a two-family tile-animal decomposition at a three-scale hierarchy L₀ = u^(-9/8) ≪ T₀ = u^(-7/6) ≪ W_max = u^(-5/4) whose large-animal family is eliminated by a global GHS small-pocket area bound together with Z₂-cocycle gauge decoupling and uniform single-wall dual random-current decay. This work was done with the assistance of AI tools under the author's supervision and steer; the author takes full responsibility for all contents.",
+      "abstract": "In 1978 McCoy and Wu predicted that turning on a weak magnetic field u > 0 in the ordered phase of the planar Ising scaling limit (β = βc + 1/R, h = u R^(-15/8), R → ∞) confines pairs of domain walls by a linear string tension 2 M₀ u, breaking the zero-field two-wall cut at μ = 2κ = 8 into a tower of stable meson states whose masses follow the zeros -zₙ of the Airy function: mₙ(u) = μ + λₙ u^(2/3) + o(u^(2/3)) as u ↓ 0, where λₙ = zₙ (2 M₀)^(2/3) κ^(-1/3) and M₀ = (8√2)^(1/8). The matching upper bounds mₙ(u) ≤ μ + (λₙ + o(1)) u^(2/3) were proved in a companion paper (doi:10.5281/zenodo.25630120). Here we prove the matching lower bound for the lightest particle mass, m(u) ≥ μ + (λ₁ - o(1)) u^(2/3) as u ↓ 0, establishing the exact leading McCoy–Wu Airy asymptotic m(u) = μ + λ₁ u^(2/3) + o(u^(2/3)). The proof avoids any perturbative expansion around u = 0 in infinite volume by combining four nonperturbative ingredients uniform in the lattice scale R: (1) an exact free-fermion and Bogoliubov–Wick analysis of the narrow-strip transfer matrix giving the sharp Airy lower bound on strips of width up to W_max = u^(-5/4) ≫ u^(-1/3); (2) an exact wall-pinning estimate bounding the cost of inserting plus boundary conditions around a 2D_W-padded tile tube; (3) an exterior-square (Λ²) zigzag-tube transfer-matrix bound with exact tensor-product spectral gaps, an entrywise FKG denominator lower bound, and a multi-leg Edwards–Sokal/Newman seam estimate; and (4) a two-family tile-animal decomposition at a three-scale hierarchy L₀ = u^(-9/8) ≪ T₀ = u^(-7/6) ≪ W_max = u^(-5/4) whose large-animal family is eliminated by a global GHS small-pocket area bound together with Z₂-cocycle gauge decoupling and uniform single-wall dual random-current decay. Lean source link (when available): https://github.com/david44hello/paper_planar-ising-mccoy-wu-airy-mass/tree/main/lean This work was done with the assistance of AI tools under the author's supervision and steer; the author takes full responsibility for all contents.",
       "category": "Mathematics",
       "discipline": "Mathematics",
-      "latest_version": "MV1",
-      "version_count": 1,
+      "latest_version": "MV2",
+      "version_count": 2,
       "first_date": "2026-12-26T00:32:22Z",
-      "latest_date": "2026-12-26T00:32:22Z",
+      "latest_date": "2026-12-27T08:30:33Z",
       "published_date": "2026-12-26",
-      "pdf_url": "https://mathpreprints.org/JWDXX.CGRMH/v1.pdf",
+      "pdf_url": "https://mathpreprints.org/JWDXX.CGRMH/v2.pdf",
       "versions": [
+        {
+          "orig_version": "v2",
+          "version": "MV2",
+          "earliest_utc": "2026-12-27 08:30 UTC",
+          "earliest_utc_iso": "2026-12-27T08:30:33Z",
+          "earliest_source": "Zenodo",
+          "date": "2026-12-27",
+          "pdf_url": "https://mathpreprints.org/JWDXX.CGRMH/v2.pdf",
+          "lean4": true,
+          "lean4_status": "partial",
+          "note": "",
+          "zenodo_record_id": "25679270",
+          "zenodo_url": "https://zenodo.org/records/25679270",
+          "github_tag": "v2",
+          "github_tag_url": "https://github.com/david44hello/paper_planar-ising-mccoy-wu-airy-mass/tree/v2",
+          "hexagon_status": "QUEUED",
+          "palomar_id": "",
+          "platforms": {
+            "mathfolio": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://mathpreprints.org/JWDXX.CGRMH/mv2/",
+              "utc": "2026-12-27 08:30 UTC",
+              "has_pdf": true
+            },
+            "github": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://github.com/david44hello/paper_planar-ising-mccoy-wu-airy-mass/tree/v2",
+              "tag": "v2",
+              "utc": ""
+            },
+            "zenodo": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://zenodo.org/records/25679270",
+              "record_id": "25679270",
+              "doi": "10.5281/zenodo.25679270",
+              "version": "v2",
+              "utc": "2026-12-27 08:30 UTC"
+            },
+            "hexagon": {
+              "present": false,
+              "status": "QUEUED",
+              "url": "",
+              "id": "",
+              "version": "",
+              "utc": ""
+            },
+            "palomar": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "utc": ""
+            }
+          },
+          "version_slug": "mv2",
+          "authors": [
+            {
+              "name": "Dave Goel",
+              "orcid": "0009-0008-7568-1943",
+              "handle": "davegoel"
+            }
+          ],
+          "pdf_sha256": "818b70583b0961c6bed77e3f0f27973f24352d54142ceb641061047d235469d0",
+          "pdf_bytes": 900059,
+          "proofs": {
+            "has_proofs": false
+          }
+        },
         {
           "orig_version": "v1",
           "version": "MV1",
@@ -12772,8 +13155,8 @@
           "earliest_source": "Zenodo",
           "date": "2026-12-26",
           "pdf_url": "https://mathpreprints.org/JWDXX.CGRMH/v1.pdf",
-          "lean4": true,
-          "lean4_status": "partial",
+          "lean4": false,
+          "lean4_status": "none",
           "note": "",
           "zenodo_record_id": "25643382",
           "zenodo_url": "https://zenodo.org/records/25643382",
@@ -12854,24 +13237,24 @@
       ],
       "mirrors": {
         "master": {
-          "version": "MV1",
+          "version": "MV2",
           "url": "https://mathfolio.org/JWDXX.CGRMH",
           "status": "Master",
-          "pdf_url": "https://mathpreprints.org/JWDXX.CGRMH/v1.pdf"
+          "pdf_url": "https://mathpreprints.org/JWDXX.CGRMH/v2.pdf"
         },
         "zenodo": {
-          "version": "MV1",
+          "version": "MV2",
           "doi": "10.5281/zenodo.25643381",
-          "record_id": "25643382",
+          "record_id": "25679270",
           "url": "https://doi.org/10.5281/zenodo.25643381",
-          "status": "Live (MV1)"
+          "status": "Live (MV2)"
         },
         "github": {
           "repo": "david44hello/paper_planar-ising-mccoy-wu-airy-mass",
-          "version": "MV1",
-          "tag": "MV1",
+          "version": "MV2",
+          "tag": "v2",
           "url": "https://github.com/david44hello/paper_planar-ising-mccoy-wu-airy-mass",
-          "status": "Live (MV1)"
+          "status": "Live (MV2)"
         },
         "hexagon": {
           "id": "",
@@ -14087,7 +14470,7 @@
           "earliest_utc_iso": "2026-12-25T20:55:21Z",
           "earliest_source": "Zenodo",
           "date": "2026-12-25",
-          "pdf_url": "https://mathpreprints.org/GVBCD.SFRCS/v1.pdf",
+          "pdf_url": "https://zenodo.org/records/25640502/files/superconductor_current_law_v1.pdf",
           "lean4": false,
           "lean4_status": "none",
           "note": "",
@@ -29860,7 +30243,7 @@
           "earliest_utc_iso": "2026-12-22T17:59:56Z",
           "earliest_source": "Zenodo",
           "date": "2026-12-22",
-          "pdf_url": "https://mathpreprints.org/TNMLC.MDGSW/v1.pdf",
+          "pdf_url": "https://zenodo.org/records/25537970/files/weak_tits_alternative_cat0_groups_v1.pdf",
           "lean4": false,
           "lean4_status": "none",
           "note": "",
@@ -32266,16 +32649,87 @@
       ],
       "orcid": "0009-0008-7568-1943",
       "title": "The Birch and Swinnerton-Dyer Rank Conjecture Proven Over CM Fields and for Nonabelian Artin Twists",
-      "abstract": "We prove the Birch and Swinnerton-Dyer rank equality for every elliptic curve over every CM number field, with no restriction on the j-invariant or on descent to a totally real subfield. For any elliptic curve E without complex multiplication over a totally real or CM field F, and any finite Galois extension P/F that is abelian over a Galois totally real or CM intermediate field, we also prove the Birch–Swinnerton-Dyer–Deligne–Gross conjecture for every complex representation ρ of Gal(P/F): the intertwining dimension dim_C Hom_{Gal(P/F)}(ρ, E(P) ⊗_Z C) equals ord_{s=1} L(E/F, ρ, s). This includes arbitrary nonsolvable totally real and CM Galois extensions and removes every rationality condition on the character of ρ. We combine Frobenius permutations of conjugate embeddings with character projectors inside an arithmetic intersection framework, prove rationality of the constructed points using all degree-one places, and lift from cyclic subgroups by linear induction. The leading coefficient formula remains open. This work was done with the assistance of AI tools under the author's supervision and steer; the author takes full responsibility for all contents.",
+      "abstract": "We prove the Birch and Swinnerton-Dyer rank equality for every elliptic curve over every CM number field, with no restriction on the j-invariant or on descent to a totally real subfield. For any elliptic curve E without complex multiplication over a totally real or CM field F, and any finite Galois extension P/F that is abelian over a Galois totally real or CM intermediate field, we also prove the Birch–Swinnerton-Dyer–Deligne–Gross conjecture for every complex representation ρ of Gal(P/F): the intertwining dimension dim_C Hom_{Gal(P/F)}(ρ, E(P) ⊗_Z C) equals ord_{s=1} L(E/F, ρ, s). This includes arbitrary nonsolvable totally real and CM Galois extensions and removes every rationality condition on the character of ρ. We combine Frobenius permutations of conjugate embeddings with character projectors inside an arithmetic intersection framework, prove rationality of the constructed points using all degree-one places, and lift from cyclic subgroups by linear induction. The leading coefficient formula remains open. Lean source link (when available): https://github.com/david44hello/paper_bsd_rank_cm_equivariant/tree/main/lean This work was done with the assistance of AI tools under the author's supervision and steer; the author takes full responsibility for all contents.",
       "category": "Mathematics",
       "discipline": "Mathematics",
-      "latest_version": "MV2",
-      "version_count": 2,
+      "latest_version": "MV3",
+      "version_count": 3,
       "first_date": "2026-12-21T15:07:20Z",
-      "latest_date": "2026-12-24T17:12:10Z",
+      "latest_date": "2026-12-27T08:25:24Z",
       "published_date": "2026-12-21",
-      "pdf_url": "https://mathpreprints.org/IMNSY.VSTZD/v2.pdf",
+      "pdf_url": "https://mathpreprints.org/IMNSY.VSTZD/v3.pdf",
       "versions": [
+        {
+          "orig_version": "v3",
+          "version": "MV3",
+          "earliest_utc": "2026-12-27 08:25 UTC",
+          "earliest_utc_iso": "2026-12-27T08:25:24Z",
+          "earliest_source": "Zenodo",
+          "date": "2026-12-27",
+          "pdf_url": "https://mathpreprints.org/IMNSY.VSTZD/v3.pdf",
+          "lean4": true,
+          "lean4_status": "partial",
+          "note": "",
+          "zenodo_record_id": "25679265",
+          "zenodo_url": "https://zenodo.org/records/25679265",
+          "github_tag": "v3",
+          "github_tag_url": "https://github.com/david44hello/paper_bsd_rank_cm_equivariant/tree/v3",
+          "hexagon_status": "MODERATION",
+          "palomar_id": "",
+          "platforms": {
+            "mathfolio": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://mathpreprints.org/IMNSY.VSTZD/mv3/",
+              "utc": "2026-12-27 08:25 UTC",
+              "has_pdf": true
+            },
+            "github": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://github.com/david44hello/paper_bsd_rank_cm_equivariant/tree/v3",
+              "tag": "v3",
+              "utc": ""
+            },
+            "zenodo": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://zenodo.org/records/25679265",
+              "record_id": "25679265",
+              "doi": "10.5281/zenodo.25679265",
+              "version": "v3",
+              "utc": "2026-12-27 08:25 UTC"
+            },
+            "hexagon": {
+              "present": false,
+              "status": "MODERATION",
+              "url": "",
+              "id": "",
+              "version": "",
+              "utc": ""
+            },
+            "palomar": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "utc": ""
+            }
+          },
+          "version_slug": "mv3",
+          "authors": [
+            {
+              "name": "Dave Goel",
+              "orcid": "0009-0008-7568-1943",
+              "handle": "davegoel"
+            }
+          ],
+          "pdf_sha256": "f93cbe4085c34dd640f3e2c6a2cdb50ba8c491159a5fdda0ed150513cc0c4cdd",
+          "pdf_bytes": 610945,
+          "proofs": {
+            "has_proofs": false
+          }
+        },
         {
           "orig_version": "v2",
           "version": "MV2",
@@ -32283,7 +32737,7 @@
           "earliest_utc_iso": "2026-12-24T17:12:10Z",
           "earliest_source": "Zenodo",
           "date": "2026-12-24",
-          "pdf_url": "https://mathpreprints.org/IMNSY.VSTZD/v2.pdf",
+          "pdf_url": "https://zenodo.org/records/25607795/files/bsd_rank_cm_equivariant_v2.pdf",
           "lean4": false,
           "lean4_status": "none",
           "note": "",
@@ -32370,7 +32824,7 @@
           "earliest_utc_iso": "2026-12-21T15:07:20Z",
           "earliest_source": "Zenodo",
           "date": "2026-12-21",
-          "pdf_url": "https://zenodo.org/records/25494520/files/bsd_rank_cm_equivariant_v1.pdf",
+          "pdf_url": "https://mathpreprints.org/IMNSY.VSTZD/v1.pdf",
           "lean4": false,
           "lean4_status": "none",
           "note": "",
@@ -32453,24 +32907,24 @@
       ],
       "mirrors": {
         "master": {
-          "version": "MV2",
+          "version": "MV3",
           "url": "https://mathfolio.org/IMNSY.VSTZD",
           "status": "Master",
-          "pdf_url": "https://mathpreprints.org/IMNSY.VSTZD/v2.pdf"
+          "pdf_url": "https://mathpreprints.org/IMNSY.VSTZD/v3.pdf"
         },
         "zenodo": {
-          "version": "MV2",
+          "version": "MV3",
           "doi": "10.5281/zenodo.25494519",
-          "record_id": "25607795",
+          "record_id": "25679265",
           "url": "https://doi.org/10.5281/zenodo.25494519",
-          "status": "Live (MV2)"
+          "status": "Live (MV3)"
         },
         "github": {
           "repo": "david44hello/paper_bsd_rank_cm_equivariant",
-          "version": "MV2",
-          "tag": "v2",
+          "version": "MV3",
+          "tag": "v3",
           "url": "https://github.com/david44hello/paper_bsd_rank_cm_equivariant",
-          "status": "Live (MV2)"
+          "status": "Live (MV3)"
         },
         "hexagon": {
           "id": "",
@@ -32489,17 +32943,17 @@
           "status": ""
         },
         "lean4": {
-          "status": "NONE",
+          "status": "PARTIAL",
           "verified": false,
-          "label": "",
-          "summary": "",
-          "url": ""
+          "label": "Lean 4 (partial)",
+          "summary": "Partial Lean 4 companion (selected steps; see paper footnote)",
+          "url": "https://github.com/david44hello/paper_bsd_rank_cm_equivariant"
         },
         "lean": {
-          "status": "NONE",
+          "status": "PARTIAL",
           "verified": false,
-          "label": "",
-          "url": ""
+          "label": "Partial Lean 4 companion (selected steps; see paper footnote)",
+          "url": "https://github.com/david44hello/paper_bsd_rank_cm_equivariant"
         }
       }
     },
@@ -97700,7 +98154,7 @@
           "zenodo_url": "https://zenodo.org/records/25550609",
           "github_tag": "v3",
           "github_tag_url": "https://github.com/david44hello/paper_galaxy-astrometry-mass-anisotropy/tree/v3",
-          "hexagon_status": "QUEUED",
+          "hexagon_status": "MODERATION",
           "palomar_id": "",
           "platforms": {
             "mathfolio": {
@@ -97728,7 +98182,7 @@
             },
             "hexagon": {
               "present": false,
-              "status": "QUEUED",
+              "status": "MODERATION",
               "url": "https://hexagonmath.org/2612.02003",
               "id": "2612.02003",
               "version": "",
@@ -158500,7 +158954,7 @@
           "zenodo_url": "https://zenodo.org/records/25554002",
           "github_tag": "v5",
           "github_tag_url": "https://github.com/david44hello/paper_matsaev-1971-conjecture/tree/v5",
-          "hexagon_status": "QUEUED",
+          "hexagon_status": "MODERATION",
           "palomar_id": "PALOMAR-2026-11-29-000019",
           "platforms": {
             "mathfolio": {
@@ -158528,7 +158982,7 @@
             },
             "hexagon": {
               "present": false,
-              "status": "QUEUED",
+              "status": "MODERATION",
               "url": "https://hexagonmath.org/2611.00547",
               "id": "2611.00547",
               "version": "",
