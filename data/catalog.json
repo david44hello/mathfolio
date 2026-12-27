@@ -1,7 +1,7 @@
 {
   "site_name": "MathPreprints",
   "domain": "mathpreprints.org",
-  "generated_utc": "2026-12-27T18:33:14Z",
+  "generated_utc": "2026-12-27T18:52:59Z",
   "users": [
     {
       "username": "davegoel",
@@ -9,7 +9,7 @@
       "orcid": "0009-0008-7568-1943",
       "affiliation": "Independent",
       "hosting_mode": "hosted",
-      "paper_count": 560,
+      "paper_count": 562,
       "profile_path": "/u/davegoel/",
       "scholar_url": "https://scholar.google.com/citations?user=9O2t-MoAAAAJ",
       "arxiv_url": "https://arxiv.org/a/goel_d_2.html",
@@ -37,7 +37,7 @@
       "external_works": []
     }
   ],
-  "paper_count": 560,
+  "paper_count": 562,
   "papers": [
     {
       "master_id": "WLXPR.FQMMR",
@@ -131,7 +131,23 @@
           "pdf_sha256": "c67226b3962e27d297e52a62a595fcd2652bc34c94ffecfcb79cfb1c9e5956a9",
           "pdf_bytes": 584223,
           "proofs": {
-            "has_proofs": false
+            "has_proofs": true,
+            "sha256sums_url": "https://mathpreprints.org/WLXPR.FQMMR/proofs/v1/SHA256SUMS.txt",
+            "tsr_url": "https://mathpreprints.org/WLXPR.FQMMR/proofs/v1/graphical_zonotopes_girth_triangles_v1.pdf.tsr",
+            "tsr_sums_url": "https://mathpreprints.org/WLXPR.FQMMR/proofs/v1/SHA256SUMS.txt.tsr",
+            "ots_url": "https://mathpreprints.org/WLXPR.FQMMR/proofs/v1/graphical_zonotopes_girth_triangles_v1.pdf.ots",
+            "ots_sums_url": "https://mathpreprints.org/WLXPR.FQMMR/proofs/v1/SHA256SUMS.txt.ots",
+            "proof_doc_url": "https://mathpreprints.org/WLXPR.FQMMR/proofs/v1/TIMESTAMP_PROOF.md",
+            "github_timestamps_url": "https://github.com/david44hello/paper_graphical_zonotopes_girth_triangles/tree/main/timestamps/v1",
+            "files": [
+              "SHA256SUMS.txt",
+              "SHA256SUMS.txt.ots",
+              "SHA256SUMS.txt.tsr",
+              "TIMESTAMP_PROOF.md",
+              "TIMESTAMP_PROOF.txt",
+              "graphical_zonotopes_girth_triangles_v1.pdf.ots",
+              "graphical_zonotopes_girth_triangles_v1.pdf.tsr"
+            ]
           }
         }
       ],
@@ -1039,14 +1055,14 @@
           "earliest_source": "Zenodo",
           "date": "2026-12-27",
           "pdf_url": "https://mathpreprints.org/TQNRG.GHTQQ/v1.pdf",
-          "lean4": false,
-          "lean4_status": "none",
+          "lean4": true,
+          "lean4_status": "partial",
           "note": "",
           "zenodo_record_id": "25688161",
           "zenodo_url": "https://zenodo.org/records/25688161",
           "github_tag": "",
           "github_tag_url": "https://github.com/david44hello/paper_viscoplastic_yield_law",
-          "hexagon_status": "NONE",
+          "hexagon_status": "QUEUED",
           "palomar_id": "",
           "platforms": {
             "mathfolio": {
@@ -1074,7 +1090,7 @@
             },
             "hexagon": {
               "present": false,
-              "status": "NONE",
+              "status": "QUEUED",
               "url": "",
               "id": "",
               "version": "",
@@ -1157,17 +1173,17 @@
           "status": ""
         },
         "lean4": {
-          "status": "NONE",
+          "status": "PARTIAL",
           "verified": false,
-          "label": "",
-          "summary": "",
-          "url": ""
+          "label": "Lean 4 (partial)",
+          "summary": "Partial Lean 4 companion (selected steps; see paper footnote)",
+          "url": "https://github.com/david44hello/paper_viscoplastic_yield_law"
         },
         "lean": {
-          "status": "NONE",
+          "status": "PARTIAL",
           "verified": false,
-          "label": "",
-          "url": ""
+          "label": "Partial Lean 4 companion (selected steps; see paper footnote)",
+          "url": "https://github.com/david44hello/paper_viscoplastic_yield_law"
         }
       }
     },
@@ -5411,7 +5427,7 @@
           "date": "2026-12-27",
           "pdf_url": "https://mathpreprints.org/PKBXM.FKVCQ/v2.pdf",
           "lean4": true,
-          "lean4_status": "partial",
+          "lean4_status": "verified",
           "note": "",
           "zenodo_record_id": "25684553",
           "zenodo_url": "https://zenodo.org/records/25684553",
@@ -5615,16 +5631,16 @@
           "status": ""
         },
         "lean4": {
-          "status": "PARTIAL",
-          "verified": false,
-          "label": "Lean 4 (partial)",
-          "summary": "Partial Lean 4 companion (selected steps; see paper footnote)",
+          "status": "VERIFIED",
+          "verified": true,
+          "label": "Lean 4",
+          "summary": "Lean 4 verified (3 checked statements)",
           "url": "https://github.com/david44hello/paper_critical_quartic_field_correlations"
         },
         "lean": {
-          "status": "PARTIAL",
-          "verified": false,
-          "label": "Partial Lean 4 companion (selected steps; see paper footnote)",
+          "status": "VERIFIED",
+          "verified": true,
+          "label": "Lean 4 verified (3 checked statements)",
           "url": "https://github.com/david44hello/paper_critical_quartic_field_correlations"
         }
       }
@@ -53763,7 +53779,7 @@
           "zenodo_url": "https://zenodo.org/records/25680626",
           "github_tag": "v2",
           "github_tag_url": "https://github.com/david44hello/paper_tate-shafarevich-quadratic-twist-tails/tree/v2",
-          "hexagon_status": "QUEUED",
+          "hexagon_status": "NONE",
           "palomar_id": "",
           "platforms": {
             "mathfolio": {
@@ -53791,7 +53807,7 @@
             },
             "hexagon": {
               "present": false,
-              "status": "QUEUED",
+              "status": "NONE",
               "url": "",
               "id": "",
               "version": "",
@@ -69265,7 +69281,7 @@
           "zenodo_url": "https://zenodo.org/records/25680559",
           "github_tag": "v2",
           "github_tag_url": "https://github.com/david44hello/paper_orthogonal-grassmannian-kuznetsov-polishchuk-fullness/tree/v2",
-          "hexagon_status": "QUEUED",
+          "hexagon_status": "NONE",
           "palomar_id": "",
           "platforms": {
             "mathfolio": {
@@ -69293,7 +69309,7 @@
             },
             "hexagon": {
               "present": false,
-              "status": "QUEUED",
+              "status": "NONE",
               "url": "",
               "id": "",
               "version": "",
@@ -158513,6 +158529,225 @@
       }
     },
     {
+      "master_id": "SVRDD.QZCTZ",
+      "user": "davegoel",
+      "lifecycle_state": "ACTIVE",
+      "author": "Dave Goel",
+      "authors": [
+        {
+          "name": "Dave Goel",
+          "orcid": "0009-0008-7568-1943",
+          "handle": "davegoel"
+        }
+      ],
+      "orcid": "0009-0008-7568-1943",
+      "title": "Wills' (1981) conjecture holds if and only if the dimension is at most 4, and other miscellanea",
+      "abstract": "Let P be a lattice polytope in ℝn that is symmetric about the origin and has the origin as its only interior lattice point. In 1981 Wills conjectured that each coefficient gi(P) of the Ehrhart polynomial of P is at most the corresponding coefficient of the cube [−1,1]n, that is, gi(P) ≤ 2i·(n choose i). Wills proved this for n ≤ 3, and Henze showed in 2014 that it fails for every n ≥ 7; the dimensions 4, 5 and 6 remained open. We settle them. In dimension 4 the conjecture holds; the new bounds are g1(P) ≤ 8 and g2(P) ≤ 24, and, up to unimodular equivalence, g1(P) = 8 only for the cube, one explicit 24-cell and one explicit cross-polytope. In dimension 5 we give a polytope with 50 vertices in [−1,1]5 whose linear Ehrhart coefficient is 101/10 > 10; products with segments then give counterexamples in every dimension n ≥ 6. Hence Wills' conjecture holds in ℝn if and only if n ≤ 4. The proof in dimension 4 combines Ehrhart reciprocity, the lower bound theorem for triangulated 3-spheres and an exhaustive computer enumeration of about three million sets of lattice points, listed up to symmetry. This expanded version also gives a second proof of the case in which the integer functionals bounded by 1 on P do not span ℝ4, determines the second largest value of g2 in dimension 4, discusses a width-two approach, describes the computer search for the counterexample, and describes all computations used in the proofs.",
+      "category": "math.CO — Combinatorics",
+      "discipline": "Mathematics",
+      "latest_version": "MV2",
+      "version_count": 2,
+      "first_date": "2026-11-16T22:53:25Z",
+      "latest_date": "2026-11-24T05:07:45Z",
+      "published_date": "2026-11-16",
+      "pdf_url": "https://mathpreprints.org/SVRDD.QZCTZ/v3.33.pdf",
+      "versions": [
+        {
+          "orig_version": "v3.33",
+          "version": "MV2",
+          "earliest_utc": "2026-11-24 05:07 UTC",
+          "earliest_utc_iso": "2026-11-24T05:07:45Z",
+          "earliest_source": "Zenodo",
+          "date": "2026-11-24",
+          "pdf_url": "https://mathpreprints.org/SVRDD.QZCTZ/v3.33.pdf",
+          "lean4": true,
+          "lean4_status": "partial",
+          "note": "",
+          "zenodo_record_id": "24487322",
+          "zenodo_url": "https://zenodo.org/records/24487322",
+          "github_tag": "v3.33",
+          "github_tag_url": "https://github.com/david44hello/paper_wills-1981-conjecture/tree/v3.33",
+          "hexagon_status": "LIVE",
+          "palomar_id": "",
+          "platforms": {
+            "mathfolio": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://mathpreprints.org/SVRDD.QZCTZ/mv2/",
+              "utc": "2026-12-27 18:52 UTC",
+              "has_pdf": true
+            },
+            "github": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://github.com/david44hello/paper_wills-1981-conjecture/tree/v3.33",
+              "tag": "v3.33",
+              "utc": ""
+            },
+            "zenodo": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://zenodo.org/records/24487322",
+              "record_id": "24487322",
+              "doi": "10.5281/zenodo.24487322",
+              "version": "3.33",
+              "utc": "2026-11-24 05:07 UTC"
+            },
+            "hexagon": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://hexagonmath.org/2611.00541v2",
+              "id": "2611.00541",
+              "version": "v2",
+              "utc": ""
+            },
+            "palomar": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "utc": ""
+            }
+          },
+          "version_slug": "mv2",
+          "authors": [
+            {
+              "name": "Dave Goel",
+              "orcid": "0009-0008-7568-1943",
+              "handle": "davegoel"
+            }
+          ],
+          "pdf_sha256": "279bddefa741b1887a3350e696c6ae489781aff4e3b6b001c2e432ed6d59d16f",
+          "pdf_bytes": 612642,
+          "proofs": {
+            "has_proofs": false
+          }
+        },
+        {
+          "orig_version": "v3.32",
+          "version": "MV1",
+          "earliest_utc": "2026-11-16 22:53 UTC",
+          "earliest_utc_iso": "2026-11-16T22:53:25Z",
+          "earliest_source": "Zenodo",
+          "date": "2026-11-16",
+          "pdf_url": "",
+          "lean4": false,
+          "lean4_status": "none",
+          "note": "",
+          "zenodo_record_id": "23955455",
+          "zenodo_url": "https://zenodo.org/records/23955455",
+          "github_tag": "v3.32",
+          "github_tag_url": "https://github.com/david44hello/paper_wills-1981-conjecture/tree/v3.32",
+          "hexagon_status": "LIVE",
+          "palomar_id": "",
+          "platforms": {
+            "mathfolio": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://mathpreprints.org/SVRDD.QZCTZ/mv1/",
+              "utc": "2026-12-27 18:52 UTC",
+              "has_pdf": false
+            },
+            "github": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://github.com/david44hello/paper_wills-1981-conjecture/tree/v3.32",
+              "tag": "v3.32",
+              "utc": ""
+            },
+            "zenodo": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://zenodo.org/records/23955455",
+              "record_id": "23955455",
+              "doi": "10.5281/zenodo.23955455",
+              "version": "3.32",
+              "utc": "2026-11-16 22:53 UTC"
+            },
+            "hexagon": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://hexagonmath.org/2611.00541v1",
+              "id": "2611.00541",
+              "version": "v1",
+              "utc": ""
+            },
+            "palomar": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "utc": ""
+            }
+          },
+          "version_slug": "mv1",
+          "authors": [
+            {
+              "name": "Dave Goel",
+              "orcid": "0009-0008-7568-1943",
+              "handle": "davegoel"
+            }
+          ],
+          "pdf_sha256": "",
+          "pdf_bytes": 0,
+          "proofs": {
+            "has_proofs": false
+          }
+        }
+      ],
+      "mirrors": {
+        "master": {
+          "version": "MV2",
+          "url": "https://mathfolio.org/SVRDD.QZCTZ",
+          "status": "Master",
+          "pdf_url": "https://mathpreprints.org/SVRDD.QZCTZ/v3.33.pdf"
+        },
+        "zenodo": {
+          "version": "MV2",
+          "doi": "10.5281/zenodo.23955454",
+          "record_id": "24487322",
+          "url": "https://doi.org/10.5281/zenodo.23955454",
+          "status": "Live (MV2)"
+        },
+        "github": {
+          "repo": "david44hello/paper_wills-1981-conjecture",
+          "version": "MV2",
+          "tag": "v3.33",
+          "url": "https://github.com/david44hello/paper_wills-1981-conjecture",
+          "status": "Live (MV2)"
+        },
+        "hexagon": {
+          "id": "2611.00541",
+          "version": "MV2",
+          "url": "https://hexagonmath.org/2611.00541",
+          "status": "Live (MV2)"
+        },
+        "palomar": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "arxiv": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "lean4": {
+          "status": "PARTIAL",
+          "verified": false,
+          "label": "Lean 4 (partial)",
+          "summary": "Partial Lean 4 companion (selected steps; see paper footnote)",
+          "url": "https://github.com/david44hello/paper_wills-1981-conjecture"
+        },
+        "lean": {
+          "status": "PARTIAL",
+          "verified": false,
+          "label": "Partial Lean 4 companion (selected steps; see paper footnote)",
+          "url": "https://github.com/david44hello/paper_wills-1981-conjecture"
+        }
+      }
+    },
+    {
       "master_id": "RMRMZ.UMGKY",
       "user": "davegoel",
       "lifecycle_state": "ACTIVE",
@@ -164672,6 +164907,438 @@
       }
     },
     {
+      "master_id": "XNBWD.HHRGJ",
+      "user": "davegoel",
+      "lifecycle_state": "ACTIVE",
+      "author": "Dave Goel",
+      "authors": [
+        {
+          "name": "Dave Goel",
+          "orcid": "0009-0008-7568-1943",
+          "handle": "davegoel"
+        }
+      ],
+      "orcid": "0009-0008-7568-1943",
+      "title": "The Matsaev (1971) conjecture is false for every p ≠ 2, and other miscellanea",
+      "abstract": "The Matsaev (1971) conjecture asserts that for 1 < p < ∞, every contraction T on an Lp space and every polynomial P satisfy ‖P(T)‖ ≤ ‖P(S)‖, where S is the shift on ℓp(ℕ). We prove that it fails for every p ∈ (1, ∞) ∖ {2}, already for a real 2×2 matrix and a real quadratic, without numerical computation, and that it holds for every quadratic whose constant and leading coefficients have equal modulus; these results and their proofs also form the short paper \"The Matsaev (1971) conjecture is false for every p ≠ 2\". This expanded version adds an explicit quadratic and an explicit family of scaled rotations that violate the conjecture on a whole punctured neighbourhood of p = 2, with a proof by hand; an exact rational re-proof of Drury's counterexample at p = 4; upper bounds, certified in exact rational arithmetic, for the shift norms of Drury's polynomial at p = 3, 4, 6, …, 20; explicit counterexamples, certified by computer, for every p ∈ [40/39, 40], p ≠ 2; and conditions that every 2×2 counterexample must satisfy.",
+      "category": "math.FA — Functional Analysis",
+      "discipline": "Mathematics",
+      "latest_version": "MV5",
+      "version_count": 5,
+      "first_date": "2026-10-28T11:52:51Z",
+      "latest_date": "2026-11-24T05:09:21Z",
+      "published_date": "2026-10-28",
+      "pdf_url": "https://mathpreprints.org/XNBWD.HHRGJ/v2.10.pdf",
+      "versions": [
+        {
+          "orig_version": "v2.10",
+          "version": "MV5",
+          "earliest_utc": "2026-11-24 05:09 UTC",
+          "earliest_utc_iso": "2026-11-24T05:09:21Z",
+          "earliest_source": "Zenodo",
+          "date": "2026-11-24",
+          "pdf_url": "https://mathpreprints.org/XNBWD.HHRGJ/v2.10.pdf",
+          "lean4": true,
+          "lean4_status": "partial",
+          "note": "",
+          "zenodo_record_id": "24487485",
+          "zenodo_url": "https://zenodo.org/records/24487485",
+          "github_tag": "",
+          "github_tag_url": "",
+          "hexagon_status": "NONE",
+          "palomar_id": "",
+          "platforms": {
+            "mathfolio": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://mathpreprints.org/XNBWD.HHRGJ/mv5/",
+              "utc": "2026-12-27 18:52 UTC",
+              "has_pdf": true
+            },
+            "github": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "tag": "",
+              "utc": ""
+            },
+            "zenodo": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://zenodo.org/records/24487485",
+              "record_id": "24487485",
+              "doi": "10.5281/zenodo.24487485",
+              "version": "2.10",
+              "utc": "2026-11-24 05:09 UTC"
+            },
+            "hexagon": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "version": "",
+              "utc": ""
+            },
+            "palomar": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "utc": ""
+            }
+          },
+          "version_slug": "mv5",
+          "authors": [
+            {
+              "name": "Dave Goel",
+              "orcid": "0009-0008-7568-1943",
+              "handle": "davegoel"
+            }
+          ],
+          "pdf_sha256": "75ba384e85410d8d67e4630cf66ae64e25859eb11f042f256c2ab3c960bc0d65",
+          "pdf_bytes": 665650,
+          "proofs": {
+            "has_proofs": false
+          }
+        },
+        {
+          "orig_version": "v2",
+          "version": "MV4",
+          "earliest_utc": "2026-11-16 19:38 UTC",
+          "earliest_utc_iso": "2026-11-16T19:38:06Z",
+          "earliest_source": "Zenodo",
+          "date": "2026-11-16",
+          "pdf_url": "",
+          "lean4": false,
+          "lean4_status": "none",
+          "note": "",
+          "zenodo_record_id": "24290033",
+          "zenodo_url": "https://zenodo.org/records/24290033",
+          "github_tag": "",
+          "github_tag_url": "",
+          "hexagon_status": "NONE",
+          "palomar_id": "",
+          "platforms": {
+            "mathfolio": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://mathpreprints.org/XNBWD.HHRGJ/mv4/",
+              "utc": "2026-12-27 18:52 UTC",
+              "has_pdf": false
+            },
+            "github": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "tag": "",
+              "utc": ""
+            },
+            "zenodo": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://zenodo.org/records/24290033",
+              "record_id": "24290033",
+              "doi": "10.5281/zenodo.24290033",
+              "version": "2.00",
+              "utc": "2026-11-16 19:38 UTC"
+            },
+            "hexagon": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "version": "",
+              "utc": ""
+            },
+            "palomar": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "utc": ""
+            }
+          },
+          "version_slug": "mv4",
+          "authors": [
+            {
+              "name": "Dave Goel",
+              "orcid": "0009-0008-7568-1943",
+              "handle": "davegoel"
+            }
+          ],
+          "pdf_sha256": "",
+          "pdf_bytes": 0,
+          "proofs": {
+            "has_proofs": false
+          }
+        },
+        {
+          "orig_version": "v1.90",
+          "version": "MV3",
+          "earliest_utc": "2026-11-10 16:10 UTC",
+          "earliest_utc_iso": "2026-11-10T16:10:49Z",
+          "earliest_source": "Zenodo",
+          "date": "2026-11-10",
+          "pdf_url": "",
+          "lean4": false,
+          "lean4_status": "none",
+          "note": "",
+          "zenodo_record_id": "24115118",
+          "zenodo_url": "https://zenodo.org/records/24115118",
+          "github_tag": "",
+          "github_tag_url": "",
+          "hexagon_status": "NONE",
+          "palomar_id": "",
+          "platforms": {
+            "mathfolio": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://mathpreprints.org/XNBWD.HHRGJ/mv3/",
+              "utc": "2026-12-27 18:52 UTC",
+              "has_pdf": false
+            },
+            "github": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "tag": "",
+              "utc": ""
+            },
+            "zenodo": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://zenodo.org/records/24115118",
+              "record_id": "24115118",
+              "doi": "10.5281/zenodo.24115118",
+              "version": "1.90",
+              "utc": "2026-11-10 16:10 UTC"
+            },
+            "hexagon": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "version": "",
+              "utc": ""
+            },
+            "palomar": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "utc": ""
+            }
+          },
+          "version_slug": "mv3",
+          "authors": [
+            {
+              "name": "Dave Goel",
+              "orcid": "0009-0008-7568-1943",
+              "handle": "davegoel"
+            }
+          ],
+          "pdf_sha256": "",
+          "pdf_bytes": 0,
+          "proofs": {
+            "has_proofs": false
+          }
+        },
+        {
+          "orig_version": "v1.80",
+          "version": "MV2",
+          "earliest_utc": "2026-11-10 16:03 UTC",
+          "earliest_utc_iso": "2026-11-10T16:03:26Z",
+          "earliest_source": "Zenodo",
+          "date": "2026-11-10",
+          "pdf_url": "",
+          "lean4": false,
+          "lean4_status": "none",
+          "note": "",
+          "zenodo_record_id": "24114984",
+          "zenodo_url": "https://zenodo.org/records/24114984",
+          "github_tag": "",
+          "github_tag_url": "",
+          "hexagon_status": "LIVE",
+          "palomar_id": "",
+          "platforms": {
+            "mathfolio": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://mathpreprints.org/XNBWD.HHRGJ/mv2/",
+              "utc": "2026-12-27 18:52 UTC",
+              "has_pdf": false
+            },
+            "github": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "tag": "",
+              "utc": ""
+            },
+            "zenodo": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://zenodo.org/records/24114984",
+              "record_id": "24114984",
+              "doi": "10.5281/zenodo.24114984",
+              "version": "1.80",
+              "utc": "2026-11-10 16:03 UTC"
+            },
+            "hexagon": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://hexagonmath.org/2611.00548v2",
+              "id": "2611.00548",
+              "version": "v2",
+              "utc": ""
+            },
+            "palomar": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "utc": ""
+            }
+          },
+          "version_slug": "mv2",
+          "authors": [
+            {
+              "name": "Dave Goel",
+              "orcid": "0009-0008-7568-1943",
+              "handle": "davegoel"
+            }
+          ],
+          "pdf_sha256": "",
+          "pdf_bytes": 0,
+          "proofs": {
+            "has_proofs": false
+          }
+        },
+        {
+          "orig_version": "v1.70",
+          "version": "MV1",
+          "earliest_utc": "2026-10-28 11:52 UTC",
+          "earliest_utc_iso": "2026-10-28T11:52:51Z",
+          "earliest_source": "Zenodo",
+          "date": "2026-10-28",
+          "pdf_url": "",
+          "lean4": false,
+          "lean4_status": "none",
+          "note": "",
+          "zenodo_record_id": "23691817",
+          "zenodo_url": "https://zenodo.org/records/23691817",
+          "github_tag": "",
+          "github_tag_url": "",
+          "hexagon_status": "LIVE",
+          "palomar_id": "",
+          "platforms": {
+            "mathfolio": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://mathpreprints.org/XNBWD.HHRGJ/mv1/",
+              "utc": "2026-12-27 18:52 UTC",
+              "has_pdf": false
+            },
+            "github": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "tag": "",
+              "utc": ""
+            },
+            "zenodo": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://zenodo.org/records/23691817",
+              "record_id": "23691817",
+              "doi": "10.5281/zenodo.23691817",
+              "version": "1.70",
+              "utc": "2026-10-28 11:52 UTC"
+            },
+            "hexagon": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://hexagonmath.org/2611.00548v1",
+              "id": "2611.00548",
+              "version": "v1",
+              "utc": ""
+            },
+            "palomar": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "utc": ""
+            }
+          },
+          "version_slug": "mv1",
+          "authors": [
+            {
+              "name": "Dave Goel",
+              "orcid": "0009-0008-7568-1943",
+              "handle": "davegoel"
+            }
+          ],
+          "pdf_sha256": "",
+          "pdf_bytes": 0,
+          "proofs": {
+            "has_proofs": false
+          }
+        }
+      ],
+      "mirrors": {
+        "master": {
+          "version": "MV5",
+          "url": "https://mathfolio.org/XNBWD.HHRGJ",
+          "status": "Master",
+          "pdf_url": "https://mathpreprints.org/XNBWD.HHRGJ/v2.10.pdf"
+        },
+        "zenodo": {
+          "version": "MV5",
+          "doi": "10.5281/zenodo.23691816",
+          "record_id": "24487485",
+          "url": "https://doi.org/10.5281/zenodo.23691816",
+          "status": "Live (MV5)"
+        },
+        "github": {
+          "repo": "david44hello/paper_matsaev-1971-conjecture",
+          "version": "",
+          "tag": "",
+          "url": "https://github.com/david44hello/paper_matsaev-1971-conjecture",
+          "status": "Live ()"
+        },
+        "hexagon": {
+          "id": "2611.00548",
+          "version": "MV2",
+          "url": "https://hexagonmath.org/2611.00548",
+          "status": "Live (MV2)"
+        },
+        "palomar": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "arxiv": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "lean4": {
+          "status": "PARTIAL",
+          "verified": false,
+          "label": "Lean 4 (partial)",
+          "summary": "Partial Lean 4 companion (selected steps; see paper footnote)",
+          "url": "https://github.com/david44hello/paper_matsaev-1971-conjecture"
+        },
+        "lean": {
+          "status": "PARTIAL",
+          "verified": false,
+          "label": "Partial Lean 4 companion (selected steps; see paper footnote)",
+          "url": "https://github.com/david44hello/paper_matsaev-1971-conjecture"
+        }
+      }
+    },
+    {
       "master_id": "KLFDK.PERHA",
       "user": "davegoel",
       "lifecycle_state": "ACTIVE",
@@ -165638,6 +166305,7 @@
     {
       "master_id": "NYZMF.VRMIB",
       "user": "davegoel",
+      "lifecycle_state": "ACTIVE",
       "author": "Dave Goel",
       "authors": [
         {
@@ -165666,13 +166334,13 @@
           "earliest_source": "Zenodo",
           "date": "2026-11-24",
           "pdf_url": "https://mathpreprints.org/NYZMF.VRMIB/v9.78.pdf",
-          "lean4": false,
-          "lean4_status": "none",
+          "lean4": true,
+          "lean4_status": "partial",
           "note": "",
           "zenodo_record_id": "24488632",
           "zenodo_url": "https://zenodo.org/records/24488632",
           "github_tag": "",
-          "github_tag_url": "https://github.com/david44hello/papers_supporting_materials/tree/main/smale-mean-value-constant",
+          "github_tag_url": "",
           "hexagon_status": "NONE",
           "palomar_id": "",
           "platforms": {
@@ -165684,11 +166352,11 @@
               "has_pdf": true
             },
             "github": {
-              "present": true,
-              "status": "LIVE",
-              "url": "https://github.com/david44hello/papers_supporting_materials/tree/main/smale-mean-value-constant",
+              "present": false,
+              "status": "NONE",
+              "url": "",
               "tag": "",
-              "utc": "2026-11-24 05:12 UTC"
+              "utc": ""
             },
             "zenodo": {
               "present": true,
@@ -165885,7 +166553,7 @@
           "zenodo_record_id": "23597021",
           "zenodo_url": "https://zenodo.org/records/23597021",
           "github_tag": "",
-          "github_tag_url": "",
+          "github_tag_url": "https://github.com/david44hello/paper_smale-mean-value-constant-exceeds-1-1559",
           "hexagon_status": "LIVE",
           "palomar_id": "",
           "platforms": {
@@ -165897,9 +166565,9 @@
               "has_pdf": false
             },
             "github": {
-              "present": false,
-              "status": "NONE",
-              "url": "",
+              "present": true,
+              "status": "LIVE",
+              "url": "https://github.com/david44hello/paper_smale-mean-value-constant-exceeds-1-1559",
               "tag": "",
               "utc": ""
             },
@@ -165959,10 +166627,10 @@
         },
         "github": {
           "repo": "david44hello/papers_supporting_materials",
-          "version": "MV4",
-          "tag": "",
+          "version": "MV1",
+          "tag": "MV1",
           "url": "https://github.com/david44hello/papers_supporting_materials/tree/main/smale-mean-value-constant",
-          "status": "Live (MV4)"
+          "status": "Live (MV1)"
         },
         "hexagon": {
           "id": "2611.00306",
@@ -165980,10 +166648,18 @@
           "url": "",
           "status": ""
         },
-        "lean": {
+        "lean4": {
+          "status": "PARTIAL",
           "verified": false,
-          "label": "",
-          "url": ""
+          "label": "Lean 4 (partial)",
+          "summary": "Partial Lean 4 companion (selected steps; see paper footnote)",
+          "url": "https://github.com/david44hello/paper_smale-mean-value-constant-exceeds-1-1559"
+        },
+        "lean": {
+          "status": "PARTIAL",
+          "verified": false,
+          "label": "Partial Lean 4 companion (selected steps; see paper footnote)",
+          "url": "https://github.com/david44hello/paper_smale-mean-value-constant-exceeds-1-1559"
         }
       }
     },
