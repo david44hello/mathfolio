@@ -1,7 +1,7 @@
 {
   "site_name": "MathPreprints",
   "domain": "mathpreprints.org",
-  "generated_utc": "2026-12-27T02:36:17Z",
+  "generated_utc": "2026-12-27T02:46:14Z",
   "users": [
     {
       "username": "davegoel",
@@ -9,7 +9,7 @@
       "orcid": "0009-0008-7568-1943",
       "affiliation": "Independent",
       "hosting_mode": "hosted",
-      "paper_count": 533,
+      "paper_count": 534,
       "profile_path": "/u/davegoel/",
       "scholar_url": "https://scholar.google.com/citations?user=9O2t-MoAAAAJ",
       "arxiv_url": "https://arxiv.org/a/goel_d_2.html",
@@ -37,8 +37,172 @@
       "external_works": []
     }
   ],
-  "paper_count": 533,
+  "paper_count": 534,
   "papers": [
+    {
+      "master_id": "LWDDW.XSPQS",
+      "user": "davegoel",
+      "lifecycle_state": "ACTIVE",
+      "author": "Dave Goel",
+      "authors": [
+        {
+          "name": "Dave Goel",
+          "orcid": "0009-0008-7568-1943",
+          "handle": "davegoel"
+        }
+      ],
+      "orcid": "0009-0008-7568-1943",
+      "title": "Worst-Case Energy Growth in Linearized Pipe Flow Proven to Scale as the Reynolds Number Squared",
+      "abstract": "We study small disturbances of laminar flow in a circular pipe with no-slip walls, driven by a fixed pressure gradient (Hagen–Poiseuille flow), at high Reynolds number R. For the linearized equations we prove that the supremum of the kinetic energy gain over all times and all initial disturbances is of order R²: it lies between cR² and CR² with absolute constants c, C > 0. The L² norm of the velocity disturbance is amplified at most by the factor CR exp(−ct/R) at time t. The largest velocity response to a time-harmonic force, that is, the supremum of the resolvent norm on the imaginary axis, is of order R² as well. These bounds hold with the same constants on the infinite pipe and on all periodic pipes whose axial period is at least one pipe radius. The upper bounds are uniform in all wave numbers, and the lower bounds concern the suprema over all disturbances and forces. The proof subtracts the transported Stokes flow and estimates the two factors of energy production separately, using a cancellation in the wall corrector. For waves of length comparable to R or longer it passes to a singular limit and takes computer-assisted results of Chandler as an input. For the nonlinear Navier–Stokes equations, real divergence-free initial disturbances that vanish on the wall and have H¹ norm at most cR⁻⁴ give unique global strong solutions, and the flow returns exponentially to the laminar profile, again uniformly in the length of the pipe. This work was done with the assistance of AI tools under the author's supervision and steer; the author takes full responsibility for all contents.",
+      "category": "Mathematics",
+      "discipline": "Mathematics",
+      "latest_version": "MV1",
+      "version_count": 1,
+      "first_date": "2026-12-27T02:45:17Z",
+      "latest_date": "2026-12-27T02:45:17Z",
+      "published_date": "2026-12-27",
+      "pdf_url": "https://mathpreprints.org/LWDDW.XSPQS/v1.pdf",
+      "versions": [
+        {
+          "orig_version": "v1",
+          "version": "MV1",
+          "earliest_utc": "2026-12-27 02:45 UTC",
+          "earliest_utc_iso": "2026-12-27T02:45:17Z",
+          "earliest_source": "Zenodo",
+          "date": "2026-12-27",
+          "pdf_url": "https://mathpreprints.org/LWDDW.XSPQS/v1.pdf",
+          "lean4": false,
+          "lean4_status": "none",
+          "note": "",
+          "zenodo_record_id": "25673498",
+          "zenodo_url": "https://zenodo.org/records/25673498",
+          "github_tag": "",
+          "github_tag_url": "https://github.com/david44hello/paper_pipe_flow_energy_growth",
+          "hexagon_status": "NONE",
+          "palomar_id": "",
+          "platforms": {
+            "mathfolio": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://mathpreprints.org/LWDDW.XSPQS/mv1/",
+              "utc": "2026-12-27 02:45 UTC",
+              "has_pdf": true
+            },
+            "github": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://github.com/david44hello/paper_pipe_flow_energy_growth",
+              "tag": "",
+              "utc": ""
+            },
+            "zenodo": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://zenodo.org/records/25673498",
+              "record_id": "25673498",
+              "doi": "10.5281/zenodo.25673498",
+              "version": "v1",
+              "utc": "2026-12-27 02:45 UTC"
+            },
+            "hexagon": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "version": "",
+              "utc": ""
+            },
+            "palomar": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "utc": ""
+            }
+          },
+          "version_slug": "mv1",
+          "authors": [
+            {
+              "name": "Dave Goel",
+              "orcid": "0009-0008-7568-1943",
+              "handle": "davegoel"
+            }
+          ],
+          "pdf_sha256": "fcf7dd5ab95ae008763fb82f727293cb0bbe1738e4e443992eb04e466454e92a",
+          "pdf_bytes": 457506,
+          "proofs": {
+            "has_proofs": true,
+            "sha256sums_url": "https://mathpreprints.org/LWDDW.XSPQS/proofs/v1/SHA256SUMS.txt",
+            "tsr_url": "https://mathpreprints.org/LWDDW.XSPQS/proofs/v1/pipe_flow_energy_growth_v1.pdf.tsr",
+            "tsr_sums_url": "https://mathpreprints.org/LWDDW.XSPQS/proofs/v1/SHA256SUMS.txt.tsr",
+            "ots_url": "https://mathpreprints.org/LWDDW.XSPQS/proofs/v1/pipe_flow_energy_growth_v1.pdf.ots",
+            "ots_sums_url": "https://mathpreprints.org/LWDDW.XSPQS/proofs/v1/SHA256SUMS.txt.ots",
+            "proof_doc_url": "https://mathpreprints.org/LWDDW.XSPQS/proofs/v1/TIMESTAMP_PROOF.md",
+            "github_timestamps_url": "https://github.com/david44hello/paper_pipe_flow_energy_growth/tree/main/timestamps/v1",
+            "files": [
+              "SHA256SUMS.txt",
+              "SHA256SUMS.txt.ots",
+              "SHA256SUMS.txt.tsr",
+              "TIMESTAMP_PROOF.md",
+              "TIMESTAMP_PROOF.txt",
+              "pipe_flow_energy_growth_v1.pdf.ots",
+              "pipe_flow_energy_growth_v1.pdf.tsr"
+            ]
+          }
+        }
+      ],
+      "mirrors": {
+        "master": {
+          "version": "MV1",
+          "url": "https://mathfolio.org/LWDDW.XSPQS",
+          "status": "Master",
+          "pdf_url": "https://mathpreprints.org/LWDDW.XSPQS/v1.pdf"
+        },
+        "zenodo": {
+          "version": "MV1",
+          "doi": "10.5281/zenodo.25673497",
+          "record_id": "25673498",
+          "url": "https://doi.org/10.5281/zenodo.25673497",
+          "status": "Live (MV1)"
+        },
+        "github": {
+          "repo": "david44hello/paper_pipe_flow_energy_growth",
+          "version": "MV1",
+          "tag": "MV1",
+          "url": "https://github.com/david44hello/paper_pipe_flow_energy_growth",
+          "status": "Live (MV1)"
+        },
+        "hexagon": {
+          "id": "",
+          "version": "",
+          "url": "",
+          "status": "Not on Hexagon"
+        },
+        "palomar": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "arxiv": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "lean4": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "summary": "",
+          "url": ""
+        },
+        "lean": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "url": ""
+        }
+      }
+    },
     {
       "master_id": "BXMMW.DNPHX",
       "user": "davegoel",
@@ -2764,7 +2928,7 @@
           "earliest_utc_iso": "2026-12-26T16:15:28Z",
           "earliest_source": "Zenodo",
           "date": "2026-12-26",
-          "pdf_url": "https://mathpreprints.org/QSSKS.GFCFS/v1.pdf",
+          "pdf_url": "https://zenodo.org/records/25661063/files/round_quantum_drops_v1.pdf",
           "lean4": false,
           "lean4_status": "none",
           "note": "",
