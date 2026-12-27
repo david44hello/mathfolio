@@ -1,7 +1,7 @@
 {
   "site_name": "MathPreprints",
   "domain": "mathpreprints.org",
-  "generated_utc": "2026-12-27T09:16:23Z",
+  "generated_utc": "2026-12-27T09:33:13Z",
   "users": [
     {
       "username": "davegoel",
@@ -1962,8 +1962,8 @@
           "earliest_source": "Zenodo",
           "date": "2026-12-27",
           "pdf_url": "https://mathpreprints.org/LWDDW.XSPQS/v1.pdf",
-          "lean4": false,
-          "lean4_status": "none",
+          "lean4": true,
+          "lean4_status": "partial",
           "note": "",
           "zenodo_record_id": "25673498",
           "zenodo_url": "https://zenodo.org/records/25673498",
@@ -2080,17 +2080,17 @@
           "status": ""
         },
         "lean4": {
-          "status": "NONE",
+          "status": "PARTIAL",
           "verified": false,
-          "label": "",
-          "summary": "",
-          "url": ""
+          "label": "Lean 4 (partial)",
+          "summary": "Partial Lean 4 companion (selected steps; see paper footnote)",
+          "url": "https://github.com/david44hello/paper_pipe_flow_energy_growth"
         },
         "lean": {
-          "status": "NONE",
+          "status": "PARTIAL",
           "verified": false,
-          "label": "",
-          "url": ""
+          "label": "Partial Lean 4 companion (selected steps; see paper footnote)",
+          "url": "https://github.com/david44hello/paper_pipe_flow_energy_growth"
         }
       }
     },
@@ -14854,7 +14854,7 @@
           "zenodo_url": "https://zenodo.org/records/25680199",
           "github_tag": "v2",
           "github_tag_url": "https://github.com/david44hello/paper_quantum_scattering_causal_limits/tree/v2",
-          "hexagon_status": "NONE",
+          "hexagon_status": "QUEUED",
           "palomar_id": "",
           "platforms": {
             "mathfolio": {
@@ -14882,7 +14882,7 @@
             },
             "hexagon": {
               "present": false,
-              "status": "NONE",
+              "status": "QUEUED",
               "url": "",
               "id": "",
               "version": "",
@@ -16862,7 +16862,7 @@
           "zenodo_url": "https://zenodo.org/records/25680190",
           "github_tag": "v3",
           "github_tag_url": "https://github.com/david44hello/paper_3d-phi4-hard-disk-slow-scattering/tree/v3",
-          "hexagon_status": "NONE",
+          "hexagon_status": "QUEUED",
           "palomar_id": "",
           "platforms": {
             "mathfolio": {
@@ -16890,7 +16890,7 @@
             },
             "hexagon": {
               "present": false,
-              "status": "NONE",
+              "status": "QUEUED",
               "url": "",
               "id": "",
               "version": "",
@@ -19121,7 +19121,7 @@
           "zenodo_url": "https://zenodo.org/records/25679106",
           "github_tag": "v3",
           "github_tag_url": "https://github.com/david44hello/paper_curved-mcf-multiplicity-one/tree/v3",
-          "hexagon_status": "QUEUED",
+          "hexagon_status": "MODERATION",
           "palomar_id": "",
           "platforms": {
             "mathfolio": {
@@ -19149,7 +19149,7 @@
             },
             "hexagon": {
               "present": false,
-              "status": "QUEUED",
+              "status": "MODERATION",
               "url": "",
               "id": "",
               "version": "",
@@ -39313,16 +39313,87 @@
       ],
       "orcid": "0009-0008-7568-1943",
       "title": "The Integral Mumford-Tate Conjecture Holds Across All Primes; Arithmetic Brauer Groups Are Finite",
-      "abstract": "For every fixed finite collection of smooth projective varieties and cohomological degrees over a finitely generated field of characteristic zero, we establish the integral Mumford–Tate conjecture in the sense of uniform local indices. Starting from the rational Mumford–Tate comparison and arithmetic tensor geometry, we prove that after a single finite field extension, the indices of the l-adic Galois images in the integral points of the joint Mumford–Tate group are bounded independently of the prime l (with no assertion of finite index in the infinite adelic product). Over the same finite extension, up to each fixed total-degree bound and for every sufficiently large prime l, the polynomial equations over F_l in matrix and inverse matrix entries satisfied by the reduced Galois image are exactly the reductions of the integral polynomial equations of the Mumford–Tate group. As consequences, the mod-l Galois representations over this extension are semisimple for all sufficiently large primes, and for any smooth projective variety over the original field only finitely many classes in the geometric Brauer group are Galois-invariant. Combining this geometric finiteness with de Jong's alteration theorem, Qin's exact sequence up to finite groups, and Tate–Shafarevich finiteness over number fields, we prove that the cohomological Brauer group is finite for every regular integral scheme proper and flat over Z. The proof compares the orbit of a small-height rational subspace at the fixed auxiliary prime 2 with a Galois-stable residual relation space at a varying odd prime. This work was done with the assistance of AI tools under the author's supervision and steer; the author takes full responsibility for all contents.",
+      "abstract": "For every fixed finite collection of smooth projective varieties and cohomological degrees over a finitely generated field of characteristic zero, we establish the integral Mumford–Tate conjecture in the sense of uniform local indices. Starting from the rational Mumford–Tate comparison and arithmetic tensor geometry, we prove that after a single finite field extension, the indices of the l-adic Galois images in the integral points of the joint Mumford–Tate group are bounded independently of the prime l (with no assertion of finite index in the infinite adelic product). Over the same finite extension, up to each fixed total-degree bound and for every sufficiently large prime l, the polynomial equations over F_l in matrix and inverse matrix entries satisfied by the reduced Galois image are exactly the reductions of the integral polynomial equations of the Mumford–Tate group. As consequences, the mod-l Galois representations over this extension are semisimple for all sufficiently large primes, and for any smooth projective variety over the original field only finitely many classes in the geometric Brauer group are Galois-invariant. Combining this geometric finiteness with de Jong's alteration theorem, Qin's exact sequence up to finite groups, and Tate–Shafarevich finiteness over number fields, we prove that the cohomological Brauer group is finite for every regular integral scheme proper and flat over Z. The proof compares the orbit of a small-height rational subspace at the fixed auxiliary prime 2 with a Galois-stable residual relation space at a varying odd prime. Lean source link (when available): https://github.com/david44hello/paper_integral-mumford-tate-arithmetic-brauer-groups/tree/main/lean This work was done with the assistance of AI tools under the author's supervision and steer; the author takes full responsibility for all contents.",
       "category": "Mathematics",
       "discipline": "Mathematics",
-      "latest_version": "MV2",
-      "version_count": 2,
+      "latest_version": "MV3",
+      "version_count": 3,
       "first_date": "2026-12-20T17:31:07Z",
-      "latest_date": "2026-12-24T17:24:11Z",
+      "latest_date": "2026-12-27T09:25:21Z",
       "published_date": "2026-12-20",
-      "pdf_url": "https://mathpreprints.org/OFZYG.PKUCT/v2.pdf",
+      "pdf_url": "https://mathpreprints.org/OFZYG.PKUCT/v3.pdf",
       "versions": [
+        {
+          "orig_version": "v3",
+          "version": "MV3",
+          "earliest_utc": "2026-12-27 09:25 UTC",
+          "earliest_utc_iso": "2026-12-27T09:25:21Z",
+          "earliest_source": "Zenodo",
+          "date": "2026-12-27",
+          "pdf_url": "https://mathpreprints.org/OFZYG.PKUCT/v3.pdf",
+          "lean4": true,
+          "lean4_status": "partial",
+          "note": "",
+          "zenodo_record_id": "25680277",
+          "zenodo_url": "https://zenodo.org/records/25680277",
+          "github_tag": "v3",
+          "github_tag_url": "https://github.com/david44hello/paper_integral-mumford-tate-arithmetic-brauer-groups/tree/v3",
+          "hexagon_status": "QUEUED",
+          "palomar_id": "",
+          "platforms": {
+            "mathfolio": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://mathpreprints.org/OFZYG.PKUCT/mv3/",
+              "utc": "2026-12-27 09:25 UTC",
+              "has_pdf": true
+            },
+            "github": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://github.com/david44hello/paper_integral-mumford-tate-arithmetic-brauer-groups/tree/v3",
+              "tag": "v3",
+              "utc": ""
+            },
+            "zenodo": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://zenodo.org/records/25680277",
+              "record_id": "25680277",
+              "doi": "10.5281/zenodo.25680277",
+              "version": "v3",
+              "utc": "2026-12-27 09:25 UTC"
+            },
+            "hexagon": {
+              "present": false,
+              "status": "QUEUED",
+              "url": "",
+              "id": "",
+              "version": "",
+              "utc": ""
+            },
+            "palomar": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "utc": ""
+            }
+          },
+          "version_slug": "mv3",
+          "authors": [
+            {
+              "name": "Dave Goel",
+              "orcid": "0009-0008-7568-1943",
+              "handle": "davegoel"
+            }
+          ],
+          "pdf_sha256": "1101915962de013615ec14514780b7b73c4a376b1cf8555f85fbae8eb05427d4",
+          "pdf_bytes": 750539,
+          "proofs": {
+            "has_proofs": false
+          }
+        },
         {
           "orig_version": "v2",
           "version": "MV2",
@@ -39330,7 +39401,7 @@
           "earliest_utc_iso": "2026-12-24T17:24:11Z",
           "earliest_source": "Zenodo",
           "date": "2026-12-24",
-          "pdf_url": "https://mathpreprints.org/OFZYG.PKUCT/v2.pdf",
+          "pdf_url": "https://zenodo.org/records/25607923/files/integral_mumford_tate_arithmetic_brauer_groups_v2.pdf",
           "lean4": false,
           "lean4_status": "none",
           "note": "",
@@ -39417,7 +39488,7 @@
           "earliest_utc_iso": "2026-12-20T17:31:07Z",
           "earliest_source": "Zenodo",
           "date": "2026-12-20",
-          "pdf_url": "https://zenodo.org/records/25458407/files/integral_mumford_tate_arithmetic_brauer_groups_v1.pdf",
+          "pdf_url": "https://mathpreprints.org/OFZYG.PKUCT/v1.pdf",
           "lean4": false,
           "lean4_status": "none",
           "note": "",
@@ -39500,24 +39571,24 @@
       ],
       "mirrors": {
         "master": {
-          "version": "MV2",
+          "version": "MV3",
           "url": "https://mathfolio.org/OFZYG.PKUCT",
           "status": "Master",
-          "pdf_url": "https://mathpreprints.org/OFZYG.PKUCT/v2.pdf"
+          "pdf_url": "https://mathpreprints.org/OFZYG.PKUCT/v3.pdf"
         },
         "zenodo": {
-          "version": "MV2",
+          "version": "MV3",
           "doi": "10.5281/zenodo.25458406",
-          "record_id": "25607923",
+          "record_id": "25680277",
           "url": "https://doi.org/10.5281/zenodo.25458406",
-          "status": "Live (MV2)"
+          "status": "Live (MV3)"
         },
         "github": {
           "repo": "david44hello/paper_integral-mumford-tate-arithmetic-brauer-groups",
-          "version": "MV2",
-          "tag": "v2",
+          "version": "MV3",
+          "tag": "v3",
           "url": "https://github.com/david44hello/paper_integral-mumford-tate-arithmetic-brauer-groups",
-          "status": "Live (MV2)"
+          "status": "Live (MV3)"
         },
         "hexagon": {
           "id": "",
@@ -39536,17 +39607,17 @@
           "status": ""
         },
         "lean4": {
-          "status": "NONE",
+          "status": "PARTIAL",
           "verified": false,
-          "label": "",
-          "summary": "",
-          "url": ""
+          "label": "Lean 4 (partial)",
+          "summary": "Partial Lean 4 companion (selected steps; see paper footnote)",
+          "url": "https://github.com/david44hello/paper_integral-mumford-tate-arithmetic-brauer-groups"
         },
         "lean": {
-          "status": "NONE",
+          "status": "PARTIAL",
           "verified": false,
-          "label": "",
-          "url": ""
+          "label": "Partial Lean 4 companion (selected steps; see paper footnote)",
+          "url": "https://github.com/david44hello/paper_integral-mumford-tate-arithmetic-brauer-groups"
         }
       }
     },
@@ -51334,17 +51405,88 @@
         }
       ],
       "orcid": "0009-0008-7568-1943",
-      "title": "Geometric Breuil–Mézard Conjecture Proved in Every Dimension for Potentially Crystalline Lifts at Coprime Odd Primes",
-      "abstract": "For every n >= 1, odd prime p not dividing n (that is, p not dividing 2n), and finite extension K/Q_p, we prove the potentially crystalline geometric Breuil–Mézard conjecture for GL_n. Unique effective integral cycles on the reduced Emerton–Gee stack give the special-fibre cycle of every regular labelled Hodge type and every inertial type, including wild types, with no tameness, small-weight, or genericity assumptions. This yields the framed cycle and Hilbert–Samuel formulas for all residual representations, including reducible ones. The key external input is the potential diagonalizability theorem of Dieulefait and Freitas (Theorem 1.1 of their December 19, 2026 preprint). We deduce a fixed-level Serre weight criterion (at a level hyperspecial away from p except for an Iwahori subgroup at one auxiliary place) for definite unitary groups over a totally real field of degree divisible by four, with CM extension unramified at finite places and split above p, assuming adequacy, cyclotomic avoidance, and a polarized cuspidal automorphic lift unramified outside p and potentially crystalline above p. For potentially semistable lifts we prove that the predicted virtual cycle for each generic monodromy partition is effective and bounded above by the actual cycle, identify the difference after taking a product with an auxiliary cycle, and deduce nonnegativity for the transferred weights of a central division algebra; general semistable equality remains open. Lean formalization forthcoming. This work was done overwhelmingly by AI models, under author's supervision and steer, variously using Anthropic's Claude, OpenAI's ChatGPT and Google's Gemini. The author assumes full responsibility for the correctness of this manuscript.",
+      "title": "Geometric Breuil–Mézard Conjecture Proven in Every Dimension for Potentially Crystalline Lifts at Coprime Odd Primes",
+      "abstract": "For every n >= 1, odd prime p not dividing n (that is, p not dividing 2n), and finite extension K/Q_p, we prove the potentially crystalline geometric Breuil–Mézard conjecture for GL_n. Unique effective integral cycles on the reduced Emerton–Gee stack give the special-fibre cycle of every regular labelled Hodge type and every inertial type, including wild types, with no tameness, small-weight, or genericity assumptions. This yields the framed cycle and Hilbert–Samuel formulas for all residual representations, including reducible ones. The key external input is the potential diagonalizability theorem of Dieulefait and Freitas (Theorem 1.1 of their December 19, 2026 preprint). We deduce a fixed-level Serre weight criterion (at a level hyperspecial away from p except for an Iwahori subgroup at one auxiliary place) for definite unitary groups over a totally real field of degree divisible by four, with CM extension unramified at finite places and split above p, assuming adequacy, cyclotomic avoidance, and a polarized cuspidal automorphic lift unramified outside p and potentially crystalline above p. For potentially semistable lifts we prove that the predicted virtual cycle for each generic monodromy partition is effective and bounded above by the actual cycle, identify the difference after taking a product with an auxiliary cycle, and deduce nonnegativity for the transferred weights of a central division algebra; general semistable equality remains open. Lean source link (when available): https://github.com/david44hello/paper_geometric-breuil-mezard-potentially-crystalline/tree/main/lean This work was done with the assistance of AI tools under the author's supervision and steer; the author takes full responsibility for all contents.",
       "category": "Mathematics",
       "discipline": "Mathematics",
-      "latest_version": "MV3",
-      "version_count": 3,
+      "latest_version": "MV4",
+      "version_count": 4,
       "first_date": "2026-12-20T01:02:05Z",
-      "latest_date": "2026-12-24T14:12:11Z",
+      "latest_date": "2026-12-27T09:20:19Z",
       "published_date": "2026-12-20",
-      "pdf_url": "https://mathpreprints.org/WEUNJ.PXCZB/v3.pdf",
+      "pdf_url": "https://mathpreprints.org/WEUNJ.PXCZB/v4.pdf",
       "versions": [
+        {
+          "orig_version": "v4",
+          "version": "MV4",
+          "earliest_utc": "2026-12-27 09:20 UTC",
+          "earliest_utc_iso": "2026-12-27T09:20:19Z",
+          "earliest_source": "Zenodo",
+          "date": "2026-12-27",
+          "pdf_url": "https://mathpreprints.org/WEUNJ.PXCZB/v4.pdf",
+          "lean4": true,
+          "lean4_status": "partial",
+          "note": "",
+          "zenodo_record_id": "25680276",
+          "zenodo_url": "https://zenodo.org/records/25680276",
+          "github_tag": "v4",
+          "github_tag_url": "https://github.com/david44hello/paper_geometric-breuil-mezard-potentially-crystalline/tree/v4",
+          "hexagon_status": "QUEUED",
+          "palomar_id": "",
+          "platforms": {
+            "mathfolio": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://mathpreprints.org/WEUNJ.PXCZB/mv4/",
+              "utc": "2026-12-27 09:20 UTC",
+              "has_pdf": true
+            },
+            "github": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://github.com/david44hello/paper_geometric-breuil-mezard-potentially-crystalline/tree/v4",
+              "tag": "v4",
+              "utc": ""
+            },
+            "zenodo": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://zenodo.org/records/25680276",
+              "record_id": "25680276",
+              "doi": "10.5281/zenodo.25680276",
+              "version": "v4",
+              "utc": "2026-12-27 09:20 UTC"
+            },
+            "hexagon": {
+              "present": false,
+              "status": "QUEUED",
+              "url": "https://hexagonmath.org/2612.04350",
+              "id": "2612.04350",
+              "version": "",
+              "utc": ""
+            },
+            "palomar": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "utc": ""
+            }
+          },
+          "version_slug": "mv4",
+          "authors": [
+            {
+              "name": "Dave Goel",
+              "orcid": "0009-0008-7568-1943",
+              "handle": "davegoel"
+            }
+          ],
+          "pdf_sha256": "0e2a9d221ef41e324dc97b67a9e2514944287a8020c6d9bef7cda2add2deab85",
+          "pdf_bytes": 451187,
+          "proofs": {
+            "has_proofs": false
+          }
+        },
         {
           "orig_version": "v3",
           "version": "MV3",
@@ -51352,7 +51494,7 @@
           "earliest_utc_iso": "2026-12-24T14:12:11Z",
           "earliest_source": "Zenodo",
           "date": "2026-12-24",
-          "pdf_url": "https://mathpreprints.org/WEUNJ.PXCZB/v3.pdf",
+          "pdf_url": "https://zenodo.org/records/25603145/files/geometric_breuil_mezard_potentially_crystalline_v3.pdf",
           "lean4": true,
           "lean4_status": "partial",
           "note": "",
@@ -51526,7 +51668,7 @@
           "earliest_utc_iso": "2026-12-20T01:02:05Z",
           "earliest_source": "Zenodo",
           "date": "2026-12-20",
-          "pdf_url": "https://zenodo.org/records/25434124/files/paper_176_v1.pdf",
+          "pdf_url": "https://mathpreprints.org/WEUNJ.PXCZB/v1.pdf",
           "lean4": false,
           "lean4_status": "none",
           "note": "",
@@ -51593,24 +51735,24 @@
       ],
       "mirrors": {
         "master": {
-          "version": "MV3",
+          "version": "MV4",
           "url": "https://mathfolio.org/WEUNJ.PXCZB",
           "status": "Master",
-          "pdf_url": "https://mathpreprints.org/WEUNJ.PXCZB/v3.pdf"
+          "pdf_url": "https://mathpreprints.org/WEUNJ.PXCZB/v4.pdf"
         },
         "zenodo": {
-          "version": "MV3",
+          "version": "MV4",
           "doi": "10.5281/zenodo.25434123",
-          "record_id": "25603145",
+          "record_id": "25680276",
           "url": "https://doi.org/10.5281/zenodo.25434123",
-          "status": "Live (MV3)"
+          "status": "Live (MV4)"
         },
         "github": {
           "repo": "david44hello/paper_geometric-breuil-mezard-potentially-crystalline",
-          "version": "MV3",
-          "tag": "v3",
+          "version": "MV4",
+          "tag": "v4",
           "url": "https://github.com/david44hello/paper_geometric-breuil-mezard-potentially-crystalline",
-          "status": "Live (MV3)"
+          "status": "Live (MV4)"
         },
         "hexagon": {
           "id": "2612.04350",
@@ -64666,13 +64808,100 @@
       "abstract": "Let V be a finite-dimensional vector space equipped with a non-degenerate symmetric bilinear form over an algebraically closed field of characteristic zero, and let X = OGr(k, V) be a non-maximal orthogonal Grassmannian (1 ≤ k ≤ n − 1 for dim V = 2n + 1, type B_n; 1 ≤ k ≤ n − 2 for dim V = 2n, type D_n). We prove that the Kuznetsov–Polishchuk exceptional collection in the bounded derived category D^b(OGr(k, V)) is pure (every exceptional object is a Spin(V)-equivariant vector bundle, and every block is strong) and full. Together with Kuznetsov–Polishchuk's verification for maximal isotropic Grassmannians and Guseva–Novikov's recent theorem for symplectic Grassmannians, purity completely resolves Conjecture 1.9 of Kuznetsov–Polishchuk (2016) for all classical simple algebraic groups and all maximal parabolic subgroups, while fullness resolves Conjecture 1.6 of Kuznetsov–Polishchuk (2016) for every non-maximal orthogonal Grassmannian of types B_n and D_n and yields full exceptional collections of equivariant vector bundles on all partial orthogonal flag varieties whose maximal isotropic dimension satisfies the same bound. Whereas the symplectic secondary staircase complexes of Novikov and Guseva–Novikov provably do not exist on OGr(2, V) (the required P_2-equivariant differentials vanish because the invariant bilinear form lies in S²V^∨ rather than Λ²V^∨), we overcome this obstruction via three interlocking orthogonal mechanisms: (1) an explicit Fourier–Mukai vector-bundle realization of dual exceptional objects with uniform type B_n/D_n chirality duality and strictly positive Borel–Bott–Weil purity margin; (2) an orthogonal Clifford-staircase filtration on OFl(m, m+1; V) → OGr(m, V) derived from Kuznetsov's single-parity Clifford filtrations, which skips the unique leaking cohomology term by parity and handles all matched-parity blocks; and (3) an interlocking Koszul–Clifford triangulated elimination combining the exact Koszul complexes E_b^• of 0 → U_2 → Q_{N−2}^∨ → S_{N−4} → 0 on OGr(2, V) pushed forward along OFl(2, k; V) with the single-parity Clifford filtrations on OFl(1, k; V), governed by an explicit strictly decreasing Lyapunov functional L(β, j) =...",
       "category": "Mathematics",
       "discipline": "Mathematics",
-      "latest_version": "MV1",
-      "version_count": 1,
+      "latest_version": "MV2",
+      "version_count": 2,
       "first_date": "2026-12-17T22:00:29Z",
-      "latest_date": "2026-12-17T22:00:29Z",
+      "latest_date": "2026-12-27T09:30:24Z",
       "published_date": "2026-12-17",
-      "pdf_url": "https://mathpreprints.org/HQNAS.EJVEL/v1.pdf",
+      "pdf_url": "https://mathpreprints.org/HQNAS.EJVEL/v2.pdf",
       "versions": [
+        {
+          "orig_version": "v2",
+          "version": "MV2",
+          "earliest_utc": "2026-12-27 09:30 UTC",
+          "earliest_utc_iso": "2026-12-27T09:30:24Z",
+          "earliest_source": "Zenodo",
+          "date": "2026-12-27",
+          "pdf_url": "https://mathpreprints.org/HQNAS.EJVEL/v2.pdf",
+          "lean4": true,
+          "lean4_status": "partial",
+          "note": "",
+          "zenodo_record_id": "25680559",
+          "zenodo_url": "https://zenodo.org/records/25680559",
+          "github_tag": "v2",
+          "github_tag_url": "https://github.com/david44hello/paper_orthogonal-grassmannian-kuznetsov-polishchuk-fullness/tree/v2",
+          "hexagon_status": "QUEUED",
+          "palomar_id": "",
+          "platforms": {
+            "mathfolio": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://mathpreprints.org/HQNAS.EJVEL/mv2/",
+              "utc": "2026-12-27 09:30 UTC",
+              "has_pdf": true
+            },
+            "github": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://github.com/david44hello/paper_orthogonal-grassmannian-kuznetsov-polishchuk-fullness/tree/v2",
+              "tag": "v2",
+              "utc": ""
+            },
+            "zenodo": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://zenodo.org/records/25680559",
+              "record_id": "25680559",
+              "doi": "10.5281/zenodo.25680559",
+              "version": "v2",
+              "utc": "2026-12-27 09:30 UTC"
+            },
+            "hexagon": {
+              "present": false,
+              "status": "QUEUED",
+              "url": "",
+              "id": "",
+              "version": "",
+              "utc": ""
+            },
+            "palomar": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "utc": ""
+            }
+          },
+          "version_slug": "mv2",
+          "authors": [
+            {
+              "name": "Dave Goel",
+              "orcid": "0009-0008-7568-1943",
+              "handle": "davegoel"
+            }
+          ],
+          "pdf_sha256": "63a86252a8ce1e88d409db244a14dbd65acf72641ebceb1d5bc52a279a75365a",
+          "pdf_bytes": 670199,
+          "proofs": {
+            "has_proofs": true,
+            "sha256sums_url": "https://mathpreprints.org/HQNAS.EJVEL/proofs/v2/SHA256SUMS.txt",
+            "tsr_url": "https://mathpreprints.org/HQNAS.EJVEL/proofs/v2/orthogonal_grassmannian_kuznetsov_polishchuk_fullness_v2.pdf.tsr",
+            "tsr_sums_url": "https://mathpreprints.org/HQNAS.EJVEL/proofs/v2/SHA256SUMS.txt.tsr",
+            "ots_url": "https://mathpreprints.org/HQNAS.EJVEL/proofs/v2/orthogonal_grassmannian_kuznetsov_polishchuk_fullness_v2.pdf.ots",
+            "ots_sums_url": "https://mathpreprints.org/HQNAS.EJVEL/proofs/v2/SHA256SUMS.txt.ots",
+            "proof_doc_url": "https://mathpreprints.org/HQNAS.EJVEL/proofs/v2/TIMESTAMP_PROOF.md",
+            "github_timestamps_url": "https://github.com/david44hello/paper_orthogonal-grassmannian-kuznetsov-polishchuk-fullness/tree/main/timestamps/v2",
+            "files": [
+              "SHA256SUMS.txt",
+              "SHA256SUMS.txt.ots",
+              "SHA256SUMS.txt.tsr",
+              "TIMESTAMP_PROOF.md",
+              "TIMESTAMP_PROOF.txt",
+              "orthogonal_grassmannian_kuznetsov_polishchuk_fullness_v2.pdf.ots",
+              "orthogonal_grassmannian_kuznetsov_polishchuk_fullness_v2.pdf.tsr"
+            ]
+          }
+        },
         {
           "orig_version": "v1",
           "version": "MV1",
@@ -64681,8 +64910,8 @@
           "earliest_source": "Zenodo",
           "date": "2026-12-17",
           "pdf_url": "https://mathpreprints.org/HQNAS.EJVEL/v1.pdf",
-          "lean4": true,
-          "lean4_status": "partial",
+          "lean4": false,
+          "lean4_status": "none",
           "note": "",
           "zenodo_record_id": "25325288",
           "zenodo_url": "https://zenodo.org/records/25325288",
@@ -64757,24 +64986,24 @@
       ],
       "mirrors": {
         "master": {
-          "version": "MV1",
+          "version": "MV2",
           "url": "https://mathfolio.org/HQNAS.EJVEL",
           "status": "Master",
-          "pdf_url": "https://mathpreprints.org/HQNAS.EJVEL/v1.pdf"
+          "pdf_url": "https://mathpreprints.org/HQNAS.EJVEL/v2.pdf"
         },
         "zenodo": {
-          "version": "MV1",
+          "version": "MV2",
           "doi": "10.5281/zenodo.25325286",
-          "record_id": "25325288",
+          "record_id": "25680559",
           "url": "https://doi.org/10.5281/zenodo.25325286",
-          "status": "Live (MV1)"
+          "status": "Live (MV2)"
         },
         "github": {
           "repo": "david44hello/paper_orthogonal-grassmannian-kuznetsov-polishchuk-fullness",
-          "version": "MV1",
-          "tag": "v1",
+          "version": "MV2",
+          "tag": "v2",
           "url": "https://github.com/david44hello/paper_orthogonal-grassmannian-kuznetsov-polishchuk-fullness",
-          "status": "Live (MV1)"
+          "status": "Live (MV2)"
         },
         "hexagon": {
           "id": "",
@@ -69220,7 +69449,7 @@
           "zenodo_url": "https://zenodo.org/records/25680539",
           "github_tag": "v2",
           "github_tag_url": "https://github.com/david44hello/paper_entanglement-cost-noncomputability/tree/v2",
-          "hexagon_status": "NONE",
+          "hexagon_status": "QUEUED",
           "palomar_id": "",
           "platforms": {
             "mathfolio": {
@@ -69248,7 +69477,7 @@
             },
             "hexagon": {
               "present": false,
-              "status": "NONE",
+              "status": "QUEUED",
               "url": "",
               "id": "",
               "version": "",
@@ -69299,7 +69528,7 @@
           "earliest_utc_iso": "2026-12-17T21:52:00Z",
           "earliest_source": "Zenodo",
           "date": "2026-12-17",
-          "pdf_url": "https://mathpreprints.org/TLMZK.VBLQC/v1.pdf",
+          "pdf_url": "https://zenodo.org/records/25326437/files/paper_154_v1_d4534b3d.pdf",
           "lean4": false,
           "lean4_status": "none",
           "note": "",
@@ -145288,7 +145517,7 @@
           "zenodo_url": "https://zenodo.org/records/25581500",
           "github_tag": "v4",
           "github_tag_url": "https://github.com/david44hello/paper_dual-mean-value-conjecture/tree/v4",
-          "hexagon_status": "QUEUED",
+          "hexagon_status": "MODERATION",
           "palomar_id": "",
           "platforms": {
             "mathfolio": {
@@ -145316,7 +145545,7 @@
             },
             "hexagon": {
               "present": false,
-              "status": "QUEUED",
+              "status": "MODERATION",
               "url": "https://hexagonmath.org/2611.01386",
               "id": "2611.01386",
               "version": "",
@@ -152753,7 +152982,7 @@
           "zenodo_url": "https://zenodo.org/records/25610588",
           "github_tag": "v7",
           "github_tag_url": "https://github.com/david44hello/paper_erdos-1974-distance-product/tree/v7",
-          "hexagon_status": "QUEUED",
+          "hexagon_status": "MODERATION",
           "palomar_id": "",
           "platforms": {
             "mathfolio": {
@@ -152781,7 +153010,7 @@
             },
             "hexagon": {
               "present": false,
-              "status": "QUEUED",
+              "status": "MODERATION",
               "url": "https://hexagonmath.org/2611.00700",
               "id": "2611.00700",
               "version": "",
