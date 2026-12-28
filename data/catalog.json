@@ -1,7 +1,7 @@
 {
   "site_name": "MathPreprints",
   "domain": "mathpreprints.org",
-  "generated_utc": "2026-12-28T01:27:10Z",
+  "generated_utc": "2026-12-28T01:38:03Z",
   "users": [
     {
       "username": "davegoel",
@@ -9,7 +9,7 @@
       "orcid": "0009-0008-7568-1943",
       "affiliation": "Independent",
       "hosting_mode": "hosted",
-      "paper_count": 569,
+      "paper_count": 570,
       "profile_path": "/u/davegoel/",
       "scholar_url": "https://scholar.google.com/citations?user=9O2t-MoAAAAJ",
       "arxiv_url": "https://arxiv.org/a/goel_d_2.html",
@@ -37,8 +37,172 @@
       "external_works": []
     }
   ],
-  "paper_count": 569,
+  "paper_count": 570,
   "papers": [
+    {
+      "master_id": "VHFKP.LKZPV",
+      "user": "davegoel",
+      "lifecycle_state": "ACTIVE",
+      "author": "Dave Goel",
+      "authors": [
+        {
+          "name": "Dave Goel",
+          "orcid": "0009-0008-7568-1943",
+          "handle": "davegoel"
+        }
+      ],
+      "orcid": "0009-0008-7568-1943",
+      "title": "Hollow Metal Spheres Can Keep Eddy Currents Alive Longer Than Solid Ones With the Same Amount of Metal",
+      "abstract": "When a magnetic field is switched off, the eddy currents in a nearby conductor die out, and the slowest mode sets the decay time. We prove that the solid ball is not the shape that holds them longest. Among nonmagnetic conductors with the same volume and the same uniform conductivity, every hollow spherical shell whose ratio of inner to outer radius is below $0.5446$ has a longer decay time than the ball, by at least $1.29$ percent at the ratio $0.3988$, and the ball is a strict local minimum among nearly spherical ellipsoids. No shape, however, gains more than a fixed factor: a nonmagnetic conductor of any shape and topology, with any conductivity of at most $\\sigma_{\\max}$, uniform or not, has a decay time of at most $2.5249$ times that of the solid ball with the same volume and conductivity $\\sigma_{\\max}$. The proofs treat the conductor together with its magnetic field in all of space, in the linear magnetoquasistatic approximation. The same framework gives four more groups of results. (1) The power that a nonmagnetic conductor absorbs from a source of fixed shape obeys a semicircle bound at every frequency and a sum rule over all frequencies that does not depend on the conductivity. This limits the efficiency of induction heating when coil and workpiece are nonmagnetic. (2) For a conducting shield, a weighted integral over all frequencies of the logarithm of the shielding factor, relative to its static value, is bounded above, as in the Bode–Fano limit for matching circuits. The thermal magnetic noise at distance $d$ from any nonmagnetic conductor at temperature $T$ has, in the classical model, a variance of at most $\\mu_0k_{\\mathrm B}T/(2\\pi d^3)$ in each direction, whatever the conductivity. (3) When a magnet moves over a layered nonmagnetic track of infinite width, lift and drag obey a semicircle bound, which fails for some tracks of finite width. The power per unit of lift has a floor, which is positive if the sheet conductance of the track is finite or if the wavenumbers of the field stay away from zero. Over a uniform half-space, a field that is a single harmonic along the motion and constant across it has a peak drag of exactly $\\varphi^{-5/2}$...",
+      "category": "Electromagnetism / Magnetoquasistatics / Continuum Electrodynamics / Mathematical Physics",
+      "discipline": "Physics & Science",
+      "latest_version": "MV1",
+      "version_count": 1,
+      "first_date": "2026-12-28T01:35:23Z",
+      "latest_date": "2026-12-28T01:35:23Z",
+      "published_date": "2026-12-28",
+      "pdf_url": "https://mathpreprints.org/VHFKP.LKZPV/v1.pdf",
+      "versions": [
+        {
+          "orig_version": "v1",
+          "version": "MV1",
+          "earliest_utc": "2026-12-28 01:35 UTC",
+          "earliest_utc_iso": "2026-12-28T01:35:23Z",
+          "earliest_source": "Zenodo",
+          "date": "2026-12-28",
+          "pdf_url": "https://mathpreprints.org/VHFKP.LKZPV/v1.pdf",
+          "lean4": false,
+          "lean4_status": "none",
+          "note": "",
+          "zenodo_record_id": "25701844",
+          "zenodo_url": "https://zenodo.org/records/25701844",
+          "github_tag": "",
+          "github_tag_url": "https://github.com/david44hello/paper_eddy_currents_in_three_dimensions",
+          "hexagon_status": "NONE",
+          "palomar_id": "",
+          "platforms": {
+            "mathfolio": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://mathpreprints.org/VHFKP.LKZPV/mv1/",
+              "utc": "2026-12-28 01:37 UTC",
+              "has_pdf": true
+            },
+            "github": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://github.com/david44hello/paper_eddy_currents_in_three_dimensions",
+              "tag": "",
+              "utc": ""
+            },
+            "zenodo": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://zenodo.org/records/25701844",
+              "record_id": "25701844",
+              "doi": "10.5281/zenodo.25701844",
+              "version": "v1",
+              "utc": "2026-12-28 01:35 UTC"
+            },
+            "hexagon": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "version": "",
+              "utc": ""
+            },
+            "palomar": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "utc": ""
+            }
+          },
+          "version_slug": "mv1",
+          "authors": [
+            {
+              "name": "Dave Goel",
+              "orcid": "0009-0008-7568-1943",
+              "handle": "davegoel"
+            }
+          ],
+          "pdf_sha256": "668fb74d6ec4ba9b9f2bce2e5521065ba2dee7219458652bee0534fedfb5bb12",
+          "pdf_bytes": 1002605,
+          "proofs": {
+            "has_proofs": true,
+            "sha256sums_url": "https://mathpreprints.org/VHFKP.LKZPV/proofs/v1/SHA256SUMS.txt",
+            "tsr_url": "https://mathpreprints.org/VHFKP.LKZPV/proofs/v1/eddy_currents_in_three_dimensions_v1.pdf.tsr",
+            "tsr_sums_url": "https://mathpreprints.org/VHFKP.LKZPV/proofs/v1/SHA256SUMS.txt.tsr",
+            "ots_url": "https://mathpreprints.org/VHFKP.LKZPV/proofs/v1/eddy_currents_in_three_dimensions_v1.pdf.ots",
+            "ots_sums_url": "https://mathpreprints.org/VHFKP.LKZPV/proofs/v1/SHA256SUMS.txt.ots",
+            "proof_doc_url": "https://mathpreprints.org/VHFKP.LKZPV/proofs/v1/TIMESTAMP_PROOF.md",
+            "github_timestamps_url": "https://github.com/david44hello/paper_eddy_currents_in_three_dimensions/tree/main/timestamps/v1",
+            "files": [
+              "SHA256SUMS.txt",
+              "SHA256SUMS.txt.ots",
+              "SHA256SUMS.txt.tsr",
+              "TIMESTAMP_PROOF.md",
+              "TIMESTAMP_PROOF.txt",
+              "eddy_currents_in_three_dimensions_v1.pdf.ots",
+              "eddy_currents_in_three_dimensions_v1.pdf.tsr"
+            ]
+          }
+        }
+      ],
+      "mirrors": {
+        "master": {
+          "version": "MV1",
+          "url": "https://mathfolio.org/VHFKP.LKZPV",
+          "status": "Master",
+          "pdf_url": "https://mathpreprints.org/VHFKP.LKZPV/v1.pdf"
+        },
+        "zenodo": {
+          "version": "MV1",
+          "doi": "10.5281/zenodo.25701843",
+          "record_id": "25701844",
+          "url": "https://doi.org/10.5281/zenodo.25701843",
+          "status": "Live (MV1)"
+        },
+        "github": {
+          "repo": "david44hello/paper_eddy_currents_in_three_dimensions",
+          "version": "MV1",
+          "tag": "MV1",
+          "url": "https://github.com/david44hello/paper_eddy_currents_in_three_dimensions",
+          "status": "Live (MV1)"
+        },
+        "hexagon": {
+          "id": "",
+          "version": "",
+          "url": "",
+          "status": "Not on Hexagon"
+        },
+        "palomar": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "arxiv": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "lean4": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "summary": "",
+          "url": ""
+        },
+        "lean": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "url": ""
+        }
+      }
+    },
     {
       "master_id": "SVFLQ.LWVST",
       "user": "davegoel",
@@ -147132,7 +147296,7 @@
           "earliest_utc_iso": "2026-12-23T22:15:17Z",
           "earliest_source": "Zenodo",
           "date": "2026-12-23",
-          "pdf_url": "https://zenodo.org/records/25582444/files/coset_csp_solvable_focused_v4.pdf",
+          "pdf_url": "https://mathpreprints.org/FPAKI.GLFVW/v4.pdf",
           "lean4": true,
           "lean4_status": "verified",
           "note": "",
@@ -147219,7 +147383,7 @@
           "earliest_utc_iso": "2026-12-20T15:48:40Z",
           "earliest_source": "Zenodo",
           "date": "2026-12-20",
-          "pdf_url": "https://zenodo.org/records/25455360/files/coset_csp_solvable_focused_v3.pdf",
+          "pdf_url": "https://mathpreprints.org/FPAKI.GLFVW/v3.pdf",
           "lean4": true,
           "lean4_status": "verified",
           "note": "",
@@ -147306,7 +147470,7 @@
           "earliest_utc_iso": "2026-12-04T17:24:50Z",
           "earliest_source": "Zenodo",
           "date": "2026-12-04",
-          "pdf_url": "https://zenodo.org/records/24839961/files/Goel_cohomological_k_consistency_decides_coset_csps_over_all_finite_solvable_groups.pdf",
+          "pdf_url": "https://mathpreprints.org/FPAKI.GLFVW/v2.11.pdf",
           "lean4": false,
           "lean4_status": "none",
           "note": "",
@@ -147448,7 +147612,7 @@
           "earliest_utc_iso": "2026-12-02T05:00:36Z",
           "earliest_source": "Zenodo",
           "date": "2026-12-02",
-          "pdf_url": "https://zenodo.org/records/24738346/files/Goel_cohomological_k_consistency_decides_coset_csps_over_all_finite_solvable_groups.pdf",
+          "pdf_url": "https://mathpreprints.org/FPAKI.GLFVW/v1.1.pdf",
           "lean4": false,
           "lean4_status": "none",
           "note": "",
