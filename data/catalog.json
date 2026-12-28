@@ -1,7 +1,7 @@
 {
   "site_name": "MathPreprints",
   "domain": "mathpreprints.org",
-  "generated_utc": "2026-12-28T00:34:50Z",
+  "generated_utc": "2026-12-28T00:47:01Z",
   "users": [
     {
       "username": "davegoel",
@@ -10490,16 +10490,87 @@
       ],
       "orcid": "0009-0008-7568-1943",
       "title": "Bosons and Fermions with a Weak Attraction of Long but Finite Range Can Jump in Density and, at Temperature Zero, Hold Themselves Together",
-      "abstract": "We prove that identical quantum particles, bosons or fermions, with a hard core and a weak attractive pair force of long but finite range have a transition of first order between a thin and a dense phase, at positive temperature and in the ground state, in two or more dimensions. Lieb proved in 1966 that the theory of van der Waals and Maxwell is exact for quantum particles in the limit of infinite range. We show that the transition is there at finite range: the pressure as a function of the chemical potential has a kink, and the free energy is exactly affine between two densities. This holds for almost every strength of the attraction for which the limit theory has a jump, if the range is long enough, depending on the strength. In the ground state more is true if there is no other attraction between the particles, for almost every strength of the attraction that is large enough. Then the thin phase is empty, and the particles form self-bound matter: they hold together without a container, and at pressure zero the density jumps from zero to a positive value. The lowest energy of N particles in the whole space is a negative volume term proportional to N plus a surface term that lies, for large N, between two positive constants times N^((d−1)/d), as in the drop model of nuclei, and there are bound clusters of arbitrarily large size. For bosons that are hard disks all these statements on the ground state hold for almost every strength of the attraction, however small, if the range is long enough. Nothing is assumed about the structure of the phases. They may be superfluid, normal or crystalline. The proof compares an equilibrium state with states that are glued together from pieces of independent copies of itself. The new step is a way to find the domains of a quantum state from the positions of the particles at a mean cost of kinetic energy that is at most a small constant times the mean volume of the walls between the domains. Lean source link (when available): https://github.com/david44hello/paper_quantum_van_der_waals_self_bound/tree/main/lean This work was done with the assistance of AI tools under the author's supervision and steer; the author takes full...",
+      "abstract": "We prove that identical quantum particles, bosons or fermions, in R^d (d >= 2) with a hard core and a weak attractive pair force of long but finite range (in Kac scaling) have a first-order transition between a thin and a dense phase, at positive temperature and in the ground state. Lieb proved in 1966 that at positive temperature the theory of van der Waals and Maxwell is exact for such quantum particles in the infinite-range limit. We show that this jump persists at finite range, at every fixed temperature T >= 0: for almost every attraction strength where the limit theory has a jump, and for long enough finite range (and with one fixed range across most of any closed bounded interval of such strengths), the pressure has a kink in the chemical potential and the free energy is affine between two densities. In the ground state, if there is no other attraction between the particles, for almost every strength of the attraction that is large enough (and for two-dimensional hard-disk bosons, for almost every positive strength), if the range is long enough, the thin phase is empty and the particles form self-bound matter: the density jumps from zero to a positive value at pressure zero. Then the N-particle ground-state energy in R^d is a negative volume term proportional to N plus a surface term between two positive constants times N^((d−1)/d) for large N, and bound clusters exist of arbitrarily large size. Nothing is assumed about the structure of the phases. The proof compares an equilibrium state with states glued from pieces of independent copies of itself, locating the domains by a smooth randomized position test whose mean kinetic cost is at most a small constant times the mean volume of the domain walls. Lean source link (when available): https://github.com/david44hello/paper_quantum_van_der_waals_self_bound/tree/main/lean This work was done with the assistance of AI tools under the author's supervision and steer; the author takes full responsibility for all contents (with machine-checked Lean 4 proofs linked where applicable).",
       "category": "Mathematics",
       "discipline": "Mathematics",
-      "latest_version": "MV2",
-      "version_count": 2,
+      "latest_version": "MV3",
+      "version_count": 3,
       "first_date": "2026-12-26T13:20:19Z",
-      "latest_date": "2026-12-27T10:00:21Z",
+      "latest_date": "2026-12-28T00:45:22Z",
       "published_date": "2026-12-26",
-      "pdf_url": "https://mathpreprints.org/DLDCR.KKLTR/v2.pdf",
+      "pdf_url": "https://mathpreprints.org/DLDCR.KKLTR/v3.pdf",
       "versions": [
+        {
+          "orig_version": "v3",
+          "version": "MV3",
+          "earliest_utc": "2026-12-28 00:45 UTC",
+          "earliest_utc_iso": "2026-12-28T00:45:22Z",
+          "earliest_source": "Zenodo",
+          "date": "2026-12-28",
+          "pdf_url": "https://mathpreprints.org/DLDCR.KKLTR/v3.pdf",
+          "lean4": true,
+          "lean4_status": "verified",
+          "note": "",
+          "zenodo_record_id": "25701117",
+          "zenodo_url": "https://zenodo.org/records/25701117",
+          "github_tag": "v3",
+          "github_tag_url": "https://github.com/david44hello/paper_quantum_van_der_waals_self_bound/tree/v3",
+          "hexagon_status": "QUEUED",
+          "palomar_id": "",
+          "platforms": {
+            "mathfolio": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://mathpreprints.org/DLDCR.KKLTR/mv3/",
+              "utc": "2026-12-28 00:45 UTC",
+              "has_pdf": true
+            },
+            "github": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://github.com/david44hello/paper_quantum_van_der_waals_self_bound/tree/v3",
+              "tag": "v3",
+              "utc": ""
+            },
+            "zenodo": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://zenodo.org/records/25701117",
+              "record_id": "25701117",
+              "doi": "10.5281/zenodo.25701117",
+              "version": "v3",
+              "utc": "2026-12-28 00:45 UTC"
+            },
+            "hexagon": {
+              "present": false,
+              "status": "QUEUED",
+              "url": "https://hexagonmath.org/2612.09221",
+              "id": "2612.09221",
+              "version": "",
+              "utc": ""
+            },
+            "palomar": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "utc": ""
+            }
+          },
+          "version_slug": "mv3",
+          "authors": [
+            {
+              "name": "Dave Goel",
+              "orcid": "0009-0008-7568-1943",
+              "handle": "davegoel"
+            }
+          ],
+          "pdf_sha256": "45dec5b1cb9c4d9014e3a8b4ee947fac2898b6902bcd213492c7735747de392b",
+          "pdf_bytes": 980784,
+          "proofs": {
+            "has_proofs": false
+          }
+        },
         {
           "orig_version": "v2",
           "version": "MV2",
@@ -10507,7 +10578,7 @@
           "earliest_utc_iso": "2026-12-27T10:00:21Z",
           "earliest_source": "Zenodo",
           "date": "2026-12-27",
-          "pdf_url": "https://mathpreprints.org/DLDCR.KKLTR/v2.pdf",
+          "pdf_url": "https://zenodo.org/records/25681821/files/quantum_van_der_waals_self_bound_v2.pdf",
           "lean4": true,
           "lean4_status": "verified",
           "note": "",
@@ -10594,7 +10665,7 @@
           "earliest_utc_iso": "2026-12-26T13:20:19Z",
           "earliest_source": "Zenodo",
           "date": "2026-12-26",
-          "pdf_url": "https://zenodo.org/records/25657239/files/quantum_van_der_waals_self_bound_v1.pdf",
+          "pdf_url": "https://mathpreprints.org/DLDCR.KKLTR/v1.pdf",
           "lean4": false,
           "lean4_status": "none",
           "note": "",
@@ -10677,24 +10748,24 @@
       ],
       "mirrors": {
         "master": {
-          "version": "MV2",
+          "version": "MV3",
           "url": "https://mathfolio.org/DLDCR.KKLTR",
           "status": "Master",
-          "pdf_url": "https://mathpreprints.org/DLDCR.KKLTR/v2.pdf"
+          "pdf_url": "https://mathpreprints.org/DLDCR.KKLTR/v3.pdf"
         },
         "zenodo": {
-          "version": "MV2",
+          "version": "MV3",
           "doi": "10.5281/zenodo.25657238",
-          "record_id": "25681821",
+          "record_id": "25701117",
           "url": "https://doi.org/10.5281/zenodo.25657238",
-          "status": "Live (MV2)"
+          "status": "Live (MV3)"
         },
         "github": {
           "repo": "david44hello/paper_quantum_van_der_waals_self_bound",
-          "version": "MV2",
-          "tag": "v2",
+          "version": "MV3",
+          "tag": "v3",
           "url": "https://github.com/david44hello/paper_quantum_van_der_waals_self_bound",
-          "status": "Live (MV2)"
+          "status": "Live (MV3)"
         },
         "hexagon": {
           "id": "2612.09221",
@@ -80058,16 +80129,103 @@
       ],
       "orcid": "0009-0008-7568-1943",
       "title": "Any Random Magnetic Field Lowers the 3D Ising Critical Temperature",
-      "abstract": "In three dimensions, a weak random magnetic field does not destroy the low-temperature ordered phase of the Ising ferromagnet, but its effect at and just below the pure critical temperature was open. We prove that independent random fields of any nonzero strength strictly lower the ordering temperature of the nearest-neighbour Ising model on the cubic lattice. For every nonconstant i.i.d. field law, with no symmetry, moment or smallness assumption, the disorder-averaged influence of the boundary decays exponentially, and the Gibbs measure is almost surely unique, throughout an open interval of inverse temperatures containing the pure critical point β_c. For symmetric unit-variance fields h_i = εg_i with ε small, the same exponential decay holds for 0 ≤ β − β_c ≤ cε². At β_c we identify the crossover scale R(ε) = ε^(−2/(3−2Δ)+o(1)), where Δ is the spin dimension of the critical three-dimensional Ising model: beyond a large multiple of this scale, the disorder-averaged boundary influence and both connected and disconnected correlations decay exponentially, while on a small fixed fraction of it the thermal and the disorder-induced block fluctuations stay of order one. We construct the infinite-volume three-dimensional continuum random-field Ising model as the universal joint scaling limit of the rescaled disorder and the random Gibbs measure. We also prove universal finite positive limits, in crossover units, for the connected and disconnected susceptibilities, both second-moment correlation lengths, the local overlap and the singular part of the quenched pressure; the pressure amplitude equals (3 − 2Δ)/6 times the overlap amplitude. The proofs use the recent construction of the critical three-dimensional Ising field.",
+      "abstract": "In three dimensions, a weak symmetric Gaussian random magnetic field preserves the low-temperature ordered phase of the Ising ferromagnet, while exponential decay at the pure critical temperature and a strict downward shift of the ordering threshold for fixed weak disorder remained open. We prove that any nonconstant i.i.d. real random field strictly lowers the ordering threshold of the nearest-neighbour Ising ferromagnet on Z^3. Without symmetry, moment, or smallness assumptions, for each beta in an open interval containing the pure critical point beta_c, the disorder-averaged boundary influence decays exponentially and the infinite-volume Gibbs measure is almost surely unique. For h_i = eps*g_i with g_i i.i.d., symmetric, and of unit variance, exponential decay holds (with decay constants that may depend on eps) for 0 < eps < eps_0 and 0 <= beta - beta_c <= c*eps^2 (c, eps_0 > 0 depending on the law of g_1). At beta_c, for these laws, we identify the crossover scale R(eps) = eps^(-2/(3-2*Delta)+o(1)) as eps -> 0 (Delta in (1/2, 3/4) the critical 3D Ising spin dimension), separating exponential screening above C*R(eps) from nonvanishing thermal and disorder-induced variances of normalized block spins at a small fixed fraction a*R(eps). On this scale we construct the universal infinite-volume 3D continuum random-field Ising model and prove universal finite positive limits, in crossover units, for the rescaled connected and disconnected susceptibilities, second-moment correlation lengths, local overlap, and singular quenched pressure deficit relative to the independent-spin pressure, whose amplitude equals (3 - 2*Delta)/6 times the overlap amplitude. The proofs use the recent construction of the critical three-dimensional Ising field.",
       "category": "math-ph — Mathematical Physics",
       "discipline": "Mathematics",
-      "latest_version": "MV3",
-      "version_count": 3,
+      "latest_version": "MV4",
+      "version_count": 4,
       "first_date": "2026-12-17T21:45:17Z",
-      "latest_date": "2026-12-24T02:04:16Z",
+      "latest_date": "2026-12-28T00:40:42Z",
       "published_date": "2026-12-17",
-      "pdf_url": "https://mathpreprints.org/CSBFS.NPPOP/v3.pdf",
+      "pdf_url": "https://mathpreprints.org/CSBFS.NPPOP/v4.pdf",
       "versions": [
+        {
+          "orig_version": "v4",
+          "version": "MV4",
+          "earliest_utc": "2026-12-28 00:40 UTC",
+          "earliest_utc_iso": "2026-12-28T00:40:42Z",
+          "earliest_source": "Zenodo",
+          "date": "2026-12-28",
+          "pdf_url": "https://mathpreprints.org/CSBFS.NPPOP/v4.pdf",
+          "lean4": true,
+          "lean4_status": "verified",
+          "note": "",
+          "zenodo_record_id": "25701083",
+          "zenodo_url": "https://zenodo.org/records/25701083",
+          "github_tag": "v4",
+          "github_tag_url": "https://github.com/david44hello/paper_3d-random-field-ising-tc-shift-continuum/tree/v4",
+          "hexagon_status": "QUEUED",
+          "palomar_id": "PALOMAR-2026-12-24-000018",
+          "platforms": {
+            "mathfolio": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://mathpreprints.org/CSBFS.NPPOP/mv4/",
+              "utc": "2026-12-28 00:40 UTC",
+              "has_pdf": true
+            },
+            "github": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://github.com/david44hello/paper_3d-random-field-ising-tc-shift-continuum/tree/v4",
+              "tag": "v4",
+              "utc": ""
+            },
+            "zenodo": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://zenodo.org/records/25701083",
+              "record_id": "25701083",
+              "doi": "10.5281/zenodo.25701083",
+              "version": "v4",
+              "utc": "2026-12-28 00:40 UTC"
+            },
+            "hexagon": {
+              "present": false,
+              "status": "QUEUED",
+              "url": "https://hexagonmath.org/2612.03684",
+              "id": "2612.03684",
+              "version": "",
+              "utc": ""
+            },
+            "palomar": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://palomar-registry.org/entry?id=PALOMAR-2026-12-24-000018",
+              "id": "PALOMAR-2026-12-24-000018",
+              "utc": ""
+            }
+          },
+          "version_slug": "mv4",
+          "authors": [
+            {
+              "name": "Dave Goel",
+              "orcid": "0009-0008-7568-1943",
+              "handle": "davegoel"
+            }
+          ],
+          "pdf_sha256": "e680b53154d5e52b285560a2e903fa5bc22460bc1c94719ebf7486c0b819355a",
+          "pdf_bytes": 837789,
+          "proofs": {
+            "has_proofs": true,
+            "sha256sums_url": "https://mathpreprints.org/CSBFS.NPPOP/proofs/v4/SHA256SUMS.txt",
+            "tsr_url": "https://mathpreprints.org/CSBFS.NPPOP/proofs/v4/3d_random_field_ising_tc_shift_continuum_v4.pdf.tsr",
+            "tsr_sums_url": "https://mathpreprints.org/CSBFS.NPPOP/proofs/v4/SHA256SUMS.txt.tsr",
+            "ots_url": "https://mathpreprints.org/CSBFS.NPPOP/proofs/v4/3d_random_field_ising_tc_shift_continuum_v4.pdf.ots",
+            "ots_sums_url": "https://mathpreprints.org/CSBFS.NPPOP/proofs/v4/SHA256SUMS.txt.ots",
+            "proof_doc_url": "https://mathpreprints.org/CSBFS.NPPOP/proofs/v4/TIMESTAMP_PROOF.md",
+            "github_timestamps_url": "https://github.com/david44hello/paper_3d-random-field-ising-tc-shift-continuum/tree/main/timestamps/v4",
+            "files": [
+              "3d_random_field_ising_tc_shift_continuum_v4.pdf.ots",
+              "3d_random_field_ising_tc_shift_continuum_v4.pdf.tsr",
+              "SHA256SUMS.txt",
+              "SHA256SUMS.txt.ots",
+              "SHA256SUMS.txt.tsr",
+              "TIMESTAMP_PROOF.md",
+              "TIMESTAMP_PROOF.txt"
+            ]
+          }
+        },
         {
           "orig_version": "v3",
           "version": "MV3",
@@ -80075,7 +80233,7 @@
           "earliest_utc_iso": "2026-12-24T02:04:16Z",
           "earliest_source": "Zenodo",
           "date": "2026-12-24",
-          "pdf_url": "https://mathpreprints.org/CSBFS.NPPOP/v3.pdf",
+          "pdf_url": "https://zenodo.org/records/25565878/files/3d_random_field_ising_tc_shift_continuum_v3.pdf",
           "lean4": true,
           "lean4_status": "verified",
           "note": "",
@@ -80249,7 +80407,7 @@
           "earliest_utc_iso": "2026-12-17T21:45:17Z",
           "earliest_source": "Zenodo",
           "date": "2026-12-17",
-          "pdf_url": "https://zenodo.org/records/25349127/files/paper_181_v1_bb8008bb.pdf",
+          "pdf_url": "https://mathpreprints.org/CSBFS.NPPOP/v1.pdf",
           "lean4": false,
           "lean4_status": "none",
           "note": "",
@@ -80326,24 +80484,24 @@
       ],
       "mirrors": {
         "master": {
-          "version": "MV3",
+          "version": "MV4",
           "url": "https://mathfolio.org/CSBFS.NPPOP",
           "status": "Master",
-          "pdf_url": "https://mathpreprints.org/CSBFS.NPPOP/v3.pdf"
+          "pdf_url": "https://mathpreprints.org/CSBFS.NPPOP/v4.pdf"
         },
         "zenodo": {
-          "version": "MV3",
+          "version": "MV4",
           "doi": "10.5281/zenodo.25349126",
-          "record_id": "25565878",
+          "record_id": "25701083",
           "url": "https://doi.org/10.5281/zenodo.25349126",
-          "status": "Live (MV3)"
+          "status": "Live (MV4)"
         },
         "github": {
           "repo": "david44hello/paper_3d-random-field-ising-tc-shift-continuum",
-          "version": "MV3",
-          "tag": "v3",
+          "version": "MV4",
+          "tag": "v4",
           "url": "https://github.com/david44hello/paper_3d-random-field-ising-tc-shift-continuum",
-          "status": "Live (MV3)"
+          "status": "Live (MV4)"
         },
         "hexagon": {
           "id": "2612.03684",
