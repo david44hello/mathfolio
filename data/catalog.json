@@ -1,7 +1,7 @@
 {
   "site_name": "MathPreprints",
   "domain": "mathpreprints.org",
-  "generated_utc": "2026-12-28T01:06:03Z",
+  "generated_utc": "2026-12-28T01:27:10Z",
   "users": [
     {
       "username": "davegoel",
@@ -9,7 +9,7 @@
       "orcid": "0009-0008-7568-1943",
       "affiliation": "Independent",
       "hosting_mode": "hosted",
-      "paper_count": 568,
+      "paper_count": 569,
       "profile_path": "/u/davegoel/",
       "scholar_url": "https://scholar.google.com/citations?user=9O2t-MoAAAAJ",
       "arxiv_url": "https://arxiv.org/a/goel_d_2.html",
@@ -37,7 +37,7 @@
       "external_works": []
     }
   ],
-  "paper_count": 568,
+  "paper_count": 569,
   "papers": [
     {
       "master_id": "SVFLQ.LWVST",
@@ -21020,13 +21020,13 @@
           "date": "2026-12-27",
           "pdf_url": "https://mathpreprints.org/HJXHM.JJGFK/v3.pdf",
           "lean4": true,
-          "lean4_status": "partial",
+          "lean4_status": "verified",
           "note": "",
           "zenodo_record_id": "25697063",
           "zenodo_url": "https://zenodo.org/records/25697063",
           "github_tag": "v3",
           "github_tag_url": "https://github.com/david44hello/paper_3d_pipe_poiseuille_stability/tree/v3",
-          "hexagon_status": "QUEUED",
+          "hexagon_status": "MODERATION",
           "palomar_id": "",
           "platforms": {
             "mathfolio": {
@@ -21054,7 +21054,7 @@
             },
             "hexagon": {
               "present": false,
-              "status": "QUEUED",
+              "status": "MODERATION",
               "url": "",
               "id": "",
               "version": "",
@@ -21311,16 +21311,16 @@
           "status": ""
         },
         "lean4": {
-          "status": "PARTIAL",
-          "verified": false,
-          "label": "Lean 4 (partial)",
-          "summary": "Partial Lean 4 companion (selected steps; see paper footnote)",
+          "status": "VERIFIED",
+          "verified": true,
+          "label": "Lean 4",
+          "summary": "Lean 4 verified (3 checked statements)",
           "url": "https://github.com/david44hello/paper_3d_pipe_poiseuille_stability"
         },
         "lean": {
-          "status": "PARTIAL",
-          "verified": false,
-          "label": "Partial Lean 4 companion (selected steps; see paper footnote)",
+          "status": "VERIFIED",
+          "verified": true,
+          "label": "Lean 4 verified (3 checked statements)",
           "url": "https://github.com/david44hello/paper_3d_pipe_poiseuille_stability"
         }
       }
@@ -53755,7 +53755,7 @@
           "earliest_utc_iso": "2026-12-20T05:45:11Z",
           "earliest_source": "Zenodo",
           "date": "2026-12-20",
-          "pdf_url": "https://mathpreprints.org/THEHV.YVLNI/v1.pdf",
+          "pdf_url": "https://zenodo.org/records/25439878/files/paper_182_v1.pdf",
           "lean4": false,
           "lean4_status": "none",
           "note": "",
@@ -102890,17 +102890,104 @@
         }
       ],
       "orcid": "0009-0008-7568-1943",
-      "title": "Real Proteins Defy Every Single-Score Curve, and Foundation Models Flatten Three-Way Interactions",
+      "title": "Low-Order Global Epistasis Fails in Real Proteins, and Foundation Models Flatten Three-Way Interactions",
       "abstract": "We prove an exact weighted-minimax duality theorem determining when any finite mutational dataset, with arbitrary missing variants and positive uncertainties, cannot be represented as any order-≤ k scalar latent function composed with any non-decreasing link. The smallest normalized worst-case residual equals the largest bottleneck separation of an order-k balanced cycle and is attained by a sparse positive-integer-weighted certificate computable via linear programming and bipartite matching. On four experimental atlases, matched controls yield zero false positives, while real data certify 4,839 nominal-Poisson three-way GB1 cubes (Z ≥ 6.90), a coupled-swap cycle (Z = 43.00), held-out replicate validation in 3/4 assays (Z = 9.26–16.14), long-range 3D contact enrichment in sign-epistasis-free GB1 pairs (adjusted odds ratio 4.25), and 261/523 folding matrices across 184 domains. Three protein models (ProteinMPNN, ESM-2 650M/3B) flatten 99.5%–100% of the top 200 cubes (0/200 preserved; 0/37 disjoint, p = 2.60 × 10^-4), and all nine scalar heads of ProteinMPNN, Boltz-2, and Evo 2 7B flatten the top 33.75σ GB1 triad.",
       "category": "math.OC — Optimization and Control",
       "discipline": "Physics & Science",
-      "latest_version": "MV2",
-      "version_count": 2,
+      "latest_version": "MV3",
+      "version_count": 3,
       "first_date": "2026-12-15T06:37:13Z",
-      "latest_date": "2026-12-26T02:10:20Z",
+      "latest_date": "2026-12-28T01:23:44Z",
       "published_date": "2026-12-15",
-      "pdf_url": "https://mathpreprints.org/TNQMR.JQRMJ/v2.pdf",
+      "pdf_url": "https://mathpreprints.org/TNQMR.JQRMJ/v3.pdf",
       "versions": [
+        {
+          "orig_version": "v3",
+          "version": "MV3",
+          "earliest_utc": "2026-12-28 01:23 UTC",
+          "earliest_utc_iso": "2026-12-28T01:23:44Z",
+          "earliest_source": "Zenodo",
+          "date": "2026-12-28",
+          "pdf_url": "https://mathpreprints.org/TNQMR.JQRMJ/v3.pdf",
+          "lean4": true,
+          "lean4_status": "verified",
+          "note": "",
+          "zenodo_record_id": "25701523",
+          "zenodo_url": "https://zenodo.org/records/25701523",
+          "github_tag": "v3",
+          "github_tag_url": "https://github.com/david44hello/paper_protein-epistasis-duality/tree/v3",
+          "hexagon_status": "MODERATION",
+          "palomar_id": "",
+          "platforms": {
+            "mathfolio": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://mathpreprints.org/TNQMR.JQRMJ/mv3/",
+              "utc": "2026-12-28 01:23 UTC",
+              "has_pdf": true
+            },
+            "github": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://github.com/david44hello/paper_protein-epistasis-duality/tree/v3",
+              "tag": "v3",
+              "utc": ""
+            },
+            "zenodo": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://zenodo.org/records/25701523",
+              "record_id": "25701523",
+              "doi": "10.5281/zenodo.25701523",
+              "version": "v3",
+              "utc": "2026-12-28 01:23 UTC"
+            },
+            "hexagon": {
+              "present": false,
+              "status": "MODERATION",
+              "url": "https://hexagonmath.org/2612.02271",
+              "id": "2612.02271",
+              "version": "",
+              "utc": ""
+            },
+            "palomar": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "utc": ""
+            }
+          },
+          "version_slug": "mv3",
+          "authors": [
+            {
+              "name": "Dave Goel",
+              "orcid": "0009-0008-7568-1943",
+              "handle": "davegoel"
+            }
+          ],
+          "pdf_sha256": "4ac4150a17c2c1b4ab862e04e48b4e0ef54a1fcff56cb51cb4a6771488764b6d",
+          "pdf_bytes": 870368,
+          "proofs": {
+            "has_proofs": true,
+            "sha256sums_url": "https://mathpreprints.org/TNQMR.JQRMJ/proofs/v3/SHA256SUMS.txt",
+            "tsr_url": "https://mathpreprints.org/TNQMR.JQRMJ/proofs/v3/protein_epistasis_duality_v3.pdf.tsr",
+            "tsr_sums_url": "https://mathpreprints.org/TNQMR.JQRMJ/proofs/v3/SHA256SUMS.txt.tsr",
+            "ots_url": "https://mathpreprints.org/TNQMR.JQRMJ/proofs/v3/protein_epistasis_duality_v3.pdf.ots",
+            "ots_sums_url": "https://mathpreprints.org/TNQMR.JQRMJ/proofs/v3/SHA256SUMS.txt.ots",
+            "proof_doc_url": "https://mathpreprints.org/TNQMR.JQRMJ/proofs/v3/TIMESTAMP_PROOF.md",
+            "github_timestamps_url": "https://github.com/david44hello/paper_protein-epistasis-duality/tree/main/timestamps/v3",
+            "files": [
+              "SHA256SUMS.txt",
+              "SHA256SUMS.txt.ots",
+              "SHA256SUMS.txt.tsr",
+              "TIMESTAMP_PROOF.md",
+              "TIMESTAMP_PROOF.txt",
+              "protein_epistasis_duality_v3.pdf.ots",
+              "protein_epistasis_duality_v3.pdf.tsr"
+            ]
+          }
+        },
         {
           "orig_version": "v2",
           "version": "MV2",
@@ -102908,7 +102995,7 @@
           "earliest_utc_iso": "2026-12-26T02:10:20Z",
           "earliest_source": "Zenodo",
           "date": "2026-12-26",
-          "pdf_url": "https://mathpreprints.org/TNQMR.JQRMJ/v2.pdf",
+          "pdf_url": "https://zenodo.org/records/25644949/files/protein_epistasis_duality_v2.pdf",
           "lean4": true,
           "lean4_status": "verified",
           "note": "",
@@ -103062,24 +103149,24 @@
       ],
       "mirrors": {
         "master": {
-          "version": "MV2",
+          "version": "MV3",
           "url": "https://mathfolio.org/TNQMR.JQRMJ",
           "status": "Master",
-          "pdf_url": "https://mathpreprints.org/TNQMR.JQRMJ/v2.pdf"
+          "pdf_url": "https://mathpreprints.org/TNQMR.JQRMJ/v3.pdf"
         },
         "zenodo": {
-          "version": "MV2",
+          "version": "MV3",
           "doi": "10.5281/zenodo.25225618",
-          "record_id": "25644949",
+          "record_id": "25701523",
           "url": "https://doi.org/10.5281/zenodo.25225618",
-          "status": "Live (MV2)"
+          "status": "Live (MV3)"
         },
         "github": {
           "repo": "david44hello/paper_protein-epistasis-duality",
-          "version": "MV2",
-          "tag": "v2",
+          "version": "MV3",
+          "tag": "v3",
           "url": "https://github.com/david44hello/paper_protein-epistasis-duality",
-          "status": "Live (MV2)"
+          "status": "Live (MV3)"
         },
         "hexagon": {
           "id": "2612.02271",
@@ -146924,6 +147011,557 @@
           "verified": false,
           "label": "Partial Lean 4 companion (selected steps; see paper footnote)",
           "url": "https://github.com/david44hello/paper_proof-hierarchy-separations"
+        }
+      }
+    },
+    {
+      "master_id": "FPAKI.GLFVW",
+      "user": "davegoel",
+      "lifecycle_state": "ACTIVE",
+      "author": "Dave Goel",
+      "authors": [
+        {
+          "name": "Dave Goel",
+          "orcid": "0009-0008-7568-1943",
+          "handle": "davegoel"
+        }
+      ],
+      "orcid": "0009-0008-7568-1943",
+      "title": "Cohomological k-Consistency Decides Coset CSPs over All Finite Solvable Groups",
+      "abstract": "Bulatov and Zhuk proved that every finite-domain constraint satisfaction problem (CSP) is either solvable in polynomial time or NP-complete. A central open question since then is whether a single, simple, uniform polynomial-time algorithm solves all tractable CSPs. Coset CSPs over finite groups are a key test case: recent results rule out the major competing linear and affine hierarchies there. Ó Conghaile's cohomological k-consistency (Cohk) is a leading remaining candidate, previously established only for abelian groups, nilpotent groups, and a restricted solvable subclass. We prove that Cohk decides every coset CSP over any finite family of finite solvable groups, with a constant k depending only on the groups and the constraint arity, not on the instance. The proof does not use the Classification of Finite Simple Groups. Together with prior lower bounds, it separates Cohk from non-singleton saturated affine consistency on every non-nilpotent solvable group. An expanded version extends this result to sporadic simple groups, exceptional groups of Lie type, and classical and alternating groups of low dimension and degree.",
+      "category": "cs.CC — Computational Complexity",
+      "discipline": "Mathematics",
+      "latest_version": "MV6",
+      "version_count": 6,
+      "first_date": "2026-12-02T05:00:36Z",
+      "latest_date": "2026-12-24T21:50:11Z",
+      "published_date": "2026-12-02",
+      "pdf_url": "https://mathpreprints.org/FPAKI.GLFVW/v5.pdf",
+      "versions": [
+        {
+          "orig_version": "v5",
+          "version": "MV6",
+          "earliest_utc": "2026-12-24 21:50 UTC",
+          "earliest_utc_iso": "2026-12-24T21:50:11Z",
+          "earliest_source": "Zenodo",
+          "date": "2026-12-24",
+          "pdf_url": "https://mathpreprints.org/FPAKI.GLFVW/v5.pdf",
+          "lean4": true,
+          "lean4_status": "verified",
+          "note": "",
+          "zenodo_record_id": "25614737",
+          "zenodo_url": "https://zenodo.org/records/25614737",
+          "github_tag": "v5",
+          "github_tag_url": "https://github.com/david44hello/paper_cohomological-k-consistency-group-csps/tree/v5",
+          "hexagon_status": "MODERATION",
+          "palomar_id": "",
+          "platforms": {
+            "mathfolio": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://mathpreprints.org/FPAKI.GLFVW/mv6/",
+              "utc": "2026-12-24 21:50 UTC",
+              "has_pdf": true
+            },
+            "github": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://github.com/david44hello/paper_cohomological-k-consistency-group-csps/tree/v5",
+              "tag": "v5",
+              "utc": ""
+            },
+            "zenodo": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://zenodo.org/records/25614737",
+              "record_id": "25614737",
+              "doi": "10.5281/zenodo.25614737",
+              "version": "v5",
+              "utc": "2026-12-24 21:50 UTC"
+            },
+            "hexagon": {
+              "present": false,
+              "status": "MODERATION",
+              "url": "https://hexagonmath.org/2612.00186",
+              "id": "2612.00186",
+              "version": "",
+              "utc": ""
+            },
+            "palomar": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "utc": ""
+            }
+          },
+          "version_slug": "mv6",
+          "authors": [
+            {
+              "name": "Dave Goel",
+              "orcid": "0009-0008-7568-1943",
+              "handle": "davegoel"
+            }
+          ],
+          "pdf_sha256": "47297710ccbbc9312b37a71a9d49d15ca615d9df503f35a1d386f83bbfa94fbc",
+          "pdf_bytes": 787117,
+          "proofs": {
+            "has_proofs": true,
+            "sha256sums_url": "https://mathpreprints.org/FPAKI.GLFVW/proofs/v5/SHA256SUMS.txt",
+            "tsr_url": "https://mathpreprints.org/FPAKI.GLFVW/proofs/v5/coset_csp_solvable_focused_v5.pdf.tsr",
+            "tsr_sums_url": "https://mathpreprints.org/FPAKI.GLFVW/proofs/v5/SHA256SUMS.txt.tsr",
+            "ots_url": "https://mathpreprints.org/FPAKI.GLFVW/proofs/v5/coset_csp_solvable_focused_v5.pdf.ots",
+            "ots_sums_url": "https://mathpreprints.org/FPAKI.GLFVW/proofs/v5/SHA256SUMS.txt.ots",
+            "proof_doc_url": "https://mathpreprints.org/FPAKI.GLFVW/proofs/v5/TIMESTAMP_PROOF.md",
+            "github_timestamps_url": "https://github.com/david44hello/paper_cohomological-k-consistency-group-csps/tree/main/timestamps/v5",
+            "files": [
+              "SHA256SUMS.txt",
+              "SHA256SUMS.txt.ots",
+              "SHA256SUMS.txt.tsr",
+              "TIMESTAMP_PROOF.md",
+              "TIMESTAMP_PROOF.txt",
+              "coset_csp_solvable_focused_v5.pdf.ots",
+              "coset_csp_solvable_focused_v5.pdf.tsr"
+            ]
+          }
+        },
+        {
+          "orig_version": "v4",
+          "version": "MV5",
+          "earliest_utc": "2026-12-23 22:15 UTC",
+          "earliest_utc_iso": "2026-12-23T22:15:17Z",
+          "earliest_source": "Zenodo",
+          "date": "2026-12-23",
+          "pdf_url": "https://zenodo.org/records/25582444/files/coset_csp_solvable_focused_v4.pdf",
+          "lean4": true,
+          "lean4_status": "verified",
+          "note": "",
+          "zenodo_record_id": "25582444",
+          "zenodo_url": "https://zenodo.org/records/25582444",
+          "github_tag": "v4",
+          "github_tag_url": "https://github.com/david44hello/paper_cohomological-k-consistency-group-csps/tree/v4",
+          "hexagon_status": "LIVE",
+          "palomar_id": "PALOMAR-2026-12-03-000068",
+          "platforms": {
+            "mathfolio": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://mathpreprints.org/FPAKI.GLFVW/mv5/",
+              "utc": "2026-12-23 22:15 UTC",
+              "has_pdf": true
+            },
+            "github": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://github.com/david44hello/paper_cohomological-k-consistency-group-csps/tree/v4",
+              "tag": "v4",
+              "utc": ""
+            },
+            "zenodo": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://zenodo.org/records/25582444",
+              "record_id": "25582444",
+              "doi": "10.5281/zenodo.25582444",
+              "version": "v4",
+              "utc": "2026-12-23 22:15 UTC"
+            },
+            "hexagon": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://hexagonmath.org/2612.00186",
+              "id": "2612.00186",
+              "version": "",
+              "utc": "2026-12-24 11:00 UTC"
+            },
+            "palomar": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://palomar-registry.org/entry?id=PALOMAR-2026-12-03-000068",
+              "id": "PALOMAR-2026-12-03-000068",
+              "utc": ""
+            }
+          },
+          "version_slug": "mv5",
+          "authors": [
+            {
+              "name": "Dave Goel",
+              "orcid": "0009-0008-7568-1943",
+              "handle": "davegoel"
+            }
+          ],
+          "pdf_sha256": "b2298890bc5e21ac3abe9840c81ce5cc5e695382f950d41b7a5e72718d38c20b",
+          "pdf_bytes": 813115,
+          "proofs": {
+            "has_proofs": true,
+            "sha256sums_url": "https://mathpreprints.org/FPAKI.GLFVW/proofs/v4/SHA256SUMS.txt",
+            "tsr_url": "https://mathpreprints.org/FPAKI.GLFVW/proofs/v4/coset_csp_solvable_focused_v4.pdf.tsr",
+            "tsr_sums_url": "https://mathpreprints.org/FPAKI.GLFVW/proofs/v4/SHA256SUMS.txt.tsr",
+            "ots_url": "https://mathpreprints.org/FPAKI.GLFVW/proofs/v4/coset_csp_solvable_focused_v4.pdf.ots",
+            "ots_sums_url": "https://mathpreprints.org/FPAKI.GLFVW/proofs/v4/SHA256SUMS.txt.ots",
+            "proof_doc_url": "https://mathpreprints.org/FPAKI.GLFVW/proofs/v4/TIMESTAMP_PROOF.md",
+            "github_timestamps_url": "https://github.com/david44hello/paper_cohomological-k-consistency-group-csps/tree/main/timestamps/v4",
+            "files": [
+              "SHA256SUMS.txt",
+              "SHA256SUMS.txt.ots",
+              "SHA256SUMS.txt.tsr",
+              "TIMESTAMP_PROOF.md",
+              "TIMESTAMP_PROOF.txt",
+              "coset_csp_solvable_focused_v4.pdf.ots",
+              "coset_csp_solvable_focused_v4.pdf.tsr"
+            ]
+          }
+        },
+        {
+          "orig_version": "v3",
+          "version": "MV4",
+          "earliest_utc": "2026-12-20 15:48 UTC",
+          "earliest_utc_iso": "2026-12-20T15:48:40Z",
+          "earliest_source": "Zenodo",
+          "date": "2026-12-20",
+          "pdf_url": "https://zenodo.org/records/25455360/files/coset_csp_solvable_focused_v3.pdf",
+          "lean4": true,
+          "lean4_status": "verified",
+          "note": "",
+          "zenodo_record_id": "25455360",
+          "zenodo_url": "https://zenodo.org/records/25455360",
+          "github_tag": "v3",
+          "github_tag_url": "https://github.com/david44hello/paper_cohomological-k-consistency-group-csps/tree/v3",
+          "hexagon_status": "NONE",
+          "palomar_id": "PALOMAR-2026-12-03-000068",
+          "platforms": {
+            "mathfolio": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://mathpreprints.org/FPAKI.GLFVW/mv4/",
+              "utc": "2026-12-21 23:22 UTC",
+              "has_pdf": true
+            },
+            "github": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://github.com/david44hello/paper_cohomological-k-consistency-group-csps/tree/v3",
+              "tag": "v3",
+              "utc": ""
+            },
+            "zenodo": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://zenodo.org/records/25455360",
+              "record_id": "25455360",
+              "doi": "10.5281/zenodo.25455360",
+              "version": "v3",
+              "utc": "2026-12-20 15:48 UTC"
+            },
+            "hexagon": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "version": "",
+              "utc": ""
+            },
+            "palomar": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://palomar-registry.org/entry?id=PALOMAR-2026-12-03-000068",
+              "id": "PALOMAR-2026-12-03-000068",
+              "utc": ""
+            }
+          },
+          "version_slug": "mv4",
+          "authors": [
+            {
+              "name": "Dave Goel",
+              "orcid": "0009-0008-7568-1943",
+              "handle": "davegoel"
+            }
+          ],
+          "pdf_sha256": "96b8727e041f4178bc278637c2a2d39e3a6ece3e1cbddb76039d0ee5f29cc035",
+          "pdf_bytes": 783353,
+          "proofs": {
+            "has_proofs": true,
+            "sha256sums_url": "https://mathpreprints.org/FPAKI.GLFVW/proofs/v3/SHA256SUMS.txt",
+            "tsr_url": "https://mathpreprints.org/FPAKI.GLFVW/proofs/v3/coset_csp_solvable_focused_v3.pdf.tsr",
+            "tsr_sums_url": "https://mathpreprints.org/FPAKI.GLFVW/proofs/v3/SHA256SUMS.txt.tsr",
+            "ots_url": "https://mathpreprints.org/FPAKI.GLFVW/proofs/v3/coset_csp_solvable_focused_v3.pdf.ots",
+            "ots_sums_url": "https://mathpreprints.org/FPAKI.GLFVW/proofs/v3/SHA256SUMS.txt.ots",
+            "proof_doc_url": "https://mathpreprints.org/FPAKI.GLFVW/proofs/v3/TIMESTAMP_PROOF.md",
+            "github_timestamps_url": "https://github.com/david44hello/paper_cohomological-k-consistency-group-csps/tree/main/timestamps/v3",
+            "files": [
+              "SHA256SUMS.txt",
+              "SHA256SUMS.txt.ots",
+              "SHA256SUMS.txt.tsr",
+              "TIMESTAMP_PROOF.md",
+              "TIMESTAMP_PROOF.txt",
+              "coset_csp_solvable_focused_v3.pdf.ots",
+              "coset_csp_solvable_focused_v3.pdf.tsr"
+            ]
+          }
+        },
+        {
+          "orig_version": "v2.11",
+          "version": "MV3",
+          "earliest_utc": "2026-12-04 17:24 UTC",
+          "earliest_utc_iso": "2026-12-04T17:24:50Z",
+          "earliest_source": "Zenodo",
+          "date": "2026-12-04",
+          "pdf_url": "https://zenodo.org/records/24839961/files/Goel_cohomological_k_consistency_decides_coset_csps_over_all_finite_solvable_groups.pdf",
+          "lean4": false,
+          "lean4_status": "none",
+          "note": "",
+          "zenodo_record_id": "24839961",
+          "zenodo_url": "https://zenodo.org/records/24839961",
+          "github_tag": "",
+          "github_tag_url": "",
+          "hexagon_status": "NONE",
+          "palomar_id": "",
+          "platforms": {
+            "mathfolio": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://mathpreprints.org/FPAKI.GLFVW/mv3/",
+              "utc": "2026-12-21 23:22 UTC",
+              "has_pdf": true
+            },
+            "github": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "tag": "",
+              "utc": ""
+            },
+            "zenodo": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://zenodo.org/records/24839961",
+              "record_id": "24839961",
+              "doi": "10.5281/zenodo.24839961",
+              "version": "2.11",
+              "utc": "2026-12-04 17:24 UTC"
+            },
+            "hexagon": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "version": "",
+              "utc": ""
+            },
+            "palomar": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "utc": ""
+            }
+          },
+          "version_slug": "mv3",
+          "authors": [
+            {
+              "name": "Dave Goel",
+              "orcid": "0009-0008-7568-1943",
+              "handle": "davegoel"
+            }
+          ],
+          "pdf_sha256": "3b118c1762d3d217f0919f47ac9201b79db3732ebe9aecc6b6d68cdb79f85998",
+          "pdf_bytes": 783633,
+          "proofs": {
+            "has_proofs": false
+          }
+        },
+        {
+          "orig_version": "v2",
+          "version": "MV2",
+          "earliest_utc": "2026-12-02 20:52 UTC",
+          "earliest_utc_iso": "2026-12-02T20:52:30Z",
+          "earliest_source": "Zenodo",
+          "date": "2026-12-02",
+          "pdf_url": "https://mathpreprints.org/FPAKI.GLFVW/v2.pdf",
+          "lean4": false,
+          "lean4_status": "none",
+          "note": "",
+          "zenodo_record_id": "24761289",
+          "zenodo_url": "https://zenodo.org/records/24761289",
+          "github_tag": "v2.00",
+          "github_tag_url": "https://github.com/david44hello/paper_cohomological-k-consistency-group-csps/tree/v2.00",
+          "hexagon_status": "NONE",
+          "palomar_id": "",
+          "platforms": {
+            "mathfolio": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://mathpreprints.org/FPAKI.GLFVW/mv2/",
+              "utc": "2026-12-21 23:22 UTC",
+              "has_pdf": true
+            },
+            "github": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://github.com/david44hello/paper_cohomological-k-consistency-group-csps/tree/v2.00",
+              "tag": "v2.00",
+              "utc": ""
+            },
+            "zenodo": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://zenodo.org/records/24761289",
+              "record_id": "24761289",
+              "doi": "10.5281/zenodo.24761289",
+              "version": "2.00",
+              "utc": "2026-12-02 20:52 UTC"
+            },
+            "hexagon": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "version": "",
+              "utc": ""
+            },
+            "palomar": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "utc": ""
+            }
+          },
+          "version_slug": "mv2",
+          "authors": [
+            {
+              "name": "Dave Goel",
+              "orcid": "0009-0008-7568-1943",
+              "handle": "davegoel"
+            }
+          ],
+          "pdf_sha256": "c4a89adc5876fac8c35d387be2fb24f723cdcc6d45e8e3f5c6ac7f62dbcad224",
+          "pdf_bytes": 1239049,
+          "proofs": {
+            "has_proofs": false
+          }
+        },
+        {
+          "orig_version": "v1.1",
+          "version": "MV1",
+          "earliest_utc": "2026-12-02 05:00 UTC",
+          "earliest_utc_iso": "2026-12-02T05:00:36Z",
+          "earliest_source": "Zenodo",
+          "date": "2026-12-02",
+          "pdf_url": "https://zenodo.org/records/24738346/files/Goel_cohomological_k_consistency_decides_coset_csps_over_all_finite_solvable_groups.pdf",
+          "lean4": false,
+          "lean4_status": "none",
+          "note": "",
+          "zenodo_record_id": "24738346",
+          "zenodo_url": "https://zenodo.org/records/24738346",
+          "github_tag": "",
+          "github_tag_url": "",
+          "hexagon_status": "NONE",
+          "palomar_id": "",
+          "platforms": {
+            "mathfolio": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://mathpreprints.org/FPAKI.GLFVW/mv1/",
+              "utc": "2026-12-21 23:22 UTC",
+              "has_pdf": true
+            },
+            "github": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "tag": "",
+              "utc": ""
+            },
+            "zenodo": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://zenodo.org/records/24738346",
+              "record_id": "24738346",
+              "doi": "10.5281/zenodo.24738346",
+              "version": "1.01",
+              "utc": "2026-12-02 05:00 UTC"
+            },
+            "hexagon": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "version": "",
+              "utc": ""
+            },
+            "palomar": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "utc": ""
+            }
+          },
+          "version_slug": "mv1",
+          "authors": [
+            {
+              "name": "Dave Goel",
+              "orcid": "0009-0008-7568-1943",
+              "handle": "davegoel"
+            }
+          ],
+          "pdf_sha256": "5c30aa8b02cbd1fe0f7cd9aba3122f52a9dcc4173ea25ed5d930c0844e1d5d8e",
+          "pdf_bytes": 805391,
+          "proofs": {
+            "has_proofs": false
+          }
+        }
+      ],
+      "mirrors": {
+        "master": {
+          "version": "MV6",
+          "url": "https://mathfolio.org/FPAKI.GLFVW",
+          "status": "Master",
+          "pdf_url": "https://mathpreprints.org/FPAKI.GLFVW/v5.pdf"
+        },
+        "zenodo": {
+          "version": "MV6",
+          "doi": "10.5281/zenodo.24738345",
+          "record_id": "25614737",
+          "url": "https://doi.org/10.5281/zenodo.24738345",
+          "status": "Live (MV6)"
+        },
+        "github": {
+          "repo": "david44hello/paper_cohomological-k-consistency-group-csps",
+          "version": "MV6",
+          "tag": "v5",
+          "url": "https://github.com/david44hello/paper_cohomological-k-consistency-group-csps",
+          "status": "Live (MV6)"
+        },
+        "hexagon": {
+          "id": "2612.00186",
+          "version": "MV5",
+          "url": "https://hexagonmath.org/2612.00186",
+          "status": "Live (MV5)"
+        },
+        "palomar": {
+          "id": "PALOMAR-2026-12-03-000068",
+          "url": "https://palomar-registry.org/entry?id=PALOMAR-2026-12-03-000068",
+          "status": "Live (PALOMAR-2026-12-03-000068)"
+        },
+        "arxiv": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "lean4": {
+          "status": "VERIFIED",
+          "verified": true,
+          "label": "Lean 4",
+          "summary": "Lean 4 verified (23 checked statements)",
+          "url": "https://github.com/david44hello/paper_cohomological-k-consistency-group-csps"
+        },
+        "lean": {
+          "status": "VERIFIED",
+          "verified": true,
+          "label": "Lean 4 verified (23 checked statements)",
+          "url": "https://github.com/david44hello/paper_cohomological-k-consistency-group-csps"
         }
       }
     },
