@@ -1,7 +1,7 @@
 {
   "site_name": "MathPreprints",
   "domain": "mathpreprints.org",
-  "generated_utc": "2026-12-28T00:12:38Z",
+  "generated_utc": "2026-12-28T00:27:31Z",
   "users": [
     {
       "username": "davegoel",
@@ -5486,7 +5486,23 @@
           "pdf_sha256": "8baccc5db8b37d53e1dde99e9ea291a69cd4ce7763ab2123a74c9630703bd19e",
           "pdf_bytes": 574040,
           "proofs": {
-            "has_proofs": false
+            "has_proofs": true,
+            "sha256sums_url": "https://mathpreprints.org/GXCJV.TMJBD/proofs/v2/SHA256SUMS.txt",
+            "tsr_url": "https://mathpreprints.org/GXCJV.TMJBD/proofs/v2/cube_hyperplane_sections_slicing_v2.pdf.tsr",
+            "tsr_sums_url": "https://mathpreprints.org/GXCJV.TMJBD/proofs/v2/SHA256SUMS.txt.tsr",
+            "ots_url": "https://mathpreprints.org/GXCJV.TMJBD/proofs/v2/cube_hyperplane_sections_slicing_v2.pdf.ots",
+            "ots_sums_url": "https://mathpreprints.org/GXCJV.TMJBD/proofs/v2/SHA256SUMS.txt.ots",
+            "proof_doc_url": "https://mathpreprints.org/GXCJV.TMJBD/proofs/v2/TIMESTAMP_PROOF.md",
+            "github_timestamps_url": "https://github.com/david44hello/paper_cube_hyperplane_sections_slicing/tree/main/timestamps/v2",
+            "files": [
+              "SHA256SUMS.txt",
+              "SHA256SUMS.txt.ots",
+              "SHA256SUMS.txt.tsr",
+              "TIMESTAMP_PROOF.md",
+              "TIMESTAMP_PROOF.txt",
+              "cube_hyperplane_sections_slicing_v2.pdf.ots",
+              "cube_hyperplane_sections_slicing_v2.pdf.tsr"
+            ]
           }
         },
         {
@@ -5496,7 +5512,7 @@
           "earliest_utc_iso": "2026-12-27T04:35:19Z",
           "earliest_source": "Zenodo",
           "date": "2026-12-27",
-          "pdf_url": "https://mathpreprints.org/GXCJV.TMJBD/v1.pdf",
+          "pdf_url": "https://zenodo.org/records/25675736/files/cube_hyperplane_sections_slicing_v1.pdf",
           "lean4": false,
           "lean4_status": "none",
           "note": "",
@@ -6828,7 +6844,7 @@
           "earliest_utc_iso": "2026-12-27T01:20:18Z",
           "earliest_source": "Zenodo",
           "date": "2026-12-27",
-          "pdf_url": "https://mathpreprints.org/QXVHV.KWZXC/v1.pdf",
+          "pdf_url": "https://zenodo.org/records/25672152/files/hausdorff_gauges_nikodym_kakeya_v1.pdf",
           "lean4": false,
           "lean4_status": "none",
           "note": "",
@@ -9557,16 +9573,103 @@
       ],
       "orcid": "0009-0008-7568-1943",
       "title": "A Positive Fraction of Every Drum's Modes Obeys Pólya's (1954) Conjecture, and So Do All Riesz Means from Order 19/20",
-      "abstract": "Pólya conjectured in 1954 that the number of Dirichlet eigenvalues up to any energy is at most the leading term of Weyl's law. Riesz means sum positive powers of the differences between that energy and the eigenvalues below it. We prove the sharp upper bound with strict inequality for every real order from 19/20 onward, at every positive energy, on every open set of finite positive volume in every dimension. In dimensions at least two we also bound these means by the corresponding sums for the individual Weyl predictions. In each interval from a sufficiently large rank to sixteen times that rank, a positive fraction of these eigenvalues exceed their predictions in long consecutive blocks. Our proof compares the spectral deficit with the amount of heat lost through the boundary. For such sets of finite perimeter in dimensions at least two, we determine when the perimeter gives the exact second term of the heat trace and of the Riesz means. Equality in the limiting boundary correction at a single positive order implies equality at every positive order and for both heat trace and heat content. The criterion measures the capacity of the part of the complement where a Gaussian average of the indicator of the set exceeds one half by any fixed margin between zero and one half. The conjecture for every individual eigenvalue remains open. This work was done with the assistance of AI tools under the author's supervision and steer; the author takes full responsibility for all contents.",
+      "abstract": "Pólya conjectured in 1954 that the number of Dirichlet eigenvalues up to any energy is at most the leading term of Weyl's law. Riesz means sum positive powers of the differences between that energy and the eigenvalues below it. We prove the sharp upper bound with strict inequality for every real order from 19/20 onward, at every positive energy, on every open set of finite positive volume in every dimension. In dimensions at least two we also bound these means by the corresponding sums for the individual Weyl predictions. In each interval from a sufficiently large rank to sixteen times that rank, a positive fraction of these eigenvalues exceed their predictions in long consecutive blocks. Our proof compares the spectral deficit with the amount of heat lost through the boundary. For such sets of finite perimeter in dimensions at least two, we determine when the perimeter gives the exact second term of the heat trace and of the Riesz means. Equality in the limiting boundary correction at a single positive order implies equality at every positive order and for both heat trace and heat content. The criterion measures the capacity of the part of the complement where a Gaussian average of the indicator of the set exceeds one half by any fixed margin between zero and one half. The conjecture for every individual eigenvalue remains open. Lean source link (when available): https://github.com/david44hello/paper_riesz_means_below_order_one/tree/main/lean This work was done with the assistance of AI tools under the author's supervision and steer; the author takes full responsibility for all contents (with machine-checked Lean 4 proofs linked where applicable).",
       "category": "Mathematics",
       "discipline": "Mathematics",
-      "latest_version": "MV2",
-      "version_count": 2,
+      "latest_version": "MV3",
+      "version_count": 3,
       "first_date": "2026-12-26T16:10:20Z",
-      "latest_date": "2026-12-26T20:58:57Z",
+      "latest_date": "2026-12-28T00:26:15Z",
       "published_date": "2026-12-26",
-      "pdf_url": "https://mathpreprints.org/XFBNG.VBRMG/v2.pdf",
+      "pdf_url": "https://mathpreprints.org/XFBNG.VBRMG/v3.pdf",
       "versions": [
+        {
+          "orig_version": "v3",
+          "version": "MV3",
+          "earliest_utc": "2026-12-28 00:26 UTC",
+          "earliest_utc_iso": "2026-12-28T00:26:15Z",
+          "earliest_source": "Zenodo",
+          "date": "2026-12-28",
+          "pdf_url": "https://mathpreprints.org/XFBNG.VBRMG/v3.pdf",
+          "lean4": true,
+          "lean4_status": "verified",
+          "note": "",
+          "zenodo_record_id": "25701028",
+          "zenodo_url": "https://zenodo.org/records/25701028",
+          "github_tag": "v3",
+          "github_tag_url": "https://github.com/david44hello/paper_riesz_means_below_order_one/tree/v3",
+          "hexagon_status": "QUEUED",
+          "palomar_id": "",
+          "platforms": {
+            "mathfolio": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://mathpreprints.org/XFBNG.VBRMG/mv3/",
+              "utc": "2026-12-28 00:26 UTC",
+              "has_pdf": true
+            },
+            "github": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://github.com/david44hello/paper_riesz_means_below_order_one/tree/v3",
+              "tag": "v3",
+              "utc": ""
+            },
+            "zenodo": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://zenodo.org/records/25701028",
+              "record_id": "25701028",
+              "doi": "10.5281/zenodo.25701028",
+              "version": "v3",
+              "utc": "2026-12-28 00:26 UTC"
+            },
+            "hexagon": {
+              "present": false,
+              "status": "QUEUED",
+              "url": "",
+              "id": "",
+              "version": "",
+              "utc": ""
+            },
+            "palomar": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "utc": ""
+            }
+          },
+          "version_slug": "mv3",
+          "authors": [
+            {
+              "name": "Dave Goel",
+              "orcid": "0009-0008-7568-1943",
+              "handle": "davegoel"
+            }
+          ],
+          "pdf_sha256": "51bb70abd4645347d1017f39e9905bafb1949944cacc15c41f1938f3d3f962c0",
+          "pdf_bytes": 595101,
+          "proofs": {
+            "has_proofs": true,
+            "sha256sums_url": "https://mathpreprints.org/XFBNG.VBRMG/proofs/v3/SHA256SUMS.txt",
+            "tsr_url": "https://mathpreprints.org/XFBNG.VBRMG/proofs/v3/riesz_means_below_order_one_v3.pdf.tsr",
+            "tsr_sums_url": "https://mathpreprints.org/XFBNG.VBRMG/proofs/v3/SHA256SUMS.txt.tsr",
+            "ots_url": "https://mathpreprints.org/XFBNG.VBRMG/proofs/v3/riesz_means_below_order_one_v3.pdf.ots",
+            "ots_sums_url": "https://mathpreprints.org/XFBNG.VBRMG/proofs/v3/SHA256SUMS.txt.ots",
+            "proof_doc_url": "https://mathpreprints.org/XFBNG.VBRMG/proofs/v3/TIMESTAMP_PROOF.md",
+            "github_timestamps_url": "https://github.com/david44hello/paper_riesz_means_below_order_one/tree/main/timestamps/v3",
+            "files": [
+              "SHA256SUMS.txt",
+              "SHA256SUMS.txt.ots",
+              "SHA256SUMS.txt.tsr",
+              "TIMESTAMP_PROOF.md",
+              "TIMESTAMP_PROOF.txt",
+              "riesz_means_below_order_one_v3.pdf.ots",
+              "riesz_means_below_order_one_v3.pdf.tsr"
+            ]
+          }
+        },
         {
           "orig_version": "v2",
           "version": "MV2",
@@ -9574,7 +9677,7 @@
           "earliest_utc_iso": "2026-12-26T20:58:57Z",
           "earliest_source": "Zenodo",
           "date": "2026-12-26",
-          "pdf_url": "https://mathpreprints.org/XFBNG.VBRMG/v2.pdf",
+          "pdf_url": "https://zenodo.org/records/25666736/files/riesz_means_below_order_one_v2.pdf",
           "lean4": false,
           "lean4_status": "none",
           "note": "",
@@ -9661,7 +9764,7 @@
           "earliest_utc_iso": "2026-12-26T16:10:20Z",
           "earliest_source": "Zenodo",
           "date": "2026-12-26",
-          "pdf_url": "https://zenodo.org/records/25660978/files/riesz_means_below_order_one_v1.pdf",
+          "pdf_url": "https://mathpreprints.org/XFBNG.VBRMG/v1.pdf",
           "lean4": false,
           "lean4_status": "none",
           "note": "",
@@ -9744,24 +9847,24 @@
       ],
       "mirrors": {
         "master": {
-          "version": "MV2",
+          "version": "MV3",
           "url": "https://mathfolio.org/XFBNG.VBRMG",
           "status": "Master",
-          "pdf_url": "https://mathpreprints.org/XFBNG.VBRMG/v2.pdf"
+          "pdf_url": "https://mathpreprints.org/XFBNG.VBRMG/v3.pdf"
         },
         "zenodo": {
-          "version": "MV2",
+          "version": "MV3",
           "doi": "10.5281/zenodo.25660977",
-          "record_id": "25666736",
+          "record_id": "25701028",
           "url": "https://doi.org/10.5281/zenodo.25660977",
-          "status": "Live (MV2)"
+          "status": "Live (MV3)"
         },
         "github": {
           "repo": "david44hello/paper_riesz_means_below_order_one",
-          "version": "MV2",
-          "tag": "v2",
+          "version": "MV3",
+          "tag": "v3",
           "url": "https://github.com/david44hello/paper_riesz_means_below_order_one",
-          "status": "Live (MV2)"
+          "status": "Live (MV3)"
         },
         "hexagon": {
           "id": "",
@@ -9780,17 +9883,17 @@
           "status": ""
         },
         "lean4": {
-          "status": "NONE",
-          "verified": false,
-          "label": "",
-          "summary": "",
-          "url": ""
+          "status": "VERIFIED",
+          "verified": true,
+          "label": "Lean 4",
+          "summary": "Lean 4 verified (17 checked statements)",
+          "url": "https://github.com/david44hello/paper_riesz_means_below_order_one"
         },
         "lean": {
-          "status": "NONE",
-          "verified": false,
-          "label": "",
-          "url": ""
+          "status": "VERIFIED",
+          "verified": true,
+          "label": "Lean 4 verified (17 checked statements)",
+          "url": "https://github.com/david44hello/paper_riesz_means_below_order_one"
         }
       }
     },
