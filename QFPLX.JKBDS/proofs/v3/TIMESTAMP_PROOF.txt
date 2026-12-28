@@ -11,7 +11,7 @@ Timestamp Status at a Glance
 - Proof Package Generated: 2026-12-28 12:57:50 UTC
 - Manifest (SHA256SUMS.txt) SHA-256: a66a7c01c1fb20b9915c9002604a5810bcc826783e42ade4efc8bf46ac744bf0
 - RFC 3161 Trusted Timestamp (Instant UTC): VERIFIED — 2026-12-28 12:57:44 UTC (signed by DigiCert, serial 0x5C35C3AEC2F16A44A8F7AE2A73402DA8; verified locally with OpenSSL against system CA root bundle)
-- OpenTimestamps (Bitcoin Blockchain): Pending Bitcoin confirmation — submitted 2026-12-28 12:57 UTC (4 public Bitcoin calendar(s) committed; Bitcoin block inclusion typically completes in 1–2 hours; not yet Bitcoin-confirmed)
+- OpenTimestamps (Bitcoin Blockchain): Confirmed in Bitcoin block #982004 at 2026-12-28 13:13:12 UTC (block hash 0000000000000000000004c2a04351c45cb968c7795f887d5f9ca5b335df94df; cryptographically verified merkle root)
 
 Certified Files & Exact SHA-256 Fingerprints
 --------------------------------------------
@@ -24,8 +24,8 @@ Cryptographic Proof Files in This Folder
 ----------------------------------------
 - RFC 3161 (.tsr): SHA256SUMS.txt.tsr certifies SHA256SUMS.txt (SHA-256 a66a7c01c1fb20b9915c9002604a5810bcc826783e42ade4efc8bf46ac744bf0) at 2026-12-28 12:57:44 UTC via DigiCert (http://timestamp.digicert.com), status: VERIFIED.
 - RFC 3161 (.tsr): one_connected_region_hubbard_model_v3.pdf.tsr certifies one_connected_region_hubbard_model_v3.pdf (SHA-256 ae50ee93370831bfa1a4142e08143b7252b3deb6cac75db443d8ddf2cda21c46) at 2026-12-28 12:57:44 UTC via DigiCert (http://timestamp.digicert.com), status: VERIFIED.
-- OpenTimestamps (.ots): SHA256SUMS.txt.ots certifies SHA256SUMS.txt (SHA-256 a66a7c01c1fb20b9915c9002604a5810bcc826783e42ade4efc8bf46ac744bf0) — Pending Bitcoin confirmation — submitted 2026-12-28 12:57 UTC (calendars: https://alice.btc.calendar.opentimestamps.org, https://bob.btc.calendar.opentimestamps.org, https://btc.calendar.catallaxy.com, https://finney.calendar.eternitywall.com).
-- OpenTimestamps (.ots): one_connected_region_hubbard_model_v3.pdf.ots certifies one_connected_region_hubbard_model_v3.pdf (SHA-256 ae50ee93370831bfa1a4142e08143b7252b3deb6cac75db443d8ddf2cda21c46) — Pending Bitcoin confirmation — submitted 2026-12-28 12:57 UTC (calendars: https://alice.btc.calendar.opentimestamps.org, https://bob.btc.calendar.opentimestamps.org, https://btc.calendar.catallaxy.com, https://finney.calendar.eternitywall.com).
+- OpenTimestamps (.ots): SHA256SUMS.txt.ots certifies SHA256SUMS.txt (SHA-256 a66a7c01c1fb20b9915c9002604a5810bcc826783e42ade4efc8bf46ac744bf0) — Confirmed in Bitcoin block #982004 at 2026-12-28 13:13:12 UTC (block 0000000000000000000004c2a04351c45cb968c7795f887d5f9ca5b335df94df).
+- OpenTimestamps (.ots): one_connected_region_hubbard_model_v3.pdf.ots certifies one_connected_region_hubbard_model_v3.pdf (SHA-256 ae50ee93370831bfa1a4142e08143b7252b3deb6cac75db443d8ddf2cda21c46) — Confirmed in Bitcoin block #982004 at 2026-12-28 13:13:12 UTC (block 0000000000000000000004c2a04351c45cb968c7795f887d5f9ca5b335df94df).
 
 Public Links & Third-Party Web Archives
 ---------------------------------------
