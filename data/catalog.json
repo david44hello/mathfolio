@@ -1,7 +1,7 @@
 {
   "site_name": "MathPreprints",
   "domain": "mathpreprints.org",
-  "generated_utc": "2026-12-28T07:32:19Z",
+  "generated_utc": "2026-12-28T07:49:38Z",
   "users": [
     {
       "username": "davegoel",
@@ -9,7 +9,7 @@
       "orcid": "0009-0008-7568-1943",
       "affiliation": "Independent",
       "hosting_mode": "hosted",
-      "paper_count": 570,
+      "paper_count": 571,
       "profile_path": "/u/davegoel/",
       "scholar_url": "https://scholar.google.com/citations?user=9O2t-MoAAAAJ",
       "arxiv_url": "https://arxiv.org/a/goel_d_2.html",
@@ -37,8 +37,172 @@
       "external_works": []
     }
   ],
-  "paper_count": 570,
+  "paper_count": 571,
   "papers": [
+    {
+      "master_id": "WHRFG.JNCXG",
+      "user": "davegoel",
+      "lifecycle_state": "ACTIVE",
+      "author": "Dave Goel",
+      "authors": [
+        {
+          "name": "Dave Goel",
+          "orcid": "0009-0008-7568-1943",
+          "handle": "davegoel"
+        }
+      ],
+      "orcid": "0009-0008-7568-1943",
+      "title": "The k-Plane Visibility Conjecture Holds for Compact Sets of Packing Dimension at Most n-k+2",
+      "abstract": "For a compact set K ⊂ ℝⁿ and a k-dimensional linear subspace V, let S_V(K) be the set of points x ∈ K for which the affine plane x + V meets K only at x. The k-plane visibility conjecture says that, for 2 ≤ k < n, the Hausdorff dimension of S_V(K) is at most n − k + 1 for almost every V. We prove it for every compact set K of packing dimension at most n − k + 2. More precisely, for all 1 ≤ k < n and every compact K we prove that dim_H S_V(K) ≤ (n − k + dim_P K)/2 for almost every V, where dim_P is the packing dimension. For arbitrary compact sets this contains the earlier general bound n − k/2. For every 3 ≤ k < n we improve that bound by a positive amount that depends only on n and k. For three-planes in ℝ⁵, where the conjectured bound is 3 and the bound n − k/2 is 3.5, we obtain 3.492 for every compact set. For compact sets of larger packing dimension, the conjecture remains open in general. This work was done with the assistance of AI tools under the author's supervision and steer; the author takes full responsibility for all contents.",
+      "category": "Mathematics",
+      "discipline": "Mathematics",
+      "latest_version": "MV1",
+      "version_count": 1,
+      "first_date": "2026-12-28T07:45:47Z",
+      "latest_date": "2026-12-28T07:45:47Z",
+      "published_date": "2026-12-28",
+      "pdf_url": "https://mathpreprints.org/WHRFG.JNCXG/v1.pdf",
+      "versions": [
+        {
+          "orig_version": "v1",
+          "version": "MV1",
+          "earliest_utc": "2026-12-28 07:45 UTC",
+          "earliest_utc_iso": "2026-12-28T07:45:47Z",
+          "earliest_source": "Zenodo",
+          "date": "2026-12-28",
+          "pdf_url": "https://mathpreprints.org/WHRFG.JNCXG/v1.pdf",
+          "lean4": false,
+          "lean4_status": "none",
+          "note": "",
+          "zenodo_record_id": "25705665",
+          "zenodo_url": "https://zenodo.org/records/25705665",
+          "github_tag": "",
+          "github_tag_url": "https://github.com/david44hello/paper_singleton_sections_affine_planes",
+          "hexagon_status": "NONE",
+          "palomar_id": "",
+          "platforms": {
+            "mathfolio": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://mathpreprints.org/WHRFG.JNCXG/mv1/",
+              "utc": "2026-12-28 07:48 UTC",
+              "has_pdf": true
+            },
+            "github": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://github.com/david44hello/paper_singleton_sections_affine_planes",
+              "tag": "",
+              "utc": ""
+            },
+            "zenodo": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://zenodo.org/records/25705665",
+              "record_id": "25705665",
+              "doi": "10.5281/zenodo.25705665",
+              "version": "v1",
+              "utc": "2026-12-28 07:45 UTC"
+            },
+            "hexagon": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "version": "",
+              "utc": ""
+            },
+            "palomar": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "utc": ""
+            }
+          },
+          "version_slug": "mv1",
+          "authors": [
+            {
+              "name": "Dave Goel",
+              "orcid": "0009-0008-7568-1943",
+              "handle": "davegoel"
+            }
+          ],
+          "pdf_sha256": "6d4eceb8dd792ac117c017341a3d6c979f29f11cd825d3934a1ae882464b4ccd",
+          "pdf_bytes": 600165,
+          "proofs": {
+            "has_proofs": true,
+            "sha256sums_url": "https://mathpreprints.org/WHRFG.JNCXG/proofs/v1/SHA256SUMS.txt",
+            "tsr_url": "https://mathpreprints.org/WHRFG.JNCXG/proofs/v1/singleton_sections_affine_planes_v1.pdf.tsr",
+            "tsr_sums_url": "https://mathpreprints.org/WHRFG.JNCXG/proofs/v1/SHA256SUMS.txt.tsr",
+            "ots_url": "https://mathpreprints.org/WHRFG.JNCXG/proofs/v1/singleton_sections_affine_planes_v1.pdf.ots",
+            "ots_sums_url": "https://mathpreprints.org/WHRFG.JNCXG/proofs/v1/SHA256SUMS.txt.ots",
+            "proof_doc_url": "https://mathpreprints.org/WHRFG.JNCXG/proofs/v1/TIMESTAMP_PROOF.md",
+            "github_timestamps_url": "https://github.com/david44hello/paper_singleton_sections_affine_planes/tree/main/timestamps/v1",
+            "files": [
+              "SHA256SUMS.txt",
+              "SHA256SUMS.txt.ots",
+              "SHA256SUMS.txt.tsr",
+              "TIMESTAMP_PROOF.md",
+              "TIMESTAMP_PROOF.txt",
+              "singleton_sections_affine_planes_v1.pdf.ots",
+              "singleton_sections_affine_planes_v1.pdf.tsr"
+            ]
+          }
+        }
+      ],
+      "mirrors": {
+        "master": {
+          "version": "MV1",
+          "url": "https://mathfolio.org/WHRFG.JNCXG",
+          "status": "Master",
+          "pdf_url": "https://mathpreprints.org/WHRFG.JNCXG/v1.pdf"
+        },
+        "zenodo": {
+          "version": "MV1",
+          "doi": "10.5281/zenodo.25705664",
+          "record_id": "25705665",
+          "url": "https://doi.org/10.5281/zenodo.25705664",
+          "status": "Live (MV1)"
+        },
+        "github": {
+          "repo": "david44hello/paper_singleton_sections_affine_planes",
+          "version": "MV1",
+          "tag": "MV1",
+          "url": "https://github.com/david44hello/paper_singleton_sections_affine_planes",
+          "status": "Live (MV1)"
+        },
+        "hexagon": {
+          "id": "",
+          "version": "",
+          "url": "",
+          "status": "Not on Hexagon"
+        },
+        "palomar": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "arxiv": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "lean4": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "summary": "",
+          "url": ""
+        },
+        "lean": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "url": ""
+        }
+      }
+    },
     {
       "master_id": "VHFKP.LKZPV",
       "user": "davegoel",
@@ -4148,13 +4312,13 @@
           "status": "VERIFIED",
           "verified": true,
           "label": "Lean 4",
-          "summary": "Lean 4 verified (10 checked statements)",
+          "summary": "Lean 4 verified",
           "url": "https://github.com/david44hello/paper_isotropic_log_concave_projection_entropy"
         },
         "lean": {
           "status": "VERIFIED",
           "verified": true,
-          "label": "Lean 4 verified (10 checked statements)",
+          "label": "Lean 4 verified",
           "url": "https://github.com/david44hello/paper_isotropic_log_concave_projection_entropy"
         }
       }
@@ -4198,7 +4362,7 @@
           "zenodo_url": "https://zenodo.org/records/25679836",
           "github_tag": "",
           "github_tag_url": "https://github.com/david44hello/paper_dirichlet_eigenvalue_multiplicity_minimizers",
-          "hexagon_status": "QUEUED",
+          "hexagon_status": "MODERATION",
           "palomar_id": "",
           "platforms": {
             "mathfolio": {
@@ -4226,7 +4390,7 @@
             },
             "hexagon": {
               "present": false,
-              "status": "QUEUED",
+              "status": "MODERATION",
               "url": "",
               "id": "",
               "version": "",
