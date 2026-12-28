@@ -1,7 +1,7 @@
 {
   "site_name": "MathPreprints",
   "domain": "mathpreprints.org",
-  "generated_utc": "2026-12-28T02:12:50Z",
+  "generated_utc": "2026-12-28T02:22:00Z",
   "users": [
     {
       "username": "davegoel",
@@ -1055,14 +1055,14 @@
           "earliest_source": "Zenodo",
           "date": "2026-12-27",
           "pdf_url": "https://mathpreprints.org/HKJLP.QKRGW/v1.pdf",
-          "lean4": false,
-          "lean4_status": "none",
+          "lean4": true,
+          "lean4_status": "verified",
           "note": "",
           "zenodo_record_id": "25695673",
           "zenodo_url": "https://zenodo.org/records/25695673",
           "github_tag": "",
           "github_tag_url": "https://github.com/david44hello/paper_long_coordinate_sections_cube_slicing",
-          "hexagon_status": "NONE",
+          "hexagon_status": "QUEUED",
           "palomar_id": "",
           "platforms": {
             "mathfolio": {
@@ -1090,7 +1090,7 @@
             },
             "hexagon": {
               "present": false,
-              "status": "NONE",
+              "status": "QUEUED",
               "url": "",
               "id": "",
               "version": "",
@@ -1173,17 +1173,17 @@
           "status": ""
         },
         "lean4": {
-          "status": "NONE",
-          "verified": false,
-          "label": "",
-          "summary": "",
-          "url": ""
+          "status": "VERIFIED",
+          "verified": true,
+          "label": "Lean 4",
+          "summary": "Lean 4 verified (8 checked statements)",
+          "url": "https://github.com/david44hello/paper_long_coordinate_sections_cube_slicing"
         },
         "lean": {
-          "status": "NONE",
-          "verified": false,
-          "label": "",
-          "url": ""
+          "status": "VERIFIED",
+          "verified": true,
+          "label": "Lean 4 verified (8 checked statements)",
+          "url": "https://github.com/david44hello/paper_long_coordinate_sections_cube_slicing"
         }
       }
     },
@@ -3448,14 +3448,14 @@
           "earliest_source": "Zenodo",
           "date": "2026-12-27",
           "pdf_url": "https://mathpreprints.org/NGXKM.SZPNB/v1.pdf",
-          "lean4": false,
-          "lean4_status": "none",
+          "lean4": true,
+          "lean4_status": "verified",
           "note": "",
           "zenodo_record_id": "25684615",
           "zenodo_url": "https://zenodo.org/records/25684615",
           "github_tag": "",
           "github_tag_url": "https://github.com/david44hello/paper_transfer_gap_2d_on_models",
-          "hexagon_status": "NONE",
+          "hexagon_status": "QUEUED",
           "palomar_id": "",
           "platforms": {
             "mathfolio": {
@@ -3483,7 +3483,7 @@
             },
             "hexagon": {
               "present": false,
-              "status": "NONE",
+              "status": "QUEUED",
               "url": "",
               "id": "",
               "version": "",
@@ -3566,17 +3566,17 @@
           "status": ""
         },
         "lean4": {
-          "status": "NONE",
-          "verified": false,
-          "label": "",
-          "summary": "",
-          "url": ""
+          "status": "VERIFIED",
+          "verified": true,
+          "label": "Lean 4",
+          "summary": "Lean 4 verified (8 checked statements)",
+          "url": "https://github.com/david44hello/paper_transfer_gap_2d_on_models"
         },
         "lean": {
-          "status": "NONE",
-          "verified": false,
-          "label": "",
-          "url": ""
+          "status": "VERIFIED",
+          "verified": true,
+          "label": "Lean 4 verified (8 checked statements)",
+          "url": "https://github.com/david44hello/paper_transfer_gap_2d_on_models"
         }
       }
     },
@@ -20264,16 +20264,103 @@
       ],
       "orcid": "0009-0008-7568-1943",
       "title": "Bollobás–Riordan's (2010) Crossing Conjecture Holds Without Symmetry for Site Percolation on All Periodic Planar Triangulations",
-      "abstract": "We establish uniform all-scales Euclidean Russo–Seymour–Welsh (RSW) box-crossing bounds in every orientation and aspect ratio for critical (p = 1/2) independent site percolation on arbitrary periodic planar triangulations T = (V, E, F) embedded with straight edges in ℂ, with no rotational or reflection symmetry assumed. This resolves Bollobás–Riordan's Conjecture 8.2 (2010) for all periodic planar triangulations. Our proof combines the large-rectangles theorem of Bollobás–Riordan with an exact finite-sphere circuit-component orthogonality identity and Bessel energy bound (yielding a uniform bound on the rectangle aspect ratio via the Sandwich Lemma and Green's theorem) followed by perpendicular-bridged staircase gluing. From all-scales Euclidean RSW we deduce infinite-volume orthogonality, the closed-sum energy tail θ(M) → 0, and the full suite of symmetry-free universal arm estimates: one-arm polynomial decay α₁(r, R) ≤ C(r/R)^c₁, the universal polychromatic five-arm exponent α₅(r, R) ≍ (r/R)², universal rotated half-plane two- and three-arm upper bounds α₂,BW(r, R) ≤ C(r/R) and α₃,BWB(r, R), α₃,WBW(r, R) ≤ C(r/R)² uniformly in the orientation φ ∈ [0, 2π), the strict multiscale alternating four-arm bound α₄(r, R) ≤ C(r/R)^(1+c₄), bulk and half-plane arm separation and quasi-multiplicativity, as well as the local planar near-return, mixed-color four-arm, and two-site gate lemmas required for scaling-limit analysis. All proofs are completely self-contained on published references. This work was done with the assistance of AI tools under the author's supervision and steer; the author takes full responsibility for all contents.",
+      "abstract": "We establish uniform all-scales Euclidean Russo–Seymour–Welsh (RSW) box-crossing bounds in every orientation and aspect ratio for critical (p = 1/2) independent site percolation on arbitrary periodic planar triangulations T = (V, E, F) embedded with straight edges in ℂ, with no rotational or reflection symmetry assumed. This resolves Bollobás–Riordan's Conjecture 8.2 (2010) for all periodic planar triangulations. Our proof combines the large-rectangles theorem of Bollobás–Riordan with an exact finite-sphere circuit-component orthogonality identity and Bessel energy bound (yielding a uniform bound on the rectangle aspect ratio via the Sandwich Lemma and Green's theorem) followed by perpendicular-bridged staircase gluing. From all-scales Euclidean RSW we deduce infinite-volume orthogonality, the closed-sum energy tail θ(M) → 0, and the full suite of symmetry-free universal arm estimates: one-arm polynomial decay α₁(r, R) ≤ C(r/R)^c₁, the universal polychromatic five-arm exponent α₅(r, R) ≍ (r/R)², universal rotated half-plane two- and three-arm upper bounds α₂,BW(r, R) ≤ C(r/R) and α₃,BWB(r, R), α₃,WBW(r, R) ≤ C(r/R)² uniformly in the orientation φ ∈ [0, 2π), the strict multiscale alternating four-arm bound α₄(r, R) ≤ C(r/R)^(1+c₄), bulk and half-plane arm separation and quasi-multiplicativity, as well as the local planar near-return, mixed-color four-arm, and two-site gate lemmas required for scaling-limit analysis. All proofs are completely self-contained on published references. Lean source link (when available): https://github.com/david44hello/paper_periodic_triangulations_rsw/tree/main/lean This work was done with the assistance of AI tools under the author's supervision and steer; the author takes full responsibility for all contents (with machine-checked Lean 4 proofs linked where applicable).",
       "category": "Mathematics",
       "discipline": "Mathematics",
-      "latest_version": "MV1",
-      "version_count": 1,
+      "latest_version": "MV2",
+      "version_count": 2,
       "first_date": "2026-12-25T20:42:20Z",
-      "latest_date": "2026-12-25T20:42:20Z",
+      "latest_date": "2026-12-28T02:20:20Z",
       "published_date": "2026-12-25",
-      "pdf_url": "https://mathpreprints.org/TWDHJ.LXRFG/v1.pdf",
+      "pdf_url": "https://mathpreprints.org/TWDHJ.LXRFG/v2.pdf",
       "versions": [
+        {
+          "orig_version": "v2",
+          "version": "MV2",
+          "earliest_utc": "2026-12-28 02:20 UTC",
+          "earliest_utc_iso": "2026-12-28T02:20:20Z",
+          "earliest_source": "Zenodo",
+          "date": "2026-12-28",
+          "pdf_url": "https://mathpreprints.org/TWDHJ.LXRFG/v2.pdf",
+          "lean4": true,
+          "lean4_status": "verified",
+          "note": "",
+          "zenodo_record_id": "25702097",
+          "zenodo_url": "https://zenodo.org/records/25702097",
+          "github_tag": "v2",
+          "github_tag_url": "https://github.com/david44hello/paper_periodic_triangulations_rsw/tree/v2",
+          "hexagon_status": "QUEUED",
+          "palomar_id": "",
+          "platforms": {
+            "mathfolio": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://mathpreprints.org/TWDHJ.LXRFG/mv2/",
+              "utc": "2026-12-28 02:20 UTC",
+              "has_pdf": true
+            },
+            "github": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://github.com/david44hello/paper_periodic_triangulations_rsw/tree/v2",
+              "tag": "v2",
+              "utc": ""
+            },
+            "zenodo": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://zenodo.org/records/25702097",
+              "record_id": "25702097",
+              "doi": "10.5281/zenodo.25702097",
+              "version": "v2",
+              "utc": "2026-12-28 02:20 UTC"
+            },
+            "hexagon": {
+              "present": false,
+              "status": "QUEUED",
+              "url": "",
+              "id": "",
+              "version": "",
+              "utc": ""
+            },
+            "palomar": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "utc": ""
+            }
+          },
+          "version_slug": "mv2",
+          "authors": [
+            {
+              "name": "Dave Goel",
+              "orcid": "0009-0008-7568-1943",
+              "handle": "davegoel"
+            }
+          ],
+          "pdf_sha256": "76e19fd55050713f6ed1d7bb082b8c0eb670df6283662e6d8df1ee5ed022d2a0",
+          "pdf_bytes": 717116,
+          "proofs": {
+            "has_proofs": true,
+            "sha256sums_url": "https://mathpreprints.org/TWDHJ.LXRFG/proofs/v2/SHA256SUMS.txt",
+            "tsr_url": "https://mathpreprints.org/TWDHJ.LXRFG/proofs/v2/rsw_periodic_triangulations_v2.pdf.tsr",
+            "tsr_sums_url": "https://mathpreprints.org/TWDHJ.LXRFG/proofs/v2/SHA256SUMS.txt.tsr",
+            "ots_url": "https://mathpreprints.org/TWDHJ.LXRFG/proofs/v2/rsw_periodic_triangulations_v2.pdf.ots",
+            "ots_sums_url": "https://mathpreprints.org/TWDHJ.LXRFG/proofs/v2/SHA256SUMS.txt.ots",
+            "proof_doc_url": "https://mathpreprints.org/TWDHJ.LXRFG/proofs/v2/TIMESTAMP_PROOF.md",
+            "github_timestamps_url": "https://github.com/david44hello/paper_periodic_triangulations_rsw/tree/main/timestamps/v2",
+            "files": [
+              "SHA256SUMS.txt",
+              "SHA256SUMS.txt.ots",
+              "SHA256SUMS.txt.tsr",
+              "TIMESTAMP_PROOF.md",
+              "TIMESTAMP_PROOF.txt",
+              "rsw_periodic_triangulations_v2.pdf.ots",
+              "rsw_periodic_triangulations_v2.pdf.tsr"
+            ]
+          }
+        },
         {
           "orig_version": "v1",
           "version": "MV1",
@@ -20364,24 +20451,24 @@
       ],
       "mirrors": {
         "master": {
-          "version": "MV1",
+          "version": "MV2",
           "url": "https://mathfolio.org/TWDHJ.LXRFG",
           "status": "Master",
-          "pdf_url": "https://mathpreprints.org/TWDHJ.LXRFG/v1.pdf"
+          "pdf_url": "https://mathpreprints.org/TWDHJ.LXRFG/v2.pdf"
         },
         "zenodo": {
-          "version": "MV1",
+          "version": "MV2",
           "doi": "10.5281/zenodo.25639800",
-          "record_id": "25639801",
+          "record_id": "25702097",
           "url": "https://doi.org/10.5281/zenodo.25639800",
-          "status": "Live (MV1)"
+          "status": "Live (MV2)"
         },
         "github": {
           "repo": "david44hello/paper_periodic_triangulations_rsw",
-          "version": "MV1",
-          "tag": "MV1",
+          "version": "MV2",
+          "tag": "v2",
           "url": "https://github.com/david44hello/paper_periodic_triangulations_rsw",
-          "status": "Live (MV1)"
+          "status": "Live (MV2)"
         },
         "hexagon": {
           "id": "",
@@ -20400,17 +20487,17 @@
           "status": ""
         },
         "lean4": {
-          "status": "NONE",
-          "verified": false,
-          "label": "",
-          "summary": "",
-          "url": ""
+          "status": "VERIFIED",
+          "verified": true,
+          "label": "Lean 4",
+          "summary": "Lean 4 verified (1 checked statements)",
+          "url": "https://github.com/david44hello/paper_periodic_triangulations_rsw"
         },
         "lean": {
-          "status": "NONE",
-          "verified": false,
-          "label": "",
-          "url": ""
+          "status": "VERIFIED",
+          "verified": true,
+          "label": "Lean 4 verified (1 checked statements)",
+          "url": "https://github.com/david44hello/paper_periodic_triangulations_rsw"
         }
       }
     },
@@ -58206,17 +58293,88 @@
         }
       ],
       "orcid": "0009-0008-7568-1943",
-      "title": "3D Crystallization Proved for Steep Lennard-Jones Potentials; Pressure Flips Hexagonal Crystals to Cubic",
-      "abstract": "We determine the zero-temperature phase diagram of identical particles in three dimensions interacting by the untruncated pair potential r^(-bs) - b r^(-s), for each fixed b > 1 and all sufficiently large finite s. Among periodic configurations with arbitrary cell and basis, the unique enthalpy minimizer up to isometry changes from axially relaxed hexagonal close packing to the face-centered cubic lattice at a single positive pressure. Exactly these two crystals minimize at the transition. We compute the leading transition pressure and volume jump, prove a positive cost for interfaces between the two local structures, and show that the hexagonal axial ratio passes through its ideal value strictly before the transition. For arbitrary configurations we obtain the thermodynamic energy at every density, the local phase fractions at coexistence and a positive correction of order N^(2/3) to the bulk energy of free N-particle clusters. For the Gaussian core model at sufficiently low density and for inverse powers with sufficiently large exponent we prove face-centered cubic optimality, giving the sharp hypersingular Riesz energy constant on compact three-dimensional rectifiable sets. The proof localizes the sphere-packing score across irregular regions and compares two successive exponentially small energy differences among close packings without assuming a global stacking direction.",
+      "title": "The Crystallization Conjecture Holds in 3D for Steep Lennard-Jones Potentials; Pressure Flips Hexagonal Crystals to Cubic",
+      "abstract": "Before this work, proving unrestricted periodic crystallization in three dimensions for pure pair potentials without three-body terms had remained open. We determine the zero-temperature periodic enthalpy phase diagram at nonnegative pressure for the untruncated Lennard-Jones potential r^(-bs) - b r^(-s), for each fixed b > 1 and all sufficiently large finite s. Among arbitrary periodic configurations, the unique minimizer up to isometry flips from axially relaxed hexagonal close packing (HCP) to the face-centered cubic (FCC) lattice at a single positive pressure, with exact coexistence there. We compute leading asymptotics for the transition pressure and relative volume jump, prove a positive cost per contact joining regular HCP-type and FCC-type stars at coexistence, and show that the HCP axial ratio crosses its ideal value strictly below the transition. For free N-particle clusters we prove an N^(2/3) surface correction, and in cubic boxes with free boundaries we obtain the thermodynamic energy at every positive density and the local-phase lever rule across the coexistence interval. The same method establishes FCC optimality for the low-density Gaussian core model and large-exponent inverse powers, giving the sharp hypersingular Riesz constant on compact 3-rectifiable sets of positive measure.",
       "category": "Mathematics",
       "discipline": "Mathematics",
-      "latest_version": "MV3",
-      "version_count": 3,
+      "latest_version": "MV4",
+      "version_count": 4,
       "first_date": "2026-12-20T00:25:06Z",
-      "latest_date": "2026-12-23T03:35:09Z",
+      "latest_date": "2026-12-28T02:13:42Z",
       "published_date": "2026-12-20",
-      "pdf_url": "https://mathpreprints.org/KCQDP.UZVMJ/v3.pdf",
+      "pdf_url": "https://mathpreprints.org/KCQDP.UZVMJ/v4.pdf",
       "versions": [
+        {
+          "orig_version": "v4",
+          "version": "MV4",
+          "earliest_utc": "2026-12-28 02:13 UTC",
+          "earliest_utc_iso": "2026-12-28T02:13:42Z",
+          "earliest_source": "Zenodo",
+          "date": "2026-12-28",
+          "pdf_url": "https://mathpreprints.org/KCQDP.UZVMJ/v4.pdf",
+          "lean4": true,
+          "lean4_status": "verified",
+          "note": "",
+          "zenodo_record_id": "25702450",
+          "zenodo_url": "https://zenodo.org/records/25702450",
+          "github_tag": "v4",
+          "github_tag_url": "https://github.com/david44hello/paper_3d-steep-lennard-jones-crystallization/tree/v4",
+          "hexagon_status": "QUEUED",
+          "palomar_id": "PALOMAR-2026-12-22-000203",
+          "platforms": {
+            "mathfolio": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://mathpreprints.org/KCQDP.UZVMJ/mv4/",
+              "utc": "2026-12-28 02:13 UTC",
+              "has_pdf": true
+            },
+            "github": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://github.com/david44hello/paper_3d-steep-lennard-jones-crystallization/tree/v4",
+              "tag": "v4",
+              "utc": ""
+            },
+            "zenodo": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://zenodo.org/records/25702450",
+              "record_id": "25702450",
+              "doi": "10.5281/zenodo.25702450",
+              "version": "v4",
+              "utc": "2026-12-28 02:13 UTC"
+            },
+            "hexagon": {
+              "present": false,
+              "status": "QUEUED",
+              "url": "https://hexagonmath.org/2612.06405",
+              "id": "2612.06405",
+              "version": "",
+              "utc": ""
+            },
+            "palomar": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://palomar-registry.org/entry?id=PALOMAR-2026-12-22-000203",
+              "id": "PALOMAR-2026-12-22-000203",
+              "utc": ""
+            }
+          },
+          "version_slug": "mv4",
+          "authors": [
+            {
+              "name": "Dave Goel",
+              "orcid": "0009-0008-7568-1943",
+              "handle": "davegoel"
+            }
+          ],
+          "pdf_sha256": "aef5764a9092e4931008ee439dad88d8cca516894abce71697c39a615a587dd2",
+          "pdf_bytes": 830861,
+          "proofs": {
+            "has_proofs": false
+          }
+        },
         {
           "orig_version": "v3",
           "version": "MV3",
@@ -58224,7 +58382,7 @@
           "earliest_utc_iso": "2026-12-23T03:35:09Z",
           "earliest_source": "Zenodo",
           "date": "2026-12-23",
-          "pdf_url": "https://mathpreprints.org/KCQDP.UZVMJ/v3.pdf",
+          "pdf_url": "https://zenodo.org/records/25550593/files/3d_steep_lennard_jones_crystallization_v3.pdf",
           "lean4": true,
           "lean4_status": "verified",
           "note": "",
@@ -58398,7 +58556,7 @@
           "earliest_utc_iso": "2026-12-20T00:25:06Z",
           "earliest_source": "Zenodo",
           "date": "2026-12-20",
-          "pdf_url": "https://zenodo.org/records/25432982/files/paper_203_v1.pdf",
+          "pdf_url": "https://mathpreprints.org/KCQDP.UZVMJ/v1.pdf",
           "lean4": false,
           "lean4_status": "none",
           "note": "",
@@ -58465,24 +58623,24 @@
       ],
       "mirrors": {
         "master": {
-          "version": "MV3",
+          "version": "MV4",
           "url": "https://mathfolio.org/KCQDP.UZVMJ",
           "status": "Master",
-          "pdf_url": "https://mathpreprints.org/KCQDP.UZVMJ/v3.pdf"
+          "pdf_url": "https://mathpreprints.org/KCQDP.UZVMJ/v4.pdf"
         },
         "zenodo": {
-          "version": "MV3",
+          "version": "MV4",
           "doi": "10.5281/zenodo.25432981",
-          "record_id": "25550593",
+          "record_id": "25702450",
           "url": "https://doi.org/10.5281/zenodo.25432981",
-          "status": "Live (MV3)"
+          "status": "Live (MV4)"
         },
         "github": {
           "repo": "david44hello/paper_3d-steep-lennard-jones-crystallization",
-          "version": "MV3",
-          "tag": "v3",
+          "version": "MV4",
+          "tag": "v4",
           "url": "https://github.com/david44hello/paper_3d-steep-lennard-jones-crystallization",
-          "status": "Live (MV3)"
+          "status": "Live (MV4)"
         },
         "hexagon": {
           "id": "2612.06405",
@@ -147715,7 +147873,7 @@
           "earliest_utc_iso": "2026-12-02T05:00:36Z",
           "earliest_source": "Zenodo",
           "date": "2026-12-02",
-          "pdf_url": "https://mathpreprints.org/FPAKI.GLFVW/v1.1.pdf",
+          "pdf_url": "https://zenodo.org/records/24738346/files/Goel_cohomological_k_consistency_decides_coset_csps_over_all_finite_solvable_groups.pdf",
           "lean4": false,
           "lean4_status": "none",
           "note": "",
