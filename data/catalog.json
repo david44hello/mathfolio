@@ -1,7 +1,7 @@
 {
   "site_name": "MathPreprints",
   "domain": "mathpreprints.org",
-  "generated_utc": "2026-12-28T08:19:37Z",
+  "generated_utc": "2026-12-28T08:29:22Z",
   "users": [
     {
       "username": "davegoel",
@@ -13507,16 +13507,103 @@
       ],
       "orcid": "0009-0008-7568-1943",
       "title": "Drums with the Best Tone Averages Become Round, yet in 3D and Higher Ellipsoids Beat the Ball at Almost Every Eigenvalue Sum",
-      "abstract": "Which drums of a given volume have the best averages of tones? Here a drum is an open set, its tones are the Dirichlet eigenvalues of the Laplacian, and the averages are Riesz means: the sum, over all eigenvalues below a given energy, of a fixed power of the difference between that energy and the eigenvalue. In dimension d ≥ 2, for each power from 19/20 inclusive to one exclusive, we obtain two terms of the high-energy expansion of the supremum over all open sets of volume one, and we express the second coefficient as a limit of cell formulas. Sets whose Riesz mean falls short of the supremum by less in order than the second term approach a ball in measure up to translation. The expansion and convergence extend to every order strictly above the critical order for the sharp semiclassical bound. Yet in dimension d ≥ 3, for each sufficiently large N a single ellipsoid of the same volume as the ball has a smaller sum of the first n eigenvalues for all but O(N^(2/d)) ranks n ≤ N. In these same dimensions, on a positive fraction of each large energy interval [L, 2L], an ellipsoid depending on the energy has a larger order-one Riesz mean than the ball, and this mean initially decreases under volume-preserving mean curvature flow. In the plane a perturbation of the disk lowers the sum of the first ten eigenvalues. These examples disprove the comparison and monotonicity assertions of Alexa (arXiv:2512.08966v4). This work was done with the assistance of AI tools under the author's supervision and steer; the author takes full responsibility for all contents.",
+      "abstract": "Which drums of a given volume have the best averages of tones? Here a drum is an open set, its tones are the Dirichlet eigenvalues of the Laplacian, and the averages are Riesz means: the sum, over all eigenvalues below a given energy, of a fixed power of the difference between that energy and the eigenvalue. In dimension d ≥ 2, for each power from 19/20 inclusive to one exclusive, we obtain two terms of the high-energy expansion of the supremum over all open sets of volume one, and we express the second coefficient as a limit of cell formulas. Sets whose Riesz mean falls short of the supremum by less in order than the second term approach a ball in measure up to translation. The expansion and convergence extend to every order strictly above the critical order for the sharp semiclassical bound. Yet in dimension d ≥ 3, for each sufficiently large N a single ellipsoid of the same volume as the ball has a smaller sum of the first n eigenvalues for all but O(N^(2/d)) ranks n ≤ N. In these same dimensions, on a positive fraction of each large energy interval [L, 2L], an ellipsoid depending on the energy has a larger order-one Riesz mean than the ball, and this mean initially decreases under volume-preserving mean curvature flow. In the plane a perturbation of the disk lowers the sum of the first ten eigenvalues. These examples disprove the comparison and monotonicity assertions of Alexa (arXiv:2512.08966v4). Lean source link (when available): https://github.com/david44hello/paper_ellipsoids_beat_ball_eigenvalue_sums/tree/main/lean This work was done with the assistance of AI tools under the author's supervision and steer; the author takes full responsibility for all contents (with machine-checked Lean 4 proofs linked where applicable).",
       "category": "Mathematics",
       "discipline": "Mathematics",
-      "latest_version": "MV2",
-      "version_count": 2,
+      "latest_version": "MV3",
+      "version_count": 3,
       "first_date": "2026-12-26T09:05:17Z",
-      "latest_date": "2026-12-26T20:18:28Z",
+      "latest_date": "2026-12-28T08:25:22Z",
       "published_date": "2026-12-26",
-      "pdf_url": "https://mathpreprints.org/QHQMS.ZRJGD/v2.pdf",
+      "pdf_url": "https://mathpreprints.org/QHQMS.ZRJGD/v3.pdf",
       "versions": [
+        {
+          "orig_version": "v3",
+          "version": "MV3",
+          "earliest_utc": "2026-12-28 08:25 UTC",
+          "earliest_utc_iso": "2026-12-28T08:25:22Z",
+          "earliest_source": "Zenodo",
+          "date": "2026-12-28",
+          "pdf_url": "https://mathpreprints.org/QHQMS.ZRJGD/v3.pdf",
+          "lean4": true,
+          "lean4_status": "verified",
+          "note": "",
+          "zenodo_record_id": "25708388",
+          "zenodo_url": "https://zenodo.org/records/25708388",
+          "github_tag": "v3",
+          "github_tag_url": "https://github.com/david44hello/paper_ellipsoids_beat_ball_eigenvalue_sums/tree/v3",
+          "hexagon_status": "QUEUED",
+          "palomar_id": "",
+          "platforms": {
+            "mathfolio": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://mathpreprints.org/QHQMS.ZRJGD/mv3/",
+              "utc": "2026-12-28 08:25 UTC",
+              "has_pdf": true
+            },
+            "github": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://github.com/david44hello/paper_ellipsoids_beat_ball_eigenvalue_sums/tree/v3",
+              "tag": "v3",
+              "utc": ""
+            },
+            "zenodo": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://zenodo.org/records/25708388",
+              "record_id": "25708388",
+              "doi": "10.5281/zenodo.25708388",
+              "version": "v3",
+              "utc": "2026-12-28 08:25 UTC"
+            },
+            "hexagon": {
+              "present": false,
+              "status": "QUEUED",
+              "url": "",
+              "id": "",
+              "version": "",
+              "utc": ""
+            },
+            "palomar": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "utc": ""
+            }
+          },
+          "version_slug": "mv3",
+          "authors": [
+            {
+              "name": "Dave Goel",
+              "orcid": "0009-0008-7568-1943",
+              "handle": "davegoel"
+            }
+          ],
+          "pdf_sha256": "c55b893b9fc09a66afea7dadf406cd260fc020ff2298ee919e7645eccf9aaaf3",
+          "pdf_bytes": 504442,
+          "proofs": {
+            "has_proofs": true,
+            "sha256sums_url": "https://mathpreprints.org/QHQMS.ZRJGD/proofs/v3/SHA256SUMS.txt",
+            "tsr_url": "https://mathpreprints.org/QHQMS.ZRJGD/proofs/v3/ellipsoids_beat_ball_eigenvalue_sums_v3.pdf.tsr",
+            "tsr_sums_url": "https://mathpreprints.org/QHQMS.ZRJGD/proofs/v3/SHA256SUMS.txt.tsr",
+            "ots_url": "https://mathpreprints.org/QHQMS.ZRJGD/proofs/v3/ellipsoids_beat_ball_eigenvalue_sums_v3.pdf.ots",
+            "ots_sums_url": "https://mathpreprints.org/QHQMS.ZRJGD/proofs/v3/SHA256SUMS.txt.ots",
+            "proof_doc_url": "https://mathpreprints.org/QHQMS.ZRJGD/proofs/v3/TIMESTAMP_PROOF.md",
+            "github_timestamps_url": "https://github.com/david44hello/paper_ellipsoids_beat_ball_eigenvalue_sums/tree/main/timestamps/v3",
+            "files": [
+              "SHA256SUMS.txt",
+              "SHA256SUMS.txt.ots",
+              "SHA256SUMS.txt.tsr",
+              "TIMESTAMP_PROOF.md",
+              "TIMESTAMP_PROOF.txt",
+              "ellipsoids_beat_ball_eigenvalue_sums_v3.pdf.ots",
+              "ellipsoids_beat_ball_eigenvalue_sums_v3.pdf.tsr"
+            ]
+          }
+        },
         {
           "orig_version": "v2",
           "version": "MV2",
@@ -13524,7 +13611,7 @@
           "earliest_utc_iso": "2026-12-26T20:18:28Z",
           "earliest_source": "Zenodo",
           "date": "2026-12-26",
-          "pdf_url": "https://mathpreprints.org/QHQMS.ZRJGD/v2.pdf",
+          "pdf_url": "https://zenodo.org/records/25666509/files/ellipsoids_beat_ball_eigenvalue_sums_v2.pdf",
           "lean4": false,
           "lean4_status": "none",
           "note": "",
@@ -13611,7 +13698,7 @@
           "earliest_utc_iso": "2026-12-26T09:05:17Z",
           "earliest_source": "Zenodo",
           "date": "2026-12-26",
-          "pdf_url": "https://zenodo.org/records/25651652/files/ellipsoids_beat_ball_eigenvalue_sums_v1.pdf",
+          "pdf_url": "https://mathpreprints.org/QHQMS.ZRJGD/v1.pdf",
           "lean4": false,
           "lean4_status": "none",
           "note": "",
@@ -13694,24 +13781,24 @@
       ],
       "mirrors": {
         "master": {
-          "version": "MV2",
+          "version": "MV3",
           "url": "https://mathfolio.org/QHQMS.ZRJGD",
           "status": "Master",
-          "pdf_url": "https://mathpreprints.org/QHQMS.ZRJGD/v2.pdf"
+          "pdf_url": "https://mathpreprints.org/QHQMS.ZRJGD/v3.pdf"
         },
         "zenodo": {
-          "version": "MV2",
+          "version": "MV3",
           "doi": "10.5281/zenodo.25651651",
-          "record_id": "25666509",
+          "record_id": "25708388",
           "url": "https://doi.org/10.5281/zenodo.25651651",
-          "status": "Live (MV2)"
+          "status": "Live (MV3)"
         },
         "github": {
           "repo": "david44hello/paper_ellipsoids_beat_ball_eigenvalue_sums",
-          "version": "MV2",
-          "tag": "v2",
+          "version": "MV3",
+          "tag": "v3",
           "url": "https://github.com/david44hello/paper_ellipsoids_beat_ball_eigenvalue_sums",
-          "status": "Live (MV2)"
+          "status": "Live (MV3)"
         },
         "hexagon": {
           "id": "",
@@ -13730,17 +13817,17 @@
           "status": ""
         },
         "lean4": {
-          "status": "NONE",
-          "verified": false,
-          "label": "",
-          "summary": "",
-          "url": ""
+          "status": "VERIFIED",
+          "verified": true,
+          "label": "Lean 4",
+          "summary": "Lean 4 verified (9 checked statements)",
+          "url": "https://github.com/david44hello/paper_ellipsoids_beat_ball_eigenvalue_sums"
         },
         "lean": {
-          "status": "NONE",
-          "verified": false,
-          "label": "",
-          "url": ""
+          "status": "VERIFIED",
+          "verified": true,
+          "label": "Lean 4 verified (9 checked statements)",
+          "url": "https://github.com/david44hello/paper_ellipsoids_beat_ball_eigenvalue_sums"
         }
       }
     },
