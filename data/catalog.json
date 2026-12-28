@@ -1,7 +1,7 @@
 {
   "site_name": "MathPreprints",
   "domain": "mathpreprints.org",
-  "generated_utc": "2026-12-28T20:43:06Z",
+  "generated_utc": "2026-12-28T21:44:31Z",
   "users": [
     {
       "username": "davegoel",
@@ -24042,16 +24042,104 @@
       ],
       "orcid": "0009-0008-7568-1943",
       "title": "Laminar 3D Periodic Pipe Flow Resists Turbulence Below a Power-Law Threshold at High Reynolds Number",
-      "abstract": "We prove the first rigorous nonlinear stability theorem with an explicit power-law threshold for 3D periodic Hagen–Poiseuille pipe flow (0, 0, 1 − r²) at high Reynolds number Re = ν⁻¹. For the incompressible Navier–Stokes equations in a unit-radius pipe of fixed axial period L_z > 0 with no-slip walls and constant axial pressure gradient (periodic perturbation pressure), we prove uniform-in-frequency resolvent bounds on non-zero axial modes in a half-plane of width c_*(ν/L_z)^{1/2} (universal c_* > 0), giving enhanced-dissipation semigroup decay at rate c_*(ν/L_z)^{1/2} up to an algebraic Re-prefactor. For all L_z > 0 and Re ≥ Re_0(L_z), real-valued solenoidal no-slip perturbations with ‖u_in‖_{H^1} ≤ ε_2(L_z) Re^{-4} or ‖u_in‖_{H^3} ≤ ε_3(L_z) Re^{-173/48} yield unique global strong solutions that decay exponentially in H^1 at rate c/Re. If ‖u_in‖_{H^3} ≤ ε_3(L_z) Re^{-25/6} or ‖u_in‖_{H^1} ≤ ε_1(L_z) Re^{-45/8}, the non-zero axial modes decay at the faster rate c_*(L_z Re)^{-1/2} up to algebraic Re-prefactors. If ‖u_in‖_{H^3} ≤ ε_0(L_z) Re^{-135/32}, the perturbations also stay small in L^∞. Lean source link (when available): https://github.com/david44hello/paper_3d_pipe_poiseuille_stability/tree/main/lean This work was done with the assistance of AI tools under the author's supervision and steer; the author takes full responsibility for all contents.",
+      "abstract": "We prove the first rigorous nonlinear stability theorem with an explicit power-law threshold for 3D periodic Hagen–Poiseuille pipe flow (0, 0, 1 − r²) at high Reynolds number Re = ν⁻¹. For the incompressible Navier–Stokes equations in a unit-radius pipe of fixed axial period L_z > 0 with no-slip walls and constant axial pressure gradient (periodic perturbation pressure), we prove uniform-in-frequency resolvent bounds on non-zero axial modes in a half-plane of width c_*(ν/L_z)^{1/2} (universal c_* > 0), giving enhanced-dissipation semigroup decay at rate c_*(ν/L_z)^{1/2} up to an algebraic Re-prefactor. For all L_z > 0 and Re ≥ Re_0(L_z), real-valued solenoidal no-slip perturbations with ‖u_in‖_{H^1} ≤ ε_2(L_z) Re^{-4} or ‖u_in‖_{H^3} ≤ ε_3(L_z) Re^{-173/48} yield unique global strong solutions that decay exponentially in H^1 at rate c/Re. If ‖u_in‖_{H^3} ≤ ε_3(L_z) Re^{-25/6} or ‖u_in‖_{H^1} ≤ ε_1(L_z) Re^{-45/8}, the non-zero axial modes decay at the faster rate c_*(L_z Re)^{-1/2} up to algebraic Re-prefactors. If ‖u_in‖_{H^3} ≤ ε_0(L_z) Re^{-135/32}, the perturbations also stay small in L^∞. Lean source link (when available): https://github.com/david44hello/paper_3d_pipe_poiseuille_stability/tree/main/lean This work was done with the assistance of AI tools under the author's supervision and steer; the author takes full responsibility for all contents (with machine-checked Lean 4 proofs linked where applicable).",
       "category": "Mathematics",
       "discipline": "Mathematics",
-      "latest_version": "MV4",
-      "version_count": 4,
+      "latest_version": "MV5",
+      "version_count": 5,
       "first_date": "2026-12-25T19:29:31Z",
-      "latest_date": "2026-12-28T10:52:50Z",
+      "latest_date": "2026-12-28T21:41:04Z",
       "published_date": "2026-12-25",
-      "pdf_url": "https://mathpreprints.org/HJXHM.JJGFK/v4.pdf",
+      "pdf_url": "https://mathpreprints.org/HJXHM.JJGFK/v5.pdf",
       "versions": [
+        {
+          "orig_version": "v5",
+          "version": "MV5",
+          "earliest_utc": "2026-12-28 21:41 UTC",
+          "earliest_utc_iso": "2026-12-28T21:41:04Z",
+          "earliest_source": "Zenodo",
+          "date": "2026-12-28",
+          "pdf_url": "https://mathpreprints.org/HJXHM.JJGFK/v5.pdf",
+          "lean4": true,
+          "lean4_status": "verified",
+          "lean4_url": "https://github.com/david44hello/paper_3d_pipe_poiseuille_stability/tree/v5",
+          "note": "",
+          "zenodo_record_id": "25730236",
+          "zenodo_url": "https://zenodo.org/records/25730236",
+          "github_tag": "v5",
+          "github_tag_url": "https://github.com/david44hello/paper_3d_pipe_poiseuille_stability/tree/v5",
+          "hexagon_status": "QUEUED",
+          "palomar_id": "",
+          "platforms": {
+            "mathfolio": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://mathpreprints.org/HJXHM.JJGFK/mv5/",
+              "utc": "2026-12-28 21:41 UTC",
+              "has_pdf": true
+            },
+            "github": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://github.com/david44hello/paper_3d_pipe_poiseuille_stability/tree/v5",
+              "tag": "v5",
+              "utc": ""
+            },
+            "zenodo": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://zenodo.org/records/25730236",
+              "record_id": "25730236",
+              "doi": "10.5281/zenodo.25730236",
+              "version": "v5",
+              "utc": "2026-12-28 21:41 UTC"
+            },
+            "hexagon": {
+              "present": false,
+              "status": "QUEUED",
+              "url": "https://hexagonmath.org/2612.09807",
+              "id": "2612.09807",
+              "version": "",
+              "utc": ""
+            },
+            "palomar": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "utc": ""
+            }
+          },
+          "version_slug": "mv5",
+          "authors": [
+            {
+              "name": "Dave Goel",
+              "orcid": "0009-0008-7568-1943",
+              "handle": "davegoel"
+            }
+          ],
+          "pdf_sha256": "f8ff133412ab51e11d5f2aebed0f6ece0b8fefb3061e558747cf67ea6ccd4670",
+          "pdf_bytes": 971700,
+          "proofs": {
+            "has_proofs": true,
+            "sha256sums_url": "https://mathpreprints.org/HJXHM.JJGFK/proofs/v5/SHA256SUMS.txt",
+            "tsr_url": "https://mathpreprints.org/HJXHM.JJGFK/proofs/v5/3d_pipe_poiseuille_stability_v5.pdf.tsr",
+            "tsr_sums_url": "https://mathpreprints.org/HJXHM.JJGFK/proofs/v5/SHA256SUMS.txt.tsr",
+            "ots_url": "https://mathpreprints.org/HJXHM.JJGFK/proofs/v5/3d_pipe_poiseuille_stability_v5.pdf.ots",
+            "ots_sums_url": "https://mathpreprints.org/HJXHM.JJGFK/proofs/v5/SHA256SUMS.txt.ots",
+            "proof_doc_url": "https://mathpreprints.org/HJXHM.JJGFK/proofs/v5/TIMESTAMP_PROOF.md",
+            "github_timestamps_url": "https://github.com/david44hello/paper_3d_pipe_poiseuille_stability/tree/main/timestamps/v5",
+            "files": [
+              "3d_pipe_poiseuille_stability_v5.pdf.ots",
+              "3d_pipe_poiseuille_stability_v5.pdf.tsr",
+              "SHA256SUMS.txt",
+              "SHA256SUMS.txt.ots",
+              "SHA256SUMS.txt.tsr",
+              "TIMESTAMP_PROOF.md",
+              "TIMESTAMP_PROOF.txt"
+            ]
+          }
+        },
         {
           "orig_version": "v4",
           "version": "MV4",
@@ -24059,7 +24147,7 @@
           "earliest_utc_iso": "2026-12-28T10:52:50Z",
           "earliest_source": "GitHub",
           "date": "2026-12-28",
-          "pdf_url": "https://mathpreprints.org/HJXHM.JJGFK/v4.pdf",
+          "pdf_url": "https://zenodo.org/records/25713323/files/3d_pipe_poiseuille_stability_v4.pdf",
           "lean4": true,
           "lean4_status": "verified",
           "lean4_url": "https://github.com/david44hello/paper_3d_pipe_poiseuille_stability/tree/v4",
@@ -24323,7 +24411,7 @@
           "earliest_utc_iso": "2026-12-25T19:29:31Z",
           "earliest_source": "GitHub",
           "date": "2026-12-25",
-          "pdf_url": "https://zenodo.org/records/25639317/files/3d_pipe_poiseuille_stability_v1.pdf",
+          "pdf_url": "https://mathpreprints.org/HJXHM.JJGFK/v1.pdf",
           "lean4": false,
           "lean4_status": "none",
           "lean4_url": "",
@@ -24407,24 +24495,24 @@
       ],
       "mirrors": {
         "master": {
-          "version": "MV4",
+          "version": "MV5",
           "url": "https://mathfolio.org/HJXHM.JJGFK",
           "status": "Master",
-          "pdf_url": "https://mathpreprints.org/HJXHM.JJGFK/v4.pdf"
+          "pdf_url": "https://mathpreprints.org/HJXHM.JJGFK/v5.pdf"
         },
         "zenodo": {
-          "version": "MV4",
+          "version": "MV5",
           "doi": "10.5281/zenodo.25639316",
-          "record_id": "25713323",
+          "record_id": "25730236",
           "url": "https://doi.org/10.5281/zenodo.25639316",
-          "status": "Live (MV4)"
+          "status": "Live (MV5)"
         },
         "github": {
           "repo": "david44hello/paper_3d_pipe_poiseuille_stability",
-          "version": "MV4",
-          "tag": "v4",
+          "version": "MV5",
+          "tag": "v5",
           "url": "https://github.com/david44hello/paper_3d_pipe_poiseuille_stability",
-          "status": "Live (MV4)"
+          "status": "Live (MV5)"
         },
         "hexagon": {
           "id": "2612.09807",
