@@ -1,7 +1,7 @@
 {
   "site_name": "MathPreprints",
   "domain": "mathpreprints.org",
-  "generated_utc": "2026-12-28T02:45:56Z",
+  "generated_utc": "2026-12-28T02:48:02Z",
   "users": [
     {
       "username": "davegoel",
@@ -6748,7 +6748,7 @@
       "first_date": "2026-12-27T01:55:18Z",
       "latest_date": "2026-12-28T02:45:21Z",
       "published_date": "2026-12-27",
-      "pdf_url": "https://mathpreprints.org/NGLFH.FHBVK/v1.pdf",
+      "pdf_url": "https://mathpreprints.org/NGLFH.FHBVK/v2.pdf",
       "versions": [
         {
           "orig_version": "v2",
@@ -6757,7 +6757,7 @@
           "earliest_utc_iso": "2026-12-28T02:45:21Z",
           "earliest_source": "Zenodo",
           "date": "2026-12-28",
-          "pdf_url": "https://mathpreprints.org/NGLFH.FHBVK/v1.pdf",
+          "pdf_url": "https://mathpreprints.org/NGLFH.FHBVK/v2.pdf",
           "lean4": true,
           "lean4_status": "verified",
           "note": "",
@@ -6815,10 +6815,26 @@
               "handle": "davegoel"
             }
           ],
-          "pdf_sha256": "ef40cf97720b7ea97b1204d47d673a4efc5e82990ee0e08244209bf1e2f2ae0f",
-          "pdf_bytes": 358430,
+          "pdf_sha256": "95a565cb70d99fdf20882c0c17c86c4f8a91c207e05fca25cf1504e82dece0b2",
+          "pdf_bytes": 359094,
           "proofs": {
-            "has_proofs": false
+            "has_proofs": true,
+            "sha256sums_url": "https://mathpreprints.org/NGLFH.FHBVK/proofs/v2/SHA256SUMS.txt",
+            "tsr_url": "https://mathpreprints.org/NGLFH.FHBVK/proofs/v2/viterbo_parallelotopes_v2.pdf.tsr",
+            "tsr_sums_url": "https://mathpreprints.org/NGLFH.FHBVK/proofs/v2/SHA256SUMS.txt.tsr",
+            "ots_url": "https://mathpreprints.org/NGLFH.FHBVK/proofs/v2/viterbo_parallelotopes_v2.pdf.ots",
+            "ots_sums_url": "https://mathpreprints.org/NGLFH.FHBVK/proofs/v2/SHA256SUMS.txt.ots",
+            "proof_doc_url": "https://mathpreprints.org/NGLFH.FHBVK/proofs/v2/TIMESTAMP_PROOF.md",
+            "github_timestamps_url": "https://github.com/david44hello/paper_viterbo_inequality_parallelotopes/tree/main/timestamps/v2",
+            "files": [
+              "SHA256SUMS.txt",
+              "SHA256SUMS.txt.ots",
+              "SHA256SUMS.txt.tsr",
+              "TIMESTAMP_PROOF.md",
+              "TIMESTAMP_PROOF.txt",
+              "viterbo_parallelotopes_v2.pdf.ots",
+              "viterbo_parallelotopes_v2.pdf.tsr"
+            ]
           }
         },
         {
@@ -6914,7 +6930,7 @@
           "version": "MV2",
           "url": "https://mathfolio.org/NGLFH.FHBVK",
           "status": "Master",
-          "pdf_url": "https://mathpreprints.org/NGLFH.FHBVK/v1.pdf"
+          "pdf_url": "https://mathpreprints.org/NGLFH.FHBVK/v2.pdf"
         },
         "zenodo": {
           "version": "MV2",
