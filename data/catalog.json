@@ -1,7 +1,7 @@
 {
   "site_name": "MathPreprints",
   "domain": "mathpreprints.org",
-  "generated_utc": "2026-12-28T21:57:58Z",
+  "generated_utc": "2026-12-28T22:13:45Z",
   "users": [
     {
       "username": "davegoel",
@@ -71,15 +71,15 @@
           "earliest_source": "Zenodo",
           "date": "2026-12-28",
           "pdf_url": "https://mathpreprints.org/FJRBL.VWZTM/v1.pdf",
-          "lean4": false,
-          "lean4_status": "none",
-          "lean4_url": "",
+          "lean4": true,
+          "lean4_status": "verified",
+          "lean4_url": "https://github.com/david44hello/paper_axial_dipole_dynamo_bounds",
           "note": "",
           "zenodo_record_id": "25730286",
           "zenodo_url": "https://zenodo.org/records/25730286",
           "github_tag": "",
           "github_tag_url": "https://github.com/david44hello/paper_axial_dipole_dynamo_bounds",
-          "hexagon_status": "NONE",
+          "hexagon_status": "QUEUED",
           "palomar_id": "",
           "platforms": {
             "mathfolio": {
@@ -107,7 +107,7 @@
             },
             "hexagon": {
               "present": false,
-              "status": "NONE",
+              "status": "QUEUED",
               "url": "",
               "id": "",
               "version": "",
@@ -190,17 +190,17 @@
           "status": ""
         },
         "lean4": {
-          "status": "NONE",
-          "verified": false,
-          "label": "",
-          "summary": "",
-          "url": ""
+          "status": "VERIFIED",
+          "verified": true,
+          "label": "Lean 4",
+          "summary": "Lean 4 verified (51 checked statements)",
+          "url": "https://github.com/david44hello/paper_axial_dipole_dynamo_bounds/tree/main/lean"
         },
         "lean": {
-          "status": "NONE",
-          "verified": false,
-          "label": "",
-          "url": ""
+          "status": "VERIFIED",
+          "verified": true,
+          "label": "Lean 4 verified (51 checked statements)",
+          "url": "https://github.com/david44hello/paper_axial_dipole_dynamo_bounds/tree/main/lean"
         }
       }
     },
