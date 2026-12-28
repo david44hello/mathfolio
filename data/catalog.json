@@ -1,7 +1,7 @@
 {
   "site_name": "MathPreprints",
   "domain": "mathpreprints.org",
-  "generated_utc": "2026-12-28T15:38:23Z",
+  "generated_utc": "2026-12-28T16:10:18Z",
   "users": [
     {
       "username": "davegoel",
@@ -9,7 +9,7 @@
       "orcid": "0009-0008-7568-1943",
       "affiliation": "Independent",
       "hosting_mode": "hosted",
-      "paper_count": 576,
+      "paper_count": 577,
       "profile_path": "/u/davegoel/",
       "scholar_url": "https://scholar.google.com/citations?user=9O2t-MoAAAAJ",
       "arxiv_url": "https://arxiv.org/a/goel_d_2.html",
@@ -37,8 +37,172 @@
       "external_works": []
     }
   ],
-  "paper_count": 576,
+  "paper_count": 577,
   "papers": [
+    {
+      "master_id": "NKDXF.VJFBR",
+      "user": "davegoel",
+      "lifecycle_state": "ACTIVE",
+      "author": "Dave Goel",
+      "authors": [
+        {
+          "name": "Dave Goel",
+          "orcid": "0009-0008-7568-1943",
+          "handle": "davegoel"
+        }
+      ],
+      "orcid": "0009-0008-7568-1943",
+      "title": "No Shape or Composite of Stable Centrosymmetric Solids Can Beat the Flexoelectric Coupling of Its Best Material",
+      "abstract": "A strain gradient polarizes every insulating solid. The classical formula for this flexoelectric effect in thin beams has no upper limit as the thickness goes to zero. We prove a limit in three-dimensional strain-gradient elasticity. Take a body of any shape, composed in any way of centrosymmetric materials that are uniformly stable. Its electromechanical coupling factor $k^2$, the relative difference between its energies with open and with short-circuited electrodes, is strictly below the largest local coupling factor of its materials, whenever that value is positive. More precisely, $k^2$ is at most this value times the share of the strain gradients in the mechanical energy, taken at zero electric displacement. Very thin plates in constrained bending approach the limit of their bending channel. We also prove limits for ferroelectrics in the continuum theory of Landau, Ginzburg, and Devonshire. (1) For a ball with isotropic gradient energy in a screening or insulating medium, we compute the lowest eigenvalue of the gradient and depolarization energy over all vector fields. For second-order transitions it decides when a small ball loses its polarization, and whether uniform polarization or a vortex appears first. For films we bound the corresponding critical thickness from both sides. (2) For a laterally infinite ferroelectric layer on a dielectric layer, we show that the state of negative capacitance without domains has three regimes of thickness: its amplification is unbounded, or it has a finite cap, or the state is unstable for every finite dielectric layer. (3) For a uniaxial quartic double well, we bound the energy barrier for switching from below, with explicit constants and without assuming a shape of the nucleus. In a weak field $E$, the bound grows like $E^{-5/2}$ in the bulk and like $h/E$ in a sufficiently thin film of thickness $h$ between ideal electrodes. (4) In a film between ideal electrodes and without chiral interactions, we exclude localized stationary textures that are uniform across the film or purely of Bloch type, among them the corresponding polar skyrmions, if the uniform background has the lowest local energy and a standard dilation...",
+      "category": "Condensed Matter / Solid-State Physics / Continuum Electromechanics / Mathematical Physics",
+      "discipline": "Physics & Science",
+      "latest_version": "MV1",
+      "version_count": 1,
+      "first_date": "2026-12-28T16:03:03Z",
+      "latest_date": "2026-12-28T16:03:03Z",
+      "published_date": "2026-12-28",
+      "pdf_url": "https://mathpreprints.org/NKDXF.VJFBR/v1.pdf",
+      "versions": [
+        {
+          "orig_version": "v1",
+          "version": "MV1",
+          "earliest_utc": "2026-12-28 16:03 UTC",
+          "earliest_utc_iso": "2026-12-28T16:03:03Z",
+          "earliest_source": "GitHub",
+          "date": "2026-12-28",
+          "pdf_url": "https://mathpreprints.org/NKDXF.VJFBR/v1.pdf",
+          "lean4": false,
+          "lean4_status": "none",
+          "note": "",
+          "zenodo_record_id": "25721537",
+          "zenodo_url": "https://zenodo.org/records/25721537",
+          "github_tag": "v1",
+          "github_tag_url": "https://github.com/david44hello/paper_ferroelectric_and_flexoelectric_limits/tree/v1",
+          "hexagon_status": "NONE",
+          "palomar_id": "",
+          "platforms": {
+            "mathfolio": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://mathpreprints.org/NKDXF.VJFBR/mv1/",
+              "utc": "2026-12-28 16:09 UTC",
+              "has_pdf": true
+            },
+            "github": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://github.com/david44hello/paper_ferroelectric_and_flexoelectric_limits/tree/v1",
+              "tag": "v1",
+              "utc": "2026-12-28 16:03 UTC"
+            },
+            "zenodo": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://zenodo.org/records/25721537",
+              "record_id": "25721537",
+              "doi": "10.5281/zenodo.25721537",
+              "version": "v1",
+              "utc": "2026-12-28 16:05 UTC"
+            },
+            "hexagon": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "version": "",
+              "utc": ""
+            },
+            "palomar": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "utc": ""
+            }
+          },
+          "version_slug": "mv1",
+          "authors": [
+            {
+              "name": "Dave Goel",
+              "orcid": "0009-0008-7568-1943",
+              "handle": "davegoel"
+            }
+          ],
+          "pdf_sha256": "fe95c67edecb29959a44f43214c701c1bf8300cc3a27195064ddf722d834ab59",
+          "pdf_bytes": 1309595,
+          "proofs": {
+            "has_proofs": true,
+            "sha256sums_url": "https://mathpreprints.org/NKDXF.VJFBR/proofs/v1/SHA256SUMS.txt",
+            "tsr_url": "https://mathpreprints.org/NKDXF.VJFBR/proofs/v1/ferroelectric_and_flexoelectric_limits_v1.pdf.tsr",
+            "tsr_sums_url": "https://mathpreprints.org/NKDXF.VJFBR/proofs/v1/SHA256SUMS.txt.tsr",
+            "ots_url": "https://mathpreprints.org/NKDXF.VJFBR/proofs/v1/ferroelectric_and_flexoelectric_limits_v1.pdf.ots",
+            "ots_sums_url": "https://mathpreprints.org/NKDXF.VJFBR/proofs/v1/SHA256SUMS.txt.ots",
+            "proof_doc_url": "https://mathpreprints.org/NKDXF.VJFBR/proofs/v1/TIMESTAMP_PROOF.md",
+            "github_timestamps_url": "https://github.com/david44hello/paper_ferroelectric_and_flexoelectric_limits/tree/main/timestamps/v1",
+            "files": [
+              "SHA256SUMS.txt",
+              "SHA256SUMS.txt.ots",
+              "SHA256SUMS.txt.tsr",
+              "TIMESTAMP_PROOF.md",
+              "TIMESTAMP_PROOF.txt",
+              "ferroelectric_and_flexoelectric_limits_v1.pdf.ots",
+              "ferroelectric_and_flexoelectric_limits_v1.pdf.tsr"
+            ]
+          }
+        }
+      ],
+      "mirrors": {
+        "master": {
+          "version": "MV1",
+          "url": "https://mathfolio.org/NKDXF.VJFBR",
+          "status": "Master",
+          "pdf_url": "https://mathpreprints.org/NKDXF.VJFBR/v1.pdf"
+        },
+        "zenodo": {
+          "version": "MV1",
+          "doi": "10.5281/zenodo.25721536",
+          "record_id": "25721537",
+          "url": "https://doi.org/10.5281/zenodo.25721536",
+          "status": "Live (MV1)"
+        },
+        "github": {
+          "repo": "david44hello/paper_ferroelectric_and_flexoelectric_limits",
+          "version": "MV1",
+          "tag": "v1",
+          "url": "https://github.com/david44hello/paper_ferroelectric_and_flexoelectric_limits",
+          "status": "Live (MV1)"
+        },
+        "hexagon": {
+          "id": "",
+          "version": "",
+          "url": "",
+          "status": "Not on Hexagon"
+        },
+        "palomar": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "arxiv": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "lean4": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "summary": "",
+          "url": ""
+        },
+        "lean": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "url": ""
+        }
+      }
+    },
     {
       "master_id": "DVMTT.HTNQW",
       "user": "davegoel",
@@ -71,14 +235,14 @@
           "earliest_source": "GitHub",
           "date": "2026-12-28",
           "pdf_url": "https://mathpreprints.org/DVMTT.HTNQW/v2.pdf",
-          "lean4": false,
-          "lean4_status": "none",
+          "lean4": true,
+          "lean4_status": "partial",
           "note": "",
           "zenodo_record_id": "25714460",
           "zenodo_url": "https://zenodo.org/records/25714460",
           "github_tag": "v2",
           "github_tag_url": "https://github.com/david44hello/paper_electrostatic_pull_in_bounds/tree/v2",
-          "hexagon_status": "NONE",
+          "hexagon_status": "QUEUED",
           "palomar_id": "",
           "platforms": {
             "mathfolio": {
@@ -106,7 +270,7 @@
             },
             "hexagon": {
               "present": false,
-              "status": "NONE",
+              "status": "QUEUED",
               "url": "",
               "id": "",
               "version": "",
@@ -276,17 +440,17 @@
           "status": ""
         },
         "lean4": {
-          "status": "NONE",
+          "status": "PARTIAL",
           "verified": false,
-          "label": "",
-          "summary": "",
-          "url": ""
+          "label": "Lean 4 (partial)",
+          "summary": "Partial Lean 4 companion (selected steps; see paper footnote)",
+          "url": "https://github.com/david44hello/paper_electrostatic_pull_in_bounds"
         },
         "lean": {
-          "status": "NONE",
+          "status": "PARTIAL",
           "verified": false,
-          "label": "",
-          "url": ""
+          "label": "Partial Lean 4 companion (selected steps; see paper footnote)",
+          "url": "https://github.com/david44hello/paper_electrostatic_pull_in_bounds"
         }
       }
     },
@@ -353,7 +517,7 @@
               "record_id": "25710556",
               "doi": "10.5281/zenodo.25710556",
               "version": "v1",
-              "utc": "2026-12-28 08:59 UTC"
+              "utc": "2026-12-28 09:00 UTC"
             },
             "hexagon": {
               "present": false,
@@ -1539,7 +1703,7 @@
       ],
       "orcid": "0009-0008-7568-1943",
       "title": "Pressure-Stable 3D Hanging Drops Strictly Beat Tate's 1864 Law and Hydrophobic Cylindrical Pores Obey Path-Independent Wetting-Barrier Bounds",
-      "abstract": "Equilibrium capillary phenomena—superomniphobic breakthrough, Cassie-to-Wenzel barriers, sessile and pendant drops, capillary bridges, and droplet pinning—obey the three-dimensional Gauss–Capillary functional, yet classical criteria assume axial symmetry, small slopes, or heuristic pathways. We prove five non-perturbative three-dimensional variational and stability theorems without symmetry or small-slope assumptions (with exact regularity and domain hypotheses stated in Theorems 1–5). First, for $C^2$ menisci trapping gas pockets at $p_{\\mathrm{top}}>0$ under smooth-facet or two-facet-ridge contact-point admissibility, we prove non-graph overhang necessity ($\\sup_\\Sigma(\\theta_Y^+ + \\psi_+) > \\pi$), a universal horizontal-projection traction bound ($|(\\mathbf{m}_M\\cdot\\mathbf{e}_z)\\,ds| \\le d\\sigma_{xy}$) giving sharp local Tier II–III smooth-facet ceilings at $g=0$, and a rigid-transport pore-throat ceiling ($\\Delta p \\le 2\\gamma/R_{\\mathrm{throat}}$ at $g=0$ with prescribed liquid and gas reservoirs). Second, at $g=0$ in vertical cylindrical pores $D_0\\times(-H,0)$ with hydrophobic floors ($\\theta_b\\in[\\pi/2,\\pi]$, proved sharp by a two-wedge counterexample), BV vertical rearrangement, Bregman calibration around a regular pinned meniscus ($\\delta_{\\mathrm{pin}}\\ge 0$), and coarea reduction prove three-dimensional floor-free ($a_B=0$) Cassie uniqueness ($\\theta_w\\in(\\pi/2,\\pi]$, $0\\le\\Delta p<\\Delta p_{\\mathrm{crit}}$, $d_{\\max}<H$), a path-independent one-dimensional Beltrami minimax floor on the three-dimensional nucleation barrier ($\\theta_w\\in[\\pi/2,\\pi]$), and conditional strict barrier positivity $\\Delta E^\\ddagger>0$ under $\\theta_w\\in(\\pi/2,\\pi]$, $0\\le\\Delta p<\\Delta p_{\\mathrm{crit}}$, $h_C\\in W^{1,\\infty}$ ($\\delta_{\\mathrm{pin}}\\ge 0$), and positive floor clearance. Third, on homogeneous flat plates with free contact lines (the vertical virial holding pinned or patterned), we prove all-Bond-number three-dimensional sessile equipartition $U_{\\mathrm{grav}}=\\mathcal{F}_{\\mathrm{cap}}-\\frac{3}{2}\\gamma\\int_M(1-\\nu_z^2)\\,d\\mathcal{H}^2<\\mathcal{F}_{\\mathrm{cap}}$, with $U_{\\mathrm{grav}}/\\mathcal{F}_{\\mathrm{cap}}\\to 1$ and...",
+      "abstract": "Equilibrium capillary phenomena—superomniphobic breakthrough, Cassie-to-Wenzel barriers, sessile and pendant drops, capillary bridges, and droplet pinning—obey the three-dimensional Gauss–Capillary functional, yet classical criteria assume axial symmetry, small slopes, or heuristic pathways. We prove five non-perturbative three-dimensional variational and stability theorems without symmetry or small-slope assumptions (with exact regularity and domain hypotheses stated in Theorems 1–5). First, for $C^2$ menisci trapping gas pockets at $p_{\\mathrm{top}}>0$ under smooth-facet or two-facet-ridge contact-point admissibility, we prove non-graph overhang necessity ($\\sup_\\Sigma(\\theta_Y^+ + \\psi_+) > \\pi$), a universal horizontal-projection traction bound ($|(\\mathbf{m}_M\\cdot\\mathbf{e}_z)\\,ds| \\le d\\sigma_{xy}$) giving sharp local Tier II–III smooth-facet ceilings at $g=0$, and a rigid-transport pore-throat ceiling ($\\Delta p \\le 2\\gamma/R_{\\mathrm{throat}}$ at $g=0$ with prescribed liquid and gas reservoirs). Second, at $g=0$ in vertical cylindrical pores $D_0\\times(-H,0)$ with hydrophobic floors ($\\theta_b\\in[\\pi/2,\\pi]$, proved sharp by a two-wedge counterexample), BV vertical rearrangement, Bregman calibration around a regular pinned meniscus ($\\delta_{\\mathrm{pin}}\\ge 0$), and coarea reduction prove three-dimensional floor-free ($a_B=0$) Cassie uniqueness ($\\theta_w\\in(\\pi/2,\\pi]$, $0\\le\\Delta p 0$ under $\\theta_w\\in(\\pi/2,\\pi]$, $0\\le\\Delta p 0$ (exact at the $g=0$ hemisphere $\\theta=\\pi/2$), strictly improving Tate's 1864 law ($A_0>0$); on homogeneous free ceilings we prove exact $2$-to-$1$ duality ($|U_{\\mathrm{grav}}| 0$), $p_0>0$ for all $\\theta_Y\\in[\\pi/2,\\pi)$, and hydrophobic quadratic ceilings ($g>0$). Fifth, we prove a gravity-included three-dimensional bridge pull-off virial, single-global-volume-constraint $g=0$ Rayleigh–Plateau ceilings (Dirichlet, and flat-plate Neumann under $C^1$ adhesion with $\\theta_Y=\\pi/2$ and vanishing normal adhesion gradient), sharp flat-plate Furmidge retention bounds ($k\\le 1$ over measurable profiles on $\\mathbf{e}$-convex footprints; $k_{\\mathrm{aff}}=A_0/(wL)$ for endpoint-normalized affine-in-$x$ $\\cos\\theta(x)$)...",
       "category": "Soft Matter / Fluid Dynamics / Capillary Free-Boundary Physics / Geometric Calculus of Variations",
       "discipline": "Physics & Science",
       "latest_version": "MV1",
@@ -1867,7 +2031,7 @@
       ],
       "orcid": "0009-0008-7568-1943",
       "title": "Absorbing All Incoming Single-Frequency Sound Kills 3D Acoustic Trapping Stiffness for Any Passive Object",
-      "abstract": "We establish five unified three-dimensional theorems bounding monochromatic passive acoustic scattering (valid non-perturbatively at all $ka \\in (0,\\infty)$ in Theorems 1, 2A, 3, and 4, and in the leading-order Rayleigh Gor'kov limit in Theorem 2B) and prescribed-forcing reduced viscothermal streaming models at arbitrary streaming Reynolds numbers $\\mathrm{Re}_s \\in [0,\\infty)$ (Theorem 5). Sharpness statements in Theorems 1, 2A, and 3 hold within the abstract passive scattering-channel class ($\\tilde{S}^\\dagger\\tilde{S}\\le I$). First, for any passive $L$-multipole scatterer supported on complete azimuthal blocks in a single-angle non-diffracting conical or Bessel beam of half-cone angle $\\beta$ and minimum active azimuthal order $m_{\\min}$, pulling is impossible below $\\beta_c(L,m_{\\min}) = \\arccos \\xi_{L+1}^{(m_{\\min})}$ (recovering $\\beta_c(1,0) = \\arccos(1/\\sqrt{3}) \\approx 54.74^\\circ < 60^\\circ$), breaking axisymmetry in vortex beams by opening active channels down to $m_{\\min}=0$ (e.g., $W=V_L$) lowers this necessary threshold to $\\beta_c(L,0)$, and a passive trust-region secular law bounds the maximum pulling force. Second, for arbitrary passive 3D scatterers at all $ka \\in (0,\\infty)$ in any finite-power $L^2(S^2)$ field, an exact operator-commutator Jacobian yields the sharp Pythagorean stiffness–curl trade-off $(\\nabla\\cdot\\mathbf{F})^2 + |\\nabla\\times\\mathbf{F}|^2 \\le (2k/c_0)^2 P_{\\mathrm{in}}(P_{\\mathrm{in}}-P_{\\mathrm{abs}})$, a companion Frobenius budget, and coherent-perfect-absorber anti-trapping ($P_{\\mathrm{abs}}(\\mathbf{0})=P_{\\mathrm{in}} \\implies J(\\mathbf{0})=0$). In the Rayleigh Gor'kov limit, the trapping Hessian of any finite-power Herglotz array reduces strictly to the $16$ modes $\\ell \\le 3$: for $f_2 > 0$ and $f_1/f_2 \\in [r_-, r_+]$, circularly polarized $(\\ell=1,3)$ vortex traps attain the global $16$-mode isotropic ceiling ($+23.19\\%$ over pure dipole) and beat every real pressure-node standing wave ($a_0 = 0$) by $(7+\\sqrt{105})/(7+\\sqrt{70}) \\approx 1.1224$; for density-matched particles ($f_2=0, f_1>0$), no $K \\succ 0$ 3D trap exists at any pressure node, no local minimum exists at any nonzero pressure point of a real...",
+      "abstract": "We establish five unified three-dimensional theorems bounding monochromatic passive acoustic scattering (valid non-perturbatively at all $ka \\in (0,\\infty)$ in Theorems 1, 2A, 3, and 4, and in the leading-order Rayleigh Gor'kov limit in Theorem 2B) and prescribed-forcing reduced viscothermal streaming models at arbitrary streaming Reynolds numbers $\\mathrm{Re}_s \\in [0,\\infty)$ (Theorem 5). Sharpness statements in Theorems 1, 2A, and 3 hold within the abstract passive scattering-channel class ($\\tilde{S}^\\dagger\\tilde{S}\\le I$). First, for any passive $L$-multipole scatterer supported on complete azimuthal blocks in a single-angle non-diffracting conical or Bessel beam of half-cone angle $\\beta$ and minimum active azimuthal order $m_{\\min}$, pulling is impossible below $\\beta_c(L,m_{\\min}) = \\arccos \\xi_{L+1}^{(m_{\\min})}$ (recovering $\\beta_c(1,0) = \\arccos(1/\\sqrt{3}) \\approx 54.74^\\circ 0$ and $f_1/f_2 \\in [r_-, r_+]$, circularly polarized $(\\ell=1,3)$ vortex traps attain the global $16$-mode isotropic ceiling ($+23.19\\%$ over pure dipole) and beat every real pressure-node standing wave ($a_0 = 0$) by $(7+\\sqrt{105})/(7+\\sqrt{70}) \\approx 1.1224$; for density-matched particles ($f_2=0, f_1>0$), no $K \\succ 0$ 3D trap exists at any pressure node, no local minimum exists at any nonzero pressure point of a real standing wave, and every nonzero-pressure local minimum with $\\Delta U > 0$ (hence every $K \\succ 0$ trap) requires local superoscillation $|\\nabla\\arg P| > k$. Third, for pure azimuthal-$m_0$ beams ($|m_0|\\le L$) on passive scatterers supported on $V_L$ (projected power $P_{\\mathrm{in},L}$), we prove a chirality–absorption OAM torque dichotomy ($|\\tau_z - \\frac{m_0}{\\omega}P_{\\mathrm{in},L}| \\le \\frac{L}{\\omega}(P_{\\mathrm{in},L}-P_{\\mathrm{abs}})$) and joint outgoing recoil–OAM convex polygon, reducing at $L=1$ to the sharp diamond $\\sqrt{3}|\\mu_z| + |\\lambda_z| \\le 1$ ($\\|\\mathbf{w}\\|>0$). Fourth, from exact $L^2(B_R)$-orthogonality of regular spherical waves and their gradients, we prove a prefactor-$1$ zero-truncation Lippmann–Schwinger channel ellipsoid for arbitrary inhomogeneous scalar-fluid or scalar-viscoelastic 3D bodies in $B_R$ with finite...",
       "category": "Acoustics / Continuum Wave Physics / Fluid Mechanics / Viscothermal Acoustic Streaming",
       "discipline": "Physics & Science",
       "latest_version": "MV1",
@@ -6736,7 +6900,7 @@
       "latest_version": "MV2",
       "version_count": 2,
       "first_date": "2026-12-27T04:16:44Z",
-      "latest_date": "2026-12-28T06:35:30Z",
+      "latest_date": "2026-12-28T06:35:36Z",
       "published_date": "2026-12-27",
       "pdf_url": "https://mathpreprints.org/WGMJR.PRZQR/v2.pdf",
       "versions": [
@@ -6744,7 +6908,7 @@
           "orig_version": "v2",
           "version": "MV2",
           "earliest_utc": "2026-12-28 06:35 UTC",
-          "earliest_utc_iso": "2026-12-28T06:35:30Z",
+          "earliest_utc_iso": "2026-12-28T06:35:36Z",
           "earliest_source": "Zenodo",
           "date": "2026-12-28",
           "pdf_url": "https://mathpreprints.org/WGMJR.PRZQR/v2.pdf",
@@ -8072,7 +8236,7 @@
       ],
       "orcid": "0009-0008-7568-1943",
       "title": "Viterbo's Inequality Survives for the Ekeland–Hofer–Zehnder Capacity of Every Stretched or Skewed Cube",
-      "abstract": "For a convex body in ℝ^(2n), Viterbo's inequality says that the nth power of a normalized symplectic capacity is at most n! times the volume. For the Ekeland–Hofer–Zehnder capacity it fails for general convex bodies, and for centrally symmetric ones it is an open question. We prove it for this capacity and every invertible linear image of a cube, in every even dimension and in every position relative to the symplectic form. In dimension four, equality holds exactly for the product of a centered square and its polar in conjugate planes, up to translation, dilation and linear symplectic maps. In all higher even dimensions the inequality is strict. We also treat centrally symmetric polytopes in ℝ^(2n) with at most exp(a√n) pairs of opposite facets, for any fixed a with 0 < a < π/√21. For all sufficiently large n, the nth power of their capacity is at most e^(−δn) n! times the volume, where δ > 0 depends only on a. The proof tests Haim-Kislev's formula for the capacity of a polytope on three pairs of opposite facets at a time, and a count on six indices then controls the mean square of the symplectic pairings of the facet normals. Lean source link (when available): https://github.com/david44hello/paper_viterbo_inequality_parallelotopes/tree/main/lean This work was done with the assistance of AI tools under the author's supervision and steer; the author takes full responsibility for all contents (with machine-checked Lean 4 proofs linked where applicable).",
+      "abstract": "For a convex body in ℝ^(2n), Viterbo's inequality says that the nth power of a normalized symplectic capacity is at most n! times the volume. For the Ekeland–Hofer–Zehnder capacity it fails for general convex bodies, and for centrally symmetric ones it is an open question. We prove it for this capacity and every invertible linear image of a cube, in every even dimension and in every position relative to the symplectic form. In dimension four, equality holds exactly for the product of a centered square and its polar in conjugate planes, up to translation, dilation and linear symplectic maps. In all higher even dimensions the inequality is strict. We also treat centrally symmetric polytopes in ℝ^(2n) with at most exp(a√n) pairs of opposite facets, for any fixed a with 0 0 depends only on a. The proof tests Haim-Kislev's formula for the capacity of a polytope on three pairs of opposite facets at a time, and a count on six indices then controls the mean square of the symplectic pairings of the facet normals. Lean source link (when available): https://github.com/david44hello/paper_viterbo_inequality_parallelotopes/tree/main/lean This work was done with the assistance of AI tools under the author's supervision and steer; the author takes full responsibility for all contents (with machine-checked Lean 4 proofs linked where applicable).",
       "category": "Mathematics",
       "discipline": "Mathematics",
       "latest_version": "MV2",
@@ -10997,7 +11161,7 @@
       ],
       "orcid": "0009-0008-7568-1943",
       "title": "Freitas and Gama's (2025) Growing Gap Conjecture Holds for Convex Domains",
-      "abstract": "List the Dirichlet eigenvalues λ_j and, when the Neumann spectrum is discrete, the Neumann eigenvalues μ_j of the Laplacian on a bounded domain in increasing order with multiplicity. Freitas and Gama conjectured in 2025 that the Neumann index can run ahead of the Dirichlet index by a growing amount p while μ_(j+p) ≤ λ_j still holds for every j: by a constant times j^(1−1/d) on every bounded domain in dimension d, with a constant depending only on d (Conjecture 1), and by an absolute constant times P √(j/(π V)) on every convex planar domain of perimeter P and area V (Conjecture 2). We prove Conjecture 2, and Conjecture 1 for convex domains, both with strict inequality. More precisely, for every bounded nonempty open convex set of volume V and surface area P in dimension d ≥ 2 and every j ≥ 1 we have μ_(j+p) < λ_j with p = ⌊c'_d P (j/V)^(1−1/d)⌋, where c'_d > 0 depends only on d. The power of j is optimal. The inequality follows from a bound for the counts on these sets: at every energy k² ≥ λ_1, k > 0, the number of Neumann eigenvalues strictly below k² exceeds the number of Dirichlet eigenvalues at most k² by at least c_d P k^(d−1), where c_d > 0 depends only on d. Conjecture 1 for arbitrary bounded domains remains open. On more general sets the Neumann count is the rank of the spectral projection of the Neumann Laplacian strictly below k², which may be infinite. With this count, for each fixed bounded nonempty open set of finite perimeter the difference is at least a positive constant times k^(d−1) at all frequencies k > 0, with a constant depending on the set. For fixed H > 0 and every bounded nonempty open set of volume V between two parallel hyperplanes at distance H/k the difference is at least c_(d,H) V k^d, where c_(d,H) > 0 depends only on d and H. The proof estimates the trace norm of the plane-wave operator of Safarov by pairing its boundary representation with its volume representation. Removing directions close to tangency converts this estimate into a lower bound for the number of its positive eigenvalues. Lean source link (when available): https://github.com/david44hello/paper_growing_gap_convex_domains/tree/main/lean This work was done with the...",
+      "abstract": "List the Dirichlet eigenvalues λ_j and, when the Neumann spectrum is discrete, the Neumann eigenvalues μ_j of the Laplacian on a bounded domain in increasing order with multiplicity. Freitas and Gama conjectured in 2025 that the Neumann index can run ahead of the Dirichlet index by a growing amount p while μ_(j+p) ≤ λ_j still holds for every j: by a constant times j^(1−1/d) on every bounded domain in dimension d, with a constant depending only on d (Conjecture 1), and by an absolute constant times P √(j/(π V)) on every convex planar domain of perimeter P and area V (Conjecture 2). We prove Conjecture 2, and Conjecture 1 for convex domains, both with strict inequality. More precisely, for every bounded nonempty open convex set of volume V and surface area P in dimension d ≥ 2 and every j ≥ 1 we have μ_(j+p) 0 depends only on d. The power of j is optimal. The inequality follows from a bound for the counts on these sets: at every energy k² ≥ λ_1, k > 0, the number of Neumann eigenvalues strictly below k² exceeds the number of Dirichlet eigenvalues at most k² by at least c_d P k^(d−1), where c_d > 0 depends only on d. Conjecture 1 for arbitrary bounded domains remains open. On more general sets the Neumann count is the rank of the spectral projection of the Neumann Laplacian strictly below k², which may be infinite. With this count, for each fixed bounded nonempty open set of finite perimeter the difference is at least a positive constant times k^(d−1) at all frequencies k > 0, with a constant depending on the set. For fixed H > 0 and every bounded nonempty open set of volume V between two parallel hyperplanes at distance H/k the difference is at least c_(d,H) V k^d, where c_(d,H) > 0 depends only on d and H. The proof estimates the trace norm of the plane-wave operator of Safarov by pairing its boundary representation with its volume representation. Removing directions close to tangency converts this estimate into a lower bound for the number of its positive eigenvalues. Lean source link (when available): https://github.com/david44hello/paper_growing_gap_convex_domains/tree/main/lean This work was done with the assistance of AI tools under the author's...",
       "category": "Mathematics",
       "discipline": "Mathematics",
       "latest_version": "MV2",
@@ -20120,7 +20284,7 @@
       ],
       "orcid": "0009-0008-7568-1943",
       "title": "The Endpoint Local Smoothing Conjecture Holds in Three and Higher Dimensions",
-      "abstract": "Sogge's local smoothing conjecture, recently proved by OpenAI, bounds a solution of the wave equation on R^d over a finite time interval by its initial data, with an arbitrarily small loss of derivatives. Heo, Nazarov and Seeger conjectured that in L^q no loss is needed for 2d/(d-1) < q < ∞, and proved this for d ≥ 4 and q > 2(d-1)/(d-3). We prove their conjecture for every d ≥ 3: in this range the half-wave propagator maps the Sobolev space L^q_s(R^d) of the sharp order s = (d-1)/2 - d/q to L^q(R^d × [1,2]). The proof rests on a sharp L^p inequality, 1 < p < 2d/(d+1), for sums of frequency-localized spheres with separated parameters and arbitrary coefficients. It also gives a characterization of the radial Fourier multipliers of L^p(R^d) in this range, as Seeger conjectured. In three dimensions the new ingredient is an elementary count of spheres that nearly touch in many different directions. Lean source link (when available): https://github.com/david44hello/paper_zero_loss_local_smoothing_d3/tree/main/lean This work was done with the assistance of AI tools under the author's supervision and steer; the author takes full responsibility for all contents (with machine-checked Lean 4 proofs linked where applicable).",
+      "abstract": "Sogge's local smoothing conjecture, recently proved by OpenAI, bounds a solution of the wave equation on R^d over a finite time interval by its initial data, with an arbitrarily small loss of derivatives. Heo, Nazarov and Seeger conjectured that in L^q no loss is needed for 2d/(d-1) 2(d-1)/(d-3). We prove their conjecture for every d ≥ 3: in this range the half-wave propagator maps the Sobolev space L^q_s(R^d) of the sharp order s = (d-1)/2 - d/q to L^q(R^d × [1,2]). The proof rests on a sharp L^p inequality, 1 < p < 2d/(d+1), for sums of frequency-localized spheres with separated parameters and arbitrary coefficients. It also gives a characterization of the radial Fourier multipliers of L^p(R^d) in this range, as Seeger conjectured. In three dimensions the new ingredient is an elementary count of spheres that nearly touch in many different directions. Lean source link (when available): https://github.com/david44hello/paper_zero_loss_local_smoothing_d3/tree/main/lean This work was done with the assistance of AI tools under the author's supervision and steer; the author takes full responsibility for all contents (with machine-checked Lean 4 proofs linked where applicable).",
       "category": "Mathematics",
       "discipline": "Mathematics",
       "latest_version": "MV3",
@@ -32993,7 +33157,7 @@
       ],
       "orcid": "0009-0008-7568-1943",
       "title": "Light Doping Splits the Square-Lattice t-J Model into Hole-Free and Hole-Rich Phases at Every Fixed Weak Exchange",
-      "abstract": "We consider the t-J model on the square lattice in the thermodynamic limit, for a fixed small ratio J/t. We prove that there is J₀ > 0 such that for every fixed 0 < J/t ≤ J₀ the energy per site of the ground states is exactly an affine function of the density of holes on an interval [0, δ_J] with δ_J > 0. So a lightly doped antiferromagnet separates into a phase without holes and a phase that is rich in holes, as Emery, Kivelson and Lin proposed in 1990. As J/t → 0, the number δ_J (J/t)^(-1/2) converges to (a/2π)^(1/2), where a is the largest possible mean number of singlets of neighboring spins per site. The two phases are seen in space. Let ν > 0, let J/t be fixed and small depending on ν, and let the density of holes be at most (1-ν) (a/2π)^(1/2) (J/t)^(1/2). Then in every ground state, for a suitable translation of a grid of large squares, the expected fraction of squares with an intermediate density of holes is as small as we like. So nearly every square has either almost no holes, or at least nearly the density (a/2π)^(1/2) (J/t)^(1/2). In three dimensions the same was proved in a companion paper by a contour argument for strongly correlated states. In two dimensions the direction of the spins in a region of the lattice is more uncertain, and the main step of that proof fails. We replace it by two new results: a sharp reduction of the energy to that of one hole for regions of nearly every size, and a bound for the singlets next to a hole by the part of the kinetic energy that this reduction does not use. Lean source link (when available): https://github.com/david44hello/paper_weak-exchange-phase-separation-t-j-model-square-lattice/tree/main/lean This work was done with the assistance of AI tools under the author's supervision and steer; the author takes full responsibility for all contents.",
+      "abstract": "We consider the t-J model on the square lattice in the thermodynamic limit, for a fixed small ratio J/t. We prove that there is J₀ > 0 such that for every fixed 0 0. So a lightly doped antiferromagnet separates into a phase without holes and a phase that is rich in holes, as Emery, Kivelson and Lin proposed in 1990. As J/t → 0, the number δ_J (J/t)^(-1/2) converges to (a/2π)^(1/2), where a is the largest possible mean number of singlets of neighboring spins per site. The two phases are seen in space. Let ν > 0, let J/t be fixed and small depending on ν, and let the density of holes be at most (1-ν) (a/2π)^(1/2) (J/t)^(1/2). Then in every ground state, for a suitable translation of a grid of large squares, the expected fraction of squares with an intermediate density of holes is as small as we like. So nearly every square has either almost no holes, or at least nearly the density (a/2π)^(1/2) (J/t)^(1/2). In three dimensions the same was proved in a companion paper by a contour argument for strongly correlated states. In two dimensions the direction of the spins in a region of the lattice is more uncertain, and the main step of that proof fails. We replace it by two new results: a sharp reduction of the energy to that of one hole for regions of nearly every size, and a bound for the singlets next to a hole by the part of the kinetic energy that this reduction does not use. Lean source link (when available): https://github.com/david44hello/paper_weak-exchange-phase-separation-t-j-model-square-lattice/tree/main/lean This work was done with the assistance of AI tools under the author's supervision and steer; the author takes full responsibility for all contents.",
       "category": "Mathematics",
       "discipline": "Mathematics",
       "latest_version": "MV2",
@@ -33244,13 +33408,13 @@
       ],
       "orcid": "0009-0008-7568-1943",
       "title": "Light Doping Splits the 3D t-J Model into Hole-Free and Hole-Rich Phases at Every Fixed Weak Exchange",
-      "abstract": "We consider the t-J model on the simple cubic lattice in the thermodynamic limit, for a fixed small ratio J/t. Emery, Kivelson and Lin argued in 1990 that a lightly doped antiferromagnet separates into a phase without holes and a phase that is rich in holes. We prove this for the t-J model in three dimensions: there is J₀ > 0 such that for every fixed 0 < J/t ≤ J₀ the energy per site of the ground states is exactly an affine function of the density of holes on an interval [0, δ_J] with δ_J > 0. As J/t → 0, the number δ_J (J/t)^(-3/5) converges to a constant ρ_*, which is given explicitly in terms of the ground state energy of the undoped antiferromagnet. The two phases are seen in space: for every ν > 0 and small fixed J/t, if the density of holes is at most (1-ν) ρ_* (J/t)^(3/5), then a suitable cube size, which can be chosen as large as we like, and a suitable translation make the expected fraction of cubes with an intermediate density of holes arbitrarily small. So nearly every cube has either almost no holes, or at least the density (1-ν) ρ_* (J/t)^(3/5). The proof is a contour argument for strongly correlated states at a fixed value of J/t. The contours are defined by the numbers of holes in blocks on infinitely many scales. An essential step joins quantum states along a surface, with explicit local error bounds that are small compared with the contour gain in the application. Lean source link (when available): https://github.com/david44hello/paper_weak-exchange-phase-separation-t-j-model/tree/main/lean This work was done with the assistance of AI tools under the author's supervision and steer; the author takes full responsibility for all contents.",
+      "abstract": "We consider the t-J model on the simple cubic lattice in the thermodynamic limit, for a fixed small ratio J/t. Emery, Kivelson and Lin argued in 1990 that a lightly doped antiferromagnet separates into a phase without holes and a phase that is rich in holes. We prove this for the t-J model in three dimensions: there is J₀ > 0 such that for every fixed 0 0. As J/t → 0, the number δ_J (J/t)^(-3/5) converges to a constant ρ_*, which is given explicitly in terms of the ground state energy of the undoped antiferromagnet. The two phases are seen in space: for every ν > 0 and small fixed J/t, if the density of holes is at most (1-ν) ρ_* (J/t)^(3/5), then a suitable cube size, which can be chosen as large as we like, and a suitable translation make the expected fraction of cubes with an intermediate density of holes arbitrarily small. So nearly every cube has either almost no holes, or at least the density (1-ν) ρ_* (J/t)^(3/5). The proof is a contour argument for strongly correlated states at a fixed value of J/t. The contours are defined by the numbers of holes in blocks on infinitely many scales. An essential step joins quantum states along a surface, with explicit local error bounds that are small compared with the contour gain in the application. Lean source link (when available): https://github.com/david44hello/paper_weak-exchange-phase-separation-t-j-model/tree/main/lean This work was done with the assistance of AI tools under the author's supervision and steer; the author takes full responsibility for all contents.",
       "category": "Mathematics",
       "discipline": "Mathematics",
       "latest_version": "MV2",
       "version_count": 2,
       "first_date": "2026-12-24T09:16:51Z",
-      "latest_date": "2026-12-28T06:23:51Z",
+      "latest_date": "2026-12-28T06:23:53Z",
       "published_date": "2026-12-24",
       "pdf_url": "https://mathpreprints.org/TNHXL.LSBCJ/v2.pdf",
       "versions": [
@@ -33258,7 +33422,7 @@
           "orig_version": "v2",
           "version": "MV2",
           "earliest_utc": "2026-12-28 06:23 UTC",
-          "earliest_utc_iso": "2026-12-28T06:23:51Z",
+          "earliest_utc_iso": "2026-12-28T06:23:53Z",
           "earliest_source": "Zenodo",
           "date": "2026-12-28",
           "pdf_url": "https://mathpreprints.org/TNHXL.LSBCJ/v2.pdf",
@@ -83464,7 +83628,7 @@
       ],
       "orcid": "0009-0008-7568-1943",
       "title": "Any Random Magnetic Field Lowers the 3D Ising Critical Temperature",
-      "abstract": "In three dimensions, a weak symmetric Gaussian random magnetic field preserves the low-temperature ordered phase of the Ising ferromagnet, while exponential decay at the pure critical temperature and a strict downward shift of the ordering threshold for fixed weak disorder remained open. We prove that any nonconstant i.i.d. real random field strictly lowers the ordering threshold of the nearest-neighbour Ising ferromagnet on Z^3. Without symmetry, moment, or smallness assumptions, for each beta in an open interval containing the pure critical point beta_c, the disorder-averaged boundary influence decays exponentially and the infinite-volume Gibbs measure is almost surely unique. For h_i = eps*g_i with g_i i.i.d., symmetric, and of unit variance, exponential decay holds (with decay constants that may depend on eps) for 0 < eps < eps_0 and 0 <= beta - beta_c <= c*eps^2 (c, eps_0 > 0 depending on the law of g_1). At beta_c, for these laws, we identify the crossover scale R(eps) = eps^(-2/(3-2*Delta)+o(1)) as eps -> 0 (Delta in (1/2, 3/4) the critical 3D Ising spin dimension), separating exponential screening above C*R(eps) from nonvanishing thermal and disorder-induced variances of normalized block spins at a small fixed fraction a*R(eps). On this scale we construct the universal infinite-volume 3D continuum random-field Ising model and prove universal finite positive limits, in crossover units, for the rescaled connected and disconnected susceptibilities, second-moment correlation lengths, local overlap, and singular quenched pressure deficit relative to the independent-spin pressure, whose amplitude equals (3 - 2*Delta)/6 times the overlap amplitude. The proofs use the recent construction of the critical three-dimensional Ising field.",
+      "abstract": "In three dimensions, a weak symmetric Gaussian random magnetic field preserves the low-temperature ordered phase of the Ising ferromagnet, while exponential decay at the pure critical temperature and a strict downward shift of the ordering threshold for fixed weak disorder remained open. We prove that any nonconstant i.i.d. real random field strictly lowers the ordering threshold of the nearest-neighbour Ising ferromagnet on Z^3. Without symmetry, moment, or smallness assumptions, for each beta in an open interval containing the pure critical point beta_c, the disorder-averaged boundary influence decays exponentially and the infinite-volume Gibbs measure is almost surely unique. For h_i = eps*g_i with g_i i.i.d., symmetric, and of unit variance, exponential decay holds (with decay constants that may depend on eps) for 0 0 depending on the law of g_1). At beta_c, for these laws, we identify the crossover scale R(eps) = eps^(-2/(3-2*Delta)+o(1)) as eps -> 0 (Delta in (1/2, 3/4) the critical 3D Ising spin dimension), separating exponential screening above C*R(eps) from nonvanishing thermal and disorder-induced variances of normalized block spins at a small fixed fraction a*R(eps). On this scale we construct the universal infinite-volume 3D continuum random-field Ising model and prove universal finite positive limits, in crossover units, for the rescaled connected and disconnected susceptibilities, second-moment correlation lengths, local overlap, and singular quenched pressure deficit relative to the independent-spin pressure, whose amplitude equals (3 - 2*Delta)/6 times the overlap amplitude. The proofs use the recent construction of the critical three-dimensional Ising field.",
       "category": "math-ph — Mathematical Physics",
       "discipline": "Mathematics",
       "latest_version": "MV4",
@@ -165178,7 +165342,7 @@
       "latest_version": "MV3",
       "version_count": 3,
       "first_date": "2026-11-16T22:53:25Z",
-      "latest_date": "2026-12-27T19:13:17Z",
+      "latest_date": "2026-12-27T19:13:20Z",
       "published_date": "2026-11-16",
       "pdf_url": "https://mathpreprints.org/SVRDD.QZCTZ/v3.pdf",
       "versions": [
@@ -165186,7 +165350,7 @@
           "orig_version": "v3",
           "version": "MV3",
           "earliest_utc": "2026-12-27 19:13 UTC",
-          "earliest_utc_iso": "2026-12-27T19:13:17Z",
+          "earliest_utc_iso": "2026-12-27T19:13:20Z",
           "earliest_source": "Zenodo",
           "date": "2026-12-27",
           "pdf_url": "https://mathpreprints.org/SVRDD.QZCTZ/v3.pdf",
@@ -171653,7 +171817,7 @@
       "latest_version": "MV6",
       "version_count": 6,
       "first_date": "2026-10-28T11:52:51Z",
-      "latest_date": "2026-12-27T19:19:18Z",
+      "latest_date": "2026-12-27T19:19:19Z",
       "published_date": "2026-10-28",
       "pdf_url": "https://mathpreprints.org/XNBWD.HHRGJ/v3.pdf",
       "versions": [
@@ -171661,7 +171825,7 @@
           "orig_version": "v3",
           "version": "MV6",
           "earliest_utc": "2026-12-27 19:19 UTC",
-          "earliest_utc_iso": "2026-12-27T19:19:18Z",
+          "earliest_utc_iso": "2026-12-27T19:19:19Z",
           "earliest_source": "Zenodo",
           "date": "2026-12-27",
           "pdf_url": "https://mathpreprints.org/XNBWD.HHRGJ/v3.pdf",
@@ -173136,7 +173300,7 @@
       "latest_version": "MV5",
       "version_count": 5,
       "first_date": "2026-10-24T05:30:03Z",
-      "latest_date": "2026-12-27T19:22:22Z",
+      "latest_date": "2026-12-27T19:22:23Z",
       "published_date": "2026-10-24",
       "pdf_url": "https://mathpreprints.org/NYZMF.VRMIB/v3.pdf",
       "versions": [
@@ -173144,7 +173308,7 @@
           "orig_version": "v3",
           "version": "MV5",
           "earliest_utc": "2026-12-27 19:22 UTC",
-          "earliest_utc_iso": "2026-12-27T19:22:22Z",
+          "earliest_utc_iso": "2026-12-27T19:22:23Z",
           "earliest_source": "Zenodo",
           "date": "2026-12-27",
           "pdf_url": "https://mathpreprints.org/NYZMF.VRMIB/v3.pdf",
