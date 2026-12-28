@@ -1,7 +1,7 @@
 {
   "site_name": "MathPreprints",
   "domain": "mathpreprints.org",
-  "generated_utc": "2026-12-28T02:28:28Z",
+  "generated_utc": "2026-12-28T02:32:54Z",
   "users": [
     {
       "username": "davegoel",
@@ -6593,7 +6593,7 @@
           "earliest_utc_iso": "2026-12-27T02:05:17Z",
           "earliest_source": "Zenodo",
           "date": "2026-12-27",
-          "pdf_url": "https://mathpreprints.org/BXMMW.DNPHX/v1.pdf",
+          "pdf_url": "https://zenodo.org/records/25672791/files/sharp_order_concentration_vertical_projections_v1.pdf",
           "lean4": false,
           "lean4_status": "none",
           "note": "",
@@ -127510,13 +127510,84 @@
       "abstract": "If equatorial zones cover the unit sphere, the sum of their angular widths is at least a half-turn. The zone–inradius conjecture asks whether the same bound holds for an incomplete covering when one adds the inradius of each uncovered component. We prove this inequality for up to four zones of arbitrary widths in every dimension. We also prove it for any number of zones when the complement has at most two antipodal pairs of components. The proof reduces a hypothetical four-zone counterexample to a special arrangement on the two-sphere and then deletes a narrowest zone.",
       "category": "math.MG — Metric Geometry",
       "discipline": "Mathematics",
-      "latest_version": "MV5",
-      "version_count": 5,
+      "latest_version": "MV6",
+      "version_count": 6,
       "first_date": "2026-12-12T00:07:09Z",
-      "latest_date": "2026-12-23T03:42:09Z",
+      "latest_date": "2026-12-28T02:30:20Z",
       "published_date": "2026-12-12",
-      "pdf_url": "https://mathpreprints.org/FOFXB.UUZFX/v5.pdf",
+      "pdf_url": "https://mathpreprints.org/FOFXB.UUZFX/v6.pdf",
       "versions": [
+        {
+          "orig_version": "v6",
+          "version": "MV6",
+          "earliest_utc": "2026-12-28 02:30 UTC",
+          "earliest_utc_iso": "2026-12-28T02:30:20Z",
+          "earliest_source": "Zenodo",
+          "date": "2026-12-28",
+          "pdf_url": "https://mathpreprints.org/FOFXB.UUZFX/v6.pdf",
+          "lean4": true,
+          "lean4_status": "verified",
+          "note": "",
+          "zenodo_record_id": "25702803",
+          "zenodo_url": "https://zenodo.org/records/25702803",
+          "github_tag": "v6",
+          "github_tag_url": "https://github.com/david44hello/paper_spherical-zone-inradius/tree/v6",
+          "hexagon_status": "QUEUED",
+          "palomar_id": "PALOMAR-2026-12-14-000031",
+          "platforms": {
+            "mathfolio": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://mathpreprints.org/FOFXB.UUZFX/mv6/",
+              "utc": "2026-12-28 02:30 UTC",
+              "has_pdf": true
+            },
+            "github": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://github.com/david44hello/paper_spherical-zone-inradius/tree/v6",
+              "tag": "v6",
+              "utc": ""
+            },
+            "zenodo": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://zenodo.org/records/25702803",
+              "record_id": "25702803",
+              "doi": "10.5281/zenodo.25702803",
+              "version": "v6",
+              "utc": "2026-12-28 02:30 UTC"
+            },
+            "hexagon": {
+              "present": false,
+              "status": "QUEUED",
+              "url": "https://hexagonmath.org/2612.01316",
+              "id": "2612.01316",
+              "version": "",
+              "utc": ""
+            },
+            "palomar": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://palomar-registry.org/entry?id=PALOMAR-2026-12-14-000031",
+              "id": "PALOMAR-2026-12-14-000031",
+              "utc": ""
+            }
+          },
+          "version_slug": "mv6",
+          "authors": [
+            {
+              "name": "Dave Goel",
+              "orcid": "0009-0008-7568-1943",
+              "handle": "davegoel"
+            }
+          ],
+          "pdf_sha256": "1d8aa89e6b63ab566c73bd07478847a2394b42a020ad6b30e2be9138f3b169a2",
+          "pdf_bytes": 400532,
+          "proofs": {
+            "has_proofs": false
+          }
+        },
         {
           "orig_version": "v5",
           "version": "MV5",
@@ -127524,7 +127595,7 @@
           "earliest_utc_iso": "2026-12-23T03:42:09Z",
           "earliest_source": "Zenodo",
           "date": "2026-12-23",
-          "pdf_url": "https://mathpreprints.org/FOFXB.UUZFX/v5.pdf",
+          "pdf_url": "https://zenodo.org/records/25550900/files/Goel_Spherical_Zone_Inradius_v5.pdf",
           "lean4": true,
           "lean4_status": "verified",
           "note": "",
@@ -127872,7 +127943,7 @@
           "earliest_utc_iso": "2026-12-12T00:07:09Z",
           "earliest_source": "Zenodo",
           "date": "2026-12-12",
-          "pdf_url": "https://zenodo.org/records/25108767/files/Goel_Spherical_Zone_Inradius.pdf",
+          "pdf_url": "https://mathpreprints.org/FOFXB.UUZFX/v1.pdf",
           "lean4": false,
           "lean4_status": "none",
           "note": "",
@@ -127939,24 +128010,24 @@
       ],
       "mirrors": {
         "master": {
-          "version": "MV5",
+          "version": "MV6",
           "url": "https://mathfolio.org/FOFXB.UUZFX",
           "status": "Master",
-          "pdf_url": "https://mathpreprints.org/FOFXB.UUZFX/v5.pdf"
+          "pdf_url": "https://mathpreprints.org/FOFXB.UUZFX/v6.pdf"
         },
         "zenodo": {
-          "version": "MV5",
+          "version": "MV6",
           "doi": "10.5281/zenodo.25108766",
-          "record_id": "25550900",
+          "record_id": "25702803",
           "url": "https://doi.org/10.5281/zenodo.25108766",
-          "status": "Live (MV5)"
+          "status": "Live (MV6)"
         },
         "github": {
           "repo": "david44hello/paper_spherical-zone-inradius",
-          "version": "MV5",
-          "tag": "v5",
+          "version": "MV6",
+          "tag": "v6",
           "url": "https://github.com/david44hello/paper_spherical-zone-inradius",
-          "status": "Live (MV5)"
+          "status": "Live (MV6)"
         },
         "hexagon": {
           "id": "2612.01316",
