@@ -1,7 +1,7 @@
 {
   "site_name": "MathPreprints",
   "domain": "mathpreprints.org",
-  "generated_utc": "2026-12-28T08:50:49Z",
+  "generated_utc": "2026-12-28T09:03:05Z",
   "users": [
     {
       "username": "davegoel",
@@ -9,7 +9,7 @@
       "orcid": "0009-0008-7568-1943",
       "affiliation": "Independent",
       "hosting_mode": "hosted",
-      "paper_count": 574,
+      "paper_count": 575,
       "profile_path": "/u/davegoel/",
       "scholar_url": "https://scholar.google.com/citations?user=9O2t-MoAAAAJ",
       "arxiv_url": "https://arxiv.org/a/goel_d_2.html",
@@ -37,8 +37,172 @@
       "external_works": []
     }
   ],
-  "paper_count": 574,
+  "paper_count": 575,
   "papers": [
+    {
+      "master_id": "GHSJT.SJHJX",
+      "user": "davegoel",
+      "lifecycle_state": "ACTIVE",
+      "author": "Dave Goel",
+      "authors": [
+        {
+          "name": "Dave Goel",
+          "orcid": "0009-0008-7568-1943",
+          "handle": "davegoel"
+        }
+      ],
+      "orcid": "0009-0008-7568-1943",
+      "title": "A Volume Form of Hadwiger's (1957) Illumination Bound Holds for Every Finite Set in a Product of Ellipsoids",
+      "abstract": "A direction illuminates a point x of a convex body K if a short step from x in this direction ends in the interior of K. For a set X of points of K we compare the least number of directions that illuminate all of X with the volume ratio |X + K|/|K|. This ratio is at most 2ᵈ in dimension d, so a bound by it for all convex bodies would give the upper bound in Hadwiger's illumination conjecture. We do not prove this in general. We prove that the number of directions is at most |X + K|/|K| for every finite set X in every finite product of ellipsoids. We prove the same bound for every set X, finite or infinite, in three further cases: in a product of ellipsoids, when every coordinate of X in an ellipsoid of dimension at least three is a boundary point or the center; in a product of ellipsoids of dimension at least 2048; and in a cone over an ellipsoid or a truncation of such a cone parallel to its base. In the first case centrally symmetric convex bodies that tile space by a lattice are allowed as further factors. In the second case one further factor is allowed, for example a product of intervals, planar ellipses and such tiles. The proofs assign the directions at random and compare the expected number of directions used with the volume, by means of a spherical Voronoi formula, Gaussian sign changes, and the boundary arcs of a union of disks. For cones and their truncations we bound the overlaps among four translates. This work was done with the assistance of AI tools under the author's supervision and steer; the author takes full responsibility for all contents.",
+      "category": "Mathematics",
+      "discipline": "Mathematics",
+      "latest_version": "MV1",
+      "version_count": 1,
+      "first_date": "2026-12-28T08:59:54Z",
+      "latest_date": "2026-12-28T08:59:54Z",
+      "published_date": "2026-12-28",
+      "pdf_url": "https://mathpreprints.org/GHSJT.SJHJX/v1.pdf",
+      "versions": [
+        {
+          "orig_version": "v1",
+          "version": "MV1",
+          "earliest_utc": "2026-12-28 08:59 UTC",
+          "earliest_utc_iso": "2026-12-28T08:59:54Z",
+          "earliest_source": "Zenodo",
+          "date": "2026-12-28",
+          "pdf_url": "https://mathpreprints.org/GHSJT.SJHJX/v1.pdf",
+          "lean4": false,
+          "lean4_status": "none",
+          "note": "",
+          "zenodo_record_id": "25710556",
+          "zenodo_url": "https://zenodo.org/records/25710556",
+          "github_tag": "",
+          "github_tag_url": "https://github.com/david44hello/paper_illumination_volume_bound_ellipsoids",
+          "hexagon_status": "NONE",
+          "palomar_id": "",
+          "platforms": {
+            "mathfolio": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://mathpreprints.org/GHSJT.SJHJX/mv1/",
+              "utc": "2026-12-28 09:02 UTC",
+              "has_pdf": true
+            },
+            "github": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://github.com/david44hello/paper_illumination_volume_bound_ellipsoids",
+              "tag": "",
+              "utc": ""
+            },
+            "zenodo": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://zenodo.org/records/25710556",
+              "record_id": "25710556",
+              "doi": "10.5281/zenodo.25710556",
+              "version": "v1",
+              "utc": "2026-12-28 08:59 UTC"
+            },
+            "hexagon": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "version": "",
+              "utc": ""
+            },
+            "palomar": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "utc": ""
+            }
+          },
+          "version_slug": "mv1",
+          "authors": [
+            {
+              "name": "Dave Goel",
+              "orcid": "0009-0008-7568-1943",
+              "handle": "davegoel"
+            }
+          ],
+          "pdf_sha256": "353927b601ae0ac9dd8117d7c5704e39f5e7ebe5c2f0929b9f284013e66954f1",
+          "pdf_bytes": 468606,
+          "proofs": {
+            "has_proofs": true,
+            "sha256sums_url": "https://mathpreprints.org/GHSJT.SJHJX/proofs/v1/SHA256SUMS.txt",
+            "tsr_url": "https://mathpreprints.org/GHSJT.SJHJX/proofs/v1/illumination_volume_bound_ellipsoids_v1.pdf.tsr",
+            "tsr_sums_url": "https://mathpreprints.org/GHSJT.SJHJX/proofs/v1/SHA256SUMS.txt.tsr",
+            "ots_url": "https://mathpreprints.org/GHSJT.SJHJX/proofs/v1/illumination_volume_bound_ellipsoids_v1.pdf.ots",
+            "ots_sums_url": "https://mathpreprints.org/GHSJT.SJHJX/proofs/v1/SHA256SUMS.txt.ots",
+            "proof_doc_url": "https://mathpreprints.org/GHSJT.SJHJX/proofs/v1/TIMESTAMP_PROOF.md",
+            "github_timestamps_url": "https://github.com/david44hello/paper_illumination_volume_bound_ellipsoids/tree/main/timestamps/v1",
+            "files": [
+              "SHA256SUMS.txt",
+              "SHA256SUMS.txt.ots",
+              "SHA256SUMS.txt.tsr",
+              "TIMESTAMP_PROOF.md",
+              "TIMESTAMP_PROOF.txt",
+              "illumination_volume_bound_ellipsoids_v1.pdf.ots",
+              "illumination_volume_bound_ellipsoids_v1.pdf.tsr"
+            ]
+          }
+        }
+      ],
+      "mirrors": {
+        "master": {
+          "version": "MV1",
+          "url": "https://mathfolio.org/GHSJT.SJHJX",
+          "status": "Master",
+          "pdf_url": "https://mathpreprints.org/GHSJT.SJHJX/v1.pdf"
+        },
+        "zenodo": {
+          "version": "MV1",
+          "doi": "10.5281/zenodo.25710555",
+          "record_id": "25710556",
+          "url": "https://doi.org/10.5281/zenodo.25710555",
+          "status": "Live (MV1)"
+        },
+        "github": {
+          "repo": "david44hello/paper_illumination_volume_bound_ellipsoids",
+          "version": "MV1",
+          "tag": "MV1",
+          "url": "https://github.com/david44hello/paper_illumination_volume_bound_ellipsoids",
+          "status": "Live (MV1)"
+        },
+        "hexagon": {
+          "id": "",
+          "version": "",
+          "url": "",
+          "status": "Not on Hexagon"
+        },
+        "palomar": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "arxiv": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "lean4": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "summary": "",
+          "url": ""
+        },
+        "lean": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "url": ""
+        }
+      }
+    },
     {
       "master_id": "BQMGJ.XFBCQ",
       "user": "davegoel",
@@ -5346,7 +5510,7 @@
           "zenodo_url": "https://zenodo.org/records/25678434",
           "github_tag": "",
           "github_tag_url": "https://github.com/david44hello/paper_cube_total_variation_neighborhood_slicing",
-          "hexagon_status": "QUEUED",
+          "hexagon_status": "MODERATION",
           "palomar_id": "",
           "platforms": {
             "mathfolio": {
@@ -5374,7 +5538,7 @@
             },
             "hexagon": {
               "present": false,
-              "status": "QUEUED",
+              "status": "MODERATION",
               "url": "",
               "id": "",
               "version": "",
