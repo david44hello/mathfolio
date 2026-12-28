@@ -1,7 +1,7 @@
 {
   "site_name": "MathPreprints",
   "domain": "mathpreprints.org",
-  "generated_utc": "2026-12-28T02:48:02Z",
+  "generated_utc": "2026-12-28T02:52:49Z",
   "users": [
     {
       "username": "davegoel",
@@ -6844,7 +6844,7 @@
           "earliest_utc_iso": "2026-12-27T01:55:18Z",
           "earliest_source": "Zenodo",
           "date": "2026-12-27",
-          "pdf_url": "https://mathpreprints.org/NGLFH.FHBVK/v1.pdf",
+          "pdf_url": "https://zenodo.org/records/25672656/files/viterbo_parallelotopes_v1.pdf",
           "lean4": false,
           "lean4_status": "none",
           "note": "",
@@ -126122,13 +126122,100 @@
       "abstract": "The spherical zone–inradius conjecture asks whether the widths of equatorial bands and the inradii of all uncovered components together amount to at least a half-turn. We prove the conjecture at every common width when the poles form a tight frame of rank at least nine and their number is at most five quarters of their rank. For any fixed multiple below the golden ratio, the conclusion holds in sufficiently high rank whenever the number of poles is at most that multiple of the rank. We start with a signed sum of maximum norm and construct centers for sign patterns obtained by reversing one sign. For unequal widths we give lower bounds when the number of poles exceeds their rank by one, two or three.",
       "category": "math.MG — Metric Geometry",
       "discipline": "Mathematics",
-      "latest_version": "MV2",
-      "version_count": 2,
+      "latest_version": "MV3",
+      "version_count": 3,
       "first_date": "2026-12-12T15:35:20Z",
-      "latest_date": "2026-12-24T03:48:09Z",
+      "latest_date": "2026-12-28T02:50:20Z",
       "published_date": "2026-12-12",
-      "pdf_url": "https://mathpreprints.org/SFTWS.VPNOA/v2.pdf",
+      "pdf_url": "https://mathpreprints.org/SFTWS.VPNOA/v3.pdf",
       "versions": [
+        {
+          "orig_version": "v3",
+          "version": "MV3",
+          "earliest_utc": "2026-12-28 02:50 UTC",
+          "earliest_utc_iso": "2026-12-28T02:50:20Z",
+          "earliest_source": "Zenodo",
+          "date": "2026-12-28",
+          "pdf_url": "https://mathpreprints.org/SFTWS.VPNOA/v3.pdf",
+          "lean4": true,
+          "lean4_status": "verified",
+          "note": "",
+          "zenodo_record_id": "25703186",
+          "zenodo_url": "https://zenodo.org/records/25703186",
+          "github_tag": "v3",
+          "github_tag_url": "https://github.com/david44hello/paper_tight-frame-zones/tree/v3",
+          "hexagon_status": "QUEUED",
+          "palomar_id": "PALOMAR-2026-12-24-000281",
+          "platforms": {
+            "mathfolio": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://mathpreprints.org/SFTWS.VPNOA/mv3/",
+              "utc": "2026-12-28 02:50 UTC",
+              "has_pdf": true
+            },
+            "github": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://github.com/david44hello/paper_tight-frame-zones/tree/v3",
+              "tag": "v3",
+              "utc": ""
+            },
+            "zenodo": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://zenodo.org/records/25703186",
+              "record_id": "25703186",
+              "doi": "10.5281/zenodo.25703186",
+              "version": "v3",
+              "utc": "2026-12-28 02:50 UTC"
+            },
+            "hexagon": {
+              "present": false,
+              "status": "QUEUED",
+              "url": "https://hexagonmath.org/2612.01417",
+              "id": "2612.01417",
+              "version": "",
+              "utc": ""
+            },
+            "palomar": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://palomar-registry.org/entry?id=PALOMAR-2026-12-24-000281",
+              "id": "PALOMAR-2026-12-24-000281",
+              "utc": ""
+            }
+          },
+          "version_slug": "mv3",
+          "authors": [
+            {
+              "name": "Dave Goel",
+              "orcid": "0009-0008-7568-1943",
+              "handle": "davegoel"
+            }
+          ],
+          "pdf_sha256": "b1485095a665bd68a78de9abf1d17d8aff591727f4491ca19d4339f0f98b7c36",
+          "pdf_bytes": 447627,
+          "proofs": {
+            "has_proofs": true,
+            "sha256sums_url": "https://mathpreprints.org/SFTWS.VPNOA/proofs/v3/SHA256SUMS.txt",
+            "tsr_url": "https://mathpreprints.org/SFTWS.VPNOA/proofs/v3/Goel_Tight_Frame_Zones_v3.pdf.tsr",
+            "tsr_sums_url": "https://mathpreprints.org/SFTWS.VPNOA/proofs/v3/SHA256SUMS.txt.tsr",
+            "ots_url": "https://mathpreprints.org/SFTWS.VPNOA/proofs/v3/Goel_Tight_Frame_Zones_v3.pdf.ots",
+            "ots_sums_url": "https://mathpreprints.org/SFTWS.VPNOA/proofs/v3/SHA256SUMS.txt.ots",
+            "proof_doc_url": "https://mathpreprints.org/SFTWS.VPNOA/proofs/v3/TIMESTAMP_PROOF.md",
+            "github_timestamps_url": "https://github.com/david44hello/paper_tight-frame-zones/tree/main/timestamps/v3",
+            "files": [
+              "Goel_Tight_Frame_Zones_v3.pdf.ots",
+              "Goel_Tight_Frame_Zones_v3.pdf.tsr",
+              "SHA256SUMS.txt",
+              "SHA256SUMS.txt.ots",
+              "SHA256SUMS.txt.tsr",
+              "TIMESTAMP_PROOF.md",
+              "TIMESTAMP_PROOF.txt"
+            ]
+          }
+        },
         {
           "orig_version": "v2",
           "version": "MV2",
@@ -126136,7 +126223,7 @@
           "earliest_utc_iso": "2026-12-24T03:48:09Z",
           "earliest_source": "Zenodo",
           "date": "2026-12-24",
-          "pdf_url": "https://mathpreprints.org/SFTWS.VPNOA/v2.pdf",
+          "pdf_url": "https://zenodo.org/records/25587213/files/Goel_Tight_Frame_Zones_v2.pdf",
           "lean4": true,
           "lean4_status": "verified",
           "note": "",
@@ -126145,7 +126232,7 @@
           "github_tag": "v2",
           "github_tag_url": "https://github.com/david44hello/paper_tight-frame-zones/tree/v2",
           "hexagon_status": "LIVE",
-          "palomar_id": "PALOMAR-2026-12-24-000281",
+          "palomar_id": "",
           "platforms": {
             "mathfolio": {
               "present": true,
@@ -126179,10 +126266,10 @@
               "utc": "2026-12-26 17:41 UTC"
             },
             "palomar": {
-              "present": true,
-              "status": "LIVE",
-              "url": "https://palomar-registry.org/entry?id=PALOMAR-2026-12-24-000281",
-              "id": "PALOMAR-2026-12-24-000281",
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
               "utc": ""
             }
           },
@@ -126223,7 +126310,7 @@
           "earliest_utc_iso": "2026-12-12T15:35:20Z",
           "earliest_source": "Zenodo",
           "date": "2026-12-12",
-          "pdf_url": "https://zenodo.org/records/25128821/files/Goel_Tight_Frame_Zones.pdf",
+          "pdf_url": "https://mathpreprints.org/SFTWS.VPNOA/v1.pdf",
           "lean4": false,
           "lean4_status": "none",
           "note": "",
@@ -126290,24 +126377,24 @@
       ],
       "mirrors": {
         "master": {
-          "version": "MV2",
+          "version": "MV3",
           "url": "https://mathfolio.org/SFTWS.VPNOA",
           "status": "Master",
-          "pdf_url": "https://mathpreprints.org/SFTWS.VPNOA/v2.pdf"
+          "pdf_url": "https://mathpreprints.org/SFTWS.VPNOA/v3.pdf"
         },
         "zenodo": {
-          "version": "MV2",
+          "version": "MV3",
           "doi": "10.5281/zenodo.25128820",
-          "record_id": "25587213",
+          "record_id": "25703186",
           "url": "https://doi.org/10.5281/zenodo.25128820",
-          "status": "Live (MV2)"
+          "status": "Live (MV3)"
         },
         "github": {
           "repo": "david44hello/paper_tight-frame-zones",
-          "version": "MV2",
-          "tag": "v2",
+          "version": "MV3",
+          "tag": "v3",
           "url": "https://github.com/david44hello/paper_tight-frame-zones",
-          "status": "Live (MV2)"
+          "status": "Live (MV3)"
         },
         "hexagon": {
           "id": "2612.01417",
