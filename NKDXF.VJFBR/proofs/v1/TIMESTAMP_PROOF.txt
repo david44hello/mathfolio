@@ -11,7 +11,7 @@ Timestamp Status at a Glance
 - Proof Package Generated: 2026-12-28 16:05:40 UTC
 - Manifest (SHA256SUMS.txt) SHA-256: d94bdcc6092e78df80ce24baaba870e1642e962bb01b08a2cecf33e565e696be
 - RFC 3161 Trusted Timestamp (Instant UTC): VERIFIED — 2026-12-28 16:05:32 UTC (signed by DigiCert, serial 0x3E5D514AC3E14A1A08E87ED56D996235; verified locally with OpenSSL against system CA root bundle)
-- OpenTimestamps (Bitcoin Blockchain): Pending Bitcoin confirmation — submitted 2026-12-28 16:05 UTC (4 public Bitcoin calendar(s) committed; Bitcoin block inclusion typically completes in 1–2 hours; not yet Bitcoin-confirmed)
+- OpenTimestamps (Bitcoin Blockchain): Confirmed in Bitcoin block #982033 at 2026-12-28 17:07:06 UTC (block hash 000000000000000000013a3d445805f4f18804929181ae3819b45a984d60e07e; cryptographically verified merkle root)
 
 Certified Files & Exact SHA-256 Fingerprints
 --------------------------------------------
@@ -24,8 +24,8 @@ Cryptographic Proof Files in This Folder
 ----------------------------------------
 - RFC 3161 (.tsr): SHA256SUMS.txt.tsr certifies SHA256SUMS.txt (SHA-256 d94bdcc6092e78df80ce24baaba870e1642e962bb01b08a2cecf33e565e696be) at 2026-12-28 16:05:32 UTC via DigiCert (http://timestamp.digicert.com), status: VERIFIED.
 - RFC 3161 (.tsr): ferroelectric_and_flexoelectric_limits_v1.pdf.tsr certifies ferroelectric_and_flexoelectric_limits_v1.pdf (SHA-256 fe95c67edecb29959a44f43214c701c1bf8300cc3a27195064ddf722d834ab59) at 2026-12-28 16:05:32 UTC via DigiCert (http://timestamp.digicert.com), status: VERIFIED.
-- OpenTimestamps (.ots): SHA256SUMS.txt.ots certifies SHA256SUMS.txt (SHA-256 d94bdcc6092e78df80ce24baaba870e1642e962bb01b08a2cecf33e565e696be) — Pending Bitcoin confirmation — submitted 2026-12-28 16:05 UTC (calendars: https://alice.btc.calendar.opentimestamps.org, https://bob.btc.calendar.opentimestamps.org, https://btc.calendar.catallaxy.com, https://finney.calendar.eternitywall.com).
-- OpenTimestamps (.ots): ferroelectric_and_flexoelectric_limits_v1.pdf.ots certifies ferroelectric_and_flexoelectric_limits_v1.pdf (SHA-256 fe95c67edecb29959a44f43214c701c1bf8300cc3a27195064ddf722d834ab59) — Pending Bitcoin confirmation — submitted 2026-12-28 16:05 UTC (calendars: https://alice.btc.calendar.opentimestamps.org, https://bob.btc.calendar.opentimestamps.org, https://btc.calendar.catallaxy.com, https://finney.calendar.eternitywall.com).
+- OpenTimestamps (.ots): SHA256SUMS.txt.ots certifies SHA256SUMS.txt (SHA-256 d94bdcc6092e78df80ce24baaba870e1642e962bb01b08a2cecf33e565e696be) — Confirmed in Bitcoin block #982033 at 2026-12-28 17:07:06 UTC (block 000000000000000000013a3d445805f4f18804929181ae3819b45a984d60e07e).
+- OpenTimestamps (.ots): ferroelectric_and_flexoelectric_limits_v1.pdf.ots certifies ferroelectric_and_flexoelectric_limits_v1.pdf (SHA-256 fe95c67edecb29959a44f43214c701c1bf8300cc3a27195064ddf722d834ab59) — Confirmed in Bitcoin block #982033 at 2026-12-28 17:07:06 UTC (block 000000000000000000013a3d445805f4f18804929181ae3819b45a984d60e07e).
 
 Public Links & Third-Party Web Archives
 ---------------------------------------

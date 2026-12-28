@@ -1,7 +1,7 @@
 {
   "site_name": "MathPreprints",
   "domain": "mathpreprints.org",
-  "generated_utc": "2026-12-28T18:08:35Z",
+  "generated_utc": "2026-12-28T18:11:27Z",
   "users": [
     {
       "username": "davegoel",
@@ -9,7 +9,7 @@
       "orcid": "0009-0008-7568-1943",
       "affiliation": "Independent",
       "hosting_mode": "hosted",
-      "paper_count": 578,
+      "paper_count": 579,
       "profile_path": "/u/davegoel/",
       "scholar_url": "https://scholar.google.com/citations?user=9O2t-MoAAAAJ",
       "arxiv_url": "https://arxiv.org/a/goel_d_2.html",
@@ -37,8 +37,172 @@
       "external_works": []
     }
   ],
-  "paper_count": 578,
+  "paper_count": 579,
   "papers": [
+    {
+      "master_id": "HXXWC.KZGDH",
+      "user": "davegoel",
+      "lifecycle_state": "ACTIVE",
+      "author": "Dave Goel",
+      "authors": [
+        {
+          "name": "Dave Goel",
+          "orcid": "0009-0008-7568-1943",
+          "handle": "davegoel"
+        }
+      ],
+      "orcid": "0009-0008-7568-1943",
+      "title": "Four-Level Polytopes Without Triangular Two-Faces and All Three-Level 3D Polytopes Satisfy Hadwiger's (1957) Illumination Conjecture",
+      "abstract": "Hadwiger's illumination conjecture asserts that every $d$-dimensional convex body can be illuminated by at most $2^d$ directions, with equality only for parallelotopes. We call a polytope $k$-level if the distances from its vertices to each facet hyperplane take at most $k$ values. First, we prove Hadwiger's illumination conjecture with its equality characterization for every four-level $d$-polytope without triangular two-faces; for an arbitrary affine function taking $m$ vertex values on a polytope without triangular two-faces, we prove the sharp bound that each extreme face has codimension at most $m-1$, and in a putative nonparallelotope needing $2^d$ lights the impossibility of sharing a light with a projected corner forces a half-width gap at every unpaired facet. Second, allowing triangular two-faces at three levels, we prove that every three-level $d$-polytope ($d\\ge 2$) other than a parallelotope has illumination number at most $3\\cdot 2^{d-2} + T/2$, where $T$ counts its triangular two-faces, strictly for $T>0$ and sharply for $T=0$; this settles Hadwiger's conjecture with equality through $T\\le 2^{d-1}$ triangles and, via an unconditional grid obstruction in dimension three, proves that seven directions suffice for every three-level $3$-polytope other than a parallelotope regardless of triangle count. Third, we classify all vertex-generated three-level polytopes via a two-face test as affine products of segments, one specific pentagon, and diagonal cube quotients, determine their exact illumination numbers, prove a splitting theorem when triangles and quadrilaterals with unequal parallel sides are absent, and establish Hadwiger's bound with equality when the vertex compatibility graph admits a transitive orientation after removing an independent set. Finally, we prove the simultaneous illumination machinery behind these arguments: the open orthants of any two bases pair bijectively with nonempty intersections, so any two parallelotopes share $2^d$ optimal lights, and we determine two sharp restricted maxima for Martini and Soltan's simultaneous illumination problem for families of polytopes with prescribed vertex counts between $d+1$ and $3\\cdot...",
+      "category": "Mathematics",
+      "discipline": "Mathematics",
+      "latest_version": "MV1",
+      "version_count": 1,
+      "first_date": "2026-12-28T18:07:36Z",
+      "latest_date": "2026-12-28T18:07:36Z",
+      "published_date": "2026-12-28",
+      "pdf_url": "https://mathpreprints.org/HXXWC.KZGDH/v1.pdf",
+      "versions": [
+        {
+          "orig_version": "v1",
+          "version": "MV1",
+          "earliest_utc": "2026-12-28 18:07 UTC",
+          "earliest_utc_iso": "2026-12-28T18:07:36Z",
+          "earliest_source": "GitHub",
+          "date": "2026-12-28",
+          "pdf_url": "https://mathpreprints.org/HXXWC.KZGDH/v1.pdf",
+          "lean4": false,
+          "lean4_status": "none",
+          "note": "",
+          "zenodo_record_id": "25725045",
+          "zenodo_url": "https://zenodo.org/records/25725045",
+          "github_tag": "v1",
+          "github_tag_url": "https://github.com/david44hello/paper_hadwiger_illumination_few_level_polytopes/tree/v1",
+          "hexagon_status": "NONE",
+          "palomar_id": "",
+          "platforms": {
+            "mathfolio": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://mathpreprints.org/HXXWC.KZGDH/mv1/",
+              "utc": "2026-12-28 18:10 UTC",
+              "has_pdf": true
+            },
+            "github": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://github.com/david44hello/paper_hadwiger_illumination_few_level_polytopes/tree/v1",
+              "tag": "v1",
+              "utc": "2026-12-28 18:07 UTC"
+            },
+            "zenodo": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://zenodo.org/records/25725045",
+              "record_id": "25725045",
+              "doi": "10.5281/zenodo.25725045",
+              "version": "v1",
+              "utc": "2026-12-28 18:10 UTC"
+            },
+            "hexagon": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "version": "",
+              "utc": ""
+            },
+            "palomar": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "utc": ""
+            }
+          },
+          "version_slug": "mv1",
+          "authors": [
+            {
+              "name": "Dave Goel",
+              "orcid": "0009-0008-7568-1943",
+              "handle": "davegoel"
+            }
+          ],
+          "pdf_sha256": "22a84448c92b5a57731ae31e0ef0ef72916175efda4251089755470577878ffa",
+          "pdf_bytes": 559543,
+          "proofs": {
+            "has_proofs": true,
+            "sha256sums_url": "https://mathpreprints.org/HXXWC.KZGDH/proofs/v1/SHA256SUMS.txt",
+            "tsr_url": "https://mathpreprints.org/HXXWC.KZGDH/proofs/v1/hadwiger_illumination_few_level_polytopes_v1.pdf.tsr",
+            "tsr_sums_url": "https://mathpreprints.org/HXXWC.KZGDH/proofs/v1/SHA256SUMS.txt.tsr",
+            "ots_url": "https://mathpreprints.org/HXXWC.KZGDH/proofs/v1/hadwiger_illumination_few_level_polytopes_v1.pdf.ots",
+            "ots_sums_url": "https://mathpreprints.org/HXXWC.KZGDH/proofs/v1/SHA256SUMS.txt.ots",
+            "proof_doc_url": "https://mathpreprints.org/HXXWC.KZGDH/proofs/v1/TIMESTAMP_PROOF.md",
+            "github_timestamps_url": "https://github.com/david44hello/paper_hadwiger_illumination_few_level_polytopes/tree/main/timestamps/v1",
+            "files": [
+              "SHA256SUMS.txt",
+              "SHA256SUMS.txt.ots",
+              "SHA256SUMS.txt.tsr",
+              "TIMESTAMP_PROOF.md",
+              "TIMESTAMP_PROOF.txt",
+              "hadwiger_illumination_few_level_polytopes_v1.pdf.ots",
+              "hadwiger_illumination_few_level_polytopes_v1.pdf.tsr"
+            ]
+          }
+        }
+      ],
+      "mirrors": {
+        "master": {
+          "version": "MV1",
+          "url": "https://mathfolio.org/HXXWC.KZGDH",
+          "status": "Master",
+          "pdf_url": "https://mathpreprints.org/HXXWC.KZGDH/v1.pdf"
+        },
+        "zenodo": {
+          "version": "MV1",
+          "doi": "10.5281/zenodo.25725044",
+          "record_id": "25725045",
+          "url": "https://doi.org/10.5281/zenodo.25725044",
+          "status": "Live (MV1)"
+        },
+        "github": {
+          "repo": "david44hello/paper_hadwiger_illumination_few_level_polytopes",
+          "version": "MV1",
+          "tag": "v1",
+          "url": "https://github.com/david44hello/paper_hadwiger_illumination_few_level_polytopes",
+          "status": "Live (MV1)"
+        },
+        "hexagon": {
+          "id": "",
+          "version": "",
+          "url": "",
+          "status": "Not on Hexagon"
+        },
+        "palomar": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "arxiv": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "lean4": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "summary": "",
+          "url": ""
+        },
+        "lean": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "url": ""
+        }
+      }
+    },
     {
       "master_id": "WGNQP.XFDPW",
       "user": "davegoel",
