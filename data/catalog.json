@@ -1,7 +1,7 @@
 {
   "site_name": "MathPreprints",
   "domain": "mathpreprints.org",
-  "generated_utc": "2026-12-28T00:33:10Z",
+  "generated_utc": "2026-12-28T00:34:50Z",
   "users": [
     {
       "username": "davegoel",
@@ -16249,7 +16249,23 @@
           "pdf_sha256": "9e34cbb89e9f2c06c30dd487f3f280a5917f5235c0f629c3c88d65b6750d12a1",
           "pdf_bytes": 506041,
           "proofs": {
-            "has_proofs": false
+            "has_proofs": true,
+            "sha256sums_url": "https://mathpreprints.org/BKLBZ.GBSDP/proofs/v2/SHA256SUMS.txt",
+            "tsr_url": "https://mathpreprints.org/BKLBZ.GBSDP/proofs/v2/3d_quartic_field_boundary_trace_v2.pdf.tsr",
+            "tsr_sums_url": "https://mathpreprints.org/BKLBZ.GBSDP/proofs/v2/SHA256SUMS.txt.tsr",
+            "ots_url": "https://mathpreprints.org/BKLBZ.GBSDP/proofs/v2/3d_quartic_field_boundary_trace_v2.pdf.ots",
+            "ots_sums_url": "https://mathpreprints.org/BKLBZ.GBSDP/proofs/v2/SHA256SUMS.txt.ots",
+            "proof_doc_url": "https://mathpreprints.org/BKLBZ.GBSDP/proofs/v2/TIMESTAMP_PROOF.md",
+            "github_timestamps_url": "https://github.com/david44hello/paper_3d-quartic-field-boundary-trace/tree/main/timestamps/v2",
+            "files": [
+              "3d_quartic_field_boundary_trace_v2.pdf.ots",
+              "3d_quartic_field_boundary_trace_v2.pdf.tsr",
+              "SHA256SUMS.txt",
+              "SHA256SUMS.txt.ots",
+              "SHA256SUMS.txt.tsr",
+              "TIMESTAMP_PROOF.md",
+              "TIMESTAMP_PROOF.txt"
+            ]
           }
         },
         {
@@ -16259,7 +16275,7 @@
           "earliest_utc_iso": "2026-12-26T03:35:42Z",
           "earliest_source": "Zenodo",
           "date": "2026-12-26",
-          "pdf_url": "https://mathpreprints.org/BKLBZ.GBSDP/v1.pdf",
+          "pdf_url": "https://zenodo.org/records/25645977/files/3d_quartic_field_boundary_trace_v1.pdf",
           "lean4": false,
           "lean4_status": "none",
           "note": "",
