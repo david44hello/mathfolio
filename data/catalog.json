@@ -1,7 +1,7 @@
 {
   "site_name": "MathPreprints",
   "domain": "mathpreprints.org",
-  "generated_utc": "2026-12-28T18:39:20Z",
+  "generated_utc": "2026-12-28T19:12:08Z",
   "users": [
     {
       "username": "davegoel",
@@ -132,7 +132,23 @@
           "pdf_sha256": "8ff363d11c38ac72f031673327a8d5f7922edd9a29f30e66aa5018d49993b73f",
           "pdf_bytes": 543124,
           "proofs": {
-            "has_proofs": false
+            "has_proofs": true,
+            "sha256sums_url": "https://mathpreprints.org/KWRDJ.KHLNT/proofs/v1/SHA256SUMS.txt",
+            "tsr_url": "https://mathpreprints.org/KWRDJ.KHLNT/proofs/v1/pair_overlaps_random_illumination_v1.pdf.tsr",
+            "tsr_sums_url": "https://mathpreprints.org/KWRDJ.KHLNT/proofs/v1/SHA256SUMS.txt.tsr",
+            "ots_url": "https://mathpreprints.org/KWRDJ.KHLNT/proofs/v1/pair_overlaps_random_illumination_v1.pdf.ots",
+            "ots_sums_url": "https://mathpreprints.org/KWRDJ.KHLNT/proofs/v1/SHA256SUMS.txt.ots",
+            "proof_doc_url": "https://mathpreprints.org/KWRDJ.KHLNT/proofs/v1/TIMESTAMP_PROOF.md",
+            "github_timestamps_url": "https://github.com/david44hello/paper_pair_overlaps_random_illumination/tree/main/timestamps/v1",
+            "files": [
+              "SHA256SUMS.txt",
+              "SHA256SUMS.txt.ots",
+              "SHA256SUMS.txt.tsr",
+              "TIMESTAMP_PROOF.md",
+              "TIMESTAMP_PROOF.txt",
+              "pair_overlaps_random_illumination_v1.pdf.ots",
+              "pair_overlaps_random_illumination_v1.pdf.tsr"
+            ]
           }
         }
       ],
@@ -446,7 +462,23 @@
           "pdf_sha256": "515ac7e3974aed981fa005a4b4a2a06f3d9592008b30eb12a339dd40943b7454",
           "pdf_bytes": 450154,
           "proofs": {
-            "has_proofs": false
+            "has_proofs": true,
+            "sha256sums_url": "https://mathpreprints.org/JJKJG.TWZJV/proofs/v1/SHA256SUMS.txt",
+            "tsr_url": "https://mathpreprints.org/JJKJG.TWZJV/proofs/v1/hadwiger_three_antipodal_classes_v1.pdf.tsr",
+            "tsr_sums_url": "https://mathpreprints.org/JJKJG.TWZJV/proofs/v1/SHA256SUMS.txt.tsr",
+            "ots_url": "https://mathpreprints.org/JJKJG.TWZJV/proofs/v1/hadwiger_three_antipodal_classes_v1.pdf.ots",
+            "ots_sums_url": "https://mathpreprints.org/JJKJG.TWZJV/proofs/v1/SHA256SUMS.txt.ots",
+            "proof_doc_url": "https://mathpreprints.org/JJKJG.TWZJV/proofs/v1/TIMESTAMP_PROOF.md",
+            "github_timestamps_url": "https://github.com/david44hello/paper_hadwiger_three_antipodal_classes/tree/main/timestamps/v1",
+            "files": [
+              "SHA256SUMS.txt",
+              "SHA256SUMS.txt.ots",
+              "SHA256SUMS.txt.tsr",
+              "TIMESTAMP_PROOF.md",
+              "TIMESTAMP_PROOF.txt",
+              "hadwiger_three_antipodal_classes_v1.pdf.ots",
+              "hadwiger_three_antipodal_classes_v1.pdf.tsr"
+            ]
           }
         }
       ],
@@ -1699,7 +1731,7 @@
           "earliest_utc_iso": "2026-12-28T07:44:50Z",
           "earliest_source": "GitHub",
           "date": "2026-12-28",
-          "pdf_url": "https://mathpreprints.org/HSTXB.FHPCG/v1.pdf",
+          "pdf_url": "https://zenodo.org/records/25705722/files/hadwiger_illumination_no_triple_v1.pdf",
           "lean4": false,
           "lean4_status": "none",
           "lean4_url": "",
@@ -3776,7 +3808,7 @@
           "zenodo_url": "https://zenodo.org/records/25695130",
           "github_tag": "v2",
           "github_tag_url": "https://github.com/david44hello/paper_random_intersections_cube_conjecture/tree/v2",
-          "hexagon_status": "MODERATION",
+          "hexagon_status": "LIVE",
           "palomar_id": "",
           "platforms": {
             "mathfolio": {
@@ -3803,12 +3835,12 @@
               "utc": "2026-12-27 18:55 UTC"
             },
             "hexagon": {
-              "present": false,
-              "status": "MODERATION",
-              "url": "",
-              "id": "",
+              "present": true,
+              "status": "LIVE",
+              "url": "https://hexagonmath.org/2612.10121",
+              "id": "2612.10121",
               "version": "",
-              "utc": ""
+              "utc": "2026-12-28 08:05 UTC"
             },
             "palomar": {
               "present": false,
@@ -3959,10 +3991,10 @@
           "status": "Live (MV2)"
         },
         "hexagon": {
-          "id": "",
-          "version": "",
-          "url": "",
-          "status": "Not on Hexagon"
+          "id": "2612.10121",
+          "version": "MV2",
+          "url": "https://hexagonmath.org/2612.10121",
+          "status": "Live (MV2)"
         },
         "palomar": {
           "id": "",
@@ -6933,7 +6965,7 @@
           "zenodo_url": "https://zenodo.org/records/25678434",
           "github_tag": "v1",
           "github_tag_url": "https://github.com/david44hello/paper_cube_total_variation_neighborhood_slicing/tree/v1",
-          "hexagon_status": "MODERATION",
+          "hexagon_status": "LIVE",
           "palomar_id": "",
           "platforms": {
             "mathfolio": {
@@ -6960,12 +6992,12 @@
               "utc": "2026-12-27 07:20 UTC"
             },
             "hexagon": {
-              "present": false,
-              "status": "MODERATION",
-              "url": "",
-              "id": "",
+              "present": true,
+              "status": "LIVE",
+              "url": "https://hexagonmath.org/2612.10156",
+              "id": "2612.10156",
               "version": "",
-              "utc": ""
+              "utc": "2026-12-28 09:00 UTC"
             },
             "palomar": {
               "present": false,
@@ -7028,10 +7060,10 @@
           "status": "Live (MV1)"
         },
         "hexagon": {
-          "id": "",
-          "version": "",
-          "url": "",
-          "status": "Not on Hexagon"
+          "id": "2612.10156",
+          "version": "MV1",
+          "url": "https://hexagonmath.org/2612.10156",
+          "status": "Live (MV1)"
         },
         "palomar": {
           "id": "",
