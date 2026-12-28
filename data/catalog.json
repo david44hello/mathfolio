@@ -1,7 +1,7 @@
 {
   "site_name": "MathPreprints",
   "domain": "mathpreprints.org",
-  "generated_utc": "2026-12-28T00:47:01Z",
+  "generated_utc": "2026-12-28T00:58:30Z",
   "users": [
     {
       "username": "davegoel",
@@ -9,7 +9,7 @@
       "orcid": "0009-0008-7568-1943",
       "affiliation": "Independent",
       "hosting_mode": "hosted",
-      "paper_count": 567,
+      "paper_count": 568,
       "profile_path": "/u/davegoel/",
       "scholar_url": "https://scholar.google.com/citations?user=9O2t-MoAAAAJ",
       "arxiv_url": "https://arxiv.org/a/goel_d_2.html",
@@ -37,8 +37,172 @@
       "external_works": []
     }
   ],
-  "paper_count": 567,
+  "paper_count": 568,
   "papers": [
+    {
+      "master_id": "SVFLQ.LWVST",
+      "user": "davegoel",
+      "lifecycle_state": "ACTIVE",
+      "author": "Dave Goel",
+      "authors": [
+        {
+          "name": "Dave Goel",
+          "orcid": "0009-0008-7568-1943",
+          "handle": "davegoel"
+        }
+      ],
+      "orcid": "0009-0008-7568-1943",
+      "title": "Magnetic Fields Enforce a Drag Floor for Every Shape Moving Along Them Through Liquid Metal",
+      "abstract": "Liquid metals flow through magnetic fields in fusion blankets, in metallurgy, and in laboratory models of planetary cores. We prove bounds for such flows in three dimensions and at finite field strength, without asymptotic expansions, for the inductionless equations. A rigid body of any shape and conductivity that moves with speed $U$ along a uniform field $B_0$ through an unbounded liquid meets a drag of at least $2\\sqrt{\\mu\\sigma}\\,B_0UA_{\\max}$ at every Reynolds number, provided that the flow obeys the mechanical energy inequality. Here $\\mu$ and $\\sigma$ are the viscosity and the conductivity of the liquid, $A_{\\max}$ is the largest cross-section of the body perpendicular to the field, and the constant $2$ is the known strong-field limit for a sphere in creeping flow. The proof rests on an exact variational principle for the electric current. We also prove four more groups of bounds. (1) In Rayleigh–Bénard convection at infinite Prandtl number, with no-slip or stress-free plates of any passive conductivity, a vertical field limits the heat transport to $\\mathrm{Nu}\\le\\max(1,(2/15^{1/3})\\,\\mathrm{Ra}^{2/3}Q^{-1/2})$, where $Q$ is the Chandrasekhar number, and a field at angle $\\theta<\\pi/2$ to the vertical limits it to $\\mathrm{Nu}-1\\le(\\sqrt2/\\pi^{5/2})\\,\\mathrm{Ra}\\,(Q\\cos^2\\theta)^{-3/4}$. For stress-free plates, a vertical field, and zero mean horizontal momentum, a bound of the first form with a larger constant holds at every finite Prandtl number above a multiple of $\\mathrm{Ra}\\,Q^{-1/4}$ that depends on the periodic box. (2) The head loss of a duct flow, laminar or turbulent, times its flux is at least the smallest Stokes–MHD dissipation with the same flux and end conditions. Where a duct enters a magnetic field, in the usual model of a fringing field with straight field lines, the loss grows at least like $\\mathrm{Ha}^{3/2}$ for insulating walls and like $\\mathrm{Ha}^2$ for conducting side walls, where $\\mathrm{Ha}$ is the Hartmann number. Above an explicit Hartmann number, steady Hunt flow must form side-wall jets that exceed the mean speed by a factor of order at least $\\mathrm{Ha}^{1/2}$. (3) In an insulating Hartmann channel, the turbulent...",
+      "category": "Fluid Dynamics / Magnetohydrodynamics / Mathematical Physics",
+      "discipline": "Physics & Science",
+      "latest_version": "MV1",
+      "version_count": 1,
+      "first_date": "2026-12-28T00:55:29Z",
+      "latest_date": "2026-12-28T00:55:29Z",
+      "published_date": "2026-12-28",
+      "pdf_url": "https://mathpreprints.org/SVFLQ.LWVST/v1.pdf",
+      "versions": [
+        {
+          "orig_version": "v1",
+          "version": "MV1",
+          "earliest_utc": "2026-12-28 00:55 UTC",
+          "earliest_utc_iso": "2026-12-28T00:55:29Z",
+          "earliest_source": "Zenodo",
+          "date": "2026-12-28",
+          "pdf_url": "https://mathpreprints.org/SVFLQ.LWVST/v1.pdf",
+          "lean4": false,
+          "lean4_status": "none",
+          "note": "",
+          "zenodo_record_id": "25701223",
+          "zenodo_url": "https://zenodo.org/records/25701223",
+          "github_tag": "",
+          "github_tag_url": "https://github.com/david44hello/paper_liquid_metal_flows_in_magnetic_fields",
+          "hexagon_status": "NONE",
+          "palomar_id": "",
+          "platforms": {
+            "mathfolio": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://mathpreprints.org/SVFLQ.LWVST/mv1/",
+              "utc": "2026-12-28 00:56 UTC",
+              "has_pdf": true
+            },
+            "github": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://github.com/david44hello/paper_liquid_metal_flows_in_magnetic_fields",
+              "tag": "",
+              "utc": ""
+            },
+            "zenodo": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://zenodo.org/records/25701223",
+              "record_id": "25701223",
+              "doi": "10.5281/zenodo.25701223",
+              "version": "v1",
+              "utc": "2026-12-28 00:55 UTC"
+            },
+            "hexagon": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "version": "",
+              "utc": ""
+            },
+            "palomar": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "utc": ""
+            }
+          },
+          "version_slug": "mv1",
+          "authors": [
+            {
+              "name": "Dave Goel",
+              "orcid": "0009-0008-7568-1943",
+              "handle": "davegoel"
+            }
+          ],
+          "pdf_sha256": "2ded9ee1844aeb65a855c17fb455d866745824a2d21b1be8e6fe20f9710570b1",
+          "pdf_bytes": 1139103,
+          "proofs": {
+            "has_proofs": true,
+            "sha256sums_url": "https://mathpreprints.org/SVFLQ.LWVST/proofs/v1/SHA256SUMS.txt",
+            "tsr_url": "https://mathpreprints.org/SVFLQ.LWVST/proofs/v1/liquid_metal_flows_in_magnetic_fields_v1.pdf.tsr",
+            "tsr_sums_url": "https://mathpreprints.org/SVFLQ.LWVST/proofs/v1/SHA256SUMS.txt.tsr",
+            "ots_url": "https://mathpreprints.org/SVFLQ.LWVST/proofs/v1/liquid_metal_flows_in_magnetic_fields_v1.pdf.ots",
+            "ots_sums_url": "https://mathpreprints.org/SVFLQ.LWVST/proofs/v1/SHA256SUMS.txt.ots",
+            "proof_doc_url": "https://mathpreprints.org/SVFLQ.LWVST/proofs/v1/TIMESTAMP_PROOF.md",
+            "github_timestamps_url": "https://github.com/david44hello/paper_liquid_metal_flows_in_magnetic_fields/tree/main/timestamps/v1",
+            "files": [
+              "SHA256SUMS.txt",
+              "SHA256SUMS.txt.ots",
+              "SHA256SUMS.txt.tsr",
+              "TIMESTAMP_PROOF.md",
+              "TIMESTAMP_PROOF.txt",
+              "liquid_metal_flows_in_magnetic_fields_v1.pdf.ots",
+              "liquid_metal_flows_in_magnetic_fields_v1.pdf.tsr"
+            ]
+          }
+        }
+      ],
+      "mirrors": {
+        "master": {
+          "version": "MV1",
+          "url": "https://mathfolio.org/SVFLQ.LWVST",
+          "status": "Master",
+          "pdf_url": "https://mathpreprints.org/SVFLQ.LWVST/v1.pdf"
+        },
+        "zenodo": {
+          "version": "MV1",
+          "doi": "10.5281/zenodo.25701222",
+          "record_id": "25701223",
+          "url": "https://doi.org/10.5281/zenodo.25701222",
+          "status": "Live (MV1)"
+        },
+        "github": {
+          "repo": "david44hello/paper_liquid_metal_flows_in_magnetic_fields",
+          "version": "MV1",
+          "tag": "MV1",
+          "url": "https://github.com/david44hello/paper_liquid_metal_flows_in_magnetic_fields",
+          "status": "Live (MV1)"
+        },
+        "hexagon": {
+          "id": "",
+          "version": "",
+          "url": "",
+          "status": "Not on Hexagon"
+        },
+        "palomar": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "arxiv": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "lean4": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "summary": "",
+          "url": ""
+        },
+        "lean": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "url": ""
+        }
+      }
+    },
     {
       "master_id": "XLTPZ.CMCLQ",
       "user": "davegoel",
@@ -6514,7 +6678,7 @@
           "zenodo_url": "https://zenodo.org/records/25684553",
           "github_tag": "v2",
           "github_tag_url": "https://github.com/david44hello/paper_critical_quartic_field_correlations/tree/v2",
-          "hexagon_status": "QUEUED",
+          "hexagon_status": "MODERATION",
           "palomar_id": "",
           "platforms": {
             "mathfolio": {
@@ -6542,7 +6706,7 @@
             },
             "hexagon": {
               "present": false,
-              "status": "QUEUED",
+              "status": "MODERATION",
               "url": "",
               "id": "",
               "version": "",
@@ -10665,7 +10829,7 @@
           "earliest_utc_iso": "2026-12-26T13:20:19Z",
           "earliest_source": "Zenodo",
           "date": "2026-12-26",
-          "pdf_url": "https://mathpreprints.org/DLDCR.KKLTR/v1.pdf",
+          "pdf_url": "https://zenodo.org/records/25657239/files/quantum_van_der_waals_self_bound_v1.pdf",
           "lean4": false,
           "lean4_status": "none",
           "note": "",
@@ -80407,7 +80571,7 @@
           "earliest_utc_iso": "2026-12-17T21:45:17Z",
           "earliest_source": "Zenodo",
           "date": "2026-12-17",
-          "pdf_url": "https://mathpreprints.org/CSBFS.NPPOP/v1.pdf",
+          "pdf_url": "https://zenodo.org/records/25349127/files/paper_181_v1_bb8008bb.pdf",
           "lean4": false,
           "lean4_status": "none",
           "note": "",
