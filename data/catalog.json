@@ -1,7 +1,7 @@
 {
   "site_name": "MathPreprints",
   "domain": "mathpreprints.org",
-  "generated_utc": "2026-12-28T09:28:20Z",
+  "generated_utc": "2026-12-28T09:59:22Z",
   "users": [
     {
       "username": "davegoel",
@@ -9,7 +9,7 @@
       "orcid": "0009-0008-7568-1943",
       "affiliation": "Independent",
       "hosting_mode": "hosted",
-      "paper_count": 575,
+      "paper_count": 576,
       "profile_path": "/u/davegoel/",
       "scholar_url": "https://scholar.google.com/citations?user=9O2t-MoAAAAJ",
       "arxiv_url": "https://arxiv.org/a/goel_d_2.html",
@@ -37,8 +37,172 @@
       "external_works": []
     }
   ],
-  "paper_count": 575,
+  "paper_count": 576,
   "papers": [
+    {
+      "master_id": "DVMTT.HTNQW",
+      "user": "davegoel",
+      "lifecycle_state": "ACTIVE",
+      "author": "Dave Goel",
+      "authors": [
+        {
+          "name": "Dave Goel",
+          "orcid": "0009-0008-7568-1943",
+          "handle": "davegoel"
+        }
+      ],
+      "orcid": "0009-0008-7568-1943",
+      "title": "No Voltage-Driven Rigid Electrode on a Linear Spring Can Stably Gain 50% Capacitance Approaching a Grounded Plane, Whatever Its Shape",
+      "abstract": "When the voltage on a movable electrode is raised far enough, the electrode snaps onto the conductor it faces. The classical thresholds for this pull-in instability come from one-dimensional models. We prove bounds in three dimensions. (1) When a rigid conductor of any shape moves straight toward a grounded plane in an otherwise empty half-space, the reciprocal 1/C of its capacitance is a strictly concave function of the displacement. For smooth conductors, concavity without strictness already follows from a known theorem on bounded condensers. On a linear spring at a fixed voltage, the capacitance at a stable equilibrium is therefore below 3/2 of its initial value, and the pull-in voltage has a sharp upper bound in terms of the spring constant, the initial capacitance, and its initial slope. If the slope of the capacitance grows without limit as contact is approached, no spring whose energy is a polynomial with positive coefficients prevents pull-in. (2) A passive network without memory and with convex energy, connected to N electrodes, removes at most N of the modes that are unstable at fixed voltage. (3) In a gap of permittivity ε with fixed insulating walls and a field that never exceeds the breakdown value E_b, the work per closed cycle is at most (1/2)ε E_b² times the volume that the conductor surfaces sweep while they advance into the gap. (4) For a conductor as in (1) and a voltage that is switched on suddenly, we bound from above the voltage up to which energy conservation alone excludes pull-in. (5) For dielectrophoretic cages and radio-frequency Paul traps around an empty ball, the sum of the three stiffnesses per unit of field energy has a sharp upper bound. At equal field energy in the ball, the best trap driven with one phase has 3/2 times the thermal position variance of the best trap with two phases. But a one-phase trap whose field does not vanish at the center can be up to 22.7 percent stiffer in its weakest direction than the best one whose field vanishes there. Numerical computations agree with the bounds. This work was done with the assistance of AI tools under the author's supervision and steer; the author takes full responsibility for...",
+      "category": "Electrodynamics / Continuum Electromechanics / Mathematical Physics",
+      "discipline": "Physics & Science",
+      "latest_version": "MV1",
+      "version_count": 1,
+      "first_date": "2026-12-28T09:51:05Z",
+      "latest_date": "2026-12-28T09:51:05Z",
+      "published_date": "2026-12-28",
+      "pdf_url": "https://mathpreprints.org/DVMTT.HTNQW/v1.pdf",
+      "versions": [
+        {
+          "orig_version": "v1",
+          "version": "MV1",
+          "earliest_utc": "2026-12-28 09:51 UTC",
+          "earliest_utc_iso": "2026-12-28T09:51:05Z",
+          "earliest_source": "Zenodo",
+          "date": "2026-12-28",
+          "pdf_url": "https://mathpreprints.org/DVMTT.HTNQW/v1.pdf",
+          "lean4": false,
+          "lean4_status": "none",
+          "note": "",
+          "zenodo_record_id": "25712308",
+          "zenodo_url": "https://zenodo.org/records/25712308",
+          "github_tag": "",
+          "github_tag_url": "https://github.com/david44hello/paper_electrostatic_pull_in_bounds",
+          "hexagon_status": "NONE",
+          "palomar_id": "",
+          "platforms": {
+            "mathfolio": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://mathpreprints.org/DVMTT.HTNQW/mv1/",
+              "utc": "2026-12-28 09:53 UTC",
+              "has_pdf": true
+            },
+            "github": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://github.com/david44hello/paper_electrostatic_pull_in_bounds",
+              "tag": "",
+              "utc": ""
+            },
+            "zenodo": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://zenodo.org/records/25712308",
+              "record_id": "25712308",
+              "doi": "10.5281/zenodo.25712308",
+              "version": "v1",
+              "utc": "2026-12-28 09:51 UTC"
+            },
+            "hexagon": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "version": "",
+              "utc": ""
+            },
+            "palomar": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "utc": ""
+            }
+          },
+          "version_slug": "mv1",
+          "authors": [
+            {
+              "name": "Dave Goel",
+              "orcid": "0009-0008-7568-1943",
+              "handle": "davegoel"
+            }
+          ],
+          "pdf_sha256": "900a381cb095603ae783aee3e0dfabbd05a799b3b74c45ff33d968bb2fedc40c",
+          "pdf_bytes": 1167759,
+          "proofs": {
+            "has_proofs": true,
+            "sha256sums_url": "https://mathpreprints.org/DVMTT.HTNQW/proofs/v1/SHA256SUMS.txt",
+            "tsr_url": "https://mathpreprints.org/DVMTT.HTNQW/proofs/v1/electrostatic_pull_in_bounds_v1.pdf.tsr",
+            "tsr_sums_url": "https://mathpreprints.org/DVMTT.HTNQW/proofs/v1/SHA256SUMS.txt.tsr",
+            "ots_url": "https://mathpreprints.org/DVMTT.HTNQW/proofs/v1/electrostatic_pull_in_bounds_v1.pdf.ots",
+            "ots_sums_url": "https://mathpreprints.org/DVMTT.HTNQW/proofs/v1/SHA256SUMS.txt.ots",
+            "proof_doc_url": "https://mathpreprints.org/DVMTT.HTNQW/proofs/v1/TIMESTAMP_PROOF.md",
+            "github_timestamps_url": "https://github.com/david44hello/paper_electrostatic_pull_in_bounds/tree/main/timestamps/v1",
+            "files": [
+              "SHA256SUMS.txt",
+              "SHA256SUMS.txt.ots",
+              "SHA256SUMS.txt.tsr",
+              "TIMESTAMP_PROOF.md",
+              "TIMESTAMP_PROOF.txt",
+              "electrostatic_pull_in_bounds_v1.pdf.ots",
+              "electrostatic_pull_in_bounds_v1.pdf.tsr"
+            ]
+          }
+        }
+      ],
+      "mirrors": {
+        "master": {
+          "version": "MV1",
+          "url": "https://mathfolio.org/DVMTT.HTNQW",
+          "status": "Master",
+          "pdf_url": "https://mathpreprints.org/DVMTT.HTNQW/v1.pdf"
+        },
+        "zenodo": {
+          "version": "MV1",
+          "doi": "10.5281/zenodo.25712307",
+          "record_id": "25712308",
+          "url": "https://doi.org/10.5281/zenodo.25712307",
+          "status": "Live (MV1)"
+        },
+        "github": {
+          "repo": "david44hello/paper_electrostatic_pull_in_bounds",
+          "version": "MV1",
+          "tag": "MV1",
+          "url": "https://github.com/david44hello/paper_electrostatic_pull_in_bounds",
+          "status": "Live (MV1)"
+        },
+        "hexagon": {
+          "id": "",
+          "version": "",
+          "url": "",
+          "status": "Not on Hexagon"
+        },
+        "palomar": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "arxiv": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "lean4": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "summary": "",
+          "url": ""
+        },
+        "lean": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "url": ""
+        }
+      }
+    },
     {
       "master_id": "GHSJT.SJHJX",
       "user": "davegoel",
@@ -9836,7 +10000,7 @@
           "earliest_utc_iso": "2026-12-26T19:15:25Z",
           "earliest_source": "Zenodo",
           "date": "2026-12-26",
-          "pdf_url": "https://mathpreprints.org/MQJSZ.MJSZH/v1.pdf",
+          "pdf_url": "https://zenodo.org/records/25665551/files/packing_bounds_overlap_v1.pdf",
           "lean4": false,
           "lean4_status": "none",
           "note": "",
