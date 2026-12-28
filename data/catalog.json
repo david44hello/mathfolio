@@ -1,7 +1,7 @@
 {
   "site_name": "MathPreprints",
   "domain": "mathpreprints.org",
-  "generated_utc": "2026-12-28T03:24:46Z",
+  "generated_utc": "2026-12-28T03:32:48Z",
   "users": [
     {
       "username": "davegoel",
@@ -5512,7 +5512,7 @@
           "earliest_utc_iso": "2026-12-27T04:50:19Z",
           "earliest_source": "Zenodo",
           "date": "2026-12-27",
-          "pdf_url": "https://mathpreprints.org/MDZGX.RCMCJ/v1.pdf",
+          "pdf_url": "https://zenodo.org/records/25675591/files/navier_stokes_double_exponential_v1.pdf",
           "lean4": false,
           "lean4_status": "none",
           "note": "",
@@ -7354,7 +7354,7 @@
           "zenodo_url": "https://zenodo.org/records/25700748",
           "github_tag": "v2",
           "github_tag_url": "https://github.com/david44hello/paper_hausdorff_gauges_nikodym_kakeya/tree/v2",
-          "hexagon_status": "QUEUED",
+          "hexagon_status": "MODERATION",
           "palomar_id": "",
           "platforms": {
             "mathfolio": {
@@ -7382,7 +7382,7 @@
             },
             "hexagon": {
               "present": false,
-              "status": "QUEUED",
+              "status": "MODERATION",
               "url": "",
               "id": "",
               "version": "",
@@ -7995,16 +7995,103 @@
       ],
       "orcid": "0009-0008-7568-1943",
       "title": "Central Cube Sections Nearly Parallel to Every Edge Satisfy the Sharp Slicing Conjecture Strictly in Every Positive Codimension",
-      "abstract": "The sharp slicing conjecture for origin-symmetric convex bodies states that no such body has a larger isotropic constant than the cube, that is, L_K ≤ 1/√12. We prove this, with strict inequality and an explicit gap, for every proper central section of the cube [-1, 1]^N that is nearly parallel to all edges, in the sense that the projection of each standard basis vector onto the normal space has squared length at most 0.006. The codimension can grow proportionally to N. For a section K of dimension n and codimension k ≥ 1, let m be the largest of these squared lengths and δ the sum of their squares. We prove 2n log(1/(√12 L_K)) > k/500 if m ≤ 0.006. We also obtain the uniform expansion 2n log(1/(√12 L_K)) = k(log(6/π) − 3/5) − (3/175)δ + O(√m δ) as m tends to zero, however unequal the projection lengths are. The conjecture for all central sections of cubes, which is equivalent to the full conjecture, remains open. The proof estimates the volume of the section by Gaussian smoothing and its covariance by integrating vector fields tangent to the section. A weighted expansion of the coordinate marginals connects the two estimates, and a further section controls the smallest covariance eigenvalues. This work was done with the assistance of AI tools under the author's supervision and steer; the author takes full responsibility for all contents.",
+      "abstract": "The sharp slicing conjecture for origin-symmetric convex bodies states that no such body has a larger isotropic constant than the cube, that is, L_K ≤ 1/√12. We prove this, with strict inequality and an explicit gap, for every proper central section of the cube [-1, 1]^N that is nearly parallel to all edges, in the sense that the projection of each standard basis vector onto the normal space has squared length at most 0.006. The codimension can grow proportionally to N. For a section K of dimension n and codimension k ≥ 1, let m be the largest of these squared lengths and δ the sum of their squares. We prove 2n log(1/(√12 L_K)) > k/500 if m ≤ 0.006. We also obtain the uniform expansion 2n log(1/(√12 L_K)) = k(log(6/π) − 3/5) − (3/175)δ + O(√m δ) as m tends to zero, however unequal the projection lengths are. The conjecture for all central sections of cubes, which is equivalent to the full conjecture, remains open. The proof estimates the volume of the section by Gaussian smoothing and its covariance by integrating vector fields tangent to the section. A weighted expansion of the coordinate marginals connects the two estimates, and a further section controls the smallest covariance eigenvalues. Lean source link (when available): https://github.com/david44hello/paper_cube_sections_isotropic_constant/tree/main/lean This work was done with the assistance of AI tools under the author's supervision and steer; the author takes full responsibility for all contents (with machine-checked Lean 4 proofs linked where applicable).",
       "category": "Mathematics",
       "discipline": "Mathematics",
-      "latest_version": "MV1",
-      "version_count": 1,
+      "latest_version": "MV2",
+      "version_count": 2,
       "first_date": "2026-12-26T23:35:19Z",
-      "latest_date": "2026-12-26T23:35:19Z",
+      "latest_date": "2026-12-28T03:29:04Z",
       "published_date": "2026-12-26",
-      "pdf_url": "https://mathpreprints.org/VCCXL.RXPQC/v1.pdf",
+      "pdf_url": "https://mathpreprints.org/VCCXL.RXPQC/v2.pdf",
       "versions": [
+        {
+          "orig_version": "v2",
+          "version": "MV2",
+          "earliest_utc": "2026-12-28 03:29 UTC",
+          "earliest_utc_iso": "2026-12-28T03:29:04Z",
+          "earliest_source": "Zenodo",
+          "date": "2026-12-28",
+          "pdf_url": "https://mathpreprints.org/VCCXL.RXPQC/v2.pdf",
+          "lean4": true,
+          "lean4_status": "verified",
+          "note": "",
+          "zenodo_record_id": "25703746",
+          "zenodo_url": "https://zenodo.org/records/25703746",
+          "github_tag": "v2",
+          "github_tag_url": "https://github.com/david44hello/paper_cube_sections_isotropic_constant/tree/v2",
+          "hexagon_status": "QUEUED",
+          "palomar_id": "",
+          "platforms": {
+            "mathfolio": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://mathpreprints.org/VCCXL.RXPQC/mv2/",
+              "utc": "2026-12-28 03:29 UTC",
+              "has_pdf": true
+            },
+            "github": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://github.com/david44hello/paper_cube_sections_isotropic_constant/tree/v2",
+              "tag": "v2",
+              "utc": ""
+            },
+            "zenodo": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://zenodo.org/records/25703746",
+              "record_id": "25703746",
+              "doi": "10.5281/zenodo.25703746",
+              "version": "v2",
+              "utc": "2026-12-28 03:29 UTC"
+            },
+            "hexagon": {
+              "present": false,
+              "status": "QUEUED",
+              "url": "",
+              "id": "",
+              "version": "",
+              "utc": ""
+            },
+            "palomar": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "utc": ""
+            }
+          },
+          "version_slug": "mv2",
+          "authors": [
+            {
+              "name": "Dave Goel",
+              "orcid": "0009-0008-7568-1943",
+              "handle": "davegoel"
+            }
+          ],
+          "pdf_sha256": "96b9f7349f17990c10df72672ff8b29e32fbd382dd75ae18c281d2e103ede81b",
+          "pdf_bytes": 471245,
+          "proofs": {
+            "has_proofs": true,
+            "sha256sums_url": "https://mathpreprints.org/VCCXL.RXPQC/proofs/v2/SHA256SUMS.txt",
+            "tsr_url": "https://mathpreprints.org/VCCXL.RXPQC/proofs/v2/cube_sections_isotropic_constant_v2.pdf.tsr",
+            "tsr_sums_url": "https://mathpreprints.org/VCCXL.RXPQC/proofs/v2/SHA256SUMS.txt.tsr",
+            "ots_url": "https://mathpreprints.org/VCCXL.RXPQC/proofs/v2/cube_sections_isotropic_constant_v2.pdf.ots",
+            "ots_sums_url": "https://mathpreprints.org/VCCXL.RXPQC/proofs/v2/SHA256SUMS.txt.ots",
+            "proof_doc_url": "https://mathpreprints.org/VCCXL.RXPQC/proofs/v2/TIMESTAMP_PROOF.md",
+            "github_timestamps_url": "https://github.com/david44hello/paper_cube_sections_isotropic_constant/tree/main/timestamps/v2",
+            "files": [
+              "SHA256SUMS.txt",
+              "SHA256SUMS.txt.ots",
+              "SHA256SUMS.txt.tsr",
+              "TIMESTAMP_PROOF.md",
+              "TIMESTAMP_PROOF.txt",
+              "cube_sections_isotropic_constant_v2.pdf.ots",
+              "cube_sections_isotropic_constant_v2.pdf.tsr"
+            ]
+          }
+        },
         {
           "orig_version": "v1",
           "version": "MV1",
@@ -8012,7 +8099,7 @@
           "earliest_utc_iso": "2026-12-26T23:35:19Z",
           "earliest_source": "Zenodo",
           "date": "2026-12-26",
-          "pdf_url": "https://mathpreprints.org/VCCXL.RXPQC/v1.pdf",
+          "pdf_url": "https://zenodo.org/records/25670512/files/cube_sections_isotropic_constant_v1.pdf",
           "lean4": false,
           "lean4_status": "none",
           "note": "",
@@ -8095,24 +8182,24 @@
       ],
       "mirrors": {
         "master": {
-          "version": "MV1",
+          "version": "MV2",
           "url": "https://mathfolio.org/VCCXL.RXPQC",
           "status": "Master",
-          "pdf_url": "https://mathpreprints.org/VCCXL.RXPQC/v1.pdf"
+          "pdf_url": "https://mathpreprints.org/VCCXL.RXPQC/v2.pdf"
         },
         "zenodo": {
-          "version": "MV1",
+          "version": "MV2",
           "doi": "10.5281/zenodo.25670511",
-          "record_id": "25670512",
+          "record_id": "25703746",
           "url": "https://doi.org/10.5281/zenodo.25670511",
-          "status": "Live (MV1)"
+          "status": "Live (MV2)"
         },
         "github": {
           "repo": "david44hello/paper_cube_sections_isotropic_constant",
-          "version": "MV1",
-          "tag": "MV1",
+          "version": "MV2",
+          "tag": "v2",
           "url": "https://github.com/david44hello/paper_cube_sections_isotropic_constant",
-          "status": "Live (MV1)"
+          "status": "Live (MV2)"
         },
         "hexagon": {
           "id": "",
@@ -8131,17 +8218,17 @@
           "status": ""
         },
         "lean4": {
-          "status": "NONE",
-          "verified": false,
-          "label": "",
-          "summary": "",
-          "url": ""
+          "status": "VERIFIED",
+          "verified": true,
+          "label": "Lean 4",
+          "summary": "Lean 4 verified (7 checked statements)",
+          "url": "https://github.com/david44hello/paper_cube_sections_isotropic_constant"
         },
         "lean": {
-          "status": "NONE",
-          "verified": false,
-          "label": "",
-          "url": ""
+          "status": "VERIFIED",
+          "verified": true,
+          "label": "Lean 4 verified (7 checked statements)",
+          "url": "https://github.com/david44hello/paper_cube_sections_isotropic_constant"
         }
       }
     },
