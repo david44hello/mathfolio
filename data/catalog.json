@@ -1,7 +1,7 @@
 {
   "site_name": "MathPreprints",
   "domain": "mathpreprints.org",
-  "generated_utc": "2026-12-28T03:32:48Z",
+  "generated_utc": "2026-12-28T03:39:08Z",
   "users": [
     {
       "username": "davegoel",
@@ -4854,7 +4854,7 @@
           "zenodo_url": "https://zenodo.org/records/25677890",
           "github_tag": "",
           "github_tag_url": "https://github.com/david44hello/paper_ordered_phases_quartic_field",
-          "hexagon_status": "NONE",
+          "hexagon_status": "QUEUED",
           "palomar_id": "",
           "platforms": {
             "mathfolio": {
@@ -4882,7 +4882,7 @@
             },
             "hexagon": {
               "present": false,
-              "status": "NONE",
+              "status": "QUEUED",
               "url": "",
               "id": "",
               "version": "",
@@ -31139,16 +31139,103 @@
       ],
       "orcid": "0009-0008-7568-1943",
       "title": "Light Doping Splits the Square-Lattice t-J Model into Hole-Free and Hole-Rich Phases at Every Fixed Weak Exchange",
-      "abstract": "We consider the t-J model on the square lattice in the thermodynamic limit, for a fixed small ratio J/t. We prove that there is J₀ > 0 such that for every fixed 0 0. So a lightly doped antiferromagnet separates into a phase without holes and a phase that is rich in holes, as Emery, Kivelson and Lin proposed in 1990. As J/t → 0, the number δ_J (J/t)^(-1/2) converges to (a/2π)^(1/2), where a is the largest possible mean number of singlets of neighboring spins per site. The two phases are seen in space. Let ν > 0, let J/t be fixed and small depending on ν, and let the density of holes be at most (1-ν) (a/2π)^(1/2) (J/t)^(1/2). Then in every ground state, for a suitable translation of a grid of large squares, the expected fraction of squares with an intermediate density of holes is as small as we like. So nearly every square has either almost no holes, or at least nearly the density (a/2π)^(1/2) (J/t)^(1/2). In three dimensions the same was proved in a companion paper by a contour argument for strongly correlated states. In two dimensions the direction of the spins in a region of the lattice is more uncertain, and the main step of that proof fails. We replace it by two new results: a sharp reduction of the energy to that of one hole for regions of nearly every size, and a bound for the singlets next to a hole by the part of the kinetic energy that this reduction does not use. This work was done with the assistance of AI tools under the author's supervision and steer; the author takes full responsibility for all contents.",
+      "abstract": "We consider the t-J model on the square lattice in the thermodynamic limit, for a fixed small ratio J/t. We prove that there is J₀ > 0 such that for every fixed 0 < J/t ≤ J₀ the energy per site of the ground states is exactly an affine function of the density of holes on an interval [0, δ_J] with δ_J > 0. So a lightly doped antiferromagnet separates into a phase without holes and a phase that is rich in holes, as Emery, Kivelson and Lin proposed in 1990. As J/t → 0, the number δ_J (J/t)^(-1/2) converges to (a/2π)^(1/2), where a is the largest possible mean number of singlets of neighboring spins per site. The two phases are seen in space. Let ν > 0, let J/t be fixed and small depending on ν, and let the density of holes be at most (1-ν) (a/2π)^(1/2) (J/t)^(1/2). Then in every ground state, for a suitable translation of a grid of large squares, the expected fraction of squares with an intermediate density of holes is as small as we like. So nearly every square has either almost no holes, or at least nearly the density (a/2π)^(1/2) (J/t)^(1/2). In three dimensions the same was proved in a companion paper by a contour argument for strongly correlated states. In two dimensions the direction of the spins in a region of the lattice is more uncertain, and the main step of that proof fails. We replace it by two new results: a sharp reduction of the energy to that of one hole for regions of nearly every size, and a bound for the singlets next to a hole by the part of the kinetic energy that this reduction does not use. Lean source link (when available): https://github.com/david44hello/paper_weak-exchange-phase-separation-t-j-model-square-lattice/tree/main/lean This work was done with the assistance of AI tools under the author's supervision and steer; the author takes full responsibility for all contents.",
       "category": "Mathematics",
       "discipline": "Mathematics",
-      "latest_version": "MV1",
-      "version_count": 1,
+      "latest_version": "MV2",
+      "version_count": 2,
       "first_date": "2026-12-24T10:00:15Z",
-      "latest_date": "2026-12-24T10:00:15Z",
+      "latest_date": "2026-12-28T03:35:22Z",
       "published_date": "2026-12-24",
-      "pdf_url": "https://mathpreprints.org/JVJNJ.JWJFB/v1.pdf",
+      "pdf_url": "https://mathpreprints.org/JVJNJ.JWJFB/v2.pdf",
       "versions": [
+        {
+          "orig_version": "v2",
+          "version": "MV2",
+          "earliest_utc": "2026-12-28 03:35 UTC",
+          "earliest_utc_iso": "2026-12-28T03:35:22Z",
+          "earliest_source": "Zenodo",
+          "date": "2026-12-28",
+          "pdf_url": "https://mathpreprints.org/JVJNJ.JWJFB/v2.pdf",
+          "lean4": false,
+          "lean4_status": "none",
+          "note": "",
+          "zenodo_record_id": "25703934",
+          "zenodo_url": "https://zenodo.org/records/25703934",
+          "github_tag": "v2",
+          "github_tag_url": "https://github.com/david44hello/paper_weak-exchange-phase-separation-t-j-model-square-lattice/tree/v2",
+          "hexagon_status": "NONE",
+          "palomar_id": "",
+          "platforms": {
+            "mathfolio": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://mathpreprints.org/JVJNJ.JWJFB/mv2/",
+              "utc": "2026-12-28 03:35 UTC",
+              "has_pdf": true
+            },
+            "github": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://github.com/david44hello/paper_weak-exchange-phase-separation-t-j-model-square-lattice/tree/v2",
+              "tag": "v2",
+              "utc": ""
+            },
+            "zenodo": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://zenodo.org/records/25703934",
+              "record_id": "25703934",
+              "doi": "10.5281/zenodo.25703934",
+              "version": "v2",
+              "utc": "2026-12-28 03:35 UTC"
+            },
+            "hexagon": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "version": "",
+              "utc": ""
+            },
+            "palomar": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "utc": ""
+            }
+          },
+          "version_slug": "mv2",
+          "authors": [
+            {
+              "name": "Dave Goel",
+              "orcid": "0009-0008-7568-1943",
+              "handle": "davegoel"
+            }
+          ],
+          "pdf_sha256": "6bbe8f713ce3070d160651fb81402d30365e27d8f826bf56e34d5db144e61a24",
+          "pdf_bytes": 634048,
+          "proofs": {
+            "has_proofs": true,
+            "sha256sums_url": "https://mathpreprints.org/JVJNJ.JWJFB/proofs/v2/SHA256SUMS.txt",
+            "tsr_url": "https://mathpreprints.org/JVJNJ.JWJFB/proofs/v2/weak_exchange_t_j_model_square_lattice_v2.pdf.tsr",
+            "tsr_sums_url": "https://mathpreprints.org/JVJNJ.JWJFB/proofs/v2/SHA256SUMS.txt.tsr",
+            "ots_url": "https://mathpreprints.org/JVJNJ.JWJFB/proofs/v2/weak_exchange_t_j_model_square_lattice_v2.pdf.ots",
+            "ots_sums_url": "https://mathpreprints.org/JVJNJ.JWJFB/proofs/v2/SHA256SUMS.txt.ots",
+            "proof_doc_url": "https://mathpreprints.org/JVJNJ.JWJFB/proofs/v2/TIMESTAMP_PROOF.md",
+            "github_timestamps_url": "https://github.com/david44hello/paper_weak-exchange-phase-separation-t-j-model-square-lattice/tree/main/timestamps/v2",
+            "files": [
+              "SHA256SUMS.txt",
+              "SHA256SUMS.txt.ots",
+              "SHA256SUMS.txt.tsr",
+              "TIMESTAMP_PROOF.md",
+              "TIMESTAMP_PROOF.txt",
+              "weak_exchange_t_j_model_square_lattice_v2.pdf.ots",
+              "weak_exchange_t_j_model_square_lattice_v2.pdf.tsr"
+            ]
+          }
+        },
         {
           "orig_version": "v1",
           "version": "MV1",
@@ -31239,24 +31326,24 @@
       ],
       "mirrors": {
         "master": {
-          "version": "MV1",
+          "version": "MV2",
           "url": "https://mathfolio.org/JVJNJ.JWJFB",
           "status": "Master",
-          "pdf_url": "https://mathpreprints.org/JVJNJ.JWJFB/v1.pdf"
+          "pdf_url": "https://mathpreprints.org/JVJNJ.JWJFB/v2.pdf"
         },
         "zenodo": {
-          "version": "MV1",
+          "version": "MV2",
           "doi": "10.5281/zenodo.25595403",
-          "record_id": "25595404",
+          "record_id": "25703934",
           "url": "https://doi.org/10.5281/zenodo.25595403",
-          "status": "Live (MV1)"
+          "status": "Live (MV2)"
         },
         "github": {
           "repo": "david44hello/paper_weak-exchange-phase-separation-t-j-model-square-lattice",
-          "version": "MV1",
-          "tag": "MV1",
+          "version": "MV2",
+          "tag": "v2",
           "url": "https://github.com/david44hello/paper_weak-exchange-phase-separation-t-j-model-square-lattice",
-          "status": "Live (MV1)"
+          "status": "Live (MV2)"
         },
         "hexagon": {
           "id": "",
