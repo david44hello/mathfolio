@@ -1,7 +1,7 @@
 {
   "site_name": "MathPreprints",
   "domain": "mathpreprints.org",
-  "generated_utc": "2026-12-28T08:32:54Z",
+  "generated_utc": "2026-12-28T08:50:49Z",
   "users": [
     {
       "username": "davegoel",
@@ -9,7 +9,7 @@
       "orcid": "0009-0008-7568-1943",
       "affiliation": "Independent",
       "hosting_mode": "hosted",
-      "paper_count": 573,
+      "paper_count": 574,
       "profile_path": "/u/davegoel/",
       "scholar_url": "https://scholar.google.com/citations?user=9O2t-MoAAAAJ",
       "arxiv_url": "https://arxiv.org/a/goel_d_2.html",
@@ -37,8 +37,172 @@
       "external_works": []
     }
   ],
-  "paper_count": 573,
+  "paper_count": 574,
   "papers": [
+    {
+      "master_id": "BQMGJ.XFBCQ",
+      "user": "davegoel",
+      "lifecycle_state": "ACTIVE",
+      "author": "Dave Goel",
+      "authors": [
+        {
+          "name": "Dave Goel",
+          "orcid": "0009-0008-7568-1943",
+          "handle": "davegoel"
+        }
+      ],
+      "orcid": "0009-0008-7568-1943",
+      "title": "No Passive Line of Surface Forces Can Fully Stop a Rayleigh Wave on Ordinary Rock, but Adding a Rocking Moment Can",
+      "abstract": "Every isotropic elastic solid carries two kinds of bulk waves, fast pressure waves (P) and slower shear waves (S), with speeds c_P > c_S. For acoustic and electromagnetic waves, which have a single speed, causality, passivity, and reciprocity are known to limit scattering and absorption. We prove what such limits become when there are two speeds. (1) In plane strain, a thin line barrier on the surface of a half-space that is passive and reciprocal and acts only through vertical and horizontal forces cannot fully stop a Rayleigh wave if the Poisson ratio ν exceeds ν_c ≈ −0.096. At ν = 1/4, a typical value for rock, at least 8.04 percent of the wave energy passes. If the barrier can also exert a rocking moment, zero transmission becomes possible at ν = 1/4. The proof uses a closed form of Lamb's radiation integrals. (2) For P-waves, the extinction cross section of a freely embedded obstacle, divided by the square of the frequency and integrated over all frequencies, is fixed by the static inertia and stiffness contrast, provided that no signal inside the obstacle is faster than c_P. For S-waves this argument breaks down, because converted P-waves can run ahead of the incident wave. We prove a phase-shifted rule for the forward scattering amplitude that replaces it. (3) Averaged over directions and polarizations, a reciprocal obstacle converts P to S exactly 2(c_P/c_S)² times as strongly as S to P. This law is classical for ordinary scatterers. We extend it to obstacles with Willis coupling, where stress also depends on velocity, and momentum on strain. (4) For scatterers much smaller than the wavelength, the radiation of shear waves lowers the largest possible Willis coupling between force and volume change by the factor (1 + 2 c_P³/c_S³)^(−1/2) relative to a fluid with the same density and the same c_P. (5) In a homogenized passive, causal, and reciprocal Willis medium whose coupling vanishes at very low and very high frequencies, there is no coupling at any frequency unless both the stiffness and the mass density depend on frequency. Our numerical computations agree with these results, and we evaluate the bounds for published parameters of rocks and of the...",
+      "category": "Elastodynamics / Wave Physics / Acoustic & Elastic Metamaterials / Seismology",
+      "discipline": "Physics & Science",
+      "latest_version": "MV1",
+      "version_count": 1,
+      "first_date": "2026-12-28T08:45:30Z",
+      "latest_date": "2026-12-28T08:45:30Z",
+      "published_date": "2026-12-28",
+      "pdf_url": "https://mathpreprints.org/BQMGJ.XFBCQ/v1.pdf",
+      "versions": [
+        {
+          "orig_version": "v1",
+          "version": "MV1",
+          "earliest_utc": "2026-12-28 08:45 UTC",
+          "earliest_utc_iso": "2026-12-28T08:45:30Z",
+          "earliest_source": "Zenodo",
+          "date": "2026-12-28",
+          "pdf_url": "https://mathpreprints.org/BQMGJ.XFBCQ/v1.pdf",
+          "lean4": false,
+          "lean4_status": "none",
+          "note": "",
+          "zenodo_record_id": "25710486",
+          "zenodo_url": "https://zenodo.org/records/25710486",
+          "github_tag": "",
+          "github_tag_url": "https://github.com/david44hello/paper_two_wave_speeds_in_elastic_solids",
+          "hexagon_status": "NONE",
+          "palomar_id": "",
+          "platforms": {
+            "mathfolio": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://mathpreprints.org/BQMGJ.XFBCQ/mv1/",
+              "utc": "2026-12-28 08:48 UTC",
+              "has_pdf": true
+            },
+            "github": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://github.com/david44hello/paper_two_wave_speeds_in_elastic_solids",
+              "tag": "",
+              "utc": ""
+            },
+            "zenodo": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://zenodo.org/records/25710486",
+              "record_id": "25710486",
+              "doi": "10.5281/zenodo.25710486",
+              "version": "v1",
+              "utc": "2026-12-28 08:45 UTC"
+            },
+            "hexagon": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "version": "",
+              "utc": ""
+            },
+            "palomar": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "utc": ""
+            }
+          },
+          "version_slug": "mv1",
+          "authors": [
+            {
+              "name": "Dave Goel",
+              "orcid": "0009-0008-7568-1943",
+              "handle": "davegoel"
+            }
+          ],
+          "pdf_sha256": "e4c8d390fe2fa81cf596a910b5988dae02e46dce70094315b87186ee0967ba4a",
+          "pdf_bytes": 1095485,
+          "proofs": {
+            "has_proofs": true,
+            "sha256sums_url": "https://mathpreprints.org/BQMGJ.XFBCQ/proofs/v1/SHA256SUMS.txt",
+            "tsr_url": "https://mathpreprints.org/BQMGJ.XFBCQ/proofs/v1/two_wave_speeds_in_elastic_solids_v1.pdf.tsr",
+            "tsr_sums_url": "https://mathpreprints.org/BQMGJ.XFBCQ/proofs/v1/SHA256SUMS.txt.tsr",
+            "ots_url": "https://mathpreprints.org/BQMGJ.XFBCQ/proofs/v1/two_wave_speeds_in_elastic_solids_v1.pdf.ots",
+            "ots_sums_url": "https://mathpreprints.org/BQMGJ.XFBCQ/proofs/v1/SHA256SUMS.txt.ots",
+            "proof_doc_url": "https://mathpreprints.org/BQMGJ.XFBCQ/proofs/v1/TIMESTAMP_PROOF.md",
+            "github_timestamps_url": "https://github.com/david44hello/paper_two_wave_speeds_in_elastic_solids/tree/main/timestamps/v1",
+            "files": [
+              "SHA256SUMS.txt",
+              "SHA256SUMS.txt.ots",
+              "SHA256SUMS.txt.tsr",
+              "TIMESTAMP_PROOF.md",
+              "TIMESTAMP_PROOF.txt",
+              "two_wave_speeds_in_elastic_solids_v1.pdf.ots",
+              "two_wave_speeds_in_elastic_solids_v1.pdf.tsr"
+            ]
+          }
+        }
+      ],
+      "mirrors": {
+        "master": {
+          "version": "MV1",
+          "url": "https://mathfolio.org/BQMGJ.XFBCQ",
+          "status": "Master",
+          "pdf_url": "https://mathpreprints.org/BQMGJ.XFBCQ/v1.pdf"
+        },
+        "zenodo": {
+          "version": "MV1",
+          "doi": "10.5281/zenodo.25710485",
+          "record_id": "25710486",
+          "url": "https://doi.org/10.5281/zenodo.25710485",
+          "status": "Live (MV1)"
+        },
+        "github": {
+          "repo": "david44hello/paper_two_wave_speeds_in_elastic_solids",
+          "version": "MV1",
+          "tag": "MV1",
+          "url": "https://github.com/david44hello/paper_two_wave_speeds_in_elastic_solids",
+          "status": "Live (MV1)"
+        },
+        "hexagon": {
+          "id": "",
+          "version": "",
+          "url": "",
+          "status": "Not on Hexagon"
+        },
+        "palomar": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "arxiv": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "lean4": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "summary": "",
+          "url": ""
+        },
+        "lean": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "url": ""
+        }
+      }
+    },
     {
       "master_id": "HSTXB.FHPCG",
       "user": "davegoel",
@@ -3947,7 +4111,7 @@
           "zenodo_url": "https://zenodo.org/records/25684615",
           "github_tag": "",
           "github_tag_url": "https://github.com/david44hello/paper_transfer_gap_2d_on_models",
-          "hexagon_status": "QUEUED",
+          "hexagon_status": "MODERATION",
           "palomar_id": "",
           "platforms": {
             "mathfolio": {
@@ -3975,7 +4139,7 @@
             },
             "hexagon": {
               "present": false,
-              "status": "QUEUED",
+              "status": "MODERATION",
               "url": "",
               "id": "",
               "version": "",
@@ -5175,14 +5339,14 @@
           "earliest_source": "Zenodo",
           "date": "2026-12-27",
           "pdf_url": "https://mathpreprints.org/XDBXM.KFGSW/v1.pdf",
-          "lean4": false,
-          "lean4_status": "none",
+          "lean4": true,
+          "lean4_status": "verified",
           "note": "",
           "zenodo_record_id": "25678434",
           "zenodo_url": "https://zenodo.org/records/25678434",
           "github_tag": "",
           "github_tag_url": "https://github.com/david44hello/paper_cube_total_variation_neighborhood_slicing",
-          "hexagon_status": "NONE",
+          "hexagon_status": "QUEUED",
           "palomar_id": "",
           "platforms": {
             "mathfolio": {
@@ -5210,7 +5374,7 @@
             },
             "hexagon": {
               "present": false,
-              "status": "NONE",
+              "status": "QUEUED",
               "url": "",
               "id": "",
               "version": "",
@@ -5293,17 +5457,17 @@
           "status": ""
         },
         "lean4": {
-          "status": "NONE",
-          "verified": false,
-          "label": "",
-          "summary": "",
-          "url": ""
+          "status": "VERIFIED",
+          "verified": true,
+          "label": "Lean 4",
+          "summary": "Lean 4 verified (8 checked statements)",
+          "url": "https://github.com/david44hello/paper_cube_total_variation_neighborhood_slicing"
         },
         "lean": {
-          "status": "NONE",
-          "verified": false,
-          "label": "",
-          "url": ""
+          "status": "VERIFIED",
+          "verified": true,
+          "label": "Lean 4 verified (8 checked statements)",
+          "url": "https://github.com/david44hello/paper_cube_total_variation_neighborhood_slicing"
         }
       }
     },
