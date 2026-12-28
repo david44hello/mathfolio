@@ -9,7 +9,7 @@ Only 32-byte SHA-256 hashes left the author's workstation to obtain these proofs
 - **Proof Package Generated:** `2026-12-26 02:10:27 UTC`
 - **Manifest (`SHA256SUMS.txt`) SHA-256:** `1d6b8ca7428048bea8333911894948639bd3804db9a82aeaab08a1af51f145d9`
 - **RFC 3161 Trusted Timestamp (Instant UTC):** **VERIFIED — 2026-12-26 02:10:21 UTC** (signed by DigiCert, serial `0x40F9E88AEA54C05B3765309415A42565`; verified locally with OpenSSL against system CA root bundle)
-- **OpenTimestamps (Bitcoin Blockchain):** **Pending Bitcoin confirmation — submitted 2026-12-26 02:10 UTC** (3 public Bitcoin calendar(s) committed; Bitcoin block inclusion typically completes in 1–2 hours; not yet Bitcoin-confirmed)
+- **OpenTimestamps (Bitcoin Blockchain):** **Confirmed in Bitcoin block #981632 at 2026-12-26 03:16:34 UTC** (block hash `00000000000000000001088c7e35e4c9b9676d4221b20e6da1d25b6a03839f78`; cryptographically verified merkle root)
 
 ## Certified Files & Exact SHA-256 Fingerprints
 | File | Size (bytes) | SHA-256 |
@@ -21,8 +21,8 @@ Only 32-byte SHA-256 hashes left the author's workstation to obtain these proofs
 ## Cryptographic Proof Files in This Folder
 - **RFC 3161 (`.tsr`):** `SHA256SUMS.txt.tsr` certifies `SHA256SUMS.txt` (SHA-256 `1d6b8ca7428048bea8333911894948639bd3804db9a82aeaab08a1af51f145d9`) at **`2026-12-26 02:10:21 UTC`** via DigiCert (`http://timestamp.digicert.com`), status: **VERIFIED**.
 - **RFC 3161 (`.tsr`):** `protein_epistasis_duality_v2.pdf.tsr` certifies `protein_epistasis_duality_v2.pdf` (SHA-256 `e1b3a4b3e6a090281f1f94a0960cd2026d46a494b82061549f02bd1b9fa34bdb`) at **`2026-12-26 02:10:21 UTC`** via DigiCert (`http://timestamp.digicert.com`), status: **VERIFIED**.
-- **OpenTimestamps (`.ots`):** `SHA256SUMS.txt.ots` certifies `SHA256SUMS.txt` (SHA-256 `1d6b8ca7428048bea8333911894948639bd3804db9a82aeaab08a1af51f145d9`) — **Pending Bitcoin confirmation — submitted 2026-12-26 02:10 UTC** (calendars: `https://alice.btc.calendar.opentimestamps.org`, `https://btc.calendar.catallaxy.com`, `https://finney.calendar.eternitywall.com`).
-- **OpenTimestamps (`.ots`):** `protein_epistasis_duality_v2.pdf.ots` certifies `protein_epistasis_duality_v2.pdf` (SHA-256 `e1b3a4b3e6a090281f1f94a0960cd2026d46a494b82061549f02bd1b9fa34bdb`) — **Pending Bitcoin confirmation — submitted 2026-12-26 02:10 UTC** (calendars: `https://alice.btc.calendar.opentimestamps.org`, `https://btc.calendar.catallaxy.com`, `https://finney.calendar.eternitywall.com`).
+- **OpenTimestamps (`.ots`):** `SHA256SUMS.txt.ots` certifies `SHA256SUMS.txt` (SHA-256 `1d6b8ca7428048bea8333911894948639bd3804db9a82aeaab08a1af51f145d9`) — **Confirmed in Bitcoin block #981632 at `2026-12-26 03:16:34 UTC`** (block `00000000000000000001088c7e35e4c9b9676d4221b20e6da1d25b6a03839f78`).
+- **OpenTimestamps (`.ots`):** `protein_epistasis_duality_v2.pdf.ots` certifies `protein_epistasis_duality_v2.pdf` (SHA-256 `e1b3a4b3e6a090281f1f94a0960cd2026d46a494b82061549f02bd1b9fa34bdb`) — **Confirmed in Bitcoin block #981632 at `2026-12-26 03:16:34 UTC`** (block `00000000000000000001088c7e35e4c9b9676d4221b20e6da1d25b6a03839f78`).
 
 ## Public Links & Third-Party Web Archives
 - **Zenodo:** https://doi.org/10.5281/zenodo.25644949

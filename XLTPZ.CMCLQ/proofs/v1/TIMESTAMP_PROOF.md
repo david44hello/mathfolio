@@ -9,7 +9,7 @@ Only 32-byte SHA-256 hashes left the author's workstation to obtain these proofs
 - **Proof Package Generated:** `2026-12-27 23:55:35 UTC`
 - **Manifest (`SHA256SUMS.txt`) SHA-256:** `dd9b3beaa42a7ccf5a51464b4cfde1bbf0dbcced50209161491d04016a9327df`
 - **RFC 3161 Trusted Timestamp (Instant UTC):** **VERIFIED — 2026-12-27 23:55:28 UTC** (signed by DigiCert, serial `0x46645A7CCF43DF1CC9114187206062`; verified locally with OpenSSL against system CA root bundle)
-- **OpenTimestamps (Bitcoin Blockchain):** **Pending Bitcoin confirmation — submitted 2026-12-27 23:55 UTC** (4 public Bitcoin calendar(s) committed; Bitcoin block inclusion typically completes in 1–2 hours; not yet Bitcoin-confirmed)
+- **OpenTimestamps (Bitcoin Blockchain):** **Confirmed in Bitcoin block #981910 at 2026-12-28 00:15:05 UTC** (block hash `00000000000000000001bab74db2f3675eff5a4432a346895c98f6d5a83ef9b1`; cryptographically verified merkle root)
 
 ## Certified Files & Exact SHA-256 Fingerprints
 | File | Size (bytes) | SHA-256 |
@@ -21,8 +21,8 @@ Only 32-byte SHA-256 hashes left the author's workstation to obtain these proofs
 ## Cryptographic Proof Files in This Folder
 - **RFC 3161 (`.tsr`):** `SHA256SUMS.txt.tsr` certifies `SHA256SUMS.txt` (SHA-256 `dd9b3beaa42a7ccf5a51464b4cfde1bbf0dbcced50209161491d04016a9327df`) at **`2026-12-27 23:55:28 UTC`** via DigiCert (`http://timestamp.digicert.com`), status: **VERIFIED**.
 - **RFC 3161 (`.tsr`):** `capillary_wetting_laws_v1.pdf.tsr` certifies `capillary_wetting_laws_v1.pdf` (SHA-256 `d804a5004108ff433d70c1f52689298c15869ca25d7fa47af25e4d73a9c0e6e6`) at **`2026-12-27 23:55:28 UTC`** via DigiCert (`http://timestamp.digicert.com`), status: **VERIFIED**.
-- **OpenTimestamps (`.ots`):** `SHA256SUMS.txt.ots` certifies `SHA256SUMS.txt` (SHA-256 `dd9b3beaa42a7ccf5a51464b4cfde1bbf0dbcced50209161491d04016a9327df`) — **Pending Bitcoin confirmation — submitted 2026-12-27 23:55 UTC** (calendars: `https://alice.btc.calendar.opentimestamps.org`, `https://bob.btc.calendar.opentimestamps.org`, `https://btc.calendar.catallaxy.com`, `https://finney.calendar.eternitywall.com`).
-- **OpenTimestamps (`.ots`):** `capillary_wetting_laws_v1.pdf.ots` certifies `capillary_wetting_laws_v1.pdf` (SHA-256 `d804a5004108ff433d70c1f52689298c15869ca25d7fa47af25e4d73a9c0e6e6`) — **Pending Bitcoin confirmation — submitted 2026-12-27 23:55 UTC** (calendars: `https://alice.btc.calendar.opentimestamps.org`, `https://bob.btc.calendar.opentimestamps.org`, `https://btc.calendar.catallaxy.com`, `https://finney.calendar.eternitywall.com`).
+- **OpenTimestamps (`.ots`):** `SHA256SUMS.txt.ots` certifies `SHA256SUMS.txt` (SHA-256 `dd9b3beaa42a7ccf5a51464b4cfde1bbf0dbcced50209161491d04016a9327df`) — **Confirmed in Bitcoin block #981910 at `2026-12-28 00:15:05 UTC`** (block `00000000000000000001bab74db2f3675eff5a4432a346895c98f6d5a83ef9b1`).
+- **OpenTimestamps (`.ots`):** `capillary_wetting_laws_v1.pdf.ots` certifies `capillary_wetting_laws_v1.pdf` (SHA-256 `d804a5004108ff433d70c1f52689298c15869ca25d7fa47af25e4d73a9c0e6e6`) — **Confirmed in Bitcoin block #981910 at `2026-12-28 00:15:05 UTC`** (block `00000000000000000001bab74db2f3675eff5a4432a346895c98f6d5a83ef9b1`).
 
 ## Public Links & Third-Party Web Archives
 - **Zenodo:** https://doi.org/10.5281/zenodo.25700491

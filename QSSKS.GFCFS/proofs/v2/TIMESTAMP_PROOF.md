@@ -9,7 +9,7 @@ Only 32-byte SHA-256 hashes left the author's workstation to obtain these proofs
 - **Proof Package Generated:** `2026-12-27 02:18:46 UTC`
 - **Manifest (`SHA256SUMS.txt`) SHA-256:** `bf690fcaf1e9d48c85382bd4b73502eecc81f81a25ad3e4c6c8d8722d3d685ff`
 - **RFC 3161 Trusted Timestamp (Instant UTC):** **VERIFIED — 2026-12-27 02:18:40 UTC** (signed by DigiCert, serial `0x917E832DC4DA16F95F194A0657C6FC68`; verified locally with OpenSSL against system CA root bundle)
-- **OpenTimestamps (Bitcoin Blockchain):** **Pending Bitcoin confirmation — submitted 2026-12-27 02:18 UTC** (4 public Bitcoin calendar(s) committed; Bitcoin block inclusion typically completes in 1–2 hours; not yet Bitcoin-confirmed)
+- **OpenTimestamps (Bitcoin Blockchain):** **Confirmed in Bitcoin block #981780 at 2026-12-27 02:36:01 UTC** (block hash `0000000000000000000119ddd78d160af835d0cfaa52cb3a72a719033566a9aa`; cryptographically verified merkle root)
 
 ## Certified Files & Exact SHA-256 Fingerprints
 | File | Size (bytes) | SHA-256 |
@@ -21,8 +21,8 @@ Only 32-byte SHA-256 hashes left the author's workstation to obtain these proofs
 ## Cryptographic Proof Files in This Folder
 - **RFC 3161 (`.tsr`):** `SHA256SUMS.txt.tsr` certifies `SHA256SUMS.txt` (SHA-256 `bf690fcaf1e9d48c85382bd4b73502eecc81f81a25ad3e4c6c8d8722d3d685ff`) at **`2026-12-27 02:18:40 UTC`** via DigiCert (`http://timestamp.digicert.com`), status: **VERIFIED**.
 - **RFC 3161 (`.tsr`):** `round_quantum_drops_v2.pdf.tsr` certifies `round_quantum_drops_v2.pdf` (SHA-256 `816935207536f4dcb2279dbf24694e9face455679b7cff6618d05e502aa0e157`) at **`2026-12-27 02:18:40 UTC`** via DigiCert (`http://timestamp.digicert.com`), status: **VERIFIED**.
-- **OpenTimestamps (`.ots`):** `SHA256SUMS.txt.ots` certifies `SHA256SUMS.txt` (SHA-256 `bf690fcaf1e9d48c85382bd4b73502eecc81f81a25ad3e4c6c8d8722d3d685ff`) — **Pending Bitcoin confirmation — submitted 2026-12-27 02:18 UTC** (calendars: `https://alice.btc.calendar.opentimestamps.org`, `https://bob.btc.calendar.opentimestamps.org`, `https://btc.calendar.catallaxy.com`, `https://finney.calendar.eternitywall.com`).
-- **OpenTimestamps (`.ots`):** `round_quantum_drops_v2.pdf.ots` certifies `round_quantum_drops_v2.pdf` (SHA-256 `816935207536f4dcb2279dbf24694e9face455679b7cff6618d05e502aa0e157`) — **Pending Bitcoin confirmation — submitted 2026-12-27 02:18 UTC** (calendars: `https://alice.btc.calendar.opentimestamps.org`, `https://bob.btc.calendar.opentimestamps.org`, `https://btc.calendar.catallaxy.com`, `https://finney.calendar.eternitywall.com`).
+- **OpenTimestamps (`.ots`):** `SHA256SUMS.txt.ots` certifies `SHA256SUMS.txt` (SHA-256 `bf690fcaf1e9d48c85382bd4b73502eecc81f81a25ad3e4c6c8d8722d3d685ff`) — **Confirmed in Bitcoin block #981780 at `2026-12-27 02:36:01 UTC`** (block `0000000000000000000119ddd78d160af835d0cfaa52cb3a72a719033566a9aa`).
+- **OpenTimestamps (`.ots`):** `round_quantum_drops_v2.pdf.ots` certifies `round_quantum_drops_v2.pdf` (SHA-256 `816935207536f4dcb2279dbf24694e9face455679b7cff6618d05e502aa0e157`) — **Confirmed in Bitcoin block #981780 at `2026-12-27 02:36:01 UTC`** (block `0000000000000000000119ddd78d160af835d0cfaa52cb3a72a719033566a9aa`).
 
 ## Public Links & Third-Party Web Archives
 - **GitHub:** https://github.com/david44hello/paper_round_quantum_drops/releases/tag/v2

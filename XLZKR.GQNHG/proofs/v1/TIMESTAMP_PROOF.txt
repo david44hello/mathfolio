@@ -11,7 +11,7 @@ Timestamp Status at a Glance
 - Proof Package Generated: 2026-12-26 21:30:23 UTC
 - Manifest (SHA256SUMS.txt) SHA-256: 9d71b3c8b19318b150f50fa92b051aed013f76f4ae614098f6eae63123ff2340
 - RFC 3161 Trusted Timestamp (Instant UTC): VERIFIED — 2026-12-26 21:30:22 UTC (signed by DigiCert, serial 0xE995555E58F1C9C66050F81475B3DEE6; verified locally with OpenSSL against system CA root bundle)
-- OpenTimestamps (Bitcoin Blockchain): Pending Bitcoin confirmation — submitted 2026-12-26 21:30 UTC (4 public Bitcoin calendar(s) committed; Bitcoin block inclusion typically completes in 1–2 hours; not yet Bitcoin-confirmed)
+- OpenTimestamps (Bitcoin Blockchain): Confirmed in Bitcoin block #981746 at 2026-12-26 22:34:42 UTC (block hash 000000000000000000014ca46334548e1dc651f542897449d48179e0ba4a69db; cryptographically verified merkle root)
 
 Certified Files & Exact SHA-256 Fingerprints
 --------------------------------------------
@@ -24,8 +24,8 @@ Cryptographic Proof Files in This Folder
 ----------------------------------------
 - RFC 3161 (.tsr): SHA256SUMS.txt.tsr certifies SHA256SUMS.txt (SHA-256 9d71b3c8b19318b150f50fa92b051aed013f76f4ae614098f6eae63123ff2340) at 2026-12-26 21:30:22 UTC via DigiCert (http://timestamp.digicert.com), status: VERIFIED.
 - RFC 3161 (.tsr): escaped_nematic_textures_and_calibrations_v1.pdf.tsr certifies escaped_nematic_textures_and_calibrations_v1.pdf (SHA-256 4dad5e70aa20e0b4cd2fc7edf231ddfe0f3e6853e5251c60ed28a38958456462) at 2026-12-26 21:30:22 UTC via DigiCert (http://timestamp.digicert.com), status: VERIFIED.
-- OpenTimestamps (.ots): SHA256SUMS.txt.ots certifies SHA256SUMS.txt (SHA-256 9d71b3c8b19318b150f50fa92b051aed013f76f4ae614098f6eae63123ff2340) — Pending Bitcoin confirmation — submitted 2026-12-26 21:30 UTC (calendars: https://alice.btc.calendar.opentimestamps.org, https://bob.btc.calendar.opentimestamps.org, https://btc.calendar.catallaxy.com, https://finney.calendar.eternitywall.com).
-- OpenTimestamps (.ots): escaped_nematic_textures_and_calibrations_v1.pdf.ots certifies escaped_nematic_textures_and_calibrations_v1.pdf (SHA-256 4dad5e70aa20e0b4cd2fc7edf231ddfe0f3e6853e5251c60ed28a38958456462) — Pending Bitcoin confirmation — submitted 2026-12-26 21:30 UTC (calendars: https://alice.btc.calendar.opentimestamps.org, https://bob.btc.calendar.opentimestamps.org, https://btc.calendar.catallaxy.com, https://finney.calendar.eternitywall.com).
+- OpenTimestamps (.ots): SHA256SUMS.txt.ots certifies SHA256SUMS.txt (SHA-256 9d71b3c8b19318b150f50fa92b051aed013f76f4ae614098f6eae63123ff2340) — Confirmed in Bitcoin block #981746 at 2026-12-26 22:34:42 UTC (block 000000000000000000014ca46334548e1dc651f542897449d48179e0ba4a69db).
+- OpenTimestamps (.ots): escaped_nematic_textures_and_calibrations_v1.pdf.ots certifies escaped_nematic_textures_and_calibrations_v1.pdf (SHA-256 4dad5e70aa20e0b4cd2fc7edf231ddfe0f3e6853e5251c60ed28a38958456462) — Confirmed in Bitcoin block #981746 at 2026-12-26 22:34:42 UTC (block 000000000000000000014ca46334548e1dc651f542897449d48179e0ba4a69db).
 
 Public Links & Third-Party Web Archives
 ---------------------------------------

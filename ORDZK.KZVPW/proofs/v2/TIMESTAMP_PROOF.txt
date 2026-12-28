@@ -11,7 +11,7 @@ Timestamp Status at a Glance
 - Proof Package Generated: 2026-12-23 16:31:45 UTC
 - Manifest (SHA256SUMS.txt) SHA-256: e5bfb92c3caf80dde4f3392254b5ee1475dc7ba983bd4726328c831237d28b25
 - RFC 3161 Trusted Timestamp (Instant UTC): VERIFIED — 2026-12-23 16:31:44 UTC (signed by DigiCert, serial 0xF9A3F7626340846FACCEA8AA8E037DAA; verified locally with OpenSSL against system CA root bundle)
-- OpenTimestamps (Bitcoin Blockchain): Pending Bitcoin confirmation — submitted 2026-12-23 16:31 UTC (4 public Bitcoin calendar(s) committed; Bitcoin block inclusion typically completes in 1–2 hours; not yet Bitcoin-confirmed)
+- OpenTimestamps (Bitcoin Blockchain): Confirmed in Bitcoin block #981332 at 2026-12-23 18:01:27 UTC (block hash 0000000000000000000002a5beb1e48824d5019623462edd12c3b82c582758c0; cryptographically verified merkle root)
 
 Certified Files & Exact SHA-256 Fingerprints
 --------------------------------------------
@@ -23,8 +23,8 @@ Cryptographic Proof Files in This Folder
 ----------------------------------------
 - RFC 3161 (.tsr): SHA256SUMS.txt.tsr certifies SHA256SUMS.txt (SHA-256 e5bfb92c3caf80dde4f3392254b5ee1475dc7ba983bd4726328c831237d28b25) at 2026-12-23 16:31:44 UTC via DigiCert (http://timestamp.digicert.com), status: VERIFIED.
 - RFC 3161 (.tsr): dynamical_lehmer_periodic_fields_v2_frozen.pdf.tsr certifies dynamical_lehmer_periodic_fields_v2_frozen.pdf (SHA-256 30aa46e8de8214247c27276f455dcbd8fc0672a19cd645294536bb0b235f961e) at 2026-12-23 16:31:44 UTC via DigiCert (http://timestamp.digicert.com), status: VERIFIED.
-- OpenTimestamps (.ots): SHA256SUMS.txt.ots certifies SHA256SUMS.txt (SHA-256 e5bfb92c3caf80dde4f3392254b5ee1475dc7ba983bd4726328c831237d28b25) — Pending Bitcoin confirmation — submitted 2026-12-23 16:31 UTC (calendars: https://alice.btc.calendar.opentimestamps.org, https://bob.btc.calendar.opentimestamps.org, https://btc.calendar.catallaxy.com, https://finney.calendar.eternitywall.com).
-- OpenTimestamps (.ots): dynamical_lehmer_periodic_fields_v2_frozen.pdf.ots certifies dynamical_lehmer_periodic_fields_v2_frozen.pdf (SHA-256 30aa46e8de8214247c27276f455dcbd8fc0672a19cd645294536bb0b235f961e) — Pending Bitcoin confirmation — submitted 2026-12-23 16:31 UTC (calendars: https://alice.btc.calendar.opentimestamps.org, https://bob.btc.calendar.opentimestamps.org, https://btc.calendar.catallaxy.com, https://finney.calendar.eternitywall.com).
+- OpenTimestamps (.ots): SHA256SUMS.txt.ots certifies SHA256SUMS.txt (SHA-256 e5bfb92c3caf80dde4f3392254b5ee1475dc7ba983bd4726328c831237d28b25) — Confirmed in Bitcoin block #981332 at 2026-12-23 18:01:27 UTC (block 0000000000000000000002a5beb1e48824d5019623462edd12c3b82c582758c0).
+- OpenTimestamps (.ots): dynamical_lehmer_periodic_fields_v2_frozen.pdf.ots certifies dynamical_lehmer_periodic_fields_v2_frozen.pdf (SHA-256 30aa46e8de8214247c27276f455dcbd8fc0672a19cd645294536bb0b235f961e) — Confirmed in Bitcoin block #981332 at 2026-12-23 18:01:27 UTC (block 0000000000000000000002a5beb1e48824d5019623462edd12c3b82c582758c0).
 
 Public Links & Third-Party Web Archives
 ---------------------------------------

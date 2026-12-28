@@ -11,7 +11,7 @@ Timestamp Status at a Glance
 - Proof Package Generated: 2026-12-25 13:59:13 UTC
 - Manifest (SHA256SUMS.txt) SHA-256: 3406528248ddd305f130209fad26e42bb9c91007d6a458ae3193d70f19ed8370
 - RFC 3161 Trusted Timestamp (Instant UTC): VERIFIED — 2026-12-25 13:59:07 UTC (signed by DigiCert, serial 0x389DC3B2D342CC59C6E866E56B1EB295; verified locally with OpenSSL against system CA root bundle)
-- OpenTimestamps (Bitcoin Blockchain): Pending Bitcoin confirmation — submitted 2026-12-25 13:59 UTC (4 public Bitcoin calendar(s) committed; Bitcoin block inclusion typically completes in 1–2 hours; not yet Bitcoin-confirmed)
+- OpenTimestamps (Bitcoin Blockchain): Confirmed in Bitcoin block #981559 at 2026-12-25 14:15:33 UTC (block hash 000000000000000000001b929b487f4e2521bb2d121edfd04ed9370a64893bf5; cryptographically verified merkle root)
 
 Certified Files & Exact SHA-256 Fingerprints
 --------------------------------------------
@@ -24,8 +24,8 @@ Cryptographic Proof Files in This Folder
 ----------------------------------------
 - RFC 3161 (.tsr): SHA256SUMS.txt.tsr certifies SHA256SUMS.txt (SHA-256 3406528248ddd305f130209fad26e42bb9c91007d6a458ae3193d70f19ed8370) at 2026-12-25 13:59:07 UTC via DigiCert (http://timestamp.digicert.com), status: VERIFIED.
 - RFC 3161 (.tsr): lattice_ising_analytic_correlation_length_v1.pdf.tsr certifies lattice_ising_analytic_correlation_length_v1.pdf (SHA-256 54625ce34f40926932f45b0573eb7c58264d38db3d9f5801aeb1ff0b6cd5f244) at 2026-12-25 13:59:07 UTC via DigiCert (http://timestamp.digicert.com), status: VERIFIED.
-- OpenTimestamps (.ots): SHA256SUMS.txt.ots certifies SHA256SUMS.txt (SHA-256 3406528248ddd305f130209fad26e42bb9c91007d6a458ae3193d70f19ed8370) — Pending Bitcoin confirmation — submitted 2026-12-25 13:59 UTC (calendars: https://alice.btc.calendar.opentimestamps.org, https://bob.btc.calendar.opentimestamps.org, https://btc.calendar.catallaxy.com, https://finney.calendar.eternitywall.com).
-- OpenTimestamps (.ots): lattice_ising_analytic_correlation_length_v1.pdf.ots certifies lattice_ising_analytic_correlation_length_v1.pdf (SHA-256 54625ce34f40926932f45b0573eb7c58264d38db3d9f5801aeb1ff0b6cd5f244) — Pending Bitcoin confirmation — submitted 2026-12-25 13:59 UTC (calendars: https://alice.btc.calendar.opentimestamps.org, https://bob.btc.calendar.opentimestamps.org, https://btc.calendar.catallaxy.com, https://finney.calendar.eternitywall.com).
+- OpenTimestamps (.ots): SHA256SUMS.txt.ots certifies SHA256SUMS.txt (SHA-256 3406528248ddd305f130209fad26e42bb9c91007d6a458ae3193d70f19ed8370) — Confirmed in Bitcoin block #981559 at 2026-12-25 14:15:33 UTC (block 000000000000000000001b929b487f4e2521bb2d121edfd04ed9370a64893bf5).
+- OpenTimestamps (.ots): lattice_ising_analytic_correlation_length_v1.pdf.ots certifies lattice_ising_analytic_correlation_length_v1.pdf (SHA-256 54625ce34f40926932f45b0573eb7c58264d38db3d9f5801aeb1ff0b6cd5f244) — Confirmed in Bitcoin block #981559 at 2026-12-25 14:15:33 UTC (block 000000000000000000001b929b487f4e2521bb2d121edfd04ed9370a64893bf5).
 
 Public Links & Third-Party Web Archives
 ---------------------------------------

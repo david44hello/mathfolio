@@ -9,7 +9,7 @@ Only 32-byte SHA-256 hashes left the author's workstation to obtain these proofs
 - **Proof Package Generated:** `2026-12-24 19:05:18 UTC`
 - **Manifest (`SHA256SUMS.txt`) SHA-256:** `6e09e7a9386eaad9276909d1c5cfe15f6b2331645f5ff8182eaa7faa2945e66f`
 - **RFC 3161 Trusted Timestamp (Instant UTC):** **VERIFIED — 2026-12-24 19:05:12 UTC** (signed by DigiCert, serial `0xCBCB99CFDF55B0519ABDD8434AC904A3`; verified locally with OpenSSL against system CA root bundle)
-- **OpenTimestamps (Bitcoin Blockchain):** **Pending Bitcoin confirmation — submitted 2026-12-24 19:05 UTC** (4 public Bitcoin calendar(s) committed; Bitcoin block inclusion typically completes in 1–2 hours; not yet Bitcoin-confirmed)
+- **OpenTimestamps (Bitcoin Blockchain):** **Confirmed in Bitcoin block #981467 at 2026-12-24 20:08:08 UTC** (block hash `000000000000000000020184f9c7b1f3f2cccbcd7e318f7850e023edaee3ba41`; cryptographically verified merkle root)
 
 ## Certified Files & Exact SHA-256 Fingerprints
 | File | Size (bytes) | SHA-256 |
@@ -21,8 +21,8 @@ Only 32-byte SHA-256 hashes left the author's workstation to obtain these proofs
 ## Cryptographic Proof Files in This Folder
 - **RFC 3161 (`.tsr`):** `SHA256SUMS.txt.tsr` certifies `SHA256SUMS.txt` (SHA-256 `6e09e7a9386eaad9276909d1c5cfe15f6b2331645f5ff8182eaa7faa2945e66f`) at **`2026-12-24 19:05:12 UTC`** via DigiCert (`http://timestamp.digicert.com`), status: **VERIFIED**.
 - **RFC 3161 (`.tsr`):** `mott_insulator_light_doping_two_phases_triangular_lattice_v1.pdf.tsr` certifies `mott_insulator_light_doping_two_phases_triangular_lattice_v1.pdf` (SHA-256 `dba2f3e70669179b63ec21b84bd0166f736838159cd3cacc5846716fb2656ee2`) at **`2026-12-24 19:05:12 UTC`** via DigiCert (`http://timestamp.digicert.com`), status: **VERIFIED**.
-- **OpenTimestamps (`.ots`):** `SHA256SUMS.txt.ots` certifies `SHA256SUMS.txt` (SHA-256 `6e09e7a9386eaad9276909d1c5cfe15f6b2331645f5ff8182eaa7faa2945e66f`) — **Pending Bitcoin confirmation — submitted 2026-12-24 19:05 UTC** (calendars: `https://alice.btc.calendar.opentimestamps.org`, `https://bob.btc.calendar.opentimestamps.org`, `https://btc.calendar.catallaxy.com`, `https://finney.calendar.eternitywall.com`).
-- **OpenTimestamps (`.ots`):** `mott_insulator_light_doping_two_phases_triangular_lattice_v1.pdf.ots` certifies `mott_insulator_light_doping_two_phases_triangular_lattice_v1.pdf` (SHA-256 `dba2f3e70669179b63ec21b84bd0166f736838159cd3cacc5846716fb2656ee2`) — **Pending Bitcoin confirmation — submitted 2026-12-24 19:05 UTC** (calendars: `https://alice.btc.calendar.opentimestamps.org`, `https://bob.btc.calendar.opentimestamps.org`, `https://btc.calendar.catallaxy.com`, `https://finney.calendar.eternitywall.com`).
+- **OpenTimestamps (`.ots`):** `SHA256SUMS.txt.ots` certifies `SHA256SUMS.txt` (SHA-256 `6e09e7a9386eaad9276909d1c5cfe15f6b2331645f5ff8182eaa7faa2945e66f`) — **Confirmed in Bitcoin block #981467 at `2026-12-24 20:08:08 UTC`** (block `000000000000000000020184f9c7b1f3f2cccbcd7e318f7850e023edaee3ba41`).
+- **OpenTimestamps (`.ots`):** `mott_insulator_light_doping_two_phases_triangular_lattice_v1.pdf.ots` certifies `mott_insulator_light_doping_two_phases_triangular_lattice_v1.pdf` (SHA-256 `dba2f3e70669179b63ec21b84bd0166f736838159cd3cacc5846716fb2656ee2`) — **Confirmed in Bitcoin block #981467 at `2026-12-24 20:08:08 UTC`** (block `000000000000000000020184f9c7b1f3f2cccbcd7e318f7850e023edaee3ba41`).
 
 ## Public Links & Third-Party Web Archives
 - **Zenodo:** https://zenodo.org/records/25611602

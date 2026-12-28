@@ -11,7 +11,7 @@ Timestamp Status at a Glance
 - Proof Package Generated: 2026-12-27 09:35:31 UTC
 - Manifest (SHA256SUMS.txt) SHA-256: c7f97e8622adc72fefac092dd70c0b905d1d721a7e19db3092a5a5d35a442d8a
 - RFC 3161 Trusted Timestamp (Instant UTC): VERIFIED — 2026-12-27 09:35:25 UTC (signed by DigiCert, serial 0xD15B1460F9D38CB85DF15D50DB89A4A4; verified locally with OpenSSL against system CA root bundle)
-- OpenTimestamps (Bitcoin Blockchain): Pending Bitcoin confirmation — submitted 2026-12-27 09:35 UTC (4 public Bitcoin calendar(s) committed; Bitcoin block inclusion typically completes in 1–2 hours; not yet Bitcoin-confirmed)
+- OpenTimestamps (Bitcoin Blockchain): Confirmed in Bitcoin block #981820 at 2026-12-27 09:37:34 UTC (block hash 0000000000000000000233078e8a1cb942bbbf82ddc074619f30b7aef1004042; cryptographically verified merkle root)
 
 Certified Files & Exact SHA-256 Fingerprints
 --------------------------------------------
@@ -24,8 +24,8 @@ Cryptographic Proof Files in This Folder
 ----------------------------------------
 - RFC 3161 (.tsr): SHA256SUMS.txt.tsr certifies SHA256SUMS.txt (SHA-256 c7f97e8622adc72fefac092dd70c0b905d1d721a7e19db3092a5a5d35a442d8a) at 2026-12-27 09:35:25 UTC via DigiCert (http://timestamp.digicert.com), status: VERIFIED.
 - RFC 3161 (.tsr): exceptional_collections_e6_adjoint_grassmannian_v2.pdf.tsr certifies exceptional_collections_e6_adjoint_grassmannian_v2.pdf (SHA-256 db407240150a232bd5bb1330209f864790e31ebb7a36700a952b04317ac74fa1) at 2026-12-27 09:35:25 UTC via DigiCert (http://timestamp.digicert.com), status: VERIFIED.
-- OpenTimestamps (.ots): SHA256SUMS.txt.ots certifies SHA256SUMS.txt (SHA-256 c7f97e8622adc72fefac092dd70c0b905d1d721a7e19db3092a5a5d35a442d8a) — Pending Bitcoin confirmation — submitted 2026-12-27 09:35 UTC (calendars: https://alice.btc.calendar.opentimestamps.org, https://bob.btc.calendar.opentimestamps.org, https://btc.calendar.catallaxy.com, https://finney.calendar.eternitywall.com).
-- OpenTimestamps (.ots): exceptional_collections_e6_adjoint_grassmannian_v2.pdf.ots certifies exceptional_collections_e6_adjoint_grassmannian_v2.pdf (SHA-256 db407240150a232bd5bb1330209f864790e31ebb7a36700a952b04317ac74fa1) — Pending Bitcoin confirmation — submitted 2026-12-27 09:35 UTC (calendars: https://alice.btc.calendar.opentimestamps.org, https://bob.btc.calendar.opentimestamps.org, https://btc.calendar.catallaxy.com, https://finney.calendar.eternitywall.com).
+- OpenTimestamps (.ots): SHA256SUMS.txt.ots certifies SHA256SUMS.txt (SHA-256 c7f97e8622adc72fefac092dd70c0b905d1d721a7e19db3092a5a5d35a442d8a) — Confirmed in Bitcoin block #981820 at 2026-12-27 09:37:34 UTC (block 0000000000000000000233078e8a1cb942bbbf82ddc074619f30b7aef1004042).
+- OpenTimestamps (.ots): exceptional_collections_e6_adjoint_grassmannian_v2.pdf.ots certifies exceptional_collections_e6_adjoint_grassmannian_v2.pdf (SHA-256 db407240150a232bd5bb1330209f864790e31ebb7a36700a952b04317ac74fa1) — Confirmed in Bitcoin block #981820 at 2026-12-27 09:37:34 UTC (block 0000000000000000000233078e8a1cb942bbbf82ddc074619f30b7aef1004042).
 
 Public Links & Third-Party Web Archives
 ---------------------------------------

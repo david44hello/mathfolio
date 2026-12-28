@@ -11,7 +11,7 @@ Timestamp Status at a Glance
 - Proof Package Generated: 2026-12-26 14:40:33 UTC
 - Manifest (SHA256SUMS.txt) SHA-256: de5b6be57a363fcc0a071552d0d493d3e1c2e31c50bf5da407feac6adbe6e23c
 - RFC 3161 Trusted Timestamp (Instant UTC): VERIFIED — 2026-12-26 14:40:27 UTC (signed by DigiCert, serial 0xD4F456D7B7757A67F8B51B4EB5B1659C; verified locally with OpenSSL against system CA root bundle)
-- OpenTimestamps (Bitcoin Blockchain): Pending Bitcoin confirmation — submitted 2026-12-26 14:40 UTC (3 public Bitcoin calendar(s) committed; Bitcoin block inclusion typically completes in 1–2 hours; not yet Bitcoin-confirmed)
+- OpenTimestamps (Bitcoin Blockchain): Confirmed in Bitcoin block #981698 at 2026-12-26 15:32:26 UTC (block hash 000000000000000000013cea058227ea7468d59bf2931da44c0e34a2114d0a40; cryptographically verified merkle root)
 
 Certified Files & Exact SHA-256 Fingerprints
 --------------------------------------------
@@ -24,8 +24,8 @@ Cryptographic Proof Files in This Folder
 ----------------------------------------
 - RFC 3161 (.tsr): SHA256SUMS.txt.tsr certifies SHA256SUMS.txt (SHA-256 de5b6be57a363fcc0a071552d0d493d3e1c2e31c50bf5da407feac6adbe6e23c) at 2026-12-26 14:40:27 UTC via DigiCert (http://timestamp.digicert.com), status: VERIFIED.
 - RFC 3161 (.tsr): doped_insulator_superconducting_order_v1.pdf.tsr certifies doped_insulator_superconducting_order_v1.pdf (SHA-256 9bd9836b95058ec14268e951b17e7554ba7ead6d79350c873d82a7c9be89a837) at 2026-12-26 14:40:27 UTC via DigiCert (http://timestamp.digicert.com), status: VERIFIED.
-- OpenTimestamps (.ots): SHA256SUMS.txt.ots certifies SHA256SUMS.txt (SHA-256 de5b6be57a363fcc0a071552d0d493d3e1c2e31c50bf5da407feac6adbe6e23c) — Pending Bitcoin confirmation — submitted 2026-12-26 14:40 UTC (calendars: https://alice.btc.calendar.opentimestamps.org, https://btc.calendar.catallaxy.com, https://finney.calendar.eternitywall.com).
-- OpenTimestamps (.ots): doped_insulator_superconducting_order_v1.pdf.ots certifies doped_insulator_superconducting_order_v1.pdf (SHA-256 9bd9836b95058ec14268e951b17e7554ba7ead6d79350c873d82a7c9be89a837) — Pending Bitcoin confirmation — submitted 2026-12-26 14:40 UTC (calendars: https://alice.btc.calendar.opentimestamps.org, https://btc.calendar.catallaxy.com, https://finney.calendar.eternitywall.com).
+- OpenTimestamps (.ots): SHA256SUMS.txt.ots certifies SHA256SUMS.txt (SHA-256 de5b6be57a363fcc0a071552d0d493d3e1c2e31c50bf5da407feac6adbe6e23c) — Confirmed in Bitcoin block #981698 at 2026-12-26 15:32:26 UTC (block 000000000000000000013cea058227ea7468d59bf2931da44c0e34a2114d0a40).
+- OpenTimestamps (.ots): doped_insulator_superconducting_order_v1.pdf.ots certifies doped_insulator_superconducting_order_v1.pdf (SHA-256 9bd9836b95058ec14268e951b17e7554ba7ead6d79350c873d82a7c9be89a837) — Confirmed in Bitcoin block #981698 at 2026-12-26 15:32:26 UTC (block 000000000000000000013cea058227ea7468d59bf2931da44c0e34a2114d0a40).
 
 Public Links & Third-Party Web Archives
 ---------------------------------------

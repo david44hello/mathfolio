@@ -11,7 +11,7 @@ Timestamp Status at a Glance
 - Proof Package Generated: 2026-12-28 00:06:39 UTC
 - Manifest (SHA256SUMS.txt) SHA-256: 3abc70d129e8ac0c4a05babc04d1c7b29dcaeef9e9716481df79f44d72210b4f
 - RFC 3161 Trusted Timestamp (Instant UTC): VERIFIED — 2026-12-28 00:06:33 UTC (signed by DigiCert, serial 0x32E0B9C9FC1BF7E35852EA4D614DB9C9; verified locally with OpenSSL against system CA root bundle)
-- OpenTimestamps (Bitcoin Blockchain): Pending Bitcoin confirmation — submitted 2026-12-28 00:06 UTC (4 public Bitcoin calendar(s) committed; Bitcoin block inclusion typically completes in 1–2 hours; not yet Bitcoin-confirmed)
+- OpenTimestamps (Bitcoin Blockchain): Confirmed in Bitcoin block #981910 at 2026-12-28 00:15:05 UTC (block hash 00000000000000000001bab74db2f3675eff5a4432a346895c98f6d5a83ef9b1; cryptographically verified merkle root)
 
 Certified Files & Exact SHA-256 Fingerprints
 --------------------------------------------
@@ -24,8 +24,8 @@ Cryptographic Proof Files in This Folder
 ----------------------------------------
 - RFC 3161 (.tsr): SHA256SUMS.txt.tsr certifies SHA256SUMS.txt (SHA-256 3abc70d129e8ac0c4a05babc04d1c7b29dcaeef9e9716481df79f44d72210b4f) at 2026-12-28 00:06:33 UTC via DigiCert (http://timestamp.digicert.com), status: VERIFIED.
 - RFC 3161 (.tsr): cube_hyperplane_sections_slicing_v2.pdf.tsr certifies cube_hyperplane_sections_slicing_v2.pdf (SHA-256 8baccc5db8b37d53e1dde99e9ea291a69cd4ce7763ab2123a74c9630703bd19e) at 2026-12-28 00:06:33 UTC via DigiCert (http://timestamp.digicert.com), status: VERIFIED.
-- OpenTimestamps (.ots): SHA256SUMS.txt.ots certifies SHA256SUMS.txt (SHA-256 3abc70d129e8ac0c4a05babc04d1c7b29dcaeef9e9716481df79f44d72210b4f) — Pending Bitcoin confirmation — submitted 2026-12-28 00:06 UTC (calendars: https://alice.btc.calendar.opentimestamps.org, https://bob.btc.calendar.opentimestamps.org, https://btc.calendar.catallaxy.com, https://finney.calendar.eternitywall.com).
-- OpenTimestamps (.ots): cube_hyperplane_sections_slicing_v2.pdf.ots certifies cube_hyperplane_sections_slicing_v2.pdf (SHA-256 8baccc5db8b37d53e1dde99e9ea291a69cd4ce7763ab2123a74c9630703bd19e) — Pending Bitcoin confirmation — submitted 2026-12-28 00:06 UTC (calendars: https://alice.btc.calendar.opentimestamps.org, https://bob.btc.calendar.opentimestamps.org, https://btc.calendar.catallaxy.com, https://finney.calendar.eternitywall.com).
+- OpenTimestamps (.ots): SHA256SUMS.txt.ots certifies SHA256SUMS.txt (SHA-256 3abc70d129e8ac0c4a05babc04d1c7b29dcaeef9e9716481df79f44d72210b4f) — Confirmed in Bitcoin block #981910 at 2026-12-28 00:15:05 UTC (block 00000000000000000001bab74db2f3675eff5a4432a346895c98f6d5a83ef9b1).
+- OpenTimestamps (.ots): cube_hyperplane_sections_slicing_v2.pdf.ots certifies cube_hyperplane_sections_slicing_v2.pdf (SHA-256 8baccc5db8b37d53e1dde99e9ea291a69cd4ce7763ab2123a74c9630703bd19e) — Confirmed in Bitcoin block #981910 at 2026-12-28 00:15:05 UTC (block 00000000000000000001bab74db2f3675eff5a4432a346895c98f6d5a83ef9b1).
 
 Public Links & Third-Party Web Archives
 ---------------------------------------

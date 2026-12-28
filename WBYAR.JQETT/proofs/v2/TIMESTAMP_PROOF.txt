@@ -11,7 +11,7 @@ Timestamp Status at a Glance
 - Proof Package Generated: 2026-12-23 15:04:07 UTC
 - Manifest (SHA256SUMS.txt) SHA-256: 9508760a491c17e6fac0bb3d9297bff5feab81a17de076a393018367b7118d38
 - RFC 3161 Trusted Timestamp (Instant UTC): VERIFIED — 2026-12-23 15:04:05 UTC (signed by DigiCert, serial 0xD98E586FE267CA9BC298E836A8BBD918; verified locally with OpenSSL against system CA root bundle)
-- OpenTimestamps (Bitcoin Blockchain): Pending Bitcoin confirmation — submitted 2026-12-23 15:04 UTC (4 public Bitcoin calendar(s) committed; Bitcoin block inclusion typically completes in 1–2 hours; not yet Bitcoin-confirmed)
+- OpenTimestamps (Bitcoin Blockchain): Confirmed in Bitcoin block #981319 at 2026-12-23 15:19:56 UTC (block hash 00000000000000000001b5de86ee668b9dc823a7b276027e63519d1802d0a839; cryptographically verified merkle root)
 
 Certified Files & Exact SHA-256 Fingerprints
 --------------------------------------------
@@ -23,8 +23,8 @@ Cryptographic Proof Files in This Folder
 ----------------------------------------
 - RFC 3161 (.tsr): SHA256SUMS.txt.tsr certifies SHA256SUMS.txt (SHA-256 9508760a491c17e6fac0bb3d9297bff5feab81a17de076a393018367b7118d38) at 2026-12-23 15:04:05 UTC via DigiCert (http://timestamp.digicert.com), status: VERIFIED.
 - RFC 3161 (.tsr): brauer_manin_curves_global_function_fields_v2_frozen.pdf.tsr certifies brauer_manin_curves_global_function_fields_v2_frozen.pdf (SHA-256 93ed87682bef6d5a94f55e1b83cf1b67086ca83a862b2237a9fa6e22a0ab39f2) at 2026-12-23 15:04:05 UTC via DigiCert (http://timestamp.digicert.com), status: VERIFIED.
-- OpenTimestamps (.ots): SHA256SUMS.txt.ots certifies SHA256SUMS.txt (SHA-256 9508760a491c17e6fac0bb3d9297bff5feab81a17de076a393018367b7118d38) — Pending Bitcoin confirmation — submitted 2026-12-23 15:04 UTC (calendars: https://alice.btc.calendar.opentimestamps.org, https://bob.btc.calendar.opentimestamps.org, https://btc.calendar.catallaxy.com, https://finney.calendar.eternitywall.com).
-- OpenTimestamps (.ots): brauer_manin_curves_global_function_fields_v2_frozen.pdf.ots certifies brauer_manin_curves_global_function_fields_v2_frozen.pdf (SHA-256 93ed87682bef6d5a94f55e1b83cf1b67086ca83a862b2237a9fa6e22a0ab39f2) — Pending Bitcoin confirmation — submitted 2026-12-23 15:04 UTC (calendars: https://alice.btc.calendar.opentimestamps.org, https://bob.btc.calendar.opentimestamps.org, https://btc.calendar.catallaxy.com, https://finney.calendar.eternitywall.com).
+- OpenTimestamps (.ots): SHA256SUMS.txt.ots certifies SHA256SUMS.txt (SHA-256 9508760a491c17e6fac0bb3d9297bff5feab81a17de076a393018367b7118d38) — Confirmed in Bitcoin block #981319 at 2026-12-23 15:19:56 UTC (block 00000000000000000001b5de86ee668b9dc823a7b276027e63519d1802d0a839).
+- OpenTimestamps (.ots): brauer_manin_curves_global_function_fields_v2_frozen.pdf.ots certifies brauer_manin_curves_global_function_fields_v2_frozen.pdf (SHA-256 93ed87682bef6d5a94f55e1b83cf1b67086ca83a862b2237a9fa6e22a0ab39f2) — Confirmed in Bitcoin block #981319 at 2026-12-23 15:19:56 UTC (block 00000000000000000001b5de86ee668b9dc823a7b276027e63519d1802d0a839).
 
 Public Links & Third-Party Web Archives
 ---------------------------------------

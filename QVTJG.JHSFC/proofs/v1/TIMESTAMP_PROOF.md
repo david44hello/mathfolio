@@ -9,7 +9,7 @@ Only 32-byte SHA-256 hashes left the author's workstation to obtain these proofs
 - **Proof Package Generated:** `2026-12-26 16:45:51 UTC`
 - **Manifest (`SHA256SUMS.txt`) SHA-256:** `98fbaf1aa3ff679665908bff59b745af18cf6512958c9f75329c94e4626ae13c`
 - **RFC 3161 Trusted Timestamp (Instant UTC):** **VERIFIED — 2026-12-26 16:45:44 UTC** (signed by DigiCert, serial `0xA670C5D51A95222C654474542489C0F9`; verified locally with OpenSSL against system CA root bundle)
-- **OpenTimestamps (Bitcoin Blockchain):** **Pending Bitcoin confirmation — submitted 2026-12-26 16:45 UTC** (4 public Bitcoin calendar(s) committed; Bitcoin block inclusion typically completes in 1–2 hours; not yet Bitcoin-confirmed)
+- **OpenTimestamps (Bitcoin Blockchain):** **Confirmed in Bitcoin block #981707 at 2026-12-26 16:53:14 UTC** (block hash `000000000000000000011f7a3b8dac5879d5d0551a8c7682132012fdff7e5a34`; cryptographically verified merkle root)
 
 ## Certified Files & Exact SHA-256 Fingerprints
 | File | Size (bytes) | SHA-256 |
@@ -21,8 +21,8 @@ Only 32-byte SHA-256 hashes left the author's workstation to obtain these proofs
 ## Cryptographic Proof Files in This Folder
 - **RFC 3161 (`.tsr`):** `SHA256SUMS.txt.tsr` certifies `SHA256SUMS.txt` (SHA-256 `98fbaf1aa3ff679665908bff59b745af18cf6512958c9f75329c94e4626ae13c`) at **`2026-12-26 16:45:44 UTC`** via DigiCert (`http://timestamp.digicert.com`), status: **VERIFIED**.
 - **RFC 3161 (`.tsr`):** `perimeter_boundary_term_capacity_v1.pdf.tsr` certifies `perimeter_boundary_term_capacity_v1.pdf` (SHA-256 `0487b60c9282adc9058f8675e2c158823df0ae5f644a3230cc950f6f8aee2395`) at **`2026-12-26 16:45:44 UTC`** via DigiCert (`http://timestamp.digicert.com`), status: **VERIFIED**.
-- **OpenTimestamps (`.ots`):** `SHA256SUMS.txt.ots` certifies `SHA256SUMS.txt` (SHA-256 `98fbaf1aa3ff679665908bff59b745af18cf6512958c9f75329c94e4626ae13c`) — **Pending Bitcoin confirmation — submitted 2026-12-26 16:45 UTC** (calendars: `https://alice.btc.calendar.opentimestamps.org`, `https://bob.btc.calendar.opentimestamps.org`, `https://btc.calendar.catallaxy.com`, `https://finney.calendar.eternitywall.com`).
-- **OpenTimestamps (`.ots`):** `perimeter_boundary_term_capacity_v1.pdf.ots` certifies `perimeter_boundary_term_capacity_v1.pdf` (SHA-256 `0487b60c9282adc9058f8675e2c158823df0ae5f644a3230cc950f6f8aee2395`) — **Pending Bitcoin confirmation — submitted 2026-12-26 16:45 UTC** (calendars: `https://alice.btc.calendar.opentimestamps.org`, `https://bob.btc.calendar.opentimestamps.org`, `https://btc.calendar.catallaxy.com`, `https://finney.calendar.eternitywall.com`).
+- **OpenTimestamps (`.ots`):** `SHA256SUMS.txt.ots` certifies `SHA256SUMS.txt` (SHA-256 `98fbaf1aa3ff679665908bff59b745af18cf6512958c9f75329c94e4626ae13c`) — **Confirmed in Bitcoin block #981707 at `2026-12-26 16:53:14 UTC`** (block `000000000000000000011f7a3b8dac5879d5d0551a8c7682132012fdff7e5a34`).
+- **OpenTimestamps (`.ots`):** `perimeter_boundary_term_capacity_v1.pdf.ots` certifies `perimeter_boundary_term_capacity_v1.pdf` (SHA-256 `0487b60c9282adc9058f8675e2c158823df0ae5f644a3230cc950f6f8aee2395`) — **Confirmed in Bitcoin block #981707 at `2026-12-26 16:53:14 UTC`** (block `000000000000000000011f7a3b8dac5879d5d0551a8c7682132012fdff7e5a34`).
 
 ## Public Links & Third-Party Web Archives
 - **Zenodo:** https://doi.org/10.5281/zenodo.25661665

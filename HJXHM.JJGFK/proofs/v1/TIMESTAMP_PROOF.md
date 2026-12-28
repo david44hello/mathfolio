@@ -9,7 +9,7 @@ Only 32-byte SHA-256 hashes left the author's workstation to obtain these proofs
 - **Proof Package Generated:** `2026-12-25 19:53:14 UTC`
 - **Manifest (`SHA256SUMS.txt`) SHA-256:** `510530bba1b56104544f4384bd5c58d47187f932a33747927b065d0d41363ef9`
 - **RFC 3161 Trusted Timestamp (Instant UTC):** **VERIFIED — 2026-12-25 19:53:04 UTC** (signed by DigiCert, serial `0x8818C3B1C681F31C8E6433B2BD896CD1`; verified locally with OpenSSL against system CA root bundle)
-- **OpenTimestamps (Bitcoin Blockchain):** **Pending Bitcoin confirmation — submitted 2026-12-25 19:53 UTC** (3 public Bitcoin calendar(s) committed; Bitcoin block inclusion typically completes in 1–2 hours; not yet Bitcoin-confirmed)
+- **OpenTimestamps (Bitcoin Blockchain):** **Confirmed in Bitcoin block #981595 at 2026-12-25 20:18:58 UTC** (block hash `00000000000000000000a20f0fc617b7523ed2f7608176a87037e68aef3356cd`; cryptographically verified merkle root)
 
 ## Certified Files & Exact SHA-256 Fingerprints
 | File | Size (bytes) | SHA-256 |
@@ -21,8 +21,8 @@ Only 32-byte SHA-256 hashes left the author's workstation to obtain these proofs
 ## Cryptographic Proof Files in This Folder
 - **RFC 3161 (`.tsr`):** `SHA256SUMS.txt.tsr` certifies `SHA256SUMS.txt` (SHA-256 `510530bba1b56104544f4384bd5c58d47187f932a33747927b065d0d41363ef9`) at **`2026-12-25 19:53:04 UTC`** via DigiCert (`http://timestamp.digicert.com`), status: **VERIFIED**.
 - **RFC 3161 (`.tsr`):** `3d_pipe_poiseuille_stability_v1.pdf.tsr` certifies `3d_pipe_poiseuille_stability_v1.pdf` (SHA-256 `398835a368d68869b0bd316be57b085a864d8281ff20872449e1b38a4fd62c1c`) at **`2026-12-25 19:53:04 UTC`** via DigiCert (`http://timestamp.digicert.com`), status: **VERIFIED**.
-- **OpenTimestamps (`.ots`):** `SHA256SUMS.txt.ots` certifies `SHA256SUMS.txt` (SHA-256 `510530bba1b56104544f4384bd5c58d47187f932a33747927b065d0d41363ef9`) — **Pending Bitcoin confirmation — submitted 2026-12-25 19:53 UTC** (calendars: `https://alice.btc.calendar.opentimestamps.org`, `https://bob.btc.calendar.opentimestamps.org`, `https://finney.calendar.eternitywall.com`).
-- **OpenTimestamps (`.ots`):** `3d_pipe_poiseuille_stability_v1.pdf.ots` certifies `3d_pipe_poiseuille_stability_v1.pdf` (SHA-256 `398835a368d68869b0bd316be57b085a864d8281ff20872449e1b38a4fd62c1c`) — **Pending Bitcoin confirmation — submitted 2026-12-25 19:53 UTC** (calendars: `https://alice.btc.calendar.opentimestamps.org`, `https://bob.btc.calendar.opentimestamps.org`, `https://finney.calendar.eternitywall.com`).
+- **OpenTimestamps (`.ots`):** `SHA256SUMS.txt.ots` certifies `SHA256SUMS.txt` (SHA-256 `510530bba1b56104544f4384bd5c58d47187f932a33747927b065d0d41363ef9`) — **Confirmed in Bitcoin block #981595 at `2026-12-25 20:18:58 UTC`** (block `00000000000000000000a20f0fc617b7523ed2f7608176a87037e68aef3356cd`).
+- **OpenTimestamps (`.ots`):** `3d_pipe_poiseuille_stability_v1.pdf.ots` certifies `3d_pipe_poiseuille_stability_v1.pdf` (SHA-256 `398835a368d68869b0bd316be57b085a864d8281ff20872449e1b38a4fd62c1c`) — **Confirmed in Bitcoin block #981595 at `2026-12-25 20:18:58 UTC`** (block `00000000000000000000a20f0fc617b7523ed2f7608176a87037e68aef3356cd`).
 
 ## Public Links & Third-Party Web Archives
 - **Zenodo:** https://doi.org/10.5281/zenodo.25639317

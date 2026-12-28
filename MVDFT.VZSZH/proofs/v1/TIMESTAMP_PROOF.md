@@ -9,7 +9,7 @@ Only 32-byte SHA-256 hashes left the author's workstation to obtain these proofs
 - **Proof Package Generated:** `2026-12-26 07:55:29 UTC`
 - **Manifest (`SHA256SUMS.txt`) SHA-256:** `939771a627277c3f2b9b7073dded15afe120426185004a647396c8a454612049`
 - **RFC 3161 Trusted Timestamp (Instant UTC):** **VERIFIED — 2026-12-26 07:55:23 UTC** (signed by DigiCert, serial `0xA63A055920DEFC211EC985941951FF8A`; verified locally with OpenSSL against system CA root bundle)
-- **OpenTimestamps (Bitcoin Blockchain):** **Pending Bitcoin confirmation — submitted 2026-12-26 07:55 UTC** (3 public Bitcoin calendar(s) committed; Bitcoin block inclusion typically completes in 1–2 hours; not yet Bitcoin-confirmed)
+- **OpenTimestamps (Bitcoin Blockchain):** **Confirmed in Bitcoin block #981664 at 2026-12-26 08:17:33 UTC** (block hash `0000000000000000000055e39ec11e85d65cef2562a7751bc39fcfe613f5532a`; cryptographically verified merkle root)
 
 ## Certified Files & Exact SHA-256 Fingerprints
 | File | Size (bytes) | SHA-256 |
@@ -21,8 +21,8 @@ Only 32-byte SHA-256 hashes left the author's workstation to obtain these proofs
 ## Cryptographic Proof Files in This Folder
 - **RFC 3161 (`.tsr`):** `SHA256SUMS.txt.tsr` certifies `SHA256SUMS.txt` (SHA-256 `939771a627277c3f2b9b7073dded15afe120426185004a647396c8a454612049`) at **`2026-12-26 07:55:23 UTC`** via DigiCert (`http://timestamp.digicert.com`), status: **VERIFIED**.
 - **RFC 3161 (`.tsr`):** `meissner_flux_repulsive_hubbard_v1.pdf.tsr` certifies `meissner_flux_repulsive_hubbard_v1.pdf` (SHA-256 `46dd4928df049abcf2b131831ace0be6f4125b79b7096584780e516b89812e01`) at **`2026-12-26 07:55:23 UTC`** via DigiCert (`http://timestamp.digicert.com`), status: **VERIFIED**.
-- **OpenTimestamps (`.ots`):** `SHA256SUMS.txt.ots` certifies `SHA256SUMS.txt` (SHA-256 `939771a627277c3f2b9b7073dded15afe120426185004a647396c8a454612049`) — **Pending Bitcoin confirmation — submitted 2026-12-26 07:55 UTC** (calendars: `https://alice.btc.calendar.opentimestamps.org`, `https://btc.calendar.catallaxy.com`, `https://finney.calendar.eternitywall.com`).
-- **OpenTimestamps (`.ots`):** `meissner_flux_repulsive_hubbard_v1.pdf.ots` certifies `meissner_flux_repulsive_hubbard_v1.pdf` (SHA-256 `46dd4928df049abcf2b131831ace0be6f4125b79b7096584780e516b89812e01`) — **Pending Bitcoin confirmation — submitted 2026-12-26 07:55 UTC** (calendars: `https://alice.btc.calendar.opentimestamps.org`, `https://btc.calendar.catallaxy.com`, `https://finney.calendar.eternitywall.com`).
+- **OpenTimestamps (`.ots`):** `SHA256SUMS.txt.ots` certifies `SHA256SUMS.txt` (SHA-256 `939771a627277c3f2b9b7073dded15afe120426185004a647396c8a454612049`) — **Confirmed in Bitcoin block #981664 at `2026-12-26 08:17:33 UTC`** (block `0000000000000000000055e39ec11e85d65cef2562a7751bc39fcfe613f5532a`).
+- **OpenTimestamps (`.ots`):** `meissner_flux_repulsive_hubbard_v1.pdf.ots` certifies `meissner_flux_repulsive_hubbard_v1.pdf` (SHA-256 `46dd4928df049abcf2b131831ace0be6f4125b79b7096584780e516b89812e01`) — **Confirmed in Bitcoin block #981664 at `2026-12-26 08:17:33 UTC`** (block `0000000000000000000055e39ec11e85d65cef2562a7751bc39fcfe613f5532a`).
 
 ## Public Links & Third-Party Web Archives
 - **Zenodo:** https://doi.org/10.5281/zenodo.25650133

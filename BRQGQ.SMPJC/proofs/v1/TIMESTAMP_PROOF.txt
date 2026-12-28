@@ -1,5 +1,5 @@
-Cryptographic Timestamp Proof — Paper 255-D (v1)
-================================================
+Cryptographic Timestamp Proof — paper_metric-current-free-strong-tits-higher-rank-smooth4 (v1)
+==============================================================================================
 
 This document certifies the exact cryptographic SHA-256 fingerprint(s) of the artifact(s) listed below
 at the stated UTC time(s), using zero-trust, independently verifiable third-party timestamping protocols.
@@ -7,11 +7,11 @@ Only 32-byte SHA-256 hashes left the author's workstation to obtain these proofs
 
 Timestamp Status at a Glance
 ----------------------------
-- Certified Artifact / Version: Paper 255-D (v1)
+- Certified Artifact / Version: paper_metric-current-free-strong-tits-higher-rank-smooth4 (v1)
 - Proof Package Generated: 2026-12-23 05:05:07 UTC
 - Manifest (SHA256SUMS.txt) SHA-256: 47f4323629844a6c551ad4d5873c31f235a33c75155d5d1c6782967fe25e7a64
 - RFC 3161 Trusted Timestamp (Instant UTC): VERIFIED — 2026-12-23 05:05:01 UTC (signed by DigiCert, serial 0x80915AE03C956A7A77E36FFBEA8E967B; verified locally with OpenSSL against system CA root bundle)
-- OpenTimestamps (Bitcoin Blockchain): Pending Bitcoin confirmation — submitted 2026-12-23 05:05 UTC (4 public Bitcoin calendar(s) committed; Bitcoin block inclusion typically completes in 1–2 hours; not yet Bitcoin-confirmed)
+- OpenTimestamps (Bitcoin Blockchain): Confirmed in Bitcoin block #981282 at 2026-12-23 07:00:14 UTC (block hash 000000000000000000007816d911c6c8fb749586ef63d600fa7c667bb5ede590; cryptographically verified merkle root)
 
 Certified Files & Exact SHA-256 Fingerprints
 --------------------------------------------
@@ -24,8 +24,8 @@ Cryptographic Proof Files in This Folder
 ----------------------------------------
 - RFC 3161 (.tsr): SHA256SUMS.txt.tsr certifies SHA256SUMS.txt (SHA-256 47f4323629844a6c551ad4d5873c31f235a33c75155d5d1c6782967fe25e7a64) at 2026-12-23 05:05:01 UTC via DigiCert (http://timestamp.digicert.com), status: VERIFIED.
 - RFC 3161 (.tsr): metric_current_free_strong_tits_higher_rank_smooth4_v1.pdf.tsr certifies metric_current_free_strong_tits_higher_rank_smooth4_v1.pdf (SHA-256 c58bfd6b9e673c6fe4ee72181accdfdc1cb32b83e31d16a16f5a27939ea2f436) at 2026-12-23 05:05:01 UTC via DigiCert (http://timestamp.digicert.com), status: VERIFIED.
-- OpenTimestamps (.ots): SHA256SUMS.txt.ots certifies SHA256SUMS.txt (SHA-256 47f4323629844a6c551ad4d5873c31f235a33c75155d5d1c6782967fe25e7a64) — Pending Bitcoin confirmation — submitted 2026-12-23 05:05 UTC (calendars: https://alice.btc.calendar.opentimestamps.org, https://bob.btc.calendar.opentimestamps.org, https://btc.calendar.catallaxy.com, https://finney.calendar.eternitywall.com).
-- OpenTimestamps (.ots): metric_current_free_strong_tits_higher_rank_smooth4_v1.pdf.ots certifies metric_current_free_strong_tits_higher_rank_smooth4_v1.pdf (SHA-256 c58bfd6b9e673c6fe4ee72181accdfdc1cb32b83e31d16a16f5a27939ea2f436) — Pending Bitcoin confirmation — submitted 2026-12-23 05:05 UTC (calendars: https://alice.btc.calendar.opentimestamps.org, https://bob.btc.calendar.opentimestamps.org, https://btc.calendar.catallaxy.com, https://finney.calendar.eternitywall.com).
+- OpenTimestamps (.ots): SHA256SUMS.txt.ots certifies SHA256SUMS.txt (SHA-256 47f4323629844a6c551ad4d5873c31f235a33c75155d5d1c6782967fe25e7a64) — Confirmed in Bitcoin block #981282 at 2026-12-23 07:00:14 UTC (block 000000000000000000007816d911c6c8fb749586ef63d600fa7c667bb5ede590).
+- OpenTimestamps (.ots): metric_current_free_strong_tits_higher_rank_smooth4_v1.pdf.ots certifies metric_current_free_strong_tits_higher_rank_smooth4_v1.pdf (SHA-256 c58bfd6b9e673c6fe4ee72181accdfdc1cb32b83e31d16a16f5a27939ea2f436) — Confirmed in Bitcoin block #981282 at 2026-12-23 07:00:14 UTC (block 000000000000000000007816d911c6c8fb749586ef63d600fa7c667bb5ede590).
 
 Public Links & Third-Party Web Archives
 ---------------------------------------

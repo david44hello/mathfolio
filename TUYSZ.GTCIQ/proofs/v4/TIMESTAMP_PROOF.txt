@@ -11,7 +11,7 @@ Timestamp Status at a Glance
 - Proof Package Generated: 2026-12-23 03:21:16 UTC
 - Manifest (SHA256SUMS.txt) SHA-256: 799db38a78fb17ad54e20fe684e67cd03810a0d3a1483888e7c6793fcab3199b
 - RFC 3161 Trusted Timestamp (Instant UTC): VERIFIED — 2026-12-23 03:21:10 UTC (signed by DigiCert, serial 0xFDADAA4A909EABB48B1C8B60F342E19E; verified locally with OpenSSL against system CA root bundle)
-- OpenTimestamps (Bitcoin Blockchain): Pending Bitcoin confirmation — submitted 2026-12-23 03:21 UTC (4 public Bitcoin calendar(s) committed; Bitcoin block inclusion typically completes in 1–2 hours; not yet Bitcoin-confirmed)
+- OpenTimestamps (Bitcoin Blockchain): Confirmed in Bitcoin block #981266 at 2026-12-23 03:27:48 UTC (block hash 00000000000000000001118e625798739d6bf92997c739150efb7bcf7092157f; cryptographically verified merkle root)
 
 Certified Files & Exact SHA-256 Fingerprints
 --------------------------------------------
@@ -24,8 +24,8 @@ Cryptographic Proof Files in This Folder
 ----------------------------------------
 - RFC 3161 (.tsr): SHA256SUMS.txt.tsr certifies SHA256SUMS.txt (SHA-256 799db38a78fb17ad54e20fe684e67cd03810a0d3a1483888e7c6793fcab3199b) at 2026-12-23 03:21:10 UTC via DigiCert (http://timestamp.digicert.com), status: VERIFIED.
 - RFC 3161 (.tsr): reversible_finsler_geodesics_v4_frozen.pdf.tsr certifies reversible_finsler_geodesics_v4_frozen.pdf (SHA-256 1a2f3dda325000493512ab9dec2f42513372e22cdae207f4cbd54d082371fd3b) at 2026-12-23 03:21:10 UTC via DigiCert (http://timestamp.digicert.com), status: VERIFIED.
-- OpenTimestamps (.ots): SHA256SUMS.txt.ots certifies SHA256SUMS.txt (SHA-256 799db38a78fb17ad54e20fe684e67cd03810a0d3a1483888e7c6793fcab3199b) — Pending Bitcoin confirmation — submitted 2026-12-23 03:21 UTC (calendars: https://alice.btc.calendar.opentimestamps.org, https://bob.btc.calendar.opentimestamps.org, https://btc.calendar.catallaxy.com, https://finney.calendar.eternitywall.com).
-- OpenTimestamps (.ots): reversible_finsler_geodesics_v4_frozen.pdf.ots certifies reversible_finsler_geodesics_v4_frozen.pdf (SHA-256 1a2f3dda325000493512ab9dec2f42513372e22cdae207f4cbd54d082371fd3b) — Pending Bitcoin confirmation — submitted 2026-12-23 03:21 UTC (calendars: https://alice.btc.calendar.opentimestamps.org, https://bob.btc.calendar.opentimestamps.org, https://btc.calendar.catallaxy.com, https://finney.calendar.eternitywall.com).
+- OpenTimestamps (.ots): SHA256SUMS.txt.ots certifies SHA256SUMS.txt (SHA-256 799db38a78fb17ad54e20fe684e67cd03810a0d3a1483888e7c6793fcab3199b) — Confirmed in Bitcoin block #981266 at 2026-12-23 03:27:48 UTC (block 00000000000000000001118e625798739d6bf92997c739150efb7bcf7092157f).
+- OpenTimestamps (.ots): reversible_finsler_geodesics_v4_frozen.pdf.ots certifies reversible_finsler_geodesics_v4_frozen.pdf (SHA-256 1a2f3dda325000493512ab9dec2f42513372e22cdae207f4cbd54d082371fd3b) — Confirmed in Bitcoin block #981266 at 2026-12-23 03:27:48 UTC (block 00000000000000000001118e625798739d6bf92997c739150efb7bcf7092157f).
 
 Public Links & Third-Party Web Archives
 ---------------------------------------

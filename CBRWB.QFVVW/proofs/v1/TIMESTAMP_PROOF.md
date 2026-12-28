@@ -9,7 +9,7 @@ Only 32-byte SHA-256 hashes left the author's workstation to obtain these proofs
 - **Proof Package Generated:** `2026-12-26 05:15:28 UTC`
 - **Manifest (`SHA256SUMS.txt`) SHA-256:** `3a051a1d6ef7de67de67e3d6426ccf7db1ff06769b6c5b5a63bcec4fb1dd91dc`
 - **RFC 3161 Trusted Timestamp (Instant UTC):** **VERIFIED — 2026-12-26 05:15:22 UTC** (signed by DigiCert, serial `0xC172820CAC4390CAACDBD0B3A89984D4`; verified locally with OpenSSL against system CA root bundle)
-- **OpenTimestamps (Bitcoin Blockchain):** **Pending Bitcoin confirmation — submitted 2026-12-26 05:15 UTC** (3 public Bitcoin calendar(s) committed; Bitcoin block inclusion typically completes in 1–2 hours; not yet Bitcoin-confirmed)
+- **OpenTimestamps (Bitcoin Blockchain):** **Confirmed in Bitcoin block #981649 at 2026-12-26 05:33:16 UTC** (block hash `000000000000000000013774012e45bdade99d5f7c096c30ad97521d689753a3`; cryptographically verified merkle root)
 
 ## Certified Files & Exact SHA-256 Fingerprints
 | File | Size (bytes) | SHA-256 |
@@ -21,8 +21,8 @@ Only 32-byte SHA-256 hashes left the author's workstation to obtain these proofs
 ## Cryptographic Proof Files in This Folder
 - **RFC 3161 (`.tsr`):** `SHA256SUMS.txt.tsr` certifies `SHA256SUMS.txt` (SHA-256 `3a051a1d6ef7de67de67e3d6426ccf7db1ff06769b6c5b5a63bcec4fb1dd91dc`) at **`2026-12-26 05:15:22 UTC`** via DigiCert (`http://timestamp.digicert.com`), status: **VERIFIED**.
 - **RFC 3161 (`.tsr`):** `navier_stokes_no_slip_singular_points_v1.pdf.tsr` certifies `navier_stokes_no_slip_singular_points_v1.pdf` (SHA-256 `4ed17a4626b9227774fd249a98a6d976cf47bb0c2c31a5266c6bae46b661f6b9`) at **`2026-12-26 05:15:22 UTC`** via DigiCert (`http://timestamp.digicert.com`), status: **VERIFIED**.
-- **OpenTimestamps (`.ots`):** `SHA256SUMS.txt.ots` certifies `SHA256SUMS.txt` (SHA-256 `3a051a1d6ef7de67de67e3d6426ccf7db1ff06769b6c5b5a63bcec4fb1dd91dc`) — **Pending Bitcoin confirmation — submitted 2026-12-26 05:15 UTC** (calendars: `https://alice.btc.calendar.opentimestamps.org`, `https://btc.calendar.catallaxy.com`, `https://finney.calendar.eternitywall.com`).
-- **OpenTimestamps (`.ots`):** `navier_stokes_no_slip_singular_points_v1.pdf.ots` certifies `navier_stokes_no_slip_singular_points_v1.pdf` (SHA-256 `4ed17a4626b9227774fd249a98a6d976cf47bb0c2c31a5266c6bae46b661f6b9`) — **Pending Bitcoin confirmation — submitted 2026-12-26 05:15 UTC** (calendars: `https://alice.btc.calendar.opentimestamps.org`, `https://btc.calendar.catallaxy.com`, `https://finney.calendar.eternitywall.com`).
+- **OpenTimestamps (`.ots`):** `SHA256SUMS.txt.ots` certifies `SHA256SUMS.txt` (SHA-256 `3a051a1d6ef7de67de67e3d6426ccf7db1ff06769b6c5b5a63bcec4fb1dd91dc`) — **Confirmed in Bitcoin block #981649 at `2026-12-26 05:33:16 UTC`** (block `000000000000000000013774012e45bdade99d5f7c096c30ad97521d689753a3`).
+- **OpenTimestamps (`.ots`):** `navier_stokes_no_slip_singular_points_v1.pdf.ots` certifies `navier_stokes_no_slip_singular_points_v1.pdf` (SHA-256 `4ed17a4626b9227774fd249a98a6d976cf47bb0c2c31a5266c6bae46b661f6b9`) — **Confirmed in Bitcoin block #981649 at `2026-12-26 05:33:16 UTC`** (block `000000000000000000013774012e45bdade99d5f7c096c30ad97521d689753a3`).
 
 ## Public Links & Third-Party Web Archives
 - **Zenodo:** https://doi.org/10.5281/zenodo.25647337

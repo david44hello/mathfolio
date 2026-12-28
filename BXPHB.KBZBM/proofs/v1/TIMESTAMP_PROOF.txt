@@ -11,7 +11,7 @@ Timestamp Status at a Glance
 - Proof Package Generated: 2026-12-27 16:45:38 UTC
 - Manifest (SHA256SUMS.txt) SHA-256: 69d93966731386b8307df9c89d9ece4ebe09fba82c1a79bacbe598f4eab848bc
 - RFC 3161 Trusted Timestamp (Instant UTC): VERIFIED — 2026-12-27 16:45:32 UTC (signed by DigiCert, serial 0x4AD337E8F94F76599F114451744F71FC; verified locally with OpenSSL against system CA root bundle)
-- OpenTimestamps (Bitcoin Blockchain): Pending Bitcoin confirmation — submitted 2026-12-27 16:45 UTC (4 public Bitcoin calendar(s) committed; Bitcoin block inclusion typically completes in 1–2 hours; not yet Bitcoin-confirmed)
+- OpenTimestamps (Bitcoin Blockchain): Confirmed in Bitcoin block #981876 at 2026-12-27 18:51:23 UTC (block hash 0000000000000000000202565913b3612f32c008978982d21461de3587f71d6a; cryptographically verified merkle root)
 
 Certified Files & Exact SHA-256 Fingerprints
 --------------------------------------------
@@ -24,8 +24,8 @@ Cryptographic Proof Files in This Folder
 ----------------------------------------
 - RFC 3161 (.tsr): SHA256SUMS.txt.tsr certifies SHA256SUMS.txt (SHA-256 69d93966731386b8307df9c89d9ece4ebe09fba82c1a79bacbe598f4eab848bc) at 2026-12-27 16:45:32 UTC via DigiCert (http://timestamp.digicert.com), status: VERIFIED.
 - RFC 3161 (.tsr): zonotope_radii_stationary_threshold_v1.pdf.tsr certifies zonotope_radii_stationary_threshold_v1.pdf (SHA-256 46deec04bfd5729245a6e654410dde38401e91bfadeea61edf0571dc28ee9c46) at 2026-12-27 16:45:32 UTC via DigiCert (http://timestamp.digicert.com), status: VERIFIED.
-- OpenTimestamps (.ots): SHA256SUMS.txt.ots certifies SHA256SUMS.txt (SHA-256 69d93966731386b8307df9c89d9ece4ebe09fba82c1a79bacbe598f4eab848bc) — Pending Bitcoin confirmation — submitted 2026-12-27 16:45 UTC (calendars: https://alice.btc.calendar.opentimestamps.org, https://bob.btc.calendar.opentimestamps.org, https://btc.calendar.catallaxy.com, https://finney.calendar.eternitywall.com).
-- OpenTimestamps (.ots): zonotope_radii_stationary_threshold_v1.pdf.ots certifies zonotope_radii_stationary_threshold_v1.pdf (SHA-256 46deec04bfd5729245a6e654410dde38401e91bfadeea61edf0571dc28ee9c46) — Pending Bitcoin confirmation — submitted 2026-12-27 16:45 UTC (calendars: https://alice.btc.calendar.opentimestamps.org, https://bob.btc.calendar.opentimestamps.org, https://btc.calendar.catallaxy.com, https://finney.calendar.eternitywall.com).
+- OpenTimestamps (.ots): SHA256SUMS.txt.ots certifies SHA256SUMS.txt (SHA-256 69d93966731386b8307df9c89d9ece4ebe09fba82c1a79bacbe598f4eab848bc) — Confirmed in Bitcoin block #981876 at 2026-12-27 18:51:23 UTC (block 0000000000000000000202565913b3612f32c008978982d21461de3587f71d6a).
+- OpenTimestamps (.ots): zonotope_radii_stationary_threshold_v1.pdf.ots certifies zonotope_radii_stationary_threshold_v1.pdf (SHA-256 46deec04bfd5729245a6e654410dde38401e91bfadeea61edf0571dc28ee9c46) — Confirmed in Bitcoin block #981876 at 2026-12-27 18:51:23 UTC (block 0000000000000000000202565913b3612f32c008978982d21461de3587f71d6a).
 
 Public Links & Third-Party Web Archives
 ---------------------------------------

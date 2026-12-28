@@ -9,7 +9,7 @@ Only 32-byte SHA-256 hashes left the author's workstation to obtain these proofs
 - **Proof Package Generated:** `2026-12-23 16:01:32 UTC`
 - **Manifest (`SHA256SUMS.txt`) SHA-256:** `ec1d4756876f8696dbddfbb4fbf676f694a0ec3e620d917ee705e3ade652265d`
 - **RFC 3161 Trusted Timestamp (Instant UTC):** **VERIFIED — 2026-12-23 16:01:30 UTC** (signed by DigiCert, serial `0x9B6D8C4D666B0B3A353D235F71F7282B`; verified locally with OpenSSL against system CA root bundle)
-- **OpenTimestamps (Bitcoin Blockchain):** **Pending Bitcoin confirmation — submitted 2026-12-23 16:01 UTC** (4 public Bitcoin calendar(s) committed; Bitcoin block inclusion typically completes in 1–2 hours; not yet Bitcoin-confirmed)
+- **OpenTimestamps (Bitcoin Blockchain):** **Confirmed in Bitcoin block #981326 at 2026-12-23 16:18:15 UTC** (block hash `00000000000000000000d362d6748ed3f88e9c943526f8f3ab5604e5b5723f74`; cryptographically verified merkle root)
 
 ## Certified Files & Exact SHA-256 Fingerprints
 | File | Size (bytes) | SHA-256 |
@@ -20,8 +20,8 @@ Only 32-byte SHA-256 hashes left the author's workstation to obtain these proofs
 ## Cryptographic Proof Files in This Folder
 - **RFC 3161 (`.tsr`):** `SHA256SUMS.txt.tsr` certifies `SHA256SUMS.txt` (SHA-256 `ec1d4756876f8696dbddfbb4fbf676f694a0ec3e620d917ee705e3ade652265d`) at **`2026-12-23 16:01:30 UTC`** via DigiCert (`http://timestamp.digicert.com`), status: **VERIFIED**.
 - **RFC 3161 (`.tsr`):** `fonarev_minimal_lefschetz_grassmannians_v2_frozen.pdf.tsr` certifies `fonarev_minimal_lefschetz_grassmannians_v2_frozen.pdf` (SHA-256 `447a681a8917fa414a0e6540c4ad52af13b49a23539582e489ab9f93bbee9e55`) at **`2026-12-23 16:01:30 UTC`** via DigiCert (`http://timestamp.digicert.com`), status: **VERIFIED**.
-- **OpenTimestamps (`.ots`):** `SHA256SUMS.txt.ots` certifies `SHA256SUMS.txt` (SHA-256 `ec1d4756876f8696dbddfbb4fbf676f694a0ec3e620d917ee705e3ade652265d`) — **Pending Bitcoin confirmation — submitted 2026-12-23 16:01 UTC** (calendars: `https://alice.btc.calendar.opentimestamps.org`, `https://bob.btc.calendar.opentimestamps.org`, `https://btc.calendar.catallaxy.com`, `https://finney.calendar.eternitywall.com`).
-- **OpenTimestamps (`.ots`):** `fonarev_minimal_lefschetz_grassmannians_v2_frozen.pdf.ots` certifies `fonarev_minimal_lefschetz_grassmannians_v2_frozen.pdf` (SHA-256 `447a681a8917fa414a0e6540c4ad52af13b49a23539582e489ab9f93bbee9e55`) — **Pending Bitcoin confirmation — submitted 2026-12-23 16:01 UTC** (calendars: `https://alice.btc.calendar.opentimestamps.org`, `https://bob.btc.calendar.opentimestamps.org`, `https://btc.calendar.catallaxy.com`, `https://finney.calendar.eternitywall.com`).
+- **OpenTimestamps (`.ots`):** `SHA256SUMS.txt.ots` certifies `SHA256SUMS.txt` (SHA-256 `ec1d4756876f8696dbddfbb4fbf676f694a0ec3e620d917ee705e3ade652265d`) — **Confirmed in Bitcoin block #981326 at `2026-12-23 16:18:15 UTC`** (block `00000000000000000000d362d6748ed3f88e9c943526f8f3ab5604e5b5723f74`).
+- **OpenTimestamps (`.ots`):** `fonarev_minimal_lefschetz_grassmannians_v2_frozen.pdf.ots` certifies `fonarev_minimal_lefschetz_grassmannians_v2_frozen.pdf` (SHA-256 `447a681a8917fa414a0e6540c4ad52af13b49a23539582e489ab9f93bbee9e55`) — **Confirmed in Bitcoin block #981326 at `2026-12-23 16:18:15 UTC`** (block `00000000000000000000d362d6748ed3f88e9c943526f8f3ab5604e5b5723f74`).
 
 ## Public Links & Third-Party Web Archives
 - **Zenodo:** https://zenodo.org/records/25571884

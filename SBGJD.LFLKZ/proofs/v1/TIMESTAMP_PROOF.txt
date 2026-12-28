@@ -11,7 +11,7 @@ Timestamp Status at a Glance
 - Proof Package Generated: 2026-12-27 11:00:35 UTC
 - Manifest (SHA256SUMS.txt) SHA-256: 9a64ff3afade9e0d75265f9a55365ccf20071a3d4f3b5ee0cd677bfbfac5d931
 - RFC 3161 Trusted Timestamp (Instant UTC): VERIFIED — 2026-12-27 11:00:29 UTC (signed by DigiCert, serial 0xF665647E5F195907A8784899260D6015; verified locally with OpenSSL against system CA root bundle)
-- OpenTimestamps (Bitcoin Blockchain): Pending Bitcoin confirmation — submitted 2026-12-27 11:00 UTC (4 public Bitcoin calendar(s) committed; Bitcoin block inclusion typically completes in 1–2 hours; not yet Bitcoin-confirmed)
+- OpenTimestamps (Bitcoin Blockchain): Confirmed in Bitcoin block #981830 at 2026-12-27 12:07:45 UTC (block hash 000000000000000000007a35f40823e5085707b18c5419bd88584d108026b135; cryptographically verified merkle root)
 
 Certified Files & Exact SHA-256 Fingerprints
 --------------------------------------------
@@ -24,8 +24,8 @@ Cryptographic Proof Files in This Folder
 ----------------------------------------
 - RFC 3161 (.tsr): SHA256SUMS.txt.tsr certifies SHA256SUMS.txt (SHA-256 9a64ff3afade9e0d75265f9a55365ccf20071a3d4f3b5ee0cd677bfbfac5d931) at 2026-12-27 11:00:29 UTC via DigiCert (http://timestamp.digicert.com), status: VERIFIED.
 - RFC 3161 (.tsr): isotropic_log_concave_projection_entropy_v1.pdf.tsr certifies isotropic_log_concave_projection_entropy_v1.pdf (SHA-256 3a3d92fa5e66d3426703e455194061826abe40e22d7a890b5ac309a9310ab621) at 2026-12-27 11:00:29 UTC via DigiCert (http://timestamp.digicert.com), status: VERIFIED.
-- OpenTimestamps (.ots): SHA256SUMS.txt.ots certifies SHA256SUMS.txt (SHA-256 9a64ff3afade9e0d75265f9a55365ccf20071a3d4f3b5ee0cd677bfbfac5d931) — Pending Bitcoin confirmation — submitted 2026-12-27 11:00 UTC (calendars: https://alice.btc.calendar.opentimestamps.org, https://bob.btc.calendar.opentimestamps.org, https://btc.calendar.catallaxy.com, https://finney.calendar.eternitywall.com).
-- OpenTimestamps (.ots): isotropic_log_concave_projection_entropy_v1.pdf.ots certifies isotropic_log_concave_projection_entropy_v1.pdf (SHA-256 3a3d92fa5e66d3426703e455194061826abe40e22d7a890b5ac309a9310ab621) — Pending Bitcoin confirmation — submitted 2026-12-27 11:00 UTC (calendars: https://alice.btc.calendar.opentimestamps.org, https://bob.btc.calendar.opentimestamps.org, https://btc.calendar.catallaxy.com, https://finney.calendar.eternitywall.com).
+- OpenTimestamps (.ots): SHA256SUMS.txt.ots certifies SHA256SUMS.txt (SHA-256 9a64ff3afade9e0d75265f9a55365ccf20071a3d4f3b5ee0cd677bfbfac5d931) — Confirmed in Bitcoin block #981830 at 2026-12-27 12:07:45 UTC (block 000000000000000000007a35f40823e5085707b18c5419bd88584d108026b135).
+- OpenTimestamps (.ots): isotropic_log_concave_projection_entropy_v1.pdf.ots certifies isotropic_log_concave_projection_entropy_v1.pdf (SHA-256 3a3d92fa5e66d3426703e455194061826abe40e22d7a890b5ac309a9310ab621) — Confirmed in Bitcoin block #981830 at 2026-12-27 12:07:45 UTC (block 000000000000000000007a35f40823e5085707b18c5419bd88584d108026b135).
 
 Public Links & Third-Party Web Archives
 ---------------------------------------

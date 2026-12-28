@@ -11,7 +11,7 @@ Timestamp Status at a Glance
 - Proof Package Generated: 2026-12-28 00:55:46 UTC
 - Manifest (SHA256SUMS.txt) SHA-256: 3f6cd51e7264666f3ebbfde13c602096792e3b7de7099209bf1d959d3cbf5a68
 - RFC 3161 Trusted Timestamp (Instant UTC): VERIFIED — 2026-12-28 00:55:40 UTC (signed by DigiCert, serial 0x2A0AC8549351698EA7A920F8D2502DEE; verified locally with OpenSSL against system CA root bundle)
-- OpenTimestamps (Bitcoin Blockchain): Pending Bitcoin confirmation — submitted 2026-12-28 00:55 UTC (4 public Bitcoin calendar(s) committed; Bitcoin block inclusion typically completes in 1–2 hours; not yet Bitcoin-confirmed)
+- OpenTimestamps (Bitcoin Blockchain): Confirmed in Bitcoin block #981916 at 2026-12-28 01:32:16 UTC (block hash 00000000000000000000816dd7565ed2e251b3fbd3647e66fdba6fc9b6078206; cryptographically verified merkle root)
 
 Certified Files & Exact SHA-256 Fingerprints
 --------------------------------------------
@@ -24,8 +24,8 @@ Cryptographic Proof Files in This Folder
 ----------------------------------------
 - RFC 3161 (.tsr): SHA256SUMS.txt.tsr certifies SHA256SUMS.txt (SHA-256 3f6cd51e7264666f3ebbfde13c602096792e3b7de7099209bf1d959d3cbf5a68) at 2026-12-28 00:55:40 UTC via DigiCert (http://timestamp.digicert.com), status: VERIFIED.
 - RFC 3161 (.tsr): liquid_metal_flows_in_magnetic_fields_v1.pdf.tsr certifies liquid_metal_flows_in_magnetic_fields_v1.pdf (SHA-256 2ded9ee1844aeb65a855c17fb455d866745824a2d21b1be8e6fe20f9710570b1) at 2026-12-28 00:55:40 UTC via DigiCert (http://timestamp.digicert.com), status: VERIFIED.
-- OpenTimestamps (.ots): SHA256SUMS.txt.ots certifies SHA256SUMS.txt (SHA-256 3f6cd51e7264666f3ebbfde13c602096792e3b7de7099209bf1d959d3cbf5a68) — Pending Bitcoin confirmation — submitted 2026-12-28 00:55 UTC (calendars: https://alice.btc.calendar.opentimestamps.org, https://bob.btc.calendar.opentimestamps.org, https://btc.calendar.catallaxy.com, https://finney.calendar.eternitywall.com).
-- OpenTimestamps (.ots): liquid_metal_flows_in_magnetic_fields_v1.pdf.ots certifies liquid_metal_flows_in_magnetic_fields_v1.pdf (SHA-256 2ded9ee1844aeb65a855c17fb455d866745824a2d21b1be8e6fe20f9710570b1) — Pending Bitcoin confirmation — submitted 2026-12-28 00:55 UTC (calendars: https://alice.btc.calendar.opentimestamps.org, https://bob.btc.calendar.opentimestamps.org, https://btc.calendar.catallaxy.com, https://finney.calendar.eternitywall.com).
+- OpenTimestamps (.ots): SHA256SUMS.txt.ots certifies SHA256SUMS.txt (SHA-256 3f6cd51e7264666f3ebbfde13c602096792e3b7de7099209bf1d959d3cbf5a68) — Confirmed in Bitcoin block #981916 at 2026-12-28 01:32:16 UTC (block 00000000000000000000816dd7565ed2e251b3fbd3647e66fdba6fc9b6078206).
+- OpenTimestamps (.ots): liquid_metal_flows_in_magnetic_fields_v1.pdf.ots certifies liquid_metal_flows_in_magnetic_fields_v1.pdf (SHA-256 2ded9ee1844aeb65a855c17fb455d866745824a2d21b1be8e6fe20f9710570b1) — Confirmed in Bitcoin block #981916 at 2026-12-28 01:32:16 UTC (block 00000000000000000000816dd7565ed2e251b3fbd3647e66fdba6fc9b6078206).
 
 Public Links & Third-Party Web Archives
 ---------------------------------------

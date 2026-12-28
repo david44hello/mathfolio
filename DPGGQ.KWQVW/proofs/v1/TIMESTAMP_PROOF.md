@@ -9,7 +9,7 @@ Only 32-byte SHA-256 hashes left the author's workstation to obtain these proofs
 - **Proof Package Generated:** `2026-12-24 15:20:27 UTC`
 - **Manifest (`SHA256SUMS.txt`) SHA-256:** `5c846a7b3ab9ade3f066175b168f68c3d33772c673e5f7afe98aeab3f13911c7`
 - **RFC 3161 Trusted Timestamp (Instant UTC):** **VERIFIED — 2026-12-24 15:20:21 UTC** (signed by DigiCert, serial `0x4E83B4B37717815EA951D7F0EA3FD0DB`; verified locally with OpenSSL against system CA root bundle)
-- **OpenTimestamps (Bitcoin Blockchain):** **Pending Bitcoin confirmation — submitted 2026-12-24 15:20 UTC** (4 public Bitcoin calendar(s) committed; Bitcoin block inclusion typically completes in 1–2 hours; not yet Bitcoin-confirmed)
+- **OpenTimestamps (Bitcoin Blockchain):** **Confirmed in Bitcoin block #981456 at 2026-12-24 17:52:55 UTC** (block hash `00000000000000000000102efdb8cb2667cd3bbe55e6b34aec68f8ece434a36d`; cryptographically verified merkle root)
 
 ## Certified Files & Exact SHA-256 Fingerprints
 | File | Size (bytes) | SHA-256 |
@@ -21,8 +21,8 @@ Only 32-byte SHA-256 hashes left the author's workstation to obtain these proofs
 ## Cryptographic Proof Files in This Folder
 - **RFC 3161 (`.tsr`):** `SHA256SUMS.txt.tsr` certifies `SHA256SUMS.txt` (SHA-256 `5c846a7b3ab9ade3f066175b168f68c3d33772c673e5f7afe98aeab3f13911c7`) at **`2026-12-24 15:20:21 UTC`** via DigiCert (`http://timestamp.digicert.com`), status: **VERIFIED**.
 - **RFC 3161 (`.tsr`):** `2d_ising_phi4_magnetic_field_particles_v1.pdf.tsr` certifies `2d_ising_phi4_magnetic_field_particles_v1.pdf` (SHA-256 `b21bb1d1dc261d131649e818c6ef94132ce0496fe7c580c3ef9c63896cbb481b`) at **`2026-12-24 15:20:21 UTC`** via DigiCert (`http://timestamp.digicert.com`), status: **VERIFIED**.
-- **OpenTimestamps (`.ots`):** `SHA256SUMS.txt.ots` certifies `SHA256SUMS.txt` (SHA-256 `5c846a7b3ab9ade3f066175b168f68c3d33772c673e5f7afe98aeab3f13911c7`) — **Pending Bitcoin confirmation — submitted 2026-12-24 15:20 UTC** (calendars: `https://alice.btc.calendar.opentimestamps.org`, `https://bob.btc.calendar.opentimestamps.org`, `https://btc.calendar.catallaxy.com`, `https://finney.calendar.eternitywall.com`).
-- **OpenTimestamps (`.ots`):** `2d_ising_phi4_magnetic_field_particles_v1.pdf.ots` certifies `2d_ising_phi4_magnetic_field_particles_v1.pdf` (SHA-256 `b21bb1d1dc261d131649e818c6ef94132ce0496fe7c580c3ef9c63896cbb481b`) — **Pending Bitcoin confirmation — submitted 2026-12-24 15:20 UTC** (calendars: `https://alice.btc.calendar.opentimestamps.org`, `https://bob.btc.calendar.opentimestamps.org`, `https://btc.calendar.catallaxy.com`, `https://finney.calendar.eternitywall.com`).
+- **OpenTimestamps (`.ots`):** `SHA256SUMS.txt.ots` certifies `SHA256SUMS.txt` (SHA-256 `5c846a7b3ab9ade3f066175b168f68c3d33772c673e5f7afe98aeab3f13911c7`) — **Confirmed in Bitcoin block #981456 at `2026-12-24 17:52:55 UTC`** (block `00000000000000000000102efdb8cb2667cd3bbe55e6b34aec68f8ece434a36d`).
+- **OpenTimestamps (`.ots`):** `2d_ising_phi4_magnetic_field_particles_v1.pdf.ots` certifies `2d_ising_phi4_magnetic_field_particles_v1.pdf` (SHA-256 `b21bb1d1dc261d131649e818c6ef94132ce0496fe7c580c3ef9c63896cbb481b`) — **Confirmed in Bitcoin block #981456 at `2026-12-24 17:52:55 UTC`** (block `00000000000000000000102efdb8cb2667cd3bbe55e6b34aec68f8ece434a36d`).
 
 ## Public Links & Third-Party Web Archives
 - **Zenodo:** https://doi.org/10.5281/zenodo.25604529

@@ -9,7 +9,7 @@ Only 32-byte SHA-256 hashes left the author's workstation to obtain these proofs
 - **Proof Package Generated:** `2026-12-26 20:18:35 UTC`
 - **Manifest (`SHA256SUMS.txt`) SHA-256:** `0e41066943722109e6c344036998a4176ee28e826d7a4084bc76e85afbd820fc`
 - **RFC 3161 Trusted Timestamp (Instant UTC):** **VERIFIED — 2026-12-26 20:18:34 UTC** (signed by DigiCert, serial `0x512D8AD023154B7064CFF66E7111166F`; verified locally with OpenSSL against system CA root bundle)
-- **OpenTimestamps (Bitcoin Blockchain):** **Pending Bitcoin confirmation — submitted 2026-12-26 20:18 UTC** (4 public Bitcoin calendar(s) committed; Bitcoin block inclusion typically completes in 1–2 hours; not yet Bitcoin-confirmed)
+- **OpenTimestamps (Bitcoin Blockchain):** **Confirmed in Bitcoin block #981734 at 2026-12-26 20:39:43 UTC** (block hash `00000000000000000000025f4a0b6498ea71c885ed633bbe1d6861c52bf4c4c1`; cryptographically verified merkle root)
 
 ## Certified Files & Exact SHA-256 Fingerprints
 | File | Size (bytes) | SHA-256 |
@@ -21,8 +21,8 @@ Only 32-byte SHA-256 hashes left the author's workstation to obtain these proofs
 ## Cryptographic Proof Files in This Folder
 - **RFC 3161 (`.tsr`):** `SHA256SUMS.txt.tsr` certifies `SHA256SUMS.txt` (SHA-256 `0e41066943722109e6c344036998a4176ee28e826d7a4084bc76e85afbd820fc`) at **`2026-12-26 20:18:34 UTC`** via DigiCert (`http://timestamp.digicert.com`), status: **VERIFIED**.
 - **RFC 3161 (`.tsr`):** `ellipsoids_beat_ball_eigenvalue_sums_v2.pdf.tsr` certifies `ellipsoids_beat_ball_eigenvalue_sums_v2.pdf` (SHA-256 `0c61b3f4b8ea09d1e7558859074330f7e20f5ab110d2ffb2974191afbd727053`) at **`2026-12-26 20:18:34 UTC`** via DigiCert (`http://timestamp.digicert.com`), status: **VERIFIED**.
-- **OpenTimestamps (`.ots`):** `SHA256SUMS.txt.ots` certifies `SHA256SUMS.txt` (SHA-256 `0e41066943722109e6c344036998a4176ee28e826d7a4084bc76e85afbd820fc`) — **Pending Bitcoin confirmation — submitted 2026-12-26 20:18 UTC** (calendars: `https://alice.btc.calendar.opentimestamps.org`, `https://bob.btc.calendar.opentimestamps.org`, `https://btc.calendar.catallaxy.com`, `https://finney.calendar.eternitywall.com`).
-- **OpenTimestamps (`.ots`):** `ellipsoids_beat_ball_eigenvalue_sums_v2.pdf.ots` certifies `ellipsoids_beat_ball_eigenvalue_sums_v2.pdf` (SHA-256 `0c61b3f4b8ea09d1e7558859074330f7e20f5ab110d2ffb2974191afbd727053`) — **Pending Bitcoin confirmation — submitted 2026-12-26 20:18 UTC** (calendars: `https://alice.btc.calendar.opentimestamps.org`, `https://bob.btc.calendar.opentimestamps.org`, `https://btc.calendar.catallaxy.com`, `https://finney.calendar.eternitywall.com`).
+- **OpenTimestamps (`.ots`):** `SHA256SUMS.txt.ots` certifies `SHA256SUMS.txt` (SHA-256 `0e41066943722109e6c344036998a4176ee28e826d7a4084bc76e85afbd820fc`) — **Confirmed in Bitcoin block #981734 at `2026-12-26 20:39:43 UTC`** (block `00000000000000000000025f4a0b6498ea71c885ed633bbe1d6861c52bf4c4c1`).
+- **OpenTimestamps (`.ots`):** `ellipsoids_beat_ball_eigenvalue_sums_v2.pdf.ots` certifies `ellipsoids_beat_ball_eigenvalue_sums_v2.pdf` (SHA-256 `0c61b3f4b8ea09d1e7558859074330f7e20f5ab110d2ffb2974191afbd727053`) — **Confirmed in Bitcoin block #981734 at `2026-12-26 20:39:43 UTC`** (block `00000000000000000000025f4a0b6498ea71c885ed633bbe1d6861c52bf4c4c1`).
 
 ## Public Links & Third-Party Web Archives
 - **Zenodo:** https://doi.org/10.5281/zenodo.25666509

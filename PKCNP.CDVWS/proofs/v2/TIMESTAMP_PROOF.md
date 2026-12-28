@@ -9,7 +9,7 @@ Only 32-byte SHA-256 hashes left the author's workstation to obtain these proofs
 - **Proof Package Generated:** `2026-12-26 07:15:28 UTC`
 - **Manifest (`SHA256SUMS.txt`) SHA-256:** `a637765991f4609e124777d5ca250bab78ad77450ce18e9609bc1e7c71586060`
 - **RFC 3161 Trusted Timestamp (Instant UTC):** **VERIFIED — 2026-12-26 07:15:21 UTC** (signed by DigiCert, serial `0x89E1F7A1856EFCA9B9B4A0932C20C6D0`; verified locally with OpenSSL against system CA root bundle)
-- **OpenTimestamps (Bitcoin Blockchain):** **Pending Bitcoin confirmation — submitted 2026-12-26 07:15 UTC** (3 public Bitcoin calendar(s) committed; Bitcoin block inclusion typically completes in 1–2 hours; not yet Bitcoin-confirmed)
+- **OpenTimestamps (Bitcoin Blockchain):** **Confirmed in Bitcoin block #981660 at 2026-12-26 07:36:36 UTC** (block hash `000000000000000000001cae4b691af34ed86e4cb99ca22a3fb03bdf225f4569`; cryptographically verified merkle root)
 
 ## Certified Files & Exact SHA-256 Fingerprints
 | File | Size (bytes) | SHA-256 |
@@ -21,8 +21,8 @@ Only 32-byte SHA-256 hashes left the author's workstation to obtain these proofs
 ## Cryptographic Proof Files in This Folder
 - **RFC 3161 (`.tsr`):** `SHA256SUMS.txt.tsr` certifies `SHA256SUMS.txt` (SHA-256 `a637765991f4609e124777d5ca250bab78ad77450ce18e9609bc1e7c71586060`) at **`2026-12-26 07:15:21 UTC`** via DigiCert (`http://timestamp.digicert.com`), status: **VERIFIED**.
 - **RFC 3161 (`.tsr`):** `square_lattice_su2_gapped_spin_liquid_v2.pdf.tsr` certifies `square_lattice_su2_gapped_spin_liquid_v2.pdf` (SHA-256 `a609a8fed56bc59f2aeafbdad182a6c23dcae2fa29f3d2f2e97757a37805d101`) at **`2026-12-26 07:15:21 UTC`** via DigiCert (`http://timestamp.digicert.com`), status: **VERIFIED**.
-- **OpenTimestamps (`.ots`):** `SHA256SUMS.txt.ots` certifies `SHA256SUMS.txt` (SHA-256 `a637765991f4609e124777d5ca250bab78ad77450ce18e9609bc1e7c71586060`) — **Pending Bitcoin confirmation — submitted 2026-12-26 07:15 UTC** (calendars: `https://alice.btc.calendar.opentimestamps.org`, `https://btc.calendar.catallaxy.com`, `https://finney.calendar.eternitywall.com`).
-- **OpenTimestamps (`.ots`):** `square_lattice_su2_gapped_spin_liquid_v2.pdf.ots` certifies `square_lattice_su2_gapped_spin_liquid_v2.pdf` (SHA-256 `a609a8fed56bc59f2aeafbdad182a6c23dcae2fa29f3d2f2e97757a37805d101`) — **Pending Bitcoin confirmation — submitted 2026-12-26 07:15 UTC** (calendars: `https://alice.btc.calendar.opentimestamps.org`, `https://btc.calendar.catallaxy.com`, `https://finney.calendar.eternitywall.com`).
+- **OpenTimestamps (`.ots`):** `SHA256SUMS.txt.ots` certifies `SHA256SUMS.txt` (SHA-256 `a637765991f4609e124777d5ca250bab78ad77450ce18e9609bc1e7c71586060`) — **Confirmed in Bitcoin block #981660 at `2026-12-26 07:36:36 UTC`** (block `000000000000000000001cae4b691af34ed86e4cb99ca22a3fb03bdf225f4569`).
+- **OpenTimestamps (`.ots`):** `square_lattice_su2_gapped_spin_liquid_v2.pdf.ots` certifies `square_lattice_su2_gapped_spin_liquid_v2.pdf` (SHA-256 `a609a8fed56bc59f2aeafbdad182a6c23dcae2fa29f3d2f2e97757a37805d101`) — **Confirmed in Bitcoin block #981660 at `2026-12-26 07:36:36 UTC`** (block `000000000000000000001cae4b691af34ed86e4cb99ca22a3fb03bdf225f4569`).
 
 ## Public Links & Third-Party Web Archives
 - **Zenodo:** https://doi.org/10.5281/zenodo.25649117

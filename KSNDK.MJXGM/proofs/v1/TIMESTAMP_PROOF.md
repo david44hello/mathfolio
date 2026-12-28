@@ -9,7 +9,7 @@ Only 32-byte SHA-256 hashes left the author's workstation to obtain these proofs
 - **Proof Package Generated:** `2026-12-26 05:05:31 UTC`
 - **Manifest (`SHA256SUMS.txt`) SHA-256:** `46eb4b6a005d4ce4ee9ac9ab04a41ed64d400e0efbf687d1230c36e8930a671e`
 - **RFC 3161 Trusted Timestamp (Instant UTC):** **VERIFIED — 2026-12-26 05:05:25 UTC** (signed by DigiCert, serial `0xC44ADA7519ACD4B85AF8919A9B0761AF`; verified locally with OpenSSL against system CA root bundle)
-- **OpenTimestamps (Bitcoin Blockchain):** **Pending Bitcoin confirmation — submitted 2026-12-26 05:05 UTC** (3 public Bitcoin calendar(s) committed; Bitcoin block inclusion typically completes in 1–2 hours; not yet Bitcoin-confirmed)
+- **OpenTimestamps (Bitcoin Blockchain):** **Confirmed in Bitcoin block #981647 at 2026-12-26 05:12:05 UTC** (block hash `00000000000000000000b00336bdcfe234cc3ee857ad12430be30f576419606b`; cryptographically verified merkle root)
 
 ## Certified Files & Exact SHA-256 Fingerprints
 | File | Size (bytes) | SHA-256 |
@@ -21,8 +21,8 @@ Only 32-byte SHA-256 hashes left the author's workstation to obtain these proofs
 ## Cryptographic Proof Files in This Folder
 - **RFC 3161 (`.tsr`):** `SHA256SUMS.txt.tsr` certifies `SHA256SUMS.txt` (SHA-256 `46eb4b6a005d4ce4ee9ac9ab04a41ed64d400e0efbf687d1230c36e8930a671e`) at **`2026-12-26 05:05:25 UTC`** via DigiCert (`http://timestamp.digicert.com`), status: **VERIFIED**.
 - **RFC 3161 (`.tsr`):** `parabolic_uniform_rectifiability_two_singular_integrals_v1.pdf.tsr` certifies `parabolic_uniform_rectifiability_two_singular_integrals_v1.pdf` (SHA-256 `2f28e09e41d4def5def463c39f921e13acf588378a282f4a294457a75e74bd32`) at **`2026-12-26 05:05:25 UTC`** via DigiCert (`http://timestamp.digicert.com`), status: **VERIFIED**.
-- **OpenTimestamps (`.ots`):** `SHA256SUMS.txt.ots` certifies `SHA256SUMS.txt` (SHA-256 `46eb4b6a005d4ce4ee9ac9ab04a41ed64d400e0efbf687d1230c36e8930a671e`) — **Pending Bitcoin confirmation — submitted 2026-12-26 05:05 UTC** (calendars: `https://alice.btc.calendar.opentimestamps.org`, `https://btc.calendar.catallaxy.com`, `https://finney.calendar.eternitywall.com`).
-- **OpenTimestamps (`.ots`):** `parabolic_uniform_rectifiability_two_singular_integrals_v1.pdf.ots` certifies `parabolic_uniform_rectifiability_two_singular_integrals_v1.pdf` (SHA-256 `2f28e09e41d4def5def463c39f921e13acf588378a282f4a294457a75e74bd32`) — **Pending Bitcoin confirmation — submitted 2026-12-26 05:05 UTC** (calendars: `https://alice.btc.calendar.opentimestamps.org`, `https://btc.calendar.catallaxy.com`, `https://finney.calendar.eternitywall.com`).
+- **OpenTimestamps (`.ots`):** `SHA256SUMS.txt.ots` certifies `SHA256SUMS.txt` (SHA-256 `46eb4b6a005d4ce4ee9ac9ab04a41ed64d400e0efbf687d1230c36e8930a671e`) — **Confirmed in Bitcoin block #981647 at `2026-12-26 05:12:05 UTC`** (block `00000000000000000000b00336bdcfe234cc3ee857ad12430be30f576419606b`).
+- **OpenTimestamps (`.ots`):** `parabolic_uniform_rectifiability_two_singular_integrals_v1.pdf.ots` certifies `parabolic_uniform_rectifiability_two_singular_integrals_v1.pdf` (SHA-256 `2f28e09e41d4def5def463c39f921e13acf588378a282f4a294457a75e74bd32`) — **Confirmed in Bitcoin block #981647 at `2026-12-26 05:12:05 UTC`** (block `00000000000000000000b00336bdcfe234cc3ee857ad12430be30f576419606b`).
 
 ## Public Links & Third-Party Web Archives
 - **Zenodo:** https://doi.org/10.5281/zenodo.25646288

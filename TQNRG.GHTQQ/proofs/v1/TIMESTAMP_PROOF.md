@@ -9,7 +9,7 @@ Only 32-byte SHA-256 hashes left the author's workstation to obtain these proofs
 - **Proof Package Generated:** `2026-12-27 13:55:52 UTC`
 - **Manifest (`SHA256SUMS.txt`) SHA-256:** `b569fac339c237104059ae1d5f25d13718f212e540d2794ccf2507f151f21666`
 - **RFC 3161 Trusted Timestamp (Instant UTC):** **VERIFIED — 2026-12-27 13:55:46 UTC** (signed by DigiCert, serial `0xA7D5C79641AF8DD2C62553A831A520D2`; verified locally with OpenSSL against system CA root bundle)
-- **OpenTimestamps (Bitcoin Blockchain):** **Pending Bitcoin confirmation — submitted 2026-12-27 13:55 UTC** (4 public Bitcoin calendar(s) committed; Bitcoin block inclusion typically completes in 1–2 hours; not yet Bitcoin-confirmed)
+- **OpenTimestamps (Bitcoin Blockchain):** **Confirmed in Bitcoin block #981849 at 2026-12-27 14:21:40 UTC** (block hash `000000000000000000013704b835ee26ba3bfbccfdf3eddc2f0644401aad92d2`; cryptographically verified merkle root)
 
 ## Certified Files & Exact SHA-256 Fingerprints
 | File | Size (bytes) | SHA-256 |
@@ -21,8 +21,8 @@ Only 32-byte SHA-256 hashes left the author's workstation to obtain these proofs
 ## Cryptographic Proof Files in This Folder
 - **RFC 3161 (`.tsr`):** `SHA256SUMS.txt.tsr` certifies `SHA256SUMS.txt` (SHA-256 `b569fac339c237104059ae1d5f25d13718f212e540d2794ccf2507f151f21666`) at **`2026-12-27 13:55:46 UTC`** via DigiCert (`http://timestamp.digicert.com`), status: **VERIFIED**.
 - **RFC 3161 (`.tsr`):** `viscoplastic_yield_law_v1.pdf.tsr` certifies `viscoplastic_yield_law_v1.pdf` (SHA-256 `53176d1d053aef379cd0f25d409958d0077260d08635db9cc42c85a24742ef84`) at **`2026-12-27 13:55:46 UTC`** via DigiCert (`http://timestamp.digicert.com`), status: **VERIFIED**.
-- **OpenTimestamps (`.ots`):** `SHA256SUMS.txt.ots` certifies `SHA256SUMS.txt` (SHA-256 `b569fac339c237104059ae1d5f25d13718f212e540d2794ccf2507f151f21666`) — **Pending Bitcoin confirmation — submitted 2026-12-27 13:55 UTC** (calendars: `https://alice.btc.calendar.opentimestamps.org`, `https://bob.btc.calendar.opentimestamps.org`, `https://btc.calendar.catallaxy.com`, `https://finney.calendar.eternitywall.com`).
-- **OpenTimestamps (`.ots`):** `viscoplastic_yield_law_v1.pdf.ots` certifies `viscoplastic_yield_law_v1.pdf` (SHA-256 `53176d1d053aef379cd0f25d409958d0077260d08635db9cc42c85a24742ef84`) — **Pending Bitcoin confirmation — submitted 2026-12-27 13:55 UTC** (calendars: `https://alice.btc.calendar.opentimestamps.org`, `https://bob.btc.calendar.opentimestamps.org`, `https://btc.calendar.catallaxy.com`, `https://finney.calendar.eternitywall.com`).
+- **OpenTimestamps (`.ots`):** `SHA256SUMS.txt.ots` certifies `SHA256SUMS.txt` (SHA-256 `b569fac339c237104059ae1d5f25d13718f212e540d2794ccf2507f151f21666`) — **Confirmed in Bitcoin block #981849 at `2026-12-27 14:21:40 UTC`** (block `000000000000000000013704b835ee26ba3bfbccfdf3eddc2f0644401aad92d2`).
+- **OpenTimestamps (`.ots`):** `viscoplastic_yield_law_v1.pdf.ots` certifies `viscoplastic_yield_law_v1.pdf` (SHA-256 `53176d1d053aef379cd0f25d409958d0077260d08635db9cc42c85a24742ef84`) — **Confirmed in Bitcoin block #981849 at `2026-12-27 14:21:40 UTC`** (block `000000000000000000013704b835ee26ba3bfbccfdf3eddc2f0644401aad92d2`).
 
 ## Public Links & Third-Party Web Archives
 - **Zenodo:** https://doi.org/10.5281/zenodo.25688161

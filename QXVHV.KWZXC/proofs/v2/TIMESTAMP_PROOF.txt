@@ -11,7 +11,7 @@ Timestamp Status at a Glance
 - Proof Package Generated: 2026-12-28 00:10:54 UTC
 - Manifest (SHA256SUMS.txt) SHA-256: 6cc5de601f349bae4f348618cfcd66d905f6bc3ef9ad90abb077e01c6a0ea36e
 - RFC 3161 Trusted Timestamp (Instant UTC): VERIFIED — 2026-12-28 00:10:48 UTC (signed by DigiCert, serial 0x9219268E5A2D5F3933478FD63D34AFCD; verified locally with OpenSSL against system CA root bundle)
-- OpenTimestamps (Bitcoin Blockchain): Pending Bitcoin confirmation — submitted 2026-12-28 00:10 UTC (4 public Bitcoin calendar(s) committed; Bitcoin block inclusion typically completes in 1–2 hours; not yet Bitcoin-confirmed)
+- OpenTimestamps (Bitcoin Blockchain): Confirmed in Bitcoin block #981910 at 2026-12-28 00:15:05 UTC (block hash 00000000000000000001bab74db2f3675eff5a4432a346895c98f6d5a83ef9b1; cryptographically verified merkle root)
 
 Certified Files & Exact SHA-256 Fingerprints
 --------------------------------------------
@@ -24,8 +24,8 @@ Cryptographic Proof Files in This Folder
 ----------------------------------------
 - RFC 3161 (.tsr): SHA256SUMS.txt.tsr certifies SHA256SUMS.txt (SHA-256 6cc5de601f349bae4f348618cfcd66d905f6bc3ef9ad90abb077e01c6a0ea36e) at 2026-12-28 00:10:48 UTC via DigiCert (http://timestamp.digicert.com), status: VERIFIED.
 - RFC 3161 (.tsr): hausdorff_gauges_nikodym_kakeya_v2.pdf.tsr certifies hausdorff_gauges_nikodym_kakeya_v2.pdf (SHA-256 cd25797ffbe6c1d44426dd2a2466f54c43ec7ac3ab1269ba5d657ddf1cbd03cb) at 2026-12-28 00:10:48 UTC via DigiCert (http://timestamp.digicert.com), status: VERIFIED.
-- OpenTimestamps (.ots): SHA256SUMS.txt.ots certifies SHA256SUMS.txt (SHA-256 6cc5de601f349bae4f348618cfcd66d905f6bc3ef9ad90abb077e01c6a0ea36e) — Pending Bitcoin confirmation — submitted 2026-12-28 00:10 UTC (calendars: https://alice.btc.calendar.opentimestamps.org, https://bob.btc.calendar.opentimestamps.org, https://btc.calendar.catallaxy.com, https://finney.calendar.eternitywall.com).
-- OpenTimestamps (.ots): hausdorff_gauges_nikodym_kakeya_v2.pdf.ots certifies hausdorff_gauges_nikodym_kakeya_v2.pdf (SHA-256 cd25797ffbe6c1d44426dd2a2466f54c43ec7ac3ab1269ba5d657ddf1cbd03cb) — Pending Bitcoin confirmation — submitted 2026-12-28 00:10 UTC (calendars: https://alice.btc.calendar.opentimestamps.org, https://bob.btc.calendar.opentimestamps.org, https://btc.calendar.catallaxy.com, https://finney.calendar.eternitywall.com).
+- OpenTimestamps (.ots): SHA256SUMS.txt.ots certifies SHA256SUMS.txt (SHA-256 6cc5de601f349bae4f348618cfcd66d905f6bc3ef9ad90abb077e01c6a0ea36e) — Confirmed in Bitcoin block #981910 at 2026-12-28 00:15:05 UTC (block 00000000000000000001bab74db2f3675eff5a4432a346895c98f6d5a83ef9b1).
+- OpenTimestamps (.ots): hausdorff_gauges_nikodym_kakeya_v2.pdf.ots certifies hausdorff_gauges_nikodym_kakeya_v2.pdf (SHA-256 cd25797ffbe6c1d44426dd2a2466f54c43ec7ac3ab1269ba5d657ddf1cbd03cb) — Confirmed in Bitcoin block #981910 at 2026-12-28 00:15:05 UTC (block 00000000000000000001bab74db2f3675eff5a4432a346895c98f6d5a83ef9b1).
 
 Public Links & Third-Party Web Archives
 ---------------------------------------

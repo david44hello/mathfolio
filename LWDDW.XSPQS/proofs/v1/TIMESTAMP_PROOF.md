@@ -9,7 +9,7 @@ Only 32-byte SHA-256 hashes left the author's workstation to obtain these proofs
 - **Proof Package Generated:** `2026-12-27 02:29:21 UTC`
 - **Manifest (`SHA256SUMS.txt`) SHA-256:** `a71a1421e7bd996f0bd73994e05d2539a4d3dafaf84330602f627f9e6cb017af`
 - **RFC 3161 Trusted Timestamp (Instant UTC):** **VERIFIED — 2026-12-27 02:29:15 UTC** (signed by DigiCert, serial `0x4DF5D3D920F937A6EB09793BC1EF1A1A`; verified locally with OpenSSL against system CA root bundle)
-- **OpenTimestamps (Bitcoin Blockchain):** **Pending Bitcoin confirmation — submitted 2026-12-27 02:29 UTC** (4 public Bitcoin calendar(s) committed; Bitcoin block inclusion typically completes in 1–2 hours; not yet Bitcoin-confirmed)
+- **OpenTimestamps (Bitcoin Blockchain):** **Confirmed in Bitcoin block #981784 at 2026-12-27 03:17:11 UTC** (block hash `000000000000000000007577efec5d7d2ac2a1c3c5c4bd7319b4d3f1274d8cca`; cryptographically verified merkle root)
 
 ## Certified Files & Exact SHA-256 Fingerprints
 | File | Size (bytes) | SHA-256 |
@@ -21,8 +21,8 @@ Only 32-byte SHA-256 hashes left the author's workstation to obtain these proofs
 ## Cryptographic Proof Files in This Folder
 - **RFC 3161 (`.tsr`):** `SHA256SUMS.txt.tsr` certifies `SHA256SUMS.txt` (SHA-256 `a71a1421e7bd996f0bd73994e05d2539a4d3dafaf84330602f627f9e6cb017af`) at **`2026-12-27 02:29:15 UTC`** via DigiCert (`http://timestamp.digicert.com`), status: **VERIFIED**.
 - **RFC 3161 (`.tsr`):** `pipe_flow_energy_growth_v1.pdf.tsr` certifies `pipe_flow_energy_growth_v1.pdf` (SHA-256 `fcf7dd5ab95ae008763fb82f727293cb0bbe1738e4e443992eb04e466454e92a`) at **`2026-12-27 02:29:15 UTC`** via DigiCert (`http://timestamp.digicert.com`), status: **VERIFIED**.
-- **OpenTimestamps (`.ots`):** `SHA256SUMS.txt.ots` certifies `SHA256SUMS.txt` (SHA-256 `a71a1421e7bd996f0bd73994e05d2539a4d3dafaf84330602f627f9e6cb017af`) — **Pending Bitcoin confirmation — submitted 2026-12-27 02:29 UTC** (calendars: `https://alice.btc.calendar.opentimestamps.org`, `https://bob.btc.calendar.opentimestamps.org`, `https://btc.calendar.catallaxy.com`, `https://finney.calendar.eternitywall.com`).
-- **OpenTimestamps (`.ots`):** `pipe_flow_energy_growth_v1.pdf.ots` certifies `pipe_flow_energy_growth_v1.pdf` (SHA-256 `fcf7dd5ab95ae008763fb82f727293cb0bbe1738e4e443992eb04e466454e92a`) — **Pending Bitcoin confirmation — submitted 2026-12-27 02:29 UTC** (calendars: `https://alice.btc.calendar.opentimestamps.org`, `https://bob.btc.calendar.opentimestamps.org`, `https://btc.calendar.catallaxy.com`, `https://finney.calendar.eternitywall.com`).
+- **OpenTimestamps (`.ots`):** `SHA256SUMS.txt.ots` certifies `SHA256SUMS.txt` (SHA-256 `a71a1421e7bd996f0bd73994e05d2539a4d3dafaf84330602f627f9e6cb017af`) — **Confirmed in Bitcoin block #981784 at `2026-12-27 03:17:11 UTC`** (block `000000000000000000007577efec5d7d2ac2a1c3c5c4bd7319b4d3f1274d8cca`).
+- **OpenTimestamps (`.ots`):** `pipe_flow_energy_growth_v1.pdf.ots` certifies `pipe_flow_energy_growth_v1.pdf` (SHA-256 `fcf7dd5ab95ae008763fb82f727293cb0bbe1738e4e443992eb04e466454e92a`) — **Confirmed in Bitcoin block #981784 at `2026-12-27 03:17:11 UTC`** (block `000000000000000000007577efec5d7d2ac2a1c3c5c4bd7319b4d3f1274d8cca`).
 
 ## Public Links & Third-Party Web Archives
 - **GitHub:** https://github.com/david44hello/paper_pipe_flow_energy_growth/releases/tag/v1

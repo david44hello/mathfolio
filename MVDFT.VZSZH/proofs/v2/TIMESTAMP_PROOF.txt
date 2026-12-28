@@ -11,7 +11,7 @@ Timestamp Status at a Glance
 - Proof Package Generated: 2026-12-26 16:27:46 UTC
 - Manifest (SHA256SUMS.txt) SHA-256: 9dd584ab75519648ab8b982499023dcfa2a76806bbd7a4b468849d1264615c9d
 - RFC 3161 Trusted Timestamp (Instant UTC): VERIFIED — 2026-12-26 16:27:40 UTC (signed by DigiCert, serial 0x93372F5517CB198545E9A407364F2EFE; verified locally with OpenSSL against system CA root bundle)
-- OpenTimestamps (Bitcoin Blockchain): Pending Bitcoin confirmation — submitted 2026-12-26 16:27 UTC (4 public Bitcoin calendar(s) committed; Bitcoin block inclusion typically completes in 1–2 hours; not yet Bitcoin-confirmed)
+- OpenTimestamps (Bitcoin Blockchain): Confirmed in Bitcoin block #981705 at 2026-12-26 16:40:57 UTC (block hash 00000000000000000001444f47c9a16eb48d54d0ceeed0d41efef7c057bac718; cryptographically verified merkle root)
 
 Certified Files & Exact SHA-256 Fingerprints
 --------------------------------------------
@@ -24,8 +24,8 @@ Cryptographic Proof Files in This Folder
 ----------------------------------------
 - RFC 3161 (.tsr): SHA256SUMS.txt.tsr certifies SHA256SUMS.txt (SHA-256 9dd584ab75519648ab8b982499023dcfa2a76806bbd7a4b468849d1264615c9d) at 2026-12-26 16:27:40 UTC via DigiCert (http://timestamp.digicert.com), status: VERIFIED.
 - RFC 3161 (.tsr): meissner_flux_repulsive_hubbard_v2.pdf.tsr certifies meissner_flux_repulsive_hubbard_v2.pdf (SHA-256 c187d0818318a6470f3f435eeac265352016ca8dc87f0b1a4be567c90d328c1f) at 2026-12-26 16:27:40 UTC via DigiCert (http://timestamp.digicert.com), status: VERIFIED.
-- OpenTimestamps (.ots): SHA256SUMS.txt.ots certifies SHA256SUMS.txt (SHA-256 9dd584ab75519648ab8b982499023dcfa2a76806bbd7a4b468849d1264615c9d) — Pending Bitcoin confirmation — submitted 2026-12-26 16:27 UTC (calendars: https://alice.btc.calendar.opentimestamps.org, https://bob.btc.calendar.opentimestamps.org, https://btc.calendar.catallaxy.com, https://finney.calendar.eternitywall.com).
-- OpenTimestamps (.ots): meissner_flux_repulsive_hubbard_v2.pdf.ots certifies meissner_flux_repulsive_hubbard_v2.pdf (SHA-256 c187d0818318a6470f3f435eeac265352016ca8dc87f0b1a4be567c90d328c1f) — Pending Bitcoin confirmation — submitted 2026-12-26 16:27 UTC (calendars: https://alice.btc.calendar.opentimestamps.org, https://bob.btc.calendar.opentimestamps.org, https://btc.calendar.catallaxy.com, https://finney.calendar.eternitywall.com).
+- OpenTimestamps (.ots): SHA256SUMS.txt.ots certifies SHA256SUMS.txt (SHA-256 9dd584ab75519648ab8b982499023dcfa2a76806bbd7a4b468849d1264615c9d) — Confirmed in Bitcoin block #981705 at 2026-12-26 16:40:57 UTC (block 00000000000000000001444f47c9a16eb48d54d0ceeed0d41efef7c057bac718).
+- OpenTimestamps (.ots): meissner_flux_repulsive_hubbard_v2.pdf.ots certifies meissner_flux_repulsive_hubbard_v2.pdf (SHA-256 c187d0818318a6470f3f435eeac265352016ca8dc87f0b1a4be567c90d328c1f) — Confirmed in Bitcoin block #981705 at 2026-12-26 16:40:57 UTC (block 00000000000000000001444f47c9a16eb48d54d0ceeed0d41efef7c057bac718).
 
 Public Links & Third-Party Web Archives
 ---------------------------------------

@@ -9,7 +9,7 @@ Only 32-byte SHA-256 hashes left the author's workstation to obtain these proofs
 - **Proof Package Generated:** `2026-12-24 16:06:18 UTC`
 - **Manifest (`SHA256SUMS.txt`) SHA-256:** `b40d6bf9544dacf5bb5da85b2e3726441a81943564949e7ab068ee3e1fcb6adc`
 - **RFC 3161 Trusted Timestamp (Instant UTC):** **VERIFIED — 2026-12-24 16:06:12 UTC** (signed by DigiCert, serial `0x11EA3E2B5F98A38DA9004F129B7946CC`; verified locally with OpenSSL against system CA root bundle)
-- **OpenTimestamps (Bitcoin Blockchain):** **Pending Bitcoin confirmation — submitted 2026-12-24 16:06 UTC** (4 public Bitcoin calendar(s) committed; Bitcoin block inclusion typically completes in 1–2 hours; not yet Bitcoin-confirmed)
+- **OpenTimestamps (Bitcoin Blockchain):** **Confirmed in Bitcoin block #981456 at 2026-12-24 17:52:55 UTC** (block hash `00000000000000000000102efdb8cb2667cd3bbe55e6b34aec68f8ece434a36d`; cryptographically verified merkle root)
 
 ## Certified Files & Exact SHA-256 Fingerprints
 | File | Size (bytes) | SHA-256 |
@@ -21,8 +21,8 @@ Only 32-byte SHA-256 hashes left the author's workstation to obtain these proofs
 ## Cryptographic Proof Files in This Folder
 - **RFC 3161 (`.tsr`):** `SHA256SUMS.txt.tsr` certifies `SHA256SUMS.txt` (SHA-256 `b40d6bf9544dacf5bb5da85b2e3726441a81943564949e7ab068ee3e1fcb6adc`) at **`2026-12-24 16:06:12 UTC`** via DigiCert (`http://timestamp.digicert.com`), status: **VERIFIED**.
 - **RFC 3161 (`.tsr`):** `hubbard_model_phase_separation_low_temperature_infinite_repulsion_v1.pdf.tsr` certifies `hubbard_model_phase_separation_low_temperature_infinite_repulsion_v1.pdf` (SHA-256 `53582e6bcd8241dc3f0471e6d71d1dcda07d7840d39640f629e223566890fcd7`) at **`2026-12-24 16:06:12 UTC`** via DigiCert (`http://timestamp.digicert.com`), status: **VERIFIED**.
-- **OpenTimestamps (`.ots`):** `SHA256SUMS.txt.ots` certifies `SHA256SUMS.txt` (SHA-256 `b40d6bf9544dacf5bb5da85b2e3726441a81943564949e7ab068ee3e1fcb6adc`) — **Pending Bitcoin confirmation — submitted 2026-12-24 16:06 UTC** (calendars: `https://alice.btc.calendar.opentimestamps.org`, `https://bob.btc.calendar.opentimestamps.org`, `https://btc.calendar.catallaxy.com`, `https://finney.calendar.eternitywall.com`).
-- **OpenTimestamps (`.ots`):** `hubbard_model_phase_separation_low_temperature_infinite_repulsion_v1.pdf.ots` certifies `hubbard_model_phase_separation_low_temperature_infinite_repulsion_v1.pdf` (SHA-256 `53582e6bcd8241dc3f0471e6d71d1dcda07d7840d39640f629e223566890fcd7`) — **Pending Bitcoin confirmation — submitted 2026-12-24 16:06 UTC** (calendars: `https://alice.btc.calendar.opentimestamps.org`, `https://bob.btc.calendar.opentimestamps.org`, `https://btc.calendar.catallaxy.com`, `https://finney.calendar.eternitywall.com`).
+- **OpenTimestamps (`.ots`):** `SHA256SUMS.txt.ots` certifies `SHA256SUMS.txt` (SHA-256 `b40d6bf9544dacf5bb5da85b2e3726441a81943564949e7ab068ee3e1fcb6adc`) — **Confirmed in Bitcoin block #981456 at `2026-12-24 17:52:55 UTC`** (block `00000000000000000000102efdb8cb2667cd3bbe55e6b34aec68f8ece434a36d`).
+- **OpenTimestamps (`.ots`):** `hubbard_model_phase_separation_low_temperature_infinite_repulsion_v1.pdf.ots` certifies `hubbard_model_phase_separation_low_temperature_infinite_repulsion_v1.pdf` (SHA-256 `53582e6bcd8241dc3f0471e6d71d1dcda07d7840d39640f629e223566890fcd7`) — **Confirmed in Bitcoin block #981456 at `2026-12-24 17:52:55 UTC`** (block `00000000000000000000102efdb8cb2667cd3bbe55e6b34aec68f8ece434a36d`).
 
 ## Public Links & Third-Party Web Archives
 - **Zenodo:** https://zenodo.org/records/25606441

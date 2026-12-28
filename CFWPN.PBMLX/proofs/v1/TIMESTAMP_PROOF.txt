@@ -11,7 +11,7 @@ Timestamp Status at a Glance
 - Proof Package Generated: 2026-12-24 13:10:17 UTC
 - Manifest (SHA256SUMS.txt) SHA-256: bff38eaacea94de5d30bbd3a8c569d318fd66fe3b98a49a0e9c750869fa4e0e1
 - RFC 3161 Trusted Timestamp (Instant UTC): VERIFIED — 2026-12-24 13:10:11 UTC (signed by DigiCert, serial 0x9BA2A6D4385381337BC73D6E5A18ECFC; verified locally with OpenSSL against system CA root bundle)
-- OpenTimestamps (Bitcoin Blockchain): Pending Bitcoin confirmation — submitted 2026-12-24 13:10 UTC (4 public Bitcoin calendar(s) committed; Bitcoin block inclusion typically completes in 1–2 hours; not yet Bitcoin-confirmed)
+- OpenTimestamps (Bitcoin Blockchain): Confirmed in Bitcoin block #981434 at 2026-12-24 13:33:11 UTC (block hash 00000000000000000001c6dbceadafd63bfa1c29b6598de251e59b0ec1dd493c; cryptographically verified merkle root)
 
 Certified Files & Exact SHA-256 Fingerprints
 --------------------------------------------
@@ -24,8 +24,8 @@ Cryptographic Proof Files in This Folder
 ----------------------------------------
 - RFC 3161 (.tsr): SHA256SUMS.txt.tsr certifies SHA256SUMS.txt (SHA-256 bff38eaacea94de5d30bbd3a8c569d318fd66fe3b98a49a0e9c750869fa4e0e1) at 2026-12-24 13:10:11 UTC via DigiCert (http://timestamp.digicert.com), status: VERIFIED.
 - RFC 3161 (.tsr): 2d_phi4_asymptotic_completeness_v1.pdf.tsr certifies 2d_phi4_asymptotic_completeness_v1.pdf (SHA-256 5e5821bc937c014d29b5eb499cbfdb79019224195ce7289ab73c4734be533723) at 2026-12-24 13:10:11 UTC via DigiCert (http://timestamp.digicert.com), status: VERIFIED.
-- OpenTimestamps (.ots): SHA256SUMS.txt.ots certifies SHA256SUMS.txt (SHA-256 bff38eaacea94de5d30bbd3a8c569d318fd66fe3b98a49a0e9c750869fa4e0e1) — Pending Bitcoin confirmation — submitted 2026-12-24 13:10 UTC (calendars: https://alice.btc.calendar.opentimestamps.org, https://bob.btc.calendar.opentimestamps.org, https://btc.calendar.catallaxy.com, https://finney.calendar.eternitywall.com).
-- OpenTimestamps (.ots): 2d_phi4_asymptotic_completeness_v1.pdf.ots certifies 2d_phi4_asymptotic_completeness_v1.pdf (SHA-256 5e5821bc937c014d29b5eb499cbfdb79019224195ce7289ab73c4734be533723) — Pending Bitcoin confirmation — submitted 2026-12-24 13:10 UTC (calendars: https://alice.btc.calendar.opentimestamps.org, https://bob.btc.calendar.opentimestamps.org, https://btc.calendar.catallaxy.com, https://finney.calendar.eternitywall.com).
+- OpenTimestamps (.ots): SHA256SUMS.txt.ots certifies SHA256SUMS.txt (SHA-256 bff38eaacea94de5d30bbd3a8c569d318fd66fe3b98a49a0e9c750869fa4e0e1) — Confirmed in Bitcoin block #981434 at 2026-12-24 13:33:11 UTC (block 00000000000000000001c6dbceadafd63bfa1c29b6598de251e59b0ec1dd493c).
+- OpenTimestamps (.ots): 2d_phi4_asymptotic_completeness_v1.pdf.ots certifies 2d_phi4_asymptotic_completeness_v1.pdf (SHA-256 5e5821bc937c014d29b5eb499cbfdb79019224195ce7289ab73c4734be533723) — Confirmed in Bitcoin block #981434 at 2026-12-24 13:33:11 UTC (block 00000000000000000001c6dbceadafd63bfa1c29b6598de251e59b0ec1dd493c).
 
 Public Links & Third-Party Web Archives
 ---------------------------------------

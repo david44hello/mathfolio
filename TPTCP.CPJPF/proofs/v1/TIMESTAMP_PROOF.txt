@@ -11,7 +11,7 @@ Timestamp Status at a Glance
 - Proof Package Generated: 2026-12-26 06:10:38 UTC
 - Manifest (SHA256SUMS.txt) SHA-256: 4d79c8092adfcfaafd5ce187e8726498596543e24b7ac539ff11396b885f7e96
 - RFC 3161 Trusted Timestamp (Instant UTC): VERIFIED — 2026-12-26 06:10:31 UTC (signed by DigiCert, serial 0x488C7A928FC3787B5AE7B9320159E89E; verified locally with OpenSSL against system CA root bundle)
-- OpenTimestamps (Bitcoin Blockchain): Pending Bitcoin confirmation — submitted 2026-12-26 06:10 UTC (3 public Bitcoin calendar(s) committed; Bitcoin block inclusion typically completes in 1–2 hours; not yet Bitcoin-confirmed)
+- OpenTimestamps (Bitcoin Blockchain): Confirmed in Bitcoin block #981652 at 2026-12-26 06:31:57 UTC (block hash 00000000000000000001c9b9a68cfc0ec9541cd12cb7e5380f0ca0d02c29c44c; cryptographically verified merkle root)
 
 Certified Files & Exact SHA-256 Fingerprints
 --------------------------------------------
@@ -24,8 +24,8 @@ Cryptographic Proof Files in This Folder
 ----------------------------------------
 - RFC 3161 (.tsr): SHA256SUMS.txt.tsr certifies SHA256SUMS.txt (SHA-256 4d79c8092adfcfaafd5ce187e8726498596543e24b7ac539ff11396b885f7e96) at 2026-12-26 06:10:31 UTC via DigiCert (http://timestamp.digicert.com), status: VERIFIED.
 - RFC 3161 (.tsr): navier_stokes_closed_manifold_singular_points_v1.pdf.tsr certifies navier_stokes_closed_manifold_singular_points_v1.pdf (SHA-256 39449d3a47fc2fccdc0cc74fa4bbc52156fd6306a57055981171c921aafd949e) at 2026-12-26 06:10:31 UTC via DigiCert (http://timestamp.digicert.com), status: VERIFIED.
-- OpenTimestamps (.ots): SHA256SUMS.txt.ots certifies SHA256SUMS.txt (SHA-256 4d79c8092adfcfaafd5ce187e8726498596543e24b7ac539ff11396b885f7e96) — Pending Bitcoin confirmation — submitted 2026-12-26 06:10 UTC (calendars: https://alice.btc.calendar.opentimestamps.org, https://btc.calendar.catallaxy.com, https://finney.calendar.eternitywall.com).
-- OpenTimestamps (.ots): navier_stokes_closed_manifold_singular_points_v1.pdf.ots certifies navier_stokes_closed_manifold_singular_points_v1.pdf (SHA-256 39449d3a47fc2fccdc0cc74fa4bbc52156fd6306a57055981171c921aafd949e) — Pending Bitcoin confirmation — submitted 2026-12-26 06:10 UTC (calendars: https://alice.btc.calendar.opentimestamps.org, https://btc.calendar.catallaxy.com, https://finney.calendar.eternitywall.com).
+- OpenTimestamps (.ots): SHA256SUMS.txt.ots certifies SHA256SUMS.txt (SHA-256 4d79c8092adfcfaafd5ce187e8726498596543e24b7ac539ff11396b885f7e96) — Confirmed in Bitcoin block #981652 at 2026-12-26 06:31:57 UTC (block 00000000000000000001c9b9a68cfc0ec9541cd12cb7e5380f0ca0d02c29c44c).
+- OpenTimestamps (.ots): navier_stokes_closed_manifold_singular_points_v1.pdf.ots certifies navier_stokes_closed_manifold_singular_points_v1.pdf (SHA-256 39449d3a47fc2fccdc0cc74fa4bbc52156fd6306a57055981171c921aafd949e) — Confirmed in Bitcoin block #981652 at 2026-12-26 06:31:57 UTC (block 00000000000000000001c9b9a68cfc0ec9541cd12cb7e5380f0ca0d02c29c44c).
 
 Public Links & Third-Party Web Archives
 ---------------------------------------

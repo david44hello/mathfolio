@@ -9,7 +9,7 @@ Only 32-byte SHA-256 hashes left the author's workstation to obtain these proofs
 - **Proof Package Generated:** `2026-12-24 06:30:27 UTC`
 - **Manifest (`SHA256SUMS.txt`) SHA-256:** `f2af519cb0abcd18333355a97f8183c2fed83e324bea7326891b20fde78bcaf3`
 - **RFC 3161 Trusted Timestamp (Instant UTC):** **VERIFIED — 2026-12-24 06:30:21 UTC** (signed by DigiCert, serial `0x054C8FE292FA038476CA4F09E6D39AB6`; verified locally with OpenSSL against system CA root bundle)
-- **OpenTimestamps (Bitcoin Blockchain):** **Pending Bitcoin confirmation — submitted 2026-12-24 06:30 UTC** (4 public Bitcoin calendar(s) committed; Bitcoin block inclusion typically completes in 1–2 hours; not yet Bitcoin-confirmed)
+- **OpenTimestamps (Bitcoin Blockchain):** **Confirmed in Bitcoin block #981404 at 2026-12-24 06:45:38 UTC** (block hash `000000000000000000010c2365f9dd09651bb7c067893acf7008d549663de02a`; cryptographically verified merkle root)
 
 ## Certified Files & Exact SHA-256 Fingerprints
 | File | Size (bytes) | SHA-256 |
@@ -21,8 +21,8 @@ Only 32-byte SHA-256 hashes left the author's workstation to obtain these proofs
 ## Cryptographic Proof Files in This Folder
 - **RFC 3161 (`.tsr`):** `SHA256SUMS.txt.tsr` certifies `SHA256SUMS.txt` (SHA-256 `f2af519cb0abcd18333355a97f8183c2fed83e324bea7326891b20fde78bcaf3`) at **`2026-12-24 06:30:21 UTC`** via DigiCert (`http://timestamp.digicert.com`), status: **VERIFIED**.
 - **RFC 3161 (`.tsr`):** `phase_separated_state_hubbard_doping_energy_v2.pdf.tsr` certifies `phase_separated_state_hubbard_doping_energy_v2.pdf` (SHA-256 `2d08c976eca23c139d48f2300a4fcd3f103bbcd67d43bd933119389c6fc2a28f`) at **`2026-12-24 06:30:21 UTC`** via DigiCert (`http://timestamp.digicert.com`), status: **VERIFIED**.
-- **OpenTimestamps (`.ots`):** `SHA256SUMS.txt.ots` certifies `SHA256SUMS.txt` (SHA-256 `f2af519cb0abcd18333355a97f8183c2fed83e324bea7326891b20fde78bcaf3`) — **Pending Bitcoin confirmation — submitted 2026-12-24 06:30 UTC** (calendars: `https://alice.btc.calendar.opentimestamps.org`, `https://bob.btc.calendar.opentimestamps.org`, `https://btc.calendar.catallaxy.com`, `https://finney.calendar.eternitywall.com`).
-- **OpenTimestamps (`.ots`):** `phase_separated_state_hubbard_doping_energy_v2.pdf.ots` certifies `phase_separated_state_hubbard_doping_energy_v2.pdf` (SHA-256 `2d08c976eca23c139d48f2300a4fcd3f103bbcd67d43bd933119389c6fc2a28f`) — **Pending Bitcoin confirmation — submitted 2026-12-24 06:30 UTC** (calendars: `https://alice.btc.calendar.opentimestamps.org`, `https://bob.btc.calendar.opentimestamps.org`, `https://btc.calendar.catallaxy.com`, `https://finney.calendar.eternitywall.com`).
+- **OpenTimestamps (`.ots`):** `SHA256SUMS.txt.ots` certifies `SHA256SUMS.txt` (SHA-256 `f2af519cb0abcd18333355a97f8183c2fed83e324bea7326891b20fde78bcaf3`) — **Confirmed in Bitcoin block #981404 at `2026-12-24 06:45:38 UTC`** (block `000000000000000000010c2365f9dd09651bb7c067893acf7008d549663de02a`).
+- **OpenTimestamps (`.ots`):** `phase_separated_state_hubbard_doping_energy_v2.pdf.ots` certifies `phase_separated_state_hubbard_doping_energy_v2.pdf` (SHA-256 `2d08c976eca23c139d48f2300a4fcd3f103bbcd67d43bd933119389c6fc2a28f`) — **Confirmed in Bitcoin block #981404 at `2026-12-24 06:45:38 UTC`** (block `000000000000000000010c2365f9dd09651bb7c067893acf7008d549663de02a`).
 
 ## Public Links & Third-Party Web Archives
 - **Zenodo:** https://doi.org/10.5281/zenodo.25587410

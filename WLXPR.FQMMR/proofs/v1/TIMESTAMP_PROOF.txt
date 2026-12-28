@@ -11,7 +11,7 @@ Timestamp Status at a Glance
 - Proof Package Generated: 2026-12-27 18:30:52 UTC
 - Manifest (SHA256SUMS.txt) SHA-256: ffba35a9a7109f139508dba4f0ad411f99b7c8e9d3f97eed7df8f9d744f726a9
 - RFC 3161 Trusted Timestamp (Instant UTC): VERIFIED — 2026-12-27 18:30:46 UTC (signed by DigiCert, serial 0x9B17A4997F68D2D7768CAF64568947B3; verified locally with OpenSSL against system CA root bundle)
-- OpenTimestamps (Bitcoin Blockchain): Pending Bitcoin confirmation — submitted 2026-12-27 18:30 UTC (4 public Bitcoin calendar(s) committed; Bitcoin block inclusion typically completes in 1–2 hours; not yet Bitcoin-confirmed)
+- OpenTimestamps (Bitcoin Blockchain): Confirmed in Bitcoin block #981876 at 2026-12-27 18:51:23 UTC (block hash 0000000000000000000202565913b3612f32c008978982d21461de3587f71d6a; cryptographically verified merkle root)
 
 Certified Files & Exact SHA-256 Fingerprints
 --------------------------------------------
@@ -24,8 +24,8 @@ Cryptographic Proof Files in This Folder
 ----------------------------------------
 - RFC 3161 (.tsr): SHA256SUMS.txt.tsr certifies SHA256SUMS.txt (SHA-256 ffba35a9a7109f139508dba4f0ad411f99b7c8e9d3f97eed7df8f9d744f726a9) at 2026-12-27 18:30:46 UTC via DigiCert (http://timestamp.digicert.com), status: VERIFIED.
 - RFC 3161 (.tsr): graphical_zonotopes_girth_triangles_v1.pdf.tsr certifies graphical_zonotopes_girth_triangles_v1.pdf (SHA-256 c67226b3962e27d297e52a62a595fcd2652bc34c94ffecfcb79cfb1c9e5956a9) at 2026-12-27 18:30:46 UTC via DigiCert (http://timestamp.digicert.com), status: VERIFIED.
-- OpenTimestamps (.ots): SHA256SUMS.txt.ots certifies SHA256SUMS.txt (SHA-256 ffba35a9a7109f139508dba4f0ad411f99b7c8e9d3f97eed7df8f9d744f726a9) — Pending Bitcoin confirmation — submitted 2026-12-27 18:30 UTC (calendars: https://alice.btc.calendar.opentimestamps.org, https://bob.btc.calendar.opentimestamps.org, https://btc.calendar.catallaxy.com, https://finney.calendar.eternitywall.com).
-- OpenTimestamps (.ots): graphical_zonotopes_girth_triangles_v1.pdf.ots certifies graphical_zonotopes_girth_triangles_v1.pdf (SHA-256 c67226b3962e27d297e52a62a595fcd2652bc34c94ffecfcb79cfb1c9e5956a9) — Pending Bitcoin confirmation — submitted 2026-12-27 18:30 UTC (calendars: https://alice.btc.calendar.opentimestamps.org, https://bob.btc.calendar.opentimestamps.org, https://btc.calendar.catallaxy.com, https://finney.calendar.eternitywall.com).
+- OpenTimestamps (.ots): SHA256SUMS.txt.ots certifies SHA256SUMS.txt (SHA-256 ffba35a9a7109f139508dba4f0ad411f99b7c8e9d3f97eed7df8f9d744f726a9) — Confirmed in Bitcoin block #981876 at 2026-12-27 18:51:23 UTC (block 0000000000000000000202565913b3612f32c008978982d21461de3587f71d6a).
+- OpenTimestamps (.ots): graphical_zonotopes_girth_triangles_v1.pdf.ots certifies graphical_zonotopes_girth_triangles_v1.pdf (SHA-256 c67226b3962e27d297e52a62a595fcd2652bc34c94ffecfcb79cfb1c9e5956a9) — Confirmed in Bitcoin block #981876 at 2026-12-27 18:51:23 UTC (block 0000000000000000000202565913b3612f32c008978982d21461de3587f71d6a).
 
 Public Links & Third-Party Web Archives
 ---------------------------------------

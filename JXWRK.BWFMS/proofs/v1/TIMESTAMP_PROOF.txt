@@ -11,7 +11,7 @@ Timestamp Status at a Glance
 - Proof Package Generated: 2026-12-27 13:20:28 UTC
 - Manifest (SHA256SUMS.txt) SHA-256: 602047d1d869ce7d027fad93aa7dbf84ca1d0e942f4554fc0d2051d56556491a
 - RFC 3161 Trusted Timestamp (Instant UTC): VERIFIED — 2026-12-27 13:20:22 UTC (signed by DigiCert, serial 0xE253410A9A2A579FA6B06B96D8D9439C; verified locally with OpenSSL against system CA root bundle)
-- OpenTimestamps (Bitcoin Blockchain): Pending Bitcoin confirmation — submitted 2026-12-27 13:20 UTC (4 public Bitcoin calendar(s) committed; Bitcoin block inclusion typically completes in 1–2 hours; not yet Bitcoin-confirmed)
+- OpenTimestamps (Bitcoin Blockchain): Confirmed in Bitcoin block #981840 at 2026-12-27 13:40:07 UTC (block hash 0000000000000000000071368456a36e97c87f57c647b49dc49ba1bb44aa1a22; cryptographically verified merkle root)
 
 Certified Files & Exact SHA-256 Fingerprints
 --------------------------------------------
@@ -24,8 +24,8 @@ Cryptographic Proof Files in This Folder
 ----------------------------------------
 - RFC 3161 (.tsr): SHA256SUMS.txt.tsr certifies SHA256SUMS.txt (SHA-256 602047d1d869ce7d027fad93aa7dbf84ca1d0e942f4554fc0d2051d56556491a) at 2026-12-27 13:20:22 UTC via DigiCert (http://timestamp.digicert.com), status: VERIFIED.
 - RFC 3161 (.tsr): zonotopes_two_extra_generators_v1.pdf.tsr certifies zonotopes_two_extra_generators_v1.pdf (SHA-256 c417767967ad72ef5eccaee3b2cf1ea74c05807f33e55e81c9fc45ec19fabdf1) at 2026-12-27 13:20:22 UTC via DigiCert (http://timestamp.digicert.com), status: VERIFIED.
-- OpenTimestamps (.ots): SHA256SUMS.txt.ots certifies SHA256SUMS.txt (SHA-256 602047d1d869ce7d027fad93aa7dbf84ca1d0e942f4554fc0d2051d56556491a) — Pending Bitcoin confirmation — submitted 2026-12-27 13:20 UTC (calendars: https://alice.btc.calendar.opentimestamps.org, https://bob.btc.calendar.opentimestamps.org, https://btc.calendar.catallaxy.com, https://finney.calendar.eternitywall.com).
-- OpenTimestamps (.ots): zonotopes_two_extra_generators_v1.pdf.ots certifies zonotopes_two_extra_generators_v1.pdf (SHA-256 c417767967ad72ef5eccaee3b2cf1ea74c05807f33e55e81c9fc45ec19fabdf1) — Pending Bitcoin confirmation — submitted 2026-12-27 13:20 UTC (calendars: https://alice.btc.calendar.opentimestamps.org, https://bob.btc.calendar.opentimestamps.org, https://btc.calendar.catallaxy.com, https://finney.calendar.eternitywall.com).
+- OpenTimestamps (.ots): SHA256SUMS.txt.ots certifies SHA256SUMS.txt (SHA-256 602047d1d869ce7d027fad93aa7dbf84ca1d0e942f4554fc0d2051d56556491a) — Confirmed in Bitcoin block #981840 at 2026-12-27 13:40:07 UTC (block 0000000000000000000071368456a36e97c87f57c647b49dc49ba1bb44aa1a22).
+- OpenTimestamps (.ots): zonotopes_two_extra_generators_v1.pdf.ots certifies zonotopes_two_extra_generators_v1.pdf (SHA-256 c417767967ad72ef5eccaee3b2cf1ea74c05807f33e55e81c9fc45ec19fabdf1) — Confirmed in Bitcoin block #981840 at 2026-12-27 13:40:07 UTC (block 0000000000000000000071368456a36e97c87f57c647b49dc49ba1bb44aa1a22).
 
 Public Links & Third-Party Web Archives
 ---------------------------------------

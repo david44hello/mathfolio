@@ -11,7 +11,7 @@ Timestamp Status at a Glance
 - Proof Package Generated: 2026-12-26 21:25:21 UTC
 - Manifest (SHA256SUMS.txt) SHA-256: b3b325054af11ee264ab03a400f9ee1d47b64225bfdf4decffe7a3dc9ba43b5f
 - RFC 3161 Trusted Timestamp (Instant UTC): VERIFIED — 2026-12-26 21:25:20 UTC (signed by DigiCert, serial 0xB4164F9247D160CDB6F26C788D5B5C62; verified locally with OpenSSL against system CA root bundle)
-- OpenTimestamps (Bitcoin Blockchain): Pending Bitcoin confirmation — submitted 2026-12-26 21:25 UTC (4 public Bitcoin calendar(s) committed; Bitcoin block inclusion typically completes in 1–2 hours; not yet Bitcoin-confirmed)
+- OpenTimestamps (Bitcoin Blockchain): Confirmed in Bitcoin block #981746 at 2026-12-26 22:34:42 UTC (block hash 000000000000000000014ca46334548e1dc651f542897449d48179e0ba4a69db; cryptographically verified merkle root)
 
 Certified Files & Exact SHA-256 Fingerprints
 --------------------------------------------
@@ -24,8 +24,8 @@ Cryptographic Proof Files in This Folder
 ----------------------------------------
 - RFC 3161 (.tsr): SHA256SUMS.txt.tsr certifies SHA256SUMS.txt (SHA-256 b3b325054af11ee264ab03a400f9ee1d47b64225bfdf4decffe7a3dc9ba43b5f) at 2026-12-26 21:25:20 UTC via DigiCert (http://timestamp.digicert.com), status: VERIFIED.
 - RFC 3161 (.tsr): cubic_blue_phases_beat_one_dimensional_states_v1.pdf.tsr certifies cubic_blue_phases_beat_one_dimensional_states_v1.pdf (SHA-256 10ecfad13bea2e8973144c777d2edd5a9185796a526e75642acdc0ce3765a545) at 2026-12-26 21:25:20 UTC via DigiCert (http://timestamp.digicert.com), status: VERIFIED.
-- OpenTimestamps (.ots): SHA256SUMS.txt.ots certifies SHA256SUMS.txt (SHA-256 b3b325054af11ee264ab03a400f9ee1d47b64225bfdf4decffe7a3dc9ba43b5f) — Pending Bitcoin confirmation — submitted 2026-12-26 21:25 UTC (calendars: https://alice.btc.calendar.opentimestamps.org, https://bob.btc.calendar.opentimestamps.org, https://btc.calendar.catallaxy.com, https://finney.calendar.eternitywall.com).
-- OpenTimestamps (.ots): cubic_blue_phases_beat_one_dimensional_states_v1.pdf.ots certifies cubic_blue_phases_beat_one_dimensional_states_v1.pdf (SHA-256 10ecfad13bea2e8973144c777d2edd5a9185796a526e75642acdc0ce3765a545) — Pending Bitcoin confirmation — submitted 2026-12-26 21:25 UTC (calendars: https://alice.btc.calendar.opentimestamps.org, https://bob.btc.calendar.opentimestamps.org, https://btc.calendar.catallaxy.com, https://finney.calendar.eternitywall.com).
+- OpenTimestamps (.ots): SHA256SUMS.txt.ots certifies SHA256SUMS.txt (SHA-256 b3b325054af11ee264ab03a400f9ee1d47b64225bfdf4decffe7a3dc9ba43b5f) — Confirmed in Bitcoin block #981746 at 2026-12-26 22:34:42 UTC (block 000000000000000000014ca46334548e1dc651f542897449d48179e0ba4a69db).
+- OpenTimestamps (.ots): cubic_blue_phases_beat_one_dimensional_states_v1.pdf.ots certifies cubic_blue_phases_beat_one_dimensional_states_v1.pdf (SHA-256 10ecfad13bea2e8973144c777d2edd5a9185796a526e75642acdc0ce3765a545) — Confirmed in Bitcoin block #981746 at 2026-12-26 22:34:42 UTC (block 000000000000000000014ca46334548e1dc651f542897449d48179e0ba4a69db).
 
 Public Links & Third-Party Web Archives
 ---------------------------------------

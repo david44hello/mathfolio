@@ -9,7 +9,7 @@ Only 32-byte SHA-256 hashes left the author's workstation to obtain these proofs
 - **Proof Package Generated:** `2026-12-27 11:05:29 UTC`
 - **Manifest (`SHA256SUMS.txt`) SHA-256:** `80b8730244b6db072267ec81f0ec0f1800ff0690fe18a26cc51b3e2bb95ca78c`
 - **RFC 3161 Trusted Timestamp (Instant UTC):** **VERIFIED — 2026-12-27 11:05:22 UTC** (signed by DigiCert, serial `0x23BF87408130260B64AD2EE569E8B363`; verified locally with OpenSSL against system CA root bundle)
-- **OpenTimestamps (Bitcoin Blockchain):** **Pending Bitcoin confirmation — submitted 2026-12-27 11:05 UTC** (4 public Bitcoin calendar(s) committed; Bitcoin block inclusion typically completes in 1–2 hours; not yet Bitcoin-confirmed)
+- **OpenTimestamps (Bitcoin Blockchain):** **Confirmed in Bitcoin block #981830 at 2026-12-27 12:07:45 UTC** (block hash `000000000000000000007a35f40823e5085707b18c5419bd88584d108026b135`; cryptographically verified merkle root)
 
 ## Certified Files & Exact SHA-256 Fingerprints
 | File | Size (bytes) | SHA-256 |
@@ -21,8 +21,8 @@ Only 32-byte SHA-256 hashes left the author's workstation to obtain these proofs
 ## Cryptographic Proof Files in This Folder
 - **RFC 3161 (`.tsr`):** `SHA256SUMS.txt.tsr` certifies `SHA256SUMS.txt` (SHA-256 `80b8730244b6db072267ec81f0ec0f1800ff0690fe18a26cc51b3e2bb95ca78c`) at **`2026-12-27 11:05:22 UTC`** via DigiCert (`http://timestamp.digicert.com`), status: **VERIFIED**.
 - **RFC 3161 (`.tsr`):** `ergodic_tube_entanglement_entropy_v1.pdf.tsr` certifies `ergodic_tube_entanglement_entropy_v1.pdf` (SHA-256 `3666dbd02f26b733d34c6c2930480ddc71b1decb65c9cc0ce96cb4199c7b1bf6`) at **`2026-12-27 11:05:22 UTC`** via DigiCert (`http://timestamp.digicert.com`), status: **VERIFIED**.
-- **OpenTimestamps (`.ots`):** `SHA256SUMS.txt.ots` certifies `SHA256SUMS.txt` (SHA-256 `80b8730244b6db072267ec81f0ec0f1800ff0690fe18a26cc51b3e2bb95ca78c`) — **Pending Bitcoin confirmation — submitted 2026-12-27 11:05 UTC** (calendars: `https://alice.btc.calendar.opentimestamps.org`, `https://bob.btc.calendar.opentimestamps.org`, `https://btc.calendar.catallaxy.com`, `https://finney.calendar.eternitywall.com`).
-- **OpenTimestamps (`.ots`):** `ergodic_tube_entanglement_entropy_v1.pdf.ots` certifies `ergodic_tube_entanglement_entropy_v1.pdf` (SHA-256 `3666dbd02f26b733d34c6c2930480ddc71b1decb65c9cc0ce96cb4199c7b1bf6`) — **Pending Bitcoin confirmation — submitted 2026-12-27 11:05 UTC** (calendars: `https://alice.btc.calendar.opentimestamps.org`, `https://bob.btc.calendar.opentimestamps.org`, `https://btc.calendar.catallaxy.com`, `https://finney.calendar.eternitywall.com`).
+- **OpenTimestamps (`.ots`):** `SHA256SUMS.txt.ots` certifies `SHA256SUMS.txt` (SHA-256 `80b8730244b6db072267ec81f0ec0f1800ff0690fe18a26cc51b3e2bb95ca78c`) — **Confirmed in Bitcoin block #981830 at `2026-12-27 12:07:45 UTC`** (block `000000000000000000007a35f40823e5085707b18c5419bd88584d108026b135`).
+- **OpenTimestamps (`.ots`):** `ergodic_tube_entanglement_entropy_v1.pdf.ots` certifies `ergodic_tube_entanglement_entropy_v1.pdf` (SHA-256 `3666dbd02f26b733d34c6c2930480ddc71b1decb65c9cc0ce96cb4199c7b1bf6`) — **Confirmed in Bitcoin block #981830 at `2026-12-27 12:07:45 UTC`** (block `000000000000000000007a35f40823e5085707b18c5419bd88584d108026b135`).
 
 ## Public Links & Third-Party Web Archives
 - **Zenodo:** https://doi.org/10.5281/zenodo.25683811

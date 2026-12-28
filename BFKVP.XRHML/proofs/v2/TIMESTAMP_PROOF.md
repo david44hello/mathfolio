@@ -9,7 +9,7 @@ Only 32-byte SHA-256 hashes left the author's workstation to obtain these proofs
 - **Proof Package Generated:** `2026-12-27 06:29:41 UTC`
 - **Manifest (`SHA256SUMS.txt`) SHA-256:** `801fde8d4a5478c71e1e042329cad34ed10c99c00a28393bcbcad978c6286ac7`
 - **RFC 3161 Trusted Timestamp (Instant UTC):** **VERIFIED — 2026-12-27 06:29:35 UTC** (signed by DigiCert, serial `0x84BF48015C488CD3AE5E0745B7BE1658`; verified locally with OpenSSL against system CA root bundle)
-- **OpenTimestamps (Bitcoin Blockchain):** **Pending Bitcoin confirmation — submitted 2026-12-27 06:29 UTC** (4 public Bitcoin calendar(s) committed; Bitcoin block inclusion typically completes in 1–2 hours; not yet Bitcoin-confirmed)
+- **OpenTimestamps (Bitcoin Blockchain):** **Confirmed in Bitcoin block #981802 at 2026-12-27 06:59:39 UTC** (block hash `000000000000000000006b774861c1062bc142dda6f87fac8aab99754bdb54fd`; cryptographically verified merkle root)
 
 ## Certified Files & Exact SHA-256 Fingerprints
 | File | Size (bytes) | SHA-256 |
@@ -21,8 +21,8 @@ Only 32-byte SHA-256 hashes left the author's workstation to obtain these proofs
 ## Cryptographic Proof Files in This Folder
 - **RFC 3161 (`.tsr`):** `SHA256SUMS.txt.tsr` certifies `SHA256SUMS.txt` (SHA-256 `801fde8d4a5478c71e1e042329cad34ed10c99c00a28393bcbcad978c6286ac7`) at **`2026-12-27 06:29:35 UTC`** via DigiCert (`http://timestamp.digicert.com`), status: **VERIFIED**.
 - **RFC 3161 (`.tsr`):** `even_log_concave_quadratic_variance_v2.pdf.tsr` certifies `even_log_concave_quadratic_variance_v2.pdf` (SHA-256 `30872bf3417d4a5881f64c800186318dbf37b79b17048cf55768e591efa3c64f`) at **`2026-12-27 06:29:35 UTC`** via DigiCert (`http://timestamp.digicert.com`), status: **VERIFIED**.
-- **OpenTimestamps (`.ots`):** `SHA256SUMS.txt.ots` certifies `SHA256SUMS.txt` (SHA-256 `801fde8d4a5478c71e1e042329cad34ed10c99c00a28393bcbcad978c6286ac7`) — **Pending Bitcoin confirmation — submitted 2026-12-27 06:29 UTC** (calendars: `https://alice.btc.calendar.opentimestamps.org`, `https://bob.btc.calendar.opentimestamps.org`, `https://btc.calendar.catallaxy.com`, `https://finney.calendar.eternitywall.com`).
-- **OpenTimestamps (`.ots`):** `even_log_concave_quadratic_variance_v2.pdf.ots` certifies `even_log_concave_quadratic_variance_v2.pdf` (SHA-256 `30872bf3417d4a5881f64c800186318dbf37b79b17048cf55768e591efa3c64f`) — **Pending Bitcoin confirmation — submitted 2026-12-27 06:29 UTC** (calendars: `https://alice.btc.calendar.opentimestamps.org`, `https://bob.btc.calendar.opentimestamps.org`, `https://btc.calendar.catallaxy.com`, `https://finney.calendar.eternitywall.com`).
+- **OpenTimestamps (`.ots`):** `SHA256SUMS.txt.ots` certifies `SHA256SUMS.txt` (SHA-256 `801fde8d4a5478c71e1e042329cad34ed10c99c00a28393bcbcad978c6286ac7`) — **Confirmed in Bitcoin block #981802 at `2026-12-27 06:59:39 UTC`** (block `000000000000000000006b774861c1062bc142dda6f87fac8aab99754bdb54fd`).
+- **OpenTimestamps (`.ots`):** `even_log_concave_quadratic_variance_v2.pdf.ots` certifies `even_log_concave_quadratic_variance_v2.pdf` (SHA-256 `30872bf3417d4a5881f64c800186318dbf37b79b17048cf55768e591efa3c64f`) — **Confirmed in Bitcoin block #981802 at `2026-12-27 06:59:39 UTC`** (block `000000000000000000006b774861c1062bc142dda6f87fac8aab99754bdb54fd`).
 
 ## Public Links & Third-Party Web Archives
 - **GitHub:** https://github.com/david44hello/paper_even_log_concave_quadratic_variance/releases/tag/v2

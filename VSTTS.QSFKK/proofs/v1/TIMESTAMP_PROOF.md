@@ -9,7 +9,7 @@ Only 32-byte SHA-256 hashes left the author's workstation to obtain these proofs
 - **Proof Package Generated:** `2026-12-25 13:05:26 UTC`
 - **Manifest (`SHA256SUMS.txt`) SHA-256:** `c5a4e945d7fc46b9db83e2f5e09b03a58eff6889e31363e5c41c479d6b1f2266`
 - **RFC 3161 Trusted Timestamp (Instant UTC):** **VERIFIED — 2026-12-25 13:05:20 UTC** (signed by DigiCert, serial `0x2AA6C404A433F00D35D8406D479116C1`; verified locally with OpenSSL against system CA root bundle)
-- **OpenTimestamps (Bitcoin Blockchain):** **Pending Bitcoin confirmation — submitted 2026-12-25 13:05 UTC** (4 public Bitcoin calendar(s) committed; Bitcoin block inclusion typically completes in 1–2 hours; not yet Bitcoin-confirmed)
+- **OpenTimestamps (Bitcoin Blockchain):** **Confirmed in Bitcoin block #981555 at 2026-12-25 13:26:39 UTC** (block hash `000000000000000000017a86ce5570dbcb9f56593187ef798ecec0ce8b2bf43d`; cryptographically verified merkle root)
 
 ## Certified Files & Exact SHA-256 Fingerprints
 | File | Size (bytes) | SHA-256 |
@@ -21,8 +21,8 @@ Only 32-byte SHA-256 hashes left the author's workstation to obtain these proofs
 ## Cryptographic Proof Files in This Folder
 - **RFC 3161 (`.tsr`):** `SHA256SUMS.txt.tsr` certifies `SHA256SUMS.txt` (SHA-256 `c5a4e945d7fc46b9db83e2f5e09b03a58eff6889e31363e5c41c479d6b1f2266`) at **`2026-12-25 13:05:20 UTC`** via DigiCert (`http://timestamp.digicert.com`), status: **VERIFIED**.
 - **RFC 3161 (`.tsr`):** `bugeaud_padic_logarithms_v1.pdf.tsr` certifies `bugeaud_padic_logarithms_v1.pdf` (SHA-256 `44316b9c13329b5d9ea081d20f78bafb78e3bd282005185f1bcb3c0da1387ab2`) at **`2026-12-25 13:05:20 UTC`** via DigiCert (`http://timestamp.digicert.com`), status: **VERIFIED**.
-- **OpenTimestamps (`.ots`):** `SHA256SUMS.txt.ots` certifies `SHA256SUMS.txt` (SHA-256 `c5a4e945d7fc46b9db83e2f5e09b03a58eff6889e31363e5c41c479d6b1f2266`) — **Pending Bitcoin confirmation — submitted 2026-12-25 13:05 UTC** (calendars: `https://alice.btc.calendar.opentimestamps.org`, `https://bob.btc.calendar.opentimestamps.org`, `https://btc.calendar.catallaxy.com`, `https://finney.calendar.eternitywall.com`).
-- **OpenTimestamps (`.ots`):** `bugeaud_padic_logarithms_v1.pdf.ots` certifies `bugeaud_padic_logarithms_v1.pdf` (SHA-256 `44316b9c13329b5d9ea081d20f78bafb78e3bd282005185f1bcb3c0da1387ab2`) — **Pending Bitcoin confirmation — submitted 2026-12-25 13:05 UTC** (calendars: `https://alice.btc.calendar.opentimestamps.org`, `https://bob.btc.calendar.opentimestamps.org`, `https://btc.calendar.catallaxy.com`, `https://finney.calendar.eternitywall.com`).
+- **OpenTimestamps (`.ots`):** `SHA256SUMS.txt.ots` certifies `SHA256SUMS.txt` (SHA-256 `c5a4e945d7fc46b9db83e2f5e09b03a58eff6889e31363e5c41c479d6b1f2266`) — **Confirmed in Bitcoin block #981555 at `2026-12-25 13:26:39 UTC`** (block `000000000000000000017a86ce5570dbcb9f56593187ef798ecec0ce8b2bf43d`).
+- **OpenTimestamps (`.ots`):** `bugeaud_padic_logarithms_v1.pdf.ots` certifies `bugeaud_padic_logarithms_v1.pdf` (SHA-256 `44316b9c13329b5d9ea081d20f78bafb78e3bd282005185f1bcb3c0da1387ab2`) — **Confirmed in Bitcoin block #981555 at `2026-12-25 13:26:39 UTC`** (block `000000000000000000017a86ce5570dbcb9f56593187ef798ecec0ce8b2bf43d`).
 
 ## Public Links & Third-Party Web Archives
 - **Zenodo:** https://doi.org/10.5281/zenodo.25629747

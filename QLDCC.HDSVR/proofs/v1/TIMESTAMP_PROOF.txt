@@ -11,7 +11,7 @@ Timestamp Status at a Glance
 - Proof Package Generated: 2026-12-27 02:59:34 UTC
 - Manifest (SHA256SUMS.txt) SHA-256: 3626d4bbaf2d6773d7f786eb8a69aa37e62c2073721d029c49779a94c25acfdb
 - RFC 3161 Trusted Timestamp (Instant UTC): VERIFIED — 2026-12-27 02:59:27 UTC (signed by DigiCert, serial 0x4498F7B894EB56352E86511780303B6F; verified locally with OpenSSL against system CA root bundle)
-- OpenTimestamps (Bitcoin Blockchain): Pending Bitcoin confirmation — submitted 2026-12-27 02:59 UTC (4 public Bitcoin calendar(s) committed; Bitcoin block inclusion typically completes in 1–2 hours; not yet Bitcoin-confirmed)
+- OpenTimestamps (Bitcoin Blockchain): Confirmed in Bitcoin block #981784 at 2026-12-27 03:17:11 UTC (block hash 000000000000000000007577efec5d7d2ac2a1c3c5c4bd7319b4d3f1274d8cca; cryptographically verified merkle root)
 
 Certified Files & Exact SHA-256 Fingerprints
 --------------------------------------------
@@ -24,8 +24,8 @@ Cryptographic Proof Files in This Folder
 ----------------------------------------
 - RFC 3161 (.tsr): SHA256SUMS.txt.tsr certifies SHA256SUMS.txt (SHA-256 3626d4bbaf2d6773d7f786eb8a69aa37e62c2073721d029c49779a94c25acfdb) at 2026-12-27 02:59:27 UTC via DigiCert (http://timestamp.digicert.com), status: VERIFIED.
 - RFC 3161 (.tsr): coherent_phase_separation_in_finite_solids_v1.pdf.tsr certifies coherent_phase_separation_in_finite_solids_v1.pdf (SHA-256 e60f0d87eab3ca92847bbb77a619d712ce18a3fc05f4852cbf6f4d6d306bcdce) at 2026-12-27 02:59:27 UTC via DigiCert (http://timestamp.digicert.com), status: VERIFIED.
-- OpenTimestamps (.ots): SHA256SUMS.txt.ots certifies SHA256SUMS.txt (SHA-256 3626d4bbaf2d6773d7f786eb8a69aa37e62c2073721d029c49779a94c25acfdb) — Pending Bitcoin confirmation — submitted 2026-12-27 02:59 UTC (calendars: https://alice.btc.calendar.opentimestamps.org, https://bob.btc.calendar.opentimestamps.org, https://btc.calendar.catallaxy.com, https://finney.calendar.eternitywall.com).
-- OpenTimestamps (.ots): coherent_phase_separation_in_finite_solids_v1.pdf.ots certifies coherent_phase_separation_in_finite_solids_v1.pdf (SHA-256 e60f0d87eab3ca92847bbb77a619d712ce18a3fc05f4852cbf6f4d6d306bcdce) — Pending Bitcoin confirmation — submitted 2026-12-27 02:59 UTC (calendars: https://alice.btc.calendar.opentimestamps.org, https://bob.btc.calendar.opentimestamps.org, https://btc.calendar.catallaxy.com, https://finney.calendar.eternitywall.com).
+- OpenTimestamps (.ots): SHA256SUMS.txt.ots certifies SHA256SUMS.txt (SHA-256 3626d4bbaf2d6773d7f786eb8a69aa37e62c2073721d029c49779a94c25acfdb) — Confirmed in Bitcoin block #981784 at 2026-12-27 03:17:11 UTC (block 000000000000000000007577efec5d7d2ac2a1c3c5c4bd7319b4d3f1274d8cca).
+- OpenTimestamps (.ots): coherent_phase_separation_in_finite_solids_v1.pdf.ots certifies coherent_phase_separation_in_finite_solids_v1.pdf (SHA-256 e60f0d87eab3ca92847bbb77a619d712ce18a3fc05f4852cbf6f4d6d306bcdce) — Confirmed in Bitcoin block #981784 at 2026-12-27 03:17:11 UTC (block 000000000000000000007577efec5d7d2ac2a1c3c5c4bd7319b4d3f1274d8cca).
 
 Public Links & Third-Party Web Archives
 ---------------------------------------

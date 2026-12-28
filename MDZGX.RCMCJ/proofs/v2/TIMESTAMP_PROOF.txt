@@ -11,7 +11,7 @@ Timestamp Status at a Glance
 - Proof Package Generated: 2026-12-27 10:40:30 UTC
 - Manifest (SHA256SUMS.txt) SHA-256: 5cbdf89b745f4c03114142f66ab4f78eb6484c90edc61f9b40e46ddeb88103b5
 - RFC 3161 Trusted Timestamp (Instant UTC): VERIFIED — 2026-12-27 10:40:29 UTC (signed by DigiCert, serial 0xE980811CBDF0FAFCE4D65C43078E2CFD; verified locally with OpenSSL against system CA root bundle)
-- OpenTimestamps (Bitcoin Blockchain): Pending Bitcoin confirmation — submitted 2026-12-27 10:40 UTC (4 public Bitcoin calendar(s) committed; Bitcoin block inclusion typically completes in 1–2 hours; not yet Bitcoin-confirmed)
+- OpenTimestamps (Bitcoin Blockchain): Confirmed in Bitcoin block #981826 at 2026-12-27 11:03:56 UTC (block hash 00000000000000000000b43566e6cbb30c4d3144118216b0c4ca80491eed3cfd; cryptographically verified merkle root)
 
 Certified Files & Exact SHA-256 Fingerprints
 --------------------------------------------
@@ -24,8 +24,8 @@ Cryptographic Proof Files in This Folder
 ----------------------------------------
 - RFC 3161 (.tsr): SHA256SUMS.txt.tsr certifies SHA256SUMS.txt (SHA-256 5cbdf89b745f4c03114142f66ab4f78eb6484c90edc61f9b40e46ddeb88103b5) at 2026-12-27 10:40:29 UTC via DigiCert (http://timestamp.digicert.com), status: VERIFIED.
 - RFC 3161 (.tsr): navier_stokes_double_exponential_v2.pdf.tsr certifies navier_stokes_double_exponential_v2.pdf (SHA-256 5389e81712ceef0f6dfd0c5395e6401b481dae977469938a5253441d48df94df) at 2026-12-27 10:40:29 UTC via DigiCert (http://timestamp.digicert.com), status: VERIFIED.
-- OpenTimestamps (.ots): SHA256SUMS.txt.ots certifies SHA256SUMS.txt (SHA-256 5cbdf89b745f4c03114142f66ab4f78eb6484c90edc61f9b40e46ddeb88103b5) — Pending Bitcoin confirmation — submitted 2026-12-27 10:40 UTC (calendars: https://alice.btc.calendar.opentimestamps.org, https://bob.btc.calendar.opentimestamps.org, https://btc.calendar.catallaxy.com, https://finney.calendar.eternitywall.com).
-- OpenTimestamps (.ots): navier_stokes_double_exponential_v2.pdf.ots certifies navier_stokes_double_exponential_v2.pdf (SHA-256 5389e81712ceef0f6dfd0c5395e6401b481dae977469938a5253441d48df94df) — Pending Bitcoin confirmation — submitted 2026-12-27 10:40 UTC (calendars: https://alice.btc.calendar.opentimestamps.org, https://bob.btc.calendar.opentimestamps.org, https://btc.calendar.catallaxy.com, https://finney.calendar.eternitywall.com).
+- OpenTimestamps (.ots): SHA256SUMS.txt.ots certifies SHA256SUMS.txt (SHA-256 5cbdf89b745f4c03114142f66ab4f78eb6484c90edc61f9b40e46ddeb88103b5) — Confirmed in Bitcoin block #981826 at 2026-12-27 11:03:56 UTC (block 00000000000000000000b43566e6cbb30c4d3144118216b0c4ca80491eed3cfd).
+- OpenTimestamps (.ots): navier_stokes_double_exponential_v2.pdf.ots certifies navier_stokes_double_exponential_v2.pdf (SHA-256 5389e81712ceef0f6dfd0c5395e6401b481dae977469938a5253441d48df94df) — Confirmed in Bitcoin block #981826 at 2026-12-27 11:03:56 UTC (block 00000000000000000000b43566e6cbb30c4d3144118216b0c4ca80491eed3cfd).
 
 Public Links & Third-Party Web Archives
 ---------------------------------------

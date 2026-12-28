@@ -11,7 +11,7 @@ Timestamp Status at a Glance
 - Proof Package Generated: 2026-12-27 04:55:40 UTC
 - Manifest (SHA256SUMS.txt) SHA-256: 54766058befd77655b438574997d033adf1f375ef00dd35b4ac2e953930d68e1
 - RFC 3161 Trusted Timestamp (Instant UTC): VERIFIED — 2026-12-27 04:55:20 UTC (signed by DigiCert, serial 0xEF16888478312B246C0AB0772B42FA1F; verified locally with OpenSSL against system CA root bundle)
-- OpenTimestamps (Bitcoin Blockchain): Pending Bitcoin confirmation — submitted 2026-12-27 04:55 UTC (4 public Bitcoin calendar(s) committed; Bitcoin block inclusion typically completes in 1–2 hours; not yet Bitcoin-confirmed)
+- OpenTimestamps (Bitcoin Blockchain): Confirmed in Bitcoin block #981793 at 2026-12-27 05:11:33 UTC (block hash 0000000000000000000098aa73c79af2c6f98e63745925fbc1cb752d16e9ebd5; cryptographically verified merkle root)
 
 Certified Files & Exact SHA-256 Fingerprints
 --------------------------------------------
@@ -24,8 +24,8 @@ Cryptographic Proof Files in This Folder
 ----------------------------------------
 - RFC 3161 (.tsr): SHA256SUMS.txt.tsr certifies SHA256SUMS.txt (SHA-256 54766058befd77655b438574997d033adf1f375ef00dd35b4ac2e953930d68e1) at 2026-12-27 04:55:20 UTC via DigiCert (http://timestamp.digicert.com), status: VERIFIED.
 - RFC 3161 (.tsr): parallel_box_ellipsoid_sections_slicing_v1.pdf.tsr certifies parallel_box_ellipsoid_sections_slicing_v1.pdf (SHA-256 b790e3833e2c63de4514359defe965c6678ca72873cc15d2329e0fe49ee944ce) at 2026-12-27 04:55:20 UTC via DigiCert (http://timestamp.digicert.com), status: VERIFIED.
-- OpenTimestamps (.ots): SHA256SUMS.txt.ots certifies SHA256SUMS.txt (SHA-256 54766058befd77655b438574997d033adf1f375ef00dd35b4ac2e953930d68e1) — Pending Bitcoin confirmation — submitted 2026-12-27 04:55 UTC (calendars: https://alice.btc.calendar.opentimestamps.org, https://bob.btc.calendar.opentimestamps.org, https://btc.calendar.catallaxy.com, https://finney.calendar.eternitywall.com).
-- OpenTimestamps (.ots): parallel_box_ellipsoid_sections_slicing_v1.pdf.ots certifies parallel_box_ellipsoid_sections_slicing_v1.pdf (SHA-256 b790e3833e2c63de4514359defe965c6678ca72873cc15d2329e0fe49ee944ce) — Pending Bitcoin confirmation — submitted 2026-12-27 04:55 UTC (calendars: https://alice.btc.calendar.opentimestamps.org, https://bob.btc.calendar.opentimestamps.org, https://btc.calendar.catallaxy.com, https://finney.calendar.eternitywall.com).
+- OpenTimestamps (.ots): SHA256SUMS.txt.ots certifies SHA256SUMS.txt (SHA-256 54766058befd77655b438574997d033adf1f375ef00dd35b4ac2e953930d68e1) — Confirmed in Bitcoin block #981793 at 2026-12-27 05:11:33 UTC (block 0000000000000000000098aa73c79af2c6f98e63745925fbc1cb752d16e9ebd5).
+- OpenTimestamps (.ots): parallel_box_ellipsoid_sections_slicing_v1.pdf.ots certifies parallel_box_ellipsoid_sections_slicing_v1.pdf (SHA-256 b790e3833e2c63de4514359defe965c6678ca72873cc15d2329e0fe49ee944ce) — Confirmed in Bitcoin block #981793 at 2026-12-27 05:11:33 UTC (block 0000000000000000000098aa73c79af2c6f98e63745925fbc1cb752d16e9ebd5).
 
 Public Links & Third-Party Web Archives
 ---------------------------------------
