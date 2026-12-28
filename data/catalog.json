@@ -1,7 +1,7 @@
 {
   "site_name": "MathPreprints",
   "domain": "mathpreprints.org",
-  "generated_utc": "2026-12-28T21:45:59Z",
+  "generated_utc": "2026-12-28T21:57:58Z",
   "users": [
     {
       "username": "davegoel",
@@ -9,7 +9,7 @@
       "orcid": "0009-0008-7568-1943",
       "affiliation": "Independent",
       "hosting_mode": "hosted",
-      "paper_count": 582,
+      "paper_count": 583,
       "profile_path": "/u/davegoel/",
       "scholar_url": "https://scholar.google.com/citations?user=9O2t-MoAAAAJ",
       "arxiv_url": "https://arxiv.org/a/goel_d_2.html",
@@ -37,8 +37,173 @@
       "external_works": []
     }
   ],
-  "paper_count": 582,
+  "paper_count": 583,
   "papers": [
+    {
+      "master_id": "FJRBL.VWZTM",
+      "user": "davegoel",
+      "lifecycle_state": "ACTIVE",
+      "author": "Dave Goel",
+      "authors": [
+        {
+          "name": "Dave Goel",
+          "orcid": "0009-0008-7568-1943",
+          "handle": "davegoel"
+        }
+      ],
+      "orcid": "0009-0008-7568-1943",
+      "title": "No Uniform Axisymmetric Conductor Can Sustain an Axial Magnetic Dipole Without a Minimum Product of Flow and Field Asymmetry",
+      "abstract": "Cowling proved in 1933 that the motion of a conducting fluid cannot maintain a magnetic field that is symmetric about an axis. How far from symmetric must a maintained field be? We consider an incompressible flow in an axisymmetric conductor with uniform magnetic diffusivity and an insulating exterior. We prove that an axial dipole can be maintained only if the product of the non-axisymmetric velocity, in the maximum norm, and the root mean square of the non-axisymmetric field is at least an explicit multiple of the dipole measured outside. This holds for every axisymmetric circulation and every differential rotation. If the fluid is viscous and its non-axisymmetric motion either sticks to the boundary or slips freely without net equatorial angular momentum, then a steady dynamo with a nonzero axisymmetric poloidal field dissipates more power than the least Ohmic dissipation compatible with any finite set of its axisymmetric external multipoles, and we bound the excess from below. We prove four further results, under the hypotheses stated in the theorems. (1) For finitely many prescribed external multipoles, we find the least Ohmic dissipation: in closed form for balls and spherical shells whose conductivity depends only on the radius, and for the dipole of a homogeneous triaxial ellipsoid; and as a finite quadratic form for variable conductivity in general bodies. This extends results of Parker (1972) and Gubbins (1975) for the homogeneous ball. (2) In spherical shells whose diffusivity depends on the radius, the radial velocity limits the poloidal energy relative to the magnetic energy in the fluid, whatever the toroidal flow is, if the product of the radial velocity and the gradient of the diffusivity is small enough. For uniform diffusivity, we bound the axisymmetric toroidal energy that differential rotation alone can maintain. (3) In bodies of any shape with variable, possibly unbounded conductivity, every dynamo whose Ohmic dissipation has an infinite integral over time satisfies a family of lower bounds for conductivity-weighted norms of the velocity, with the constant of the sharp Sobolev inequality. (4) In a spherical shell with purely zonal flow...",
+      "category": "Magnetohydrodynamics / Planetary & Astrophysical Physics / Mathematical Physics",
+      "discipline": "Physics & Science",
+      "latest_version": "MV1",
+      "version_count": 1,
+      "first_date": "2026-12-28T21:55:13Z",
+      "latest_date": "2026-12-28T21:55:13Z",
+      "published_date": "2026-12-28",
+      "pdf_url": "https://mathpreprints.org/FJRBL.VWZTM/v1.pdf",
+      "versions": [
+        {
+          "orig_version": "v1",
+          "version": "MV1",
+          "earliest_utc": "2026-12-28 21:55 UTC",
+          "earliest_utc_iso": "2026-12-28T21:55:13Z",
+          "earliest_source": "Zenodo",
+          "date": "2026-12-28",
+          "pdf_url": "https://mathpreprints.org/FJRBL.VWZTM/v1.pdf",
+          "lean4": false,
+          "lean4_status": "none",
+          "lean4_url": "",
+          "note": "",
+          "zenodo_record_id": "25730286",
+          "zenodo_url": "https://zenodo.org/records/25730286",
+          "github_tag": "",
+          "github_tag_url": "https://github.com/david44hello/paper_axial_dipole_dynamo_bounds",
+          "hexagon_status": "NONE",
+          "palomar_id": "",
+          "platforms": {
+            "mathfolio": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://mathpreprints.org/FJRBL.VWZTM/mv1/",
+              "utc": "2026-12-28 21:57 UTC",
+              "has_pdf": true
+            },
+            "github": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://github.com/david44hello/paper_axial_dipole_dynamo_bounds",
+              "tag": "",
+              "utc": ""
+            },
+            "zenodo": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://zenodo.org/records/25730286",
+              "record_id": "25730286",
+              "doi": "10.5281/zenodo.25730286",
+              "version": "v1",
+              "utc": "2026-12-28 21:55 UTC"
+            },
+            "hexagon": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "version": "",
+              "utc": ""
+            },
+            "palomar": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "utc": ""
+            }
+          },
+          "version_slug": "mv1",
+          "authors": [
+            {
+              "name": "Dave Goel",
+              "orcid": "0009-0008-7568-1943",
+              "handle": "davegoel"
+            }
+          ],
+          "pdf_sha256": "bca09fc4e4e23939af26040cd5518d413be50b58014d666018c9b494a9570016",
+          "pdf_bytes": 901101,
+          "proofs": {
+            "has_proofs": true,
+            "sha256sums_url": "https://mathpreprints.org/FJRBL.VWZTM/proofs/v1/SHA256SUMS.txt",
+            "tsr_url": "https://mathpreprints.org/FJRBL.VWZTM/proofs/v1/axial_dipole_dynamo_bounds_v1.pdf.tsr",
+            "tsr_sums_url": "https://mathpreprints.org/FJRBL.VWZTM/proofs/v1/SHA256SUMS.txt.tsr",
+            "ots_url": "https://mathpreprints.org/FJRBL.VWZTM/proofs/v1/axial_dipole_dynamo_bounds_v1.pdf.ots",
+            "ots_sums_url": "https://mathpreprints.org/FJRBL.VWZTM/proofs/v1/SHA256SUMS.txt.ots",
+            "proof_doc_url": "https://mathpreprints.org/FJRBL.VWZTM/proofs/v1/TIMESTAMP_PROOF.md",
+            "github_timestamps_url": "https://github.com/david44hello/paper_axial_dipole_dynamo_bounds/tree/main/timestamps/v1",
+            "files": [
+              "SHA256SUMS.txt",
+              "SHA256SUMS.txt.ots",
+              "SHA256SUMS.txt.tsr",
+              "TIMESTAMP_PROOF.md",
+              "TIMESTAMP_PROOF.txt",
+              "axial_dipole_dynamo_bounds_v1.pdf.ots",
+              "axial_dipole_dynamo_bounds_v1.pdf.tsr"
+            ]
+          }
+        }
+      ],
+      "mirrors": {
+        "master": {
+          "version": "MV1",
+          "url": "https://mathfolio.org/FJRBL.VWZTM",
+          "status": "Master",
+          "pdf_url": "https://mathpreprints.org/FJRBL.VWZTM/v1.pdf"
+        },
+        "zenodo": {
+          "version": "MV1",
+          "doi": "10.5281/zenodo.25730285",
+          "record_id": "25730286",
+          "url": "https://doi.org/10.5281/zenodo.25730285",
+          "status": "Live (MV1)"
+        },
+        "github": {
+          "repo": "david44hello/paper_axial_dipole_dynamo_bounds",
+          "version": "MV1",
+          "tag": "MV1",
+          "url": "https://github.com/david44hello/paper_axial_dipole_dynamo_bounds",
+          "status": "Live (MV1)"
+        },
+        "hexagon": {
+          "id": "",
+          "version": "",
+          "url": "",
+          "status": "Not on Hexagon"
+        },
+        "palomar": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "arxiv": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "lean4": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "summary": "",
+          "url": ""
+        },
+        "lean": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "url": ""
+        }
+      }
+    },
     {
       "master_id": "KWRDJ.KHLNT",
       "user": "davegoel",
