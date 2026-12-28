@@ -1,7 +1,7 @@
 {
   "site_name": "MathPreprints",
   "domain": "mathpreprints.org",
-  "generated_utc": "2026-12-28T13:40:57Z",
+  "generated_utc": "2026-12-28T13:46:12Z",
   "users": [
     {
       "username": "davegoel",
@@ -10853,7 +10853,7 @@
           "zenodo_url": "",
           "github_tag": "v2",
           "github_tag_url": "https://github.com/david44hello/paper_growing_gap_convex_domains/tree/v2",
-          "hexagon_status": "NONE",
+          "hexagon_status": "QUEUED",
           "palomar_id": "",
           "platforms": {
             "mathfolio": {
@@ -10881,7 +10881,7 @@
             },
             "hexagon": {
               "present": false,
-              "status": "NONE",
+              "status": "QUEUED",
               "url": "",
               "id": "",
               "version": "",
@@ -10932,7 +10932,7 @@
           "earliest_utc_iso": "2026-12-26T16:35:44Z",
           "earliest_source": "Zenodo",
           "date": "2026-12-26",
-          "pdf_url": "https://mathpreprints.org/JMRZQ.SLGXT/v1.pdf",
+          "pdf_url": "https://zenodo.org/records/25661362/files/growing_gap_convex_domains_v1.pdf",
           "lean4": false,
           "lean4_status": "none",
           "note": "",
@@ -32745,13 +32745,100 @@
       "abstract": "We consider the Hubbard model with nearest-neighbor hopping on the square and on the simple cubic lattice, in the thermodynamic limit, at a fixed large repulsion U. The hopping amplitude is one. Emery, Kivelson and Lin argued in 1990 that a lightly doped antiferromagnet separates into a phase without holes and a phase that is rich in holes. We prove this for the Hubbard model up to an energy that is smaller than every power of 1/U. Let e_U(δ) be the energy per site at the hole density δ, minus the one at half filling and minus the lowest kinetic energy -2d of each hole, where d is 2 or 3. There is a constant ρ_*, given explicitly in terms of the ground state energy of the undoped antiferromagnet, such that for every ν > 0 and every fixed U ≥ U_ν we have |e_U(δ) - m_U δ| ≤ exp(-U^(1/12)) for all 0 ≤ δ ≤ (1-ν) ρ_* (4/U)^(d/(d+2)), with one number m_U. In the ground states at these densities the expected fraction of the cubes that are neither almost empty of holes nor have at least nearly the density ρ_* (4/U)^(d/(d+2)) is small, for suitable divisions into cubes, also with sides much larger than every power of U. For the proof we use the quasi-local unitary of Abanin, De Roeck, Ho and Huveneers, which removes the virtual pairs of an empty and a doubly occupied site up to a very small remainder. What is left is the t-J model with a small perturbation that conserves the number of the holes. We show that for every small perturbation of this kind the energy is exactly an affine function of the density on the interval. For the t-J model itself this was proved in two companion papers. This work was done with the assistance of AI tools under the author's supervision and steer; the author takes full responsibility for all contents.",
       "category": "Mathematics",
       "discipline": "Mathematics",
-      "latest_version": "MV1",
-      "version_count": 1,
+      "latest_version": "MV2",
+      "version_count": 2,
       "first_date": "2026-12-24T10:15:15Z",
-      "latest_date": "2026-12-24T10:15:15Z",
+      "latest_date": "2026-12-28T13:45:28Z",
       "published_date": "2026-12-24",
-      "pdf_url": "https://mathpreprints.org/NJZLV.TZQDW/v1.pdf",
+      "pdf_url": "https://mathpreprints.org/NJZLV.TZQDW/v2.pdf",
       "versions": [
+        {
+          "orig_version": "v2",
+          "version": "MV2",
+          "earliest_utc": "2026-12-28 13:45 UTC",
+          "earliest_utc_iso": "2026-12-28T13:45:28Z",
+          "earliest_source": "MathPreprints",
+          "date": "2026-12-28",
+          "pdf_url": "https://mathpreprints.org/NJZLV.TZQDW/v2.pdf",
+          "lean4": true,
+          "lean4_status": "verified",
+          "note": "",
+          "zenodo_record_id": "",
+          "zenodo_url": "",
+          "github_tag": "v2",
+          "github_tag_url": "https://github.com/david44hello/paper_strong-repulsion-phase-separation-hubbard-model/tree/v2",
+          "hexagon_status": "NONE",
+          "palomar_id": "",
+          "platforms": {
+            "mathfolio": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://mathpreprints.org/NJZLV.TZQDW/mv2/",
+              "utc": "2026-12-28 13:45 UTC",
+              "has_pdf": true
+            },
+            "github": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://github.com/david44hello/paper_strong-repulsion-phase-separation-hubbard-model/tree/v2",
+              "tag": "v2",
+              "utc": ""
+            },
+            "zenodo": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "record_id": "",
+              "doi": "",
+              "version": "",
+              "utc": ""
+            },
+            "hexagon": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "version": "",
+              "utc": ""
+            },
+            "palomar": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "utc": ""
+            }
+          },
+          "version_slug": "mv2",
+          "authors": [
+            {
+              "name": "Dave Goel",
+              "orcid": "0009-0008-7568-1943",
+              "handle": "davegoel"
+            }
+          ],
+          "pdf_sha256": "593b32fdce6a445f4fc8056bd7d0bfc6e884bc541ac14314dfe22d3c742cad0e",
+          "pdf_bytes": 472879,
+          "proofs": {
+            "has_proofs": true,
+            "sha256sums_url": "https://mathpreprints.org/NJZLV.TZQDW/proofs/v2/SHA256SUMS.txt",
+            "tsr_url": "https://mathpreprints.org/NJZLV.TZQDW/proofs/v2/strong_repulsion_hubbard_model_v2.pdf.tsr",
+            "tsr_sums_url": "https://mathpreprints.org/NJZLV.TZQDW/proofs/v2/SHA256SUMS.txt.tsr",
+            "ots_url": "https://mathpreprints.org/NJZLV.TZQDW/proofs/v2/strong_repulsion_hubbard_model_v2.pdf.ots",
+            "ots_sums_url": "https://mathpreprints.org/NJZLV.TZQDW/proofs/v2/SHA256SUMS.txt.ots",
+            "proof_doc_url": "https://mathpreprints.org/NJZLV.TZQDW/proofs/v2/TIMESTAMP_PROOF.md",
+            "github_timestamps_url": "https://github.com/david44hello/paper_strong-repulsion-phase-separation-hubbard-model/tree/main/timestamps/v2",
+            "files": [
+              "SHA256SUMS.txt",
+              "SHA256SUMS.txt.ots",
+              "SHA256SUMS.txt.tsr",
+              "TIMESTAMP_PROOF.md",
+              "TIMESTAMP_PROOF.txt",
+              "strong_repulsion_hubbard_model_v2.pdf.ots",
+              "strong_repulsion_hubbard_model_v2.pdf.tsr"
+            ]
+          }
+        },
         {
           "orig_version": "v1",
           "version": "MV1",
@@ -32842,10 +32929,10 @@
       ],
       "mirrors": {
         "master": {
-          "version": "MV1",
+          "version": "MV2",
           "url": "https://mathfolio.org/NJZLV.TZQDW",
           "status": "Master",
-          "pdf_url": "https://mathpreprints.org/NJZLV.TZQDW/v1.pdf"
+          "pdf_url": "https://mathpreprints.org/NJZLV.TZQDW/v2.pdf"
         },
         "zenodo": {
           "version": "MV1",
@@ -32856,10 +32943,10 @@
         },
         "github": {
           "repo": "david44hello/paper_strong-repulsion-phase-separation-hubbard-model",
-          "version": "MV1",
-          "tag": "MV1",
+          "version": "MV2",
+          "tag": "v2",
           "url": "https://github.com/david44hello/paper_strong-repulsion-phase-separation-hubbard-model",
-          "status": "Live (MV1)"
+          "status": "Live (MV2)"
         },
         "hexagon": {
           "id": "",
@@ -32878,17 +32965,17 @@
           "status": ""
         },
         "lean4": {
-          "status": "NONE",
-          "verified": false,
-          "label": "",
-          "summary": "",
-          "url": ""
+          "status": "VERIFIED",
+          "verified": true,
+          "label": "Lean 4",
+          "summary": "Lean 4 verified (4 checked statements)",
+          "url": "https://github.com/david44hello/paper_strong-repulsion-phase-separation-hubbard-model"
         },
         "lean": {
-          "status": "NONE",
-          "verified": false,
-          "label": "",
-          "url": ""
+          "status": "VERIFIED",
+          "verified": true,
+          "label": "Lean 4 verified (4 checked statements)",
+          "url": "https://github.com/david44hello/paper_strong-repulsion-phase-separation-hubbard-model"
         }
       }
     },
