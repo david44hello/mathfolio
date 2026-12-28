@@ -1,7 +1,7 @@
 {
   "site_name": "MathPreprints",
   "domain": "mathpreprints.org",
-  "generated_utc": "2026-12-28T13:01:26Z",
+  "generated_utc": "2026-12-28T13:18:49Z",
   "users": [
     {
       "username": "davegoel",
@@ -872,17 +872,104 @@
         }
       ],
       "orcid": "0009-0008-7568-1943",
-      "title": "The k-Plane Visibility Conjecture Holds for Compact Sets of Packing Dimension at Most n-k+2",
-      "abstract": "For a compact set K ⊂ ℝⁿ and a k-dimensional linear subspace V, let S_V(K) be the set of points x ∈ K for which the affine plane x + V meets K only at x. The k-plane visibility conjecture says that, for 2 ≤ k < n, the Hausdorff dimension of S_V(K) is at most n − k + 1 for almost every V. We prove it for every compact set K of packing dimension at most n − k + 2. More precisely, for all 1 ≤ k < n and every compact K we prove that dim_H S_V(K) ≤ (n − k + dim_P K)/2 for almost every V, where dim_P is the packing dimension. For arbitrary compact sets this contains the earlier general bound n − k/2. For every 3 ≤ k < n we improve that bound by a positive amount that depends only on n and k. For three-planes in ℝ⁵, where the conjectured bound is 3 and the bound n − k/2 is 3.5, we obtain 3.492 for every compact set. For compact sets of larger packing dimension, the conjecture remains open in general. This work was done with the assistance of AI tools under the author's supervision and steer; the author takes full responsibility for all contents.",
+      "title": "The n-k+1 Dimension Bound for Singleton k-Plane Sections Holds for Every Compact Set of Packing Dimension at Most n-k+2",
+      "abstract": "For a compact set K ⊂ ℝⁿ and a k-dimensional linear subspace V, let S_V(K) be the set of points x ∈ K for which the affine plane x + V meets K only at x. Yuming He, in private correspondence, recently conjectured that, for 2 ≤ k < n, the Hausdorff dimension of S_V(K) is at most n-k+1 for almost every V. We prove this conjecture for every compact set K of packing dimension at most n-k+2. More precisely, for all 1 ≤ k < n and every compact K we prove that dim_H S_V(K) ≤ (n-k + dim_P K)/2 for almost every V, where dim_P is the packing dimension. For arbitrary compact sets this contains the earlier general bound n-k/2. For every 3 ≤ k < n we improve that bound by a positive amount that depends only on n and k. For three-planes in ℝ⁵, where the conjectured bound is 3 and the bound n-k/2 is 3.5, we obtain 3.492 for every compact set. For compact sets of larger packing dimension, the conjecture remains open in general. This work was done with the assistance of AI tools under the author's supervision and steer; the author takes full responsibility for all contents (with machine-checked Lean 4 proofs linked where applicable).",
       "category": "Mathematics",
       "discipline": "Mathematics",
-      "latest_version": "MV1",
-      "version_count": 1,
+      "latest_version": "MV2",
+      "version_count": 2,
       "first_date": "2026-12-28T07:45:47Z",
-      "latest_date": "2026-12-28T07:45:47Z",
+      "latest_date": "2026-12-28T13:11:40Z",
       "published_date": "2026-12-28",
-      "pdf_url": "https://mathpreprints.org/WHRFG.JNCXG/v1.pdf",
+      "pdf_url": "https://mathpreprints.org/WHRFG.JNCXG/v2.pdf",
       "versions": [
+        {
+          "orig_version": "v2",
+          "version": "MV2",
+          "earliest_utc": "2026-12-28 13:11 UTC",
+          "earliest_utc_iso": "2026-12-28T13:11:40Z",
+          "earliest_source": "Zenodo",
+          "date": "2026-12-28",
+          "pdf_url": "https://mathpreprints.org/WHRFG.JNCXG/v2.pdf",
+          "lean4": true,
+          "lean4_status": "verified",
+          "note": "",
+          "zenodo_record_id": "25714198",
+          "zenodo_url": "https://zenodo.org/records/25714198",
+          "github_tag": "v2",
+          "github_tag_url": "https://github.com/david44hello/paper_singleton_sections_affine_planes/tree/v2",
+          "hexagon_status": "QUEUED",
+          "palomar_id": "",
+          "platforms": {
+            "mathfolio": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://mathpreprints.org/WHRFG.JNCXG/mv2/",
+              "utc": "2026-12-28 13:11 UTC",
+              "has_pdf": true
+            },
+            "github": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://github.com/david44hello/paper_singleton_sections_affine_planes/tree/v2",
+              "tag": "v2",
+              "utc": ""
+            },
+            "zenodo": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://zenodo.org/records/25714198",
+              "record_id": "25714198",
+              "doi": "10.5281/zenodo.25714198",
+              "version": "v2",
+              "utc": "2026-12-28 13:11 UTC"
+            },
+            "hexagon": {
+              "present": false,
+              "status": "QUEUED",
+              "url": "",
+              "id": "",
+              "version": "",
+              "utc": ""
+            },
+            "palomar": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "utc": ""
+            }
+          },
+          "version_slug": "mv2",
+          "authors": [
+            {
+              "name": "Dave Goel",
+              "orcid": "0009-0008-7568-1943",
+              "handle": "davegoel"
+            }
+          ],
+          "pdf_sha256": "3d8b63eee37e074a0e830245e6d2f83992bffcc14093c85d5faf20a3e24b82be",
+          "pdf_bytes": 599065,
+          "proofs": {
+            "has_proofs": true,
+            "sha256sums_url": "https://mathpreprints.org/WHRFG.JNCXG/proofs/v2/SHA256SUMS.txt",
+            "tsr_url": "https://mathpreprints.org/WHRFG.JNCXG/proofs/v2/singleton_sections_affine_planes_v2.pdf.tsr",
+            "tsr_sums_url": "https://mathpreprints.org/WHRFG.JNCXG/proofs/v2/SHA256SUMS.txt.tsr",
+            "ots_url": "https://mathpreprints.org/WHRFG.JNCXG/proofs/v2/singleton_sections_affine_planes_v2.pdf.ots",
+            "ots_sums_url": "https://mathpreprints.org/WHRFG.JNCXG/proofs/v2/SHA256SUMS.txt.ots",
+            "proof_doc_url": "https://mathpreprints.org/WHRFG.JNCXG/proofs/v2/TIMESTAMP_PROOF.md",
+            "github_timestamps_url": "https://github.com/david44hello/paper_singleton_sections_affine_planes/tree/main/timestamps/v2",
+            "files": [
+              "SHA256SUMS.txt",
+              "SHA256SUMS.txt.ots",
+              "SHA256SUMS.txt.tsr",
+              "TIMESTAMP_PROOF.md",
+              "TIMESTAMP_PROOF.txt",
+              "singleton_sections_affine_planes_v2.pdf.ots",
+              "singleton_sections_affine_planes_v2.pdf.tsr"
+            ]
+          }
+        },
         {
           "orig_version": "v1",
           "version": "MV1",
@@ -898,7 +985,7 @@
           "zenodo_url": "https://zenodo.org/records/25705665",
           "github_tag": "",
           "github_tag_url": "https://github.com/david44hello/paper_singleton_sections_affine_planes",
-          "hexagon_status": "QUEUED",
+          "hexagon_status": "NONE",
           "palomar_id": "",
           "platforms": {
             "mathfolio": {
@@ -926,7 +1013,7 @@
             },
             "hexagon": {
               "present": false,
-              "status": "QUEUED",
+              "status": "NONE",
               "url": "",
               "id": "",
               "version": "",
@@ -973,24 +1060,24 @@
       ],
       "mirrors": {
         "master": {
-          "version": "MV1",
+          "version": "MV2",
           "url": "https://mathfolio.org/WHRFG.JNCXG",
           "status": "Master",
-          "pdf_url": "https://mathpreprints.org/WHRFG.JNCXG/v1.pdf"
+          "pdf_url": "https://mathpreprints.org/WHRFG.JNCXG/v2.pdf"
         },
         "zenodo": {
-          "version": "MV1",
+          "version": "MV2",
           "doi": "10.5281/zenodo.25705664",
-          "record_id": "25705665",
+          "record_id": "25714198",
           "url": "https://doi.org/10.5281/zenodo.25705664",
-          "status": "Live (MV1)"
+          "status": "Live (MV2)"
         },
         "github": {
           "repo": "david44hello/paper_singleton_sections_affine_planes",
-          "version": "MV1",
-          "tag": "MV1",
+          "version": "MV2",
+          "tag": "v2",
           "url": "https://github.com/david44hello/paper_singleton_sections_affine_planes",
-          "status": "Live (MV1)"
+          "status": "Live (MV2)"
         },
         "hexagon": {
           "id": "",
@@ -34424,7 +34511,7 @@
           "earliest_utc_iso": "2026-12-24T04:12:17Z",
           "earliest_source": "Zenodo",
           "date": "2026-12-24",
-          "pdf_url": "https://mathpreprints.org/QFPLX.JKBDS/v1.pdf",
+          "pdf_url": "https://zenodo.org/records/25587910/files/one_connected_region_hubbard_model_v1.pdf",
           "lean4": false,
           "lean4_status": "none",
           "note": "",
@@ -38764,13 +38851,84 @@
       "abstract": "Can two different minimal submanifolds of a Riemannian manifold have the same area? We prove that for almost every metric on a closed connected manifold the answer is no. More precisely, the areas of the connected closed embedded minimal submanifolds, of all positive dimensions and codimensions together, are linearly independent over the rational numbers. Also two different geodesic nets with integer multiplicities have different lengths. Here almost every is meant in the sense of prevalence, and the same is true for a residual set of metrics. The proof is short. It reduces the problem to finitely many parameters and applies Sard's theorem, and it does not use White's bumpy metrics theorem. For hypersurfaces and residual sets of metrics, results of this kind are due to Marques and Neves and to Mazurowski. We apply the theorem to the min-max widths, a nonlinear analogue of the eigenvalues of the Laplacian. Uhlenbeck proved that for generic metrics all eigenvalues are simple. We prove a counterpart for the widths of curves in all dimensions, and of hypersurfaces in dimensions three to seven. For almost every metric the widths are pairwise different, and each of them is realized by exactly one geodesic net, respectively minimal hypersurface, with multiplicities. The widths are differentiable along each smooth path through such a metric, and a sequence of these unique minimal objects becomes equidistributed on average.",
       "category": "Mathematics",
       "discipline": "Mathematics",
-      "latest_version": "MV2",
-      "version_count": 2,
+      "latest_version": "MV3",
+      "version_count": 3,
       "first_date": "2026-12-22T16:11:56Z",
-      "latest_date": "2026-12-26T19:10:31Z",
+      "latest_date": "2026-12-28T13:12:48Z",
       "published_date": "2026-12-22",
-      "pdf_url": "https://mathpreprints.org/KNLSX.MFQGT/v2.pdf",
+      "pdf_url": "https://mathpreprints.org/KNLSX.MFQGT/v3.pdf",
       "versions": [
+        {
+          "orig_version": "v3",
+          "version": "MV3",
+          "earliest_utc": "2026-12-28 13:12 UTC",
+          "earliest_utc_iso": "2026-12-28T13:12:48Z",
+          "earliest_source": "Zenodo",
+          "date": "2026-12-28",
+          "pdf_url": "https://mathpreprints.org/KNLSX.MFQGT/v3.pdf",
+          "lean4": true,
+          "lean4_status": "verified",
+          "note": "",
+          "zenodo_record_id": "25713779",
+          "zenodo_url": "https://zenodo.org/records/25713779",
+          "github_tag": "v3",
+          "github_tag_url": "https://github.com/david44hello/paper_almost_every_metric_distinct_minimal_submanifold_areas/tree/v3",
+          "hexagon_status": "QUEUED",
+          "palomar_id": "PALOMAR-2026-12-23-000154",
+          "platforms": {
+            "mathfolio": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://mathpreprints.org/KNLSX.MFQGT/mv3/",
+              "utc": "2026-12-28 13:12 UTC",
+              "has_pdf": true
+            },
+            "github": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://github.com/david44hello/paper_almost_every_metric_distinct_minimal_submanifold_areas/tree/v3",
+              "tag": "v3",
+              "utc": ""
+            },
+            "zenodo": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://zenodo.org/records/25713779",
+              "record_id": "25713779",
+              "doi": "10.5281/zenodo.25713779",
+              "version": "v3",
+              "utc": "2026-12-28 13:12 UTC"
+            },
+            "hexagon": {
+              "present": false,
+              "status": "QUEUED",
+              "url": "https://hexagonmath.org/2612.08778",
+              "id": "2612.08778",
+              "version": "",
+              "utc": ""
+            },
+            "palomar": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://palomar-registry.org/entry?id=PALOMAR-2026-12-23-000154",
+              "id": "PALOMAR-2026-12-23-000154",
+              "utc": ""
+            }
+          },
+          "version_slug": "mv3",
+          "authors": [
+            {
+              "name": "Dave Goel",
+              "orcid": "0009-0008-7568-1943",
+              "handle": "davegoel"
+            }
+          ],
+          "pdf_sha256": "27b35cb927653884c9351f91f5ec668de036f2b81701ad23d13eceb1fce29f2b",
+          "pdf_bytes": 584323,
+          "proofs": {
+            "has_proofs": false
+          }
+        },
         {
           "orig_version": "v2",
           "version": "MV2",
@@ -38778,7 +38936,7 @@
           "earliest_utc_iso": "2026-12-26T19:10:31Z",
           "earliest_source": "Zenodo",
           "date": "2026-12-26",
-          "pdf_url": "https://mathpreprints.org/KNLSX.MFQGT/v2.pdf",
+          "pdf_url": "https://zenodo.org/records/25663529/files/almost_every_metric_distinct_minimal_submanifold_areas_v2.pdf",
           "lean4": true,
           "lean4_status": "verified",
           "note": "",
@@ -38787,7 +38945,7 @@
           "github_tag": "v2",
           "github_tag_url": "https://github.com/david44hello/paper_almost_every_metric_distinct_minimal_submanifold_areas/tree/v2",
           "hexagon_status": "LIVE",
-          "palomar_id": "PALOMAR-2026-12-23-000154",
+          "palomar_id": "",
           "platforms": {
             "mathfolio": {
               "present": true,
@@ -38821,10 +38979,10 @@
               "utc": "2026-12-27 00:03 UTC"
             },
             "palomar": {
-              "present": true,
-              "status": "LIVE",
-              "url": "https://palomar-registry.org/entry?id=PALOMAR-2026-12-23-000154",
-              "id": "PALOMAR-2026-12-23-000154",
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
               "utc": ""
             }
           },
@@ -38865,7 +39023,7 @@
           "earliest_utc_iso": "2026-12-22T16:11:56Z",
           "earliest_source": "Zenodo",
           "date": "2026-12-22",
-          "pdf_url": "https://zenodo.org/records/25533821/files/almost_every_metric_distinct_minimal_submanifold_areas_v1.pdf",
+          "pdf_url": "https://mathpreprints.org/KNLSX.MFQGT/v1.pdf",
           "lean4": false,
           "lean4_status": "none",
           "note": "",
@@ -38948,24 +39106,24 @@
       ],
       "mirrors": {
         "master": {
-          "version": "MV2",
+          "version": "MV3",
           "url": "https://mathfolio.org/KNLSX.MFQGT",
           "status": "Master",
-          "pdf_url": "https://mathpreprints.org/KNLSX.MFQGT/v2.pdf"
+          "pdf_url": "https://mathpreprints.org/KNLSX.MFQGT/v3.pdf"
         },
         "zenodo": {
-          "version": "MV2",
+          "version": "MV3",
           "doi": "10.5281/zenodo.25533820",
           "record_id": "25663529",
           "url": "https://doi.org/10.5281/zenodo.25533820",
-          "status": "Live (MV2)"
+          "status": "Live (MV3)"
         },
         "github": {
           "repo": "david44hello/paper_almost_every_metric_distinct_minimal_submanifold_areas",
-          "version": "MV2",
-          "tag": "v2",
+          "version": "MV3",
+          "tag": "v3",
           "url": "https://github.com/david44hello/paper_almost_every_metric_distinct_minimal_submanifold_areas",
-          "status": "Live (MV2)"
+          "status": "Live (MV3)"
         },
         "hexagon": {
           "id": "2612.08778",
