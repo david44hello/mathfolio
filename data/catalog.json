@@ -1,7 +1,7 @@
 {
   "site_name": "MathPreprints",
   "domain": "mathpreprints.org",
-  "generated_utc": "2026-12-28T02:32:54Z",
+  "generated_utc": "2026-12-28T02:37:18Z",
   "users": [
     {
       "username": "davegoel",
@@ -20376,7 +20376,7 @@
           "zenodo_url": "https://zenodo.org/records/25702097",
           "github_tag": "v2",
           "github_tag_url": "https://github.com/david44hello/paper_periodic_triangulations_rsw/tree/v2",
-          "hexagon_status": "QUEUED",
+          "hexagon_status": "MODERATION",
           "palomar_id": "",
           "platforms": {
             "mathfolio": {
@@ -20404,7 +20404,7 @@
             },
             "hexagon": {
               "present": false,
-              "status": "QUEUED",
+              "status": "MODERATION",
               "url": "",
               "id": "",
               "version": "",
@@ -126254,13 +126254,100 @@
       "abstract": "The spherical zone–inradius conjecture asks whether the total angular width of equatorial bands plus the inradii of all uncovered components is at least a half-turn. We prove the bound for a four-parameter family of five zones leaving six gaps. The poles span four dimensions and every four are independent. Removing only the interiors of the zones leaves ten additional antipodal pairs of isolated points, the maximum possible in this setting. We classify these arrangements by two real parameters and the shape of an acute triangle, then prove the inequality using explicit inscribed balls and rigorous interval bounds.",
       "category": "math.MG — Metric Geometry",
       "discipline": "Mathematics",
-      "latest_version": "MV2",
-      "version_count": 2,
+      "latest_version": "MV3",
+      "version_count": 3,
       "first_date": "2026-12-12T15:02:47Z",
-      "latest_date": "2026-12-24T12:42:17Z",
+      "latest_date": "2026-12-28T02:35:22Z",
       "published_date": "2026-12-12",
-      "pdf_url": "https://mathpreprints.org/VUBEM.OIWRN/v2.pdf",
+      "pdf_url": "https://mathpreprints.org/VUBEM.OIWRN/v3.pdf",
       "versions": [
+        {
+          "orig_version": "v3",
+          "version": "MV3",
+          "earliest_utc": "2026-12-28 02:35 UTC",
+          "earliest_utc_iso": "2026-12-28T02:35:22Z",
+          "earliest_source": "Zenodo",
+          "date": "2026-12-28",
+          "pdf_url": "https://mathpreprints.org/VUBEM.OIWRN/v3.pdf",
+          "lean4": true,
+          "lean4_status": "verified",
+          "note": "",
+          "zenodo_record_id": "25702821",
+          "zenodo_url": "https://zenodo.org/records/25702821",
+          "github_tag": "v3",
+          "github_tag_url": "https://github.com/david44hello/paper_five-spherical-zones/tree/v3",
+          "hexagon_status": "QUEUED",
+          "palomar_id": "PALOMAR-2026-12-24-000329",
+          "platforms": {
+            "mathfolio": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://mathpreprints.org/VUBEM.OIWRN/mv3/",
+              "utc": "2026-12-28 02:35 UTC",
+              "has_pdf": true
+            },
+            "github": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://github.com/david44hello/paper_five-spherical-zones/tree/v3",
+              "tag": "v3",
+              "utc": ""
+            },
+            "zenodo": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://zenodo.org/records/25702821",
+              "record_id": "25702821",
+              "doi": "10.5281/zenodo.25702821",
+              "version": "v3",
+              "utc": "2026-12-28 02:35 UTC"
+            },
+            "hexagon": {
+              "present": false,
+              "status": "QUEUED",
+              "url": "https://hexagonmath.org/2612.01411",
+              "id": "2612.01411",
+              "version": "",
+              "utc": ""
+            },
+            "palomar": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://palomar-registry.org/entry?id=PALOMAR-2026-12-24-000329",
+              "id": "PALOMAR-2026-12-24-000329",
+              "utc": ""
+            }
+          },
+          "version_slug": "mv3",
+          "authors": [
+            {
+              "name": "Dave Goel",
+              "orcid": "0009-0008-7568-1943",
+              "handle": "davegoel"
+            }
+          ],
+          "pdf_sha256": "652bb478b66da6c4a5d42c26b1d6d761fb340230073d623122848f221e30ae78",
+          "pdf_bytes": 595527,
+          "proofs": {
+            "has_proofs": true,
+            "sha256sums_url": "https://mathpreprints.org/VUBEM.OIWRN/proofs/v3/SHA256SUMS.txt",
+            "tsr_url": "https://mathpreprints.org/VUBEM.OIWRN/proofs/v3/Goel_Five_Spherical_Zones_v3.pdf.tsr",
+            "tsr_sums_url": "https://mathpreprints.org/VUBEM.OIWRN/proofs/v3/SHA256SUMS.txt.tsr",
+            "ots_url": "https://mathpreprints.org/VUBEM.OIWRN/proofs/v3/Goel_Five_Spherical_Zones_v3.pdf.ots",
+            "ots_sums_url": "https://mathpreprints.org/VUBEM.OIWRN/proofs/v3/SHA256SUMS.txt.ots",
+            "proof_doc_url": "https://mathpreprints.org/VUBEM.OIWRN/proofs/v3/TIMESTAMP_PROOF.md",
+            "github_timestamps_url": "https://github.com/david44hello/paper_five-spherical-zones/tree/main/timestamps/v3",
+            "files": [
+              "Goel_Five_Spherical_Zones_v3.pdf.ots",
+              "Goel_Five_Spherical_Zones_v3.pdf.tsr",
+              "SHA256SUMS.txt",
+              "SHA256SUMS.txt.ots",
+              "SHA256SUMS.txt.tsr",
+              "TIMESTAMP_PROOF.md",
+              "TIMESTAMP_PROOF.txt"
+            ]
+          }
+        },
         {
           "orig_version": "v2",
           "version": "MV2",
@@ -126268,7 +126355,7 @@
           "earliest_utc_iso": "2026-12-24T12:42:17Z",
           "earliest_source": "Zenodo",
           "date": "2026-12-24",
-          "pdf_url": "https://mathpreprints.org/VUBEM.OIWRN/v2.pdf",
+          "pdf_url": "https://zenodo.org/records/25600949/files/Goel_Five_Spherical_Zones_v2.pdf",
           "lean4": true,
           "lean4_status": "verified",
           "note": "",
@@ -126277,7 +126364,7 @@
           "github_tag": "v2",
           "github_tag_url": "https://github.com/david44hello/paper_five-spherical-zones/tree/v2",
           "hexagon_status": "LIVE",
-          "palomar_id": "PALOMAR-2026-12-24-000329",
+          "palomar_id": "",
           "platforms": {
             "mathfolio": {
               "present": true,
@@ -126311,10 +126398,10 @@
               "utc": "2026-12-26 17:44 UTC"
             },
             "palomar": {
-              "present": true,
-              "status": "LIVE",
-              "url": "https://palomar-registry.org/entry?id=PALOMAR-2026-12-24-000329",
-              "id": "PALOMAR-2026-12-24-000329",
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
               "utc": ""
             }
           },
@@ -126355,7 +126442,7 @@
           "earliest_utc_iso": "2026-12-12T15:02:47Z",
           "earliest_source": "Zenodo",
           "date": "2026-12-12",
-          "pdf_url": "https://zenodo.org/records/25127862/files/Goel_Five_Spherical_Zones.pdf",
+          "pdf_url": "https://mathpreprints.org/VUBEM.OIWRN/v1.pdf",
           "lean4": false,
           "lean4_status": "none",
           "note": "",
@@ -126422,24 +126509,24 @@
       ],
       "mirrors": {
         "master": {
-          "version": "MV2",
+          "version": "MV3",
           "url": "https://mathfolio.org/VUBEM.OIWRN",
           "status": "Master",
-          "pdf_url": "https://mathpreprints.org/VUBEM.OIWRN/v2.pdf"
+          "pdf_url": "https://mathpreprints.org/VUBEM.OIWRN/v3.pdf"
         },
         "zenodo": {
-          "version": "MV2",
+          "version": "MV3",
           "doi": "10.5281/zenodo.25127861",
-          "record_id": "25600949",
+          "record_id": "25702821",
           "url": "https://doi.org/10.5281/zenodo.25127861",
-          "status": "Live (MV2)"
+          "status": "Live (MV3)"
         },
         "github": {
           "repo": "david44hello/paper_five-spherical-zones",
-          "version": "MV2",
-          "tag": "v2",
+          "version": "MV3",
+          "tag": "v3",
           "url": "https://github.com/david44hello/paper_five-spherical-zones",
-          "status": "Live (MV2)"
+          "status": "Live (MV3)"
         },
         "hexagon": {
           "id": "2612.01411",
@@ -127943,7 +128030,7 @@
           "earliest_utc_iso": "2026-12-12T00:07:09Z",
           "earliest_source": "Zenodo",
           "date": "2026-12-12",
-          "pdf_url": "https://mathpreprints.org/FOFXB.UUZFX/v1.pdf",
+          "pdf_url": "https://zenodo.org/records/25108767/files/Goel_Spherical_Zone_Inradius.pdf",
           "lean4": false,
           "lean4_status": "none",
           "note": "",
