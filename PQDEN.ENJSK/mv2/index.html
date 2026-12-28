@@ -96,17 +96,18 @@
               <h2>Cryptographic Proof &amp; Offline Verification</h2>
               <span class="card-heading-note">Self-contained verification artifacts for MV2</span>
             </div>
-            <div class="sha256-panel"><div><div class="proof-strip-label">PDF SHA-256 (mv2.pdf · 886,103 bytes (865 KB))</div><div class="sha256-code">e734cb51a68dd4be8a8a7ea9e0230d23f3a370d0c1f6f02c9b538341e8c97af5</div></div><button class="btn btn-sm" type="button" data-copy-text="e734cb51a68dd4be8a8a7ea9e0230d23f3a370d0c1f6f02c9b538341e8c97af5">Copy SHA-256</button></div>
+            <div class="sha256-panel"><div><div class="proof-strip-label">PDF SHA-256 (Goel_Bergweiler_Rempe_Escaping_Set_Borel_v2.pdf · 886,103 bytes (865 KB))</div><div class="sha256-code">e734cb51a68dd4be8a8a7ea9e0230d23f3a370d0c1f6f02c9b538341e8c97af5</div></div><button class="btn btn-sm" type="button" data-copy-text="e734cb51a68dd4be8a8a7ea9e0230d23f3a370d0c1f6f02c9b538341e8c97af5">Copy SHA-256</button></div>
 <div class="proof-downloads-grid"><a class="btn btn-sm" href="../proofs/v2/Goel_Bergweiler_Rempe_Escaping_Set_Borel_v2_c4fb11e3.pdf.tsr" download>Download RFC 3161 (.tsr)</a><a class="btn btn-sm" href="../proofs/v2/SHA256SUMS.txt.tsr" download>Download SHA256SUMS.tsr</a><a class="btn btn-sm" href="../proofs/v2/Goel_Bergweiler_Rempe_Escaping_Set_Borel_v2_c4fb11e3.pdf.ots" download>Download Bitcoin OTS (.ots)</a><a class="btn btn-sm" href="../proofs/v2/SHA256SUMS.txt.ots" download>Download SHA256SUMS.ots</a><a class="btn btn-sm" href="../proofs/v2/SHA256SUMS.txt" target="_blank" rel="noopener noreferrer">View SHA256SUMS.txt</a><a class="btn btn-sm" href="../proofs/v2/TIMESTAMP_PROOF.md" target="_blank" rel="noopener noreferrer">Read TIMESTAMP_PROOF.txt</a><a class="btn btn-sm" href="https://github.com/david44hello/paper_bergweiler-rempe-2025-escaping-set-borel/tree/main/timestamps/v2" target="_blank" rel="noopener noreferrer">GitHub timestamps/ ↗</a></div>
 <p class="verify-heading">Offline Verification Commands</p>
-<pre class="citation-box" id="verify-cmds"># 1. Verify PDF SHA-256 digest (mv2.pdf)
-sha256sum -c SHA256SUMS.txt
+<pre class="citation-box" id="verify-cmds"># 1. Verify PDF SHA-256 digest (Goel_Bergweiler_Rempe_Escaping_Set_Borel_v2.pdf)
+echo &quot;e734cb51a68dd4be8a8a7ea9e0230d23f3a370d0c1f6f02c9b538341e8c97af5  Goel_Bergweiler_Rempe_Escaping_Set_Borel_v2.pdf&quot; | sha256sum -c -
+# (If you also downloaded the TeX and source ZIP from the release: sha256sum -c SHA256SUMS.txt)
 
 # 2. Verify RFC 3161 trusted timestamp token (DigiCert / FreeTSA CA bundle)
-openssl ts -verify -in Goel_Bergweiler_Rempe_Escaping_Set_Borel_v2_c4fb11e3.pdf.tsr -data mv2.pdf -CAfile /etc/ssl/certs/ca-certificates.crt
+openssl ts -verify -in Goel_Bergweiler_Rempe_Escaping_Set_Borel_v2_c4fb11e3.pdf.tsr -data Goel_Bergweiler_Rempe_Escaping_Set_Borel_v2.pdf -CAfile /etc/ssl/certs/ca-certificates.crt
 
 # 3. Verify Bitcoin OpenTimestamps anchor (requires opentimestamps-client)
-ots verify Goel_Bergweiler_Rempe_Escaping_Set_Borel_v2_c4fb11e3.pdf.ots</pre>
+ots verify -f Goel_Bergweiler_Rempe_Escaping_Set_Borel_v2.pdf Goel_Bergweiler_Rempe_Escaping_Set_Borel_v2_c4fb11e3.pdf.ots</pre>
 <button class="btn btn-sm" type="button" data-copy-target="verify-cmds">Copy verification commands</button>
           </section>
 

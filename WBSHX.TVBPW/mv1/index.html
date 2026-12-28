@@ -96,17 +96,18 @@
               <h2>Cryptographic Proof &amp; Offline Verification</h2>
               <span class="card-heading-note">Self-contained verification artifacts for MV1</span>
             </div>
-            <div class="sha256-panel"><div><div class="proof-strip-label">PDF SHA-256 (mv1.pdf · 993,349 bytes (970 KB))</div><div class="sha256-code">b7526f4b84a095c9aa7cd5a804c3689158a7dc05efe8810ae7bc11fc65cf808f</div></div><button class="btn btn-sm" type="button" data-copy-text="b7526f4b84a095c9aa7cd5a804c3689158a7dc05efe8810ae7bc11fc65cf808f">Copy SHA-256</button></div>
+            <div class="sha256-panel"><div><div class="proof-strip-label">PDF SHA-256 (paper_S051_v1.pdf · 993,349 bytes (970 KB))</div><div class="sha256-code">b7526f4b84a095c9aa7cd5a804c3689158a7dc05efe8810ae7bc11fc65cf808f</div></div><button class="btn btn-sm" type="button" data-copy-text="b7526f4b84a095c9aa7cd5a804c3689158a7dc05efe8810ae7bc11fc65cf808f">Copy SHA-256</button></div>
 <div class="proof-downloads-grid"><a class="btn btn-sm" href="../proofs/v1/paper_S051_v1_edfb119b.pdf.tsr" download>Download RFC 3161 (.tsr)</a><a class="btn btn-sm" href="../proofs/v1/SHA256SUMS.txt.tsr" download>Download SHA256SUMS.tsr</a><a class="btn btn-sm" href="../proofs/v1/paper_S051_v1_edfb119b.pdf.ots" download>Download Bitcoin OTS (.ots)</a><a class="btn btn-sm" href="../proofs/v1/SHA256SUMS.txt.ots" download>Download SHA256SUMS.ots</a><a class="btn btn-sm" href="../proofs/v1/SHA256SUMS.txt" target="_blank" rel="noopener noreferrer">View SHA256SUMS.txt</a><a class="btn btn-sm" href="../proofs/v1/TIMESTAMP_PROOF.md" target="_blank" rel="noopener noreferrer">Read TIMESTAMP_PROOF.txt</a><a class="btn btn-sm" href="https://github.com/david44hello/paper_optical-cavity-chemistry-paradox/tree/main/timestamps/v1" target="_blank" rel="noopener noreferrer">GitHub timestamps/ ↗</a></div>
 <p class="verify-heading">Offline Verification Commands</p>
-<pre class="citation-box" id="verify-cmds"># 1. Verify PDF SHA-256 digest (mv1.pdf)
-sha256sum -c SHA256SUMS.txt
+<pre class="citation-box" id="verify-cmds"># 1. Verify PDF SHA-256 digest (paper_S051_v1.pdf)
+echo &quot;b7526f4b84a095c9aa7cd5a804c3689158a7dc05efe8810ae7bc11fc65cf808f  paper_S051_v1.pdf&quot; | sha256sum -c -
+# (If you also downloaded the TeX and source ZIP from the release: sha256sum -c SHA256SUMS.txt)
 
 # 2. Verify RFC 3161 trusted timestamp token (DigiCert / FreeTSA CA bundle)
-openssl ts -verify -in paper_S051_v1_edfb119b.pdf.tsr -data mv1.pdf -CAfile /etc/ssl/certs/ca-certificates.crt
+openssl ts -verify -in paper_S051_v1_edfb119b.pdf.tsr -data paper_S051_v1.pdf -CAfile /etc/ssl/certs/ca-certificates.crt
 
 # 3. Verify Bitcoin OpenTimestamps anchor (requires opentimestamps-client)
-ots verify paper_S051_v1_edfb119b.pdf.ots</pre>
+ots verify -f paper_S051_v1.pdf paper_S051_v1_edfb119b.pdf.ots</pre>
 <button class="btn btn-sm" type="button" data-copy-target="verify-cmds">Copy verification commands</button>
           </section>
 

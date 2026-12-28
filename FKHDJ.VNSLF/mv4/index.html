@@ -102,13 +102,14 @@
 <div class="proof-downloads-grid"><a class="btn btn-sm" href="../proofs/v5/gohberg_krupnik_sharpness_short_v5.pdf.tsr" download>Download RFC 3161 (.tsr)</a><a class="btn btn-sm" href="../proofs/v5/SHA256SUMS.txt.tsr" download>Download SHA256SUMS.tsr</a><a class="btn btn-sm" href="../proofs/v5/gohberg_krupnik_sharpness_short_v5.pdf.ots" download>Download Bitcoin OTS (.ots)</a><a class="btn btn-sm" href="../proofs/v5/SHA256SUMS.txt.ots" download>Download SHA256SUMS.ots</a><a class="btn btn-sm" href="../proofs/v5/SHA256SUMS.txt" target="_blank" rel="noopener noreferrer">View SHA256SUMS.txt</a><a class="btn btn-sm" href="../proofs/v5/TIMESTAMP_PROOF.md" target="_blank" rel="noopener noreferrer">Read TIMESTAMP_PROOF.txt</a><a class="btn btn-sm" href="https://github.com/david44hello/paper_gohberg-krupnik-2003-sharpness/tree/main/timestamps/v5" target="_blank" rel="noopener noreferrer">GitHub timestamps/ ↗</a></div>
 <p class="verify-heading">Offline Verification Commands</p>
 <pre class="citation-box" id="verify-cmds"># 1. Verify PDF SHA-256 digest (v5.pdf)
-sha256sum -c SHA256SUMS.txt
+echo &quot;73d28e73657e6743c3442f817b443f5ccc1f0e2ec9f9874b914c0da5826736c7  v5.pdf&quot; | sha256sum -c -
+# (If you also downloaded the TeX and source ZIP from the release: sha256sum -c SHA256SUMS.txt)
 
 # 2. Verify RFC 3161 trusted timestamp token (DigiCert / FreeTSA CA bundle)
 openssl ts -verify -in gohberg_krupnik_sharpness_short_v5.pdf.tsr -data v5.pdf -CAfile /etc/ssl/certs/ca-certificates.crt
 
 # 3. Verify Bitcoin OpenTimestamps anchor (requires opentimestamps-client)
-ots verify gohberg_krupnik_sharpness_short_v5.pdf.ots</pre>
+ots verify -f v5.pdf gohberg_krupnik_sharpness_short_v5.pdf.ots</pre>
 <button class="btn btn-sm" type="button" data-copy-target="verify-cmds">Copy verification commands</button>
           </section>
 

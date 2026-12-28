@@ -97,17 +97,18 @@
               <h2>Cryptographic Proof &amp; Offline Verification</h2>
               <span class="card-heading-note">Self-contained verification artifacts for MV3</span>
             </div>
-            <div class="sha256-panel"><div><div class="proof-strip-label">PDF SHA-256 (mv3.pdf · 804,253 bytes (785 KB))</div><div class="sha256-code">6245b42b8cff4b888bf903903e79945b8cb907afe8c4b2f42fa7558ab4a65e14</div></div><button class="btn btn-sm" type="button" data-copy-text="6245b42b8cff4b888bf903903e79945b8cb907afe8c4b2f42fa7558ab4a65e14">Copy SHA-256</button></div>
+            <div class="sha256-panel"><div><div class="proof-strip-label">PDF SHA-256 (paper_106-D_D_v3_a3d1f35e.pdf · 804,253 bytes (785 KB))</div><div class="sha256-code">6245b42b8cff4b888bf903903e79945b8cb907afe8c4b2f42fa7558ab4a65e14</div></div><button class="btn btn-sm" type="button" data-copy-text="6245b42b8cff4b888bf903903e79945b8cb907afe8c4b2f42fa7558ab4a65e14">Copy SHA-256</button></div>
 <div class="proof-downloads-grid"><a class="btn btn-sm" href="../proofs/v3/rohrlich_lang_abelian_mixed_tate_periods_v3.pdf.tsr" download>Download RFC 3161 (.tsr)</a><a class="btn btn-sm" href="../proofs/v3/SHA256SUMS.txt.tsr" download>Download SHA256SUMS.tsr</a><a class="btn btn-sm" href="../proofs/v3/rohrlich_lang_abelian_mixed_tate_periods_v3.pdf.ots" download>Download Bitcoin OTS (.ots)</a><a class="btn btn-sm" href="../proofs/v3/SHA256SUMS.txt.ots" download>Download SHA256SUMS.ots</a><a class="btn btn-sm" href="../proofs/v3/SHA256SUMS.txt" target="_blank" rel="noopener noreferrer">View SHA256SUMS.txt</a><a class="btn btn-sm" href="../proofs/v3/TIMESTAMP_PROOF.md" target="_blank" rel="noopener noreferrer">Read TIMESTAMP_PROOF.txt</a><a class="btn btn-sm" href="https://github.com/david44hello/paper_rohrlich-lang-abelian-mixed-tate-periods/tree/main/timestamps/v3" target="_blank" rel="noopener noreferrer">GitHub timestamps/ ↗</a></div>
 <p class="verify-heading">Offline Verification Commands</p>
-<pre class="citation-box" id="verify-cmds"># 1. Verify PDF SHA-256 digest (mv3.pdf)
-sha256sum -c SHA256SUMS.txt
+<pre class="citation-box" id="verify-cmds"># 1. Verify PDF SHA-256 digest (paper_106-D_D_v3_a3d1f35e.pdf)
+echo &quot;6245b42b8cff4b888bf903903e79945b8cb907afe8c4b2f42fa7558ab4a65e14  paper_106-D_D_v3_a3d1f35e.pdf&quot; | sha256sum -c -
+# (If you also downloaded the TeX and source ZIP from the release: sha256sum -c SHA256SUMS.txt)
 
 # 2. Verify RFC 3161 trusted timestamp token (DigiCert / FreeTSA CA bundle)
-openssl ts -verify -in rohrlich_lang_abelian_mixed_tate_periods_v3.pdf.tsr -data mv3.pdf -CAfile /etc/ssl/certs/ca-certificates.crt
+openssl ts -verify -in rohrlich_lang_abelian_mixed_tate_periods_v3.pdf.tsr -data paper_106-D_D_v3_a3d1f35e.pdf -CAfile /etc/ssl/certs/ca-certificates.crt
 
 # 3. Verify Bitcoin OpenTimestamps anchor (requires opentimestamps-client)
-ots verify rohrlich_lang_abelian_mixed_tate_periods_v3.pdf.ots</pre>
+ots verify -f paper_106-D_D_v3_a3d1f35e.pdf rohrlich_lang_abelian_mixed_tate_periods_v3.pdf.ots</pre>
 <button class="btn btn-sm" type="button" data-copy-target="verify-cmds">Copy verification commands</button>
           </section>
 

@@ -97,17 +97,18 @@
               <h2>Cryptographic Proof &amp; Offline Verification</h2>
               <span class="card-heading-note">Self-contained verification artifacts for MV5</span>
             </div>
-            <div class="sha256-panel"><div><div class="proof-strip-label">PDF SHA-256 (mv5.pdf · 419,984 bytes (410 KB))</div><div class="sha256-code">900a0bbce1574afaec6893bbaa78d9352cdd99df7856d2a41f9c39252a32f205</div></div><button class="btn btn-sm" type="button" data-copy-text="900a0bbce1574afaec6893bbaa78d9352cdd99df7856d2a41f9c39252a32f205">Copy SHA-256</button></div>
+            <div class="sha256-panel"><div><div class="proof-strip-label">PDF SHA-256 (Goel_Spherical_Zone_Inradius_v5.pdf · 419,984 bytes (410 KB))</div><div class="sha256-code">900a0bbce1574afaec6893bbaa78d9352cdd99df7856d2a41f9c39252a32f205</div></div><button class="btn btn-sm" type="button" data-copy-text="900a0bbce1574afaec6893bbaa78d9352cdd99df7856d2a41f9c39252a32f205">Copy SHA-256</button></div>
 <div class="proof-downloads-grid"><a class="btn btn-sm" href="../proofs/v5/Goel_Spherical_Zone_Inradius_v5_frozen.pdf.tsr" download>Download RFC 3161 (.tsr)</a><a class="btn btn-sm" href="../proofs/v5/SHA256SUMS.txt.tsr" download>Download SHA256SUMS.tsr</a><a class="btn btn-sm" href="../proofs/v5/Goel_Spherical_Zone_Inradius_v5_frozen.pdf.ots" download>Download Bitcoin OTS (.ots)</a><a class="btn btn-sm" href="../proofs/v5/SHA256SUMS.txt.ots" download>Download SHA256SUMS.ots</a><a class="btn btn-sm" href="../proofs/v5/SHA256SUMS.txt" target="_blank" rel="noopener noreferrer">View SHA256SUMS.txt</a><a class="btn btn-sm" href="../proofs/v5/TIMESTAMP_PROOF.md" target="_blank" rel="noopener noreferrer">Read TIMESTAMP_PROOF.txt</a><a class="btn btn-sm" href="https://github.com/david44hello/paper_spherical-zone-inradius/tree/main/timestamps/v5" target="_blank" rel="noopener noreferrer">GitHub timestamps/ ↗</a></div>
 <p class="verify-heading">Offline Verification Commands</p>
-<pre class="citation-box" id="verify-cmds"># 1. Verify PDF SHA-256 digest (mv5.pdf)
-sha256sum -c SHA256SUMS.txt
+<pre class="citation-box" id="verify-cmds"># 1. Verify PDF SHA-256 digest (Goel_Spherical_Zone_Inradius_v5.pdf)
+echo &quot;900a0bbce1574afaec6893bbaa78d9352cdd99df7856d2a41f9c39252a32f205  Goel_Spherical_Zone_Inradius_v5.pdf&quot; | sha256sum -c -
+# (If you also downloaded the TeX and source ZIP from the release: sha256sum -c SHA256SUMS.txt)
 
 # 2. Verify RFC 3161 trusted timestamp token (DigiCert / FreeTSA CA bundle)
-openssl ts -verify -in Goel_Spherical_Zone_Inradius_v5_frozen.pdf.tsr -data mv5.pdf -CAfile /etc/ssl/certs/ca-certificates.crt
+openssl ts -verify -in Goel_Spherical_Zone_Inradius_v5_frozen.pdf.tsr -data Goel_Spherical_Zone_Inradius_v5.pdf -CAfile /etc/ssl/certs/ca-certificates.crt
 
 # 3. Verify Bitcoin OpenTimestamps anchor (requires opentimestamps-client)
-ots verify Goel_Spherical_Zone_Inradius_v5_frozen.pdf.ots</pre>
+ots verify -f Goel_Spherical_Zone_Inradius_v5.pdf Goel_Spherical_Zone_Inradius_v5_frozen.pdf.ots</pre>
 <button class="btn btn-sm" type="button" data-copy-target="verify-cmds">Copy verification commands</button>
           </section>
 

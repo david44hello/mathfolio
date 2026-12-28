@@ -96,11 +96,12 @@
               <h2>Cryptographic Proof &amp; Offline Verification</h2>
               <span class="card-heading-note">Self-contained verification artifacts for MV1</span>
             </div>
-            <div class="sha256-panel"><div><div class="proof-strip-label">PDF SHA-256 (mv1.pdf · 1,116,234 bytes (1.06 MB))</div><div class="sha256-code">ae15e8dd63e4bf655842ef881ab94a2db055dcdc36afa1a7b325dac2c25267c4</div></div><button class="btn btn-sm" type="button" data-copy-text="ae15e8dd63e4bf655842ef881ab94a2db055dcdc36afa1a7b325dac2c25267c4">Copy SHA-256</button></div>
+            <div class="sha256-panel"><div><div class="proof-strip-label">PDF SHA-256 (paper_S025_v1_8cbd81b0.pdf · 1,116,234 bytes (1.06 MB))</div><div class="sha256-code">ae15e8dd63e4bf655842ef881ab94a2db055dcdc36afa1a7b325dac2c25267c4</div></div><button class="btn btn-sm" type="button" data-copy-text="ae15e8dd63e4bf655842ef881ab94a2db055dcdc36afa1a7b325dac2c25267c4">Copy SHA-256</button></div>
 <div class="proof-downloads-grid"><a class="btn btn-sm" href="../proofs/v1/SHA256SUMS.txt" target="_blank" rel="noopener noreferrer">View SHA256SUMS.txt</a><a class="btn btn-sm" href="https://github.com/david44hello/paper_composite-correlation-limits/blob/main/SHA256SUMS" target="_blank" rel="noopener noreferrer">GitHub timestamps/ ↗</a></div>
 <p class="verify-heading">Offline Verification Commands</p>
-<pre class="citation-box" id="verify-cmds"># 1. Verify PDF SHA-256 digest (mv1.pdf)
-sha256sum -c SHA256SUMS.txt</pre>
+<pre class="citation-box" id="verify-cmds"># 1. Verify PDF SHA-256 digest (paper_S025_v1_8cbd81b0.pdf)
+echo &quot;ae15e8dd63e4bf655842ef881ab94a2db055dcdc36afa1a7b325dac2c25267c4  paper_S025_v1_8cbd81b0.pdf&quot; | sha256sum -c -
+# (If you also downloaded the TeX and source ZIP from the release: sha256sum -c SHA256SUMS.txt)</pre>
 <button class="btn btn-sm" type="button" data-copy-target="verify-cmds">Copy verification commands</button>
           </section>
 

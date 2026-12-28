@@ -96,17 +96,18 @@
               <h2>Cryptographic Proof &amp; Offline Verification</h2>
               <span class="card-heading-note">Self-contained verification artifacts for MV1</span>
             </div>
-            <div class="sha256-panel"><div><div class="proof-strip-label">PDF SHA-256 (mv1.pdf · 447,050 bytes (437 KB))</div><div class="sha256-code">fbb60cf4711a246544a8785e5feaae1758eb65ba6ea79337bef5e327491618c4</div></div><button class="btn btn-sm" type="button" data-copy-text="fbb60cf4711a246544a8785e5feaae1758eb65ba6ea79337bef5e327491618c4">Copy SHA-256</button></div>
+            <div class="sha256-panel"><div><div class="proof-strip-label">PDF SHA-256 (hausdorff_gauges_nikodym_kakeya_v1.pdf · 447,050 bytes (437 KB))</div><div class="sha256-code">fbb60cf4711a246544a8785e5feaae1758eb65ba6ea79337bef5e327491618c4</div></div><button class="btn btn-sm" type="button" data-copy-text="fbb60cf4711a246544a8785e5feaae1758eb65ba6ea79337bef5e327491618c4">Copy SHA-256</button></div>
 <div class="proof-downloads-grid"><a class="btn btn-sm" href="../proofs/v1/hausdorff_gauges_nikodym_kakeya_v1.pdf.tsr" download>Download RFC 3161 (.tsr)</a><a class="btn btn-sm" href="../proofs/v1/SHA256SUMS.txt.tsr" download>Download SHA256SUMS.tsr</a><a class="btn btn-sm" href="../proofs/v1/hausdorff_gauges_nikodym_kakeya_v1.pdf.ots" download>Download Bitcoin OTS (.ots)</a><a class="btn btn-sm" href="../proofs/v1/SHA256SUMS.txt.ots" download>Download SHA256SUMS.ots</a><a class="btn btn-sm" href="../proofs/v1/SHA256SUMS.txt" target="_blank" rel="noopener noreferrer">View SHA256SUMS.txt</a><a class="btn btn-sm" href="../proofs/v1/TIMESTAMP_PROOF.md" target="_blank" rel="noopener noreferrer">Read TIMESTAMP_PROOF.txt</a><a class="btn btn-sm" href="https://github.com/david44hello/paper_hausdorff_gauges_nikodym_kakeya/tree/main/timestamps/v1" target="_blank" rel="noopener noreferrer">GitHub timestamps/ ↗</a></div>
 <p class="verify-heading">Offline Verification Commands</p>
-<pre class="citation-box" id="verify-cmds"># 1. Verify PDF SHA-256 digest (mv1.pdf)
-sha256sum -c SHA256SUMS.txt
+<pre class="citation-box" id="verify-cmds"># 1. Verify PDF SHA-256 digest (hausdorff_gauges_nikodym_kakeya_v1.pdf)
+echo &quot;fbb60cf4711a246544a8785e5feaae1758eb65ba6ea79337bef5e327491618c4  hausdorff_gauges_nikodym_kakeya_v1.pdf&quot; | sha256sum -c -
+# (If you also downloaded the TeX and source ZIP from the release: sha256sum -c SHA256SUMS.txt)
 
 # 2. Verify RFC 3161 trusted timestamp token (DigiCert / FreeTSA CA bundle)
-openssl ts -verify -in hausdorff_gauges_nikodym_kakeya_v1.pdf.tsr -data mv1.pdf -CAfile /etc/ssl/certs/ca-certificates.crt
+openssl ts -verify -in hausdorff_gauges_nikodym_kakeya_v1.pdf.tsr -data hausdorff_gauges_nikodym_kakeya_v1.pdf -CAfile /etc/ssl/certs/ca-certificates.crt
 
 # 3. Verify Bitcoin OpenTimestamps anchor (requires opentimestamps-client)
-ots verify hausdorff_gauges_nikodym_kakeya_v1.pdf.ots</pre>
+ots verify -f hausdorff_gauges_nikodym_kakeya_v1.pdf hausdorff_gauges_nikodym_kakeya_v1.pdf.ots</pre>
 <button class="btn btn-sm" type="button" data-copy-target="verify-cmds">Copy verification commands</button>
           </section>
 

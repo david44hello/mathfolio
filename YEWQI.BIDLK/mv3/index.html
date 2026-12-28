@@ -96,17 +96,18 @@
               <h2>Cryptographic Proof &amp; Offline Verification</h2>
               <span class="card-heading-note">Self-contained verification artifacts for MV3</span>
             </div>
-            <div class="sha256-panel"><div><div class="proof-strip-label">PDF SHA-256 (mv3.pdf · 800,149 bytes (781 KB))</div><div class="sha256-code">a5424c4456ae00ae501936ba4c04c09c09c5a3f6318e1cd07494119a65f683d2</div></div><button class="btn btn-sm" type="button" data-copy-text="a5424c4456ae00ae501936ba4c04c09c09c5a3f6318e1cd07494119a65f683d2">Copy SHA-256</button></div>
+            <div class="sha256-panel"><div><div class="proof-strip-label">PDF SHA-256 (chsh_violation_one_way_distillation_v3.pdf · 800,149 bytes (781 KB))</div><div class="sha256-code">a5424c4456ae00ae501936ba4c04c09c09c5a3f6318e1cd07494119a65f683d2</div></div><button class="btn btn-sm" type="button" data-copy-text="a5424c4456ae00ae501936ba4c04c09c09c5a3f6318e1cd07494119a65f683d2">Copy SHA-256</button></div>
 <div class="proof-downloads-grid"><a class="btn btn-sm" href="../proofs/v3/chsh_violation_one_way_distillation_v3.pdf.tsr" download>Download RFC 3161 (.tsr)</a><a class="btn btn-sm" href="../proofs/v3/SHA256SUMS.txt.tsr" download>Download SHA256SUMS.tsr</a><a class="btn btn-sm" href="../proofs/v3/chsh_violation_one_way_distillation_v3.pdf.ots" download>Download Bitcoin OTS (.ots)</a><a class="btn btn-sm" href="../proofs/v3/SHA256SUMS.txt.ots" download>Download SHA256SUMS.ots</a><a class="btn btn-sm" href="../proofs/v3/SHA256SUMS.txt" target="_blank" rel="noopener noreferrer">View SHA256SUMS.txt</a><a class="btn btn-sm" href="../proofs/v3/TIMESTAMP_PROOF.md" target="_blank" rel="noopener noreferrer">Read TIMESTAMP_PROOF.txt</a><a class="btn btn-sm" href="https://github.com/david44hello/paper_chsh-violation-one-way-distillation/tree/main/timestamps/v3" target="_blank" rel="noopener noreferrer">GitHub timestamps/ ↗</a></div>
 <p class="verify-heading">Offline Verification Commands</p>
-<pre class="citation-box" id="verify-cmds"># 1. Verify PDF SHA-256 digest (mv3.pdf)
-sha256sum -c SHA256SUMS.txt
+<pre class="citation-box" id="verify-cmds"># 1. Verify PDF SHA-256 digest (chsh_violation_one_way_distillation_v3.pdf)
+echo &quot;a5424c4456ae00ae501936ba4c04c09c09c5a3f6318e1cd07494119a65f683d2  chsh_violation_one_way_distillation_v3.pdf&quot; | sha256sum -c -
+# (If you also downloaded the TeX and source ZIP from the release: sha256sum -c SHA256SUMS.txt)
 
 # 2. Verify RFC 3161 trusted timestamp token (DigiCert / FreeTSA CA bundle)
-openssl ts -verify -in chsh_violation_one_way_distillation_v3.pdf.tsr -data mv3.pdf -CAfile /etc/ssl/certs/ca-certificates.crt
+openssl ts -verify -in chsh_violation_one_way_distillation_v3.pdf.tsr -data chsh_violation_one_way_distillation_v3.pdf -CAfile /etc/ssl/certs/ca-certificates.crt
 
 # 3. Verify Bitcoin OpenTimestamps anchor (requires opentimestamps-client)
-ots verify chsh_violation_one_way_distillation_v3.pdf.ots</pre>
+ots verify -f chsh_violation_one_way_distillation_v3.pdf chsh_violation_one_way_distillation_v3.pdf.ots</pre>
 <button class="btn btn-sm" type="button" data-copy-target="verify-cmds">Copy verification commands</button>
           </section>
 

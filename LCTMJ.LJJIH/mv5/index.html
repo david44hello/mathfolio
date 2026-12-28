@@ -102,13 +102,14 @@
 <div class="proof-downloads-grid"><a class="btn btn-sm" href="../proofs/v8/Goel_Hollenbeck_Verbitsky_conjecture_false_v8_frozen.pdf.tsr" download>Download RFC 3161 (.tsr)</a><a class="btn btn-sm" href="../proofs/v8/SHA256SUMS.txt.tsr" download>Download SHA256SUMS.tsr</a><a class="btn btn-sm" href="../proofs/v8/Goel_Hollenbeck_Verbitsky_conjecture_false_v8_frozen.pdf.ots" download>Download Bitcoin OTS (.ots)</a><a class="btn btn-sm" href="../proofs/v8/SHA256SUMS.txt.ots" download>Download SHA256SUMS.ots</a><a class="btn btn-sm" href="../proofs/v8/SHA256SUMS.txt" target="_blank" rel="noopener noreferrer">View SHA256SUMS.txt</a><a class="btn btn-sm" href="../proofs/v8/TIMESTAMP_PROOF.md" target="_blank" rel="noopener noreferrer">Read TIMESTAMP_PROOF.txt</a><a class="btn btn-sm" href="https://github.com/david44hello/paper_hollenbeck-verbitsky-2010-conjecture/tree/main/timestamps/v8" target="_blank" rel="noopener noreferrer">GitHub timestamps/ ↗</a></div>
 <p class="verify-heading">Offline Verification Commands</p>
 <pre class="citation-box" id="verify-cmds"># 1. Verify PDF SHA-256 digest (v8.pdf)
-sha256sum -c SHA256SUMS.txt
+echo &quot;7d2c2f396649c9486b15a14f26131da3349b711f35aaef50549ecf8e1a9278c1  v8.pdf&quot; | sha256sum -c -
+# (If you also downloaded the TeX and source ZIP from the release: sha256sum -c SHA256SUMS.txt)
 
 # 2. Verify RFC 3161 trusted timestamp token (DigiCert / FreeTSA CA bundle)
 openssl ts -verify -in Goel_Hollenbeck_Verbitsky_conjecture_false_v8_frozen.pdf.tsr -data v8.pdf -CAfile /etc/ssl/certs/ca-certificates.crt
 
 # 3. Verify Bitcoin OpenTimestamps anchor (requires opentimestamps-client)
-ots verify Goel_Hollenbeck_Verbitsky_conjecture_false_v8_frozen.pdf.ots</pre>
+ots verify -f v8.pdf Goel_Hollenbeck_Verbitsky_conjecture_false_v8_frozen.pdf.ots</pre>
 <button class="btn btn-sm" type="button" data-copy-target="verify-cmds">Copy verification commands</button>
           </section>
 

@@ -102,13 +102,14 @@
 <div class="proof-downloads-grid"><a class="btn btn-sm" href="../proofs/v4/Goel_Bresinsky_problem_1975_e6_three_equal_step_pairs_v4_frozen.pdf.tsr" download>Download RFC 3161 (.tsr)</a><a class="btn btn-sm" href="../proofs/v4/SHA256SUMS.txt.tsr" download>Download SHA256SUMS.tsr</a><a class="btn btn-sm" href="../proofs/v4/Goel_Bresinsky_problem_1975_e6_three_equal_step_pairs_v4_frozen.pdf.ots" download>Download Bitcoin OTS (.ots)</a><a class="btn btn-sm" href="../proofs/v4/SHA256SUMS.txt.ots" download>Download SHA256SUMS.ots</a><a class="btn btn-sm" href="../proofs/v4/SHA256SUMS.txt" target="_blank" rel="noopener noreferrer">View SHA256SUMS.txt</a><a class="btn btn-sm" href="../proofs/v4/TIMESTAMP_PROOF.md" target="_blank" rel="noopener noreferrer">Read TIMESTAMP_PROOF.txt</a><a class="btn btn-sm" href="https://github.com/david44hello/paper_bresinsky-1975-problem-e6-equal-step/tree/main/timestamps/v4" target="_blank" rel="noopener noreferrer">GitHub timestamps/ ↗</a></div>
 <p class="verify-heading">Offline Verification Commands</p>
 <pre class="citation-box" id="verify-cmds"># 1. Verify PDF SHA-256 digest (v4.pdf)
-sha256sum -c SHA256SUMS.txt
+echo &quot;216ce103d7bf147796012c2873e3fd2abfbe3d59a9f5ca4cf219ceec1249ab4e  v4.pdf&quot; | sha256sum -c -
+# (If you also downloaded the TeX and source ZIP from the release: sha256sum -c SHA256SUMS.txt)
 
 # 2. Verify RFC 3161 trusted timestamp token (DigiCert / FreeTSA CA bundle)
 openssl ts -verify -in Goel_Bresinsky_problem_1975_e6_three_equal_step_pairs_v4_frozen.pdf.tsr -data v4.pdf -CAfile /etc/ssl/certs/ca-certificates.crt
 
 # 3. Verify Bitcoin OpenTimestamps anchor (requires opentimestamps-client)
-ots verify Goel_Bresinsky_problem_1975_e6_three_equal_step_pairs_v4_frozen.pdf.ots</pre>
+ots verify -f v4.pdf Goel_Bresinsky_problem_1975_e6_three_equal_step_pairs_v4_frozen.pdf.ots</pre>
 <button class="btn btn-sm" type="button" data-copy-target="verify-cmds">Copy verification commands</button>
           </section>
 

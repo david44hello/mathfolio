@@ -97,17 +97,18 @@
               <h2>Cryptographic Proof &amp; Offline Verification</h2>
               <span class="card-heading-note">Self-contained verification artifacts for MV3</span>
             </div>
-            <div class="sha256-panel"><div><div class="proof-strip-label">PDF SHA-256 (mv3.pdf · 670,280 bytes (655 KB))</div><div class="sha256-code">f81e4fd3074086bd9140068ddfc44d4888b0aed00ad23a780c1a4e6bdc232a22</div></div><button class="btn btn-sm" type="button" data-copy-text="f81e4fd3074086bd9140068ddfc44d4888b0aed00ad23a780c1a4e6bdc232a22">Copy SHA-256</button></div>
+            <div class="sha256-panel"><div><div class="proof-strip-label">PDF SHA-256 (kac_spin_glass_frsb_v3.pdf · 670,280 bytes (655 KB))</div><div class="sha256-code">f81e4fd3074086bd9140068ddfc44d4888b0aed00ad23a780c1a4e6bdc232a22</div></div><button class="btn btn-sm" type="button" data-copy-text="f81e4fd3074086bd9140068ddfc44d4888b0aed00ad23a780c1a4e6bdc232a22">Copy SHA-256</button></div>
 <div class="proof-downloads-grid"><a class="btn btn-sm" href="../proofs/v3/kac_spin_glass_frsb_v3.pdf.tsr" download>Download RFC 3161 (.tsr)</a><a class="btn btn-sm" href="../proofs/v3/SHA256SUMS.txt.tsr" download>Download SHA256SUMS.tsr</a><a class="btn btn-sm" href="../proofs/v3/kac_spin_glass_frsb_v3.pdf.ots" download>Download Bitcoin OTS (.ots)</a><a class="btn btn-sm" href="../proofs/v3/SHA256SUMS.txt.ots" download>Download SHA256SUMS.ots</a><a class="btn btn-sm" href="../proofs/v3/SHA256SUMS.txt" target="_blank" rel="noopener noreferrer">View SHA256SUMS.txt</a><a class="btn btn-sm" href="../proofs/v3/TIMESTAMP_PROOF.md" target="_blank" rel="noopener noreferrer">Read TIMESTAMP_PROOF.txt</a><a class="btn btn-sm" href="https://github.com/david44hello/paper_kac-spin-glass-frsb/tree/main/timestamps/v3" target="_blank" rel="noopener noreferrer">GitHub timestamps/ ↗</a></div>
 <p class="verify-heading">Offline Verification Commands</p>
-<pre class="citation-box" id="verify-cmds"># 1. Verify PDF SHA-256 digest (mv3.pdf)
-sha256sum -c SHA256SUMS.txt
+<pre class="citation-box" id="verify-cmds"># 1. Verify PDF SHA-256 digest (kac_spin_glass_frsb_v3.pdf)
+echo &quot;f81e4fd3074086bd9140068ddfc44d4888b0aed00ad23a780c1a4e6bdc232a22  kac_spin_glass_frsb_v3.pdf&quot; | sha256sum -c -
+# (If you also downloaded the TeX and source ZIP from the release: sha256sum -c SHA256SUMS.txt)
 
 # 2. Verify RFC 3161 trusted timestamp token (DigiCert / FreeTSA CA bundle)
-openssl ts -verify -in kac_spin_glass_frsb_v3.pdf.tsr -data mv3.pdf -CAfile /etc/ssl/certs/ca-certificates.crt
+openssl ts -verify -in kac_spin_glass_frsb_v3.pdf.tsr -data kac_spin_glass_frsb_v3.pdf -CAfile /etc/ssl/certs/ca-certificates.crt
 
 # 3. Verify Bitcoin OpenTimestamps anchor (requires opentimestamps-client)
-ots verify kac_spin_glass_frsb_v3.pdf.ots</pre>
+ots verify -f kac_spin_glass_frsb_v3.pdf kac_spin_glass_frsb_v3.pdf.ots</pre>
 <button class="btn btn-sm" type="button" data-copy-target="verify-cmds">Copy verification commands</button>
           </section>
 

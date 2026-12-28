@@ -102,7 +102,8 @@
 <div class="proof-downloads-grid"><a class="btn btn-sm" href="../proofs/v5/SHA256SUMS.txt" target="_blank" rel="noopener noreferrer">View SHA256SUMS.txt</a><a class="btn btn-sm" href="https://github.com/david44hello/paper_cohomological-k-consistency-group-csps/blob/main/SHA256SUMS" target="_blank" rel="noopener noreferrer">GitHub timestamps/ ↗</a></div>
 <p class="verify-heading">Offline Verification Commands</p>
 <pre class="citation-box" id="verify-cmds"># 1. Verify PDF SHA-256 digest (v5.pdf)
-sha256sum -c SHA256SUMS.txt</pre>
+echo &quot;ea8ec30dafb0ea12d94c8010e6c19f26e832e61b38ff788b518076ce7e48677c  v5.pdf&quot; | sha256sum -c -
+# (If you also downloaded the TeX and source ZIP from the release: sha256sum -c SHA256SUMS.txt)</pre>
 <button class="btn btn-sm" type="button" data-copy-target="verify-cmds">Copy verification commands</button>
           </section>
 

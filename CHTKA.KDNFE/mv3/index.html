@@ -97,17 +97,18 @@
               <h2>Cryptographic Proof &amp; Offline Verification</h2>
               <span class="card-heading-note">Self-contained verification artifacts for MV3</span>
             </div>
-            <div class="sha256-panel"><div><div class="proof-strip-label">PDF SHA-256 (mv3.pdf · 481,335 bytes (470 KB))</div><div class="sha256-code">81ad6584e8d76b0034802440e6b965a4b9d7ae7d26ee34c9573ea3fe5a2825f4</div></div><button class="btn btn-sm" type="button" data-copy-text="81ad6584e8d76b0034802440e6b965a4b9d7ae7d26ee34c9573ea3fe5a2825f4">Copy SHA-256</button></div>
+            <div class="sha256-panel"><div><div class="proof-strip-label">PDF SHA-256 (Goel_Avkhadiev_Wirths_2006_generalized_Goodman_conjecture_is_true_v2.81.pdf · 481,335 bytes (470 KB))</div><div class="sha256-code">81ad6584e8d76b0034802440e6b965a4b9d7ae7d26ee34c9573ea3fe5a2825f4</div></div><button class="btn btn-sm" type="button" data-copy-text="81ad6584e8d76b0034802440e6b965a4b9d7ae7d26ee34c9573ea3fe5a2825f4">Copy SHA-256</button></div>
 <div class="proof-downloads-grid"><a class="btn btn-sm" href="../proofs/v2.81/Goel_Avkhadiev_Wirths_2006_generalized_Goodman_conjecture_is_true_v2.81.pdf.tsr" download>Download RFC 3161 (.tsr)</a><a class="btn btn-sm" href="../proofs/v2.81/SHA256SUMS.txt.tsr" download>Download SHA256SUMS.tsr</a><a class="btn btn-sm" href="../proofs/v2.81/Goel_Avkhadiev_Wirths_2006_generalized_Goodman_conjecture_is_true_v2.81.pdf.ots" download>Download Bitcoin OTS (.ots)</a><a class="btn btn-sm" href="../proofs/v2.81/SHA256SUMS.txt.ots" download>Download SHA256SUMS.ots</a><a class="btn btn-sm" href="../proofs/v2.81/SHA256SUMS.txt" target="_blank" rel="noopener noreferrer">View SHA256SUMS.txt</a><a class="btn btn-sm" href="../proofs/v2.81/TIMESTAMP_PROOF.md" target="_blank" rel="noopener noreferrer">Read TIMESTAMP_PROOF.txt</a><a class="btn btn-sm" href="https://github.com/david44hello/paper_avkhadiev-wirths-2006-generalized-goodman/tree/main/timestamps/v2.81" target="_blank" rel="noopener noreferrer">GitHub timestamps/ ↗</a></div>
 <p class="verify-heading">Offline Verification Commands</p>
-<pre class="citation-box" id="verify-cmds"># 1. Verify PDF SHA-256 digest (mv3.pdf)
-sha256sum -c SHA256SUMS.txt
+<pre class="citation-box" id="verify-cmds"># 1. Verify PDF SHA-256 digest (Goel_Avkhadiev_Wirths_2006_generalized_Goodman_conjecture_is_true_v2.81.pdf)
+echo &quot;81ad6584e8d76b0034802440e6b965a4b9d7ae7d26ee34c9573ea3fe5a2825f4  Goel_Avkhadiev_Wirths_2006_generalized_Goodman_conjecture_is_true_v2.81.pdf&quot; | sha256sum -c -
+# (If you also downloaded the TeX and source ZIP from the release: sha256sum -c SHA256SUMS.txt)
 
 # 2. Verify RFC 3161 trusted timestamp token (DigiCert / FreeTSA CA bundle)
-openssl ts -verify -in Goel_Avkhadiev_Wirths_2006_generalized_Goodman_conjecture_is_true_v2.81.pdf.tsr -data mv3.pdf -CAfile /etc/ssl/certs/ca-certificates.crt
+openssl ts -verify -in Goel_Avkhadiev_Wirths_2006_generalized_Goodman_conjecture_is_true_v2.81.pdf.tsr -data Goel_Avkhadiev_Wirths_2006_generalized_Goodman_conjecture_is_true_v2.81.pdf -CAfile /etc/ssl/certs/ca-certificates.crt
 
 # 3. Verify Bitcoin OpenTimestamps anchor (requires opentimestamps-client)
-ots verify Goel_Avkhadiev_Wirths_2006_generalized_Goodman_conjecture_is_true_v2.81.pdf.ots</pre>
+ots verify -f Goel_Avkhadiev_Wirths_2006_generalized_Goodman_conjecture_is_true_v2.81.pdf Goel_Avkhadiev_Wirths_2006_generalized_Goodman_conjecture_is_true_v2.81.pdf.ots</pre>
 <button class="btn btn-sm" type="button" data-copy-target="verify-cmds">Copy verification commands</button>
           </section>
 

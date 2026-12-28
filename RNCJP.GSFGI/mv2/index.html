@@ -97,17 +97,18 @@
               <h2>Cryptographic Proof &amp; Offline Verification</h2>
               <span class="card-heading-note">Self-contained verification artifacts for MV2</span>
             </div>
-            <div class="sha256-panel"><div><div class="proof-strip-label">PDF SHA-256 (mv2.pdf · 501,503 bytes (490 KB))</div><div class="sha256-code">271ab82f8d2a5945cb3d2cf896340b29c6091a5724526617071bf89617f3a879</div></div><button class="btn btn-sm" type="button" data-copy-text="271ab82f8d2a5945cb3d2cf896340b29c6091a5724526617071bf89617f3a879">Copy SHA-256</button></div>
+            <div class="sha256-panel"><div><div class="proof-strip-label">PDF SHA-256 (wills_1981_conjecture_v3.33.pdf · 501,503 bytes (490 KB))</div><div class="sha256-code">271ab82f8d2a5945cb3d2cf896340b29c6091a5724526617071bf89617f3a879</div></div><button class="btn btn-sm" type="button" data-copy-text="271ab82f8d2a5945cb3d2cf896340b29c6091a5724526617071bf89617f3a879">Copy SHA-256</button></div>
 <div class="proof-downloads-grid"><a class="btn btn-sm" href="../proofs/v3.33/wills_1981_conjecture_v3.33.pdf.tsr" download>Download RFC 3161 (.tsr)</a><a class="btn btn-sm" href="../proofs/v3.33/SHA256SUMS.txt.tsr" download>Download SHA256SUMS.tsr</a><a class="btn btn-sm" href="../proofs/v3.33/wills_1981_conjecture_v3.33.pdf.ots" download>Download Bitcoin OTS (.ots)</a><a class="btn btn-sm" href="../proofs/v3.33/SHA256SUMS.txt.ots" download>Download SHA256SUMS.ots</a><a class="btn btn-sm" href="../proofs/v3.33/SHA256SUMS.txt" target="_blank" rel="noopener noreferrer">View SHA256SUMS.txt</a><a class="btn btn-sm" href="../proofs/v3.33/TIMESTAMP_PROOF.md" target="_blank" rel="noopener noreferrer">Read TIMESTAMP_PROOF.txt</a><a class="btn btn-sm" href="https://github.com/david44hello/paper_wills-1981-conjecture/tree/main/timestamps/v3.33" target="_blank" rel="noopener noreferrer">GitHub timestamps/ ↗</a></div>
 <p class="verify-heading">Offline Verification Commands</p>
-<pre class="citation-box" id="verify-cmds"># 1. Verify PDF SHA-256 digest (mv2.pdf)
-sha256sum -c SHA256SUMS.txt
+<pre class="citation-box" id="verify-cmds"># 1. Verify PDF SHA-256 digest (wills_1981_conjecture_v3.33.pdf)
+echo &quot;271ab82f8d2a5945cb3d2cf896340b29c6091a5724526617071bf89617f3a879  wills_1981_conjecture_v3.33.pdf&quot; | sha256sum -c -
+# (If you also downloaded the TeX and source ZIP from the release: sha256sum -c SHA256SUMS.txt)
 
 # 2. Verify RFC 3161 trusted timestamp token (DigiCert / FreeTSA CA bundle)
-openssl ts -verify -in wills_1981_conjecture_v3.33.pdf.tsr -data mv2.pdf -CAfile /etc/ssl/certs/ca-certificates.crt
+openssl ts -verify -in wills_1981_conjecture_v3.33.pdf.tsr -data wills_1981_conjecture_v3.33.pdf -CAfile /etc/ssl/certs/ca-certificates.crt
 
 # 3. Verify Bitcoin OpenTimestamps anchor (requires opentimestamps-client)
-ots verify wills_1981_conjecture_v3.33.pdf.ots</pre>
+ots verify -f wills_1981_conjecture_v3.33.pdf wills_1981_conjecture_v3.33.pdf.ots</pre>
 <button class="btn btn-sm" type="button" data-copy-target="verify-cmds">Copy verification commands</button>
           </section>
 

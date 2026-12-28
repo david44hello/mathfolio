@@ -97,17 +97,18 @@
               <h2>Cryptographic Proof &amp; Offline Verification</h2>
               <span class="card-heading-note">Self-contained verification artifacts for MV5</span>
             </div>
-            <div class="sha256-panel"><div><div class="proof-strip-label">PDF SHA-256 (mv5.pdf · 728,066 bytes (711 KB))</div><div class="sha256-code">baa3677dd48fa2d0845a18e6891246cc291a6f91be67ad4e0cb0cde2e8948df3</div></div><button class="btn btn-sm" type="button" data-copy-text="baa3677dd48fa2d0845a18e6891246cc291a6f91be67ad4e0cb0cde2e8948df3">Copy SHA-256</button></div>
+            <div class="sha256-panel"><div><div class="proof-strip-label">PDF SHA-256 (bezdek_cap_covering_focused_v4.pdf · 728,066 bytes (711 KB))</div><div class="sha256-code">baa3677dd48fa2d0845a18e6891246cc291a6f91be67ad4e0cb0cde2e8948df3</div></div><button class="btn btn-sm" type="button" data-copy-text="baa3677dd48fa2d0845a18e6891246cc291a6f91be67ad4e0cb0cde2e8948df3">Copy SHA-256</button></div>
 <div class="proof-downloads-grid"><a class="btn btn-sm" href="../proofs/v4/bezdek_cap_covering_focused_v4_frozen.pdf.tsr" download>Download RFC 3161 (.tsr)</a><a class="btn btn-sm" href="../proofs/v4/SHA256SUMS.txt.tsr" download>Download SHA256SUMS.tsr</a><a class="btn btn-sm" href="../proofs/v4/bezdek_cap_covering_focused_v4_frozen.pdf.ots" download>Download Bitcoin OTS (.ots)</a><a class="btn btn-sm" href="../proofs/v4/SHA256SUMS.txt.ots" download>Download SHA256SUMS.ots</a><a class="btn btn-sm" href="../proofs/v4/SHA256SUMS.txt" target="_blank" rel="noopener noreferrer">View SHA256SUMS.txt</a><a class="btn btn-sm" href="../proofs/v4/TIMESTAMP_PROOF.md" target="_blank" rel="noopener noreferrer">Read TIMESTAMP_PROOF.txt</a><a class="btn btn-sm" href="https://github.com/david44hello/paper_bezdek-2013-spherical-cap-covering/tree/main/timestamps/v4" target="_blank" rel="noopener noreferrer">GitHub timestamps/ ↗</a></div>
 <p class="verify-heading">Offline Verification Commands</p>
-<pre class="citation-box" id="verify-cmds"># 1. Verify PDF SHA-256 digest (mv5.pdf)
-sha256sum -c SHA256SUMS.txt
+<pre class="citation-box" id="verify-cmds"># 1. Verify PDF SHA-256 digest (bezdek_cap_covering_focused_v4.pdf)
+echo &quot;baa3677dd48fa2d0845a18e6891246cc291a6f91be67ad4e0cb0cde2e8948df3  bezdek_cap_covering_focused_v4.pdf&quot; | sha256sum -c -
+# (If you also downloaded the TeX and source ZIP from the release: sha256sum -c SHA256SUMS.txt)
 
 # 2. Verify RFC 3161 trusted timestamp token (DigiCert / FreeTSA CA bundle)
-openssl ts -verify -in bezdek_cap_covering_focused_v4_frozen.pdf.tsr -data mv5.pdf -CAfile /etc/ssl/certs/ca-certificates.crt
+openssl ts -verify -in bezdek_cap_covering_focused_v4_frozen.pdf.tsr -data bezdek_cap_covering_focused_v4.pdf -CAfile /etc/ssl/certs/ca-certificates.crt
 
 # 3. Verify Bitcoin OpenTimestamps anchor (requires opentimestamps-client)
-ots verify bezdek_cap_covering_focused_v4_frozen.pdf.ots</pre>
+ots verify -f bezdek_cap_covering_focused_v4.pdf bezdek_cap_covering_focused_v4_frozen.pdf.ots</pre>
 <button class="btn btn-sm" type="button" data-copy-target="verify-cmds">Copy verification commands</button>
           </section>
 

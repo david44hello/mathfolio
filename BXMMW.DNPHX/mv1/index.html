@@ -96,17 +96,18 @@
               <h2>Cryptographic Proof &amp; Offline Verification</h2>
               <span class="card-heading-note">Self-contained verification artifacts for MV1</span>
             </div>
-            <div class="sha256-panel"><div><div class="proof-strip-label">PDF SHA-256 (mv1.pdf · 386,719 bytes (378 KB))</div><div class="sha256-code">8d508a705f9b0f7f2b2cc89956eb3db100dbf9efdfe88a23f652f08a04790f93</div></div><button class="btn btn-sm" type="button" data-copy-text="8d508a705f9b0f7f2b2cc89956eb3db100dbf9efdfe88a23f652f08a04790f93">Copy SHA-256</button></div>
+            <div class="sha256-panel"><div><div class="proof-strip-label">PDF SHA-256 (sharp_order_concentration_vertical_projections_v1.pdf · 386,719 bytes (378 KB))</div><div class="sha256-code">8d508a705f9b0f7f2b2cc89956eb3db100dbf9efdfe88a23f652f08a04790f93</div></div><button class="btn btn-sm" type="button" data-copy-text="8d508a705f9b0f7f2b2cc89956eb3db100dbf9efdfe88a23f652f08a04790f93">Copy SHA-256</button></div>
 <div class="proof-downloads-grid"><a class="btn btn-sm" href="../proofs/v1/sharp_order_concentration_vertical_projections_v1.pdf.tsr" download>Download RFC 3161 (.tsr)</a><a class="btn btn-sm" href="../proofs/v1/SHA256SUMS.txt.tsr" download>Download SHA256SUMS.tsr</a><a class="btn btn-sm" href="../proofs/v1/sharp_order_concentration_vertical_projections_v1.pdf.ots" download>Download Bitcoin OTS (.ots)</a><a class="btn btn-sm" href="../proofs/v1/SHA256SUMS.txt.ots" download>Download SHA256SUMS.ots</a><a class="btn btn-sm" href="../proofs/v1/SHA256SUMS.txt" target="_blank" rel="noopener noreferrer">View SHA256SUMS.txt</a><a class="btn btn-sm" href="../proofs/v1/TIMESTAMP_PROOF.md" target="_blank" rel="noopener noreferrer">Read TIMESTAMP_PROOF.txt</a><a class="btn btn-sm" href="https://github.com/david44hello/paper_sharp_order_concentration_vertical_projections/tree/main/timestamps/v1" target="_blank" rel="noopener noreferrer">GitHub timestamps/ ↗</a></div>
 <p class="verify-heading">Offline Verification Commands</p>
-<pre class="citation-box" id="verify-cmds"># 1. Verify PDF SHA-256 digest (mv1.pdf)
-sha256sum -c SHA256SUMS.txt
+<pre class="citation-box" id="verify-cmds"># 1. Verify PDF SHA-256 digest (sharp_order_concentration_vertical_projections_v1.pdf)
+echo &quot;8d508a705f9b0f7f2b2cc89956eb3db100dbf9efdfe88a23f652f08a04790f93  sharp_order_concentration_vertical_projections_v1.pdf&quot; | sha256sum -c -
+# (If you also downloaded the TeX and source ZIP from the release: sha256sum -c SHA256SUMS.txt)
 
 # 2. Verify RFC 3161 trusted timestamp token (DigiCert / FreeTSA CA bundle)
-openssl ts -verify -in sharp_order_concentration_vertical_projections_v1.pdf.tsr -data mv1.pdf -CAfile /etc/ssl/certs/ca-certificates.crt
+openssl ts -verify -in sharp_order_concentration_vertical_projections_v1.pdf.tsr -data sharp_order_concentration_vertical_projections_v1.pdf -CAfile /etc/ssl/certs/ca-certificates.crt
 
 # 3. Verify Bitcoin OpenTimestamps anchor (requires opentimestamps-client)
-ots verify sharp_order_concentration_vertical_projections_v1.pdf.ots</pre>
+ots verify -f sharp_order_concentration_vertical_projections_v1.pdf sharp_order_concentration_vertical_projections_v1.pdf.ots</pre>
 <button class="btn btn-sm" type="button" data-copy-target="verify-cmds">Copy verification commands</button>
           </section>
 

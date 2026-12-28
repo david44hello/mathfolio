@@ -96,17 +96,18 @@
               <h2>Cryptographic Proof &amp; Offline Verification</h2>
               <span class="card-heading-note">Self-contained verification artifacts for MV1</span>
             </div>
-            <div class="sha256-panel"><div><div class="proof-strip-label">PDF SHA-256 (mv1.pdf · 797,356 bytes (779 KB))</div><div class="sha256-code">989b6cd5a1521f06ce65a77b83efc6e5721849bebaf9916980c5a5175df7b996</div></div><button class="btn btn-sm" type="button" data-copy-text="989b6cd5a1521f06ce65a77b83efc6e5721849bebaf9916980c5a5175df7b996">Copy SHA-256</button></div>
+            <div class="sha256-panel"><div><div class="proof-strip-label">PDF SHA-256 (energy_principle_magnetized_plasmas_v1.pdf · 797,356 bytes (779 KB))</div><div class="sha256-code">989b6cd5a1521f06ce65a77b83efc6e5721849bebaf9916980c5a5175df7b996</div></div><button class="btn btn-sm" type="button" data-copy-text="989b6cd5a1521f06ce65a77b83efc6e5721849bebaf9916980c5a5175df7b996">Copy SHA-256</button></div>
 <div class="proof-downloads-grid"><a class="btn btn-sm" href="../proofs/v1/energy_principle_magnetized_plasmas_v1.pdf.tsr" download>Download RFC 3161 (.tsr)</a><a class="btn btn-sm" href="../proofs/v1/SHA256SUMS.txt.tsr" download>Download SHA256SUMS.tsr</a><a class="btn btn-sm" href="../proofs/v1/energy_principle_magnetized_plasmas_v1.pdf.ots" download>Download Bitcoin OTS (.ots)</a><a class="btn btn-sm" href="../proofs/v1/SHA256SUMS.txt.ots" download>Download SHA256SUMS.ots</a><a class="btn btn-sm" href="../proofs/v1/SHA256SUMS.txt" target="_blank" rel="noopener noreferrer">View SHA256SUMS.txt</a><a class="btn btn-sm" href="../proofs/v1/TIMESTAMP_PROOF.md" target="_blank" rel="noopener noreferrer">Read TIMESTAMP_PROOF.txt</a><a class="btn btn-sm" href="https://github.com/david44hello/paper_energy_principle_magnetized_plasmas/tree/main/timestamps/v1" target="_blank" rel="noopener noreferrer">GitHub timestamps/ ↗</a></div>
 <p class="verify-heading">Offline Verification Commands</p>
-<pre class="citation-box" id="verify-cmds"># 1. Verify PDF SHA-256 digest (mv1.pdf)
-sha256sum -c SHA256SUMS.txt
+<pre class="citation-box" id="verify-cmds"># 1. Verify PDF SHA-256 digest (energy_principle_magnetized_plasmas_v1.pdf)
+echo &quot;989b6cd5a1521f06ce65a77b83efc6e5721849bebaf9916980c5a5175df7b996  energy_principle_magnetized_plasmas_v1.pdf&quot; | sha256sum -c -
+# (If you also downloaded the TeX and source ZIP from the release: sha256sum -c SHA256SUMS.txt)
 
 # 2. Verify RFC 3161 trusted timestamp token (DigiCert / FreeTSA CA bundle)
-openssl ts -verify -in energy_principle_magnetized_plasmas_v1.pdf.tsr -data mv1.pdf -CAfile /etc/ssl/certs/ca-certificates.crt
+openssl ts -verify -in energy_principle_magnetized_plasmas_v1.pdf.tsr -data energy_principle_magnetized_plasmas_v1.pdf -CAfile /etc/ssl/certs/ca-certificates.crt
 
 # 3. Verify Bitcoin OpenTimestamps anchor (requires opentimestamps-client)
-ots verify energy_principle_magnetized_plasmas_v1.pdf.ots</pre>
+ots verify -f energy_principle_magnetized_plasmas_v1.pdf energy_principle_magnetized_plasmas_v1.pdf.ots</pre>
 <button class="btn btn-sm" type="button" data-copy-target="verify-cmds">Copy verification commands</button>
           </section>
 

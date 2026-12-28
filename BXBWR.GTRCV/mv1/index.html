@@ -101,13 +101,14 @@
 <div class="proof-downloads-grid"><a class="btn btn-sm" href="../proofs/v1/hubbard_model_coulomb_patterns_small_positive_temperature_v1.pdf.tsr" download>Download RFC 3161 (.tsr)</a><a class="btn btn-sm" href="../proofs/v1/SHA256SUMS.txt.tsr" download>Download SHA256SUMS.tsr</a><a class="btn btn-sm" href="../proofs/v1/hubbard_model_coulomb_patterns_small_positive_temperature_v1.pdf.ots" download>Download Bitcoin OTS (.ots)</a><a class="btn btn-sm" href="../proofs/v1/SHA256SUMS.txt.ots" download>Download SHA256SUMS.ots</a><a class="btn btn-sm" href="../proofs/v1/SHA256SUMS.txt" target="_blank" rel="noopener noreferrer">View SHA256SUMS.txt</a><a class="btn btn-sm" href="../proofs/v1/TIMESTAMP_PROOF.md" target="_blank" rel="noopener noreferrer">Read TIMESTAMP_PROOF.txt</a><a class="btn btn-sm" href="https://github.com/david44hello/paper_hubbard-model-coulomb-patterns-at-small-positive-temperature/tree/main/timestamps/v1" target="_blank" rel="noopener noreferrer">GitHub timestamps/ ↗</a></div>
 <p class="verify-heading">Offline Verification Commands</p>
 <pre class="citation-box" id="verify-cmds"># 1. Verify PDF SHA-256 digest (v1.pdf)
-sha256sum -c SHA256SUMS.txt
+echo &quot;20ca3f7237075b1beda3d20c80b7d50d9a84a94ff5c10267dc90c5aac13ff068  v1.pdf&quot; | sha256sum -c -
+# (If you also downloaded the TeX and source ZIP from the release: sha256sum -c SHA256SUMS.txt)
 
 # 2. Verify RFC 3161 trusted timestamp token (DigiCert / FreeTSA CA bundle)
 openssl ts -verify -in hubbard_model_coulomb_patterns_small_positive_temperature_v1.pdf.tsr -data v1.pdf -CAfile /etc/ssl/certs/ca-certificates.crt
 
 # 3. Verify Bitcoin OpenTimestamps anchor (requires opentimestamps-client)
-ots verify hubbard_model_coulomb_patterns_small_positive_temperature_v1.pdf.ots</pre>
+ots verify -f v1.pdf hubbard_model_coulomb_patterns_small_positive_temperature_v1.pdf.ots</pre>
 <button class="btn btn-sm" type="button" data-copy-target="verify-cmds">Copy verification commands</button>
           </section>
 

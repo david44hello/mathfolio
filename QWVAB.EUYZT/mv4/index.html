@@ -97,17 +97,18 @@
               <h2>Cryptographic Proof &amp; Offline Verification</h2>
               <span class="card-heading-note">Self-contained verification artifacts for MV4</span>
             </div>
-            <div class="sha256-panel"><div><div class="proof-strip-label">PDF SHA-256 (mv4.pdf · 786,168 bytes (768 KB))</div><div class="sha256-code">19993050ec34ffcb1bd50f2cf97ecb1d6a1e765c4c4dc3831410c74d6ae298b7</div></div><button class="btn btn-sm" type="button" data-copy-text="19993050ec34ffcb1bd50f2cf97ecb1d6a1e765c4c4dc3831410c74d6ae298b7">Copy SHA-256</button></div>
+            <div class="sha256-panel"><div><div class="proof-strip-label">PDF SHA-256 (Goel_bermonds_1978_conjecture_on_cartesian_products_holds_at_large_rank_v3.pdf · 786,168 bytes (768 KB))</div><div class="sha256-code">19993050ec34ffcb1bd50f2cf97ecb1d6a1e765c4c4dc3831410c74d6ae298b7</div></div><button class="btn btn-sm" type="button" data-copy-text="19993050ec34ffcb1bd50f2cf97ecb1d6a1e765c4c4dc3831410c74d6ae298b7">Copy SHA-256</button></div>
 <div class="proof-downloads-grid"><a class="btn btn-sm" href="../proofs/v3/Goel_bermonds_1978_conjecture_on_cartesian_products_holds_at_large_rank_v3.pdf.tsr" download>Download RFC 3161 (.tsr)</a><a class="btn btn-sm" href="../proofs/v3/SHA256SUMS.txt.tsr" download>Download SHA256SUMS.tsr</a><a class="btn btn-sm" href="../proofs/v3/Goel_bermonds_1978_conjecture_on_cartesian_products_holds_at_large_rank_v3.pdf.ots" download>Download Bitcoin OTS (.ots)</a><a class="btn btn-sm" href="../proofs/v3/SHA256SUMS.txt.ots" download>Download SHA256SUMS.ots</a><a class="btn btn-sm" href="../proofs/v3/SHA256SUMS.txt" target="_blank" rel="noopener noreferrer">View SHA256SUMS.txt</a><a class="btn btn-sm" href="../proofs/v3/TIMESTAMP_PROOF.md" target="_blank" rel="noopener noreferrer">Read TIMESTAMP_PROOF.txt</a><a class="btn btn-sm" href="https://github.com/david44hello/paper_bermond-1978-conjecture-cartesian-products/tree/main/timestamps/v3" target="_blank" rel="noopener noreferrer">GitHub timestamps/ ↗</a></div>
 <p class="verify-heading">Offline Verification Commands</p>
-<pre class="citation-box" id="verify-cmds"># 1. Verify PDF SHA-256 digest (mv4.pdf)
-sha256sum -c SHA256SUMS.txt
+<pre class="citation-box" id="verify-cmds"># 1. Verify PDF SHA-256 digest (Goel_bermonds_1978_conjecture_on_cartesian_products_holds_at_large_rank_v3.pdf)
+echo &quot;19993050ec34ffcb1bd50f2cf97ecb1d6a1e765c4c4dc3831410c74d6ae298b7  Goel_bermonds_1978_conjecture_on_cartesian_products_holds_at_large_rank_v3.pdf&quot; | sha256sum -c -
+# (If you also downloaded the TeX and source ZIP from the release: sha256sum -c SHA256SUMS.txt)
 
 # 2. Verify RFC 3161 trusted timestamp token (DigiCert / FreeTSA CA bundle)
-openssl ts -verify -in Goel_bermonds_1978_conjecture_on_cartesian_products_holds_at_large_rank_v3.pdf.tsr -data mv4.pdf -CAfile /etc/ssl/certs/ca-certificates.crt
+openssl ts -verify -in Goel_bermonds_1978_conjecture_on_cartesian_products_holds_at_large_rank_v3.pdf.tsr -data Goel_bermonds_1978_conjecture_on_cartesian_products_holds_at_large_rank_v3.pdf -CAfile /etc/ssl/certs/ca-certificates.crt
 
 # 3. Verify Bitcoin OpenTimestamps anchor (requires opentimestamps-client)
-ots verify Goel_bermonds_1978_conjecture_on_cartesian_products_holds_at_large_rank_v3.pdf.ots</pre>
+ots verify -f Goel_bermonds_1978_conjecture_on_cartesian_products_holds_at_large_rank_v3.pdf Goel_bermonds_1978_conjecture_on_cartesian_products_holds_at_large_rank_v3.pdf.ots</pre>
 <button class="btn btn-sm" type="button" data-copy-target="verify-cmds">Copy verification commands</button>
           </section>
 

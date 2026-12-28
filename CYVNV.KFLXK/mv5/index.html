@@ -97,17 +97,18 @@
               <h2>Cryptographic Proof &amp; Offline Verification</h2>
               <span class="card-heading-note">Self-contained verification artifacts for MV5</span>
             </div>
-            <div class="sha256-panel"><div><div class="proof-strip-label">PDF SHA-256 (mv5.pdf · 673,435 bytes (658 KB))</div><div class="sha256-code">90bb05259ebebbf8da15acb60965255e6c84d01337d223a42012ba89a06e01f1</div></div><button class="btn btn-sm" type="button" data-copy-text="90bb05259ebebbf8da15acb60965255e6c84d01337d223a42012ba89a06e01f1">Copy SHA-256</button></div>
+            <div class="sha256-panel"><div><div class="proof-strip-label">PDF SHA-256 (brocard_problem_solved_v5.pdf · 673,435 bytes (658 KB))</div><div class="sha256-code">90bb05259ebebbf8da15acb60965255e6c84d01337d223a42012ba89a06e01f1</div></div><button class="btn btn-sm" type="button" data-copy-text="90bb05259ebebbf8da15acb60965255e6c84d01337d223a42012ba89a06e01f1">Copy SHA-256</button></div>
 <div class="proof-downloads-grid"><a class="btn btn-sm" href="../proofs/v5/brocard_problem_solved_v5.pdf.tsr" download>Download RFC 3161 (.tsr)</a><a class="btn btn-sm" href="../proofs/v5/SHA256SUMS.txt.tsr" download>Download SHA256SUMS.tsr</a><a class="btn btn-sm" href="../proofs/v5/brocard_problem_solved_v5.pdf.ots" download>Download Bitcoin OTS (.ots)</a><a class="btn btn-sm" href="../proofs/v5/SHA256SUMS.txt.ots" download>Download SHA256SUMS.ots</a><a class="btn btn-sm" href="../proofs/v5/SHA256SUMS.txt" target="_blank" rel="noopener noreferrer">View SHA256SUMS.txt</a><a class="btn btn-sm" href="../proofs/v5/TIMESTAMP_PROOF.md" target="_blank" rel="noopener noreferrer">Read TIMESTAMP_PROOF.txt</a><a class="btn btn-sm" href="https://github.com/david44hello/paper_brocard-factorial-powers/tree/main/timestamps/v5" target="_blank" rel="noopener noreferrer">GitHub timestamps/ ↗</a></div>
 <p class="verify-heading">Offline Verification Commands</p>
-<pre class="citation-box" id="verify-cmds"># 1. Verify PDF SHA-256 digest (mv5.pdf)
-sha256sum -c SHA256SUMS.txt
+<pre class="citation-box" id="verify-cmds"># 1. Verify PDF SHA-256 digest (brocard_problem_solved_v5.pdf)
+echo &quot;90bb05259ebebbf8da15acb60965255e6c84d01337d223a42012ba89a06e01f1  brocard_problem_solved_v5.pdf&quot; | sha256sum -c -
+# (If you also downloaded the TeX and source ZIP from the release: sha256sum -c SHA256SUMS.txt)
 
 # 2. Verify RFC 3161 trusted timestamp token (DigiCert / FreeTSA CA bundle)
-openssl ts -verify -in brocard_problem_solved_v5.pdf.tsr -data mv5.pdf -CAfile /etc/ssl/certs/ca-certificates.crt
+openssl ts -verify -in brocard_problem_solved_v5.pdf.tsr -data brocard_problem_solved_v5.pdf -CAfile /etc/ssl/certs/ca-certificates.crt
 
 # 3. Verify Bitcoin OpenTimestamps anchor (requires opentimestamps-client)
-ots verify brocard_problem_solved_v5.pdf.ots</pre>
+ots verify -f brocard_problem_solved_v5.pdf brocard_problem_solved_v5.pdf.ots</pre>
 <button class="btn btn-sm" type="button" data-copy-target="verify-cmds">Copy verification commands</button>
           </section>
 

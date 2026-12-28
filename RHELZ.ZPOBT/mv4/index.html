@@ -97,17 +97,18 @@
               <h2>Cryptographic Proof &amp; Offline Verification</h2>
               <span class="card-heading-note">Self-contained verification artifacts for MV4</span>
             </div>
-            <div class="sha256-panel"><div><div class="proof-strip-label">PDF SHA-256 (mv4.pdf · 504,154 bytes (492 KB))</div><div class="sha256-code">6f1242036b36217bc6d80326df8738fc910f9a3ebd60437158d368facd35af95</div></div><button class="btn btn-sm" type="button" data-copy-text="6f1242036b36217bc6d80326df8738fc910f9a3ebd60437158d368facd35af95">Copy SHA-256</button></div>
+            <div class="sha256-panel"><div><div class="proof-strip-label">PDF SHA-256 (doped_hubbard_magnetic_coexistence_hole_binding_v4.pdf · 504,154 bytes (492 KB))</div><div class="sha256-code">6f1242036b36217bc6d80326df8738fc910f9a3ebd60437158d368facd35af95</div></div><button class="btn btn-sm" type="button" data-copy-text="6f1242036b36217bc6d80326df8738fc910f9a3ebd60437158d368facd35af95">Copy SHA-256</button></div>
 <div class="proof-downloads-grid"><a class="btn btn-sm" href="../proofs/v4/doped_hubbard_magnetic_coexistence_hole_binding_v4.pdf.tsr" download>Download RFC 3161 (.tsr)</a><a class="btn btn-sm" href="../proofs/v4/SHA256SUMS.txt.tsr" download>Download SHA256SUMS.tsr</a><a class="btn btn-sm" href="../proofs/v4/doped_hubbard_magnetic_coexistence_hole_binding_v4.pdf.ots" download>Download Bitcoin OTS (.ots)</a><a class="btn btn-sm" href="../proofs/v4/SHA256SUMS.txt.ots" download>Download SHA256SUMS.ots</a><a class="btn btn-sm" href="../proofs/v4/SHA256SUMS.txt" target="_blank" rel="noopener noreferrer">View SHA256SUMS.txt</a><a class="btn btn-sm" href="../proofs/v4/TIMESTAMP_PROOF.md" target="_blank" rel="noopener noreferrer">Read TIMESTAMP_PROOF.txt</a><a class="btn btn-sm" href="https://github.com/david44hello/paper_doped-hubbard-magnetic-coexistence-hole-binding/tree/main/timestamps/v4" target="_blank" rel="noopener noreferrer">GitHub timestamps/ ↗</a></div>
 <p class="verify-heading">Offline Verification Commands</p>
-<pre class="citation-box" id="verify-cmds"># 1. Verify PDF SHA-256 digest (mv4.pdf)
-sha256sum -c SHA256SUMS.txt
+<pre class="citation-box" id="verify-cmds"># 1. Verify PDF SHA-256 digest (doped_hubbard_magnetic_coexistence_hole_binding_v4.pdf)
+echo &quot;6f1242036b36217bc6d80326df8738fc910f9a3ebd60437158d368facd35af95  doped_hubbard_magnetic_coexistence_hole_binding_v4.pdf&quot; | sha256sum -c -
+# (If you also downloaded the TeX and source ZIP from the release: sha256sum -c SHA256SUMS.txt)
 
 # 2. Verify RFC 3161 trusted timestamp token (DigiCert / FreeTSA CA bundle)
-openssl ts -verify -in doped_hubbard_magnetic_coexistence_hole_binding_v4.pdf.tsr -data mv4.pdf -CAfile /etc/ssl/certs/ca-certificates.crt
+openssl ts -verify -in doped_hubbard_magnetic_coexistence_hole_binding_v4.pdf.tsr -data doped_hubbard_magnetic_coexistence_hole_binding_v4.pdf -CAfile /etc/ssl/certs/ca-certificates.crt
 
 # 3. Verify Bitcoin OpenTimestamps anchor (requires opentimestamps-client)
-ots verify doped_hubbard_magnetic_coexistence_hole_binding_v4.pdf.ots</pre>
+ots verify -f doped_hubbard_magnetic_coexistence_hole_binding_v4.pdf doped_hubbard_magnetic_coexistence_hole_binding_v4.pdf.ots</pre>
 <button class="btn btn-sm" type="button" data-copy-target="verify-cmds">Copy verification commands</button>
           </section>
 
