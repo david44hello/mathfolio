@@ -1,7 +1,7 @@
 {
   "site_name": "MathPreprints",
   "domain": "mathpreprints.org",
-  "generated_utc": "2026-12-28T23:15:23Z",
+  "generated_utc": "2026-12-28T23:34:56Z",
   "users": [
     {
       "username": "davegoel",
@@ -20830,16 +20830,88 @@
       ],
       "orcid": "0009-0008-7568-1943",
       "title": "One Spin-1/2 per Site Suffices for a Gapped SU(2)-Invariant Spin Liquid on the Square Lattice",
-      "abstract": "We construct a finite-range, frustration-free Hamiltonian on the square lattice with a single spin 1/2 at each site. It is invariant under unit translations, spin rotations and time reversal. On every sufficiently large torus of even area it has four exactly locally indistinguishable ground states and a uniform spectral gap. After adjoining product spins on these tori, we give a uniformly gapped local path to the toric code, allowing symmetry breaking along the path. On the plane the unique frustration-free state is pure, symmetric and gapped. The construction superposes tilings of each row by intervals of two consecutive lengths. Locally readable singlet markers allow all tilings to share a single reference system of odd vertex charges. Compressing its Hamiltonian gives a gap bound on the whole microscopic Hilbert space. The interactions involve many spins.",
+      "abstract": "Theorems of Lieb–Schultz–Mattis type rule out a unique gapped ground state on suitable tori when a translation- and spin-rotation-invariant system has an odd number of spins 1/2 in each cell. We prove that a gapped spin liquid is nevertheless possible with a single spin 1/2 at each site of the square lattice. Our Hamiltonian is a finite-range, frustration-free sum of local projections, invariant under unit translations, spin rotations and time reversal. On every torus of even area with both periods sufficiently large it has four ground states, exactly indistinguishable by local measurements, and a spectral gap of at least 49/50. On the plane the unique frustration-free state is pure, symmetric and gapped. After we adjoin product spins on the same tori, a uniformly gapped local path that may break the symmetries leads to the toric code with decoupled spins. The ground states superpose all tilings of each row by intervals of two consecutive lengths. A local decoder maps the tilings to one reference system, whose gap bound carries over to the spins. The interactions involve many spins.",
       "category": "Mathematics",
       "discipline": "Mathematics",
-      "latest_version": "MV2",
-      "version_count": 2,
+      "latest_version": "MV3",
+      "version_count": 3,
       "first_date": "2026-12-26T02:56:21Z",
-      "latest_date": "2026-12-26T06:39:17Z",
+      "latest_date": "2026-12-28T23:23:04Z",
       "published_date": "2026-12-26",
-      "pdf_url": "https://mathpreprints.org/PKCNP.CDVWS/v2.pdf",
+      "pdf_url": "https://mathpreprints.org/PKCNP.CDVWS/v3.pdf",
       "versions": [
+        {
+          "orig_version": "v3",
+          "version": "MV3",
+          "earliest_utc": "2026-12-28 23:23 UTC",
+          "earliest_utc_iso": "2026-12-28T23:23:04Z",
+          "earliest_source": "GitHub",
+          "date": "2026-12-28",
+          "pdf_url": "https://mathpreprints.org/PKCNP.CDVWS/v3.pdf",
+          "lean4": true,
+          "lean4_status": "verified",
+          "lean4_url": "https://github.com/david44hello/paper_square-lattice-su2-gapped-spin-liquid/tree/v3",
+          "note": "",
+          "zenodo_record_id": "25732546",
+          "zenodo_url": "https://zenodo.org/records/25732546",
+          "github_tag": "v3",
+          "github_tag_url": "https://github.com/david44hello/paper_square-lattice-su2-gapped-spin-liquid/tree/v3",
+          "hexagon_status": "QUEUED",
+          "palomar_id": "",
+          "platforms": {
+            "mathfolio": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://mathpreprints.org/PKCNP.CDVWS/mv3/",
+              "utc": "2026-12-28 23:25 UTC",
+              "has_pdf": true
+            },
+            "github": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://github.com/david44hello/paper_square-lattice-su2-gapped-spin-liquid/tree/v3",
+              "tag": "v3",
+              "utc": "2026-12-28 23:23 UTC"
+            },
+            "zenodo": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://zenodo.org/records/25732546",
+              "record_id": "25732546",
+              "doi": "10.5281/zenodo.25732546",
+              "version": "v3",
+              "utc": "2026-12-28 23:25 UTC"
+            },
+            "hexagon": {
+              "present": false,
+              "status": "QUEUED",
+              "url": "https://hexagonmath.org/2612.08241",
+              "id": "2612.08241",
+              "version": "",
+              "utc": ""
+            },
+            "palomar": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "utc": ""
+            }
+          },
+          "version_slug": "mv3",
+          "authors": [
+            {
+              "name": "Dave Goel",
+              "orcid": "0009-0008-7568-1943",
+              "handle": "davegoel"
+            }
+          ],
+          "pdf_sha256": "73d30797ac7c9486bbbfb42e849a959848d09b8559173ffcb43a449e2f290b9e",
+          "pdf_bytes": 570928,
+          "proofs": {
+            "has_proofs": false
+          }
+        },
         {
           "orig_version": "v2",
           "version": "MV2",
@@ -20847,7 +20919,7 @@
           "earliest_utc_iso": "2026-12-26T06:39:17Z",
           "earliest_source": "GitHub",
           "date": "2026-12-26",
-          "pdf_url": "https://mathpreprints.org/PKCNP.CDVWS/v2.pdf",
+          "pdf_url": "https://zenodo.org/records/25649117/files/square_lattice_su2_gapped_spin_liquid_v2.pdf",
           "lean4": true,
           "lean4_status": "verified",
           "lean4_url": "https://github.com/david44hello/paper_square-lattice-su2-gapped-spin-liquid/tree/v2",
@@ -20935,7 +21007,7 @@
           "earliest_utc_iso": "2026-12-26T02:56:21Z",
           "earliest_source": "GitHub",
           "date": "2026-12-26",
-          "pdf_url": "https://zenodo.org/records/25645683/files/square_lattice_su2_gapped_spin_liquid_v1.pdf",
+          "pdf_url": "https://mathpreprints.org/PKCNP.CDVWS/v1.pdf",
           "lean4": false,
           "lean4_status": "none",
           "lean4_url": "",
@@ -21019,24 +21091,24 @@
       ],
       "mirrors": {
         "master": {
-          "version": "MV2",
+          "version": "MV3",
           "url": "https://mathfolio.org/PKCNP.CDVWS",
           "status": "Master",
-          "pdf_url": "https://mathpreprints.org/PKCNP.CDVWS/v2.pdf"
+          "pdf_url": "https://mathpreprints.org/PKCNP.CDVWS/v3.pdf"
         },
         "zenodo": {
-          "version": "MV2",
+          "version": "MV3",
           "doi": "10.5281/zenodo.25645682",
-          "record_id": "25649117",
+          "record_id": "25732546",
           "url": "https://doi.org/10.5281/zenodo.25645682",
-          "status": "Live (MV2)"
+          "status": "Live (MV3)"
         },
         "github": {
           "repo": "david44hello/paper_square-lattice-su2-gapped-spin-liquid",
-          "version": "MV2",
-          "tag": "v2",
+          "version": "MV3",
+          "tag": "v3",
           "url": "https://github.com/david44hello/paper_square-lattice-su2-gapped-spin-liquid",
-          "status": "Live (MV2)"
+          "status": "Live (MV3)"
         },
         "hexagon": {
           "id": "2612.08241",
@@ -22439,13 +22511,101 @@
       "abstract": "A particle moves at unit speed inside a bounded polytope Q ⊂ ℝ^d, d ≥ 2, with connected interior, convex or not, and is reflected at the facets. We prove that almost every orbit is uniformly distributed in Q. The billiard flow is weakly mixing as soon as it is ergodic, and both hold exactly when the group generated by the linear reflections in the facets is infinite and irreducible. No Diophantine condition is needed. These results follow from a theorem on geodesic flows on compact oriented flat manifolds with polyhedral cone singularities. As an application we find all masses for which N ≥ 3 point particles on a line, colliding elastically with each other and with two walls, fail to be ergodic at fixed energy. For N ≠ 4 these are only the equal masses, and for N = 4 there are twelve further ordered mass tuples up to a common factor. We also give the complete list for N ≥ 4 particles on a ring with total momentum zero.",
       "category": "Mathematics",
       "discipline": "Mathematics",
-      "latest_version": "MV2",
-      "version_count": 2,
+      "latest_version": "MV3",
+      "version_count": 3,
       "first_date": "2026-12-25T21:45:41Z",
-      "latest_date": "2026-12-26T18:27:37Z",
+      "latest_date": "2026-12-28T23:27:57Z",
       "published_date": "2026-12-25",
-      "pdf_url": "https://mathpreprints.org/NSHZH.SBZND/v2.pdf",
+      "pdf_url": "https://mathpreprints.org/NSHZH.SBZND/v3.pdf",
       "versions": [
+        {
+          "orig_version": "v3",
+          "version": "MV3",
+          "earliest_utc": "2026-12-28 23:27 UTC",
+          "earliest_utc_iso": "2026-12-28T23:27:57Z",
+          "earliest_source": "GitHub",
+          "date": "2026-12-28",
+          "pdf_url": "https://mathpreprints.org/NSHZH.SBZND/v3.pdf",
+          "lean4": true,
+          "lean4_status": "verified",
+          "lean4_url": "https://github.com/david44hello/paper_polyhedral_billiards_weak_mixing/tree/v3",
+          "note": "",
+          "zenodo_record_id": "25732659",
+          "zenodo_url": "https://zenodo.org/records/25732659",
+          "github_tag": "v3",
+          "github_tag_url": "https://github.com/david44hello/paper_polyhedral_billiards_weak_mixing/tree/v3",
+          "hexagon_status": "QUEUED",
+          "palomar_id": "",
+          "platforms": {
+            "mathfolio": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://mathpreprints.org/NSHZH.SBZND/mv3/",
+              "utc": "2026-12-28 23:30 UTC",
+              "has_pdf": true
+            },
+            "github": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://github.com/david44hello/paper_polyhedral_billiards_weak_mixing/tree/v3",
+              "tag": "v3",
+              "utc": "2026-12-28 23:27 UTC"
+            },
+            "zenodo": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://zenodo.org/records/25732659",
+              "record_id": "25732659",
+              "doi": "10.5281/zenodo.25732659",
+              "version": "v3",
+              "utc": "2026-12-28 23:30 UTC"
+            },
+            "hexagon": {
+              "present": false,
+              "status": "QUEUED",
+              "url": "https://hexagonmath.org/2612.09052",
+              "id": "2612.09052",
+              "version": "",
+              "utc": ""
+            },
+            "palomar": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "utc": ""
+            }
+          },
+          "version_slug": "mv3",
+          "authors": [
+            {
+              "name": "Dave Goel",
+              "orcid": "0009-0008-7568-1943",
+              "handle": "davegoel"
+            }
+          ],
+          "pdf_sha256": "132e97bca7956c13ca116525d49be24dd1a8ee0cb251b2b14f8b874a15edc883",
+          "pdf_bytes": 1286522,
+          "proofs": {
+            "has_proofs": true,
+            "sha256sums_url": "https://mathpreprints.org/NSHZH.SBZND/proofs/v3/SHA256SUMS.txt",
+            "tsr_url": "https://mathpreprints.org/NSHZH.SBZND/proofs/v3/polyhedral_billiards_weak_mixing_v3.pdf.tsr",
+            "tsr_sums_url": "https://mathpreprints.org/NSHZH.SBZND/proofs/v3/SHA256SUMS.txt.tsr",
+            "ots_url": "https://mathpreprints.org/NSHZH.SBZND/proofs/v3/polyhedral_billiards_weak_mixing_v3.pdf.ots",
+            "ots_sums_url": "https://mathpreprints.org/NSHZH.SBZND/proofs/v3/SHA256SUMS.txt.ots",
+            "proof_doc_url": "https://mathpreprints.org/NSHZH.SBZND/proofs/v3/TIMESTAMP_PROOF.md",
+            "github_timestamps_url": "https://github.com/david44hello/paper_polyhedral_billiards_weak_mixing/tree/main/timestamps/v3",
+            "files": [
+              "SHA256SUMS.txt",
+              "SHA256SUMS.txt.ots",
+              "SHA256SUMS.txt.tsr",
+              "TIMESTAMP_PROOF.md",
+              "TIMESTAMP_PROOF.txt",
+              "polyhedral_billiards_weak_mixing_v3.pdf.ots",
+              "polyhedral_billiards_weak_mixing_v3.pdf.tsr"
+            ]
+          }
+        },
         {
           "orig_version": "v2",
           "version": "MV2",
@@ -22453,7 +22613,7 @@
           "earliest_utc_iso": "2026-12-26T18:27:37Z",
           "earliest_source": "GitHub",
           "date": "2026-12-26",
-          "pdf_url": "https://mathpreprints.org/NSHZH.SBZND/v2.pdf",
+          "pdf_url": "https://zenodo.org/records/25664770/files/polyhedral_billiards_weak_mixing_v2.pdf",
           "lean4": true,
           "lean4_status": "verified",
           "lean4_url": "https://github.com/david44hello/paper_polyhedral_billiards_weak_mixing/tree/v2",
@@ -22541,7 +22701,7 @@
           "earliest_utc_iso": "2026-12-25T21:45:41Z",
           "earliest_source": "GitHub",
           "date": "2026-12-25",
-          "pdf_url": "https://zenodo.org/records/25641714/files/polyhedral_billiards_weak_mixing.pdf",
+          "pdf_url": "https://mathpreprints.org/NSHZH.SBZND/v1.pdf",
           "lean4": false,
           "lean4_status": "none",
           "lean4_url": "",
@@ -22625,24 +22785,24 @@
       ],
       "mirrors": {
         "master": {
-          "version": "MV2",
+          "version": "MV3",
           "url": "https://mathfolio.org/NSHZH.SBZND",
           "status": "Master",
-          "pdf_url": "https://mathpreprints.org/NSHZH.SBZND/v2.pdf"
+          "pdf_url": "https://mathpreprints.org/NSHZH.SBZND/v3.pdf"
         },
         "zenodo": {
-          "version": "MV2",
+          "version": "MV3",
           "doi": "10.5281/zenodo.25641713",
-          "record_id": "25664770",
+          "record_id": "25732659",
           "url": "https://doi.org/10.5281/zenodo.25641713",
-          "status": "Live (MV2)"
+          "status": "Live (MV3)"
         },
         "github": {
           "repo": "david44hello/paper_polyhedral_billiards_weak_mixing",
-          "version": "MV2",
-          "tag": "v2",
+          "version": "MV3",
+          "tag": "v3",
           "url": "https://github.com/david44hello/paper_polyhedral_billiards_weak_mixing",
-          "status": "Live (MV2)"
+          "status": "Live (MV3)"
         },
         "hexagon": {
           "id": "2612.09052",
