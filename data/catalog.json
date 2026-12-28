@@ -1,7 +1,7 @@
 {
   "site_name": "MathPreprints",
   "domain": "mathpreprints.org",
-  "generated_utc": "2026-12-28T01:58:25Z",
+  "generated_utc": "2026-12-28T02:12:50Z",
   "users": [
     {
       "username": "davegoel",
@@ -7508,7 +7508,7 @@
           "zenodo_url": "https://zenodo.org/records/25695233",
           "github_tag": "v2",
           "github_tag_url": "https://github.com/david44hello/paper_cube_local_maximizer_isotropic_constant/tree/v2",
-          "hexagon_status": "QUEUED",
+          "hexagon_status": "MODERATION",
           "palomar_id": "",
           "platforms": {
             "mathfolio": {
@@ -7536,7 +7536,7 @@
             },
             "hexagon": {
               "present": false,
-              "status": "QUEUED",
+              "status": "MODERATION",
               "url": "",
               "id": "",
               "version": "",
@@ -147211,13 +147211,100 @@
       "abstract": "Bulatov and Zhuk proved that every finite-domain constraint satisfaction problem (CSP) is either solvable in polynomial time or NP-complete. A central open question since then is whether a single, simple, uniform polynomial-time algorithm solves all tractable CSPs. Coset CSPs over finite groups are a key test case: recent results rule out the major competing linear and affine hierarchies there. Ó Conghaile's cohomological k-consistency (Cohk) is a leading remaining candidate, previously established only for abelian groups, nilpotent groups, and a restricted solvable subclass. We prove that Cohk decides every coset CSP over any finite family of finite solvable groups, with a constant k depending only on the groups and the constraint arity, not on the instance. The proof does not use the Classification of Finite Simple Groups. Together with prior lower bounds, it separates Cohk from non-singleton saturated affine consistency on every non-nilpotent solvable group. An expanded version extends this result to sporadic simple groups, exceptional groups of Lie type, and classical and alternating groups of low dimension and degree.",
       "category": "cs.CC — Computational Complexity",
       "discipline": "Mathematics",
-      "latest_version": "MV6",
-      "version_count": 6,
+      "latest_version": "MV7",
+      "version_count": 7,
       "first_date": "2026-12-02T05:00:36Z",
-      "latest_date": "2026-12-24T21:50:11Z",
+      "latest_date": "2026-12-28T02:10:23Z",
       "published_date": "2026-12-02",
-      "pdf_url": "https://mathpreprints.org/FPAKI.GLFVW/v5.pdf",
+      "pdf_url": "https://mathpreprints.org/FPAKI.GLFVW/v6.pdf",
       "versions": [
+        {
+          "orig_version": "v6",
+          "version": "MV7",
+          "earliest_utc": "2026-12-28 02:10 UTC",
+          "earliest_utc_iso": "2026-12-28T02:10:23Z",
+          "earliest_source": "Zenodo",
+          "date": "2026-12-28",
+          "pdf_url": "https://mathpreprints.org/FPAKI.GLFVW/v6.pdf",
+          "lean4": true,
+          "lean4_status": "verified",
+          "note": "",
+          "zenodo_record_id": "25702069",
+          "zenodo_url": "https://zenodo.org/records/25702069",
+          "github_tag": "v6",
+          "github_tag_url": "https://github.com/david44hello/paper_cohomological-k-consistency-group-csps/tree/v6",
+          "hexagon_status": "QUEUED",
+          "palomar_id": "",
+          "platforms": {
+            "mathfolio": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://mathpreprints.org/FPAKI.GLFVW/mv7/",
+              "utc": "2026-12-28 02:10 UTC",
+              "has_pdf": true
+            },
+            "github": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://github.com/david44hello/paper_cohomological-k-consistency-group-csps/tree/v6",
+              "tag": "v6",
+              "utc": ""
+            },
+            "zenodo": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://zenodo.org/records/25702069",
+              "record_id": "25702069",
+              "doi": "10.5281/zenodo.25702069",
+              "version": "v6",
+              "utc": "2026-12-28 02:10 UTC"
+            },
+            "hexagon": {
+              "present": false,
+              "status": "QUEUED",
+              "url": "https://hexagonmath.org/2612.00186",
+              "id": "2612.00186",
+              "version": "",
+              "utc": ""
+            },
+            "palomar": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "utc": ""
+            }
+          },
+          "version_slug": "mv7",
+          "authors": [
+            {
+              "name": "Dave Goel",
+              "orcid": "0009-0008-7568-1943",
+              "handle": "davegoel"
+            }
+          ],
+          "pdf_sha256": "4496e354b7557993c1c4fd73883a1e4bd6fa128c48ec2f71fe849d821b68c9ef",
+          "pdf_bytes": 790424,
+          "proofs": {
+            "has_proofs": true,
+            "sha256sums_url": "https://mathpreprints.org/FPAKI.GLFVW/proofs/v6/SHA256SUMS.txt",
+            "tsr_url": "https://mathpreprints.org/FPAKI.GLFVW/proofs/v6/coset_csp_solvable_focused_v6.pdf.tsr",
+            "tsr_sums_url": "https://mathpreprints.org/FPAKI.GLFVW/proofs/v6/SHA256SUMS.txt.tsr",
+            "ots_url": "https://mathpreprints.org/FPAKI.GLFVW/proofs/v6/coset_csp_solvable_focused_v6.pdf.ots",
+            "ots_sums_url": "https://mathpreprints.org/FPAKI.GLFVW/proofs/v6/SHA256SUMS.txt.ots",
+            "proof_doc_url": "https://mathpreprints.org/FPAKI.GLFVW/proofs/v6/TIMESTAMP_PROOF.md",
+            "github_timestamps_url": "https://github.com/david44hello/paper_cohomological-k-consistency-group-csps/tree/main/timestamps/v6",
+            "files": [
+              "SHA256SUMS.txt",
+              "SHA256SUMS.txt.ots",
+              "SHA256SUMS.txt.tsr",
+              "TIMESTAMP_PROOF.md",
+              "TIMESTAMP_PROOF.txt",
+              "coset_csp_solvable_focused_v6.pdf.ots",
+              "coset_csp_solvable_focused_v6.pdf.tsr"
+            ]
+          }
+        },
         {
           "orig_version": "v5",
           "version": "MV6",
@@ -147225,7 +147312,7 @@
           "earliest_utc_iso": "2026-12-24T21:50:11Z",
           "earliest_source": "Zenodo",
           "date": "2026-12-24",
-          "pdf_url": "https://mathpreprints.org/FPAKI.GLFVW/v5.pdf",
+          "pdf_url": "https://zenodo.org/records/25614737/files/coset_csp_solvable_focused_v5.pdf",
           "lean4": true,
           "lean4_status": "verified",
           "note": "",
@@ -147233,7 +147320,7 @@
           "zenodo_url": "https://zenodo.org/records/25614737",
           "github_tag": "v5",
           "github_tag_url": "https://github.com/david44hello/paper_cohomological-k-consistency-group-csps/tree/v5",
-          "hexagon_status": "MODERATION",
+          "hexagon_status": "LIVE",
           "palomar_id": "",
           "platforms": {
             "mathfolio": {
@@ -147260,12 +147347,12 @@
               "utc": "2026-12-24 21:50 UTC"
             },
             "hexagon": {
-              "present": false,
-              "status": "MODERATION",
+              "present": true,
+              "status": "LIVE",
               "url": "https://hexagonmath.org/2612.00186",
               "id": "2612.00186",
               "version": "",
-              "utc": ""
+              "utc": "2026-12-27 10:03 UTC"
             },
             "palomar": {
               "present": false,
@@ -147628,7 +147715,7 @@
           "earliest_utc_iso": "2026-12-02T05:00:36Z",
           "earliest_source": "Zenodo",
           "date": "2026-12-02",
-          "pdf_url": "https://zenodo.org/records/24738346/files/Goel_cohomological_k_consistency_decides_coset_csps_over_all_finite_solvable_groups.pdf",
+          "pdf_url": "https://mathpreprints.org/FPAKI.GLFVW/v1.1.pdf",
           "lean4": false,
           "lean4_status": "none",
           "note": "",
@@ -147695,30 +147782,30 @@
       ],
       "mirrors": {
         "master": {
-          "version": "MV6",
+          "version": "MV7",
           "url": "https://mathfolio.org/FPAKI.GLFVW",
           "status": "Master",
-          "pdf_url": "https://mathpreprints.org/FPAKI.GLFVW/v5.pdf"
+          "pdf_url": "https://mathpreprints.org/FPAKI.GLFVW/v6.pdf"
         },
         "zenodo": {
-          "version": "MV6",
+          "version": "MV7",
           "doi": "10.5281/zenodo.24738345",
-          "record_id": "25614737",
+          "record_id": "25702069",
           "url": "https://doi.org/10.5281/zenodo.24738345",
-          "status": "Live (MV6)"
+          "status": "Live (MV7)"
         },
         "github": {
           "repo": "david44hello/paper_cohomological-k-consistency-group-csps",
-          "version": "MV6",
-          "tag": "v5",
+          "version": "MV7",
+          "tag": "v6",
           "url": "https://github.com/david44hello/paper_cohomological-k-consistency-group-csps",
-          "status": "Live (MV6)"
+          "status": "Live (MV7)"
         },
         "hexagon": {
           "id": "2612.00186",
-          "version": "MV5",
+          "version": "MV6",
           "url": "https://hexagonmath.org/2612.00186",
-          "status": "Live (MV5)"
+          "status": "Live (MV6)"
         },
         "palomar": {
           "id": "PALOMAR-2026-12-03-000068",
