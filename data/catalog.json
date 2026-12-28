@@ -1,7 +1,7 @@
 {
   "site_name": "MathPreprints",
   "domain": "mathpreprints.org",
-  "generated_utc": "2026-12-28T22:36:31Z",
+  "generated_utc": "2026-12-28T23:14:27Z",
   "users": [
     {
       "username": "davegoel",
@@ -34067,16 +34067,104 @@
       ],
       "orcid": "0009-0008-7568-1943",
       "title": "No Passive Material or Surface Texture Beats Perfect Mirrors for Casimir Attraction Across a Flat Gap",
-      "abstract": "Neutral bodies as a rule attract each other at small distances. These van der Waals and Casimir forces make powders clump and colloids clot, hold layered crystals together and let the parts of small machines stick. How strong can a clever choice of material and structure make them? For extended bodies general limits were known only between flat, layered ones. We prove that two extended bodies on either side of a flat gap, whatever their material, shape and surface texture, never attract each other more strongly than two ideal mirrors under the same conditions, the case that Casimir solved in 1948 for zero temperature. The limit holds for the mean pressure and for the energy per area of the gap, at every distance and temperature, in vacuum and in uniform fluids, and covers magnetic, chiral and nonreciprocal materials. It assumes thermal equilibrium, the standard scattering theory of these forces for bodies that respond linearly and supply no energy, and a period along the gap, which may be as large as one likes; bodies without a period are covered where the limit of periodic ones exists. Repulsion, long sought with such materials, is limited as well: in vacuum at zero temperature its energy is at most 7/8 of Casimir's value, and its pressure at most 14 times his. For local, reciprocal, nonmagnetic materials in vacuum, with a permittivity at imaginary frequencies not below that of vacuum, we also prove that no surface texture has a larger binding energy than the flat, filled body, and, with the sum rule for oscillator strengths, that the densities of electrons and nuclei limit this energy. Measured pressures show how little room is left: at 200 nanometres gold surfaces already reach 63 percent of the limit, so no other material or structure can attract there more than about 1.6 times as strongly. At 10 nanometres theory leaves room for a factor of about eight.",
+      "abstract": "Many materials and surface textures have been proposed to change the van der Waals and Casimir forces between neutral bodies. Between extended bodies a limit on the attractive pressure was known only for flat, layered plates. We prove that no passive material, shape or surface texture attracts more strongly across a flat gap than two perfect mirrors under the same conditions. In thermal equilibrium and within the standard scattering theory of these forces, the limit holds for the free energy and for the mean pressure, both per area of the gap, at every distance and temperature, in vacuum and in uniform isotropic fluids. The bodies are rigid, respond linearly and have a common period along the gap, however large; they may be magnetic, chiral or nonreciprocal. Repulsion is limited as well: in vacuum at zero temperature its energy is at most 7/8 of the value that Casimir found for two mirrors in 1948, and its pressure at most 14 times his. In vacuum, under the sum rule for oscillator strengths and further hypotheses, the densities of electrons and nuclei also limit the binding energy. At 200 nanometres the measured pressure between gold surfaces is already 63 percent of the limit, so no such design can attract more than about 1.6 times as strongly as gold at this distance.",
       "category": "Physics of Surfaces / Electromagnetic Fluctuations / Casimir-Lifshitz Physics",
       "discipline": "Physics & Science",
-      "latest_version": "MV2",
-      "version_count": 2,
+      "latest_version": "MV3",
+      "version_count": 3,
       "first_date": "2026-12-24T10:52:21Z",
-      "latest_date": "2026-12-24T15:13:46Z",
+      "latest_date": "2026-12-28T23:08:04Z",
       "published_date": "2026-12-24",
-      "pdf_url": "https://mathpreprints.org/PZWXX.DVBCK/v2.pdf",
+      "pdf_url": "https://mathpreprints.org/PZWXX.DVBCK/v3.pdf",
       "versions": [
+        {
+          "orig_version": "v3",
+          "version": "MV3",
+          "earliest_utc": "2026-12-28 23:08 UTC",
+          "earliest_utc_iso": "2026-12-28T23:08:04Z",
+          "earliest_source": "GitHub",
+          "date": "2026-12-28",
+          "pdf_url": "https://mathpreprints.org/PZWXX.DVBCK/v3.pdf",
+          "lean4": true,
+          "lean4_status": "verified",
+          "lean4_url": "https://github.com/david44hello/paper_casimir-attraction-limit/tree/v3",
+          "note": "",
+          "zenodo_record_id": "25732030",
+          "zenodo_url": "https://zenodo.org/records/25732030",
+          "github_tag": "v3",
+          "github_tag_url": "https://github.com/david44hello/paper_casimir-attraction-limit/tree/v3",
+          "hexagon_status": "QUEUED",
+          "palomar_id": "PALOMAR-2026-12-25-000158",
+          "platforms": {
+            "mathfolio": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://mathpreprints.org/PZWXX.DVBCK/mv3/",
+              "utc": "2026-12-28 23:10 UTC",
+              "has_pdf": true
+            },
+            "github": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://github.com/david44hello/paper_casimir-attraction-limit/tree/v3",
+              "tag": "v3",
+              "utc": "2026-12-28 23:08 UTC"
+            },
+            "zenodo": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://zenodo.org/records/25732030",
+              "record_id": "25732030",
+              "doi": "10.5281/zenodo.25732030",
+              "version": "v3",
+              "utc": "2026-12-28 23:10 UTC"
+            },
+            "hexagon": {
+              "present": false,
+              "status": "QUEUED",
+              "url": "https://hexagonmath.org/2612.07262",
+              "id": "2612.07262",
+              "version": "",
+              "utc": ""
+            },
+            "palomar": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://palomar-registry.org/entry?id=PALOMAR-2026-12-25-000158",
+              "id": "PALOMAR-2026-12-25-000158",
+              "utc": ""
+            }
+          },
+          "version_slug": "mv3",
+          "authors": [
+            {
+              "name": "Dave Goel",
+              "orcid": "0009-0008-7568-1943",
+              "handle": "davegoel"
+            }
+          ],
+          "pdf_sha256": "568c2ca387e69b1cc90c98375b3de6a1a2b97ce4951d653e7c873eca098fd1f7",
+          "pdf_bytes": 549667,
+          "proofs": {
+            "has_proofs": true,
+            "sha256sums_url": "https://mathpreprints.org/PZWXX.DVBCK/proofs/v3/SHA256SUMS.txt",
+            "tsr_url": "https://mathpreprints.org/PZWXX.DVBCK/proofs/v3/casimir_attraction_limit_v3.pdf.tsr",
+            "tsr_sums_url": "https://mathpreprints.org/PZWXX.DVBCK/proofs/v3/SHA256SUMS.txt.tsr",
+            "ots_url": "https://mathpreprints.org/PZWXX.DVBCK/proofs/v3/casimir_attraction_limit_v3.pdf.ots",
+            "ots_sums_url": "https://mathpreprints.org/PZWXX.DVBCK/proofs/v3/SHA256SUMS.txt.ots",
+            "proof_doc_url": "https://mathpreprints.org/PZWXX.DVBCK/proofs/v3/TIMESTAMP_PROOF.md",
+            "github_timestamps_url": "https://github.com/david44hello/paper_casimir-attraction-limit/tree/main/timestamps/v3",
+            "files": [
+              "SHA256SUMS.txt",
+              "SHA256SUMS.txt.ots",
+              "SHA256SUMS.txt.tsr",
+              "TIMESTAMP_PROOF.md",
+              "TIMESTAMP_PROOF.txt",
+              "casimir_attraction_limit_v3.pdf.ots",
+              "casimir_attraction_limit_v3.pdf.tsr"
+            ]
+          }
+        },
         {
           "orig_version": "v2",
           "version": "MV2",
@@ -34084,7 +34172,7 @@
           "earliest_utc_iso": "2026-12-24T15:13:46Z",
           "earliest_source": "GitHub",
           "date": "2026-12-24",
-          "pdf_url": "https://mathpreprints.org/PZWXX.DVBCK/v2.pdf",
+          "pdf_url": "https://zenodo.org/records/25605258/files/casimir_attraction_limit_v2.pdf",
           "lean4": true,
           "lean4_status": "verified",
           "lean4_url": "https://github.com/david44hello/paper_casimir-attraction-limit/tree/v2",
@@ -34094,7 +34182,7 @@
           "github_tag": "v2",
           "github_tag_url": "https://github.com/david44hello/paper_casimir-attraction-limit/tree/v2",
           "hexagon_status": "LIVE",
-          "palomar_id": "PALOMAR-2026-12-25-000158",
+          "palomar_id": "",
           "platforms": {
             "mathfolio": {
               "present": true,
@@ -34128,10 +34216,10 @@
               "utc": "2026-12-24 16:00 UTC"
             },
             "palomar": {
-              "present": true,
-              "status": "LIVE",
-              "url": "https://palomar-registry.org/entry?id=PALOMAR-2026-12-25-000158",
-              "id": "PALOMAR-2026-12-25-000158",
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
               "utc": ""
             }
           },
@@ -34172,7 +34260,7 @@
           "earliest_utc_iso": "2026-12-24T10:52:21Z",
           "earliest_source": "GitHub",
           "date": "2026-12-24",
-          "pdf_url": "https://zenodo.org/records/25598014/files/casimir_attraction_limit_v1.pdf",
+          "pdf_url": "https://mathpreprints.org/PZWXX.DVBCK/v1.pdf",
           "lean4": false,
           "lean4_status": "none",
           "lean4_url": "",
@@ -34256,24 +34344,24 @@
       ],
       "mirrors": {
         "master": {
-          "version": "MV2",
+          "version": "MV3",
           "url": "https://mathfolio.org/PZWXX.DVBCK",
           "status": "Master",
-          "pdf_url": "https://mathpreprints.org/PZWXX.DVBCK/v2.pdf"
+          "pdf_url": "https://mathpreprints.org/PZWXX.DVBCK/v3.pdf"
         },
         "zenodo": {
-          "version": "MV2",
+          "version": "MV3",
           "doi": "10.5281/zenodo.25598013",
-          "record_id": "25605258",
+          "record_id": "25732030",
           "url": "https://doi.org/10.5281/zenodo.25598013",
-          "status": "Live (MV2)"
+          "status": "Live (MV3)"
         },
         "github": {
           "repo": "david44hello/paper_casimir-attraction-limit",
-          "version": "MV2",
-          "tag": "v2",
+          "version": "MV3",
+          "tag": "v3",
           "url": "https://github.com/david44hello/paper_casimir-attraction-limit",
-          "status": "Live (MV2)"
+          "status": "Live (MV3)"
         },
         "hexagon": {
           "id": "2612.07262",
