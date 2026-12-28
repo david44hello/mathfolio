@@ -1,7 +1,7 @@
 {
   "site_name": "MathPreprints",
   "domain": "mathpreprints.org",
-  "generated_utc": "2026-12-28T12:08:05Z",
+  "generated_utc": "2026-12-28T13:01:26Z",
   "users": [
     {
       "username": "davegoel",
@@ -34232,17 +34232,104 @@
         }
       ],
       "orcid": "0009-0008-7568-1943",
-      "title": "Strong Enough Repulsion Gathers Any Fixed Number of Holes in the Hubbard Model into One Connected Ferromagnetic Region",
-      "abstract": "Emery, Kivelson and Lin proposed in 1990 that a lightly doped antiferromagnet separates into two phases, one that contains all the holes and an antiferromagnet without holes. We prove this for the Hubbard model with nearest neighbor hops on the square and the simple cubic lattice (d = 2 and d = 3) at large repulsion U, in the following sense. Let R = (U/4)^(1/(d+2)), and consider j holes in the half-filled model on a torus of side ℓR, for any fixed j and ℓ. So the density of the holes is any fixed number in units of R^(-d). In the limit U → ∞ all holes of a ground state lie in one connected region, which at high density can be the whole torus. This region is ferromagnetic: the pairs of neighboring spins in it are in triplet states, apart from a vanishing fraction of them, and the direction of the spins may still turn slowly across it. The spins in the rest of the lattice have the exchange energy of the antiferromagnet. If the density of the holes is at most a fixed multiple of R^(-d), then all holes lie, with a probability close to one, in one cube whose volume is at most a fixed multiple of the volume of the optimal region. This holds on tori of every larger size for the t-J model that belongs to the Hubbard model, and up to a size that is a power of U for the Hubbard model itself. Moreover any number of holes binds, which was known for two holes: the energy of j + k holes is lower than that of j holes and k holes far from each other, by a positive multiple of R^(-2). How large U has to be depends on the number of the holes, so this is not a statement at a fixed U in the thermodynamic limit. For the proof we show that the energy of the holes is given by a problem in the continuum, where j free fermions move in a region in which the direction of the spins may turn, and they pay for the volume of the region and for the turning. The constant in front of the energy of the turning is given by a resistor network, it is 1/(π - 1) on the square lattice. If the optimal region had two parts, they could be moved until they touch, and a small ball could be opened at the contact. This lowers the kinetic energy by more than the volume costs, because at the contact the...",
+      "title": "Strong Enough Repulsion Gathers Any Fixed Number of Holes in the Hubbard Model into One Ferromagnetic Region",
+      "abstract": "When a few electrons are taken out of an antiferromagnet with strong repulsion, do the empty sites, called holes, gather in one place? Visscher in 1974 and Emery, Kivelson and Lin in 1990 proposed that the crystal separates into an antiferromagnet and a ferromagnet that is rich in holes. We study the Hubbard model on the square and the simple cubic lattice, and prove that all holes of a ground state lie in one connected region, whose place need not be fixed. This holds for any fixed number of holes in the limit of strong repulsion, on periodic crystals with an even side proportional to a fixed power of the repulsion. Nearly all neighboring spins in this region are parallel, and the other spins have the exchange energy of an antiferromagnet without holes. Any two groups of holes of fixed sizes bind at strong enough repulsion on large crystals, which was known for two single holes. A fixed density of holes at a fixed repulsion is not covered. The main step is geometric: two separate regions could be moved until they touch, and joining them there would lower the energy. Lean source link (when available): https://github.com/david44hello/paper_one-connected-region-hubbard-model/tree/main/lean This work was done with the assistance of AI tools under the author's supervision and steer; the author takes full responsibility for all contents (with machine-checked Lean 4 proofs linked where applicable).",
       "category": "Mathematics",
       "discipline": "Mathematics",
-      "latest_version": "MV2",
-      "version_count": 2,
+      "latest_version": "MV3",
+      "version_count": 3,
       "first_date": "2026-12-24T04:12:17Z",
-      "latest_date": "2026-12-27T15:28:48Z",
+      "latest_date": "2026-12-28T12:56:30Z",
       "published_date": "2026-12-24",
-      "pdf_url": "https://mathpreprints.org/QFPLX.JKBDS/v2.pdf",
+      "pdf_url": "https://mathpreprints.org/QFPLX.JKBDS/v3.pdf",
       "versions": [
+        {
+          "orig_version": "v3",
+          "version": "MV3",
+          "earliest_utc": "2026-12-28 12:56 UTC",
+          "earliest_utc_iso": "2026-12-28T12:56:30Z",
+          "earliest_source": "Zenodo",
+          "date": "2026-12-28",
+          "pdf_url": "https://mathpreprints.org/QFPLX.JKBDS/v3.pdf",
+          "lean4": true,
+          "lean4_status": "verified",
+          "note": "",
+          "zenodo_record_id": "25714978",
+          "zenodo_url": "https://zenodo.org/records/25714978",
+          "github_tag": "v3",
+          "github_tag_url": "https://github.com/david44hello/paper_one-connected-region-hubbard-model/tree/v3",
+          "hexagon_status": "NONE",
+          "palomar_id": "",
+          "platforms": {
+            "mathfolio": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://mathpreprints.org/QFPLX.JKBDS/mv3/",
+              "utc": "2026-12-28 12:56 UTC",
+              "has_pdf": true
+            },
+            "github": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://github.com/david44hello/paper_one-connected-region-hubbard-model/tree/v3",
+              "tag": "v3",
+              "utc": ""
+            },
+            "zenodo": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://zenodo.org/records/25714978",
+              "record_id": "25714978",
+              "doi": "10.5281/zenodo.25714978",
+              "version": "v3",
+              "utc": "2026-12-28 12:56 UTC"
+            },
+            "hexagon": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "version": "",
+              "utc": ""
+            },
+            "palomar": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "utc": ""
+            }
+          },
+          "version_slug": "mv3",
+          "authors": [
+            {
+              "name": "Dave Goel",
+              "orcid": "0009-0008-7568-1943",
+              "handle": "davegoel"
+            }
+          ],
+          "pdf_sha256": "ae50ee93370831bfa1a4142e08143b7252b3deb6cac75db443d8ddf2cda21c46",
+          "pdf_bytes": 1278072,
+          "proofs": {
+            "has_proofs": true,
+            "sha256sums_url": "https://mathpreprints.org/QFPLX.JKBDS/proofs/v3/SHA256SUMS.txt",
+            "tsr_url": "https://mathpreprints.org/QFPLX.JKBDS/proofs/v3/one_connected_region_hubbard_model_v3.pdf.tsr",
+            "tsr_sums_url": "https://mathpreprints.org/QFPLX.JKBDS/proofs/v3/SHA256SUMS.txt.tsr",
+            "ots_url": "https://mathpreprints.org/QFPLX.JKBDS/proofs/v3/one_connected_region_hubbard_model_v3.pdf.ots",
+            "ots_sums_url": "https://mathpreprints.org/QFPLX.JKBDS/proofs/v3/SHA256SUMS.txt.ots",
+            "proof_doc_url": "https://mathpreprints.org/QFPLX.JKBDS/proofs/v3/TIMESTAMP_PROOF.md",
+            "github_timestamps_url": "https://github.com/david44hello/paper_one-connected-region-hubbard-model/tree/main/timestamps/v3",
+            "files": [
+              "SHA256SUMS.txt",
+              "SHA256SUMS.txt.ots",
+              "SHA256SUMS.txt.tsr",
+              "TIMESTAMP_PROOF.md",
+              "TIMESTAMP_PROOF.txt",
+              "one_connected_region_hubbard_model_v3.pdf.ots",
+              "one_connected_region_hubbard_model_v3.pdf.tsr"
+            ]
+          }
+        },
         {
           "orig_version": "v2",
           "version": "MV2",
@@ -34250,7 +34337,7 @@
           "earliest_utc_iso": "2026-12-27T15:28:48Z",
           "earliest_source": "Zenodo",
           "date": "2026-12-27",
-          "pdf_url": "https://mathpreprints.org/QFPLX.JKBDS/v2.pdf",
+          "pdf_url": "https://zenodo.org/records/25690305/files/one_connected_region_hubbard_model_v2.pdf",
           "lean4": true,
           "lean4_status": "verified",
           "note": "",
@@ -34337,7 +34424,7 @@
           "earliest_utc_iso": "2026-12-24T04:12:17Z",
           "earliest_source": "Zenodo",
           "date": "2026-12-24",
-          "pdf_url": "https://zenodo.org/records/25587910/files/one_connected_region_hubbard_model_v1.pdf",
+          "pdf_url": "https://mathpreprints.org/QFPLX.JKBDS/v1.pdf",
           "lean4": false,
           "lean4_status": "none",
           "note": "",
@@ -34420,24 +34507,24 @@
       ],
       "mirrors": {
         "master": {
-          "version": "MV2",
+          "version": "MV3",
           "url": "https://mathfolio.org/QFPLX.JKBDS",
           "status": "Master",
-          "pdf_url": "https://mathpreprints.org/QFPLX.JKBDS/v2.pdf"
+          "pdf_url": "https://mathpreprints.org/QFPLX.JKBDS/v3.pdf"
         },
         "zenodo": {
-          "version": "MV2",
+          "version": "MV3",
           "doi": "10.5281/zenodo.25587909",
-          "record_id": "25690305",
+          "record_id": "25714978",
           "url": "https://doi.org/10.5281/zenodo.25587909",
-          "status": "Live (MV2)"
+          "status": "Live (MV3)"
         },
         "github": {
           "repo": "david44hello/paper_one-connected-region-hubbard-model",
-          "version": "MV2",
-          "tag": "v2",
+          "version": "MV3",
+          "tag": "v3",
           "url": "https://github.com/david44hello/paper_one-connected-region-hubbard-model",
-          "status": "Live (MV2)"
+          "status": "Live (MV3)"
         },
         "hexagon": {
           "id": "",
