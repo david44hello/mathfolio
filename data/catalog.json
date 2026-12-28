@@ -1,7 +1,7 @@
 {
   "site_name": "MathPreprints",
   "domain": "mathpreprints.org",
-  "generated_utc": "2026-12-28T19:12:08Z",
+  "generated_utc": "2026-12-28T20:43:06Z",
   "users": [
     {
       "username": "davegoel",
@@ -24061,7 +24061,7 @@
           "date": "2026-12-28",
           "pdf_url": "https://mathpreprints.org/HJXHM.JJGFK/v4.pdf",
           "lean4": true,
-          "lean4_status": "partial",
+          "lean4_status": "verified",
           "lean4_url": "https://github.com/david44hello/paper_3d_pipe_poiseuille_stability/tree/v4",
           "note": "",
           "zenodo_record_id": "25713323",
@@ -24149,7 +24149,7 @@
           "date": "2026-12-27",
           "pdf_url": "https://zenodo.org/records/25697063/files/3d_pipe_poiseuille_stability_v3.pdf",
           "lean4": true,
-          "lean4_status": "partial",
+          "lean4_status": "verified",
           "lean4_url": "https://github.com/david44hello/paper_3d_pipe_poiseuille_stability/tree/v3",
           "note": "",
           "zenodo_record_id": "25697063",
@@ -24443,16 +24443,16 @@
           "status": ""
         },
         "lean4": {
-          "status": "PARTIAL",
-          "verified": false,
-          "label": "Lean 4 (partial)",
-          "summary": "Partial Lean 4 companion (selected steps; see paper footnote)",
+          "status": "VERIFIED",
+          "verified": true,
+          "label": "Lean 4",
+          "summary": "Lean 4 verified (5 checked statements)",
           "url": "https://github.com/david44hello/paper_3d_pipe_poiseuille_stability/tree/main/lean"
         },
         "lean": {
-          "status": "PARTIAL",
-          "verified": false,
-          "label": "Partial Lean 4 companion (selected steps; see paper footnote)",
+          "status": "VERIFIED",
+          "verified": true,
+          "label": "Lean 4 verified (5 checked statements)",
           "url": "https://github.com/david44hello/paper_3d_pipe_poiseuille_stability/tree/main/lean"
         }
       }
