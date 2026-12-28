@@ -1,7 +1,7 @@
 {
   "site_name": "MathPreprints",
   "domain": "mathpreprints.org",
-  "generated_utc": "2026-12-28T13:18:49Z",
+  "generated_utc": "2026-12-28T13:29:06Z",
   "users": [
     {
       "username": "davegoel",
@@ -56,13 +56,84 @@
       "abstract": "When the voltage on a movable electrode is raised far enough, the electrode snaps onto the conductor it faces. The classical thresholds for this pull-in instability come from one-dimensional models. We prove bounds in three dimensions. (1) When a rigid conductor of any shape moves straight toward a grounded plane in an otherwise empty half-space, the reciprocal 1/C of its capacitance is a strictly concave function of the displacement. For smooth conductors, concavity without strictness already follows from a known theorem on bounded condensers. On a linear spring at a fixed voltage, the capacitance at a stable equilibrium is therefore below 3/2 of its initial value, and the pull-in voltage has a sharp upper bound in terms of the spring constant, the initial capacitance, and its initial slope. If the slope of the capacitance grows without limit as contact is approached, no spring whose energy is a polynomial with positive coefficients prevents pull-in. (2) A passive network without memory and with convex energy, connected to N electrodes, removes at most N of the modes that are unstable at fixed voltage. (3) In a gap of permittivity ε with fixed insulating walls and a field that never exceeds the breakdown value E_b, the work per closed cycle is at most (1/2)ε E_b² times the volume that the conductor surfaces sweep while they advance into the gap. (4) For a conductor as in (1) and a voltage that is switched on suddenly, we bound from above the voltage up to which energy conservation alone excludes pull-in. (5) For dielectrophoretic cages and radio-frequency Paul traps around an empty ball, the sum of the three stiffnesses per unit of field energy has a sharp upper bound. At equal field energy in the ball, the best trap driven with one phase has 3/2 times the thermal position variance of the best trap with two phases. But a one-phase trap whose field does not vanish at the center can be up to 22.7 percent stiffer in its weakest direction than the best one whose field vanishes there. Numerical computations agree with the bounds. This work was done with the assistance of AI tools under the author's supervision and steer; the author takes full responsibility for...",
       "category": "Electrodynamics / Continuum Electromechanics / Mathematical Physics",
       "discipline": "Physics & Science",
-      "latest_version": "MV1",
-      "version_count": 1,
+      "latest_version": "MV2",
+      "version_count": 2,
       "first_date": "2026-12-28T09:51:05Z",
-      "latest_date": "2026-12-28T09:51:05Z",
+      "latest_date": "2026-12-28T13:25:19Z",
       "published_date": "2026-12-28",
-      "pdf_url": "https://mathpreprints.org/DVMTT.HTNQW/v1.pdf",
+      "pdf_url": "https://mathpreprints.org/DVMTT.HTNQW/v2.pdf",
       "versions": [
+        {
+          "orig_version": "v2",
+          "version": "MV2",
+          "earliest_utc": "2026-12-28 13:25 UTC",
+          "earliest_utc_iso": "2026-12-28T13:25:19Z",
+          "earliest_source": "MathPreprints",
+          "date": "2026-12-28",
+          "pdf_url": "https://mathpreprints.org/DVMTT.HTNQW/v2.pdf",
+          "lean4": false,
+          "lean4_status": "none",
+          "note": "",
+          "zenodo_record_id": "",
+          "zenodo_url": "",
+          "github_tag": "v2",
+          "github_tag_url": "https://github.com/david44hello/paper_electrostatic_pull_in_bounds/tree/v2",
+          "hexagon_status": "NONE",
+          "palomar_id": "",
+          "platforms": {
+            "mathfolio": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://mathpreprints.org/DVMTT.HTNQW/mv2/",
+              "utc": "2026-12-28 13:25 UTC",
+              "has_pdf": true
+            },
+            "github": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://github.com/david44hello/paper_electrostatic_pull_in_bounds/tree/v2",
+              "tag": "v2",
+              "utc": ""
+            },
+            "zenodo": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "record_id": "",
+              "doi": "",
+              "version": "",
+              "utc": ""
+            },
+            "hexagon": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "version": "",
+              "utc": ""
+            },
+            "palomar": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "utc": ""
+            }
+          },
+          "version_slug": "mv2",
+          "authors": [
+            {
+              "name": "Dave Goel",
+              "orcid": "0009-0008-7568-1943",
+              "handle": "davegoel"
+            }
+          ],
+          "pdf_sha256": "4a892b82f3f7f70fd800a1d38ee4308314c0f4f34f1c3f8a093953a9da18ad55",
+          "pdf_bytes": 1168082,
+          "proofs": {
+            "has_proofs": false
+          }
+        },
         {
           "orig_version": "v1",
           "version": "MV1",
@@ -153,10 +224,10 @@
       ],
       "mirrors": {
         "master": {
-          "version": "MV1",
+          "version": "MV2",
           "url": "https://mathfolio.org/DVMTT.HTNQW",
           "status": "Master",
-          "pdf_url": "https://mathpreprints.org/DVMTT.HTNQW/v1.pdf"
+          "pdf_url": "https://mathpreprints.org/DVMTT.HTNQW/v2.pdf"
         },
         "zenodo": {
           "version": "MV1",
@@ -167,10 +238,10 @@
         },
         "github": {
           "repo": "david44hello/paper_electrostatic_pull_in_bounds",
-          "version": "MV1",
-          "tag": "MV1",
+          "version": "MV2",
+          "tag": "v2",
           "url": "https://github.com/david44hello/paper_electrostatic_pull_in_bounds",
-          "status": "Live (MV1)"
+          "status": "Live (MV2)"
         },
         "hexagon": {
           "id": "",
@@ -977,7 +1048,7 @@
           "earliest_utc_iso": "2026-12-28T07:45:47Z",
           "earliest_source": "Zenodo",
           "date": "2026-12-28",
-          "pdf_url": "https://mathpreprints.org/WHRFG.JNCXG/v1.pdf",
+          "pdf_url": "https://zenodo.org/records/25705665/files/singleton_sections_affine_planes_v1.pdf",
           "lean4": true,
           "lean4_status": "verified",
           "note": "",
@@ -38847,8 +38918,8 @@
         }
       ],
       "orcid": "0009-0008-7568-1943",
-      "title": "For Almost Every Metric, Different Minimal Submanifolds Have Different Areas",
-      "abstract": "Can two different minimal submanifolds of a Riemannian manifold have the same area? We prove that for almost every metric on a closed connected manifold the answer is no. More precisely, the areas of the connected closed embedded minimal submanifolds, of all positive dimensions and codimensions together, are linearly independent over the rational numbers. Also two different geodesic nets with integer multiplicities have different lengths. Here almost every is meant in the sense of prevalence, and the same is true for a residual set of metrics. The proof is short. It reduces the problem to finitely many parameters and applies Sard's theorem, and it does not use White's bumpy metrics theorem. For hypersurfaces and residual sets of metrics, results of this kind are due to Marques and Neves and to Mazurowski. We apply the theorem to the min-max widths, a nonlinear analogue of the eigenvalues of the Laplacian. Uhlenbeck proved that for generic metrics all eigenvalues are simple. We prove a counterpart for the widths of curves in all dimensions, and of hypersurfaces in dimensions three to seven. For almost every metric the widths are pairwise different, and each of them is realized by exactly one geodesic net, respectively minimal hypersurface, with multiplicities. The widths are differentiable along each smooth path through such a metric, and a sequence of these unique minimal objects becomes equidistributed on average.",
+      "title": "Different Minimal Submanifolds Have Different Areas for Almost Every Metric",
+      "abstract": "Can two different closed minimal submanifolds of a Riemannian manifold have the same area? For almost every metric on a closed connected smooth manifold of dimension n ≥ 2 — in the sense of prevalence, and for a residual set of metrics, including within every conformal class — we prove that the answer is no, as varifolds. The areas of all connected closed embedded minimal submanifolds of dimensions 1 ≤ m ≤ n-1 together are linearly independent over ℚ, and distinct geodesic nets with integer multiplicities have different lengths. The proof of area separation uses finite-parameter charts and Sard's theorem without bumpy metrics. For mod 2 min-max p-widths (in the zero-cycle component) of curves in all dimensions and hypersurfaces in dimensions three to seven, almost every metric has strictly increasing widths, differentiable at the metric along smooth paths, each realized by a unique geodesic net or smooth closed minimal hypersurface (with integer multiplicities), with an averaged equidistributed sequence (repetitions allowed). This work was done with the assistance of AI tools under the author's supervision and steer; the author takes full responsibility for all contents (with machine-checked Lean 4 proofs linked where applicable).",
       "category": "Mathematics",
       "discipline": "Mathematics",
       "latest_version": "MV3",
@@ -39023,7 +39094,7 @@
           "earliest_utc_iso": "2026-12-22T16:11:56Z",
           "earliest_source": "Zenodo",
           "date": "2026-12-22",
-          "pdf_url": "https://mathpreprints.org/KNLSX.MFQGT/v1.pdf",
+          "pdf_url": "https://zenodo.org/records/25533821/files/almost_every_metric_distinct_minimal_submanifold_areas_v1.pdf",
           "lean4": false,
           "lean4_status": "none",
           "note": "",
@@ -39114,7 +39185,7 @@
         "zenodo": {
           "version": "MV3",
           "doi": "10.5281/zenodo.25533820",
-          "record_id": "25663529",
+          "record_id": "25713779",
           "url": "https://doi.org/10.5281/zenodo.25533820",
           "status": "Live (MV3)"
         },
@@ -134338,13 +134409,100 @@
       "abstract": "How many stationary points can the squared distance between two orbits with a common focus have? The number matters for computing how close two orbits come. For two coplanar ellipses, Gronchi, Baù, and Grassi (2023) proved the upper bound twelve and conjectured the bound ten. We disprove the conjecture with an explicit pair that has twelve, so twelve is the maximum. For a circle and an ellipse in space, we prove the sharp bound ten by hand, independently of a recent computer proof by Mishra and Senthilkumar (2026). For two parabolas whose vertices are at most 90° apart as seen from the focus, we prove the sharp bound five with interval arithmetic. For two noncircular ellipses in space, the known upper bound is sixteen, and twelve is the conjectured maximum. We verify twelve by computer on 86.6% of the parameters.",
       "category": "math.DS — Dynamical Systems",
       "discipline": "Mathematics",
-      "latest_version": "MV2",
-      "version_count": 2,
+      "latest_version": "MV3",
+      "version_count": 3,
       "first_date": "2026-12-09T11:14:50Z",
-      "latest_date": "2026-12-23T12:45:15Z",
+      "latest_date": "2026-12-28T13:25:50Z",
       "published_date": "2026-12-09",
-      "pdf_url": "https://mathpreprints.org/VNKFK.YDUED/v2.pdf",
+      "pdf_url": "https://mathpreprints.org/VNKFK.YDUED/v3.pdf",
       "versions": [
+        {
+          "orig_version": "v3",
+          "version": "MV3",
+          "earliest_utc": "2026-12-28 13:25 UTC",
+          "earliest_utc_iso": "2026-12-28T13:25:50Z",
+          "earliest_source": "Zenodo",
+          "date": "2026-12-28",
+          "pdf_url": "https://mathpreprints.org/VNKFK.YDUED/v3.pdf",
+          "lean4": true,
+          "lean4_status": "partial",
+          "note": "",
+          "zenodo_record_id": "25717010",
+          "zenodo_url": "https://zenodo.org/records/25717010",
+          "github_tag": "v3",
+          "github_tag_url": "https://github.com/david44hello/paper_confocal-conics-stationary-points/tree/v3",
+          "hexagon_status": "QUEUED",
+          "palomar_id": "",
+          "platforms": {
+            "mathfolio": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://mathpreprints.org/VNKFK.YDUED/mv3/",
+              "utc": "2026-12-28 13:25 UTC",
+              "has_pdf": true
+            },
+            "github": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://github.com/david44hello/paper_confocal-conics-stationary-points/tree/v3",
+              "tag": "v3",
+              "utc": ""
+            },
+            "zenodo": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://zenodo.org/records/25717010",
+              "record_id": "25717010",
+              "doi": "10.5281/zenodo.25717010",
+              "version": "v3",
+              "utc": "2026-12-28 13:25 UTC"
+            },
+            "hexagon": {
+              "present": false,
+              "status": "QUEUED",
+              "url": "https://hexagonmath.org/2612.00926",
+              "id": "2612.00926",
+              "version": "",
+              "utc": ""
+            },
+            "palomar": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "utc": ""
+            }
+          },
+          "version_slug": "mv3",
+          "authors": [
+            {
+              "name": "Dave Goel",
+              "orcid": "0009-0008-7568-1943",
+              "handle": "davegoel"
+            }
+          ],
+          "pdf_sha256": "b51eb34ed5911918252bd56547e4f1842c91e35bcba24842291a9e222b45cf07",
+          "pdf_bytes": 868904,
+          "proofs": {
+            "has_proofs": true,
+            "sha256sums_url": "https://mathpreprints.org/VNKFK.YDUED/proofs/v3/SHA256SUMS.txt",
+            "tsr_url": "https://mathpreprints.org/VNKFK.YDUED/proofs/v3/confocal_conics_stationary_points_v3.pdf.tsr",
+            "tsr_sums_url": "https://mathpreprints.org/VNKFK.YDUED/proofs/v3/SHA256SUMS.txt.tsr",
+            "ots_url": "https://mathpreprints.org/VNKFK.YDUED/proofs/v3/confocal_conics_stationary_points_v3.pdf.ots",
+            "ots_sums_url": "https://mathpreprints.org/VNKFK.YDUED/proofs/v3/SHA256SUMS.txt.ots",
+            "proof_doc_url": "https://mathpreprints.org/VNKFK.YDUED/proofs/v3/TIMESTAMP_PROOF.md",
+            "github_timestamps_url": "https://github.com/david44hello/paper_confocal-conics-stationary-points/tree/main/timestamps/v3",
+            "files": [
+              "SHA256SUMS.txt",
+              "SHA256SUMS.txt.ots",
+              "SHA256SUMS.txt.tsr",
+              "TIMESTAMP_PROOF.md",
+              "TIMESTAMP_PROOF.txt",
+              "confocal_conics_stationary_points_v3.pdf.ots",
+              "confocal_conics_stationary_points_v3.pdf.tsr"
+            ]
+          }
+        },
         {
           "orig_version": "v2",
           "version": "MV2",
@@ -134352,7 +134510,7 @@
           "earliest_utc_iso": "2026-12-23T12:45:15Z",
           "earliest_source": "Zenodo",
           "date": "2026-12-23",
-          "pdf_url": "https://mathpreprints.org/VNKFK.YDUED/v2.pdf",
+          "pdf_url": "https://zenodo.org/records/25565693/files/P056_v2.pdf",
           "lean4": true,
           "lean4_status": "partial",
           "note": "",
@@ -134506,24 +134664,24 @@
       ],
       "mirrors": {
         "master": {
-          "version": "MV2",
+          "version": "MV3",
           "url": "https://mathfolio.org/VNKFK.YDUED",
           "status": "Master",
-          "pdf_url": "https://mathpreprints.org/VNKFK.YDUED/v2.pdf"
+          "pdf_url": "https://mathpreprints.org/VNKFK.YDUED/v3.pdf"
         },
         "zenodo": {
-          "version": "MV2",
+          "version": "MV3",
           "doi": "10.5281/zenodo.25009551",
-          "record_id": "25565693",
+          "record_id": "25717010",
           "url": "https://doi.org/10.5281/zenodo.25009551",
-          "status": "Live (MV2)"
+          "status": "Live (MV3)"
         },
         "github": {
           "repo": "david44hello/paper_confocal-conics-stationary-points",
-          "version": "MV2",
-          "tag": "v2",
+          "version": "MV3",
+          "tag": "v3",
           "url": "https://github.com/david44hello/paper_confocal-conics-stationary-points",
-          "status": "Live (MV2)"
+          "status": "Live (MV3)"
         },
         "hexagon": {
           "id": "2612.00926",
