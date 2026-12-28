@@ -11,7 +11,7 @@ Timestamp Status at a Glance
 - Proof Package Generated: 2026-12-28 08:45:50 UTC
 - Manifest (SHA256SUMS.txt) SHA-256: 344f6c8679609c3b22d8e8e929703c8df6f83068249a8a3e5555d10ae1f5a577
 - RFC 3161 Trusted Timestamp (Instant UTC): VERIFIED — 2026-12-28 08:45:43 UTC (signed by DigiCert, serial 0x771564517BCCA4C8D4EF1ABE0353DE9C; verified locally with OpenSSL against system CA root bundle)
-- OpenTimestamps (Bitcoin Blockchain): Pending Bitcoin confirmation — submitted 2026-12-28 08:45 UTC (4 public Bitcoin calendar(s) committed; Bitcoin block inclusion typically completes in 1–2 hours; not yet Bitcoin-confirmed)
+- OpenTimestamps (Bitcoin Blockchain): Confirmed in Bitcoin block #981973 at 2026-12-28 08:53:39 UTC (block hash 00000000000000000000b473147157f996e3d67958348e84f9395583ed833c5b; cryptographically verified merkle root)
 
 Certified Files & Exact SHA-256 Fingerprints
 --------------------------------------------
@@ -24,8 +24,8 @@ Cryptographic Proof Files in This Folder
 ----------------------------------------
 - RFC 3161 (.tsr): SHA256SUMS.txt.tsr certifies SHA256SUMS.txt (SHA-256 344f6c8679609c3b22d8e8e929703c8df6f83068249a8a3e5555d10ae1f5a577) at 2026-12-28 08:45:43 UTC via DigiCert (http://timestamp.digicert.com), status: VERIFIED.
 - RFC 3161 (.tsr): two_wave_speeds_in_elastic_solids_v1.pdf.tsr certifies two_wave_speeds_in_elastic_solids_v1.pdf (SHA-256 e4c8d390fe2fa81cf596a910b5988dae02e46dce70094315b87186ee0967ba4a) at 2026-12-28 08:45:43 UTC via DigiCert (http://timestamp.digicert.com), status: VERIFIED.
-- OpenTimestamps (.ots): SHA256SUMS.txt.ots certifies SHA256SUMS.txt (SHA-256 344f6c8679609c3b22d8e8e929703c8df6f83068249a8a3e5555d10ae1f5a577) — Pending Bitcoin confirmation — submitted 2026-12-28 08:45 UTC (calendars: https://alice.btc.calendar.opentimestamps.org, https://bob.btc.calendar.opentimestamps.org, https://btc.calendar.catallaxy.com, https://finney.calendar.eternitywall.com).
-- OpenTimestamps (.ots): two_wave_speeds_in_elastic_solids_v1.pdf.ots certifies two_wave_speeds_in_elastic_solids_v1.pdf (SHA-256 e4c8d390fe2fa81cf596a910b5988dae02e46dce70094315b87186ee0967ba4a) — Pending Bitcoin confirmation — submitted 2026-12-28 08:45 UTC (calendars: https://alice.btc.calendar.opentimestamps.org, https://bob.btc.calendar.opentimestamps.org, https://btc.calendar.catallaxy.com, https://finney.calendar.eternitywall.com).
+- OpenTimestamps (.ots): SHA256SUMS.txt.ots certifies SHA256SUMS.txt (SHA-256 344f6c8679609c3b22d8e8e929703c8df6f83068249a8a3e5555d10ae1f5a577) — Confirmed in Bitcoin block #981973 at 2026-12-28 08:53:39 UTC (block 00000000000000000000b473147157f996e3d67958348e84f9395583ed833c5b).
+- OpenTimestamps (.ots): two_wave_speeds_in_elastic_solids_v1.pdf.ots certifies two_wave_speeds_in_elastic_solids_v1.pdf (SHA-256 e4c8d390fe2fa81cf596a910b5988dae02e46dce70094315b87186ee0967ba4a) — Confirmed in Bitcoin block #981973 at 2026-12-28 08:53:39 UTC (block 00000000000000000000b473147157f996e3d67958348e84f9395583ed833c5b).
 
 Public Links & Third-Party Web Archives
 ---------------------------------------
