@@ -1,7 +1,7 @@
 {
   "site_name": "MathPreprints",
   "domain": "mathpreprints.org",
-  "generated_utc": "2026-12-28T04:09:17Z",
+  "generated_utc": "2026-12-28T04:29:28Z",
   "users": [
     {
       "username": "davegoel",
@@ -71,8 +71,8 @@
           "earliest_source": "Zenodo",
           "date": "2026-12-28",
           "pdf_url": "https://mathpreprints.org/VHFKP.LKZPV/v1.pdf",
-          "lean4": false,
-          "lean4_status": "none",
+          "lean4": true,
+          "lean4_status": "partial",
           "note": "",
           "zenodo_record_id": "25701844",
           "zenodo_url": "https://zenodo.org/records/25701844",
@@ -189,17 +189,17 @@
           "status": ""
         },
         "lean4": {
-          "status": "NONE",
+          "status": "PARTIAL",
           "verified": false,
-          "label": "",
-          "summary": "",
-          "url": ""
+          "label": "Lean 4 (partial)",
+          "summary": "Partial Lean 4 companion (selected steps; see paper footnote)",
+          "url": "https://github.com/david44hello/paper_eddy_currents_in_three_dimensions"
         },
         "lean": {
-          "status": "NONE",
+          "status": "PARTIAL",
           "verified": false,
-          "label": "",
-          "url": ""
+          "label": "Partial Lean 4 companion (selected steps; see paper footnote)",
+          "url": "https://github.com/david44hello/paper_eddy_currents_in_three_dimensions"
         }
       }
     },
@@ -15706,7 +15706,7 @@
           "earliest_utc_iso": "2026-12-26T05:05:23Z",
           "earliest_source": "Zenodo",
           "date": "2026-12-26",
-          "pdf_url": "https://mathpreprints.org/KSNDK.MJXGM/v1.pdf",
+          "pdf_url": "https://zenodo.org/records/25646288/files/parabolic_uniform_rectifiability_two_singular_integrals_v1.pdf",
           "lean4": false,
           "lean4_status": "none",
           "note": "",
@@ -19643,7 +19643,7 @@
           "zenodo_url": "https://zenodo.org/records/25704030",
           "github_tag": "v3",
           "github_tag_url": "https://github.com/david44hello/paper_3d_elastic_adhesion_laws/tree/v3",
-          "hexagon_status": "QUEUED",
+          "hexagon_status": "MODERATION",
           "palomar_id": "",
           "platforms": {
             "mathfolio": {
@@ -19671,7 +19671,7 @@
             },
             "hexagon": {
               "present": false,
-              "status": "QUEUED",
+              "status": "MODERATION",
               "url": "",
               "id": "",
               "version": "",
