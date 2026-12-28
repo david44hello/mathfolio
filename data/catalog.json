@@ -1,7 +1,7 @@
 {
   "site_name": "MathPreprints",
   "domain": "mathpreprints.org",
-  "generated_utc": "2026-12-28T01:38:03Z",
+  "generated_utc": "2026-12-28T01:58:25Z",
   "users": [
     {
       "username": "davegoel",
@@ -9926,7 +9926,7 @@
           "zenodo_url": "https://zenodo.org/records/25701028",
           "github_tag": "v3",
           "github_tag_url": "https://github.com/david44hello/paper_riesz_means_below_order_one/tree/v3",
-          "hexagon_status": "QUEUED",
+          "hexagon_status": "MODERATION",
           "palomar_id": "",
           "platforms": {
             "mathfolio": {
@@ -9954,7 +9954,7 @@
             },
             "hexagon": {
               "present": false,
-              "status": "QUEUED",
+              "status": "MODERATION",
               "url": "",
               "id": "",
               "version": "",
@@ -10896,7 +10896,23 @@
           "pdf_sha256": "45dec5b1cb9c4d9014e3a8b4ee947fac2898b6902bcd213492c7735747de392b",
           "pdf_bytes": 980784,
           "proofs": {
-            "has_proofs": false
+            "has_proofs": true,
+            "sha256sums_url": "https://mathpreprints.org/DLDCR.KKLTR/proofs/v3/SHA256SUMS.txt",
+            "tsr_url": "https://mathpreprints.org/DLDCR.KKLTR/proofs/v3/quantum_van_der_waals_self_bound_v3.pdf.tsr",
+            "tsr_sums_url": "https://mathpreprints.org/DLDCR.KKLTR/proofs/v3/SHA256SUMS.txt.tsr",
+            "ots_url": "https://mathpreprints.org/DLDCR.KKLTR/proofs/v3/quantum_van_der_waals_self_bound_v3.pdf.ots",
+            "ots_sums_url": "https://mathpreprints.org/DLDCR.KKLTR/proofs/v3/SHA256SUMS.txt.ots",
+            "proof_doc_url": "https://mathpreprints.org/DLDCR.KKLTR/proofs/v3/TIMESTAMP_PROOF.md",
+            "github_timestamps_url": "https://github.com/david44hello/paper_quantum_van_der_waals_self_bound/tree/main/timestamps/v3",
+            "files": [
+              "SHA256SUMS.txt",
+              "SHA256SUMS.txt.ots",
+              "SHA256SUMS.txt.tsr",
+              "TIMESTAMP_PROOF.md",
+              "TIMESTAMP_PROOF.txt",
+              "quantum_van_der_waals_self_bound_v3.pdf.ots",
+              "quantum_van_der_waals_self_bound_v3.pdf.tsr"
+            ]
           }
         },
         {
@@ -147296,7 +147312,7 @@
           "earliest_utc_iso": "2026-12-23T22:15:17Z",
           "earliest_source": "Zenodo",
           "date": "2026-12-23",
-          "pdf_url": "https://mathpreprints.org/FPAKI.GLFVW/v4.pdf",
+          "pdf_url": "https://zenodo.org/records/25582444/files/coset_csp_solvable_focused_v4.pdf",
           "lean4": true,
           "lean4_status": "verified",
           "note": "",
@@ -147383,7 +147399,7 @@
           "earliest_utc_iso": "2026-12-20T15:48:40Z",
           "earliest_source": "Zenodo",
           "date": "2026-12-20",
-          "pdf_url": "https://mathpreprints.org/FPAKI.GLFVW/v3.pdf",
+          "pdf_url": "https://zenodo.org/records/25455360/files/coset_csp_solvable_focused_v3.pdf",
           "lean4": true,
           "lean4_status": "verified",
           "note": "",
@@ -147470,7 +147486,7 @@
           "earliest_utc_iso": "2026-12-04T17:24:50Z",
           "earliest_source": "Zenodo",
           "date": "2026-12-04",
-          "pdf_url": "https://mathpreprints.org/FPAKI.GLFVW/v2.11.pdf",
+          "pdf_url": "https://zenodo.org/records/24839961/files/Goel_cohomological_k_consistency_decides_coset_csps_over_all_finite_solvable_groups.pdf",
           "lean4": false,
           "lean4_status": "none",
           "note": "",
@@ -147612,7 +147628,7 @@
           "earliest_utc_iso": "2026-12-02T05:00:36Z",
           "earliest_source": "Zenodo",
           "date": "2026-12-02",
-          "pdf_url": "https://mathpreprints.org/FPAKI.GLFVW/v1.1.pdf",
+          "pdf_url": "https://zenodo.org/records/24738346/files/Goel_cohomological_k_consistency_decides_coset_csps_over_all_finite_solvable_groups.pdf",
           "lean4": false,
           "lean4_status": "none",
           "note": "",
