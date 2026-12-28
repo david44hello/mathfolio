@@ -1,7 +1,7 @@
 {
   "site_name": "MathPreprints",
   "domain": "mathpreprints.org",
-  "generated_utc": "2026-12-28T09:03:05Z",
+  "generated_utc": "2026-12-28T09:28:20Z",
   "users": [
     {
       "username": "davegoel",
@@ -4968,13 +4968,13 @@
           "status": "VERIFIED",
           "verified": true,
           "label": "Lean 4",
-          "summary": "Lean 4 verified",
+          "summary": "Lean 4 verified (12 checked statements)",
           "url": "https://github.com/david44hello/paper_isotropic_log_concave_projection_entropy"
         },
         "lean": {
           "status": "VERIFIED",
           "verified": true,
-          "label": "Lean 4 verified",
+          "label": "Lean 4 verified (12 checked statements)",
           "url": "https://github.com/david44hello/paper_isotropic_log_concave_projection_entropy"
         }
       }
@@ -9732,16 +9732,103 @@
       ],
       "orcid": "0009-0008-7568-1943",
       "title": "The Classical Packing Bound for Dirichlet Drum Eigenvalues Always Has Room to Spare, and Slight Overlap of the Copies Costs Little",
-      "abstract": "Pólya conjectured in 1954 that the number of Dirichlet eigenvalues of a bounded open set up to any energy is at most the leading term of Weyl's law. If rigid copies of the set pack large cubes with density $\\rho$, a classical argument proves this bound for $\\rho$ times the number of eigenvalues. In every dimension $d\\ge2$ we show that this packing bound is never attained by a bounded nonempty open set. At every positive frequency we bound the relative gain from below, up to a dimensional constant, in terms of the torsional rigidity of the set, and also in terms of the average over the set of its chord length in a fixed direction. Slight overlap of the copies costs little: if the volumes of the copies, counted with multiplicity, have density $1/2\\le\\rho\\le2$, it adds a relative error of at most a constant times a power of the overlap fraction, uniformly in the frequency. For this we extract disjoint open subsets from the overlapping copies. If we raise the frequency by a small factor, the number of eigenvalues lost is at most a constant times the Weyl term times a power of the overlap fraction, divided by the relative increase in frequency. For a bounded open set inside another one, the eigenvalue count falls below the Weyl term of the enclosing set by an amount controlled by the missing volume and the Dirichlet heat loss, up to an error linear in the heat loss of the enclosing set. When this error is negligible relative to the volume, we characterize asymptotic equality with the enclosing Weyl term at a single energy. In dimension $d\\ge3$ we apply these estimates to stacks, which are sets whose parallel sections are almost all convex or empty, here with each section in a translate of a fixed box. A stack that fills a fixed fraction of its boxes satisfies Pólya's conjecture with strict inequality at every frequency if its copies pack large cubes, or products of a bounded open set with large cubes of dimension at least two, sufficiently densely and with sufficiently small overlap, however the sections move. For packings of lower density the gain need not make up for the factor $\\rho$, and the conjecture remains open. This work was done with the assistance of AI...",
+      "abstract": "Pólya conjectured in 1954 that the number of Dirichlet eigenvalues of a bounded open set up to any energy is at most the leading term of Weyl's law. If rigid copies of the set pack large cubes with density ρ, a classical argument proves this bound for ρ times the number of eigenvalues. In every dimension d ≥ 2 we show that this packing bound is never attained by a bounded nonempty open set. At every positive frequency we bound the relative gain from below, up to a dimensional constant, in terms of the torsional rigidity of the set, and also in terms of the average over the set of its chord length in a fixed direction. Slight overlap of the copies costs little: if the volumes of the copies, counted with multiplicity, have density 1/2 ≤ ρ ≤ 2, it adds a relative error of at most a constant times a power of the overlap fraction, uniformly in the frequency. For this we extract disjoint open subsets from the overlapping copies. If we raise the frequency by a small factor, the number of eigenvalues lost is at most a constant times the Weyl term times a power of the overlap fraction, divided by the relative increase in frequency. For a bounded open set inside another one, the eigenvalue count falls below the Weyl term of the enclosing set by an amount controlled by the missing volume and the Dirichlet heat loss, up to an error linear in the heat loss of the enclosing set. When this error is negligible relative to the volume, we characterize asymptotic equality with the enclosing Weyl term at a single energy. In dimension d ≥ 3 we apply these estimates to stacks, which are sets whose parallel sections are almost all convex or empty, here with each section in a translate of a fixed box. A stack that fills a fixed fraction of its boxes satisfies Pólya's conjecture with strict inequality at every frequency if its copies pack large cubes, or products of a bounded open set with large cubes of dimension at least two, sufficiently densely and with sufficiently small overlap, however the sections move. For packings of lower density the gain need not make up for the factor ρ, and the conjecture remains open. Lean source link (when available):...",
       "category": "Mathematics",
       "discipline": "Mathematics",
-      "latest_version": "MV1",
-      "version_count": 1,
+      "latest_version": "MV2",
+      "version_count": 2,
       "first_date": "2026-12-26T19:15:25Z",
-      "latest_date": "2026-12-26T19:15:25Z",
+      "latest_date": "2026-12-28T09:26:18Z",
       "published_date": "2026-12-26",
-      "pdf_url": "https://mathpreprints.org/MQJSZ.MJSZH/v1.pdf",
+      "pdf_url": "https://mathpreprints.org/MQJSZ.MJSZH/v2.pdf",
       "versions": [
+        {
+          "orig_version": "v2",
+          "version": "MV2",
+          "earliest_utc": "2026-12-28 09:26 UTC",
+          "earliest_utc_iso": "2026-12-28T09:26:18Z",
+          "earliest_source": "Zenodo",
+          "date": "2026-12-28",
+          "pdf_url": "https://mathpreprints.org/MQJSZ.MJSZH/v2.pdf",
+          "lean4": true,
+          "lean4_status": "verified",
+          "note": "",
+          "zenodo_record_id": "25711503",
+          "zenodo_url": "https://zenodo.org/records/25711503",
+          "github_tag": "v2",
+          "github_tag_url": "https://github.com/david44hello/paper_packing_bounds_dirichlet_overlap/tree/v2",
+          "hexagon_status": "QUEUED",
+          "palomar_id": "",
+          "platforms": {
+            "mathfolio": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://mathpreprints.org/MQJSZ.MJSZH/mv2/",
+              "utc": "2026-12-28 09:26 UTC",
+              "has_pdf": true
+            },
+            "github": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://github.com/david44hello/paper_packing_bounds_dirichlet_overlap/tree/v2",
+              "tag": "v2",
+              "utc": ""
+            },
+            "zenodo": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://zenodo.org/records/25711503",
+              "record_id": "25711503",
+              "doi": "10.5281/zenodo.25711503",
+              "version": "v2",
+              "utc": "2026-12-28 09:26 UTC"
+            },
+            "hexagon": {
+              "present": false,
+              "status": "QUEUED",
+              "url": "",
+              "id": "",
+              "version": "",
+              "utc": ""
+            },
+            "palomar": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "utc": ""
+            }
+          },
+          "version_slug": "mv2",
+          "authors": [
+            {
+              "name": "Dave Goel",
+              "orcid": "0009-0008-7568-1943",
+              "handle": "davegoel"
+            }
+          ],
+          "pdf_sha256": "776a1a70a84bd7eb058065a47ac1c5b69b159d549374305d292271203fd56064",
+          "pdf_bytes": 508629,
+          "proofs": {
+            "has_proofs": true,
+            "sha256sums_url": "https://mathpreprints.org/MQJSZ.MJSZH/proofs/v2/SHA256SUMS.txt",
+            "tsr_url": "https://mathpreprints.org/MQJSZ.MJSZH/proofs/v2/packing_bounds_overlap_v2.pdf.tsr",
+            "tsr_sums_url": "https://mathpreprints.org/MQJSZ.MJSZH/proofs/v2/SHA256SUMS.txt.tsr",
+            "ots_url": "https://mathpreprints.org/MQJSZ.MJSZH/proofs/v2/packing_bounds_overlap_v2.pdf.ots",
+            "ots_sums_url": "https://mathpreprints.org/MQJSZ.MJSZH/proofs/v2/SHA256SUMS.txt.ots",
+            "proof_doc_url": "https://mathpreprints.org/MQJSZ.MJSZH/proofs/v2/TIMESTAMP_PROOF.md",
+            "github_timestamps_url": "https://github.com/david44hello/paper_packing_bounds_dirichlet_overlap/tree/main/timestamps/v2",
+            "files": [
+              "SHA256SUMS.txt",
+              "SHA256SUMS.txt.ots",
+              "SHA256SUMS.txt.tsr",
+              "TIMESTAMP_PROOF.md",
+              "TIMESTAMP_PROOF.txt",
+              "packing_bounds_overlap_v2.pdf.ots",
+              "packing_bounds_overlap_v2.pdf.tsr"
+            ]
+          }
+        },
         {
           "orig_version": "v1",
           "version": "MV1",
@@ -9832,24 +9919,24 @@
       ],
       "mirrors": {
         "master": {
-          "version": "MV1",
+          "version": "MV2",
           "url": "https://mathfolio.org/MQJSZ.MJSZH",
           "status": "Master",
-          "pdf_url": "https://mathpreprints.org/MQJSZ.MJSZH/v1.pdf"
+          "pdf_url": "https://mathpreprints.org/MQJSZ.MJSZH/v2.pdf"
         },
         "zenodo": {
-          "version": "MV1",
+          "version": "MV2",
           "doi": "10.5281/zenodo.25665550",
-          "record_id": "25665551",
+          "record_id": "25711503",
           "url": "https://doi.org/10.5281/zenodo.25665550",
-          "status": "Live (MV1)"
+          "status": "Live (MV2)"
         },
         "github": {
           "repo": "david44hello/paper_packing_bounds_dirichlet_overlap",
-          "version": "MV1",
-          "tag": "MV1",
+          "version": "MV2",
+          "tag": "v2",
           "url": "https://github.com/david44hello/paper_packing_bounds_dirichlet_overlap",
-          "status": "Live (MV1)"
+          "status": "Live (MV2)"
         },
         "hexagon": {
           "id": "",
@@ -9868,17 +9955,17 @@
           "status": ""
         },
         "lean4": {
-          "status": "NONE",
-          "verified": false,
-          "label": "",
-          "summary": "",
-          "url": ""
+          "status": "VERIFIED",
+          "verified": true,
+          "label": "Lean 4",
+          "summary": "Lean 4 verified (10 checked statements)",
+          "url": "https://github.com/david44hello/paper_packing_bounds_dirichlet_overlap"
         },
         "lean": {
-          "status": "NONE",
-          "verified": false,
-          "label": "",
-          "url": ""
+          "status": "VERIFIED",
+          "verified": true,
+          "label": "Lean 4 verified (10 checked statements)",
+          "url": "https://github.com/david44hello/paper_packing_bounds_dirichlet_overlap"
         }
       }
     },
