@@ -1,7 +1,7 @@
 {
   "site_name": "MathPreprints",
   "domain": "mathpreprints.org",
-  "generated_utc": "2026-12-28T13:39:16Z",
+  "generated_utc": "2026-12-28T13:40:57Z",
   "users": [
     {
       "username": "davegoel",
@@ -10831,13 +10831,100 @@
       "abstract": "List the Dirichlet eigenvalues λ_j and, when the Neumann spectrum is discrete, the Neumann eigenvalues μ_j of the Laplacian on a bounded domain in increasing order with multiplicity. Freitas and Gama conjectured in 2025 that the Neumann index can run ahead of the Dirichlet index by a growing amount p while μ_(j+p) ≤ λ_j still holds for every j: by a constant times j^(1−1/d) on every bounded domain in dimension d, with a constant depending only on d (Conjecture 1), and by an absolute constant times P √(j/(π V)) on every convex planar domain of perimeter P and area V (Conjecture 2). We prove Conjecture 2, and Conjecture 1 for convex domains, both with strict inequality. More precisely, for every bounded nonempty open convex set of volume V and surface area P in dimension d ≥ 2 and every j ≥ 1 we have μ_(j+p) 0 depends only on d. The power of j is optimal. The inequality follows from a bound for the counts on these sets: at every energy k² ≥ λ_1, k > 0, the number of Neumann eigenvalues strictly below k² exceeds the number of Dirichlet eigenvalues at most k² by at least c_d P k^(d−1), where c_d > 0 depends only on d. Conjecture 1 for arbitrary bounded domains remains open. On more general sets the Neumann count is the rank of the spectral projection of the Neumann Laplacian strictly below k², which may be infinite. With this count, for each fixed bounded nonempty open set of finite perimeter the difference is at least a positive constant times k^(d−1) at all frequencies k > 0, with a constant depending on the set. For fixed H > 0 and every bounded nonempty open set of volume V between two parallel hyperplanes at distance H/k the difference is at least c_(d,H) V k^d, where c_(d,H) > 0 depends only on d and H. The proof estimates the trace norm of the plane-wave operator of Safarov by pairing its boundary representation with its volume representation. Removing directions close to tangency converts this estimate into a lower bound for the number of its positive eigenvalues. This work was done with the assistance of AI tools under the author's supervision and steer; the author takes full responsibility for all contents.",
       "category": "Mathematics",
       "discipline": "Mathematics",
-      "latest_version": "MV1",
-      "version_count": 1,
+      "latest_version": "MV2",
+      "version_count": 2,
       "first_date": "2026-12-26T16:35:44Z",
-      "latest_date": "2026-12-26T16:35:44Z",
+      "latest_date": "2026-12-28T13:40:20Z",
       "published_date": "2026-12-26",
-      "pdf_url": "https://mathpreprints.org/JMRZQ.SLGXT/v1.pdf",
+      "pdf_url": "https://mathpreprints.org/JMRZQ.SLGXT/v2.pdf",
       "versions": [
+        {
+          "orig_version": "v2",
+          "version": "MV2",
+          "earliest_utc": "2026-12-28 13:40 UTC",
+          "earliest_utc_iso": "2026-12-28T13:40:20Z",
+          "earliest_source": "MathPreprints",
+          "date": "2026-12-28",
+          "pdf_url": "https://mathpreprints.org/JMRZQ.SLGXT/v2.pdf",
+          "lean4": true,
+          "lean4_status": "verified",
+          "note": "",
+          "zenodo_record_id": "",
+          "zenodo_url": "",
+          "github_tag": "v2",
+          "github_tag_url": "https://github.com/david44hello/paper_growing_gap_convex_domains/tree/v2",
+          "hexagon_status": "NONE",
+          "palomar_id": "",
+          "platforms": {
+            "mathfolio": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://mathpreprints.org/JMRZQ.SLGXT/mv2/",
+              "utc": "2026-12-28 13:40 UTC",
+              "has_pdf": true
+            },
+            "github": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://github.com/david44hello/paper_growing_gap_convex_domains/tree/v2",
+              "tag": "v2",
+              "utc": ""
+            },
+            "zenodo": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "record_id": "",
+              "doi": "",
+              "version": "",
+              "utc": ""
+            },
+            "hexagon": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "version": "",
+              "utc": ""
+            },
+            "palomar": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "utc": ""
+            }
+          },
+          "version_slug": "mv2",
+          "authors": [
+            {
+              "name": "Dave Goel",
+              "orcid": "0009-0008-7568-1943",
+              "handle": "davegoel"
+            }
+          ],
+          "pdf_sha256": "4a665b8a59e99fc64e6f19595934d0a68bfee8ddf927dea2750ff38994b9382a",
+          "pdf_bytes": 367223,
+          "proofs": {
+            "has_proofs": true,
+            "sha256sums_url": "https://mathpreprints.org/JMRZQ.SLGXT/proofs/v2/SHA256SUMS.txt",
+            "tsr_url": "https://mathpreprints.org/JMRZQ.SLGXT/proofs/v2/growing_gap_convex_domains_v2.pdf.tsr",
+            "tsr_sums_url": "https://mathpreprints.org/JMRZQ.SLGXT/proofs/v2/SHA256SUMS.txt.tsr",
+            "ots_url": "https://mathpreprints.org/JMRZQ.SLGXT/proofs/v2/growing_gap_convex_domains_v2.pdf.ots",
+            "ots_sums_url": "https://mathpreprints.org/JMRZQ.SLGXT/proofs/v2/SHA256SUMS.txt.ots",
+            "proof_doc_url": "https://mathpreprints.org/JMRZQ.SLGXT/proofs/v2/TIMESTAMP_PROOF.md",
+            "github_timestamps_url": "https://github.com/david44hello/paper_growing_gap_convex_domains/tree/main/timestamps/v2",
+            "files": [
+              "SHA256SUMS.txt",
+              "SHA256SUMS.txt.ots",
+              "SHA256SUMS.txt.tsr",
+              "TIMESTAMP_PROOF.md",
+              "TIMESTAMP_PROOF.txt",
+              "growing_gap_convex_domains_v2.pdf.ots",
+              "growing_gap_convex_domains_v2.pdf.tsr"
+            ]
+          }
+        },
         {
           "orig_version": "v1",
           "version": "MV1",
@@ -10928,10 +11015,10 @@
       ],
       "mirrors": {
         "master": {
-          "version": "MV1",
+          "version": "MV2",
           "url": "https://mathfolio.org/JMRZQ.SLGXT",
           "status": "Master",
-          "pdf_url": "https://mathpreprints.org/JMRZQ.SLGXT/v1.pdf"
+          "pdf_url": "https://mathpreprints.org/JMRZQ.SLGXT/v2.pdf"
         },
         "zenodo": {
           "version": "MV1",
@@ -10942,10 +11029,10 @@
         },
         "github": {
           "repo": "david44hello/paper_growing_gap_convex_domains",
-          "version": "MV1",
-          "tag": "MV1",
+          "version": "MV2",
+          "tag": "v2",
           "url": "https://github.com/david44hello/paper_growing_gap_convex_domains",
-          "status": "Live (MV1)"
+          "status": "Live (MV2)"
         },
         "hexagon": {
           "id": "",
@@ -10964,17 +11051,17 @@
           "status": ""
         },
         "lean4": {
-          "status": "NONE",
-          "verified": false,
-          "label": "",
-          "summary": "",
-          "url": ""
+          "status": "VERIFIED",
+          "verified": true,
+          "label": "Lean 4",
+          "summary": "Lean 4 verified (6 checked statements)",
+          "url": "https://github.com/david44hello/paper_growing_gap_convex_domains"
         },
         "lean": {
-          "status": "NONE",
-          "verified": false,
-          "label": "",
-          "url": ""
+          "status": "VERIFIED",
+          "verified": true,
+          "label": "Lean 4 verified (6 checked statements)",
+          "url": "https://github.com/david44hello/paper_growing_gap_convex_domains"
         }
       }
     },
@@ -33766,7 +33853,7 @@
           "zenodo_url": "",
           "github_tag": "v2",
           "github_tag_url": "https://github.com/david44hello/paper_round-hole-drops-hubbard-model/tree/v2",
-          "hexagon_status": "NONE",
+          "hexagon_status": "QUEUED",
           "palomar_id": "",
           "platforms": {
             "mathfolio": {
@@ -33794,7 +33881,7 @@
             },
             "hexagon": {
               "present": false,
-              "status": "NONE",
+              "status": "QUEUED",
               "url": "",
               "id": "",
               "version": "",
