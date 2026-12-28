@@ -1,7 +1,7 @@
 {
   "site_name": "MathPreprints",
   "domain": "mathpreprints.org",
-  "generated_utc": "2026-12-28T07:49:38Z",
+  "generated_utc": "2026-12-28T08:13:09Z",
   "users": [
     {
       "username": "davegoel",
@@ -9,7 +9,7 @@
       "orcid": "0009-0008-7568-1943",
       "affiliation": "Independent",
       "hosting_mode": "hosted",
-      "paper_count": 571,
+      "paper_count": 572,
       "profile_path": "/u/davegoel/",
       "scholar_url": "https://scholar.google.com/citations?user=9O2t-MoAAAAJ",
       "arxiv_url": "https://arxiv.org/a/goel_d_2.html",
@@ -37,8 +37,172 @@
       "external_works": []
     }
   ],
-  "paper_count": 571,
+  "paper_count": 572,
   "papers": [
+    {
+      "master_id": "WTJFS.MSMBZ",
+      "user": "davegoel",
+      "lifecycle_state": "ACTIVE",
+      "author": "Dave Goel",
+      "authors": [
+        {
+          "name": "Dave Goel",
+          "orcid": "0009-0008-7568-1943",
+          "handle": "davegoel"
+        }
+      ],
+      "orcid": "0009-0008-7568-1943",
+      "title": "The Seidel–Tang exchange estimates on closed surfaces",
+      "abstract": "Alexander Seidel and Xiang Tang's spectator-oscillator method gives a proof by hand of a spectral gap for the fermionic Laughlin interaction on the plane. We transfer their exchange estimates to smooth closed oriented surfaces. A change of relative angular momentum requires a choice of local direction. We make this choice separately on overlapping charts and estimate the error relative to the interaction energy, uniformly in particle number. For sufficiently large dilations, the two-field argument gives $H^2\\ge H/94+D/14$, where $D$ counts ordered products of interactions on disjoint pairs. Thus the estimate also bounds the mean energy left after removing an interacting pair from a positive-energy eigenstate. This work was done with the assistance of AI tools under the author's supervision and steer; the author takes full responsibility for all contents.",
+      "category": "Mathematics",
+      "discipline": "Mathematics",
+      "latest_version": "MV1",
+      "version_count": 1,
+      "first_date": "2026-12-28T08:05:40Z",
+      "latest_date": "2026-12-28T08:05:40Z",
+      "published_date": "2026-12-28",
+      "pdf_url": "https://mathpreprints.org/WTJFS.MSMBZ/v1.pdf",
+      "versions": [
+        {
+          "orig_version": "v1",
+          "version": "MV1",
+          "earliest_utc": "2026-12-28 08:05 UTC",
+          "earliest_utc_iso": "2026-12-28T08:05:40Z",
+          "earliest_source": "Zenodo",
+          "date": "2026-12-28",
+          "pdf_url": "https://mathpreprints.org/WTJFS.MSMBZ/v1.pdf",
+          "lean4": false,
+          "lean4_status": "none",
+          "note": "",
+          "zenodo_record_id": "25709158",
+          "zenodo_url": "https://zenodo.org/records/25709158",
+          "github_tag": "",
+          "github_tag_url": "https://github.com/david44hello/paper_seidel_tang_exchange_estimates_closed_surfaces",
+          "hexagon_status": "NONE",
+          "palomar_id": "",
+          "platforms": {
+            "mathfolio": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://mathpreprints.org/WTJFS.MSMBZ/mv1/",
+              "utc": "2026-12-28 08:12 UTC",
+              "has_pdf": true
+            },
+            "github": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://github.com/david44hello/paper_seidel_tang_exchange_estimates_closed_surfaces",
+              "tag": "",
+              "utc": ""
+            },
+            "zenodo": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://zenodo.org/records/25709158",
+              "record_id": "25709158",
+              "doi": "10.5281/zenodo.25709158",
+              "version": "v1",
+              "utc": "2026-12-28 08:05 UTC"
+            },
+            "hexagon": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "version": "",
+              "utc": ""
+            },
+            "palomar": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "utc": ""
+            }
+          },
+          "version_slug": "mv1",
+          "authors": [
+            {
+              "name": "Dave Goel",
+              "orcid": "0009-0008-7568-1943",
+              "handle": "davegoel"
+            }
+          ],
+          "pdf_sha256": "5291b27e5dee6a945736a5ea296664c19022f2ebea7b5e0d212f90cb475bc85c",
+          "pdf_bytes": 390545,
+          "proofs": {
+            "has_proofs": true,
+            "sha256sums_url": "https://mathpreprints.org/WTJFS.MSMBZ/proofs/v1/SHA256SUMS.txt",
+            "tsr_url": "https://mathpreprints.org/WTJFS.MSMBZ/proofs/v1/seidel_tang_exchange_estimates_closed_surfaces_v1.pdf.tsr",
+            "tsr_sums_url": "https://mathpreprints.org/WTJFS.MSMBZ/proofs/v1/SHA256SUMS.txt.tsr",
+            "ots_url": "https://mathpreprints.org/WTJFS.MSMBZ/proofs/v1/seidel_tang_exchange_estimates_closed_surfaces_v1.pdf.ots",
+            "ots_sums_url": "https://mathpreprints.org/WTJFS.MSMBZ/proofs/v1/SHA256SUMS.txt.ots",
+            "proof_doc_url": "https://mathpreprints.org/WTJFS.MSMBZ/proofs/v1/TIMESTAMP_PROOF.md",
+            "github_timestamps_url": "https://github.com/david44hello/paper_seidel_tang_exchange_estimates_closed_surfaces/tree/main/timestamps/v1",
+            "files": [
+              "SHA256SUMS.txt",
+              "SHA256SUMS.txt.ots",
+              "SHA256SUMS.txt.tsr",
+              "TIMESTAMP_PROOF.md",
+              "TIMESTAMP_PROOF.txt",
+              "seidel_tang_exchange_estimates_closed_surfaces_v1.pdf.ots",
+              "seidel_tang_exchange_estimates_closed_surfaces_v1.pdf.tsr"
+            ]
+          }
+        }
+      ],
+      "mirrors": {
+        "master": {
+          "version": "MV1",
+          "url": "https://mathfolio.org/WTJFS.MSMBZ",
+          "status": "Master",
+          "pdf_url": "https://mathpreprints.org/WTJFS.MSMBZ/v1.pdf"
+        },
+        "zenodo": {
+          "version": "MV1",
+          "doi": "10.5281/zenodo.25709157",
+          "record_id": "25709158",
+          "url": "https://doi.org/10.5281/zenodo.25709157",
+          "status": "Live (MV1)"
+        },
+        "github": {
+          "repo": "david44hello/paper_seidel_tang_exchange_estimates_closed_surfaces",
+          "version": "MV1",
+          "tag": "MV1",
+          "url": "https://github.com/david44hello/paper_seidel_tang_exchange_estimates_closed_surfaces",
+          "status": "Live (MV1)"
+        },
+        "hexagon": {
+          "id": "",
+          "version": "",
+          "url": "",
+          "status": "Not on Hexagon"
+        },
+        "palomar": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "arxiv": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "lean4": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "summary": "",
+          "url": ""
+        },
+        "lean": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "url": ""
+        }
+      }
+    },
     {
       "master_id": "WHRFG.JNCXG",
       "user": "davegoel",
@@ -1718,7 +1882,7 @@
           "zenodo_url": "https://zenodo.org/records/25695130",
           "github_tag": "v2",
           "github_tag_url": "https://github.com/david44hello/paper_random_intersections_cube_conjecture/tree/v2",
-          "hexagon_status": "QUEUED",
+          "hexagon_status": "MODERATION",
           "palomar_id": "",
           "platforms": {
             "mathfolio": {
@@ -1746,7 +1910,7 @@
             },
             "hexagon": {
               "present": false,
-              "status": "QUEUED",
+              "status": "MODERATION",
               "url": "",
               "id": "",
               "version": "",
@@ -97455,13 +97619,84 @@
       "abstract": "Thomson's problem asks how N repelling charges arrange themselves on the sphere S². In 2000 Gruber conjectured that, as N → ∞, the minimizers form an asymptotically regular hexagonal pattern. We prove this conjecture and its analogues in dimensions 8 and 24. Let d ∈ {2, 8, 24} and let M be a nonempty compact smooth d-dimensional submanifold of Euclidean space whose Euclidean symmetries act transitively on it. Nearly optimal N-point configurations for the Riesz s-energy (s > −2, s ≠ 0) or the logarithmic energy on S^d, and for the Riesz s-energy with s ≥ d on every such M, are uniformly distributed and, around all but o(N) points, close to a copy of the triangular, E₈ or Leech lattice, respectively. We also find the N² term of the energy at s = d, conjectured on S^d by Brauchart, Hardin and Saff. Finally, Gruber's analogous conjecture for planar domains fails on the disk.",
       "category": "math.MG — Metric Geometry",
       "discipline": "Mathematics",
-      "latest_version": "MV3",
-      "version_count": 3,
+      "latest_version": "MV4",
+      "version_count": 4,
       "first_date": "2026-12-16T12:36:03Z",
-      "latest_date": "2026-12-24T04:42:21Z",
+      "latest_date": "2026-12-28T08:11:01Z",
       "published_date": "2026-12-16",
-      "pdf_url": "https://mathpreprints.org/DWBPH.KPUGR/v3.pdf",
+      "pdf_url": "https://mathpreprints.org/DWBPH.KPUGR/v4.pdf",
       "versions": [
+        {
+          "orig_version": "v4",
+          "version": "MV4",
+          "earliest_utc": "2026-12-28 08:11 UTC",
+          "earliest_utc_iso": "2026-12-28T08:11:01Z",
+          "earliest_source": "Zenodo",
+          "date": "2026-12-28",
+          "pdf_url": "https://mathpreprints.org/DWBPH.KPUGR/v4.pdf",
+          "lean4": true,
+          "lean4_status": "verified",
+          "note": "",
+          "zenodo_record_id": "25709239",
+          "zenodo_url": "https://zenodo.org/records/25709239",
+          "github_tag": "v4",
+          "github_tag_url": "https://github.com/david44hello/paper_spherical-crystallization/tree/v4",
+          "hexagon_status": "QUEUED",
+          "palomar_id": "PALOMAR-2026-12-24-000087",
+          "platforms": {
+            "mathfolio": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://mathpreprints.org/DWBPH.KPUGR/mv4/",
+              "utc": "2026-12-28 08:11 UTC",
+              "has_pdf": true
+            },
+            "github": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://github.com/david44hello/paper_spherical-crystallization/tree/v4",
+              "tag": "v4",
+              "utc": ""
+            },
+            "zenodo": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://zenodo.org/records/25709239",
+              "record_id": "25709239",
+              "doi": "10.5281/zenodo.25709239",
+              "version": "v4",
+              "utc": "2026-12-28 08:11 UTC"
+            },
+            "hexagon": {
+              "present": false,
+              "status": "QUEUED",
+              "url": "https://hexagonmath.org/2612.02883",
+              "id": "2612.02883",
+              "version": "",
+              "utc": ""
+            },
+            "palomar": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://palomar-registry.org/entry?id=PALOMAR-2026-12-24-000087",
+              "id": "PALOMAR-2026-12-24-000087",
+              "utc": ""
+            }
+          },
+          "version_slug": "mv4",
+          "authors": [
+            {
+              "name": "Dave Goel",
+              "orcid": "0009-0008-7568-1943",
+              "handle": "davegoel"
+            }
+          ],
+          "pdf_sha256": "7b1b651210626efae886e74b1cb25057a7f6b8c55b9b91bce506ea55247f959d",
+          "pdf_bytes": 1456280,
+          "proofs": {
+            "has_proofs": false
+          }
+        },
         {
           "orig_version": "v3",
           "version": "MV3",
@@ -97469,7 +97704,7 @@
           "earliest_utc_iso": "2026-12-24T04:42:21Z",
           "earliest_source": "Zenodo",
           "date": "2026-12-24",
-          "pdf_url": "https://mathpreprints.org/DWBPH.KPUGR/v3.pdf",
+          "pdf_url": "https://zenodo.org/records/25586793/files/spherical_crystallization_v3.pdf",
           "lean4": true,
           "lean4_status": "verified",
           "note": "",
@@ -97478,7 +97713,7 @@
           "github_tag": "v3",
           "github_tag_url": "https://github.com/david44hello/paper_spherical-crystallization/tree/v3",
           "hexagon_status": "LIVE",
-          "palomar_id": "PALOMAR-2026-12-24-000087",
+          "palomar_id": "",
           "platforms": {
             "mathfolio": {
               "present": true,
@@ -97512,10 +97747,10 @@
               "utc": "2026-12-25 12:07 UTC"
             },
             "palomar": {
-              "present": true,
-              "status": "LIVE",
-              "url": "https://palomar-registry.org/entry?id=PALOMAR-2026-12-24-000087",
-              "id": "PALOMAR-2026-12-24-000087",
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
               "utc": ""
             }
           },
@@ -97720,24 +97955,24 @@
       ],
       "mirrors": {
         "master": {
-          "version": "MV3",
+          "version": "MV4",
           "url": "https://mathfolio.org/DWBPH.KPUGR",
           "status": "Master",
-          "pdf_url": "https://mathpreprints.org/DWBPH.KPUGR/v3.pdf"
+          "pdf_url": "https://mathpreprints.org/DWBPH.KPUGR/v4.pdf"
         },
         "zenodo": {
-          "version": "MV3",
+          "version": "MV4",
           "doi": "10.5281/zenodo.25290764",
-          "record_id": "25586793",
+          "record_id": "25709239",
           "url": "https://doi.org/10.5281/zenodo.25290764",
-          "status": "Live (MV3)"
+          "status": "Live (MV4)"
         },
         "github": {
           "repo": "david44hello/paper_spherical-crystallization",
-          "version": "MV3",
-          "tag": "v3",
+          "version": "MV4",
+          "tag": "v4",
           "url": "https://github.com/david44hello/paper_spherical-crystallization",
-          "status": "Live (MV3)"
+          "status": "Live (MV4)"
         },
         "hexagon": {
           "id": "2612.02883",
