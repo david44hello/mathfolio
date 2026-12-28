@@ -1,7 +1,7 @@
 {
   "site_name": "MathPreprints",
   "domain": "mathpreprints.org",
-  "generated_utc": "2026-12-28T03:59:20Z",
+  "generated_utc": "2026-12-28T04:03:14Z",
   "users": [
     {
       "username": "davegoel",
@@ -19530,17 +19530,104 @@
         }
       ],
       "orcid": "0009-0008-7568-1943",
-      "title": "Six Exact 3D Laws Break the 50-Year Smooth-Shape Barrier in Elastic Adhesion",
-      "abstract": "Exact laws for how hard elastic solids stick together—and why microscopic roughness destroys macroscopic adhesion—have remained largely confined for over half a century to smooth axisymmetric geometries (Hertz 1882, Kendall 1971, JKR 1971, DMT 1975). Working directly from the three-dimensional linear-elastic Dirichlet-to-Neumann operator without axisymmetric, Gaussian-roughness, or independent-asperity approximations, we prove six exact laws spanning arbitrary shapes, multiply connected and multi-island contact topologies, finite-range smooth or singular-wall cohesive potentials, 21-constant anisotropic half-spaces, and rigidly backed finite-thickness elastic layers. First, dilatation invariance yields a derivative-free cohesive Pohozaev–Virial identity for Ḣ^(1/2)-local minimizers on localized C¹ topographies, unifying finite-range cohesive, Signorini/Hertz, sharp-crack JKR, and periodic-cell (𝕋_L²) equilibria, together with an exact rigid/DMT coarea ceiling (2π w R_e) and a signed finite-thickness layer deficit (H ∂_H U_el^(H)|_u ≤ 0). Second, an Ḣ^(1/2) Pythagorean decomposition establishes the universal pinned flat-punch ceiling inf_{x₀} √(4 w K A_+(Ω; x₀)), shows by fractional Serrin rigidity that uniform G_loc ≡ w holds only on a single circular disk, proves analytically that every pinned hollow annulus satisfies G_out > G_in and exceeds √(4 w K A) (with ratio ~ √((1/2) ln(32a/t)) while F_pull = O(√t) → 0), and quantifies the exact 3D elastic cross-talk deficit capping energy-balance contact splitting below independent N^(1/4) scaling. Third, a nonnegative-square deficit identity yields an exact patch-wise JKR bound for dilation-subcritical patches and a closed-form complete-elliptic-integral ceiling strictly below (3/2) π w √(R₁ R₂) for every R₁ > R₂, bounding both Johnson–Greenwood (2005) and Giudici–Vella–Griffiths (2025). Fourth, restricting the Gagliardo–Slobodeckij seminorm bounds partial-contact roughness energy deterministically below, proving that Hurst exponents H ≤ 1/2 destroy thermodynamic adhesion as λ_min → 0⁺ on any fixed positive-measure patch with positive Lebesgue-density core obeying a dyadic increment bound (and in expectation for...",
+      "title": "Six Exact 3D Laws Break the JKR (1971) Smooth-Shape Barrier in Elastic Adhesion",
+      "abstract": "While Hertz (1882) solved non-adhesive elliptical contact, exact closed-form laws for elastic adhesion have stayed almost wholly confined for over fifty years to smooth axisymmetric shapes (Kendall 1971, Johnson–Kendall–Roberts 1971, Derjaguin–Muller–Toporov 1975). Within small-strain three-dimensional linear elasticity and frictionless normal contact, we work directly from the surface Dirichlet-to-Neumann operator to prove six exact laws without axisymmetric, Gaussian-roughness, or independent-asperity approximations. Inner dilatations yield a cohesive Pohozaev–Virial identity requiring no derivatives of the displacement, producing related virial identities and inequalities for smooth finite-range cohesive, unilateral Signorini, bounded C² sharp-crack, periodic-cell, 21-constant anisotropic, and rigidly backed finite-thickness layer equilibria. An orthogonal energy decomposition establishes a universal ceiling for pinned C² rigid flat punches, proves on isotropic half-spaces that uniform edge fracture occurs only on a single circular disk and that every pinned concentric circular annulus detaches from its outer rim, and quantifies the exact cross-talk deficit capping the energy-balance splitting gain below N^(1/4). A nonnegative-square identity yields an aspect-ratio-dependent ceiling for dilation-subcritical elliptical patches strictly below the equivalent-sphere force for every ellipsoid with unequal principal curvatures, alongside an arbitrary-shape strength–fracture envelope. Finally, restricting the Gagliardo–Slobodeckij seminorm proves that, as the short-wavelength cutoff vanishes, roughness with Hurst exponent H ≤ 1/2 obeying a dyadic increment lower bound destroys zero-load thermodynamic adhesion on fixed patches of finite positive area. Direct boundary-element and spectral simulations test all six laws, with comparisons to published rough-contact and PDMS–nanodiamond datasets. Lean source link (when available): https://github.com/david44hello/paper_3d_elastic_adhesion_laws/tree/main/lean This work was done with the assistance of AI tools under the author's supervision and steer; the author takes full responsibility for all contents (with...",
       "category": "Continuum Mechanics / 3D Linear Elasticity / Contact & Adhesion Physics",
       "discipline": "Physics & Science",
-      "latest_version": "MV2",
-      "version_count": 2,
+      "latest_version": "MV3",
+      "version_count": 3,
       "first_date": "2026-12-25T21:58:19Z",
-      "latest_date": "2026-12-27T07:55:22Z",
+      "latest_date": "2026-12-28T04:00:22Z",
       "published_date": "2026-12-25",
-      "pdf_url": "https://mathpreprints.org/BVXGV.XDGGZ/v2.pdf",
+      "pdf_url": "https://mathpreprints.org/BVXGV.XDGGZ/v3.pdf",
       "versions": [
+        {
+          "orig_version": "v3",
+          "version": "MV3",
+          "earliest_utc": "2026-12-28 04:00 UTC",
+          "earliest_utc_iso": "2026-12-28T04:00:22Z",
+          "earliest_source": "Zenodo",
+          "date": "2026-12-28",
+          "pdf_url": "https://mathpreprints.org/BVXGV.XDGGZ/v3.pdf",
+          "lean4": true,
+          "lean4_status": "verified",
+          "note": "",
+          "zenodo_record_id": "25704030",
+          "zenodo_url": "https://zenodo.org/records/25704030",
+          "github_tag": "v3",
+          "github_tag_url": "https://github.com/david44hello/paper_3d_elastic_adhesion_laws/tree/v3",
+          "hexagon_status": "QUEUED",
+          "palomar_id": "",
+          "platforms": {
+            "mathfolio": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://mathpreprints.org/BVXGV.XDGGZ/mv3/",
+              "utc": "2026-12-28 04:00 UTC",
+              "has_pdf": true
+            },
+            "github": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://github.com/david44hello/paper_3d_elastic_adhesion_laws/tree/v3",
+              "tag": "v3",
+              "utc": ""
+            },
+            "zenodo": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://zenodo.org/records/25704030",
+              "record_id": "25704030",
+              "doi": "10.5281/zenodo.25704030",
+              "version": "v3",
+              "utc": "2026-12-28 04:00 UTC"
+            },
+            "hexagon": {
+              "present": false,
+              "status": "QUEUED",
+              "url": "",
+              "id": "",
+              "version": "",
+              "utc": ""
+            },
+            "palomar": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "utc": ""
+            }
+          },
+          "version_slug": "mv3",
+          "authors": [
+            {
+              "name": "Dave Goel",
+              "orcid": "0009-0008-7568-1943",
+              "handle": "davegoel"
+            }
+          ],
+          "pdf_sha256": "799d68c7a62835c439c74e28916a099cce64a951ca89b95d8e956c52b1933e62",
+          "pdf_bytes": 1085455,
+          "proofs": {
+            "has_proofs": true,
+            "sha256sums_url": "https://mathpreprints.org/BVXGV.XDGGZ/proofs/v3/SHA256SUMS.txt",
+            "tsr_url": "https://mathpreprints.org/BVXGV.XDGGZ/proofs/v3/3d_elastic_adhesion_laws_v3.pdf.tsr",
+            "tsr_sums_url": "https://mathpreprints.org/BVXGV.XDGGZ/proofs/v3/SHA256SUMS.txt.tsr",
+            "ots_url": "https://mathpreprints.org/BVXGV.XDGGZ/proofs/v3/3d_elastic_adhesion_laws_v3.pdf.ots",
+            "ots_sums_url": "https://mathpreprints.org/BVXGV.XDGGZ/proofs/v3/SHA256SUMS.txt.ots",
+            "proof_doc_url": "https://mathpreprints.org/BVXGV.XDGGZ/proofs/v3/TIMESTAMP_PROOF.md",
+            "github_timestamps_url": "https://github.com/david44hello/paper_3d_elastic_adhesion_laws/tree/main/timestamps/v3",
+            "files": [
+              "3d_elastic_adhesion_laws_v3.pdf.ots",
+              "3d_elastic_adhesion_laws_v3.pdf.tsr",
+              "SHA256SUMS.txt",
+              "SHA256SUMS.txt.ots",
+              "SHA256SUMS.txt.tsr",
+              "TIMESTAMP_PROOF.md",
+              "TIMESTAMP_PROOF.txt"
+            ]
+          }
+        },
         {
           "orig_version": "v2",
           "version": "MV2",
@@ -19548,7 +19635,7 @@
           "earliest_utc_iso": "2026-12-27T07:55:22Z",
           "earliest_source": "Zenodo",
           "date": "2026-12-27",
-          "pdf_url": "https://mathpreprints.org/BVXGV.XDGGZ/v2.pdf",
+          "pdf_url": "https://zenodo.org/records/25679119/files/3d_elastic_adhesion_laws_v2.pdf",
           "lean4": true,
           "lean4_status": "verified",
           "note": "",
@@ -19635,7 +19722,7 @@
           "earliest_utc_iso": "2026-12-25T21:58:19Z",
           "earliest_source": "Zenodo",
           "date": "2026-12-25",
-          "pdf_url": "https://zenodo.org/records/25641597/files/3d_elastic_adhesion_laws.pdf",
+          "pdf_url": "https://mathpreprints.org/BVXGV.XDGGZ/v1.pdf",
           "lean4": false,
           "lean4_status": "none",
           "note": "",
@@ -19718,24 +19805,24 @@
       ],
       "mirrors": {
         "master": {
-          "version": "MV2",
+          "version": "MV3",
           "url": "https://mathfolio.org/BVXGV.XDGGZ",
           "status": "Master",
-          "pdf_url": "https://mathpreprints.org/BVXGV.XDGGZ/v2.pdf"
+          "pdf_url": "https://mathpreprints.org/BVXGV.XDGGZ/v3.pdf"
         },
         "zenodo": {
-          "version": "MV2",
+          "version": "MV3",
           "doi": "10.5281/zenodo.25641596",
-          "record_id": "25679119",
+          "record_id": "25704030",
           "url": "https://doi.org/10.5281/zenodo.25641596",
-          "status": "Live (MV2)"
+          "status": "Live (MV3)"
         },
         "github": {
           "repo": "david44hello/paper_3d_elastic_adhesion_laws",
-          "version": "MV2",
-          "tag": "v2",
+          "version": "MV3",
+          "tag": "v3",
           "url": "https://github.com/david44hello/paper_3d_elastic_adhesion_laws",
-          "status": "Live (MV2)"
+          "status": "Live (MV3)"
         },
         "hexagon": {
           "id": "",
