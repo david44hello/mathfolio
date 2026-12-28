@@ -1,7 +1,7 @@
 {
   "site_name": "MathPreprints",
   "domain": "mathpreprints.org",
-  "generated_utc": "2026-12-28T06:27:23Z",
+  "generated_utc": "2026-12-28T06:38:35Z",
   "users": [
     {
       "username": "davegoel",
@@ -5157,16 +5157,103 @@
       ],
       "orcid": "0009-0008-7568-1943",
       "title": "No Symmetric Convex Body with Parallel Box or Ellipsoid Sections Centered on a Line Beats the Cube's Isotropic Constant",
-      "abstract": "The sharp slicing conjecture states that no origin-symmetric convex body has a larger isotropic constant than the cube, that is, L_K ≤ 1/√12. We prove this bound for every origin-symmetric convex body K of dimension at least two whose sections perpendicular to one fixed axis are parallelepipeds with centers on one line. Equality holds exactly when K is a parallelepiped. If the sections are ellipsoids with centers on one line, then L_K is at most the isotropic constant of the cylinder of the same dimension over a Euclidean ball, even when the principal axes vary. Both bounds have entropy forms, which allow an even log-concave weight along the axis that is positive over the interior of the body. For sections that are parallelepipeds the entropy gap also controls the shape: the total variation distance to the set of uniform laws on centered parallelepipeds is at most an absolute constant times the gap, in every dimension. This remains true when the centers leave the line, as long as in common edge coordinates their second derivatives, as measures, are in absolute value at most a small absolute fraction of those of the half-widths. The proof compares a matrix of conditional second moments with its averages over the tails of the axis. For the uniform law and arbitrary motions of the centers that keep the body convex and symmetric, we prove the sharp bound when the half-widths of the parallelepipeds are constant up to a common distance from the middle and affine beyond it. A separate formula for Minkowski sums along a common line proves it for sums of symmetric planar convex bodies joined along a tree, again with equality exactly for parallelepipeds. The proof is computer-assisted: the signs of finitely many integer coefficients of explicit polynomials are checked by exact multiplication, as specified in full. The conjecture and its entropy form remain open in general. This work was done with the assistance of AI tools under the author's supervision and steer; the author takes full responsibility for all contents.",
+      "abstract": "The sharp slicing conjecture states that no origin-symmetric convex body has a larger isotropic constant than the cube, that is, L_K ≤ 1/√12. We prove this bound for every origin-symmetric convex body K of dimension at least two whose sections perpendicular to one fixed axis are parallelepipeds with centers on one line. Equality holds exactly when K is a parallelepiped. If the sections are ellipsoids with centers on one line, then L_K is at most the isotropic constant of the cylinder of the same dimension over a Euclidean ball, even when the principal axes vary. Both bounds have entropy forms, which allow an even log-concave weight along the axis that is positive over the interior of the body. For sections that are parallelepipeds the entropy gap also controls the shape: the total variation distance to the set of uniform laws on centered parallelepipeds is at most an absolute constant times the gap, in every dimension. This remains true when the centers leave the line, as long as in common edge coordinates their second derivatives, as measures, are in absolute value at most a small absolute fraction of those of the half-widths. The proof compares a matrix of conditional second moments with its averages over the tails of the axis. For the uniform law and arbitrary motions of the centers that keep the body convex and symmetric, we prove the sharp bound when the half-widths of the parallelepipeds are constant up to a common distance from the middle and affine beyond it. A separate formula for Minkowski sums along a common line proves it for sums of symmetric planar convex bodies joined along a tree, again with equality exactly for parallelepipeds. The proof is computer-assisted: the signs of finitely many integer coefficients of explicit polynomials are checked by exact multiplication, as specified in full. The conjecture and its entropy form remain open in general. Lean source link (when available): https://github.com/david44hello/paper_parallel_box_ellipsoid_sections_slicing/tree/main/lean This work was done with the assistance of AI tools under the author's supervision and steer; the author takes full responsibility for all contents (with machine-checked Lean...",
       "category": "Mathematics",
       "discipline": "Mathematics",
-      "latest_version": "MV1",
-      "version_count": 1,
+      "latest_version": "MV2",
+      "version_count": 2,
       "first_date": "2026-12-27T04:55:18Z",
-      "latest_date": "2026-12-27T04:55:18Z",
+      "latest_date": "2026-12-28T06:35:30Z",
       "published_date": "2026-12-27",
-      "pdf_url": "https://mathpreprints.org/WGMJR.PRZQR/v1.pdf",
+      "pdf_url": "https://mathpreprints.org/WGMJR.PRZQR/v2.pdf",
       "versions": [
+        {
+          "orig_version": "v2",
+          "version": "MV2",
+          "earliest_utc": "2026-12-28 06:35 UTC",
+          "earliest_utc_iso": "2026-12-28T06:35:30Z",
+          "earliest_source": "Zenodo",
+          "date": "2026-12-28",
+          "pdf_url": "https://mathpreprints.org/WGMJR.PRZQR/v2.pdf",
+          "lean4": true,
+          "lean4_status": "verified",
+          "note": "",
+          "zenodo_record_id": "25707035",
+          "zenodo_url": "https://zenodo.org/records/25707035",
+          "github_tag": "v2",
+          "github_tag_url": "https://github.com/david44hello/paper_parallel_box_ellipsoid_sections_slicing/tree/v2",
+          "hexagon_status": "QUEUED",
+          "palomar_id": "",
+          "platforms": {
+            "mathfolio": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://mathpreprints.org/WGMJR.PRZQR/mv2/",
+              "utc": "2026-12-28 06:35 UTC",
+              "has_pdf": true
+            },
+            "github": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://github.com/david44hello/paper_parallel_box_ellipsoid_sections_slicing/tree/v2",
+              "tag": "v2",
+              "utc": ""
+            },
+            "zenodo": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://zenodo.org/records/25707035",
+              "record_id": "25707035",
+              "doi": "10.5281/zenodo.25707035",
+              "version": "v2",
+              "utc": "2026-12-28 06:35 UTC"
+            },
+            "hexagon": {
+              "present": false,
+              "status": "QUEUED",
+              "url": "",
+              "id": "",
+              "version": "",
+              "utc": ""
+            },
+            "palomar": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "utc": ""
+            }
+          },
+          "version_slug": "mv2",
+          "authors": [
+            {
+              "name": "Dave Goel",
+              "orcid": "0009-0008-7568-1943",
+              "handle": "davegoel"
+            }
+          ],
+          "pdf_sha256": "6123f4148bc572dc3a55683ba47a271b135207a68ffaab09c94b2aee8f5b703f",
+          "pdf_bytes": 485289,
+          "proofs": {
+            "has_proofs": true,
+            "sha256sums_url": "https://mathpreprints.org/WGMJR.PRZQR/proofs/v2/SHA256SUMS.txt",
+            "tsr_url": "https://mathpreprints.org/WGMJR.PRZQR/proofs/v2/parallel_box_ellipsoid_sections_slicing_v2.pdf.tsr",
+            "tsr_sums_url": "https://mathpreprints.org/WGMJR.PRZQR/proofs/v2/SHA256SUMS.txt.tsr",
+            "ots_url": "https://mathpreprints.org/WGMJR.PRZQR/proofs/v2/parallel_box_ellipsoid_sections_slicing_v2.pdf.ots",
+            "ots_sums_url": "https://mathpreprints.org/WGMJR.PRZQR/proofs/v2/SHA256SUMS.txt.ots",
+            "proof_doc_url": "https://mathpreprints.org/WGMJR.PRZQR/proofs/v2/TIMESTAMP_PROOF.md",
+            "github_timestamps_url": "https://github.com/david44hello/paper_parallel_box_ellipsoid_sections_slicing/tree/main/timestamps/v2",
+            "files": [
+              "SHA256SUMS.txt",
+              "SHA256SUMS.txt.ots",
+              "SHA256SUMS.txt.tsr",
+              "TIMESTAMP_PROOF.md",
+              "TIMESTAMP_PROOF.txt",
+              "parallel_box_ellipsoid_sections_slicing_v2.pdf.ots",
+              "parallel_box_ellipsoid_sections_slicing_v2.pdf.tsr"
+            ]
+          }
+        },
         {
           "orig_version": "v1",
           "version": "MV1",
@@ -5257,24 +5344,24 @@
       ],
       "mirrors": {
         "master": {
-          "version": "MV1",
+          "version": "MV2",
           "url": "https://mathfolio.org/WGMJR.PRZQR",
           "status": "Master",
-          "pdf_url": "https://mathpreprints.org/WGMJR.PRZQR/v1.pdf"
+          "pdf_url": "https://mathpreprints.org/WGMJR.PRZQR/v2.pdf"
         },
         "zenodo": {
-          "version": "MV1",
+          "version": "MV2",
           "doi": "10.5281/zenodo.25675607",
-          "record_id": "25675608",
+          "record_id": "25707035",
           "url": "https://doi.org/10.5281/zenodo.25675607",
-          "status": "Live (MV1)"
+          "status": "Live (MV2)"
         },
         "github": {
           "repo": "david44hello/paper_parallel_box_ellipsoid_sections_slicing",
-          "version": "MV1",
-          "tag": "MV1",
+          "version": "MV2",
+          "tag": "v2",
           "url": "https://github.com/david44hello/paper_parallel_box_ellipsoid_sections_slicing",
-          "status": "Live (MV1)"
+          "status": "Live (MV2)"
         },
         "hexagon": {
           "id": "",
@@ -5293,17 +5380,17 @@
           "status": ""
         },
         "lean4": {
-          "status": "NONE",
-          "verified": false,
-          "label": "",
-          "summary": "",
-          "url": ""
+          "status": "VERIFIED",
+          "verified": true,
+          "label": "Lean 4",
+          "summary": "Lean 4 verified (10 checked statements)",
+          "url": "https://github.com/david44hello/paper_parallel_box_ellipsoid_sections_slicing"
         },
         "lean": {
-          "status": "NONE",
-          "verified": false,
-          "label": "",
-          "url": ""
+          "status": "VERIFIED",
+          "verified": true,
+          "label": "Lean 4 verified (10 checked statements)",
+          "url": "https://github.com/david44hello/paper_parallel_box_ellipsoid_sections_slicing"
         }
       }
     },
@@ -31668,7 +31755,7 @@
           "earliest_utc_iso": "2026-12-24T09:45:15Z",
           "earliest_source": "Zenodo",
           "date": "2026-12-24",
-          "pdf_url": "https://mathpreprints.org/TNHXL.LSBCJ/v1.pdf",
+          "pdf_url": "https://zenodo.org/records/25595350/files/weak_exchange_t_j_model_v1.pdf",
           "lean4": false,
           "lean4_status": "none",
           "note": "",
