@@ -1,7 +1,7 @@
 {
   "site_name": "MathPreprints",
   "domain": "mathpreprints.org",
-  "generated_utc": "2026-12-28T02:22:00Z",
+  "generated_utc": "2026-12-28T02:28:28Z",
   "users": [
     {
       "username": "davegoel",
@@ -6489,16 +6489,103 @@
       ],
       "orcid": "0009-0008-7568-1943",
       "title": "Vertical Flatness Stops Space-Time Mass from Cramming into a Small Set of Times, at a Power Rate of Optimal Order",
-      "abstract": "How much of the mass of a ball can a space-time measure place over a small set of times? Let the measure be Ahlfors–David regular in the parabolic metric with constant A, and let its squared mean distances to vertical planes satisfy a Carleson bound with constant M. This is parabolic uniform rectifiability in quantitative form. We prove that in a normalized ball of radius one the mass over a set F of times is at most C A |F|^θ with θ = c/(1 + A²M), where c, C > 0 depend only on the dimensions. For all large A the order of this exponent is optimal: no power larger than C/(1 + A²M) holds uniformly, already for compactly supported measures concentrated on countably many patches of vertical planes. The same is true for projections onto several coordinates under arbitrary fixed dilation weights at least one, including ordinary Euclidean scaling, with constants that also depend on the weights. The estimate follows from an entropy inequality for every probability on the ball with a density of finite entropy with respect to the measure. For its proof we smooth all coordinates at once and differentiate a conditional covariance. If the vertical planes have k of the d spatial dimensions, this produces the term (d − k) log r at smoothing scale r, which cancels in the comparison of entropies. This work was done with the assistance of AI tools under the author's supervision and steer; the author takes full responsibility for all contents.",
+      "abstract": "How much of the mass of a ball can a space-time measure place over a small set of times? Let the measure be Ahlfors–David regular in the parabolic metric with constant A, and let its squared mean distances to vertical planes satisfy a Carleson bound with constant M. This is parabolic uniform rectifiability in quantitative form. We prove that in a normalized ball of radius one the mass over a set F of times is at most C A |F|^θ with θ = c/(1 + A²M), where c, C > 0 depend only on the dimensions. For all large A the order of this exponent is optimal: no power larger than C/(1 + A²M) holds uniformly, already for compactly supported measures concentrated on countably many patches of vertical planes. The same is true for projections onto several coordinates under arbitrary fixed dilation weights at least one, including ordinary Euclidean scaling, with constants that also depend on the weights. The estimate follows from an entropy inequality for every probability on the ball with a density of finite entropy with respect to the measure. For its proof we smooth all coordinates at once and differentiate a conditional covariance. If the vertical planes have k of the d spatial dimensions, this produces the term (d − k) log r at smoothing scale r, which cancels in the comparison of entropies. Lean source link (when available): https://github.com/david44hello/paper_sharp_order_concentration_vertical_projections/tree/main/lean This work was done with the assistance of AI tools under the author's supervision and steer; the author takes full responsibility for all contents (with machine-checked Lean 4 proofs linked where applicable).",
       "category": "Mathematics",
       "discipline": "Mathematics",
-      "latest_version": "MV1",
-      "version_count": 1,
+      "latest_version": "MV2",
+      "version_count": 2,
       "first_date": "2026-12-27T02:05:17Z",
-      "latest_date": "2026-12-27T02:05:17Z",
+      "latest_date": "2026-12-28T02:25:19Z",
       "published_date": "2026-12-27",
-      "pdf_url": "https://mathpreprints.org/BXMMW.DNPHX/v1.pdf",
+      "pdf_url": "https://mathpreprints.org/BXMMW.DNPHX/v2.pdf",
       "versions": [
+        {
+          "orig_version": "v2",
+          "version": "MV2",
+          "earliest_utc": "2026-12-28 02:25 UTC",
+          "earliest_utc_iso": "2026-12-28T02:25:19Z",
+          "earliest_source": "Zenodo",
+          "date": "2026-12-28",
+          "pdf_url": "https://mathpreprints.org/BXMMW.DNPHX/v2.pdf",
+          "lean4": true,
+          "lean4_status": "verified",
+          "note": "",
+          "zenodo_record_id": "25702769",
+          "zenodo_url": "https://zenodo.org/records/25702769",
+          "github_tag": "v2",
+          "github_tag_url": "https://github.com/david44hello/paper_sharp_order_concentration_vertical_projections/tree/v2",
+          "hexagon_status": "QUEUED",
+          "palomar_id": "",
+          "platforms": {
+            "mathfolio": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://mathpreprints.org/BXMMW.DNPHX/mv2/",
+              "utc": "2026-12-28 02:25 UTC",
+              "has_pdf": true
+            },
+            "github": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://github.com/david44hello/paper_sharp_order_concentration_vertical_projections/tree/v2",
+              "tag": "v2",
+              "utc": ""
+            },
+            "zenodo": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://zenodo.org/records/25702769",
+              "record_id": "25702769",
+              "doi": "10.5281/zenodo.25702769",
+              "version": "v2",
+              "utc": "2026-12-28 02:25 UTC"
+            },
+            "hexagon": {
+              "present": false,
+              "status": "QUEUED",
+              "url": "",
+              "id": "",
+              "version": "",
+              "utc": ""
+            },
+            "palomar": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "utc": ""
+            }
+          },
+          "version_slug": "mv2",
+          "authors": [
+            {
+              "name": "Dave Goel",
+              "orcid": "0009-0008-7568-1943",
+              "handle": "davegoel"
+            }
+          ],
+          "pdf_sha256": "8f3866d4a3e4cb2ab3dcc1d765f3cc7329ed4bfc63f8fcfb58ef0cfe20b6e426",
+          "pdf_bytes": 387513,
+          "proofs": {
+            "has_proofs": true,
+            "sha256sums_url": "https://mathpreprints.org/BXMMW.DNPHX/proofs/v2/SHA256SUMS.txt",
+            "tsr_url": "https://mathpreprints.org/BXMMW.DNPHX/proofs/v2/sharp_order_concentration_vertical_projections_v2.pdf.tsr",
+            "tsr_sums_url": "https://mathpreprints.org/BXMMW.DNPHX/proofs/v2/SHA256SUMS.txt.tsr",
+            "ots_url": "https://mathpreprints.org/BXMMW.DNPHX/proofs/v2/sharp_order_concentration_vertical_projections_v2.pdf.ots",
+            "ots_sums_url": "https://mathpreprints.org/BXMMW.DNPHX/proofs/v2/SHA256SUMS.txt.ots",
+            "proof_doc_url": "https://mathpreprints.org/BXMMW.DNPHX/proofs/v2/TIMESTAMP_PROOF.md",
+            "github_timestamps_url": "https://github.com/david44hello/paper_sharp_order_concentration_vertical_projections/tree/main/timestamps/v2",
+            "files": [
+              "SHA256SUMS.txt",
+              "SHA256SUMS.txt.ots",
+              "SHA256SUMS.txt.tsr",
+              "TIMESTAMP_PROOF.md",
+              "TIMESTAMP_PROOF.txt",
+              "sharp_order_concentration_vertical_projections_v2.pdf.ots",
+              "sharp_order_concentration_vertical_projections_v2.pdf.tsr"
+            ]
+          }
+        },
         {
           "orig_version": "v1",
           "version": "MV1",
@@ -6589,24 +6676,24 @@
       ],
       "mirrors": {
         "master": {
-          "version": "MV1",
+          "version": "MV2",
           "url": "https://mathfolio.org/BXMMW.DNPHX",
           "status": "Master",
-          "pdf_url": "https://mathpreprints.org/BXMMW.DNPHX/v1.pdf"
+          "pdf_url": "https://mathpreprints.org/BXMMW.DNPHX/v2.pdf"
         },
         "zenodo": {
-          "version": "MV1",
+          "version": "MV2",
           "doi": "10.5281/zenodo.25672790",
-          "record_id": "25672791",
+          "record_id": "25702769",
           "url": "https://doi.org/10.5281/zenodo.25672790",
-          "status": "Live (MV1)"
+          "status": "Live (MV2)"
         },
         "github": {
           "repo": "david44hello/paper_sharp_order_concentration_vertical_projections",
-          "version": "MV1",
-          "tag": "MV1",
+          "version": "MV2",
+          "tag": "v2",
           "url": "https://github.com/david44hello/paper_sharp_order_concentration_vertical_projections",
-          "status": "Live (MV1)"
+          "status": "Live (MV2)"
         },
         "hexagon": {
           "id": "",
@@ -6625,17 +6712,17 @@
           "status": ""
         },
         "lean4": {
-          "status": "NONE",
-          "verified": false,
-          "label": "",
-          "summary": "",
-          "url": ""
+          "status": "VERIFIED",
+          "verified": true,
+          "label": "Lean 4",
+          "summary": "Lean 4 verified (3 checked statements)",
+          "url": "https://github.com/david44hello/paper_sharp_order_concentration_vertical_projections"
         },
         "lean": {
-          "status": "NONE",
-          "verified": false,
-          "label": "",
-          "url": ""
+          "status": "VERIFIED",
+          "verified": true,
+          "label": "Lean 4 verified (3 checked statements)",
+          "url": "https://github.com/david44hello/paper_sharp_order_concentration_vertical_projections"
         }
       }
     },
@@ -20368,7 +20455,7 @@
           "earliest_utc_iso": "2026-12-25T20:42:20Z",
           "earliest_source": "Zenodo",
           "date": "2026-12-25",
-          "pdf_url": "https://mathpreprints.org/TWDHJ.LXRFG/v1.pdf",
+          "pdf_url": "https://zenodo.org/records/25639801/files/rsw_periodic_triangulations.pdf",
           "lean4": false,
           "lean4_status": "none",
           "note": "",
@@ -58372,7 +58459,23 @@
           "pdf_sha256": "aef5764a9092e4931008ee439dad88d8cca516894abce71697c39a615a587dd2",
           "pdf_bytes": 830861,
           "proofs": {
-            "has_proofs": false
+            "has_proofs": true,
+            "sha256sums_url": "https://mathpreprints.org/KCQDP.UZVMJ/proofs/v4/SHA256SUMS.txt",
+            "tsr_url": "https://mathpreprints.org/KCQDP.UZVMJ/proofs/v4/3d_steep_lennard_jones_crystallization_v4.pdf.tsr",
+            "tsr_sums_url": "https://mathpreprints.org/KCQDP.UZVMJ/proofs/v4/SHA256SUMS.txt.tsr",
+            "ots_url": "https://mathpreprints.org/KCQDP.UZVMJ/proofs/v4/3d_steep_lennard_jones_crystallization_v4.pdf.ots",
+            "ots_sums_url": "https://mathpreprints.org/KCQDP.UZVMJ/proofs/v4/SHA256SUMS.txt.ots",
+            "proof_doc_url": "https://mathpreprints.org/KCQDP.UZVMJ/proofs/v4/TIMESTAMP_PROOF.md",
+            "github_timestamps_url": "https://github.com/david44hello/paper_3d-steep-lennard-jones-crystallization/tree/main/timestamps/v4",
+            "files": [
+              "3d_steep_lennard_jones_crystallization_v4.pdf.ots",
+              "3d_steep_lennard_jones_crystallization_v4.pdf.tsr",
+              "SHA256SUMS.txt",
+              "SHA256SUMS.txt.ots",
+              "SHA256SUMS.txt.tsr",
+              "TIMESTAMP_PROOF.md",
+              "TIMESTAMP_PROOF.txt"
+            ]
           }
         },
         {
@@ -58556,7 +58659,7 @@
           "earliest_utc_iso": "2026-12-20T00:25:06Z",
           "earliest_source": "Zenodo",
           "date": "2026-12-20",
-          "pdf_url": "https://mathpreprints.org/KCQDP.UZVMJ/v1.pdf",
+          "pdf_url": "https://zenodo.org/records/25432982/files/paper_203_v1.pdf",
           "lean4": false,
           "lean4_status": "none",
           "note": "",
