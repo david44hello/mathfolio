@@ -1,7 +1,7 @@
 {
   "site_name": "MathPreprints",
   "domain": "mathpreprints.org",
-  "generated_utc": "2026-12-28T13:46:12Z",
+  "generated_utc": "2026-12-28T13:55:38Z",
   "users": [
     {
       "username": "davegoel",
@@ -59,23 +59,23 @@
       "latest_version": "MV2",
       "version_count": 2,
       "first_date": "2026-12-28T09:51:05Z",
-      "latest_date": "2026-12-28T13:25:19Z",
+      "latest_date": "2026-12-28T13:54:47Z",
       "published_date": "2026-12-28",
       "pdf_url": "https://mathpreprints.org/DVMTT.HTNQW/v2.pdf",
       "versions": [
         {
           "orig_version": "v2",
           "version": "MV2",
-          "earliest_utc": "2026-12-28 13:25 UTC",
-          "earliest_utc_iso": "2026-12-28T13:25:19Z",
-          "earliest_source": "MathPreprints",
+          "earliest_utc": "2026-12-28 13:54 UTC",
+          "earliest_utc_iso": "2026-12-28T13:54:47Z",
+          "earliest_source": "Zenodo",
           "date": "2026-12-28",
           "pdf_url": "https://mathpreprints.org/DVMTT.HTNQW/v2.pdf",
           "lean4": false,
           "lean4_status": "none",
           "note": "",
-          "zenodo_record_id": "",
-          "zenodo_url": "",
+          "zenodo_record_id": "25714460",
+          "zenodo_url": "https://zenodo.org/records/25714460",
           "github_tag": "v2",
           "github_tag_url": "https://github.com/david44hello/paper_electrostatic_pull_in_bounds/tree/v2",
           "hexagon_status": "NONE",
@@ -96,13 +96,13 @@
               "utc": ""
             },
             "zenodo": {
-              "present": false,
-              "status": "NONE",
-              "url": "",
-              "record_id": "",
-              "doi": "",
-              "version": "",
-              "utc": ""
+              "present": true,
+              "status": "LIVE",
+              "url": "https://zenodo.org/records/25714460",
+              "record_id": "25714460",
+              "doi": "10.5281/zenodo.25714460",
+              "version": "v2",
+              "utc": "2026-12-28 13:54 UTC"
             },
             "hexagon": {
               "present": false,
@@ -246,11 +246,11 @@
           "pdf_url": "https://mathpreprints.org/DVMTT.HTNQW/v2.pdf"
         },
         "zenodo": {
-          "version": "MV1",
+          "version": "MV2",
           "doi": "10.5281/zenodo.25712307",
-          "record_id": "25712308",
+          "record_id": "25714460",
           "url": "https://doi.org/10.5281/zenodo.25712307",
-          "status": "Live (MV1)"
+          "status": "Live (MV2)"
         },
         "github": {
           "repo": "david44hello/paper_electrostatic_pull_in_bounds",
@@ -32767,7 +32767,7 @@
           "zenodo_url": "",
           "github_tag": "v2",
           "github_tag_url": "https://github.com/david44hello/paper_strong-repulsion-phase-separation-hubbard-model/tree/v2",
-          "hexagon_status": "NONE",
+          "hexagon_status": "QUEUED",
           "palomar_id": "",
           "platforms": {
             "mathfolio": {
@@ -32795,7 +32795,7 @@
             },
             "hexagon": {
               "present": false,
-              "status": "NONE",
+              "status": "QUEUED",
               "url": "",
               "id": "",
               "version": "",
@@ -32846,7 +32846,7 @@
           "earliest_utc_iso": "2026-12-24T10:15:15Z",
           "earliest_source": "Zenodo",
           "date": "2026-12-24",
-          "pdf_url": "https://mathpreprints.org/NJZLV.TZQDW/v1.pdf",
+          "pdf_url": "https://zenodo.org/records/25595530/files/strong_repulsion_hubbard_model_v1.pdf",
           "lean4": false,
           "lean4_status": "none",
           "note": "",
@@ -38920,13 +38920,13 @@
           "status": "VERIFIED",
           "verified": true,
           "label": "Lean 4",
-          "summary": "Lean 4 verified (29 checked statements)",
+          "summary": "Lean 4 verified",
           "url": "https://github.com/david44hello/paper_energy_principle_magnetized_plasmas"
         },
         "lean": {
           "status": "VERIFIED",
           "verified": true,
-          "label": "Lean 4 verified (29 checked statements)",
+          "label": "Lean 4 verified",
           "url": "https://github.com/david44hello/paper_energy_principle_magnetized_plasmas"
         }
       }
