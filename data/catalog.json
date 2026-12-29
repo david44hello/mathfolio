@@ -1,7 +1,7 @@
 {
   "site_name": "MathPreprints",
   "domain": "mathpreprints.org",
-  "generated_utc": "2026-12-29T17:19:43Z",
+  "generated_utc": "2026-12-29T17:35:42Z",
   "users": [
     {
       "username": "davegoel",
@@ -9,7 +9,7 @@
       "orcid": "0009-0008-7568-1943",
       "affiliation": "Independent",
       "hosting_mode": "hosted",
-      "paper_count": 619,
+      "paper_count": 620,
       "profile_path": "/u/davegoel/",
       "scholar_url": "https://scholar.google.com/citations?user=9O2t-MoAAAAJ",
       "arxiv_url": "https://arxiv.org/a/goel_d_2.html",
@@ -37,8 +37,173 @@
       "external_works": []
     }
   ],
-  "paper_count": 619,
+  "paper_count": 620,
   "papers": [
+    {
+      "master_id": "CBWPV.WKHPB",
+      "user": "davegoel",
+      "lifecycle_state": "ACTIVE",
+      "author": "Dave Goel",
+      "authors": [
+        {
+          "name": "Dave Goel",
+          "orcid": "0009-0008-7568-1943",
+          "handle": "davegoel"
+        }
+      ],
+      "orcid": "0009-0008-7568-1943",
+      "title": "The Reduced Baum–Connes Conjecture Holds for Closed Real-Analytic Nonpositively Curved 5-Manifolds with Flat-Intersecting Rank-2 Walls, Including Abresch–Schroeder Blow-Ups",
+      "abstract": "We establish membership in the operator diameter-halving class C_ODH, zero exponential convolution decay rate lim_(R -> ∞) R^(-1) log C_w(R) = 0, and the reduced Baum–Connes conjecture with trivial complex coefficients for new classes of irreducible rank-1 closed real-analytic nonpositively curved 5-manifolds with intersecting codimension-1 walls, addressing the rank-2 wall regime of the higher-dimensional real-analytic manifold problem posed in Goel (2026). First, we prove that every closed irreducible rank-1 real-analytic nonpositively curved 5-manifold satisfying the rank-2 wall hypotheses (H1)–(H2)—whose maximal higher-rank submanifolds consist of finitely many Γ-orbits of closed rank-2 walls W ≅ Q³ × ℝ_W (with irreducible nonflat 3-dimensional bases Q³ and pairwise 3-flat intersections) and isolated flats disjoint from walls with isolated Tits components—automatically satisfies pairwise wall orthogonality, absence of triple wall intersections (ruling out both transverse and co-axial triple intersections), and the isolated flats property in every base Q³; combining these geometric constraints with radial-band localization and three-dimensional CAT(0) Assouad–Nagata compression yields M̃⁵ ∈ C_ODH. Second, we show that every closed real-analytic 5-manifold equipped with the metric constructed by Abresch and Schroeder (1996) satisfies these hypotheses—resolving the non-orientability of blown-up 3-dimensional strata via a finite cover diffeomorphic to the orientable double D(M₀⁺)—and exhibit explicit infinite pairwise non-homeomorphic arithmetic families with intersecting walls whose universal covers lie in C_ODH, without establishing finiteness of asymptotic Assouad–Nagata dimension. Third, for Abresch–Schroeder blow-ups in all dimensions n ≥ 4, we prove an N-fold CAT(0) tree-of-spaces reduction to closed convex chambers C, uncover an exponential indexed overlap trap c₁ exp(cR) for naive codimension-2 stratum neighborhoods in dimension 6 when a triple wall intersection occurs together with a hierarchical-threshold repair restoring uniform overlap multiplicity 1 per codimension (total ≤ 2, without claiming coverage of the bad set), and give an explicit...",
+      "category": "Mathematics",
+      "discipline": "Mathematics",
+      "latest_version": "MV1",
+      "version_count": 1,
+      "first_date": "2026-12-29T17:26:43Z",
+      "latest_date": "2026-12-29T17:26:43Z",
+      "published_date": "2026-12-29",
+      "pdf_url": "https://mathpreprints.org/CBWPV.WKHPB/v1.pdf",
+      "versions": [
+        {
+          "orig_version": "v1",
+          "version": "MV1",
+          "earliest_utc": "2026-12-29 17:26 UTC",
+          "earliest_utc_iso": "2026-12-29T17:26:43Z",
+          "earliest_source": "GitHub",
+          "date": "2026-12-29",
+          "pdf_url": "https://mathpreprints.org/CBWPV.WKHPB/v1.pdf",
+          "lean4": false,
+          "lean4_status": "none",
+          "lean4_url": "",
+          "note": "",
+          "zenodo_record_id": "25762883",
+          "zenodo_url": "https://zenodo.org/records/25762883",
+          "github_tag": "v1",
+          "github_tag_url": "https://github.com/david44hello/paper_reduced_baum_connes_rank2_wall_5manifolds/tree/v1",
+          "hexagon_status": "NONE",
+          "palomar_id": "",
+          "platforms": {
+            "mathfolio": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://mathpreprints.org/CBWPV.WKHPB/mv1/",
+              "utc": "2026-12-29 17:33 UTC",
+              "has_pdf": true
+            },
+            "github": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://github.com/david44hello/paper_reduced_baum_connes_rank2_wall_5manifolds/tree/v1",
+              "tag": "v1",
+              "utc": "2026-12-29 17:26 UTC"
+            },
+            "zenodo": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://zenodo.org/records/25762883",
+              "record_id": "25762883",
+              "doi": "10.5281/zenodo.25762883",
+              "version": "v1",
+              "utc": "2026-12-29 17:30 UTC"
+            },
+            "hexagon": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "version": "",
+              "utc": ""
+            },
+            "palomar": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "utc": ""
+            }
+          },
+          "version_slug": "mv1",
+          "authors": [
+            {
+              "name": "Dave Goel",
+              "orcid": "0009-0008-7568-1943",
+              "handle": "davegoel"
+            }
+          ],
+          "pdf_sha256": "9cf67762204b01795dd68e95797b97635eab5a2185660c30f38679f25bdb29aa",
+          "pdf_bytes": 750920,
+          "proofs": {
+            "has_proofs": true,
+            "sha256sums_url": "https://mathpreprints.org/CBWPV.WKHPB/proofs/v1/SHA256SUMS.txt",
+            "tsr_url": "https://mathpreprints.org/CBWPV.WKHPB/proofs/v1/reduced_baum_connes_rank2_wall_5manifolds_v1.pdf.tsr",
+            "tsr_sums_url": "https://mathpreprints.org/CBWPV.WKHPB/proofs/v1/SHA256SUMS.txt.tsr",
+            "ots_url": "https://mathpreprints.org/CBWPV.WKHPB/proofs/v1/reduced_baum_connes_rank2_wall_5manifolds_v1.pdf.ots",
+            "ots_sums_url": "https://mathpreprints.org/CBWPV.WKHPB/proofs/v1/SHA256SUMS.txt.ots",
+            "proof_doc_url": "https://mathpreprints.org/CBWPV.WKHPB/proofs/v1/TIMESTAMP_PROOF.md",
+            "github_timestamps_url": "https://github.com/david44hello/paper_reduced_baum_connes_rank2_wall_5manifolds/tree/main/timestamps/v1",
+            "files": [
+              "SHA256SUMS.txt",
+              "SHA256SUMS.txt.ots",
+              "SHA256SUMS.txt.tsr",
+              "TIMESTAMP_PROOF.md",
+              "TIMESTAMP_PROOF.txt",
+              "reduced_baum_connes_rank2_wall_5manifolds_v1.pdf.ots",
+              "reduced_baum_connes_rank2_wall_5manifolds_v1.pdf.tsr"
+            ]
+          }
+        }
+      ],
+      "mirrors": {
+        "master": {
+          "version": "MV1",
+          "url": "https://mathfolio.org/CBWPV.WKHPB",
+          "status": "Master",
+          "pdf_url": "https://mathpreprints.org/CBWPV.WKHPB/v1.pdf"
+        },
+        "zenodo": {
+          "version": "MV1",
+          "doi": "10.5281/zenodo.25762882",
+          "record_id": "25762883",
+          "url": "https://doi.org/10.5281/zenodo.25762882",
+          "status": "Live (MV1)"
+        },
+        "github": {
+          "repo": "david44hello/paper_reduced_baum_connes_rank2_wall_5manifolds",
+          "version": "MV1",
+          "tag": "v1",
+          "url": "https://github.com/david44hello/paper_reduced_baum_connes_rank2_wall_5manifolds",
+          "status": "Live (MV1)"
+        },
+        "hexagon": {
+          "id": "",
+          "version": "",
+          "url": "",
+          "status": "Not on Hexagon"
+        },
+        "palomar": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "arxiv": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "lean4": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "summary": "",
+          "url": ""
+        },
+        "lean": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "url": ""
+        }
+      }
+    },
     {
       "master_id": "XJBCH.PHFXR",
       "user": "davegoel",
@@ -16614,7 +16779,7 @@
           "earliest_utc_iso": "2026-12-27T00:48:15Z",
           "earliest_source": "GitHub",
           "date": "2026-12-27",
-          "pdf_url": "https://mathpreprints.org/WGDCS.SSWPH/v1.pdf",
+          "pdf_url": "https://zenodo.org/records/25672146/files/pipe_radial_growth_v1.pdf",
           "lean4": false,
           "lean4_status": "none",
           "lean4_url": "",
