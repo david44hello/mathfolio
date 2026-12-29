@@ -1,7 +1,7 @@
 {
   "site_name": "MathPreprints",
   "domain": "mathpreprints.org",
-  "generated_utc": "2026-12-29T10:32:26Z",
+  "generated_utc": "2026-12-29T10:36:32Z",
   "users": [
     {
       "username": "davegoel",
@@ -9,7 +9,7 @@
       "orcid": "0009-0008-7568-1943",
       "affiliation": "Independent",
       "hosting_mode": "hosted",
-      "paper_count": 610,
+      "paper_count": 611,
       "profile_path": "/u/davegoel/",
       "scholar_url": "https://scholar.google.com/citations?user=9O2t-MoAAAAJ",
       "arxiv_url": "https://arxiv.org/a/goel_d_2.html",
@@ -37,8 +37,156 @@
       "external_works": []
     }
   ],
-  "paper_count": 610,
+  "paper_count": 611,
   "papers": [
+    {
+      "master_id": "JJDPC.LTSSN",
+      "user": "davegoel",
+      "lifecycle_state": "ACTIVE",
+      "author": "Dave Goel",
+      "authors": [
+        {
+          "name": "Dave Goel",
+          "orcid": "0009-0008-7568-1943",
+          "handle": "davegoel"
+        }
+      ],
+      "orcid": "0009-0008-7568-1943",
+      "title": "An Explicit Polynomial Hamiltonian's Equilibrium Is Unstable Exactly When Rationals Approximate Its Irrational Frequency Ratio Faster Than Every Exponential Rate",
+      "abstract": "We study an explicit polynomial Hamiltonian of degree ten with two degrees of freedom. It has an elliptic equilibrium with frequencies α and −1, where α > 0 is irrational. We prove that this equilibrium is Lyapunov unstable if and only if α is approximated by rational numbers faster than every exponential rate, that is, if and only if limsup_{q→∞} q⁻¹ log(1/dist(qα, Z)) = ∞. The unstable parameters form a residual set of Lebesgue measure zero. For each of them, orbits that start arbitrarily close to the equilibrium reach arbitrarily large distances, although analytic invariant tori have density one at the equilibrium. The same criterion holds for a polynomial variant of degree at most 18 whose solutions all exist for all time. In three degrees of freedom, for every nonresonant frequency vector whose entries do not all have the same sign, we construct a polynomial Hamiltonian of degree at most 12 with the same instability. This includes Diophantine frequency vectors. The proof of instability averages over a resonance on energy levels close to that of the equilibrium, and the proof of stability finds an invariant circle of a high iterate of the return map. This work was done with the assistance of AI tools under the author's supervision and steer; the author takes full responsibility for all contents.",
+      "category": "Mathematics",
+      "discipline": "Mathematics",
+      "latest_version": "MV1",
+      "version_count": 1,
+      "first_date": "2026-12-29T10:31:49Z",
+      "latest_date": "2026-12-29T10:31:49Z",
+      "published_date": "2026-12-29",
+      "pdf_url": "",
+      "versions": [
+        {
+          "orig_version": "v1",
+          "version": "MV1",
+          "earliest_utc": "2026-12-29 10:31 UTC",
+          "earliest_utc_iso": "2026-12-29T10:31:49Z",
+          "earliest_source": "GitHub",
+          "date": "2026-12-29",
+          "pdf_url": "",
+          "lean4": false,
+          "lean4_status": "none",
+          "lean4_url": "",
+          "note": "",
+          "zenodo_record_id": "25748217",
+          "zenodo_url": "https://zenodo.org/records/25748217",
+          "github_tag": "v1",
+          "github_tag_url": "https://github.com/david44hello/paper_polynomial_hamiltonian_instability/tree/v1",
+          "hexagon_status": "NONE",
+          "palomar_id": "",
+          "platforms": {
+            "mathfolio": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://mathpreprints.org/JJDPC.LTSSN/mv1/",
+              "utc": "2026-12-29 10:36 UTC",
+              "has_pdf": false
+            },
+            "github": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://github.com/david44hello/paper_polynomial_hamiltonian_instability/tree/v1",
+              "tag": "v1",
+              "utc": "2026-12-29 10:31 UTC"
+            },
+            "zenodo": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://zenodo.org/records/25748217",
+              "record_id": "25748217",
+              "doi": "10.5281/zenodo.25748217",
+              "version": "v1",
+              "utc": "2026-12-29 10:35 UTC"
+            },
+            "hexagon": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "version": "",
+              "utc": ""
+            },
+            "palomar": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "utc": ""
+            }
+          },
+          "version_slug": "mv1",
+          "authors": [
+            {
+              "name": "Dave Goel",
+              "orcid": "0009-0008-7568-1943",
+              "handle": "davegoel"
+            }
+          ],
+          "pdf_sha256": "",
+          "pdf_bytes": 0,
+          "proofs": {
+            "has_proofs": false
+          }
+        }
+      ],
+      "mirrors": {
+        "master": {
+          "version": "MV1",
+          "url": "https://mathfolio.org/JJDPC.LTSSN",
+          "status": "Master"
+        },
+        "zenodo": {
+          "version": "MV1",
+          "doi": "10.5281/zenodo.25748216",
+          "record_id": "25748217",
+          "url": "https://doi.org/10.5281/zenodo.25748216",
+          "status": "Live (MV1)"
+        },
+        "github": {
+          "repo": "david44hello/paper_polynomial_hamiltonian_instability",
+          "version": "MV1",
+          "tag": "v1",
+          "url": "https://github.com/david44hello/paper_polynomial_hamiltonian_instability",
+          "status": "Live (MV1)"
+        },
+        "hexagon": {
+          "id": "",
+          "version": "",
+          "url": "",
+          "status": "Not on Hexagon"
+        },
+        "palomar": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "arxiv": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "lean4": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "summary": "",
+          "url": ""
+        },
+        "lean": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "url": ""
+        }
+      }
+    },
     {
       "master_id": "WGRGV.WVLCV",
       "user": "davegoel",
@@ -4430,17 +4578,105 @@
         }
       ],
       "orcid": "0009-0008-7568-1943",
-      "title": "In Codimension Two, the Singleton Section Set of Every Compact Set Has Dimension at Most $3.4995$ for Almost Every $k$-Plane, However Large $k$ Is",
-      "abstract": "For a compact set $K\\subset\\mathbb{R}^n$ and a $k$-dimensional linear subspace $V$, let $S_V(K)$ be the set of points $x\\in K$ for which the affine plane $x+V$ meets $K$ only at $x$. Yuming He, in private correspondence, conjectured that, for $2\\le k<n$, the Hausdorff dimension of $S_V(K)$ is at most $n-k+1$ for almost every $V$. We study codimension two, $n=k+2$, where the conjectured bound is $3$ and the general bound $n-k/2=2+k/2$ grows with $k$. For every compact set $K\\subset\\mathbb{R}^{k+2}$ and almost every $V$, we prove that the dimension of $S_V(K)$ is at most $3.3708$ if $k=3$ and at most $3.4995$ for every $k\\ge4$. In every fixed codimension $m\\ge2$ we also obtain a bound strictly below $2m$ that does not depend on $k$. The bound $3.4995$ uses the Kakeya maximal estimate in three dimensions, which was proved in a 2026 preprint by OpenAI; without it, our argument gives $7/2$. With the same estimate we prove that, if a compactly supported measure on $\\mathbb{R}^6$ gives mass at most $Cr^{3.498}$ to every ball of radius $r\\le1$, then almost every orthogonal projection of it to a plane has a Hölder continuous density. In general, the conjectured bound $3$ remains open. This work was done with the assistance of AI tools under the author's supervision and steer; the author takes full responsibility for all contents.",
+      "title": "In Codimension Two, the Singleton Section Set of Every Compact Set Has Dimension at Most $3.49$ for Almost Every $k$-Plane, However Large $k$ Is",
+      "abstract": "For a compact set $K\\subset\\mathbb{R}^n$ and a $k$-dimensional linear subspace $V$, let $S_V(K)$ be the set of points $x\\in K$ for which the affine plane $x+V$ meets $K$ only at $x$. Yuming He, in private correspondence, conjectured that, for $2\\le k<n$, the Hausdorff dimension of $S_V(K)$ is at most $n-k+1$ for almost every $V$. We study codimension two, $n=k+2$, where the conjectured bound is $3$ and the general bound $n-k/2=2+k/2$ grows with $k$. For every compact set $K\\subset\\mathbb{R}^{k+2}$ and almost every $V$, we prove that the dimension of $S_V(K)$ is at most $3.367$ if $k=3$ and at most $3.49$ for every $k\\ge4$. In every fixed codimension $m\\ge2$ we also obtain a bound strictly below $2m$ that does not depend on $k$. The bounds $3.367$ and $3.49$ use the Kakeya set estimate in three dimensions, in the form of a 2026 preprint by Guth, Wang, and Zahl; without a three-dimensional Kakeya estimate, our argument gives $3.37$ and $7/2$. With the Kakeya maximal estimate in three dimensions, which was proved in a 2026 preprint by OpenAI, we prove that, if a compactly supported measure on $\\mathbb{R}^6$ gives mass at most $Cr^{3.498}$ to every ball of radius $r\\le1$, then almost every orthogonal projection of it to a plane has a Hölder continuous density. In general, the conjectured bound $3$ remains open. This work was done with the assistance of AI tools under the author's supervision and steer; the author takes full responsibility for all contents.",
       "category": "Mathematics",
       "discipline": "Mathematics",
-      "latest_version": "MV2",
-      "version_count": 2,
+      "latest_version": "MV3",
+      "version_count": 3,
       "first_date": "2026-12-28T22:28:26Z",
-      "latest_date": "2026-12-29T01:17:39Z",
+      "latest_date": "2026-12-29T10:27:24Z",
       "published_date": "2026-12-28",
-      "pdf_url": "https://mathpreprints.org/NLRQN.WPRTP/v2.pdf",
+      "pdf_url": "https://mathpreprints.org/NLRQN.WPRTP/v3.pdf",
       "versions": [
+        {
+          "orig_version": "v3",
+          "version": "MV3",
+          "earliest_utc": "2026-12-29 10:27 UTC",
+          "earliest_utc_iso": "2026-12-29T10:27:24Z",
+          "earliest_source": "GitHub",
+          "date": "2026-12-29",
+          "pdf_url": "https://mathpreprints.org/NLRQN.WPRTP/v3.pdf",
+          "lean4": false,
+          "lean4_status": "none",
+          "lean4_url": "",
+          "note": "",
+          "zenodo_record_id": "25748863",
+          "zenodo_url": "https://zenodo.org/records/25748863",
+          "github_tag": "v3",
+          "github_tag_url": "https://github.com/david44hello/paper_singleton_sections_codimension_two/tree/v3",
+          "hexagon_status": "NONE",
+          "palomar_id": "",
+          "platforms": {
+            "mathfolio": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://mathpreprints.org/NLRQN.WPRTP/mv3/",
+              "utc": "2026-12-29 10:32 UTC",
+              "has_pdf": true
+            },
+            "github": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://github.com/david44hello/paper_singleton_sections_codimension_two/tree/v3",
+              "tag": "v3",
+              "utc": "2026-12-29 10:27 UTC"
+            },
+            "zenodo": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://zenodo.org/records/25748863",
+              "record_id": "25748863",
+              "doi": "10.5281/zenodo.25748863",
+              "version": "v3",
+              "utc": "2026-12-29 10:32 UTC"
+            },
+            "hexagon": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "version": "",
+              "utc": ""
+            },
+            "palomar": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "utc": ""
+            }
+          },
+          "version_slug": "mv3",
+          "authors": [
+            {
+              "name": "Dave Goel",
+              "orcid": "0009-0008-7568-1943",
+              "handle": "davegoel"
+            }
+          ],
+          "pdf_sha256": "f17ea0c2fc86049c48ae28bed659f834a008b4bba6a5780ef1817242bb674202",
+          "pdf_bytes": 1433258,
+          "proofs": {
+            "has_proofs": true,
+            "sha256sums_url": "https://mathpreprints.org/NLRQN.WPRTP/proofs/v3/SHA256SUMS.txt",
+            "tsr_url": "https://mathpreprints.org/NLRQN.WPRTP/proofs/v3/singleton_sections_codimension_two_v3.pdf.tsr",
+            "tsr_sums_url": "https://mathpreprints.org/NLRQN.WPRTP/proofs/v3/SHA256SUMS.txt.tsr",
+            "ots_url": "https://mathpreprints.org/NLRQN.WPRTP/proofs/v3/singleton_sections_codimension_two_v3.pdf.ots",
+            "ots_sums_url": "https://mathpreprints.org/NLRQN.WPRTP/proofs/v3/SHA256SUMS.txt.ots",
+            "proof_doc_url": "https://mathpreprints.org/NLRQN.WPRTP/proofs/v3/TIMESTAMP_PROOF.md",
+            "github_timestamps_url": "https://github.com/david44hello/paper_singleton_sections_codimension_two/tree/main/timestamps/v3",
+            "files": [
+              "SHA256SUMS.txt",
+              "SHA256SUMS.txt.ots",
+              "SHA256SUMS.txt.tsr",
+              "TIMESTAMP_PROOF.md",
+              "TIMESTAMP_PROOF.txt",
+              "singleton_sections_codimension_two_v3.pdf.ots",
+              "singleton_sections_codimension_two_v3.pdf.tsr"
+            ]
+          }
+        },
         {
           "orig_version": "v2",
           "version": "MV2",
@@ -4448,7 +4684,7 @@
           "earliest_utc_iso": "2026-12-29T01:17:39Z",
           "earliest_source": "GitHub",
           "date": "2026-12-29",
-          "pdf_url": "https://mathpreprints.org/NLRQN.WPRTP/v2.pdf",
+          "pdf_url": "https://zenodo.org/records/25734541/files/singleton_sections_codimension_two_v2.pdf",
           "lean4": false,
           "lean4_status": "none",
           "lean4_url": "",
@@ -4536,7 +4772,7 @@
           "earliest_utc_iso": "2026-12-28T22:28:26Z",
           "earliest_source": "GitHub",
           "date": "2026-12-28",
-          "pdf_url": "https://zenodo.org/records/25731254/files/singleton_sections_codimension_two_v1.pdf",
+          "pdf_url": "https://mathpreprints.org/NLRQN.WPRTP/v1.pdf",
           "lean4": false,
           "lean4_status": "none",
           "lean4_url": "",
@@ -4620,24 +4856,24 @@
       ],
       "mirrors": {
         "master": {
-          "version": "MV2",
+          "version": "MV3",
           "url": "https://mathfolio.org/NLRQN.WPRTP",
           "status": "Master",
-          "pdf_url": "https://mathpreprints.org/NLRQN.WPRTP/v2.pdf"
+          "pdf_url": "https://mathpreprints.org/NLRQN.WPRTP/v3.pdf"
         },
         "zenodo": {
-          "version": "MV2",
+          "version": "MV3",
           "doi": "10.5281/zenodo.25731253",
-          "record_id": "25734541",
+          "record_id": "25748863",
           "url": "https://doi.org/10.5281/zenodo.25731253",
-          "status": "Live (MV2)"
+          "status": "Live (MV3)"
         },
         "github": {
           "repo": "david44hello/paper_singleton_sections_codimension_two",
-          "version": "MV2",
-          "tag": "v2",
+          "version": "MV3",
+          "tag": "v3",
           "url": "https://github.com/david44hello/paper_singleton_sections_codimension_two",
-          "status": "Live (MV2)"
+          "status": "Live (MV3)"
         },
         "hexagon": {
           "id": "",
