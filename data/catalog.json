@@ -1,7 +1,7 @@
 {
   "site_name": "MathPreprints",
   "domain": "mathpreprints.org",
-  "generated_utc": "2026-12-29T02:02:29Z",
+  "generated_utc": "2026-12-29T02:06:27Z",
   "users": [
     {
       "username": "davegoel",
@@ -11559,16 +11559,104 @@
       ],
       "orcid": "0009-0008-7568-1943",
       "title": "Cubic Blue Phases Beat Every One-Dimensional Pattern in Strongly Chiral Liquid Crystals at Certain Temperatures",
-      "abstract": "When a strongly chiral liquid crystal is cooled from the isotropic liquid, its molecules can order in a one-dimensional helix, the cholesteric state, or in a three-dimensional cubic crystal of orientations, a blue phase. In the Landau-de Gennes theory the two have been compared since the 1980s by computing with finitely many Fourier modes, or numerically. We prove such a comparison without any truncation of the one-dimensional states. For all elastic constants for which the gradient energy is coercive, we give explicit open regions of chirality and temperature in which a cubic blue phase has strictly lower energy than the isotropic liquid and than every one-dimensional periodic state, whatever its period, its Fourier harmonics and its biaxiality. We do this for two cubic structures: O⁸ (space group I4₁32), the symmetry of blue phase I, and O⁵ (space group I432). Above a chirality threshold, which is explicit and depends on the elastic constants, the regions contain explicit intervals of the reduced temperature that are the same for all elastic constants. We add two bounds to the known decomposition of the gradient energy into helicity modes. One is a sharp inequality for the cubic term of the energy, which limits how much this term can lower the energy of a one-dimensional state. The other is a lower bound for the energy of all periodic states in three dimensions, and it also gives a temperature above which the isotropic liquid is the only minimizer. We do not decide which three-dimensional structure has the least energy. This work was done with the assistance of AI tools under the author's supervision and steer; the author takes full responsibility for all contents.",
+      "abstract": "When a strongly chiral liquid crystal is cooled from the isotropic liquid, its molecules can order in a one-dimensional helix, the cholesteric state, or in a three-dimensional cubic crystal of orientations, a blue phase. In the Landau-de Gennes theory the two have been compared since the 1980s by computing with finitely many Fourier modes, or numerically. We prove such a comparison without any truncation of the one-dimensional states. For all elastic constants for which the gradient energy is coercive, we give explicit open regions of chirality and temperature in which a cubic blue phase has strictly lower energy than the isotropic liquid and than every one-dimensional periodic state, whatever its period, its Fourier harmonics and its biaxiality. We do this for two cubic structures: O⁸ (space group I4₁32), the symmetry of blue phase I, and O⁵ (space group I432). Above a chirality threshold, which is explicit and depends on the elastic constants, the regions contain explicit intervals of the reduced temperature that are the same for all elastic constants. We add two bounds to the known decomposition of the gradient energy into helicity modes. One is a sharp inequality for the cubic term of the energy, which limits how much this term can lower the energy of a one-dimensional state. The other is a lower bound for the energy of all periodic states in three dimensions, and it also gives a temperature above which the isotropic liquid is the only minimizer. We do not decide which three-dimensional structure has the least energy. Lean source link (when available): https://github.com/david44hello/paper_cubic_blue_phases/tree/main/lean This work was done with the assistance of AI tools under the author's supervision and steer; the author takes full responsibility for all contents (with machine-checked Lean 4 proofs linked where applicable).",
       "category": "Liquid Crystals / Soft Matter Physics / Topological Field Theory / Nematohydrodynamics",
       "discipline": "Physics & Science",
-      "latest_version": "MV1",
-      "version_count": 1,
+      "latest_version": "MV2",
+      "version_count": 2,
       "first_date": "2026-12-26T20:30:27Z",
-      "latest_date": "2026-12-26T20:30:27Z",
+      "latest_date": "2026-12-29T01:57:42Z",
       "published_date": "2026-12-26",
-      "pdf_url": "https://mathpreprints.org/DCWFH.CJHKV/v1.pdf",
+      "pdf_url": "https://mathpreprints.org/DCWFH.CJHKV/v2.pdf",
       "versions": [
+        {
+          "orig_version": "v2",
+          "version": "MV2",
+          "earliest_utc": "2026-12-29 01:57 UTC",
+          "earliest_utc_iso": "2026-12-29T01:57:42Z",
+          "earliest_source": "GitHub",
+          "date": "2026-12-29",
+          "pdf_url": "https://mathpreprints.org/DCWFH.CJHKV/v2.pdf",
+          "lean4": true,
+          "lean4_status": "verified",
+          "lean4_url": "https://github.com/david44hello/paper_cubic_blue_phases/tree/v2",
+          "note": "",
+          "zenodo_record_id": "25735279",
+          "zenodo_url": "https://zenodo.org/records/25735279",
+          "github_tag": "v2",
+          "github_tag_url": "https://github.com/david44hello/paper_cubic_blue_phases/tree/v2",
+          "hexagon_status": "QUEUED",
+          "palomar_id": "",
+          "platforms": {
+            "mathfolio": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://mathpreprints.org/DCWFH.CJHKV/mv2/",
+              "utc": "2026-12-29 02:04 UTC",
+              "has_pdf": true
+            },
+            "github": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://github.com/david44hello/paper_cubic_blue_phases/tree/v2",
+              "tag": "v2",
+              "utc": "2026-12-29 01:57 UTC"
+            },
+            "zenodo": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://zenodo.org/records/25735279",
+              "record_id": "25735279",
+              "doi": "10.5281/zenodo.25735279",
+              "version": "v2",
+              "utc": "2026-12-29 02:04 UTC"
+            },
+            "hexagon": {
+              "present": false,
+              "status": "QUEUED",
+              "url": "",
+              "id": "",
+              "version": "",
+              "utc": ""
+            },
+            "palomar": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "utc": ""
+            }
+          },
+          "version_slug": "mv2",
+          "authors": [
+            {
+              "name": "Dave Goel",
+              "orcid": "0009-0008-7568-1943",
+              "handle": "davegoel"
+            }
+          ],
+          "pdf_sha256": "428b86707bb5b7c5a908e0c4701f483d92c9921715c69fb54f5ede37265f4b8d",
+          "pdf_bytes": 551248,
+          "proofs": {
+            "has_proofs": true,
+            "sha256sums_url": "https://mathpreprints.org/DCWFH.CJHKV/proofs/v2/SHA256SUMS.txt",
+            "tsr_url": "https://mathpreprints.org/DCWFH.CJHKV/proofs/v2/cubic_blue_phases_beat_one_dimensional_states_v2.pdf.tsr",
+            "tsr_sums_url": "https://mathpreprints.org/DCWFH.CJHKV/proofs/v2/SHA256SUMS.txt.tsr",
+            "ots_url": "https://mathpreprints.org/DCWFH.CJHKV/proofs/v2/cubic_blue_phases_beat_one_dimensional_states_v2.pdf.ots",
+            "ots_sums_url": "https://mathpreprints.org/DCWFH.CJHKV/proofs/v2/SHA256SUMS.txt.ots",
+            "proof_doc_url": "https://mathpreprints.org/DCWFH.CJHKV/proofs/v2/TIMESTAMP_PROOF.md",
+            "github_timestamps_url": "https://github.com/david44hello/paper_cubic_blue_phases/tree/main/timestamps/v2",
+            "files": [
+              "SHA256SUMS.txt",
+              "SHA256SUMS.txt.ots",
+              "SHA256SUMS.txt.tsr",
+              "TIMESTAMP_PROOF.md",
+              "TIMESTAMP_PROOF.txt",
+              "cubic_blue_phases_beat_one_dimensional_states_v2.pdf.ots",
+              "cubic_blue_phases_beat_one_dimensional_states_v2.pdf.tsr"
+            ]
+          }
+        },
         {
           "orig_version": "v1",
           "version": "MV1",
@@ -11660,24 +11748,24 @@
       ],
       "mirrors": {
         "master": {
-          "version": "MV1",
+          "version": "MV2",
           "url": "https://mathfolio.org/DCWFH.CJHKV",
           "status": "Master",
-          "pdf_url": "https://mathpreprints.org/DCWFH.CJHKV/v1.pdf"
+          "pdf_url": "https://mathpreprints.org/DCWFH.CJHKV/v2.pdf"
         },
         "zenodo": {
-          "version": "MV1",
+          "version": "MV2",
           "doi": "10.5281/zenodo.25667704",
-          "record_id": "25667705",
+          "record_id": "25735279",
           "url": "https://doi.org/10.5281/zenodo.25667704",
-          "status": "Live (MV1)"
+          "status": "Live (MV2)"
         },
         "github": {
           "repo": "david44hello/paper_cubic_blue_phases",
-          "version": "MV1",
-          "tag": "v1",
+          "version": "MV2",
+          "tag": "v2",
           "url": "https://github.com/david44hello/paper_cubic_blue_phases",
-          "status": "Live (MV1)"
+          "status": "Live (MV2)"
         },
         "hexagon": {
           "id": "",
@@ -11696,17 +11784,17 @@
           "status": ""
         },
         "lean4": {
-          "status": "NONE",
-          "verified": false,
-          "label": "",
-          "summary": "",
-          "url": ""
+          "status": "VERIFIED",
+          "verified": true,
+          "label": "Lean 4",
+          "summary": "Lean 4 verified (6 checked statements)",
+          "url": "https://github.com/david44hello/paper_cubic_blue_phases"
         },
         "lean": {
-          "status": "NONE",
-          "verified": false,
-          "label": "",
-          "url": ""
+          "status": "VERIFIED",
+          "verified": true,
+          "label": "Lean 4 verified (6 checked statements)",
+          "url": "https://github.com/david44hello/paper_cubic_blue_phases"
         }
       }
     },
@@ -13080,17 +13168,89 @@
         }
       ],
       "orcid": "0009-0008-7568-1943",
-      "title": "Quantum Particles Can Form One Round Drop without a Container, with the Surface Tension of van der Waals",
-      "abstract": "We consider N identical quantum particles, bosons or fermions, in the whole space of d ≥ 2 dimensions, without a container. They have a hard core and a weak attractive pair force that depends only on the distance and has a long but finite range R, and they are described by the Schrödinger equation. If the attraction is strong enough (its strength is its integral over the space), then for almost every strength they hold together at a positive density, provided that R is large enough, depending on the strength. A recent paper of ours shows that for large R and N ≥ R^d their lowest energy is a volume term proportional to N plus a surface term between two constants times R N^((d−1)/d). We determine the surface term and the shape of the clusters. For each given accuracy the following holds if R and N/R^d are large enough, depending on the accuracy and on the strength. The surface term is the energy of the surface of a round ball that contains N particles at the density of the matter, and the energy per area is the surface tension that the theory of van der Waals gives, R times the minimum of a variational problem in one dimension. In every state of N particles whose energy is close enough to the lowest one the particles form one round drop: with a probability close to one the density, averaged over a small fraction of the range, is nearly constant in one ball and nearly zero outside of it, except on a small part of the volume. If the attraction depends also on the direction, then the surface tension may depend on it, too, and in general the ball is replaced by the body of Wulff that belongs to this surface tension. For R and N as above there is also a bound cluster with almost N particles, and to divide a cluster into two large parts costs an energy of the order of its surface. Nothing is assumed about the structure of the matter in the drop. It may be superfluid, normal or crystalline. The proof compares a cluster with matter that is glued together from pieces of independent copies of the cluster, and so it reduces the Schrödinger equation of N particles to a variational problem for the density alone.",
+      "title": "Quantum Particles Can Form One Round Drop by Themselves, with the Surface Tension of van der Waals",
+      "abstract": "Why is a large drop round? We answer this question for N identical quantum particles, bosons or fermions, in two or more dimensions, without a container. They have a hard core and a weak pair attraction of Kac type with a long but finite range. The attraction depends only on the distance, and its strength is its integral over space. For almost every large enough strength, the ground state energy is a bulk term proportional to N plus a surface term, which was known only up to constant factors. We prove that the surface term is, up to any given relative error, the surface energy of one round ball of N particles at the bulk density, if the range is long enough and the drop is large compared with the range. The surface tension is that of van der Waals theory, given by a one-dimensional variational problem. Under the same conditions, in every state whose energy exceeds the lowest one by at most a small fraction of the surface term, the positions of the particles form one round drop with probability close to one: their density, averaged over a small fraction of the range, is that of one uniform ball up to a small error. There is also a bound cluster of almost N particles. If the attraction depends on the direction, the ball is replaced by a Wulff shape. The proof starts from the Schrödinger equation, compares a cluster with matter glued together from independent copies of itself, and thus reduces the question to a variational problem for the density.",
       "category": "Mathematics",
       "discipline": "Mathematics",
-      "latest_version": "MV2",
-      "version_count": 2,
+      "latest_version": "MV3",
+      "version_count": 3,
       "first_date": "2026-12-26T15:51:02Z",
-      "latest_date": "2026-12-27T02:18:15Z",
+      "latest_date": "2026-12-29T02:02:43Z",
       "published_date": "2026-12-26",
-      "pdf_url": "https://mathpreprints.org/QSSKS.GFCFS/v2.pdf",
+      "pdf_url": "https://mathpreprints.org/QSSKS.GFCFS/v3.pdf",
       "versions": [
+        {
+          "orig_version": "v3",
+          "version": "MV3",
+          "earliest_utc": "2026-12-29 02:02 UTC",
+          "earliest_utc_iso": "2026-12-29T02:02:43Z",
+          "earliest_source": "GitHub",
+          "date": "2026-12-29",
+          "pdf_url": "https://mathpreprints.org/QSSKS.GFCFS/v3.pdf",
+          "lean4": true,
+          "lean4_status": "verified",
+          "lean4_url": "https://github.com/david44hello/paper_round_quantum_drops/tree/v3",
+          "note": "",
+          "zenodo_record_id": "25735202",
+          "zenodo_url": "https://zenodo.org/records/25735202",
+          "github_tag": "v3",
+          "github_tag_url": "https://github.com/david44hello/paper_round_quantum_drops/tree/v3",
+          "hexagon_status": "QUEUED",
+          "palomar_id": "",
+          "platforms": {
+            "mathfolio": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://mathpreprints.org/QSSKS.GFCFS/mv3/",
+              "utc": "2026-12-29 02:05 UTC",
+              "has_pdf": true
+            },
+            "github": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://github.com/david44hello/paper_round_quantum_drops/tree/v3",
+              "tag": "v3",
+              "utc": "2026-12-29 02:02 UTC"
+            },
+            "zenodo": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://zenodo.org/records/25735202",
+              "record_id": "25735202",
+              "doi": "10.5281/zenodo.25735202",
+              "version": "v3",
+              "utc": "2026-12-29 02:05 UTC"
+            },
+            "hexagon": {
+              "present": false,
+              "status": "QUEUED",
+              "url": "https://hexagonmath.org/2612.08949",
+              "id": "2612.08949",
+              "version": "",
+              "utc": ""
+            },
+            "palomar": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "utc": ""
+            }
+          },
+          "version_slug": "mv3",
+          "authors": [
+            {
+              "name": "Dave Goel",
+              "orcid": "0009-0008-7568-1943",
+              "handle": "davegoel"
+            }
+          ],
+          "pdf_sha256": "a8f912dfd55c39f5400bab1f715ee793dd3dc6c3d76900d19156e68384369640",
+          "pdf_bytes": 1407119,
+          "proofs": {
+            "has_proofs": false
+          }
+        },
         {
           "orig_version": "v2",
           "version": "MV2",
@@ -13098,7 +13258,7 @@
           "earliest_utc_iso": "2026-12-27T02:18:15Z",
           "earliest_source": "GitHub",
           "date": "2026-12-27",
-          "pdf_url": "https://mathpreprints.org/QSSKS.GFCFS/v2.pdf",
+          "pdf_url": "https://zenodo.org/records/25673302/files/round_quantum_drops_v2.pdf",
           "lean4": true,
           "lean4_status": "verified",
           "lean4_url": "https://github.com/david44hello/paper_round_quantum_drops/tree/v2",
@@ -13186,7 +13346,7 @@
           "earliest_utc_iso": "2026-12-26T15:51:02Z",
           "earliest_source": "GitHub",
           "date": "2026-12-26",
-          "pdf_url": "https://zenodo.org/records/25661063/files/round_quantum_drops_v1.pdf",
+          "pdf_url": "https://mathpreprints.org/QSSKS.GFCFS/v1.pdf",
           "lean4": false,
           "lean4_status": "none",
           "lean4_url": "",
@@ -13270,24 +13430,24 @@
       ],
       "mirrors": {
         "master": {
-          "version": "MV2",
+          "version": "MV3",
           "url": "https://mathfolio.org/QSSKS.GFCFS",
           "status": "Master",
-          "pdf_url": "https://mathpreprints.org/QSSKS.GFCFS/v2.pdf"
+          "pdf_url": "https://mathpreprints.org/QSSKS.GFCFS/v3.pdf"
         },
         "zenodo": {
-          "version": "MV2",
+          "version": "MV3",
           "doi": "10.5281/zenodo.25661062",
-          "record_id": "25673302",
+          "record_id": "25735202",
           "url": "https://doi.org/10.5281/zenodo.25661062",
-          "status": "Live (MV2)"
+          "status": "Live (MV3)"
         },
         "github": {
           "repo": "david44hello/paper_round_quantum_drops",
-          "version": "MV2",
-          "tag": "v2",
+          "version": "MV3",
+          "tag": "v3",
           "url": "https://github.com/david44hello/paper_round_quantum_drops",
-          "status": "Live (MV2)"
+          "status": "Live (MV3)"
         },
         "hexagon": {
           "id": "2612.08949",
@@ -59569,7 +59729,7 @@
           "zenodo_url": "https://zenodo.org/records/25688829",
           "github_tag": "v5",
           "github_tag_url": "https://github.com/david44hello/paper_hard-sphere-landau-lifshitz-fluctuations/tree/v5",
-          "hexagon_status": "MODERATION",
+          "hexagon_status": "LIVE",
           "palomar_id": "PALOMAR-2026-12-22-000173",
           "platforms": {
             "mathfolio": {
@@ -59596,12 +59756,12 @@
               "utc": "2026-12-27 14:30 UTC"
             },
             "hexagon": {
-              "present": false,
-              "status": "MODERATION",
+              "present": true,
+              "status": "LIVE",
               "url": "https://hexagonmath.org/2612.06257",
               "id": "2612.06257",
               "version": "",
-              "utc": ""
+              "utc": "2026-12-29 00:11 UTC"
             },
             "palomar": {
               "present": true,
@@ -60017,9 +60177,9 @@
         },
         "hexagon": {
           "id": "2612.06257",
-          "version": "MV4",
+          "version": "MV5",
           "url": "https://hexagonmath.org/2612.06257",
-          "status": "Live (MV4)"
+          "status": "Live (MV5)"
         },
         "palomar": {
           "id": "PALOMAR-2026-12-22-000173",
