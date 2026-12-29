@@ -1,7 +1,7 @@
 {
   "site_name": "MathPreprints",
   "domain": "mathpreprints.org",
-  "generated_utc": "2026-12-29T17:04:04Z",
+  "generated_utc": "2026-12-29T17:19:43Z",
   "users": [
     {
       "username": "davegoel",
@@ -1061,15 +1061,15 @@
           "earliest_source": "GitHub",
           "date": "2026-12-29",
           "pdf_url": "https://mathpreprints.org/NBZJX.RRRVR/v1.pdf",
-          "lean4": false,
-          "lean4_status": "none",
-          "lean4_url": "",
+          "lean4": true,
+          "lean4_status": "verified",
+          "lean4_url": "https://github.com/david44hello/paper_almost_periodic_lipschitz_failure/tree/v1",
           "note": "",
           "zenodo_record_id": "25748613",
           "zenodo_url": "https://zenodo.org/records/25748613",
           "github_tag": "v1",
           "github_tag_url": "https://github.com/david44hello/paper_almost_periodic_lipschitz_failure/tree/v1",
-          "hexagon_status": "NONE",
+          "hexagon_status": "QUEUED",
           "palomar_id": "",
           "platforms": {
             "mathfolio": {
@@ -1097,7 +1097,7 @@
             },
             "hexagon": {
               "present": false,
-              "status": "NONE",
+              "status": "QUEUED",
               "url": "",
               "id": "",
               "version": "",
@@ -1180,17 +1180,17 @@
           "status": ""
         },
         "lean4": {
-          "status": "NONE",
-          "verified": false,
-          "label": "",
-          "summary": "",
-          "url": ""
+          "status": "VERIFIED",
+          "verified": true,
+          "label": "Lean 4",
+          "summary": "Lean 4 verified (3 checked statements)",
+          "url": "https://github.com/david44hello/paper_almost_periodic_lipschitz_failure/tree/main/lean"
         },
         "lean": {
-          "status": "NONE",
-          "verified": false,
-          "label": "",
-          "url": ""
+          "status": "VERIFIED",
+          "verified": true,
+          "label": "Lean 4 verified (3 checked statements)",
+          "url": "https://github.com/david44hello/paper_almost_periodic_lipschitz_failure/tree/main/lean"
         }
       }
     },
@@ -16509,16 +16509,104 @@
       ],
       "orcid": "0009-0008-7568-1943",
       "title": "Radial Velocity in Linearized Pipe Flow Can Grow by the Cube Root of the Reynolds Number at Prescribed Times",
-      "abstract": "We study small disturbances of laminar flow in a circular pipe with no-slip walls at high Reynolds number Re. For every fixed nonzero axial frequency and every fixed a > 0 we construct axisymmetric initial disturbances without swirl, of unit L² norm, for which the radial velocity of the linearized flow has L² norm at least c Re^(1/3) at time a Re^(1/3), for all sufficiently large Re and with c > 0 independent of Re. This disproves the bound on the radial velocity, uniform in the Reynolds number, that we conjectured in an earlier paper. The bound conjectured there for the full velocity remains open. For each axial frequency k we test ik times the azimuthal vorticity amplitude against a fixed smooth function supported away from the axis and the wall. We compute the leading term of the operator norm of this observation, and for oscillatory initial data we expand it to arbitrary order. The estimates are uniform on compact sets of nonzero axial frequencies and give examples of finite energy in an infinite pipe. The growth comes from the classical Orr mechanism, in which the shear undoes an initial tilt of the disturbance. The proof tests the vorticity equation in the interior of the pipe against localized solutions of the adjoint problem, and it needs no boundary condition for the vorticity. For comparison, we give a short proof that, by the classical lift-up effect, solutions of the full nonlinear equations that do not depend on the axial variable can make an excursion of fixed L² size from smooth data of size C/Re and then decay. This work was done with the assistance of AI tools under the author's supervision and steer; the author takes full responsibility for all contents.",
+      "abstract": "We study small disturbances of laminar flow in a circular pipe with no-slip walls at high Reynolds number Re. For every fixed nonzero axial frequency and every fixed a > 0 we construct axisymmetric initial disturbances without swirl, of unit L² norm, for which the radial velocity of the linearized flow has L² norm at least c Re^(1/3) at time a Re^(1/3), for all sufficiently large Re and with c > 0 independent of Re. This disproves the bound on the radial velocity, uniform in the Reynolds number, that we conjectured in an earlier paper. The bound conjectured there for the full velocity remains open. For each axial frequency k we test ik times the azimuthal vorticity amplitude against a fixed smooth function supported away from the axis and the wall. We compute the leading term of the operator norm of this observation, and for oscillatory initial data we expand it to arbitrary order. The estimates are uniform on compact sets of nonzero axial frequencies and give examples of finite energy in an infinite pipe. The growth comes from the classical Orr mechanism, in which the shear undoes an initial tilt of the disturbance. The proof tests the vorticity equation in the interior of the pipe against localized solutions of the adjoint problem, and it needs no boundary condition for the vorticity. For comparison, we give a short proof that, by the classical lift-up effect, solutions of the full nonlinear equations that do not depend on the axial variable can make an excursion of fixed L² size from smooth data of size C/Re and then decay. Lean source link (when available): https://github.com/david44hello/paper_pipe_flow_radial_growth/tree/main/lean This work was done with the assistance of AI tools under the author's supervision and steer; the author takes full responsibility for all contents.",
       "category": "Mathematics",
       "discipline": "Mathematics",
-      "latest_version": "MV1",
-      "version_count": 1,
+      "latest_version": "MV2",
+      "version_count": 2,
       "first_date": "2026-12-27T00:48:15Z",
-      "latest_date": "2026-12-27T00:48:15Z",
+      "latest_date": "2026-12-29T17:10:50Z",
       "published_date": "2026-12-27",
-      "pdf_url": "https://mathpreprints.org/WGDCS.SSWPH/v1.pdf",
+      "pdf_url": "https://mathpreprints.org/WGDCS.SSWPH/v2.pdf",
       "versions": [
+        {
+          "orig_version": "v2",
+          "version": "MV2",
+          "earliest_utc": "2026-12-29 17:10 UTC",
+          "earliest_utc_iso": "2026-12-29T17:10:50Z",
+          "earliest_source": "GitHub",
+          "date": "2026-12-29",
+          "pdf_url": "https://mathpreprints.org/WGDCS.SSWPH/v2.pdf",
+          "lean4": true,
+          "lean4_status": "partial",
+          "lean4_url": "https://github.com/david44hello/paper_pipe_flow_radial_growth",
+          "note": "",
+          "zenodo_record_id": "25762489",
+          "zenodo_url": "https://zenodo.org/records/25762489",
+          "github_tag": "v2",
+          "github_tag_url": "https://github.com/david44hello/paper_pipe_flow_radial_growth/tree/v2",
+          "hexagon_status": "QUEUED",
+          "palomar_id": "",
+          "platforms": {
+            "mathfolio": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://mathpreprints.org/WGDCS.SSWPH/mv2/",
+              "utc": "2026-12-29 17:15 UTC",
+              "has_pdf": true
+            },
+            "github": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://github.com/david44hello/paper_pipe_flow_radial_growth/tree/v2",
+              "tag": "v2",
+              "utc": "2026-12-29 17:10 UTC"
+            },
+            "zenodo": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://zenodo.org/records/25762489",
+              "record_id": "25762489",
+              "doi": "10.5281/zenodo.25762489",
+              "version": "v2",
+              "utc": "2026-12-29 17:15 UTC"
+            },
+            "hexagon": {
+              "present": false,
+              "status": "QUEUED",
+              "url": "",
+              "id": "",
+              "version": "",
+              "utc": ""
+            },
+            "palomar": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "utc": ""
+            }
+          },
+          "version_slug": "mv2",
+          "authors": [
+            {
+              "name": "Dave Goel",
+              "orcid": "0009-0008-7568-1943",
+              "handle": "davegoel"
+            }
+          ],
+          "pdf_sha256": "456524f30212b082e4a02de913870f02aa038017e7cb12bab6dc03d07bbffd33",
+          "pdf_bytes": 383894,
+          "proofs": {
+            "has_proofs": true,
+            "sha256sums_url": "https://mathpreprints.org/WGDCS.SSWPH/proofs/v2/SHA256SUMS.txt",
+            "tsr_url": "https://mathpreprints.org/WGDCS.SSWPH/proofs/v2/pipe_radial_growth_v2.pdf.tsr",
+            "tsr_sums_url": "https://mathpreprints.org/WGDCS.SSWPH/proofs/v2/SHA256SUMS.txt.tsr",
+            "ots_url": "https://mathpreprints.org/WGDCS.SSWPH/proofs/v2/pipe_radial_growth_v2.pdf.ots",
+            "ots_sums_url": "https://mathpreprints.org/WGDCS.SSWPH/proofs/v2/SHA256SUMS.txt.ots",
+            "proof_doc_url": "https://mathpreprints.org/WGDCS.SSWPH/proofs/v2/TIMESTAMP_PROOF.md",
+            "github_timestamps_url": "https://github.com/david44hello/paper_pipe_flow_radial_growth/tree/main/timestamps/v2",
+            "files": [
+              "SHA256SUMS.txt",
+              "SHA256SUMS.txt.ots",
+              "SHA256SUMS.txt.tsr",
+              "TIMESTAMP_PROOF.md",
+              "TIMESTAMP_PROOF.txt",
+              "pipe_radial_growth_v2.pdf.ots",
+              "pipe_radial_growth_v2.pdf.tsr"
+            ]
+          }
+        },
         {
           "orig_version": "v1",
           "version": "MV1",
@@ -16527,9 +16615,9 @@
           "earliest_source": "GitHub",
           "date": "2026-12-27",
           "pdf_url": "https://mathpreprints.org/WGDCS.SSWPH/v1.pdf",
-          "lean4": true,
-          "lean4_status": "partial",
-          "lean4_url": "https://github.com/david44hello/paper_pipe_flow_radial_growth",
+          "lean4": false,
+          "lean4_status": "none",
+          "lean4_url": "",
           "note": "",
           "zenodo_record_id": "25672146",
           "zenodo_url": "https://zenodo.org/records/25672146",
@@ -16610,24 +16698,24 @@
       ],
       "mirrors": {
         "master": {
-          "version": "MV1",
+          "version": "MV2",
           "url": "https://mathfolio.org/WGDCS.SSWPH",
           "status": "Master",
-          "pdf_url": "https://mathpreprints.org/WGDCS.SSWPH/v1.pdf"
+          "pdf_url": "https://mathpreprints.org/WGDCS.SSWPH/v2.pdf"
         },
         "zenodo": {
-          "version": "MV1",
+          "version": "MV2",
           "doi": "10.5281/zenodo.25672145",
-          "record_id": "25672146",
+          "record_id": "25762489",
           "url": "https://doi.org/10.5281/zenodo.25672145",
-          "status": "Live (MV1)"
+          "status": "Live (MV2)"
         },
         "github": {
           "repo": "david44hello/paper_pipe_flow_radial_growth",
-          "version": "MV1",
-          "tag": "v1",
+          "version": "MV2",
+          "tag": "v2",
           "url": "https://github.com/david44hello/paper_pipe_flow_radial_growth",
-          "status": "Live (MV1)"
+          "status": "Live (MV2)"
         },
         "hexagon": {
           "id": "",
