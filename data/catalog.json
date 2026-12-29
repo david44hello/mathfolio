@@ -1,7 +1,7 @@
 {
   "site_name": "MathPreprints",
   "domain": "mathpreprints.org",
-  "generated_utc": "2026-12-29T05:04:05Z",
+  "generated_utc": "2026-12-29T05:07:19Z",
   "users": [
     {
       "username": "davegoel",
@@ -281,7 +281,23 @@
           "pdf_sha256": "550d5b0ea9ef59448c7f77cbfc26cd4ed633a5d124f47c7b9dea3f92e29974f9",
           "pdf_bytes": 415902,
           "proofs": {
-            "has_proofs": false
+            "has_proofs": true,
+            "sha256sums_url": "https://mathpreprints.org/SWNMG.MMNVV/proofs/v1/SHA256SUMS.txt",
+            "tsr_url": "https://mathpreprints.org/SWNMG.MMNVV/proofs/v1/lebesgue_spectral_multiplicity_v1.pdf.tsr",
+            "tsr_sums_url": "https://mathpreprints.org/SWNMG.MMNVV/proofs/v1/SHA256SUMS.txt.tsr",
+            "ots_url": "https://mathpreprints.org/SWNMG.MMNVV/proofs/v1/lebesgue_spectral_multiplicity_v1.pdf.ots",
+            "ots_sums_url": "https://mathpreprints.org/SWNMG.MMNVV/proofs/v1/SHA256SUMS.txt.ots",
+            "proof_doc_url": "https://mathpreprints.org/SWNMG.MMNVV/proofs/v1/TIMESTAMP_PROOF.md",
+            "github_timestamps_url": "https://github.com/david44hello/paper_lebesgue_spectral_multiplicity/tree/main/timestamps/v1",
+            "files": [
+              "SHA256SUMS.txt",
+              "SHA256SUMS.txt.ots",
+              "SHA256SUMS.txt.tsr",
+              "TIMESTAMP_PROOF.md",
+              "TIMESTAMP_PROOF.txt",
+              "lebesgue_spectral_multiplicity_v1.pdf.ots",
+              "lebesgue_spectral_multiplicity_v1.pdf.tsr"
+            ]
           }
         }
       ],
@@ -3776,7 +3792,7 @@
           "zenodo_url": "https://zenodo.org/records/25725662",
           "github_tag": "v2",
           "github_tag_url": "https://github.com/david44hello/paper_hadwiger_illumination_no_triple/tree/v2",
-          "hexagon_status": "MODERATION",
+          "hexagon_status": "LIVE",
           "palomar_id": "",
           "platforms": {
             "mathfolio": {
@@ -3803,12 +3819,12 @@
               "utc": "2026-12-28 18:35 UTC"
             },
             "hexagon": {
-              "present": false,
-              "status": "MODERATION",
-              "url": "",
-              "id": "",
+              "present": true,
+              "status": "LIVE",
+              "url": "https://hexagonmath.org/2612.10918",
+              "id": "2612.10918",
               "version": "",
-              "utc": ""
+              "utc": "2026-12-29 04:46 UTC"
             },
             "palomar": {
               "present": false,
@@ -3959,10 +3975,10 @@
           "status": "Live (MV2)"
         },
         "hexagon": {
-          "id": "",
-          "version": "",
-          "url": "",
-          "status": "Not on Hexagon"
+          "id": "2612.10918",
+          "version": "MV2",
+          "url": "https://hexagonmath.org/2612.10918",
+          "status": "Live (MV2)"
         },
         "palomar": {
           "id": "",
@@ -77408,7 +77424,7 @@
           "zenodo_url": "https://zenodo.org/records/25680637",
           "github_tag": "v2",
           "github_tag_url": "https://github.com/david44hello/paper_siegel-weight-k-2/tree/v2",
-          "hexagon_status": "NONE",
+          "hexagon_status": "QUEUED",
           "palomar_id": "",
           "platforms": {
             "mathfolio": {
@@ -77436,7 +77452,7 @@
             },
             "hexagon": {
               "present": false,
-              "status": "NONE",
+              "status": "QUEUED",
               "url": "",
               "id": "",
               "version": "",
