@@ -11,7 +11,7 @@ Timestamp Status at a Glance
 - Proof Package Generated: 2026-12-29 14:41:58 UTC
 - Manifest (SHA256SUMS.txt) SHA-256: dcdf6b515b0a14d9f54a72333bb006a281ac49a82ea6f4291c2867f4e5f403e4
 - RFC 3161 Trusted Timestamp (Instant UTC): VERIFIED — 2026-12-29 14:41:52 UTC (signed by DigiCert, serial 0x2365C76AE519B964E5DD2A2086C8FFA2; verified locally with OpenSSL against system CA root bundle)
-- OpenTimestamps (Bitcoin Blockchain): Pending Bitcoin confirmation — submitted 2026-12-29 14:41 UTC (4 public Bitcoin calendar(s) committed; Bitcoin block inclusion typically completes in 1–2 hours; not yet Bitcoin-confirmed)
+- OpenTimestamps (Bitcoin Blockchain): Confirmed in Bitcoin block #982185 at 2026-12-29 14:53:56 UTC (block hash 00000000000000000001c7f6f69a99e479e631cf5109c225388bf7349011ee77; cryptographically verified merkle root)
 
 Certified Files & Exact SHA-256 Fingerprints
 --------------------------------------------
@@ -24,8 +24,8 @@ Cryptographic Proof Files in This Folder
 ----------------------------------------
 - RFC 3161 (.tsr): SHA256SUMS.txt.tsr certifies SHA256SUMS.txt (SHA-256 dcdf6b515b0a14d9f54a72333bb006a281ac49a82ea6f4291c2867f4e5f403e4) at 2026-12-29 14:41:52 UTC via DigiCert (http://timestamp.digicert.com), status: VERIFIED.
 - RFC 3161 (.tsr): thermoelastic_damping_five_laws_v1.pdf.tsr certifies thermoelastic_damping_five_laws_v1.pdf (SHA-256 954572de483138444162f417b95e6d5c8fee2625550709a4f3bdc96a26a06aba) at 2026-12-29 14:41:52 UTC via DigiCert (http://timestamp.digicert.com), status: VERIFIED.
-- OpenTimestamps (.ots): SHA256SUMS.txt.ots certifies SHA256SUMS.txt (SHA-256 dcdf6b515b0a14d9f54a72333bb006a281ac49a82ea6f4291c2867f4e5f403e4) — Pending Bitcoin confirmation — submitted 2026-12-29 14:41 UTC (calendars: https://alice.btc.calendar.opentimestamps.org, https://bob.btc.calendar.opentimestamps.org, https://btc.calendar.catallaxy.com, https://finney.calendar.eternitywall.com).
-- OpenTimestamps (.ots): thermoelastic_damping_five_laws_v1.pdf.ots certifies thermoelastic_damping_five_laws_v1.pdf (SHA-256 954572de483138444162f417b95e6d5c8fee2625550709a4f3bdc96a26a06aba) — Pending Bitcoin confirmation — submitted 2026-12-29 14:41 UTC (calendars: https://alice.btc.calendar.opentimestamps.org, https://bob.btc.calendar.opentimestamps.org, https://btc.calendar.catallaxy.com, https://finney.calendar.eternitywall.com).
+- OpenTimestamps (.ots): SHA256SUMS.txt.ots certifies SHA256SUMS.txt (SHA-256 dcdf6b515b0a14d9f54a72333bb006a281ac49a82ea6f4291c2867f4e5f403e4) — Confirmed in Bitcoin block #982185 at 2026-12-29 14:53:56 UTC (block 00000000000000000001c7f6f69a99e479e631cf5109c225388bf7349011ee77).
+- OpenTimestamps (.ots): thermoelastic_damping_five_laws_v1.pdf.ots certifies thermoelastic_damping_five_laws_v1.pdf (SHA-256 954572de483138444162f417b95e6d5c8fee2625550709a4f3bdc96a26a06aba) — Confirmed in Bitcoin block #982185 at 2026-12-29 14:53:56 UTC (block 00000000000000000001c7f6f69a99e479e631cf5109c225388bf7349011ee77).
 
 Public Links & Third-Party Web Archives
 ---------------------------------------
