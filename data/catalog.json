@@ -1,7 +1,7 @@
 {
   "site_name": "MathPreprints",
   "domain": "mathpreprints.org",
-  "generated_utc": "2026-12-29T23:34:23Z",
+  "generated_utc": "2026-12-29T23:59:43Z",
   "users": [
     {
       "username": "davegoel",
@@ -4286,13 +4286,13 @@
           "pdf_url": "https://mathpreprints.org/VKQFB.JDHNL/v1.pdf",
           "lean4": true,
           "lean4_status": "partial",
-          "lean4_url": "https://github.com/david44hello/paper_liouville_property_regular_covers/tree/v1",
+          "lean4_url": "https://github.com/david44hello/paper_liouville_property_regular_covers/tree/main/lean",
           "note": "",
           "zenodo_record_id": "25754603",
           "zenodo_url": "https://zenodo.org/records/25754603",
           "github_tag": "v1",
           "github_tag_url": "https://github.com/david44hello/paper_liouville_property_regular_covers/tree/v1",
-          "hexagon_status": "NONE",
+          "hexagon_status": "QUEUED",
           "palomar_id": "",
           "platforms": {
             "mathfolio": {
@@ -4320,7 +4320,7 @@
             },
             "hexagon": {
               "present": false,
-              "status": "NONE",
+              "status": "QUEUED",
               "url": "",
               "id": "",
               "version": "",
@@ -4407,13 +4407,13 @@
           "verified": false,
           "label": "Lean 4 (partial)",
           "summary": "Partial Lean 4 companion (selected steps; see paper footnote)",
-          "url": "https://github.com/david44hello/paper_liouville_property_regular_covers"
+          "url": "https://github.com/david44hello/paper_liouville_property_regular_covers/tree/main/lean"
         },
         "lean": {
           "status": "PARTIAL",
           "verified": false,
           "label": "Partial Lean 4 companion (selected steps; see paper footnote)",
-          "url": "https://github.com/david44hello/paper_liouville_property_regular_covers"
+          "url": "https://github.com/david44hello/paper_liouville_property_regular_covers/tree/main/lean"
         }
       }
     },
@@ -24048,16 +24048,104 @@
       ],
       "orcid": "0009-0008-7568-1943",
       "title": "At Finite Power, No Hull of Fixed Width Keeps a Lasting Share of a Viscous Wake's Momentum",
-      "abstract": "A propeller that pulls a load, a hovering rotor or a lifting wing leaves momentum and angular momentum behind in its wake, and this costs power. We bound this power from below for rigid or deforming bodies whose motion repeats periodically, directly from the three-dimensional incompressible Euler and Navier-Stokes balances. The wake is compared with a hull made of N equal cells, and we prove that the virtual mass of the hull per unit length converges to that of one periodic cell as N → ∞. Three results follow. First, after any finite number of periods the mean power obeys an exact lower bound in terms of the part of the wake impulse that the hull captures. Second, for an inviscid flow whose vorticity stays in the hull and whose long-time means exist, the bound holds in the limit with the true mean force and torque; for a cylindrical wake it is explicit, and it contains a term for the shaft torque. With the actuator-disk closure it gives the limits of Rankine and Froude and of a hovering rotor. A separate projection on the lift gives, with the lifting-sheet closure, those of Prandtl, Munk and Cone. Third, viscosity sets an obstruction: when the mean power, thrust and dissipation are finite, the force that a hull of fixed width captures tends to zero along a sequence of periods, and it cannot have a nonzero limit. So in the long run no such hull keeps a lasting share of the momentum that the body hands to a viscous fluid. With the closure of Rankine and Froude, the explicit bound lies below the measured power in all 27,463 thrust-producing operating points of the UIUC propeller database; this comparison is an estimate, because the bound is proved for inviscid flow and because the radius and the speed of the far wake were not measured. This work was done with the assistance of AI tools under the author's supervision and steer; the author takes full responsibility for all contents.",
+      "abstract": "A propeller that pulls a load, a hovering rotor or a lifting wing leaves momentum and angular momentum behind in its wake, and this costs power. We bound this power from below for rigid or deforming bodies whose motion repeats periodically, directly from the three-dimensional incompressible Euler and Navier-Stokes balances. The wake is compared with a hull made of N equal cells, and we prove that the virtual mass of the hull per unit length converges to that of one periodic cell as N → ∞. Three results follow. First, after any finite number of periods the mean power obeys an exact lower bound in terms of the part of the wake impulse that the hull captures. Second, for an inviscid flow whose vorticity stays in the hull and whose long-time means exist, the bound holds in the limit with the true mean force and torque; for a cylindrical wake it is explicit, and it contains a term for the shaft torque. With the actuator-disk closure it gives the limits of Rankine and Froude and of a hovering rotor. A separate projection on the lift gives, with the lifting-sheet closure, those of Prandtl, Munk and Cone. Third, viscosity sets an obstruction: when the mean power, thrust and dissipation are finite, the force that a hull of fixed width captures tends to zero along a sequence of periods, and it cannot have a nonzero limit. So in the long run no such hull keeps a lasting share of the momentum that the body hands to a viscous fluid. With the closure of Rankine and Froude, the explicit bound lies below the measured power in all 27,463 thrust-producing operating points of the UIUC propeller database; this comparison is an estimate, because the bound is proved for inviscid flow and because the radius and the speed of the far wake were not measured. Lean source link (when available): https://github.com/david44hello/paper_wake_energy_and_propulsion_power/tree/main/lean This work was done with the assistance of AI tools under the author's supervision and steer; the author takes full responsibility for all contents (with machine-checked Lean 4 proofs linked where applicable).",
       "category": "Fluid Dynamics / Hydrodynamic Propulsion / Vortex Mechanics",
       "discipline": "Physics & Science",
-      "latest_version": "MV1",
-      "version_count": 1,
+      "latest_version": "MV2",
+      "version_count": 2,
       "first_date": "2026-12-26T15:38:40Z",
-      "latest_date": "2026-12-26T15:38:40Z",
+      "latest_date": "2026-12-29T23:30:42Z",
       "published_date": "2026-12-26",
-      "pdf_url": "https://mathpreprints.org/QSCDN.NLBPB/v1.pdf",
+      "pdf_url": "https://mathpreprints.org/QSCDN.NLBPB/v2.pdf",
       "versions": [
+        {
+          "orig_version": "v2",
+          "version": "MV2",
+          "earliest_utc": "2026-12-29 23:30 UTC",
+          "earliest_utc_iso": "2026-12-29T23:30:42Z",
+          "earliest_source": "GitHub",
+          "date": "2026-12-29",
+          "pdf_url": "https://mathpreprints.org/QSCDN.NLBPB/v2.pdf",
+          "lean4": true,
+          "lean4_status": "verified",
+          "lean4_url": "https://github.com/david44hello/paper_wake_energy_and_propulsion_power/tree/v2",
+          "note": "",
+          "zenodo_record_id": "25772317",
+          "zenodo_url": "https://zenodo.org/records/25772317",
+          "github_tag": "v2",
+          "github_tag_url": "https://github.com/david44hello/paper_wake_energy_and_propulsion_power/tree/v2",
+          "hexagon_status": "QUEUED",
+          "palomar_id": "",
+          "platforms": {
+            "mathfolio": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://mathpreprints.org/QSCDN.NLBPB/mv2/",
+              "utc": "2026-12-29 23:35 UTC",
+              "has_pdf": true
+            },
+            "github": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://github.com/david44hello/paper_wake_energy_and_propulsion_power/tree/v2",
+              "tag": "v2",
+              "utc": "2026-12-29 23:30 UTC"
+            },
+            "zenodo": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://zenodo.org/records/25772317",
+              "record_id": "25772317",
+              "doi": "10.5281/zenodo.25772317",
+              "version": "v2",
+              "utc": "2026-12-29 23:35 UTC"
+            },
+            "hexagon": {
+              "present": false,
+              "status": "QUEUED",
+              "url": "",
+              "id": "",
+              "version": "",
+              "utc": ""
+            },
+            "palomar": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "utc": ""
+            }
+          },
+          "version_slug": "mv2",
+          "authors": [
+            {
+              "name": "Dave Goel",
+              "orcid": "0009-0008-7568-1943",
+              "handle": "davegoel"
+            }
+          ],
+          "pdf_sha256": "3a443a9186d8b91f1a8c1610f8c337d9b414ac165c882ab8507de84ed22b4834",
+          "pdf_bytes": 662873,
+          "proofs": {
+            "has_proofs": true,
+            "sha256sums_url": "https://mathpreprints.org/QSCDN.NLBPB/proofs/v2/SHA256SUMS.txt",
+            "tsr_url": "https://mathpreprints.org/QSCDN.NLBPB/proofs/v2/wake_energy_and_propulsion_power_v2.pdf.tsr",
+            "tsr_sums_url": "https://mathpreprints.org/QSCDN.NLBPB/proofs/v2/SHA256SUMS.txt.tsr",
+            "ots_url": "https://mathpreprints.org/QSCDN.NLBPB/proofs/v2/wake_energy_and_propulsion_power_v2.pdf.ots",
+            "ots_sums_url": "https://mathpreprints.org/QSCDN.NLBPB/proofs/v2/SHA256SUMS.txt.ots",
+            "proof_doc_url": "https://mathpreprints.org/QSCDN.NLBPB/proofs/v2/TIMESTAMP_PROOF.md",
+            "github_timestamps_url": "https://github.com/david44hello/paper_wake_energy_and_propulsion_power/tree/main/timestamps/v2",
+            "files": [
+              "SHA256SUMS.txt",
+              "SHA256SUMS.txt.ots",
+              "SHA256SUMS.txt.tsr",
+              "TIMESTAMP_PROOF.md",
+              "TIMESTAMP_PROOF.txt",
+              "wake_energy_and_propulsion_power_v2.pdf.ots",
+              "wake_energy_and_propulsion_power_v2.pdf.tsr"
+            ]
+          }
+        },
         {
           "orig_version": "v1",
           "version": "MV1",
@@ -24149,24 +24237,24 @@
       ],
       "mirrors": {
         "master": {
-          "version": "MV1",
+          "version": "MV2",
           "url": "https://mathfolio.org/QSCDN.NLBPB",
           "status": "Master",
-          "pdf_url": "https://mathpreprints.org/QSCDN.NLBPB/v1.pdf"
+          "pdf_url": "https://mathpreprints.org/QSCDN.NLBPB/v2.pdf"
         },
         "zenodo": {
-          "version": "MV1",
+          "version": "MV2",
           "doi": "10.5281/zenodo.25660633",
-          "record_id": "25660634",
+          "record_id": "25772317",
           "url": "https://doi.org/10.5281/zenodo.25660633",
-          "status": "Live (MV1)"
+          "status": "Live (MV2)"
         },
         "github": {
           "repo": "david44hello/paper_wake_energy_and_propulsion_power",
-          "version": "MV1",
-          "tag": "v1",
+          "version": "MV2",
+          "tag": "v2",
           "url": "https://github.com/david44hello/paper_wake_energy_and_propulsion_power",
-          "status": "Live (MV1)"
+          "status": "Live (MV2)"
         },
         "hexagon": {
           "id": "",
@@ -24185,17 +24273,17 @@
           "status": ""
         },
         "lean4": {
-          "status": "NONE",
-          "verified": false,
-          "label": "",
-          "summary": "",
-          "url": ""
+          "status": "VERIFIED",
+          "verified": true,
+          "label": "Lean 4",
+          "summary": "Lean 4 verified (24 checked statements)",
+          "url": "https://github.com/david44hello/paper_wake_energy_and_propulsion_power"
         },
         "lean": {
-          "status": "NONE",
-          "verified": false,
-          "label": "",
-          "url": ""
+          "status": "VERIFIED",
+          "verified": true,
+          "label": "Lean 4 verified (24 checked statements)",
+          "url": "https://github.com/david44hello/paper_wake_energy_and_propulsion_power"
         }
       }
     },
@@ -56269,17 +56357,105 @@
         }
       ],
       "orcid": "0009-0008-7568-1943",
-      "title": "Static Correlators Complete Mazur's (1969) Inequality and Cap Superfluidity",
-      "abstract": "We establish an exact, basis-independent, non-perturbative Schur-complement upper bound on both the finite-temperature Kubo Drude weight D_Drude(T) and the finite-volume flux curvature (superfluid stiffness) D_s(T) for arbitrary finite-dimensional interacting bosonic, fermionic, or spin Hamiltonians in any spatial dimension d >= 1 and at any temperature T = beta^{-1} > 0 (and its T -> 0+ Gibbs limit): D_s(T) <= D_Drude(T) = D_s(T) + C_bar_JJ(T) <= V^{-1} ⟨K_xx⟩_beta - b(beta)^T M(beta)^+ b(beta), where b_mu(beta) = V^{-1} ⟨i[J_x, O_mu]⟩_beta and M_{mu nu}(beta) = V^{-1} ⟨[O_mu, [H, O_nu]]⟩_beta >= 0 depend exclusively on static equal-time equilibrium correlators of any finite family of Hermitian test operators {O_mu}. By Kubo's identity, the Bogoliubov-Kubo-Mori (BKM) inner product on the entire range of the Liouvillian L_H = i[H, .] collapses identically from an imaginary-time integral to these static equal-time commutators, even without time-reversal symmetry. At fixed finite volume V, optimizing over all Hermitian O achieves exact zero-gap saturation to D_Drude(T) at every T > 0 (and D_s(0) for non-degenerate ground states), completing Mazur's orthogonal projection onto ker(L_H) via its exact dual on ran(L_H) and yielding a two-sided static finite-T Drude bracket whenever D_s(T) >= 0. A transverse wavevector (q_y != 0) sesquilinear extension transfers the bound to the thermodynamic Meissner limit D_s^TD(T) under finite-range locality hypotheses. Four physical applications unify and tighten earlier variational approaches: (i) smooth continuum coordinate phases on the H^1 form domain recover Leggett-Saslow and finite-T two-body pair-backflow bounds with an explicit Schur strictness criterion; (ii) on bipartite Hubbard and Bose-Hubbard lattices, an oriented nearest-neighbor doublon-holon dipole cancels the entire spurious O(t^2/U) Mott background of Hazra-Verma-Randeria to O(t^4/U^3), paired with a no-doublon kinetic ceiling 2 delta t and an admissible-temperature 2D BKT ceiling; (iii) odd nested Krylov commutators generate a universal Hankel optical-moment hierarchy converging monotonically under Carleman determinacy; and (iv) Bloch-gauge-invariant...",
+      "title": "Mazur's (1969) Floor Has an Exact Ceiling, and It Caps Superfluidity",
+      "abstract": "Mazur's inequality (1969) bounds from below the part of a current that never decays, by the conserved quantities of the system. From above, the general bound known before is the sum rule for the conductivity; for electrons on a lattice it is the average kinetic energy, which stays high even in insulators. We prove an exact counterpart of Mazur's inequality from above. In every quantum system with finitely many states, and at every temperature, equal-time correlations of a few test operators give a ceiling on the superfluid stiffness and on the Drude weight, which measures conduction without loss. Additional operators can only lower the ceiling, and at fixed volume the best choice attains the Drude weight exactly. In the ground state of the half-filled Hubbard model with hopping t and strong repulsion U, on a finite square or cubic lattice with even sides of length four or more, one sum of local operators lowers the ceiling from order t^2/U to order t^4/U^3. In the continuum we recover Leggett's bound (1970) on supersolids and extend its version for pairs of particles to every temperature.",
       "category": "Condensed Matter / Quantum Many-Body / Superconductivity & Ultracold Matter",
       "discipline": "Physics & Science",
-      "latest_version": "MV2",
-      "version_count": 2,
+      "latest_version": "MV3",
+      "version_count": 3,
       "first_date": "2026-12-21T13:22:15Z",
-      "latest_date": "2026-12-24T03:28:01Z",
+      "latest_date": "2026-12-29T23:40:03Z",
       "published_date": "2026-12-21",
-      "pdf_url": "https://mathpreprints.org/SWCVI.KKWMM/v2.pdf",
+      "pdf_url": "https://mathpreprints.org/SWCVI.KKWMM/v3.pdf",
       "versions": [
+        {
+          "orig_version": "v3",
+          "version": "MV3",
+          "earliest_utc": "2026-12-29 23:40 UTC",
+          "earliest_utc_iso": "2026-12-29T23:40:03Z",
+          "earliest_source": "GitHub",
+          "date": "2026-12-29",
+          "pdf_url": "https://mathpreprints.org/SWCVI.KKWMM/v3.pdf",
+          "lean4": true,
+          "lean4_status": "verified",
+          "lean4_url": "https://github.com/david44hello/paper_static_correlators_mazur_superfluidity/tree/v3",
+          "note": "",
+          "zenodo_record_id": "25772504",
+          "zenodo_url": "https://zenodo.org/records/25772504",
+          "github_tag": "v3",
+          "github_tag_url": "https://github.com/david44hello/paper_static_correlators_mazur_superfluidity/tree/v3",
+          "hexagon_status": "QUEUED",
+          "palomar_id": "PALOMAR-2026-12-24-000210",
+          "platforms": {
+            "mathfolio": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://mathpreprints.org/SWCVI.KKWMM/mv3/",
+              "utc": "2026-12-29 23:44 UTC",
+              "has_pdf": true
+            },
+            "github": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://github.com/david44hello/paper_static_correlators_mazur_superfluidity/tree/v3",
+              "tag": "v3",
+              "utc": "2026-12-29 23:40 UTC"
+            },
+            "zenodo": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://zenodo.org/records/25772504",
+              "record_id": "25772504",
+              "doi": "10.5281/zenodo.25772504",
+              "version": "v3",
+              "utc": "2026-12-29 23:44 UTC"
+            },
+            "hexagon": {
+              "present": false,
+              "status": "QUEUED",
+              "url": "https://hexagonmath.org/2612.07023",
+              "id": "2612.07023",
+              "version": "",
+              "utc": ""
+            },
+            "palomar": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://palomar-registry.org/entry?id=PALOMAR-2026-12-24-000210",
+              "id": "PALOMAR-2026-12-24-000210",
+              "utc": ""
+            }
+          },
+          "version_slug": "mv3",
+          "authors": [
+            {
+              "name": "Dave Goel",
+              "orcid": "0009-0008-7568-1943",
+              "handle": "davegoel"
+            }
+          ],
+          "pdf_sha256": "151dcde475c8436377b85ed3e831a56c0a6d16d55f7c49e63f4f640785247b15",
+          "pdf_bytes": 879174,
+          "proofs": {
+            "has_proofs": true,
+            "sha256sums_url": "https://mathpreprints.org/SWCVI.KKWMM/proofs/v3/SHA256SUMS.txt",
+            "tsr_url": "https://mathpreprints.org/SWCVI.KKWMM/proofs/v3/static_correlators_mazur_superfluidity_v3.pdf.tsr",
+            "tsr_sums_url": "https://mathpreprints.org/SWCVI.KKWMM/proofs/v3/SHA256SUMS.txt.tsr",
+            "ots_url": "https://mathpreprints.org/SWCVI.KKWMM/proofs/v3/static_correlators_mazur_superfluidity_v3.pdf.ots",
+            "ots_sums_url": "https://mathpreprints.org/SWCVI.KKWMM/proofs/v3/SHA256SUMS.txt.ots",
+            "proof_doc_url": "https://mathpreprints.org/SWCVI.KKWMM/proofs/v3/TIMESTAMP_PROOF.md",
+            "github_timestamps_url": "https://github.com/david44hello/paper_static_correlators_mazur_superfluidity/tree/main/timestamps/v3",
+            "files": [
+              "SHA256SUMS.txt",
+              "SHA256SUMS.txt.ots",
+              "SHA256SUMS.txt.tsr",
+              "TIMESTAMP_PROOF.md",
+              "TIMESTAMP_PROOF.txt",
+              "static_correlators_mazur_superfluidity_v3.pdf.ots",
+              "static_correlators_mazur_superfluidity_v3.pdf.tsr"
+            ]
+          }
+        },
         {
           "orig_version": "v2",
           "version": "MV2",
@@ -56287,7 +56463,7 @@
           "earliest_utc_iso": "2026-12-24T03:28:01Z",
           "earliest_source": "GitHub",
           "date": "2026-12-24",
-          "pdf_url": "https://mathpreprints.org/SWCVI.KKWMM/v2.pdf",
+          "pdf_url": "https://zenodo.org/records/25567470/files/static_correlators_mazur_superfluidity_v2.pdf",
           "lean4": true,
           "lean4_status": "verified",
           "lean4_url": "https://github.com/david44hello/paper_static_correlators_mazur_superfluidity/tree/v2",
@@ -56297,7 +56473,7 @@
           "github_tag": "v2",
           "github_tag_url": "https://github.com/david44hello/paper_static_correlators_mazur_superfluidity/tree/v2",
           "hexagon_status": "LIVE",
-          "palomar_id": "PALOMAR-2026-12-24-000210",
+          "palomar_id": "",
           "platforms": {
             "mathfolio": {
               "present": true,
@@ -56331,10 +56507,10 @@
               "utc": "2026-12-24 06:03 UTC"
             },
             "palomar": {
-              "present": true,
-              "status": "LIVE",
-              "url": "https://palomar-registry.org/entry?id=PALOMAR-2026-12-24-000210",
-              "id": "PALOMAR-2026-12-24-000210",
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
               "utc": ""
             }
           },
@@ -56375,7 +56551,7 @@
           "earliest_utc_iso": "2026-12-21T13:22:15Z",
           "earliest_source": "Zenodo",
           "date": "2026-12-21",
-          "pdf_url": "https://zenodo.org/records/25489973/files/static_correlators_mazur_superfluidity_v1.pdf",
+          "pdf_url": "https://mathpreprints.org/SWCVI.KKWMM/v1.pdf",
           "lean4": false,
           "lean4_status": "none",
           "lean4_url": "",
@@ -56459,24 +56635,24 @@
       ],
       "mirrors": {
         "master": {
-          "version": "MV2",
+          "version": "MV3",
           "url": "https://mathfolio.org/SWCVI.KKWMM",
           "status": "Master",
-          "pdf_url": "https://mathpreprints.org/SWCVI.KKWMM/v2.pdf"
+          "pdf_url": "https://mathpreprints.org/SWCVI.KKWMM/v3.pdf"
         },
         "zenodo": {
-          "version": "MV2",
+          "version": "MV3",
           "doi": "10.5281/zenodo.25489972",
-          "record_id": "25567470",
+          "record_id": "25772504",
           "url": "https://doi.org/10.5281/zenodo.25489972",
-          "status": "Live (MV2)"
+          "status": "Live (MV3)"
         },
         "github": {
           "repo": "david44hello/paper_static_correlators_mazur_superfluidity",
-          "version": "MV2",
-          "tag": "v2",
+          "version": "MV3",
+          "tag": "v3",
           "url": "https://github.com/david44hello/paper_static_correlators_mazur_superfluidity",
-          "status": "Live (MV2)"
+          "status": "Live (MV3)"
         },
         "hexagon": {
           "id": "2612.07023",
