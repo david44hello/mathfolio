@@ -1,7 +1,7 @@
 {
   "site_name": "MathPreprints",
   "domain": "mathpreprints.org",
-  "generated_utc": "2026-12-29T23:11:37Z",
+  "generated_utc": "2026-12-29T23:23:13Z",
   "users": [
     {
       "username": "davegoel",
@@ -4284,9 +4284,9 @@
           "earliest_source": "GitHub",
           "date": "2026-12-29",
           "pdf_url": "https://mathpreprints.org/VKQFB.JDHNL/v1.pdf",
-          "lean4": false,
-          "lean4_status": "none",
-          "lean4_url": "",
+          "lean4": true,
+          "lean4_status": "partial",
+          "lean4_url": "https://github.com/david44hello/paper_liouville_property_regular_covers/tree/v1",
           "note": "",
           "zenodo_record_id": "25754603",
           "zenodo_url": "https://zenodo.org/records/25754603",
@@ -4403,17 +4403,17 @@
           "status": ""
         },
         "lean4": {
-          "status": "NONE",
+          "status": "PARTIAL",
           "verified": false,
-          "label": "",
-          "summary": "",
-          "url": ""
+          "label": "Lean 4 (partial)",
+          "summary": "Partial Lean 4 companion (selected steps; see paper footnote)",
+          "url": "https://github.com/david44hello/paper_liouville_property_regular_covers"
         },
         "lean": {
-          "status": "NONE",
+          "status": "PARTIAL",
           "verified": false,
-          "label": "",
-          "url": ""
+          "label": "Partial Lean 4 companion (selected steps; see paper footnote)",
+          "url": "https://github.com/david44hello/paper_liouville_property_regular_covers"
         }
       }
     },
@@ -58997,17 +58997,105 @@
         }
       ],
       "orcid": "0009-0008-7568-1943",
-      "title": "2D Flocks and Spins Beat Mermin-Wagner (1966) Only Above an Exact Dissipation Floor",
-      "abstract": "The Hohenberg-Mermin-Wagner (HMW) theorem forbids spontaneous breaking of continuous symmetries in one- and two-dimensional short-range systems at thermal equilibrium, yet active flocks, nonreciprocal spin mixtures, and driven-dissipative systems exhibit apparent long-range orientational or phase order in two dimensions. Because equilibrium proofs rely on the Boltzmann-Gibbs measure, no exact nonperturbative theorem has previously established the minimum thermodynamic dissipation required to sustain low-dimensional continuous long-range order. Here we prove a model-independent nonequilibrium Mermin-Wagner theorem directly from the stationary Fokker-Planck equation for finite-dimensional short-range and power-law stochastic O(n) (n >= 2) lattice spin systems and off-lattice active aligning particle fluids, without assuming detailed balance, reciprocity, or linear response. Combining the exact score-drift-current identity with Fourier Cramer-Rao susceptibility bounds, an exact O(n) Killing-field current-norm identity, and an elementary pointwise quadratic water-filling inequality, we establish five main results. First, for any fixed-M-layer two-dimensional short-range O(n) lattice sustaining spontaneous magnetization m in (0,1) under isotropic white noise D and uniform quadratic force stiffness C_F, the mean-subtracted orientational entropy production rate per spin sigma_fluct satisfies the exact closed-form exponential lower bound sigma_fluct >= [(n-1) C_F Lambda^4 / (2 pi M)] [exp(8 pi M C_F (1-m^2)/((n-1) D m^2)) - 1]^{-1} (asymptotically amplified by the square-lattice Watson constant 1024/pi^4 approx 10.5124 on Z^2 under nearest-neighbor dispersion), alongside an unconditional finite-cutoff algebraic lower bound in d=1 scaling as (D^3/C_F^2)[(1-m^2)/((n-1)m^2) + D/(pi M C_F Lambda)]^{-3}, power-law 1/r^nu bounds (including marginal nu=d+2 logarithmic cases), an unweighted orientational dissipation bound sigma_s for hard-core off-lattice fluids, and a density-weighted orientational dissipation bound sigma_{s, w_Lambda} for soft-core fluids, recovering the equilibrium HMW no-go continuously as dissipation vanishes. Second, on any fixed-multiplicity d <= 2...",
+      "title": "2D Flocks and Spins Must Dissipate Above an Explicit Floor to Beat Mermin-Wagner (1966)",
+      "abstract": "Hohenberg, Mermin and Wagner proved that a one- or two-dimensional system with short-range interactions cannot break a continuous internal symmetry in thermal equilibrium at positive temperature. Flocks and other driven systems seem to escape, and how far from equilibrium they must be to do so was open. We prove that the escape has a price. Under Langevin dynamics with independent white noise and smooth short-range forces that respect rotations of the spins, O(n) spins with n >= 2 on a lattice and aligning particles with a hard core can order in these dimensions only if they produce entropy above an explicit positive rate, set by the degree of order, the noise, the stiffness of the forces and the packing. For particles in the plane that may overlap, a similar bound holds with a density weight, as long as the local density stays bounded on average. We assume neither detailed balance nor reciprocal forces. Dissipation alone is not enough: if the spectrum of the transverse probability current on a lattice vanishes at least quadratically at long wavelengths, uniformly in the system size and the aligning field, then no amount of dissipation produces order.",
       "category": "Statistical Physics / Nonequilibrium Thermodynamics / Active Matter",
       "discipline": "Physics & Science",
-      "latest_version": "MV2",
-      "version_count": 2,
+      "latest_version": "MV3",
+      "version_count": 3,
       "first_date": "2026-12-20T23:12:09Z",
-      "latest_date": "2026-12-23T07:18:28Z",
+      "latest_date": "2026-12-29T23:16:40Z",
       "published_date": "2026-12-20",
-      "pdf_url": "https://mathpreprints.org/DNNXO.LOMKB/v2.pdf",
+      "pdf_url": "https://mathpreprints.org/DNNXO.LOMKB/v3.pdf",
       "versions": [
+        {
+          "orig_version": "v3",
+          "version": "MV3",
+          "earliest_utc": "2026-12-29 23:16 UTC",
+          "earliest_utc_iso": "2026-12-29T23:16:40Z",
+          "earliest_source": "GitHub",
+          "date": "2026-12-29",
+          "pdf_url": "https://mathpreprints.org/DNNXO.LOMKB/v3.pdf",
+          "lean4": true,
+          "lean4_status": "verified",
+          "lean4_url": "https://github.com/david44hello/paper_nonequilibrium-mermin-wagner-dissipation-floor/tree/v3",
+          "note": "",
+          "zenodo_record_id": "25770566",
+          "zenodo_url": "https://zenodo.org/records/25770566",
+          "github_tag": "v3",
+          "github_tag_url": "https://github.com/david44hello/paper_nonequilibrium-mermin-wagner-dissipation-floor/tree/v3",
+          "hexagon_status": "QUEUED",
+          "palomar_id": "",
+          "platforms": {
+            "mathfolio": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://mathpreprints.org/DNNXO.LOMKB/mv3/",
+              "utc": "2026-12-29 23:20 UTC",
+              "has_pdf": true
+            },
+            "github": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://github.com/david44hello/paper_nonequilibrium-mermin-wagner-dissipation-floor/tree/v3",
+              "tag": "v3",
+              "utc": "2026-12-29 23:16 UTC"
+            },
+            "zenodo": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://zenodo.org/records/25770566",
+              "record_id": "25770566",
+              "doi": "10.5281/zenodo.25770566",
+              "version": "v3",
+              "utc": "2026-12-29 23:20 UTC"
+            },
+            "hexagon": {
+              "present": false,
+              "status": "QUEUED",
+              "url": "https://hexagonmath.org/2612.06463",
+              "id": "2612.06463",
+              "version": "",
+              "utc": ""
+            },
+            "palomar": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "utc": ""
+            }
+          },
+          "version_slug": "mv3",
+          "authors": [
+            {
+              "name": "Dave Goel",
+              "orcid": "0009-0008-7568-1943",
+              "handle": "davegoel"
+            }
+          ],
+          "pdf_sha256": "f43325b939a162b72c93507d4be1ebd71861024416fb7d69088ae7cefc1424e2",
+          "pdf_bytes": 1076229,
+          "proofs": {
+            "has_proofs": true,
+            "sha256sums_url": "https://mathpreprints.org/DNNXO.LOMKB/proofs/v3/SHA256SUMS.txt",
+            "tsr_url": "https://mathpreprints.org/DNNXO.LOMKB/proofs/v3/nonequilibrium_mermin_wagner_dissipation_floor_v3.pdf.tsr",
+            "tsr_sums_url": "https://mathpreprints.org/DNNXO.LOMKB/proofs/v3/SHA256SUMS.txt.tsr",
+            "ots_url": "https://mathpreprints.org/DNNXO.LOMKB/proofs/v3/nonequilibrium_mermin_wagner_dissipation_floor_v3.pdf.ots",
+            "ots_sums_url": "https://mathpreprints.org/DNNXO.LOMKB/proofs/v3/SHA256SUMS.txt.ots",
+            "proof_doc_url": "https://mathpreprints.org/DNNXO.LOMKB/proofs/v3/TIMESTAMP_PROOF.md",
+            "github_timestamps_url": "https://github.com/david44hello/paper_nonequilibrium-mermin-wagner-dissipation-floor/tree/main/timestamps/v3",
+            "files": [
+              "SHA256SUMS.txt",
+              "SHA256SUMS.txt.ots",
+              "SHA256SUMS.txt.tsr",
+              "TIMESTAMP_PROOF.md",
+              "TIMESTAMP_PROOF.txt",
+              "nonequilibrium_mermin_wagner_dissipation_floor_v3.pdf.ots",
+              "nonequilibrium_mermin_wagner_dissipation_floor_v3.pdf.tsr"
+            ]
+          }
+        },
         {
           "orig_version": "v2",
           "version": "MV2",
@@ -59015,7 +59103,7 @@
           "earliest_utc_iso": "2026-12-23T07:18:28Z",
           "earliest_source": "GitHub",
           "date": "2026-12-23",
-          "pdf_url": "https://mathpreprints.org/DNNXO.LOMKB/v2.pdf",
+          "pdf_url": "https://zenodo.org/records/25555098/files/nonequilibrium_mermin_wagner_dissipation_floor_v2.pdf",
           "lean4": true,
           "lean4_status": "verified",
           "lean4_url": "https://github.com/david44hello/paper_nonequilibrium-mermin-wagner-dissipation-floor/tree/v2",
@@ -59103,7 +59191,7 @@
           "earliest_utc_iso": "2026-12-20T23:12:09Z",
           "earliest_source": "Zenodo",
           "date": "2026-12-20",
-          "pdf_url": "https://zenodo.org/records/25465773/files/nonequilibrium_mermin_wagner_dissipation_floor_v1.pdf",
+          "pdf_url": "https://mathpreprints.org/DNNXO.LOMKB/v1.pdf",
           "lean4": false,
           "lean4_status": "none",
           "lean4_url": "",
@@ -59187,24 +59275,24 @@
       ],
       "mirrors": {
         "master": {
-          "version": "MV2",
+          "version": "MV3",
           "url": "https://mathfolio.org/DNNXO.LOMKB",
           "status": "Master",
-          "pdf_url": "https://mathpreprints.org/DNNXO.LOMKB/v2.pdf"
+          "pdf_url": "https://mathpreprints.org/DNNXO.LOMKB/v3.pdf"
         },
         "zenodo": {
-          "version": "MV2",
+          "version": "MV3",
           "doi": "10.5281/zenodo.25465772",
-          "record_id": "25555098",
+          "record_id": "25770566",
           "url": "https://doi.org/10.5281/zenodo.25465772",
-          "status": "Live (MV2)"
+          "status": "Live (MV3)"
         },
         "github": {
           "repo": "david44hello/paper_nonequilibrium-mermin-wagner-dissipation-floor",
-          "version": "MV2",
-          "tag": "v2",
+          "version": "MV3",
+          "tag": "v3",
           "url": "https://github.com/david44hello/paper_nonequilibrium-mermin-wagner-dissipation-floor",
-          "status": "Live (MV2)"
+          "status": "Live (MV3)"
         },
         "hexagon": {
           "id": "2612.06463",
@@ -94816,7 +94904,7 @@
           "earliest_utc_iso": "2026-12-17T21:50:42Z",
           "earliest_source": "Zenodo",
           "date": "2026-12-17",
-          "pdf_url": "https://mathpreprints.org/LDQTD.SLWJO/v1.pdf",
+          "pdf_url": "https://zenodo.org/records/25323817/files/paper_163_v1_63e572d8.pdf",
           "lean4": false,
           "lean4_status": "none",
           "lean4_url": "",
