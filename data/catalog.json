@@ -1,7 +1,7 @@
 {
   "site_name": "MathPreprints",
   "domain": "mathpreprints.org",
-  "generated_utc": "2026-12-29T22:21:33Z",
+  "generated_utc": "2026-12-29T22:24:15Z",
   "users": [
     {
       "username": "davegoel",
@@ -9,7 +9,7 @@
       "orcid": "0009-0008-7568-1943",
       "affiliation": "Independent",
       "hosting_mode": "hosted",
-      "paper_count": 639,
+      "paper_count": 640,
       "profile_path": "/u/davegoel/",
       "scholar_url": "https://scholar.google.com/citations?user=9O2t-MoAAAAJ",
       "arxiv_url": "https://arxiv.org/a/goel_d_2.html",
@@ -37,8 +37,157 @@
       "external_works": []
     }
   ],
-  "paper_count": 639,
+  "paper_count": 640,
   "papers": [
+    {
+      "master_id": "KKVQG.DZCXD",
+      "user": "davegoel",
+      "lifecycle_state": "ACTIVE",
+      "author": "Dave Goel",
+      "authors": [
+        {
+          "name": "Dave Goel",
+          "orcid": "0009-0008-7568-1943",
+          "handle": "davegoel"
+        }
+      ],
+      "orcid": "0009-0008-7568-1943",
+      "title": "Birkhoff's Conjecture Holds for Smooth Convex Interior-Band Billiards with Differentially Algebraic Support Functions",
+      "abstract": "We prove that a bounded smooth strictly convex plane billiard table of positive boundary curvature is an ellipse if it has a nonempty open phase annulus continuously foliated by individually invariant essential circles and its support function satisfies a fixed nonzero polynomial differential equation of any finite order over the unit tangent exponential at infinitely many distinct angles modulo one full turn. The invariant band may be separated from grazing, and the differential equation may have singular points on the real oval. Along the way we transfer analytic regularity and translation coordinates to an arbitrary interior phase band, settle the first-order case of intrinsic transcendence degree at most two, prove an intersection theorem for finite towers of Picard–Vessiot extensions, and show that the formal variation Lie algebra of a nonelliptic boundary equation would have to be finite dimensional and nilpotent with repeated turn eigenvalues on its last nonzero lower central term. Simultaneous mixed variations of all orders at a single reflection and a local-ring obstruction over a rational grid then rule out every finite order. We also include an independent geometric proof of the second-order case via a two-by-two single-impact response matrix and four incidence poles. The unrestricted interior-band problem for differentially transcendental support functions remains open. This work was done with the assistance of AI tools under the author's supervision and steer; the author takes full responsibility for all contents.",
+      "category": "Mathematics",
+      "discipline": "Mathematics",
+      "latest_version": "MV1",
+      "version_count": 1,
+      "first_date": "2026-12-29T22:19:38Z",
+      "latest_date": "2026-12-29T22:19:38Z",
+      "published_date": "2026-12-29",
+      "pdf_url": "https://mathpreprints.org/KKVQG.DZCXD/v1.pdf",
+      "versions": [
+        {
+          "orig_version": "v1",
+          "version": "MV1",
+          "earliest_utc": "2026-12-29 22:19 UTC",
+          "earliest_utc_iso": "2026-12-29T22:19:38Z",
+          "earliest_source": "GitHub",
+          "date": "2026-12-29",
+          "pdf_url": "https://mathpreprints.org/KKVQG.DZCXD/v1.pdf",
+          "lean4": false,
+          "lean4_status": "none",
+          "lean4_url": "",
+          "note": "",
+          "zenodo_record_id": "25770480",
+          "zenodo_url": "https://zenodo.org/records/25770480",
+          "github_tag": "v1",
+          "github_tag_url": "https://github.com/david44hello/paper_billiard_rigidity_differentially_algebraic/tree/v1",
+          "hexagon_status": "NONE",
+          "palomar_id": "",
+          "platforms": {
+            "mathfolio": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://mathpreprints.org/KKVQG.DZCXD/mv1/",
+              "utc": "2026-12-29 22:23 UTC",
+              "has_pdf": true
+            },
+            "github": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://github.com/david44hello/paper_billiard_rigidity_differentially_algebraic/tree/v1",
+              "tag": "v1",
+              "utc": "2026-12-29 22:19 UTC"
+            },
+            "zenodo": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://zenodo.org/records/25770480",
+              "record_id": "25770480",
+              "doi": "10.5281/zenodo.25770480",
+              "version": "v1",
+              "utc": "2026-12-29 22:23 UTC"
+            },
+            "hexagon": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "version": "",
+              "utc": ""
+            },
+            "palomar": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "utc": ""
+            }
+          },
+          "version_slug": "mv1",
+          "authors": [
+            {
+              "name": "Dave Goel",
+              "orcid": "0009-0008-7568-1943",
+              "handle": "davegoel"
+            }
+          ],
+          "pdf_sha256": "2ea0e656419bdbea1f4e721663dd8dde2bbaaf42c2a7cc2d55042996fc77064c",
+          "pdf_bytes": 748509,
+          "proofs": {
+            "has_proofs": false
+          }
+        }
+      ],
+      "mirrors": {
+        "master": {
+          "version": "MV1",
+          "url": "https://mathfolio.org/KKVQG.DZCXD",
+          "status": "Master",
+          "pdf_url": "https://mathpreprints.org/KKVQG.DZCXD/v1.pdf"
+        },
+        "zenodo": {
+          "version": "MV1",
+          "doi": "10.5281/zenodo.25770479",
+          "record_id": "25770480",
+          "url": "https://doi.org/10.5281/zenodo.25770479",
+          "status": "Live (MV1)"
+        },
+        "github": {
+          "repo": "david44hello/paper_billiard_rigidity_differentially_algebraic",
+          "version": "MV1",
+          "tag": "v1",
+          "url": "https://github.com/david44hello/paper_billiard_rigidity_differentially_algebraic",
+          "status": "Live (MV1)"
+        },
+        "hexagon": {
+          "id": "",
+          "version": "",
+          "url": "",
+          "status": "Not on Hexagon"
+        },
+        "palomar": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "arxiv": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "lean4": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "summary": "",
+          "url": ""
+        },
+        "lean": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "url": ""
+        }
+      }
+    },
     {
       "master_id": "VKHDX.FMFFJ",
       "user": "davegoel",
@@ -132,7 +281,23 @@
           "pdf_sha256": "f4596b6548b2fb089158870722cf6c4bc88e9b0f110d066cab021a93010787d4",
           "pdf_bytes": 734256,
           "proofs": {
-            "has_proofs": false
+            "has_proofs": true,
+            "sha256sums_url": "https://mathpreprints.org/VKHDX.FMFFJ/proofs/v1/SHA256SUMS.txt",
+            "tsr_url": "https://mathpreprints.org/VKHDX.FMFFJ/proofs/v1/billiard_algebraic_orbits_v1.pdf.tsr",
+            "tsr_sums_url": "https://mathpreprints.org/VKHDX.FMFFJ/proofs/v1/SHA256SUMS.txt.tsr",
+            "ots_url": "https://mathpreprints.org/VKHDX.FMFFJ/proofs/v1/billiard_algebraic_orbits_v1.pdf.ots",
+            "ots_sums_url": "https://mathpreprints.org/VKHDX.FMFFJ/proofs/v1/SHA256SUMS.txt.ots",
+            "proof_doc_url": "https://mathpreprints.org/VKHDX.FMFFJ/proofs/v1/TIMESTAMP_PROOF.md",
+            "github_timestamps_url": "https://github.com/david44hello/paper_billiard_algebraic_orbits/tree/main/timestamps/v1",
+            "files": [
+              "SHA256SUMS.txt",
+              "SHA256SUMS.txt.ots",
+              "SHA256SUMS.txt.tsr",
+              "TIMESTAMP_PROOF.md",
+              "TIMESTAMP_PROOF.txt",
+              "billiard_algebraic_orbits_v1.pdf.ots",
+              "billiard_algebraic_orbits_v1.pdf.tsr"
+            ]
           }
         }
       ],
