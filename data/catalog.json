@@ -1,7 +1,7 @@
 {
   "site_name": "MathPreprints",
   "domain": "mathpreprints.org",
-  "generated_utc": "2026-12-29T04:18:06Z",
+  "generated_utc": "2026-12-29T04:35:41Z",
   "users": [
     {
       "username": "davegoel",
@@ -9,7 +9,7 @@
       "orcid": "0009-0008-7568-1943",
       "affiliation": "Independent",
       "hosting_mode": "hosted",
-      "paper_count": 590,
+      "paper_count": 591,
       "profile_path": "/u/davegoel/",
       "scholar_url": "https://scholar.google.com/citations?user=9O2t-MoAAAAJ",
       "arxiv_url": "https://arxiv.org/a/goel_d_2.html",
@@ -37,8 +37,173 @@
       "external_works": []
     }
   ],
-  "paper_count": 590,
+  "paper_count": 591,
   "papers": [
+    {
+      "master_id": "PBHQF.TCMLH",
+      "user": "davegoel",
+      "lifecycle_state": "ACTIVE",
+      "author": "Dave Goel",
+      "authors": [
+        {
+          "name": "Dave Goel",
+          "orcid": "0009-0008-7568-1943",
+          "handle": "davegoel"
+        }
+      ],
+      "orcid": "0009-0008-7568-1943",
+      "title": "Full-Face Contacts Keep Uniform Spin Seebeck Slabs Below Half the Material Limit; Hemispherical Shells Lift That Ceiling",
+      "abstract": "Magnons, the quanta of spin waves, carry signals and heat through magnetic insulators without moving charge. Exact limits on what magnon devices can do are known mostly for flat films, uniform modes, or weak perturbations. We prove five limits for three-dimensional bodies with spatially varying material parameters, within linearized spin dynamics and linear-response transport. Spin Seebeck conversion: in the magnon diffusion model of Cornelissen, Bauer, Duine, and coworkers, reduced to conserved heat, scalar spin relaxation, and no thermospin coupling at the interface, the effective figure of merit is at most the largest local one times a geometric factor $\\Xi<1$. Every homogeneous flat slab whose single detector covers one entire face has $\\Xi<1/2$, whereas large hemispherical shells of optimized inner radius bring $\\Xi$ arbitrarily close to $1$ as the interfacial Biot number grows. For published room-temperature parameters of yttrium iron garnet (YIG) and platinum, $\\Xi$ is $0.90$ for the best hemispherical contact on YIG much thicker than the magnon diffusion length and below $0.4973$ for every such slab. Nonreciprocity: take a waveguide of any bounded Lipschitz cross-section with exchange, dipolar, and Dzyaloshinskii–Moriya interactions, whose energy averaged over the wavevectors $k$ and $-k$ is strictly positive. It is energetically stable at both wavevectors if and only if an explicit operator norm $\\eta_{\\mathrm{NR}}(k)$ is less than $1$, and then the relative frequency difference between $k$ and $-k$ is at most $\\eta_{\\mathrm{NR}}(k)$ in every band. Antiferromagnets and altermagnets: in compensated two-sublattice magnets, strong exchange suppresses the relative frequency shifts caused by stray fields, the unsplit bands obey a global ceiling on the group velocity when the magnetization stiffness is bounded and independent of the wavevector, and the bound on the splitting of two decoupled chiral bands with equal unsplit frequencies does not grow, for a fixed band index, when only the exchange between the sublattices increases. Parallel pumping: without the rotating-wave approximation, a pump field $h_p(\\mathbf{x})\\cos(\\omega_p t)$ can sustain a...",
+      "category": "Condensed Matter / Magnonics / Spintronics / Spin Caloritronics / Mathematical Physics",
+      "discipline": "Physics & Science",
+      "latest_version": "MV1",
+      "version_count": 1,
+      "first_date": "2026-12-29T04:27:49Z",
+      "latest_date": "2026-12-29T04:27:49Z",
+      "published_date": "2026-12-29",
+      "pdf_url": "https://mathpreprints.org/PBHQF.TCMLH/v1.pdf",
+      "versions": [
+        {
+          "orig_version": "v1",
+          "version": "MV1",
+          "earliest_utc": "2026-12-29 04:27 UTC",
+          "earliest_utc_iso": "2026-12-29T04:27:49Z",
+          "earliest_source": "GitHub",
+          "date": "2026-12-29",
+          "pdf_url": "https://mathpreprints.org/PBHQF.TCMLH/v1.pdf",
+          "lean4": false,
+          "lean4_status": "none",
+          "lean4_url": "",
+          "note": "",
+          "zenodo_record_id": "25738091",
+          "zenodo_url": "https://zenodo.org/records/25738091",
+          "github_tag": "v1",
+          "github_tag_url": "https://github.com/david44hello/paper_magnon_three_dimensional_laws/tree/v1",
+          "hexagon_status": "NONE",
+          "palomar_id": "",
+          "platforms": {
+            "mathfolio": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://mathpreprints.org/PBHQF.TCMLH/mv1/",
+              "utc": "2026-12-29 04:33 UTC",
+              "has_pdf": true
+            },
+            "github": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://github.com/david44hello/paper_magnon_three_dimensional_laws/tree/v1",
+              "tag": "v1",
+              "utc": "2026-12-29 04:27 UTC"
+            },
+            "zenodo": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://zenodo.org/records/25738091",
+              "record_id": "25738091",
+              "doi": "10.5281/zenodo.25738091",
+              "version": "v1",
+              "utc": "2026-12-29 04:31 UTC"
+            },
+            "hexagon": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "version": "",
+              "utc": ""
+            },
+            "palomar": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "utc": ""
+            }
+          },
+          "version_slug": "mv1",
+          "authors": [
+            {
+              "name": "Dave Goel",
+              "orcid": "0009-0008-7568-1943",
+              "handle": "davegoel"
+            }
+          ],
+          "pdf_sha256": "3f13d8bb90de31b6448996c1eadb3ead47fa2e2d886f9d4723f78b2a375cdf41",
+          "pdf_bytes": 914654,
+          "proofs": {
+            "has_proofs": true,
+            "sha256sums_url": "https://mathpreprints.org/PBHQF.TCMLH/proofs/v1/SHA256SUMS.txt",
+            "tsr_url": "https://mathpreprints.org/PBHQF.TCMLH/proofs/v1/magnon_three_dimensional_laws_v1.pdf.tsr",
+            "tsr_sums_url": "https://mathpreprints.org/PBHQF.TCMLH/proofs/v1/SHA256SUMS.txt.tsr",
+            "ots_url": "https://mathpreprints.org/PBHQF.TCMLH/proofs/v1/magnon_three_dimensional_laws_v1.pdf.ots",
+            "ots_sums_url": "https://mathpreprints.org/PBHQF.TCMLH/proofs/v1/SHA256SUMS.txt.ots",
+            "proof_doc_url": "https://mathpreprints.org/PBHQF.TCMLH/proofs/v1/TIMESTAMP_PROOF.md",
+            "github_timestamps_url": "https://github.com/david44hello/paper_magnon_three_dimensional_laws/tree/main/timestamps/v1",
+            "files": [
+              "SHA256SUMS.txt",
+              "SHA256SUMS.txt.ots",
+              "SHA256SUMS.txt.tsr",
+              "TIMESTAMP_PROOF.md",
+              "TIMESTAMP_PROOF.txt",
+              "magnon_three_dimensional_laws_v1.pdf.ots",
+              "magnon_three_dimensional_laws_v1.pdf.tsr"
+            ]
+          }
+        }
+      ],
+      "mirrors": {
+        "master": {
+          "version": "MV1",
+          "url": "https://mathfolio.org/PBHQF.TCMLH",
+          "status": "Master",
+          "pdf_url": "https://mathpreprints.org/PBHQF.TCMLH/v1.pdf"
+        },
+        "zenodo": {
+          "version": "MV1",
+          "doi": "10.5281/zenodo.25738090",
+          "record_id": "25738091",
+          "url": "https://doi.org/10.5281/zenodo.25738090",
+          "status": "Live (MV1)"
+        },
+        "github": {
+          "repo": "david44hello/paper_magnon_three_dimensional_laws",
+          "version": "MV1",
+          "tag": "v1",
+          "url": "https://github.com/david44hello/paper_magnon_three_dimensional_laws",
+          "status": "Live (MV1)"
+        },
+        "hexagon": {
+          "id": "",
+          "version": "",
+          "url": "",
+          "status": "Not on Hexagon"
+        },
+        "palomar": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "arxiv": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "lean4": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "summary": "",
+          "url": ""
+        },
+        "lean": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "url": ""
+        }
+      }
+    },
     {
       "master_id": "HDLDG.RMTCS",
       "user": "davegoel",
@@ -2400,7 +2565,7 @@
           "zenodo_url": "https://zenodo.org/records/25721537",
           "github_tag": "v1",
           "github_tag_url": "https://github.com/david44hello/paper_ferroelectric_and_flexoelectric_limits/tree/v1",
-          "hexagon_status": "QUEUED",
+          "hexagon_status": "NONE",
           "palomar_id": "",
           "platforms": {
             "mathfolio": {
@@ -2428,7 +2593,7 @@
             },
             "hexagon": {
               "present": false,
-              "status": "QUEUED",
+              "status": "NONE",
               "url": "",
               "id": "",
               "version": "",
@@ -2977,13 +3142,13 @@
           "pdf_url": "https://mathpreprints.org/BQMGJ.XFBCQ/v1.pdf",
           "lean4": true,
           "lean4_status": "partial",
-          "lean4_url": "https://github.com/david44hello/paper_two_wave_speeds_in_elastic_solids/tree/v1",
+          "lean4_url": "https://github.com/david44hello/paper_two_wave_speeds_in_elastic_solids/tree/main/lean",
           "note": "",
           "zenodo_record_id": "25710486",
           "zenodo_url": "https://zenodo.org/records/25710486",
           "github_tag": "v1",
           "github_tag_url": "https://github.com/david44hello/paper_two_wave_speeds_in_elastic_solids/tree/v1",
-          "hexagon_status": "NONE",
+          "hexagon_status": "QUEUED",
           "palomar_id": "",
           "platforms": {
             "mathfolio": {
@@ -3011,7 +3176,7 @@
             },
             "hexagon": {
               "present": false,
-              "status": "NONE",
+              "status": "QUEUED",
               "url": "",
               "id": "",
               "version": "",
@@ -3098,13 +3263,13 @@
           "verified": false,
           "label": "Lean 4 (partial)",
           "summary": "Partial Lean 4 companion (selected steps; see paper footnote)",
-          "url": "https://github.com/david44hello/paper_two_wave_speeds_in_elastic_solids"
+          "url": "https://github.com/david44hello/paper_two_wave_speeds_in_elastic_solids/tree/main/lean"
         },
         "lean": {
           "status": "PARTIAL",
           "verified": false,
           "label": "Partial Lean 4 companion (selected steps; see paper footnote)",
-          "url": "https://github.com/david44hello/paper_two_wave_speeds_in_elastic_solids"
+          "url": "https://github.com/david44hello/paper_two_wave_speeds_in_elastic_solids/tree/main/lean"
         }
       }
     },
@@ -4149,7 +4314,7 @@
           "zenodo_url": "https://zenodo.org/records/25700491",
           "github_tag": "v1",
           "github_tag_url": "https://github.com/david44hello/paper_capillary_wetting_laws/tree/v1",
-          "hexagon_status": "NONE",
+          "hexagon_status": "QUEUED",
           "palomar_id": "",
           "platforms": {
             "mathfolio": {
@@ -4177,7 +4342,7 @@
             },
             "hexagon": {
               "present": false,
-              "status": "NONE",
+              "status": "QUEUED",
               "url": "",
               "id": "",
               "version": "",
@@ -10727,7 +10892,7 @@
           "zenodo_url": "https://zenodo.org/records/25703079",
           "github_tag": "v2",
           "github_tag_url": "https://github.com/david44hello/paper_viterbo_inequality_parallelotopes/tree/v2",
-          "hexagon_status": "QUEUED",
+          "hexagon_status": "MODERATION",
           "palomar_id": "",
           "platforms": {
             "mathfolio": {
@@ -10755,7 +10920,7 @@
             },
             "hexagon": {
               "present": false,
-              "status": "QUEUED",
+              "status": "MODERATION",
               "url": "",
               "id": "",
               "version": "",
@@ -76780,7 +76945,7 @@
           "zenodo_url": "https://zenodo.org/records/25680637",
           "github_tag": "v2",
           "github_tag_url": "https://github.com/david44hello/paper_siegel-weight-k-2/tree/v2",
-          "hexagon_status": "QUEUED",
+          "hexagon_status": "NONE",
           "palomar_id": "",
           "platforms": {
             "mathfolio": {
@@ -76808,7 +76973,7 @@
             },
             "hexagon": {
               "present": false,
-              "status": "QUEUED",
+              "status": "NONE",
               "url": "",
               "id": "",
               "version": "",
