@@ -1,7 +1,7 @@
 {
   "site_name": "MathPreprints",
   "domain": "mathpreprints.org",
-  "generated_utc": "2026-12-29T09:33:17Z",
+  "generated_utc": "2026-12-29T09:37:30Z",
   "users": [
     {
       "username": "davegoel",
@@ -10236,9 +10236,9 @@
           "earliest_source": "GitHub",
           "date": "2026-12-27",
           "pdf_url": "https://mathpreprints.org/RFNLP.JBNHF/v2.pdf",
-          "lean4": false,
-          "lean4_status": "none",
-          "lean4_url": "",
+          "lean4": true,
+          "lean4_status": "partial",
+          "lean4_url": "https://github.com/david44hello/paper_slab_transmission_singular_values/tree/v2",
           "note": "",
           "zenodo_record_id": "25686319",
           "zenodo_url": "https://zenodo.org/records/25686319",
@@ -10443,17 +10443,17 @@
           "status": ""
         },
         "lean4": {
-          "status": "NONE",
+          "status": "PARTIAL",
           "verified": false,
-          "label": "",
-          "summary": "",
-          "url": ""
+          "label": "Lean 4 (partial)",
+          "summary": "Partial Lean 4 companion (selected steps; see paper footnote)",
+          "url": "https://github.com/david44hello/paper_slab_transmission_singular_values"
         },
         "lean": {
-          "status": "NONE",
+          "status": "PARTIAL",
           "verified": false,
-          "label": "",
-          "url": ""
+          "label": "Partial Lean 4 companion (selected steps; see paper footnote)",
+          "url": "https://github.com/david44hello/paper_slab_transmission_singular_values"
         }
       }
     },
@@ -21006,17 +21006,105 @@
         }
       ],
       "orcid": "0009-0008-7568-1943",
-      "title": "Electrons That Only Repel Each Other Show the Meissner Effect and Flux Quantization in Weakly Coupled Hubbard Cells",
-      "abstract": "Two effects define a superconductor: it expels magnetic fields, and the flux through a superconducting ring is quantized in units of hc/2e, half of the unit that single electrons would give. We prove both, as statements on equilibrium free energies, for Hubbard models whose only interaction is an on-site repulsion. The models are crystals of weakly coupled cells. The energies of the sites alternate from cell to cell, and the real hopping amplitudes between the cells have the flux π through each square of four cells. First, the static linear response to a transverse magnetic vector potential along a lattice axis, on the bonds between the cells, has a positive lower bound that is the same for all wavelengths and all large volumes. So the coefficient K in London's equation j = −KA stays positive at long wavelengths. In three dimensions this holds at low positive temperature. For the ground state, in two and three dimensions, we add a weak field that selects the phase of the pairs, and remove it after the limit of infinite volume. Second, on a three-dimensional torus that is threaded by a magnetic flux, in the ground state and at low positive temperature, the free energy has the period hc/2e and is minimal at the multiples of hc/2e, both up to an error that is exponentially small in the size of the torus, and the barriers between neighboring minima grow linearly with the size. In December 2026 Cao proved for models of this kind that electron pairs have off-diagonal long-range order and that the stiffness against an infinitesimal uniform twist is positive, and we follow his strategy for these two results. The new steps are an inequality that bounds the response at every transverse wave vector from below by the stiffness, a lower bound for the free energy at every finite flux, and a proof that single electrons that wind around the torus contribute only an exponentially small amount to the dependence on the flux.",
+      "title": "Purely Repulsive Electrons Show the Meissner Effect and Flux Quantization in Weakly Coupled Hubbard Cells",
+      "abstract": "Two equilibrium effects define a superconductor: magnetic-field expulsion and hc/2e flux quantization. We prove equilibrium free-energy versions of both for certain purely repulsive Hubbard crystals (U near 2) of weakly coupled multi-ring cells with tuned alternating site energies, π-flux equivalent-site hopping, and no orbital projectors. First, the static response to an axis-aligned transverse vector potential on inter-cell bonds stays uniformly positive over all perpendicular wave vectors: on large even-side cubic 3D tori at low temperature (T ≥ C/L³) with zero pair field, and at zero temperature in 2D and 3D (β → ∞, L → ∞ over even-side tori, then vanishing pair field). Second, on large even-side cubic 3D tori at zero and low temperature, the free energy has period hc/2e up to an error exponentially small in side length L, with barriers linear in L. Following Cao's December 2026 strategy, we contribute a transverse-response inequality, an exponential winding bound, and a finite-flux barrier bound.",
       "category": "Mathematics",
       "discipline": "Mathematics",
-      "latest_version": "MV2",
-      "version_count": 2,
+      "latest_version": "MV3",
+      "version_count": 3,
       "first_date": "2026-12-26T07:28:10Z",
-      "latest_date": "2026-12-26T16:10:06Z",
+      "latest_date": "2026-12-29T09:31:40Z",
       "published_date": "2026-12-26",
-      "pdf_url": "https://mathpreprints.org/MVDFT.VZSZH/v2.pdf",
+      "pdf_url": "https://mathpreprints.org/MVDFT.VZSZH/v3.pdf",
       "versions": [
+        {
+          "orig_version": "v3",
+          "version": "MV3",
+          "earliest_utc": "2026-12-29 09:31 UTC",
+          "earliest_utc_iso": "2026-12-29T09:31:40Z",
+          "earliest_source": "GitHub",
+          "date": "2026-12-29",
+          "pdf_url": "https://mathpreprints.org/MVDFT.VZSZH/v3.pdf",
+          "lean4": true,
+          "lean4_status": "verified",
+          "lean4_url": "https://github.com/david44hello/paper_meissner_flux_repulsive_hubbard/tree/v3",
+          "note": "",
+          "zenodo_record_id": "25747378",
+          "zenodo_url": "https://zenodo.org/records/25747378",
+          "github_tag": "v3",
+          "github_tag_url": "https://github.com/david44hello/paper_meissner_flux_repulsive_hubbard/tree/v3",
+          "hexagon_status": "QUEUED",
+          "palomar_id": "",
+          "platforms": {
+            "mathfolio": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://mathpreprints.org/MVDFT.VZSZH/mv3/",
+              "utc": "2026-12-29 09:35 UTC",
+              "has_pdf": true
+            },
+            "github": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://github.com/david44hello/paper_meissner_flux_repulsive_hubbard/tree/v3",
+              "tag": "v3",
+              "utc": "2026-12-29 09:31 UTC"
+            },
+            "zenodo": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://zenodo.org/records/25747378",
+              "record_id": "25747378",
+              "doi": "10.5281/zenodo.25747378",
+              "version": "v3",
+              "utc": "2026-12-29 09:35 UTC"
+            },
+            "hexagon": {
+              "present": false,
+              "status": "QUEUED",
+              "url": "https://hexagonmath.org/2612.08798",
+              "id": "2612.08798",
+              "version": "",
+              "utc": ""
+            },
+            "palomar": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "utc": ""
+            }
+          },
+          "version_slug": "mv3",
+          "authors": [
+            {
+              "name": "Dave Goel",
+              "orcid": "0009-0008-7568-1943",
+              "handle": "davegoel"
+            }
+          ],
+          "pdf_sha256": "21edae169b8e1b4f301215596e0a995a2ef65bd2c2cf66ead19c250b0446dfb7",
+          "pdf_bytes": 998862,
+          "proofs": {
+            "has_proofs": true,
+            "sha256sums_url": "https://mathpreprints.org/MVDFT.VZSZH/proofs/v3/SHA256SUMS.txt",
+            "tsr_url": "https://mathpreprints.org/MVDFT.VZSZH/proofs/v3/meissner_flux_repulsive_hubbard_v3.pdf.tsr",
+            "tsr_sums_url": "https://mathpreprints.org/MVDFT.VZSZH/proofs/v3/SHA256SUMS.txt.tsr",
+            "ots_url": "https://mathpreprints.org/MVDFT.VZSZH/proofs/v3/meissner_flux_repulsive_hubbard_v3.pdf.ots",
+            "ots_sums_url": "https://mathpreprints.org/MVDFT.VZSZH/proofs/v3/SHA256SUMS.txt.ots",
+            "proof_doc_url": "https://mathpreprints.org/MVDFT.VZSZH/proofs/v3/TIMESTAMP_PROOF.md",
+            "github_timestamps_url": "https://github.com/david44hello/paper_meissner_flux_repulsive_hubbard/tree/main/timestamps/v3",
+            "files": [
+              "SHA256SUMS.txt",
+              "SHA256SUMS.txt.ots",
+              "SHA256SUMS.txt.tsr",
+              "TIMESTAMP_PROOF.md",
+              "TIMESTAMP_PROOF.txt",
+              "meissner_flux_repulsive_hubbard_v3.pdf.ots",
+              "meissner_flux_repulsive_hubbard_v3.pdf.tsr"
+            ]
+          }
+        },
         {
           "orig_version": "v2",
           "version": "MV2",
@@ -21024,7 +21112,7 @@
           "earliest_utc_iso": "2026-12-26T16:10:06Z",
           "earliest_source": "GitHub",
           "date": "2026-12-26",
-          "pdf_url": "https://mathpreprints.org/MVDFT.VZSZH/v2.pdf",
+          "pdf_url": "https://zenodo.org/records/25661112/files/meissner_flux_repulsive_hubbard_v2.pdf",
           "lean4": true,
           "lean4_status": "verified",
           "lean4_url": "https://github.com/david44hello/paper_meissner_flux_repulsive_hubbard/tree/v2",
@@ -21112,7 +21200,7 @@
           "earliest_utc_iso": "2026-12-26T07:28:10Z",
           "earliest_source": "GitHub",
           "date": "2026-12-26",
-          "pdf_url": "https://zenodo.org/records/25650133/files/meissner_flux_repulsive_hubbard_v1.pdf",
+          "pdf_url": "https://mathpreprints.org/MVDFT.VZSZH/v1.pdf",
           "lean4": false,
           "lean4_status": "none",
           "lean4_url": "",
@@ -21196,24 +21284,24 @@
       ],
       "mirrors": {
         "master": {
-          "version": "MV2",
+          "version": "MV3",
           "url": "https://mathfolio.org/MVDFT.VZSZH",
           "status": "Master",
-          "pdf_url": "https://mathpreprints.org/MVDFT.VZSZH/v2.pdf"
+          "pdf_url": "https://mathpreprints.org/MVDFT.VZSZH/v3.pdf"
         },
         "zenodo": {
-          "version": "MV2",
+          "version": "MV3",
           "doi": "10.5281/zenodo.25650132",
-          "record_id": "25661112",
+          "record_id": "25747378",
           "url": "https://doi.org/10.5281/zenodo.25650132",
-          "status": "Live (MV2)"
+          "status": "Live (MV3)"
         },
         "github": {
           "repo": "david44hello/paper_meissner_flux_repulsive_hubbard",
-          "version": "MV2",
-          "tag": "v2",
+          "version": "MV3",
+          "tag": "v3",
           "url": "https://github.com/david44hello/paper_meissner_flux_repulsive_hubbard",
-          "status": "Live (MV2)"
+          "status": "Live (MV3)"
         },
         "hexagon": {
           "id": "2612.08798",
