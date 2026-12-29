@@ -11,7 +11,7 @@ Timestamp Status at a Glance
 - Proof Package Generated: 2026-12-29 02:20:33 UTC
 - Manifest (SHA256SUMS.txt) SHA-256: c0c2b40d9b858aa91c91eaa9b3baeafdaf5356f31f5b096bae4b313f6b820fa1
 - RFC 3161 Trusted Timestamp (Instant UTC): VERIFIED — 2026-12-29 02:20:27 UTC (signed by DigiCert, serial 0x4B44CA226F87647DF5B0D7CCAE71A373; verified locally with OpenSSL against system CA root bundle)
-- OpenTimestamps (Bitcoin Blockchain): Pending Bitcoin confirmation — submitted 2026-12-29 02:20 UTC (4 public Bitcoin calendar(s) committed; Bitcoin block inclusion typically completes in 1–2 hours; not yet Bitcoin-confirmed)
+- OpenTimestamps (Bitcoin Blockchain): Confirmed in Bitcoin block #982091 at 2026-12-29 02:40:39 UTC (block hash 000000000000000000012873ab704ffda02e19d013699b88e9970fd534603474; cryptographically verified merkle root)
 
 Certified Files & Exact SHA-256 Fingerprints
 --------------------------------------------
@@ -24,8 +24,8 @@ Cryptographic Proof Files in This Folder
 ----------------------------------------
 - RFC 3161 (.tsr): SHA256SUMS.txt.tsr certifies SHA256SUMS.txt (SHA-256 c0c2b40d9b858aa91c91eaa9b3baeafdaf5356f31f5b096bae4b313f6b820fa1) at 2026-12-29 02:20:27 UTC via DigiCert (http://timestamp.digicert.com), status: VERIFIED.
 - RFC 3161 (.tsr): radiative_cooling_caps_atmospheric_outflow_v2.pdf.tsr certifies radiative_cooling_caps_atmospheric_outflow_v2.pdf (SHA-256 f55a9a0136f1f4cbf39200139ca07c5865c7248f1c1a1e7d3a5bb39793d57f93) at 2026-12-29 02:20:27 UTC via DigiCert (http://timestamp.digicert.com), status: VERIFIED.
-- OpenTimestamps (.ots): SHA256SUMS.txt.ots certifies SHA256SUMS.txt (SHA-256 c0c2b40d9b858aa91c91eaa9b3baeafdaf5356f31f5b096bae4b313f6b820fa1) — Pending Bitcoin confirmation — submitted 2026-12-29 02:20 UTC (calendars: https://alice.btc.calendar.opentimestamps.org, https://bob.btc.calendar.opentimestamps.org, https://btc.calendar.catallaxy.com, https://finney.calendar.eternitywall.com).
-- OpenTimestamps (.ots): radiative_cooling_caps_atmospheric_outflow_v2.pdf.ots certifies radiative_cooling_caps_atmospheric_outflow_v2.pdf (SHA-256 f55a9a0136f1f4cbf39200139ca07c5865c7248f1c1a1e7d3a5bb39793d57f93) — Pending Bitcoin confirmation — submitted 2026-12-29 02:20 UTC (calendars: https://alice.btc.calendar.opentimestamps.org, https://bob.btc.calendar.opentimestamps.org, https://btc.calendar.catallaxy.com, https://finney.calendar.eternitywall.com).
+- OpenTimestamps (.ots): SHA256SUMS.txt.ots certifies SHA256SUMS.txt (SHA-256 c0c2b40d9b858aa91c91eaa9b3baeafdaf5356f31f5b096bae4b313f6b820fa1) — Confirmed in Bitcoin block #982091 at 2026-12-29 02:40:39 UTC (block 000000000000000000012873ab704ffda02e19d013699b88e9970fd534603474).
+- OpenTimestamps (.ots): radiative_cooling_caps_atmospheric_outflow_v2.pdf.ots certifies radiative_cooling_caps_atmospheric_outflow_v2.pdf (SHA-256 f55a9a0136f1f4cbf39200139ca07c5865c7248f1c1a1e7d3a5bb39793d57f93) — Confirmed in Bitcoin block #982091 at 2026-12-29 02:40:39 UTC (block 000000000000000000012873ab704ffda02e19d013699b88e9970fd534603474).
 
 Public Links & Third-Party Web Archives
 ---------------------------------------

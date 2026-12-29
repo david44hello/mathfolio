@@ -1,7 +1,7 @@
 {
   "site_name": "MathPreprints",
   "domain": "mathpreprints.org",
-  "generated_utc": "2026-12-29T03:45:48Z",
+  "generated_utc": "2026-12-29T03:47:33Z",
   "users": [
     {
       "username": "davegoel",
@@ -132,7 +132,23 @@
           "pdf_sha256": "a7faf4bd7f2600a38a5c3577d357f9340ed28b4e9e8884e1687354ab390f2735",
           "pdf_bytes": 418308,
           "proofs": {
-            "has_proofs": false
+            "has_proofs": true,
+            "sha256sums_url": "https://mathpreprints.org/XVTTN.VMQVP/proofs/v1/SHA256SUMS.txt",
+            "tsr_url": "https://mathpreprints.org/XVTTN.VMQVP/proofs/v1/critical_heat_changing_shapes_v1.pdf.tsr",
+            "tsr_sums_url": "https://mathpreprints.org/XVTTN.VMQVP/proofs/v1/SHA256SUMS.txt.tsr",
+            "ots_url": "https://mathpreprints.org/XVTTN.VMQVP/proofs/v1/critical_heat_changing_shapes_v1.pdf.ots",
+            "ots_sums_url": "https://mathpreprints.org/XVTTN.VMQVP/proofs/v1/SHA256SUMS.txt.ots",
+            "proof_doc_url": "https://mathpreprints.org/XVTTN.VMQVP/proofs/v1/TIMESTAMP_PROOF.md",
+            "github_timestamps_url": "https://github.com/david44hello/paper_critical_heat_changing_shapes/tree/main/timestamps/v1",
+            "files": [
+              "SHA256SUMS.txt",
+              "SHA256SUMS.txt.ots",
+              "SHA256SUMS.txt.tsr",
+              "TIMESTAMP_PROOF.md",
+              "TIMESTAMP_PROOF.txt",
+              "critical_heat_changing_shapes_v1.pdf.ots",
+              "critical_heat_changing_shapes_v1.pdf.tsr"
+            ]
           }
         }
       ],
@@ -611,7 +627,23 @@
           "pdf_sha256": "b55eb6a67010ff45f88624077ee8fd32e1e327f9b64392daa884bb9a5923a0ac",
           "pdf_bytes": 566730,
           "proofs": {
-            "has_proofs": false
+            "has_proofs": true,
+            "sha256sums_url": "https://mathpreprints.org/PRDFK.MBCSN/proofs/v1/SHA256SUMS.txt",
+            "tsr_url": "https://mathpreprints.org/PRDFK.MBCSN/proofs/v1/stein_weighted_bochner_riesz_v1.pdf.tsr",
+            "tsr_sums_url": "https://mathpreprints.org/PRDFK.MBCSN/proofs/v1/SHA256SUMS.txt.tsr",
+            "ots_url": "https://mathpreprints.org/PRDFK.MBCSN/proofs/v1/stein_weighted_bochner_riesz_v1.pdf.ots",
+            "ots_sums_url": "https://mathpreprints.org/PRDFK.MBCSN/proofs/v1/SHA256SUMS.txt.ots",
+            "proof_doc_url": "https://mathpreprints.org/PRDFK.MBCSN/proofs/v1/TIMESTAMP_PROOF.md",
+            "github_timestamps_url": "https://github.com/david44hello/paper_stein_weighted_bochner_riesz/tree/main/timestamps/v1",
+            "files": [
+              "SHA256SUMS.txt",
+              "SHA256SUMS.txt.ots",
+              "SHA256SUMS.txt.tsr",
+              "TIMESTAMP_PROOF.md",
+              "TIMESTAMP_PROOF.txt",
+              "stein_weighted_bochner_riesz_v1.pdf.ots",
+              "stein_weighted_bochner_riesz_v1.pdf.tsr"
+            ]
           }
         }
       ],
@@ -13565,7 +13597,7 @@
           "zenodo_url": "https://zenodo.org/records/25713744",
           "github_tag": "v2",
           "github_tag_url": "https://github.com/david44hello/paper_growing_gap_convex_domains/tree/v2",
-          "hexagon_status": "MODERATION",
+          "hexagon_status": "LIVE",
           "palomar_id": "",
           "platforms": {
             "mathfolio": {
@@ -13592,12 +13624,12 @@
               "utc": "2026-12-28 14:05 UTC"
             },
             "hexagon": {
-              "present": false,
-              "status": "MODERATION",
-              "url": "",
-              "id": "",
+              "present": true,
+              "status": "LIVE",
+              "url": "https://hexagonmath.org/2612.10846",
+              "id": "2612.10846",
               "version": "",
-              "utc": ""
+              "utc": "2026-12-29 03:31 UTC"
             },
             "palomar": {
               "present": false,
@@ -13748,10 +13780,10 @@
           "status": "Live (MV2)"
         },
         "hexagon": {
-          "id": "",
-          "version": "",
-          "url": "",
-          "status": "Not on Hexagon"
+          "id": "2612.10846",
+          "version": "MV2",
+          "url": "https://hexagonmath.org/2612.10846",
+          "status": "Live (MV2)"
         },
         "palomar": {
           "id": "",
