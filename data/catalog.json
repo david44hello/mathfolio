@@ -1,7 +1,7 @@
 {
   "site_name": "MathPreprints",
   "domain": "mathpreprints.org",
-  "generated_utc": "2026-12-29T18:57:33Z",
+  "generated_utc": "2026-12-29T19:37:54Z",
   "users": [
     {
       "username": "davegoel",
@@ -101456,13 +101456,101 @@
       "abstract": "Let G be a finite product of Drinfeld modules of generic characteristic. We classify the Zariski closures of torsion points on every subvariety of G, and we prove the finite-rank Mordell–Lang theorem for every closed curve and every translate of a closed algebraic subgroup. We impose no restriction on the endomorphism rings, modular transcendence degrees, or ranks of the modules or of the finite-rank point group. When all factors have equal rank, every irreducible component is a translate of a connected algebraic submodule by a torsion point or a point of the group. This proves Demangos's Manin–Mumford conjecture for all equal-rank products and settles the curve case of Denis's Mordell–Lang conjecture. When the ranks differ, the naive product action fails. Instead, we iterate a single parameter on each factor to match all Frobenius degrees, and we obtain one synchronized endomorphism whose connected stable subgroups and their translates classify the Zariski closures. Our proof combines a joint finite-place homothety theorem with the Weil action at infinity on height-scaled point sequences, Artin–Schreier covers, and Samuel's theorem. This work was done with the assistance of AI tools under the author's supervision and steer; the author takes full responsibility for all contents.",
       "category": "math.NT — Number Theory",
       "discipline": "Mathematics",
-      "latest_version": "MV4",
-      "version_count": 4,
+      "latest_version": "MV5",
+      "version_count": 5,
       "first_date": "2026-12-17T08:02:59Z",
-      "latest_date": "2026-12-24T16:35:19Z",
+      "latest_date": "2026-12-29T19:32:28Z",
       "published_date": "2026-12-17",
-      "pdf_url": "https://mathpreprints.org/SGJFJ.RZGAJ/v4.pdf",
+      "pdf_url": "https://mathpreprints.org/SGJFJ.RZGAJ/v5.pdf",
       "versions": [
+        {
+          "orig_version": "v5",
+          "version": "MV5",
+          "earliest_utc": "2026-12-29 19:32 UTC",
+          "earliest_utc_iso": "2026-12-29T19:32:28Z",
+          "earliest_source": "GitHub",
+          "date": "2026-12-29",
+          "pdf_url": "https://mathpreprints.org/SGJFJ.RZGAJ/v5.pdf",
+          "lean4": true,
+          "lean4_status": "partial",
+          "lean4_url": "https://github.com/david44hello/paper_drinfeld-modules-manin-mumford-mordell-lang/tree/v5",
+          "note": "",
+          "zenodo_record_id": "25766758",
+          "zenodo_url": "https://zenodo.org/records/25766758",
+          "github_tag": "v5",
+          "github_tag_url": "https://github.com/david44hello/paper_drinfeld-modules-manin-mumford-mordell-lang/tree/v5",
+          "hexagon_status": "QUEUED",
+          "palomar_id": "",
+          "platforms": {
+            "mathfolio": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://mathpreprints.org/SGJFJ.RZGAJ/mv5/",
+              "utc": "2026-12-29 19:35 UTC",
+              "has_pdf": true
+            },
+            "github": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://github.com/david44hello/paper_drinfeld-modules-manin-mumford-mordell-lang/tree/v5",
+              "tag": "v5",
+              "utc": "2026-12-29 19:32 UTC"
+            },
+            "zenodo": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://zenodo.org/records/25766758",
+              "record_id": "25766758",
+              "doi": "10.5281/zenodo.25766758",
+              "version": "v5",
+              "utc": "2026-12-29 19:35 UTC"
+            },
+            "hexagon": {
+              "present": false,
+              "status": "QUEUED",
+              "url": "https://hexagonmath.org/2612.03344",
+              "id": "2612.03344",
+              "version": "",
+              "utc": ""
+            },
+            "palomar": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "utc": ""
+            }
+          },
+          "version_slug": "mv5",
+          "authors": [
+            {
+              "name": "Dave Goel",
+              "orcid": "0009-0008-7568-1943",
+              "handle": "davegoel"
+            }
+          ],
+          "pdf_sha256": "63f3f99be93c0b2067d3a2e6b21a8c2266eeab4c632abd2430cbc855fe7ef904",
+          "pdf_bytes": 701619,
+          "proofs": {
+            "has_proofs": true,
+            "sha256sums_url": "https://mathpreprints.org/SGJFJ.RZGAJ/proofs/v5/SHA256SUMS.txt",
+            "tsr_url": "https://mathpreprints.org/SGJFJ.RZGAJ/proofs/v5/drinfeld_modules_manin_mumford_mordell_lang_v5.pdf.tsr",
+            "tsr_sums_url": "https://mathpreprints.org/SGJFJ.RZGAJ/proofs/v5/SHA256SUMS.txt.tsr",
+            "ots_url": "https://mathpreprints.org/SGJFJ.RZGAJ/proofs/v5/drinfeld_modules_manin_mumford_mordell_lang_v5.pdf.ots",
+            "ots_sums_url": "https://mathpreprints.org/SGJFJ.RZGAJ/proofs/v5/SHA256SUMS.txt.ots",
+            "proof_doc_url": "https://mathpreprints.org/SGJFJ.RZGAJ/proofs/v5/TIMESTAMP_PROOF.md",
+            "github_timestamps_url": "https://github.com/david44hello/paper_drinfeld-modules-manin-mumford-mordell-lang/tree/main/timestamps/v5",
+            "files": [
+              "SHA256SUMS.txt",
+              "SHA256SUMS.txt.ots",
+              "SHA256SUMS.txt.tsr",
+              "TIMESTAMP_PROOF.md",
+              "TIMESTAMP_PROOF.txt",
+              "drinfeld_modules_manin_mumford_mordell_lang_v5.pdf.ots",
+              "drinfeld_modules_manin_mumford_mordell_lang_v5.pdf.tsr"
+            ]
+          }
+        },
         {
           "orig_version": "v4",
           "version": "MV4",
@@ -101470,7 +101558,7 @@
           "earliest_utc_iso": "2026-12-24T16:35:19Z",
           "earliest_source": "GitHub",
           "date": "2026-12-24",
-          "pdf_url": "https://mathpreprints.org/SGJFJ.RZGAJ/v4.pdf",
+          "pdf_url": "https://zenodo.org/records/25607619/files/drinfeld_modules_manin_mumford_mordell_lang_v4.pdf",
           "lean4": true,
           "lean4_status": "partial",
           "lean4_url": "https://github.com/david44hello/paper_drinfeld-modules-manin-mumford-mordell-lang/tree/v4",
@@ -101728,7 +101816,7 @@
           "earliest_utc_iso": "2026-12-17T08:02:59Z",
           "earliest_source": "Zenodo",
           "date": "2026-12-17",
-          "pdf_url": "https://zenodo.org/records/25319872/files/paper_102-2L_v1_6631c0f4.pdf",
+          "pdf_url": "https://mathpreprints.org/SGJFJ.RZGAJ/v1.pdf",
           "lean4": false,
           "lean4_status": "none",
           "lean4_url": "",
@@ -101796,24 +101884,24 @@
       ],
       "mirrors": {
         "master": {
-          "version": "MV4",
+          "version": "MV5",
           "url": "https://mathfolio.org/SGJFJ.RZGAJ",
           "status": "Master",
-          "pdf_url": "https://mathpreprints.org/SGJFJ.RZGAJ/v4.pdf"
+          "pdf_url": "https://mathpreprints.org/SGJFJ.RZGAJ/v5.pdf"
         },
         "zenodo": {
-          "version": "MV4",
+          "version": "MV5",
           "doi": "10.5281/zenodo.25319871",
-          "record_id": "25607619",
+          "record_id": "25766758",
           "url": "https://doi.org/10.5281/zenodo.25319871",
-          "status": "Live (MV4)"
+          "status": "Live (MV5)"
         },
         "github": {
           "repo": "david44hello/paper_drinfeld-modules-manin-mumford-mordell-lang",
-          "version": "MV4",
-          "tag": "v4",
+          "version": "MV5",
+          "tag": "v5",
           "url": "https://github.com/david44hello/paper_drinfeld-modules-manin-mumford-mordell-lang",
-          "status": "Live (MV4)"
+          "status": "Live (MV5)"
         },
         "hexagon": {
           "id": "2612.03344",
