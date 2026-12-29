@@ -1,7 +1,7 @@
 {
   "site_name": "MathPreprints",
   "domain": "mathpreprints.org",
-  "generated_utc": "2026-12-29T17:38:41Z",
+  "generated_utc": "2026-12-29T17:49:57Z",
   "users": [
     {
       "username": "davegoel",
@@ -9,7 +9,7 @@
       "orcid": "0009-0008-7568-1943",
       "affiliation": "Independent",
       "hosting_mode": "hosted",
-      "paper_count": 621,
+      "paper_count": 622,
       "profile_path": "/u/davegoel/",
       "scholar_url": "https://scholar.google.com/citations?user=9O2t-MoAAAAJ",
       "arxiv_url": "https://arxiv.org/a/goel_d_2.html",
@@ -37,8 +37,173 @@
       "external_works": []
     }
   ],
-  "paper_count": 621,
+  "paper_count": 622,
   "papers": [
+    {
+      "master_id": "DBZZM.MMWCZ",
+      "user": "davegoel",
+      "lifecycle_state": "ACTIVE",
+      "author": "Dave Goel",
+      "authors": [
+        {
+          "name": "Dave Goel",
+          "orcid": "0009-0008-7568-1943",
+          "handle": "davegoel"
+        }
+      ],
+      "orcid": "0009-0008-7568-1943",
+      "title": "Dipolar Quantum Droplets and Supersolids Obey Five Exact 3D Laws, No Trial Shape Needed",
+      "abstract": "Magnetic atoms attract each other head to tail and repel each other side by side. Quantum gases of such atoms form self-bound droplets, density-modulated supersolids, and flat condensates that resist collapse, and many explanations of these states assume a Gaussian trial shape or small ripples. We prove five laws that need no trial shape. They hold for the standard energy functional of these gases, the three-dimensional extended Gross–Pitaevskii functional, with the Lee–Huang–Yang term for quantum fluctuations where stated. (1) With quantum fluctuations, less than one third of the kinetic energy of every free droplet that minimizes the energy lies along the dipole axis, and a droplet needs an explicit minimum number of atoms. As the ratio $\\varepsilon_{\\mathrm{dd}}$ of dipolar to contact strength decreases to $1$, the critical atom number, at fixed contact and fluctuation strengths, grows like $(\\varepsilon_{\\mathrm{dd}}-1)^{-3}$, up to at most the square root of a logarithm. (2) Without quantum fluctuations, a gas with $\\varepsilon_{\\mathrm{dd}}>1$ in an axisymmetric harmonic trap has no lowest energy. Yet a sufficiently flat trap holds a local minimizer up to an atom number that grows at least like the power $1/15$ of the trap aspect ratio, at fixed mean trap frequency and couplings. (3) With quantum fluctuations and $\\varepsilon_{\\mathrm{dd}}>1$, the uniform superfluid in a periodic box is the only ground state, against modulations of any size, at every mean density from an explicit value $\\rho_{\\mathrm{eq}}$ upward. Below $\\rho_{\\mathrm{eq}}$ it is no longer the ground state once the box is wide enough perpendicular to the dipoles. (4) For positive local minimizers, under stated regularity assumptions, we bound the lowest breathing and scissors frequencies from above, and we give a condition under which an axisymmetric state is unstable to tilting. (5) In a self-bound mixture of two gases with contact forces, the two density profiles, suitably weighted, must match up to an explicit error. For dipolar mixtures without quantum fluctuations we determine exactly when they mix, separate, or collapse. Three-dimensional simulations are consistent with all five...",
+      "category": "Ultracold Quantum Gases / Dipolar BEC & Supersolids / Quantum Fluids / Mathematical Physics",
+      "discipline": "Physics & Science",
+      "latest_version": "MV1",
+      "version_count": 1,
+      "first_date": "2026-12-29T17:41:39Z",
+      "latest_date": "2026-12-29T17:41:39Z",
+      "published_date": "2026-12-29",
+      "pdf_url": "https://mathpreprints.org/DBZZM.MMWCZ/v1.pdf",
+      "versions": [
+        {
+          "orig_version": "v1",
+          "version": "MV1",
+          "earliest_utc": "2026-12-29 17:41 UTC",
+          "earliest_utc_iso": "2026-12-29T17:41:39Z",
+          "earliest_source": "GitHub",
+          "date": "2026-12-29",
+          "pdf_url": "https://mathpreprints.org/DBZZM.MMWCZ/v1.pdf",
+          "lean4": false,
+          "lean4_status": "none",
+          "lean4_url": "",
+          "note": "",
+          "zenodo_record_id": "25763138",
+          "zenodo_url": "https://zenodo.org/records/25763138",
+          "github_tag": "v1",
+          "github_tag_url": "https://github.com/david44hello/paper_dipolar_quantum_fluid_laws/tree/v1",
+          "hexagon_status": "NONE",
+          "palomar_id": "",
+          "platforms": {
+            "mathfolio": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://mathpreprints.org/DBZZM.MMWCZ/mv1/",
+              "utc": "2026-12-29 17:47 UTC",
+              "has_pdf": true
+            },
+            "github": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://github.com/david44hello/paper_dipolar_quantum_fluid_laws/tree/v1",
+              "tag": "v1",
+              "utc": "2026-12-29 17:41 UTC"
+            },
+            "zenodo": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://zenodo.org/records/25763138",
+              "record_id": "25763138",
+              "doi": "10.5281/zenodo.25763138",
+              "version": "v1",
+              "utc": "2026-12-29 17:45 UTC"
+            },
+            "hexagon": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "version": "",
+              "utc": ""
+            },
+            "palomar": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "utc": ""
+            }
+          },
+          "version_slug": "mv1",
+          "authors": [
+            {
+              "name": "Dave Goel",
+              "orcid": "0009-0008-7568-1943",
+              "handle": "davegoel"
+            }
+          ],
+          "pdf_sha256": "7b26adf35cd4e53caa1cf2ceb759345f66d301dfdfa9b3bc90fb04314d0c1027",
+          "pdf_bytes": 1024725,
+          "proofs": {
+            "has_proofs": true,
+            "sha256sums_url": "https://mathpreprints.org/DBZZM.MMWCZ/proofs/v1/SHA256SUMS.txt",
+            "tsr_url": "https://mathpreprints.org/DBZZM.MMWCZ/proofs/v1/dipolar_quantum_fluid_laws_v1.pdf.tsr",
+            "tsr_sums_url": "https://mathpreprints.org/DBZZM.MMWCZ/proofs/v1/SHA256SUMS.txt.tsr",
+            "ots_url": "https://mathpreprints.org/DBZZM.MMWCZ/proofs/v1/dipolar_quantum_fluid_laws_v1.pdf.ots",
+            "ots_sums_url": "https://mathpreprints.org/DBZZM.MMWCZ/proofs/v1/SHA256SUMS.txt.ots",
+            "proof_doc_url": "https://mathpreprints.org/DBZZM.MMWCZ/proofs/v1/TIMESTAMP_PROOF.md",
+            "github_timestamps_url": "https://github.com/david44hello/paper_dipolar_quantum_fluid_laws/tree/main/timestamps/v1",
+            "files": [
+              "SHA256SUMS.txt",
+              "SHA256SUMS.txt.ots",
+              "SHA256SUMS.txt.tsr",
+              "TIMESTAMP_PROOF.md",
+              "TIMESTAMP_PROOF.txt",
+              "dipolar_quantum_fluid_laws_v1.pdf.ots",
+              "dipolar_quantum_fluid_laws_v1.pdf.tsr"
+            ]
+          }
+        }
+      ],
+      "mirrors": {
+        "master": {
+          "version": "MV1",
+          "url": "https://mathfolio.org/DBZZM.MMWCZ",
+          "status": "Master",
+          "pdf_url": "https://mathpreprints.org/DBZZM.MMWCZ/v1.pdf"
+        },
+        "zenodo": {
+          "version": "MV1",
+          "doi": "10.5281/zenodo.25763137",
+          "record_id": "25763138",
+          "url": "https://doi.org/10.5281/zenodo.25763137",
+          "status": "Live (MV1)"
+        },
+        "github": {
+          "repo": "david44hello/paper_dipolar_quantum_fluid_laws",
+          "version": "MV1",
+          "tag": "v1",
+          "url": "https://github.com/david44hello/paper_dipolar_quantum_fluid_laws",
+          "status": "Live (MV1)"
+        },
+        "hexagon": {
+          "id": "",
+          "version": "",
+          "url": "",
+          "status": "Not on Hexagon"
+        },
+        "palomar": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "arxiv": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "lean4": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "summary": "",
+          "url": ""
+        },
+        "lean": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "url": ""
+        }
+      }
+    },
     {
       "master_id": "JNSJJ.VMVGC",
       "user": "davegoel",
