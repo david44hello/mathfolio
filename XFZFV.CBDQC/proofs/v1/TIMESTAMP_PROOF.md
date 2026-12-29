@@ -9,7 +9,7 @@ Only 32-byte SHA-256 hashes left the author's workstation to obtain these proofs
 - **Proof Package Generated:** `2026-12-29 10:26:00 UTC`
 - **Manifest (`SHA256SUMS.txt`) SHA-256:** `56308dacbec216e461bc713d3f3f938cd18bead64e15834f95cac450332ce674`
 - **RFC 3161 Trusted Timestamp (Instant UTC):** **VERIFIED — 2026-12-29 10:25:54 UTC** (signed by DigiCert, serial `0x0A2380DA1D040C05D6F429F794944F67`; verified locally with OpenSSL against system CA root bundle)
-- **OpenTimestamps (Bitcoin Blockchain):** **Pending Bitcoin confirmation — submitted 2026-12-29 10:25 UTC** (4 public Bitcoin calendar(s) committed; Bitcoin block inclusion typically completes in 1–2 hours; not yet Bitcoin-confirmed)
+- **OpenTimestamps (Bitcoin Blockchain):** **Confirmed in Bitcoin block #982146 at 2026-12-29 10:37:27 UTC** (block hash `0000000000000000000141086077f1345bac2622a3e064eea1da1710a865da4e`; cryptographically verified merkle root)
 
 ## Certified Files & Exact SHA-256 Fingerprints
 | File | Size (bytes) | SHA-256 |
@@ -21,8 +21,8 @@ Only 32-byte SHA-256 hashes left the author's workstation to obtain these proofs
 ## Cryptographic Proof Files in This Folder
 - **RFC 3161 (`.tsr`):** `SHA256SUMS.txt.tsr` certifies `SHA256SUMS.txt` (SHA-256 `56308dacbec216e461bc713d3f3f938cd18bead64e15834f95cac450332ce674`) at **`2026-12-29 10:25:54 UTC`** via DigiCert (`http://timestamp.digicert.com`), status: **VERIFIED**.
 - **RFC 3161 (`.tsr`):** `zero_range_fermi_gas_fermi_pressure_v1.pdf.tsr` certifies `zero_range_fermi_gas_fermi_pressure_v1.pdf` (SHA-256 `d26f9d4c88e96524752fe09cff19b4101db82d0435e98fca5838a7333daa9b17`) at **`2026-12-29 10:25:54 UTC`** via DigiCert (`http://timestamp.digicert.com`), status: **VERIFIED**.
-- **OpenTimestamps (`.ots`):** `SHA256SUMS.txt.ots` certifies `SHA256SUMS.txt` (SHA-256 `56308dacbec216e461bc713d3f3f938cd18bead64e15834f95cac450332ce674`) — **Pending Bitcoin confirmation — submitted 2026-12-29 10:25 UTC** (calendars: `https://alice.btc.calendar.opentimestamps.org`, `https://bob.btc.calendar.opentimestamps.org`, `https://btc.calendar.catallaxy.com`, `https://finney.calendar.eternitywall.com`).
-- **OpenTimestamps (`.ots`):** `zero_range_fermi_gas_fermi_pressure_v1.pdf.ots` certifies `zero_range_fermi_gas_fermi_pressure_v1.pdf` (SHA-256 `d26f9d4c88e96524752fe09cff19b4101db82d0435e98fca5838a7333daa9b17`) — **Pending Bitcoin confirmation — submitted 2026-12-29 10:25 UTC** (calendars: `https://alice.btc.calendar.opentimestamps.org`, `https://bob.btc.calendar.opentimestamps.org`, `https://btc.calendar.catallaxy.com`, `https://finney.calendar.eternitywall.com`).
+- **OpenTimestamps (`.ots`):** `SHA256SUMS.txt.ots` certifies `SHA256SUMS.txt` (SHA-256 `56308dacbec216e461bc713d3f3f938cd18bead64e15834f95cac450332ce674`) — **Confirmed in Bitcoin block #982146 at `2026-12-29 10:37:27 UTC`** (block `0000000000000000000141086077f1345bac2622a3e064eea1da1710a865da4e`).
+- **OpenTimestamps (`.ots`):** `zero_range_fermi_gas_fermi_pressure_v1.pdf.ots` certifies `zero_range_fermi_gas_fermi_pressure_v1.pdf` (SHA-256 `d26f9d4c88e96524752fe09cff19b4101db82d0435e98fca5838a7333daa9b17`) — **Confirmed in Bitcoin block #982146 at `2026-12-29 10:37:27 UTC`** (block `0000000000000000000141086077f1345bac2622a3e064eea1da1710a865da4e`).
 
 ## Public Links & Third-Party Web Archives
 - **Zenodo:** https://doi.org/10.5281/zenodo.25748034

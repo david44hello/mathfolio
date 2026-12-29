@@ -11,7 +11,7 @@ Timestamp Status at a Glance
 - Proof Package Generated: 2026-12-29 10:17:05 UTC
 - Manifest (SHA256SUMS.txt) SHA-256: da1e57a8e2cb37c35161f5bb4e27ba7a41678eee3e9f5e8184a749ed8f25bda2
 - RFC 3161 Trusted Timestamp (Instant UTC): VERIFIED — 2026-12-29 10:16:59 UTC (signed by DigiCert, serial 0xE7F0A774FAC64764AA019F33E31CD53A; verified locally with OpenSSL against system CA root bundle)
-- OpenTimestamps (Bitcoin Blockchain): Pending Bitcoin confirmation — submitted 2026-12-29 10:17 UTC (4 public Bitcoin calendar(s) committed; Bitcoin block inclusion typically completes in 1–2 hours; not yet Bitcoin-confirmed)
+- OpenTimestamps (Bitcoin Blockchain): Confirmed in Bitcoin block #982146 at 2026-12-29 10:37:27 UTC (block hash 0000000000000000000141086077f1345bac2622a3e064eea1da1710a865da4e; cryptographically verified merkle root)
 
 Certified Files & Exact SHA-256 Fingerprints
 --------------------------------------------
@@ -24,8 +24,8 @@ Cryptographic Proof Files in This Folder
 ----------------------------------------
 - RFC 3161 (.tsr): SHA256SUMS.txt.tsr certifies SHA256SUMS.txt (SHA-256 da1e57a8e2cb37c35161f5bb4e27ba7a41678eee3e9f5e8184a749ed8f25bda2) at 2026-12-29 10:16:59 UTC via DigiCert (http://timestamp.digicert.com), status: VERIFIED.
 - RFC 3161 (.tsr): superfluid_two_fluid_five_laws_v1.pdf.tsr certifies superfluid_two_fluid_five_laws_v1.pdf (SHA-256 f545e8b9396b41103adc6936ecd7cafe35482befa7c81c3a43488bcf45bfdd7c) at 2026-12-29 10:16:59 UTC via DigiCert (http://timestamp.digicert.com), status: VERIFIED.
-- OpenTimestamps (.ots): SHA256SUMS.txt.ots certifies SHA256SUMS.txt (SHA-256 da1e57a8e2cb37c35161f5bb4e27ba7a41678eee3e9f5e8184a749ed8f25bda2) — Pending Bitcoin confirmation — submitted 2026-12-29 10:17 UTC (calendars: https://alice.btc.calendar.opentimestamps.org, https://bob.btc.calendar.opentimestamps.org, https://btc.calendar.catallaxy.com, https://finney.calendar.eternitywall.com).
-- OpenTimestamps (.ots): superfluid_two_fluid_five_laws_v1.pdf.ots certifies superfluid_two_fluid_five_laws_v1.pdf (SHA-256 f545e8b9396b41103adc6936ecd7cafe35482befa7c81c3a43488bcf45bfdd7c) — Pending Bitcoin confirmation — submitted 2026-12-29 10:17 UTC (calendars: https://alice.btc.calendar.opentimestamps.org, https://bob.btc.calendar.opentimestamps.org, https://btc.calendar.catallaxy.com, https://finney.calendar.eternitywall.com).
+- OpenTimestamps (.ots): SHA256SUMS.txt.ots certifies SHA256SUMS.txt (SHA-256 da1e57a8e2cb37c35161f5bb4e27ba7a41678eee3e9f5e8184a749ed8f25bda2) — Confirmed in Bitcoin block #982146 at 2026-12-29 10:37:27 UTC (block 0000000000000000000141086077f1345bac2622a3e064eea1da1710a865da4e).
+- OpenTimestamps (.ots): superfluid_two_fluid_five_laws_v1.pdf.ots certifies superfluid_two_fluid_five_laws_v1.pdf (SHA-256 f545e8b9396b41103adc6936ecd7cafe35482befa7c81c3a43488bcf45bfdd7c) — Confirmed in Bitcoin block #982146 at 2026-12-29 10:37:27 UTC (block 0000000000000000000141086077f1345bac2622a3e064eea1da1710a865da4e).
 
 Public Links & Third-Party Web Archives
 ---------------------------------------
