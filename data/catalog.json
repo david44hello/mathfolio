@@ -1,7 +1,7 @@
 {
   "site_name": "MathPreprints",
   "domain": "mathpreprints.org",
-  "generated_utc": "2026-12-29T15:24:23Z",
+  "generated_utc": "2026-12-29T15:54:39Z",
   "users": [
     {
       "username": "davegoel",
@@ -1556,15 +1556,15 @@
           "earliest_source": "GitHub",
           "date": "2026-12-29",
           "pdf_url": "https://mathpreprints.org/WGRGV.WVLCV/v1.pdf",
-          "lean4": false,
-          "lean4_status": "none",
-          "lean4_url": "",
+          "lean4": true,
+          "lean4_status": "verified",
+          "lean4_url": "https://github.com/david44hello/paper_null_sections_affine_planes/tree/v1",
           "note": "",
           "zenodo_record_id": "25748852",
           "zenodo_url": "https://zenodo.org/records/25748852",
           "github_tag": "v1",
           "github_tag_url": "https://github.com/david44hello/paper_null_sections_affine_planes/tree/v1",
-          "hexagon_status": "NONE",
+          "hexagon_status": "QUEUED",
           "palomar_id": "",
           "platforms": {
             "mathfolio": {
@@ -1592,7 +1592,7 @@
             },
             "hexagon": {
               "present": false,
-              "status": "NONE",
+              "status": "QUEUED",
               "url": "",
               "id": "",
               "version": "",
@@ -1675,17 +1675,17 @@
           "status": ""
         },
         "lean4": {
-          "status": "NONE",
-          "verified": false,
-          "label": "",
-          "summary": "",
-          "url": ""
+          "status": "VERIFIED",
+          "verified": true,
+          "label": "Lean 4",
+          "summary": "Lean 4 verified (7 checked statements)",
+          "url": "https://github.com/david44hello/paper_null_sections_affine_planes/tree/main/lean"
         },
         "lean": {
-          "status": "NONE",
-          "verified": false,
-          "label": "",
-          "url": ""
+          "status": "VERIFIED",
+          "verified": true,
+          "label": "Lean 4 verified (7 checked statements)",
+          "url": "https://github.com/david44hello/paper_null_sections_affine_planes/tree/main/lean"
         }
       }
     },
@@ -2383,13 +2383,13 @@
           "pdf_url": "https://mathpreprints.org/MXFTB.NDLSF/v1.pdf",
           "lean4": true,
           "lean4_status": "partial",
-          "lean4_url": "https://github.com/david44hello/paper_limit_cycles_closed_surfaces/tree/v1",
+          "lean4_url": "https://github.com/david44hello/paper_limit_cycles_closed_surfaces/tree/main/lean",
           "note": "",
           "zenodo_record_id": "25747250",
           "zenodo_url": "https://zenodo.org/records/25747250",
           "github_tag": "v1",
           "github_tag_url": "https://github.com/david44hello/paper_limit_cycles_closed_surfaces/tree/v1",
-          "hexagon_status": "NONE",
+          "hexagon_status": "QUEUED",
           "palomar_id": "",
           "platforms": {
             "mathfolio": {
@@ -2417,7 +2417,7 @@
             },
             "hexagon": {
               "present": false,
-              "status": "NONE",
+              "status": "QUEUED",
               "url": "",
               "id": "",
               "version": "",
@@ -2504,13 +2504,13 @@
           "verified": false,
           "label": "Lean 4 (partial)",
           "summary": "Partial Lean 4 companion (selected steps; see paper footnote)",
-          "url": "https://github.com/david44hello/paper_limit_cycles_closed_surfaces"
+          "url": "https://github.com/david44hello/paper_limit_cycles_closed_surfaces/tree/main/lean"
         },
         "lean": {
           "status": "PARTIAL",
           "verified": false,
           "label": "Partial Lean 4 companion (selected steps; see paper footnote)",
-          "url": "https://github.com/david44hello/paper_limit_cycles_closed_surfaces"
+          "url": "https://github.com/david44hello/paper_limit_cycles_closed_surfaces/tree/main/lean"
         }
       }
     },
@@ -2884,7 +2884,7 @@
           "zenodo_url": "https://zenodo.org/records/25746690",
           "github_tag": "v1",
           "github_tag_url": "https://github.com/david44hello/paper_three_dimensional_fluctuation_laws/tree/v1",
-          "hexagon_status": "QUEUED",
+          "hexagon_status": "NONE",
           "palomar_id": "",
           "platforms": {
             "mathfolio": {
@@ -2912,7 +2912,7 @@
             },
             "hexagon": {
               "present": false,
-              "status": "QUEUED",
+              "status": "NONE",
               "url": "",
               "id": "",
               "version": "",
@@ -5359,7 +5359,7 @@
           "zenodo_url": "https://zenodo.org/records/25737079",
           "github_tag": "v1",
           "github_tag_url": "https://github.com/david44hello/paper_uniformly_convex_flow_blowup/tree/v1",
-          "hexagon_status": "QUEUED",
+          "hexagon_status": "NONE",
           "palomar_id": "",
           "platforms": {
             "mathfolio": {
@@ -5387,7 +5387,7 @@
             },
             "hexagon": {
               "present": false,
-              "status": "QUEUED",
+              "status": "NONE",
               "url": "",
               "id": "",
               "version": "",
