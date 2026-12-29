@@ -1,7 +1,7 @@
 {
   "site_name": "MathPreprints",
   "domain": "mathpreprints.org",
-  "generated_utc": "2026-12-29T13:05:48Z",
+  "generated_utc": "2026-12-29T13:14:20Z",
   "users": [
     {
       "username": "davegoel",
@@ -2878,13 +2878,13 @@
           "pdf_url": "https://mathpreprints.org/MJPKJ.MJKNW/v1.pdf",
           "lean4": true,
           "lean4_status": "partial",
-          "lean4_url": "https://github.com/david44hello/paper_n_body_meromorphic_first_integrals/tree/v1",
+          "lean4_url": "https://github.com/david44hello/paper_n_body_meromorphic_first_integrals/tree/main/lean",
           "note": "",
           "zenodo_record_id": "25741582",
           "zenodo_url": "https://zenodo.org/records/25741582",
           "github_tag": "v1",
           "github_tag_url": "https://github.com/david44hello/paper_n_body_meromorphic_first_integrals/tree/v1",
-          "hexagon_status": "NONE",
+          "hexagon_status": "QUEUED",
           "palomar_id": "",
           "platforms": {
             "mathfolio": {
@@ -2912,7 +2912,7 @@
             },
             "hexagon": {
               "present": false,
-              "status": "NONE",
+              "status": "QUEUED",
               "url": "",
               "id": "",
               "version": "",
@@ -2999,13 +2999,13 @@
           "verified": false,
           "label": "Lean 4 (partial)",
           "summary": "Partial Lean 4 companion (selected steps; see paper footnote)",
-          "url": "https://github.com/david44hello/paper_n_body_meromorphic_first_integrals"
+          "url": "https://github.com/david44hello/paper_n_body_meromorphic_first_integrals/tree/main/lean"
         },
         "lean": {
           "status": "PARTIAL",
           "verified": false,
           "label": "Partial Lean 4 companion (selected steps; see paper footnote)",
-          "url": "https://github.com/david44hello/paper_n_body_meromorphic_first_integrals"
+          "url": "https://github.com/david44hello/paper_n_body_meromorphic_first_integrals/tree/main/lean"
         }
       }
     },
@@ -3041,15 +3041,15 @@
           "earliest_source": "GitHub",
           "date": "2026-12-29",
           "pdf_url": "https://mathpreprints.org/QFZSD.FFNHV/v1.pdf",
-          "lean4": false,
-          "lean4_status": "none",
-          "lean4_url": "",
+          "lean4": true,
+          "lean4_status": "verified",
+          "lean4_url": "https://github.com/david44hello/paper_lagrange_neck_horseshoes/tree/v1",
           "note": "",
           "zenodo_record_id": "25741558",
           "zenodo_url": "https://zenodo.org/records/25741558",
           "github_tag": "v1",
           "github_tag_url": "https://github.com/david44hello/paper_lagrange_neck_horseshoes/tree/v1",
-          "hexagon_status": "NONE",
+          "hexagon_status": "QUEUED",
           "palomar_id": "",
           "platforms": {
             "mathfolio": {
@@ -3077,7 +3077,7 @@
             },
             "hexagon": {
               "present": false,
-              "status": "NONE",
+              "status": "QUEUED",
               "url": "",
               "id": "",
               "version": "",
@@ -3160,17 +3160,17 @@
           "status": ""
         },
         "lean4": {
-          "status": "NONE",
-          "verified": false,
-          "label": "",
-          "summary": "",
-          "url": ""
+          "status": "VERIFIED",
+          "verified": true,
+          "label": "Lean 4",
+          "summary": "Lean 4 verified (8 checked statements)",
+          "url": "https://github.com/david44hello/paper_lagrange_neck_horseshoes/tree/main/lean"
         },
         "lean": {
-          "status": "NONE",
-          "verified": false,
-          "label": "",
-          "url": ""
+          "status": "VERIFIED",
+          "verified": true,
+          "label": "Lean 4 verified (8 checked statements)",
+          "url": "https://github.com/david44hello/paper_lagrange_neck_horseshoes/tree/main/lean"
         }
       }
     },
