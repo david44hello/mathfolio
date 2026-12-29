@@ -1,7 +1,7 @@
 {
   "site_name": "MathPreprints",
   "domain": "mathpreprints.org",
-  "generated_utc": "2026-12-29T20:13:52Z",
+  "generated_utc": "2026-12-29T20:28:09Z",
   "users": [
     {
       "username": "davegoel",
@@ -9,7 +9,7 @@
       "orcid": "0009-0008-7568-1943",
       "affiliation": "Independent",
       "hosting_mode": "hosted",
-      "paper_count": 628,
+      "paper_count": 629,
       "profile_path": "/u/davegoel/",
       "scholar_url": "https://scholar.google.com/citations?user=9O2t-MoAAAAJ",
       "arxiv_url": "https://arxiv.org/a/goel_d_2.html",
@@ -37,8 +37,173 @@
       "external_works": []
     }
   ],
-  "paper_count": 628,
+  "paper_count": 629,
   "papers": [
+    {
+      "master_id": "PZMDR.XGXHG",
+      "user": "davegoel",
+      "lifecycle_state": "ACTIVE",
+      "author": "Dave Goel",
+      "authors": [
+        {
+          "name": "Dave Goel",
+          "orcid": "0009-0008-7568-1943",
+          "handle": "davegoel"
+        }
+      ],
+      "orcid": "0009-0008-7568-1943",
+      "title": "Convex Bodies Projecting Along a Line onto a 0/1-Polytope Satisfy Hadwiger's (1957) Illumination Conjecture",
+      "abstract": "Hadwiger's illumination conjecture says that the boundary of every convex body in $\\mathbb{R}^d$ can be illuminated by at most $2^d$ directions, and that only parallelotopes need all $2^d$. We prove it for every convex body that has a projection along a line onto a $0/1$-polytope, that is, onto a polytope whose vertices are, in suitable affine coordinates, vertices of a cube. The conjecture also holds if the image is any polytope with the face lattice of a cube, or the convex hull of arbitrary segments and points placed over the vertices of a cube of one dimension less, and, in each dimension $d\\ge 3$, if the image is sufficiently close to one of these polytopes. For projections along planes and larger subspaces we need a condition on the normal vectors. If the image has the face lattice of a cube and the projection is along a plane, it is enough that, at every extreme point that does not lie over a vertex of the image, the outward normals restricted to this plane lie within an angle of $90^\\circ$. For subspaces of dimension $r\\ge 3$ we also need conditions on the image and on the fibers over its vertices. There the angle that our method allows depends on a constant $\\gamma_r$, the largest radius of a centered ball that is guaranteed in the convex hull if one unit vector may be chosen in each of the $2^r$ open orthants of any linear coordinate system of $\\mathbb{R}^r$. We prove $\\gamma_3=\\sqrt{3/7}$ and determine $\\gamma_r^{-2}$ up to a bounded error as $r\\to\\infty$. In particular, $\\gamma_r^2\\log r=\\log\\log r+\\log 2-2+o(1)$. If exponentially many coordinate systems and additional vectors are allowed, then the squared radius converges to the value of a variational problem on an interval. We solve this problem by an explicit integral equation and find a phase transition. The conjecture remains open in general. This work was done with the assistance of AI tools under the author's supervision and steer; the author takes full responsibility for all contents.",
+      "category": "Mathematics",
+      "discipline": "Mathematics",
+      "latest_version": "MV1",
+      "version_count": 1,
+      "first_date": "2026-12-29T20:22:43Z",
+      "latest_date": "2026-12-29T20:22:43Z",
+      "published_date": "2026-12-29",
+      "pdf_url": "https://mathpreprints.org/PZMDR.XGXHG/v1.pdf",
+      "versions": [
+        {
+          "orig_version": "v1",
+          "version": "MV1",
+          "earliest_utc": "2026-12-29 20:22 UTC",
+          "earliest_utc_iso": "2026-12-29T20:22:43Z",
+          "earliest_source": "GitHub",
+          "date": "2026-12-29",
+          "pdf_url": "https://mathpreprints.org/PZMDR.XGXHG/v1.pdf",
+          "lean4": false,
+          "lean4_status": "none",
+          "lean4_url": "",
+          "note": "",
+          "zenodo_record_id": "25767553",
+          "zenodo_url": "https://zenodo.org/records/25767553",
+          "github_tag": "v1",
+          "github_tag_url": "https://github.com/david44hello/paper_hadwiger_illumination_projections/tree/v1",
+          "hexagon_status": "NONE",
+          "palomar_id": "",
+          "platforms": {
+            "mathfolio": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://mathpreprints.org/PZMDR.XGXHG/mv1/",
+              "utc": "2026-12-29 20:26 UTC",
+              "has_pdf": true
+            },
+            "github": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://github.com/david44hello/paper_hadwiger_illumination_projections/tree/v1",
+              "tag": "v1",
+              "utc": "2026-12-29 20:22 UTC"
+            },
+            "zenodo": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://zenodo.org/records/25767553",
+              "record_id": "25767553",
+              "doi": "10.5281/zenodo.25767553",
+              "version": "v1",
+              "utc": "2026-12-29 20:25 UTC"
+            },
+            "hexagon": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "version": "",
+              "utc": ""
+            },
+            "palomar": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "utc": ""
+            }
+          },
+          "version_slug": "mv1",
+          "authors": [
+            {
+              "name": "Dave Goel",
+              "orcid": "0009-0008-7568-1943",
+              "handle": "davegoel"
+            }
+          ],
+          "pdf_sha256": "fa751444907fc75f6892fda79c33d0bc12f70d303280c37ba54775c1ef8659f2",
+          "pdf_bytes": 871017,
+          "proofs": {
+            "has_proofs": true,
+            "sha256sums_url": "https://mathpreprints.org/PZMDR.XGXHG/proofs/v1/SHA256SUMS.txt",
+            "tsr_url": "https://mathpreprints.org/PZMDR.XGXHG/proofs/v1/hadwiger_illumination_projections_v1.pdf.tsr",
+            "tsr_sums_url": "https://mathpreprints.org/PZMDR.XGXHG/proofs/v1/SHA256SUMS.txt.tsr",
+            "ots_url": "https://mathpreprints.org/PZMDR.XGXHG/proofs/v1/hadwiger_illumination_projections_v1.pdf.ots",
+            "ots_sums_url": "https://mathpreprints.org/PZMDR.XGXHG/proofs/v1/SHA256SUMS.txt.ots",
+            "proof_doc_url": "https://mathpreprints.org/PZMDR.XGXHG/proofs/v1/TIMESTAMP_PROOF.md",
+            "github_timestamps_url": "https://github.com/david44hello/paper_hadwiger_illumination_projections/tree/main/timestamps/v1",
+            "files": [
+              "SHA256SUMS.txt",
+              "SHA256SUMS.txt.ots",
+              "SHA256SUMS.txt.tsr",
+              "TIMESTAMP_PROOF.md",
+              "TIMESTAMP_PROOF.txt",
+              "hadwiger_illumination_projections_v1.pdf.ots",
+              "hadwiger_illumination_projections_v1.pdf.tsr"
+            ]
+          }
+        }
+      ],
+      "mirrors": {
+        "master": {
+          "version": "MV1",
+          "url": "https://mathfolio.org/PZMDR.XGXHG",
+          "status": "Master",
+          "pdf_url": "https://mathpreprints.org/PZMDR.XGXHG/v1.pdf"
+        },
+        "zenodo": {
+          "version": "MV1",
+          "doi": "10.5281/zenodo.25767552",
+          "record_id": "25767553",
+          "url": "https://doi.org/10.5281/zenodo.25767552",
+          "status": "Live (MV1)"
+        },
+        "github": {
+          "repo": "david44hello/paper_hadwiger_illumination_projections",
+          "version": "MV1",
+          "tag": "v1",
+          "url": "https://github.com/david44hello/paper_hadwiger_illumination_projections",
+          "status": "Live (MV1)"
+        },
+        "hexagon": {
+          "id": "",
+          "version": "",
+          "url": "",
+          "status": "Not on Hexagon"
+        },
+        "palomar": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "arxiv": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "lean4": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "summary": "",
+          "url": ""
+        },
+        "lean": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "url": ""
+        }
+      }
+    },
     {
       "master_id": "FLNPK.CZDMC",
       "user": "davegoel",
@@ -112054,17 +112219,105 @@
         }
       ],
       "orcid": "0009-0008-7568-1943",
-      "title": "The Full Mordell–Lang Conjecture Proved in Positive Characteristic",
-      "abstract": "We prove the full Mordell–Lang conjecture for every semiabelian variety over an algebraically closed field of positive characteristic p. Suppose a subgroup of finite rational rank meets an irreducible closed subvariety densely. Then a translate of that subvariety is the full inverse image of a subvariety over the algebraic closure of the prime field under a surjective homomorphism from a semiabelian subvariety onto a constant semiabelian variety. In this way, we remove the prime-to-p division condition from Hrushovski's theorem, with no condition on the Newton polygon, the constant part, or the dimension. Over a completed perfection, we compare the kernel of reduction with the special fiber in two ways: we use compatible division towers for points that leave compact sets, and we use a formal-group isomorphism for the compact part; we then separate the two loci by valuations of formal series.",
+      "title": "The Full Mordell–Lang Conjecture Proven in Positive Characteristic",
+      "abstract": "We prove the full Mordell–Lang conjecture for every semiabelian variety over an algebraically closed field of positive characteristic p. Suppose a subgroup of finite rational rank meets an irreducible closed subvariety densely. Then a translate of that subvariety is the full inverse image of a subvariety over the algebraic closure of the prime field under a surjective homomorphism from a semiabelian subvariety onto a constant semiabelian variety. In this way, we remove the prime-to-p division condition from Hrushovski's theorem, with no condition on the Newton polygon, the constant part, or the dimension. Over a completed perfection, we compare the kernel of reduction with the special fiber in two ways: we use compatible division towers for points that leave compact sets, and we use a formal-group isomorphism for the compact part; we then separate the two loci by valuations of formal series. This work was done with the assistance of AI tools under the author's supervision and steer; the author takes full responsibility for all contents.",
       "category": "math.AG — Algebraic Geometry",
       "discipline": "Mathematics",
-      "latest_version": "MV2",
-      "version_count": 2,
+      "latest_version": "MV3",
+      "version_count": 3,
       "first_date": "2026-12-16T07:12:37Z",
-      "latest_date": "2026-12-23T05:17:59Z",
+      "latest_date": "2026-12-29T20:23:36Z",
       "published_date": "2026-12-16",
-      "pdf_url": "https://mathpreprints.org/SGRBI.JAYGB/v2.pdf",
+      "pdf_url": "https://mathpreprints.org/SGRBI.JAYGB/v3.pdf",
       "versions": [
+        {
+          "orig_version": "v3",
+          "version": "MV3",
+          "earliest_utc": "2026-12-29 20:23 UTC",
+          "earliest_utc_iso": "2026-12-29T20:23:36Z",
+          "earliest_source": "GitHub",
+          "date": "2026-12-29",
+          "pdf_url": "https://mathpreprints.org/SGRBI.JAYGB/v3.pdf",
+          "lean4": true,
+          "lean4_status": "partial",
+          "lean4_url": "https://github.com/david44hello/paper_full-mordell-lang-positive-characteristic/tree/v3",
+          "note": "",
+          "zenodo_record_id": "25767970",
+          "zenodo_url": "https://zenodo.org/records/25767970",
+          "github_tag": "v3",
+          "github_tag_url": "https://github.com/david44hello/paper_full-mordell-lang-positive-characteristic/tree/v3",
+          "hexagon_status": "QUEUED",
+          "palomar_id": "",
+          "platforms": {
+            "mathfolio": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://mathpreprints.org/SGRBI.JAYGB/mv3/",
+              "utc": "2026-12-29 20:26 UTC",
+              "has_pdf": true
+            },
+            "github": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://github.com/david44hello/paper_full-mordell-lang-positive-characteristic/tree/v3",
+              "tag": "v3",
+              "utc": "2026-12-29 20:23 UTC"
+            },
+            "zenodo": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://zenodo.org/records/25767970",
+              "record_id": "25767970",
+              "doi": "10.5281/zenodo.25767970",
+              "version": "v3",
+              "utc": "2026-12-29 20:26 UTC"
+            },
+            "hexagon": {
+              "present": false,
+              "status": "QUEUED",
+              "url": "https://hexagonmath.org/2612.02789",
+              "id": "2612.02789",
+              "version": "",
+              "utc": ""
+            },
+            "palomar": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "utc": ""
+            }
+          },
+          "version_slug": "mv3",
+          "authors": [
+            {
+              "name": "Dave Goel",
+              "orcid": "0009-0008-7568-1943",
+              "handle": "davegoel"
+            }
+          ],
+          "pdf_sha256": "ce78ad2891782b2ac8e95240d834a6ed50332d10f9b1638bb5c03039938a8496",
+          "pdf_bytes": 658561,
+          "proofs": {
+            "has_proofs": true,
+            "sha256sums_url": "https://mathpreprints.org/SGRBI.JAYGB/proofs/v3/SHA256SUMS.txt",
+            "tsr_url": "https://mathpreprints.org/SGRBI.JAYGB/proofs/v3/full_mordell_lang_v3.pdf.tsr",
+            "tsr_sums_url": "https://mathpreprints.org/SGRBI.JAYGB/proofs/v3/SHA256SUMS.txt.tsr",
+            "ots_url": "https://mathpreprints.org/SGRBI.JAYGB/proofs/v3/full_mordell_lang_v3.pdf.ots",
+            "ots_sums_url": "https://mathpreprints.org/SGRBI.JAYGB/proofs/v3/SHA256SUMS.txt.ots",
+            "proof_doc_url": "https://mathpreprints.org/SGRBI.JAYGB/proofs/v3/TIMESTAMP_PROOF.md",
+            "github_timestamps_url": "https://github.com/david44hello/paper_full-mordell-lang-positive-characteristic/tree/main/timestamps/v3",
+            "files": [
+              "SHA256SUMS.txt",
+              "SHA256SUMS.txt.ots",
+              "SHA256SUMS.txt.tsr",
+              "TIMESTAMP_PROOF.md",
+              "TIMESTAMP_PROOF.txt",
+              "full_mordell_lang_v3.pdf.ots",
+              "full_mordell_lang_v3.pdf.tsr"
+            ]
+          }
+        },
         {
           "orig_version": "v2",
           "version": "MV2",
@@ -112072,7 +112325,7 @@
           "earliest_utc_iso": "2026-12-23T05:17:59Z",
           "earliest_source": "GitHub",
           "date": "2026-12-23",
-          "pdf_url": "https://mathpreprints.org/SGRBI.JAYGB/v2.pdf",
+          "pdf_url": "https://zenodo.org/records/25552944/files/full_mordell_lang_v2.pdf",
           "lean4": true,
           "lean4_status": "partial",
           "lean4_url": "https://github.com/david44hello/paper_full-mordell-lang-positive-characteristic/tree/v2",
@@ -112238,24 +112491,24 @@
       ],
       "mirrors": {
         "master": {
-          "version": "MV2",
+          "version": "MV3",
           "url": "https://mathfolio.org/SGRBI.JAYGB",
           "status": "Master",
-          "pdf_url": "https://mathpreprints.org/SGRBI.JAYGB/v2.pdf"
+          "pdf_url": "https://mathpreprints.org/SGRBI.JAYGB/v3.pdf"
         },
         "zenodo": {
-          "version": "MV2",
+          "version": "MV3",
           "doi": "10.5281/zenodo.25274890",
-          "record_id": "25552944",
+          "record_id": "25767970",
           "url": "https://doi.org/10.5281/zenodo.25274890",
-          "status": "Live (MV2)"
+          "status": "Live (MV3)"
         },
         "github": {
           "repo": "david44hello/paper_full-mordell-lang-positive-characteristic",
-          "version": "MV2",
-          "tag": "v2",
+          "version": "MV3",
+          "tag": "v3",
           "url": "https://github.com/david44hello/paper_full-mordell-lang-positive-characteristic",
-          "status": "Live (MV2)"
+          "status": "Live (MV3)"
         },
         "hexagon": {
           "id": "2612.02789",
