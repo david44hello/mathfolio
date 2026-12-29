@@ -1,7 +1,7 @@
 {
   "site_name": "MathPreprints",
   "domain": "mathpreprints.org",
-  "generated_utc": "2026-12-29T08:48:19Z",
+  "generated_utc": "2026-12-29T09:08:18Z",
   "users": [
     {
       "username": "davegoel",
@@ -9,7 +9,7 @@
       "orcid": "0009-0008-7568-1943",
       "affiliation": "Independent",
       "hosting_mode": "hosted",
-      "paper_count": 600,
+      "paper_count": 602,
       "profile_path": "/u/davegoel/",
       "scholar_url": "https://scholar.google.com/citations?user=9O2t-MoAAAAJ",
       "arxiv_url": "https://arxiv.org/a/goel_d_2.html",
@@ -37,8 +37,322 @@
       "external_works": []
     }
   ],
-  "paper_count": 600,
+  "paper_count": 602,
   "papers": [
+    {
+      "master_id": "KHWRF.LSLDG",
+      "user": "davegoel",
+      "lifecycle_state": "ACTIVE",
+      "author": "Dave Goel",
+      "authors": [
+        {
+          "name": "Dave Goel",
+          "orcid": "0009-0008-7568-1943",
+          "handle": "davegoel"
+        }
+      ],
+      "orcid": "0009-0008-7568-1943",
+      "title": "Bodineau and Derrida's (2004) Additivity Principle Holds for 3D KMP Heat Flow Between Reservoirs but Fails in Periodic Tubes",
+      "abstract": "Macroscopic Fluctuation Theory assigns a cost to every rare current in a diffusive conductor. In one dimension the additivity principle of Bodineau and Derrida (2004) reduces this cost to a static minimization. We prove five variational laws in three dimensions. (1) For heat conduction in the Kipnis–Marchioro–Presutti (KMP) model, in a tube of any bounded Lipschitz cross-section between two reservoirs, additivity is exact: for every mean current and every period, the least cost over all time-periodic three-dimensional histories equals the area of the cross-section times the one-dimensional static cost. (2) In a KMP tube that is periodic along its axis and has a piecewise smooth wall, additivity fails. The least static cost of a large current $j$ is $(\\theta LD^2/c)\\ln|j|+O(1)$, where $L$ is the length, $D$ the diffusivity, $c\\rho^2$ the mobility at density $\\rho$, and $\\theta$ the smallest corner angle of the cross-section ($\\pi$ for a smooth wall). Moving droplets that shrink bring the time-dependent cost down to zero, and at constant diffusivity they do so for every mobility $c\\rho^\\alpha$ with $\\alpha>3/2$. A bounded mobility rules this out. (3) For three or more reservoirs without a driving field, and with diffusivity and mobility proportional to one tensor, we prove a nonlinear upper bound on the cost of all terminal currents together, and for bounded mobility also a lower bound. Where a covariance matrix of these currents is defined, it has a lower bound that stays positive in directions in which the scalar thermodynamic uncertainty relation gives only zero. (4) We bound from below the covariance of the dipole moment of the current in curled driving fields, and we prove two-sided bounds on the static cost of a current in anisotropic media whose diffusivity and mobility are not proportional. (5) Among planar cross-sections with insulating walls and equal area, the disk has the largest threshold current for the static linear instability across the tube. Key consequences are tested by three-dimensional Monte Carlo simulations, two-dimensional Langevin simulations, and numerical solutions of the equations. This work was done with the assistance of AI tools...",
+      "category": "Statistical Physics / Fluctuating Hydrodynamics / Macroscopic Fluctuation Theory / Mathematical Physics",
+      "discipline": "Physics & Science",
+      "latest_version": "MV1",
+      "version_count": 1,
+      "first_date": "2026-12-29T09:01:39Z",
+      "latest_date": "2026-12-29T09:01:39Z",
+      "published_date": "2026-12-29",
+      "pdf_url": "https://mathpreprints.org/KHWRF.LSLDG/v1.pdf",
+      "versions": [
+        {
+          "orig_version": "v1",
+          "version": "MV1",
+          "earliest_utc": "2026-12-29 09:01 UTC",
+          "earliest_utc_iso": "2026-12-29T09:01:39Z",
+          "earliest_source": "GitHub",
+          "date": "2026-12-29",
+          "pdf_url": "https://mathpreprints.org/KHWRF.LSLDG/v1.pdf",
+          "lean4": false,
+          "lean4_status": "none",
+          "lean4_url": "",
+          "note": "",
+          "zenodo_record_id": "25746690",
+          "zenodo_url": "https://zenodo.org/records/25746690",
+          "github_tag": "v1",
+          "github_tag_url": "https://github.com/david44hello/paper_three_dimensional_fluctuation_laws/tree/v1",
+          "hexagon_status": "NONE",
+          "palomar_id": "",
+          "platforms": {
+            "mathfolio": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://mathpreprints.org/KHWRF.LSLDG/mv1/",
+              "utc": "2026-12-29 09:06 UTC",
+              "has_pdf": true
+            },
+            "github": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://github.com/david44hello/paper_three_dimensional_fluctuation_laws/tree/v1",
+              "tag": "v1",
+              "utc": "2026-12-29 09:01 UTC"
+            },
+            "zenodo": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://zenodo.org/records/25746690",
+              "record_id": "25746690",
+              "doi": "10.5281/zenodo.25746690",
+              "version": "v1",
+              "utc": "2026-12-29 09:05 UTC"
+            },
+            "hexagon": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "version": "",
+              "utc": ""
+            },
+            "palomar": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "utc": ""
+            }
+          },
+          "version_slug": "mv1",
+          "authors": [
+            {
+              "name": "Dave Goel",
+              "orcid": "0009-0008-7568-1943",
+              "handle": "davegoel"
+            }
+          ],
+          "pdf_sha256": "0cf490f4f5210bf227dd3a6695929f5f8eda452ac9e6f15d5b4d2785640dddc6",
+          "pdf_bytes": 1025484,
+          "proofs": {
+            "has_proofs": false
+          }
+        }
+      ],
+      "mirrors": {
+        "master": {
+          "version": "MV1",
+          "url": "https://mathfolio.org/KHWRF.LSLDG",
+          "status": "Master",
+          "pdf_url": "https://mathpreprints.org/KHWRF.LSLDG/v1.pdf"
+        },
+        "zenodo": {
+          "version": "MV1",
+          "doi": "10.5281/zenodo.25746689",
+          "record_id": "25746690",
+          "url": "https://doi.org/10.5281/zenodo.25746689",
+          "status": "Live (MV1)"
+        },
+        "github": {
+          "repo": "david44hello/paper_three_dimensional_fluctuation_laws",
+          "version": "MV1",
+          "tag": "v1",
+          "url": "https://github.com/david44hello/paper_three_dimensional_fluctuation_laws",
+          "status": "Live (MV1)"
+        },
+        "hexagon": {
+          "id": "",
+          "version": "",
+          "url": "",
+          "status": "Not on Hexagon"
+        },
+        "palomar": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "arxiv": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "lean4": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "summary": "",
+          "url": ""
+        },
+        "lean": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "url": ""
+        }
+      }
+    },
+    {
+      "master_id": "FJGGR.DNVSW",
+      "user": "davegoel",
+      "lifecycle_state": "ACTIVE",
+      "author": "Dave Goel",
+      "authors": [
+        {
+          "name": "Dave Goel",
+          "orcid": "0009-0008-7568-1943",
+          "handle": "davegoel"
+        }
+      ],
+      "orcid": "0009-0008-7568-1943",
+      "title": "The First Palindromic van der Waerden Threshold for Three Reds and Thirty Blues Equals 844",
+      "abstract": "Ahmed, Kullmann and Snevily predicted the pair (844,855) for palindromic red–blue colorings avoiding three equally spaced red positions and thirty equally spaced blue positions. We determine the first coordinate, 844, by a computer-assisted exclusion at length 845. The admissible odd lengths are exactly those through 843, while all positive even lengths through 854 are admissible. We give the published lower examples and the parity reduction. We specify the finite problem at length 845 and report checks of full coverage and of all 939,854 final cases. We do not supply the proof files. Independent verification of the exclusion requires a new computation. The second coordinate remains open here. This work was done with the assistance of AI tools under the author's supervision and steer; the author takes full responsibility for all contents.",
+      "category": "Mathematics",
+      "discipline": "Mathematics",
+      "latest_version": "MV1",
+      "version_count": 1,
+      "first_date": "2026-12-29T09:01:03Z",
+      "latest_date": "2026-12-29T09:01:03Z",
+      "published_date": "2026-12-29",
+      "pdf_url": "https://mathpreprints.org/FJGGR.DNVSW/v1.pdf",
+      "versions": [
+        {
+          "orig_version": "v1",
+          "version": "MV1",
+          "earliest_utc": "2026-12-29 09:01 UTC",
+          "earliest_utc_iso": "2026-12-29T09:01:03Z",
+          "earliest_source": "GitHub",
+          "date": "2026-12-29",
+          "pdf_url": "https://mathpreprints.org/FJGGR.DNVSW/v1.pdf",
+          "lean4": false,
+          "lean4_status": "none",
+          "lean4_url": "",
+          "note": "",
+          "zenodo_record_id": "25735301",
+          "zenodo_url": "https://zenodo.org/records/25735301",
+          "github_tag": "v1",
+          "github_tag_url": "https://github.com/david44hello/paper_palindromic-van-der-waerden-3-30-threshold/tree/v1",
+          "hexagon_status": "NONE",
+          "palomar_id": "",
+          "platforms": {
+            "mathfolio": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://mathpreprints.org/FJGGR.DNVSW/mv1/",
+              "utc": "2026-12-29 09:06 UTC",
+              "has_pdf": true
+            },
+            "github": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://github.com/david44hello/paper_palindromic-van-der-waerden-3-30-threshold/tree/v1",
+              "tag": "v1",
+              "utc": "2026-12-29 09:01 UTC"
+            },
+            "zenodo": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://zenodo.org/records/25735301",
+              "record_id": "25735301",
+              "doi": "10.5281/zenodo.25735301",
+              "version": "v1",
+              "utc": "2026-12-29 09:05 UTC"
+            },
+            "hexagon": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "version": "",
+              "utc": ""
+            },
+            "palomar": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "utc": ""
+            }
+          },
+          "version_slug": "mv1",
+          "authors": [
+            {
+              "name": "Dave Goel",
+              "orcid": "0009-0008-7568-1943",
+              "handle": "davegoel"
+            }
+          ],
+          "pdf_sha256": "52e5aa2973f8abaa96d8d9b77ad0130fc6a064a921558576da1243adab3abe9e",
+          "pdf_bytes": 368809,
+          "proofs": {
+            "has_proofs": true,
+            "sha256sums_url": "https://mathpreprints.org/FJGGR.DNVSW/proofs/v1/SHA256SUMS.txt",
+            "tsr_url": "https://mathpreprints.org/FJGGR.DNVSW/proofs/v1/palindromic_vdw_3_30_threshold_v1.pdf.tsr",
+            "tsr_sums_url": "https://mathpreprints.org/FJGGR.DNVSW/proofs/v1/SHA256SUMS.txt.tsr",
+            "ots_url": "https://mathpreprints.org/FJGGR.DNVSW/proofs/v1/palindromic_vdw_3_30_threshold_v1.pdf.ots",
+            "ots_sums_url": "https://mathpreprints.org/FJGGR.DNVSW/proofs/v1/SHA256SUMS.txt.ots",
+            "proof_doc_url": "https://mathpreprints.org/FJGGR.DNVSW/proofs/v1/TIMESTAMP_PROOF.md",
+            "github_timestamps_url": "https://github.com/david44hello/paper_palindromic-van-der-waerden-3-30-threshold/tree/main/timestamps/v1",
+            "files": [
+              "SHA256SUMS.txt",
+              "SHA256SUMS.txt.ots",
+              "SHA256SUMS.txt.tsr",
+              "TIMESTAMP_PROOF.md",
+              "TIMESTAMP_PROOF.txt",
+              "palindromic_vdw_3_30_threshold_v1.pdf.ots",
+              "palindromic_vdw_3_30_threshold_v1.pdf.tsr"
+            ]
+          }
+        }
+      ],
+      "mirrors": {
+        "master": {
+          "version": "MV1",
+          "url": "https://mathfolio.org/FJGGR.DNVSW",
+          "status": "Master",
+          "pdf_url": "https://mathpreprints.org/FJGGR.DNVSW/v1.pdf"
+        },
+        "zenodo": {
+          "version": "MV1",
+          "doi": "10.5281/zenodo.25735300",
+          "record_id": "25735301",
+          "url": "https://doi.org/10.5281/zenodo.25735300",
+          "status": "Live (MV1)"
+        },
+        "github": {
+          "repo": "david44hello/paper_palindromic-van-der-waerden-3-30-threshold",
+          "version": "MV1",
+          "tag": "v1",
+          "url": "https://github.com/david44hello/paper_palindromic-van-der-waerden-3-30-threshold",
+          "status": "Live (MV1)"
+        },
+        "hexagon": {
+          "id": "",
+          "version": "",
+          "url": "",
+          "status": "Not on Hexagon"
+        },
+        "palomar": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "arxiv": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "lean4": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "summary": "",
+          "url": ""
+        },
+        "lean": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "url": ""
+        }
+      }
+    },
     {
       "master_id": "JDXDV.PJRLF",
       "user": "davegoel",
@@ -896,15 +1210,15 @@
           "earliest_source": "GitHub",
           "date": "2026-12-29",
           "pdf_url": "https://mathpreprints.org/TBWPP.PVWCV/v1.pdf",
-          "lean4": false,
-          "lean4_status": "none",
-          "lean4_url": "",
+          "lean4": true,
+          "lean4_status": "verified",
+          "lean4_url": "https://github.com/david44hello/paper_hadwiger_illumination_cube_sections/tree/v1",
           "note": "",
           "zenodo_record_id": "25739973",
           "zenodo_url": "https://zenodo.org/records/25739973",
           "github_tag": "v1",
           "github_tag_url": "https://github.com/david44hello/paper_hadwiger_illumination_cube_sections/tree/v1",
-          "hexagon_status": "NONE",
+          "hexagon_status": "QUEUED",
           "palomar_id": "",
           "platforms": {
             "mathfolio": {
@@ -932,7 +1246,7 @@
             },
             "hexagon": {
               "present": false,
-              "status": "NONE",
+              "status": "QUEUED",
               "url": "",
               "id": "",
               "version": "",
@@ -1015,17 +1329,17 @@
           "status": ""
         },
         "lean4": {
-          "status": "NONE",
-          "verified": false,
-          "label": "",
-          "summary": "",
-          "url": ""
+          "status": "VERIFIED",
+          "verified": true,
+          "label": "Lean 4",
+          "summary": "Lean 4 verified (9 checked statements)",
+          "url": "https://github.com/david44hello/paper_hadwiger_illumination_cube_sections/tree/main/lean"
         },
         "lean": {
-          "status": "NONE",
-          "verified": false,
-          "label": "",
-          "url": ""
+          "status": "VERIFIED",
+          "verified": true,
+          "label": "Lean 4 verified (9 checked statements)",
+          "url": "https://github.com/david44hello/paper_hadwiger_illumination_cube_sections/tree/main/lean"
         }
       }
     },
@@ -1894,7 +2208,7 @@
           "zenodo_url": "https://zenodo.org/records/25737133",
           "github_tag": "v1",
           "github_tag_url": "https://github.com/david44hello/paper_critical_heat_changing_shapes/tree/v1",
-          "hexagon_status": "QUEUED",
+          "hexagon_status": "MODERATION",
           "palomar_id": "",
           "platforms": {
             "mathfolio": {
@@ -1922,7 +2236,7 @@
             },
             "hexagon": {
               "present": false,
-              "status": "QUEUED",
+              "status": "MODERATION",
               "url": "",
               "id": "",
               "version": "",
@@ -2216,15 +2530,15 @@
           "earliest_source": "GitHub",
           "date": "2026-12-29",
           "pdf_url": "https://mathpreprints.org/TTBHC.CHSHD/v1.pdf",
-          "lean4": false,
-          "lean4_status": "none",
-          "lean4_url": "",
+          "lean4": true,
+          "lean4_status": "partial",
+          "lean4_url": "https://github.com/david44hello/paper_uniformly_convex_flow_blowup/tree/main/lean",
           "note": "",
           "zenodo_record_id": "25737079",
           "zenodo_url": "https://zenodo.org/records/25737079",
           "github_tag": "v1",
           "github_tag_url": "https://github.com/david44hello/paper_uniformly_convex_flow_blowup/tree/v1",
-          "hexagon_status": "NONE",
+          "hexagon_status": "QUEUED",
           "palomar_id": "",
           "platforms": {
             "mathfolio": {
@@ -2252,7 +2566,7 @@
             },
             "hexagon": {
               "present": false,
-              "status": "NONE",
+              "status": "QUEUED",
               "url": "",
               "id": "",
               "version": "",
@@ -2335,17 +2649,17 @@
           "status": ""
         },
         "lean4": {
-          "status": "NONE",
+          "status": "PARTIAL",
           "verified": false,
-          "label": "",
-          "summary": "",
-          "url": ""
+          "label": "Lean 4 (partial)",
+          "summary": "Partial Lean 4 companion (selected steps; see paper footnote)",
+          "url": "https://github.com/david44hello/paper_uniformly_convex_flow_blowup/tree/main/lean"
         },
         "lean": {
-          "status": "NONE",
+          "status": "PARTIAL",
           "verified": false,
-          "label": "",
-          "url": ""
+          "label": "Partial Lean 4 companion (selected steps; see paper footnote)",
+          "url": "https://github.com/david44hello/paper_uniformly_convex_flow_blowup/tree/main/lean"
         }
       }
     },
@@ -7286,7 +7600,7 @@
           "earliest_utc_iso": "2026-12-27T17:21:02Z",
           "earliest_source": "GitHub",
           "date": "2026-12-27",
-          "pdf_url": "https://mathpreprints.org/RHHTF.MVNTG/v1.pdf",
+          "pdf_url": "https://zenodo.org/records/25693339/files/schur_van_der_waerden_13_14_v1.pdf",
           "lean4": false,
           "lean4_status": "none",
           "lean4_url": "",
@@ -38456,16 +38770,88 @@
       ],
       "orcid": "0009-0008-7568-1943",
       "title": "Light Doping Splits the Hubbard Model into Hole-Poor and Hole-Rich Phases at Every Fixed Strong Repulsion U",
-      "abstract": "We consider the Hubbard model with nearest-neighbor hopping on the square and on the simple cubic lattice, in the ground state and in the thermodynamic limit. Emery, Kivelson and Lin argued in 1990, for the t-J model, that a lightly doped antiferromagnet separates into a phase without holes and a phase that is rich in holes. We prove for the Hubbard model at every fixed large repulsion U that there are two phases, one of which has a much smaller density of holes than the other. We do not know if this smaller density is zero. The energy per site is exactly an affine function of the doping on an interval. In units of (4/U)^(d/(d+2)), where d is 2 or 3, the lower end of this interval tends to zero as U → ∞, and the upper end tends to a constant, which is given explicitly in terms of the ground state energy of the undoped antiferromagnet. In the ground states at densities inside of this interval, on arbitrarily large coarse-graining scales and for suitable divisions into cubes, nearly all cubes have either a very small density of missing electrons, or a density at least close to the one at the upper end of the interval. Thus the segregation persists on arbitrarily large scales in the thermodynamic limit. In particular, the holes do not form drops with a fixed finite characteristic size. The result is stable under small perturbations of the Hamiltonian. In the companion papers this was proved for the t-J model, where a region without holes contains no charges at all. In the Hubbard model such a region contains virtual pairs of an empty and a doubly occupied site, every local count of the charges sees them with a small probability, and this gives an error proportional to the volume. We avoid this measurement. We never look into the interior of a region with few holes, and compare the slopes of the energy at a small and at a larger density. This work was done with the assistance of AI tools under the author's supervision and steer; the author takes full responsibility for all contents.",
+      "abstract": "We consider the Hubbard model with nearest-neighbor hopping on the square and on the simple cubic lattice, in the ground state and in the thermodynamic limit. Emery, Kivelson and Lin argued in 1990, for the t-J model, that a lightly doped antiferromagnet separates into a phase without holes and a phase that is rich in holes. We prove for the Hubbard model at every fixed large repulsion U that there are two phases, one of which has a much smaller density of holes than the other. We do not know if this smaller density is zero. The energy per site is exactly an affine function of the doping on an interval. In units of (4/U)^(d/(d+2)), where d is 2 or 3, the lower end of this interval tends to zero as U → ∞, and the upper end tends to a constant, which is given explicitly in terms of the ground state energy of the undoped antiferromagnet. In the ground states at densities inside of this interval, on arbitrarily large coarse-graining scales and for suitable divisions into cubes, nearly all cubes have either a very small density of missing electrons, or a density at least close to the one at the upper end of the interval. Thus the segregation persists on arbitrarily large scales in the thermodynamic limit. In particular, the holes do not form drops with a fixed finite characteristic size. The result is stable under small perturbations of the Hamiltonian. In the companion papers this was proved for the t-J model, where a region without holes contains no charges at all. In the Hubbard model such a region contains virtual pairs of an empty and a doubly occupied site, every local count of the charges sees them with a small probability, and this gives an error proportional to the volume. We avoid this measurement. We never look into the interior of a region with few holes, and compare the slopes of the energy at a small and at a larger density. Lean source link (when available): https://github.com/david44hello/paper_hubbard-model-exact-phase-separation/tree/main/lean This work was done with the assistance of AI tools under the author's supervision and steer; the author takes full responsibility for all contents (with machine-checked Lean 4 proofs linked where applicable).",
       "category": "Mathematics",
       "discipline": "Mathematics",
-      "latest_version": "MV1",
-      "version_count": 1,
+      "latest_version": "MV2",
+      "version_count": 2,
       "first_date": "2026-12-24T09:36:37Z",
-      "latest_date": "2026-12-24T09:36:37Z",
+      "latest_date": "2026-12-29T09:02:24Z",
       "published_date": "2026-12-24",
-      "pdf_url": "https://mathpreprints.org/DSPXW.KSXGL/v1.pdf",
+      "pdf_url": "https://mathpreprints.org/DSPXW.KSXGL/v2.pdf",
       "versions": [
+        {
+          "orig_version": "v2",
+          "version": "MV2",
+          "earliest_utc": "2026-12-29 09:02 UTC",
+          "earliest_utc_iso": "2026-12-29T09:02:24Z",
+          "earliest_source": "GitHub",
+          "date": "2026-12-29",
+          "pdf_url": "https://mathpreprints.org/DSPXW.KSXGL/v2.pdf",
+          "lean4": true,
+          "lean4_status": "verified",
+          "lean4_url": "https://github.com/david44hello/paper_hubbard-model-exact-phase-separation/tree/v2",
+          "note": "",
+          "zenodo_record_id": "25746974",
+          "zenodo_url": "https://zenodo.org/records/25746974",
+          "github_tag": "v2",
+          "github_tag_url": "https://github.com/david44hello/paper_hubbard-model-exact-phase-separation/tree/v2",
+          "hexagon_status": "QUEUED",
+          "palomar_id": "",
+          "platforms": {
+            "mathfolio": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://mathpreprints.org/DSPXW.KSXGL/mv2/",
+              "utc": "2026-12-29 09:05 UTC",
+              "has_pdf": true
+            },
+            "github": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://github.com/david44hello/paper_hubbard-model-exact-phase-separation/tree/v2",
+              "tag": "v2",
+              "utc": "2026-12-29 09:02 UTC"
+            },
+            "zenodo": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://zenodo.org/records/25746974",
+              "record_id": "25746974",
+              "doi": "10.5281/zenodo.25746974",
+              "version": "v2",
+              "utc": "2026-12-29 09:05 UTC"
+            },
+            "hexagon": {
+              "present": false,
+              "status": "QUEUED",
+              "url": "",
+              "id": "",
+              "version": "",
+              "utc": ""
+            },
+            "palomar": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "utc": ""
+            }
+          },
+          "version_slug": "mv2",
+          "authors": [
+            {
+              "name": "Dave Goel",
+              "orcid": "0009-0008-7568-1943",
+              "handle": "davegoel"
+            }
+          ],
+          "pdf_sha256": "9848af5b10b74dc11e736caa903b74370bb8dceeba56193cb19d4fe3e06db25b",
+          "pdf_bytes": 573302,
+          "proofs": {
+            "has_proofs": false
+          }
+        },
         {
           "orig_version": "v1",
           "version": "MV1",
@@ -38557,24 +38943,24 @@
       ],
       "mirrors": {
         "master": {
-          "version": "MV1",
+          "version": "MV2",
           "url": "https://mathfolio.org/DSPXW.KSXGL",
           "status": "Master",
-          "pdf_url": "https://mathpreprints.org/DSPXW.KSXGL/v1.pdf"
+          "pdf_url": "https://mathpreprints.org/DSPXW.KSXGL/v2.pdf"
         },
         "zenodo": {
-          "version": "MV1",
+          "version": "MV2",
           "doi": "10.5281/zenodo.25595982",
-          "record_id": "25595983",
+          "record_id": "25746974",
           "url": "https://doi.org/10.5281/zenodo.25595982",
-          "status": "Live (MV1)"
+          "status": "Live (MV2)"
         },
         "github": {
           "repo": "david44hello/paper_hubbard-model-exact-phase-separation",
-          "version": "MV1",
-          "tag": "v1",
+          "version": "MV2",
+          "tag": "v2",
           "url": "https://github.com/david44hello/paper_hubbard-model-exact-phase-separation",
-          "status": "Live (MV1)"
+          "status": "Live (MV2)"
         },
         "hexagon": {
           "id": "",
@@ -38593,17 +38979,17 @@
           "status": ""
         },
         "lean4": {
-          "status": "NONE",
-          "verified": false,
-          "label": "",
-          "summary": "",
-          "url": ""
+          "status": "VERIFIED",
+          "verified": true,
+          "label": "Lean 4",
+          "summary": "Lean 4 verified (4 checked statements)",
+          "url": "https://github.com/david44hello/paper_hubbard-model-exact-phase-separation"
         },
         "lean": {
-          "status": "NONE",
-          "verified": false,
-          "label": "",
-          "url": ""
+          "status": "VERIFIED",
+          "verified": true,
+          "label": "Lean 4 verified (4 checked statements)",
+          "url": "https://github.com/david44hello/paper_hubbard-model-exact-phase-separation"
         }
       }
     },
