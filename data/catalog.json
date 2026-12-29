@@ -1,7 +1,7 @@
 {
   "site_name": "MathPreprints",
   "domain": "mathpreprints.org",
-  "generated_utc": "2026-12-29T03:18:08Z",
+  "generated_utc": "2026-12-29T03:26:19Z",
   "users": [
     {
       "username": "davegoel",
@@ -9,7 +9,7 @@
       "orcid": "0009-0008-7568-1943",
       "affiliation": "Independent",
       "hosting_mode": "hosted",
-      "paper_count": 584,
+      "paper_count": 586,
       "profile_path": "/u/davegoel/",
       "scholar_url": "https://scholar.google.com/citations?user=9O2t-MoAAAAJ",
       "arxiv_url": "https://arxiv.org/a/goel_d_2.html",
@@ -37,8 +37,322 @@
       "external_works": []
     }
   ],
-  "paper_count": 584,
+  "paper_count": 586,
   "papers": [
+    {
+      "master_id": "PRDFK.MBCSN",
+      "user": "davegoel",
+      "lifecycle_state": "ACTIVE",
+      "author": "Dave Goel",
+      "authors": [
+        {
+          "name": "Dave Goel",
+          "orcid": "0009-0008-7568-1943",
+          "handle": "davegoel"
+        }
+      ],
+      "orcid": "0009-0008-7568-1943",
+      "title": "Stein's (1979) Weighted Bochner–Riesz Conjecture Is False for Small Orders in Every Dimension Above One",
+      "abstract": "In 1979 Stein asked whether the ball multiplier and the Bochner–Riesz means $S^\\delta$, defined by $\\widehat{S^\\delta f}(\\xi)=(1-|\\xi|^2)_+^\\delta\\,\\widehat f(\\xi)$, satisfy the weighted inequality $\\int|S^\\delta f|^2w\\lesssim\\int|f|^2Mw$ for all weights $w\\ge0$, where $Mw(x)$ is the supremum of the averages of $w$ over all line segments centered at $x$. We prove that in every dimension $n\\ge2$ this inequality is false for all sufficiently small orders $\\delta\\ge0$, and that it fails by a power of the scale. For the ball multiplier ($\\delta=0$) Zhang (2026) obtained a logarithmic loss, and left the problem for positive orders open. More precisely, there is an absolute constant $\\alpha_0\\in(0,1/2]$ such that for $0\\le\\delta<\\alpha_0/6$ and every large $R$ there are nonzero smooth functions $f$ and $w\\ge0$, supported in the ball of radius $R$, for which the left side is at least $c(n,\\delta)\\,R^{(\\alpha_0-6\\delta)/6}$ times the integral on the right. The constant $\\alpha_0$ comes from an arithmetic construction of Cairo, Fenves, Kovač, Oliveira, Zakharov, and Zhang (2026), the only external input of the proof. The inequality remains false when $Mw$ is replaced by $(M(w^s))^{1/s}$ with $s>1$ close to $1$, whereas for $\\delta=0$ and every $s>1$ it is true in dimension one and for the multipliers of convex polytopes. A power loss also occurs for the multiplier of every measurable set that agrees locally with one side of a $C^{2,\\beta}$ graph, $0<\\beta\\le1$, whose second fundamental form is nonzero at some point, and for the Bochner–Riesz multipliers of small order of every compact convex body that contains the origin in its interior and has such a boundary patch. This work was done with the assistance of AI tools under the author's supervision and steer; the author takes full responsibility for all contents.",
+      "category": "Mathematics",
+      "discipline": "Mathematics",
+      "latest_version": "MV1",
+      "version_count": 1,
+      "first_date": "2026-12-29T03:17:33Z",
+      "latest_date": "2026-12-29T03:17:33Z",
+      "published_date": "2026-12-29",
+      "pdf_url": "https://mathpreprints.org/PRDFK.MBCSN/v1.pdf",
+      "versions": [
+        {
+          "orig_version": "v1",
+          "version": "MV1",
+          "earliest_utc": "2026-12-29 03:17 UTC",
+          "earliest_utc_iso": "2026-12-29T03:17:33Z",
+          "earliest_source": "GitHub",
+          "date": "2026-12-29",
+          "pdf_url": "https://mathpreprints.org/PRDFK.MBCSN/v1.pdf",
+          "lean4": false,
+          "lean4_status": "none",
+          "lean4_url": "",
+          "note": "",
+          "zenodo_record_id": "25736694",
+          "zenodo_url": "https://zenodo.org/records/25736694",
+          "github_tag": "v1",
+          "github_tag_url": "https://github.com/david44hello/paper_stein_weighted_bochner_riesz/tree/v1",
+          "hexagon_status": "NONE",
+          "palomar_id": "",
+          "platforms": {
+            "mathfolio": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://mathpreprints.org/PRDFK.MBCSN/mv1/",
+              "utc": "2026-12-29 03:24 UTC",
+              "has_pdf": true
+            },
+            "github": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://github.com/david44hello/paper_stein_weighted_bochner_riesz/tree/v1",
+              "tag": "v1",
+              "utc": "2026-12-29 03:17 UTC"
+            },
+            "zenodo": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://zenodo.org/records/25736694",
+              "record_id": "25736694",
+              "doi": "10.5281/zenodo.25736694",
+              "version": "v1",
+              "utc": "2026-12-29 03:23 UTC"
+            },
+            "hexagon": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "version": "",
+              "utc": ""
+            },
+            "palomar": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "utc": ""
+            }
+          },
+          "version_slug": "mv1",
+          "authors": [
+            {
+              "name": "Dave Goel",
+              "orcid": "0009-0008-7568-1943",
+              "handle": "davegoel"
+            }
+          ],
+          "pdf_sha256": "b55eb6a67010ff45f88624077ee8fd32e1e327f9b64392daa884bb9a5923a0ac",
+          "pdf_bytes": 566730,
+          "proofs": {
+            "has_proofs": false
+          }
+        }
+      ],
+      "mirrors": {
+        "master": {
+          "version": "MV1",
+          "url": "https://mathfolio.org/PRDFK.MBCSN",
+          "status": "Master",
+          "pdf_url": "https://mathpreprints.org/PRDFK.MBCSN/v1.pdf"
+        },
+        "zenodo": {
+          "version": "MV1",
+          "doi": "10.5281/zenodo.25736693",
+          "record_id": "25736694",
+          "url": "https://doi.org/10.5281/zenodo.25736693",
+          "status": "Live (MV1)"
+        },
+        "github": {
+          "repo": "david44hello/paper_stein_weighted_bochner_riesz",
+          "version": "MV1",
+          "tag": "v1",
+          "url": "https://github.com/david44hello/paper_stein_weighted_bochner_riesz",
+          "status": "Live (MV1)"
+        },
+        "hexagon": {
+          "id": "",
+          "version": "",
+          "url": "",
+          "status": "Not on Hexagon"
+        },
+        "palomar": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "arxiv": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "lean4": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "summary": "",
+          "url": ""
+        },
+        "lean": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "url": ""
+        }
+      }
+    },
+    {
+      "master_id": "GQHGZ.NHFRC",
+      "user": "davegoel",
+      "lifecycle_state": "ACTIVE",
+      "author": "Dave Goel",
+      "authors": [
+        {
+          "name": "Dave Goel",
+          "orcid": "0009-0008-7568-1943",
+          "handle": "davegoel"
+        }
+      ],
+      "orcid": "0009-0008-7568-1943",
+      "title": "Hilbert's (1900) Sixth Problem Past Shock Formation: Reversible Hard Spheres Yield Planar Euler Shocks of Small Variation",
+      "abstract": "Hilbert's sixth problem asks for the laws of gas dynamics from the mechanics of colliding particles. For compressible gases, the derivation of Deng, Hani and Ma (2025) from Newtonian hard spheres holds as long as the Euler flow is smooth, before the first shock forms. We carry it past shock formation, for planar flows near a constant state with small total variation. From deterministic hard spheres in three dimensions with random initial data, in a joint Boltzmann–Grad and small Knudsen number limit, we obtain entropy solutions of the one-dimensional full compressible Euler equations, including shocks that form from smooth compressions, interacting shocks and contact discontinuities, and localized Riemann problems. The result holds at a fixed small variation on periodic boxes whose side grows in proportion to the time $T$, and on the unit torus up to any finite $T$ if the variation is at most a small constant divided by $1+T$. We prove propagation of chaos across shocks for any fixed number of particles, and convergence in probability of the empirical mass, momentum and energy at each time. The particle dynamics is reversible in time. Nevertheless, on fixed boxes and time intervals the balance of the Boltzmann entropy of the truncated or coarse-grained one-particle density converges, in the sense of distributions, to the entropy produced by the Euler shocks plus an atom at time zero from the relaxation of non-equilibrium data. The proof rests on two recent preprints, the long-time Boltzmann–Grad theorem of Deng, Hani and Ma on the torus and the Boltzmann-to-Euler theory of Chen and Kim (2026) on the whole line, where a perturbed constant state has infinite mass. We connect them by a periodic Boltzmann theory with pointwise Gaussian bounds. This work was done with the assistance of AI tools under the author's supervision and steer; the author takes full responsibility for all contents.",
+      "category": "Mathematics",
+      "discipline": "Mathematics",
+      "latest_version": "MV1",
+      "version_count": 1,
+      "first_date": "2026-12-29T03:12:42Z",
+      "latest_date": "2026-12-29T03:12:42Z",
+      "published_date": "2026-12-29",
+      "pdf_url": "https://mathpreprints.org/GQHGZ.NHFRC/v1.pdf",
+      "versions": [
+        {
+          "orig_version": "v1",
+          "version": "MV1",
+          "earliest_utc": "2026-12-29 03:12 UTC",
+          "earliest_utc_iso": "2026-12-29T03:12:42Z",
+          "earliest_source": "GitHub",
+          "date": "2026-12-29",
+          "pdf_url": "https://mathpreprints.org/GQHGZ.NHFRC/v1.pdf",
+          "lean4": false,
+          "lean4_status": "none",
+          "lean4_url": "",
+          "note": "",
+          "zenodo_record_id": "25736539",
+          "zenodo_url": "https://zenodo.org/records/25736539",
+          "github_tag": "v1",
+          "github_tag_url": "https://github.com/david44hello/paper_hard_spheres_euler_shocks/tree/v1",
+          "hexagon_status": "NONE",
+          "palomar_id": "",
+          "platforms": {
+            "mathfolio": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://mathpreprints.org/GQHGZ.NHFRC/mv1/",
+              "utc": "2026-12-29 03:24 UTC",
+              "has_pdf": true
+            },
+            "github": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://github.com/david44hello/paper_hard_spheres_euler_shocks/tree/v1",
+              "tag": "v1",
+              "utc": "2026-12-29 03:12 UTC"
+            },
+            "zenodo": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://zenodo.org/records/25736539",
+              "record_id": "25736539",
+              "doi": "10.5281/zenodo.25736539",
+              "version": "v1",
+              "utc": "2026-12-29 03:17 UTC"
+            },
+            "hexagon": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "version": "",
+              "utc": ""
+            },
+            "palomar": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "utc": ""
+            }
+          },
+          "version_slug": "mv1",
+          "authors": [
+            {
+              "name": "Dave Goel",
+              "orcid": "0009-0008-7568-1943",
+              "handle": "davegoel"
+            }
+          ],
+          "pdf_sha256": "354210f0b5a0153aca9fe0c3eeb2955d8d4317fcd7e37b3d7734dbf80db9637e",
+          "pdf_bytes": 842532,
+          "proofs": {
+            "has_proofs": true,
+            "sha256sums_url": "https://mathpreprints.org/GQHGZ.NHFRC/proofs/v1/SHA256SUMS.txt",
+            "tsr_url": "https://mathpreprints.org/GQHGZ.NHFRC/proofs/v1/hard_spheres_euler_shocks_v1.pdf.tsr",
+            "tsr_sums_url": "https://mathpreprints.org/GQHGZ.NHFRC/proofs/v1/SHA256SUMS.txt.tsr",
+            "ots_url": "https://mathpreprints.org/GQHGZ.NHFRC/proofs/v1/hard_spheres_euler_shocks_v1.pdf.ots",
+            "ots_sums_url": "https://mathpreprints.org/GQHGZ.NHFRC/proofs/v1/SHA256SUMS.txt.ots",
+            "proof_doc_url": "https://mathpreprints.org/GQHGZ.NHFRC/proofs/v1/TIMESTAMP_PROOF.md",
+            "github_timestamps_url": "https://github.com/david44hello/paper_hard_spheres_euler_shocks/tree/main/timestamps/v1",
+            "files": [
+              "SHA256SUMS.txt",
+              "SHA256SUMS.txt.ots",
+              "SHA256SUMS.txt.tsr",
+              "TIMESTAMP_PROOF.md",
+              "TIMESTAMP_PROOF.txt",
+              "hard_spheres_euler_shocks_v1.pdf.ots",
+              "hard_spheres_euler_shocks_v1.pdf.tsr"
+            ]
+          }
+        }
+      ],
+      "mirrors": {
+        "master": {
+          "version": "MV1",
+          "url": "https://mathfolio.org/GQHGZ.NHFRC",
+          "status": "Master",
+          "pdf_url": "https://mathpreprints.org/GQHGZ.NHFRC/v1.pdf"
+        },
+        "zenodo": {
+          "version": "MV1",
+          "doi": "10.5281/zenodo.25736537",
+          "record_id": "25736539",
+          "url": "https://doi.org/10.5281/zenodo.25736537",
+          "status": "Live (MV1)"
+        },
+        "github": {
+          "repo": "david44hello/paper_hard_spheres_euler_shocks",
+          "version": "MV1",
+          "tag": "v1",
+          "url": "https://github.com/david44hello/paper_hard_spheres_euler_shocks",
+          "status": "Live (MV1)"
+        },
+        "hexagon": {
+          "id": "",
+          "version": "",
+          "url": "",
+          "status": "Not on Hexagon"
+        },
+        "palomar": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "arxiv": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "lean4": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "summary": "",
+          "url": ""
+        },
+        "lean": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "url": ""
+        }
+      }
+    },
     {
       "master_id": "NLRQN.WPRTP",
       "user": "davegoel",
