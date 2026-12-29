@@ -1,7 +1,7 @@
 {
   "site_name": "MathPreprints",
   "domain": "mathpreprints.org",
-  "generated_utc": "2026-12-29T09:59:05Z",
+  "generated_utc": "2026-12-29T10:09:33Z",
   "users": [
     {
       "username": "davegoel",
@@ -9,7 +9,7 @@
       "orcid": "0009-0008-7568-1943",
       "affiliation": "Independent",
       "hosting_mode": "hosted",
-      "paper_count": 606,
+      "paper_count": 607,
       "profile_path": "/u/davegoel/",
       "scholar_url": "https://scholar.google.com/citations?user=9O2t-MoAAAAJ",
       "arxiv_url": "https://arxiv.org/a/goel_d_2.html",
@@ -37,8 +37,173 @@
       "external_works": []
     }
   ],
-  "paper_count": 606,
+  "paper_count": 607,
   "papers": [
+    {
+      "master_id": "FBVBS.ZGDXT",
+      "user": "davegoel",
+      "lifecycle_state": "ACTIVE",
+      "author": "Dave Goel",
+      "authors": [
+        {
+          "name": "Dave Goel",
+          "orcid": "0009-0008-7568-1943",
+          "handle": "davegoel"
+        }
+      ],
+      "orcid": "0009-0008-7568-1943",
+      "title": "Reynolds' (1886) Lubrication Theory Caps Load for Every Bearing Shape but Sets No Universal Friction Floor",
+      "abstract": "A thin film of liquid or gas carries the load in bearings, seals, and joints. We prove five laws for such films that hold for every pad shape and every surface texture in their class, for all weak solutions that exist. A pad of area A stands above a surface that slides at speed U; the fluid has reference viscosity η₀; the film has smallest thickness h_min and ratio r of largest to smallest thickness. (1) An exact identity places the gradient of the reduced pressure on a sphere in a weighted Hilbert space, for liquids and gases, for pressure-dependent viscosity, and with mass-conserving cavitation. It gives the sharp ceiling η₀ U² A / (3 h_min) for the dissipation of the reduced pressure, and ratios r above 4 do not raise this ceiling. (2) The load of the reduced pressure is at most (2π)^(−1/2) η₀ U A^(3/2) / h_min². For constant viscosity, (1) and (2) bound the physical dissipation by pressure-driven flow and the physical load. (3) For constant viscosity and a full film, the friction F and the load W > 0 satisfy F² / (η₀ U √A W) ≥ c(r) with an explicit c(r) that decays like 8.187/r. The order 1/r is sharp, by explicit textures on a disk and in one dimension. So in Reynolds' theory no positive constant bounds this friction number from below for all textures. (4) In three-dimensional Stokes flow driven by shear over a periodic texture, even infinitely deep pockets that do not widen below their openings add at most the slip length φ w / (4√3) for transverse grooves of width w, and φ D / 8 for circular dimples of diameter D, where φ is the area fraction of the openings. (5) For elastic surfaces and Barus viscosity we bound the smallest film thickness from above in terms of the area that carries high pressure. For nonnegative excess pressure we bound the elastic deflection from below by the load. We also bound the squeeze force in three-dimensional Stokes flow at any finite slope of the gap. Numerical solutions in 104 multidimensional cases agree with selected statements of all five laws, and we compare selected bounds with four experimental data sets under stated modeling assumptions. This work was done with the assistance of AI tools under the author's...",
+      "category": "Fluid Mechanics / Continuum Mechanics / Tribology / Mathematical Physics",
+      "discipline": "Physics & Science",
+      "latest_version": "MV1",
+      "version_count": 1,
+      "first_date": "2026-12-29T10:01:22Z",
+      "latest_date": "2026-12-29T10:01:22Z",
+      "published_date": "2026-12-29",
+      "pdf_url": "https://mathpreprints.org/FBVBS.ZGDXT/v1.pdf",
+      "versions": [
+        {
+          "orig_version": "v1",
+          "version": "MV1",
+          "earliest_utc": "2026-12-29 10:01 UTC",
+          "earliest_utc_iso": "2026-12-29T10:01:22Z",
+          "earliest_source": "GitHub",
+          "date": "2026-12-29",
+          "pdf_url": "https://mathpreprints.org/FBVBS.ZGDXT/v1.pdf",
+          "lean4": true,
+          "lean4_status": "partial",
+          "lean4_url": "https://github.com/david44hello/paper_lubrication_shape_independent_laws/tree/v1",
+          "note": "",
+          "zenodo_record_id": "25747842",
+          "zenodo_url": "https://zenodo.org/records/25747842",
+          "github_tag": "v1",
+          "github_tag_url": "https://github.com/david44hello/paper_lubrication_shape_independent_laws/tree/v1",
+          "hexagon_status": "NONE",
+          "palomar_id": "",
+          "platforms": {
+            "mathfolio": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://mathpreprints.org/FBVBS.ZGDXT/mv1/",
+              "utc": "2026-12-29 10:08 UTC",
+              "has_pdf": true
+            },
+            "github": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://github.com/david44hello/paper_lubrication_shape_independent_laws/tree/v1",
+              "tag": "v1",
+              "utc": "2026-12-29 10:01 UTC"
+            },
+            "zenodo": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://zenodo.org/records/25747842",
+              "record_id": "25747842",
+              "doi": "10.5281/zenodo.25747842",
+              "version": "v1",
+              "utc": "2026-12-29 10:05 UTC"
+            },
+            "hexagon": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "version": "",
+              "utc": ""
+            },
+            "palomar": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "utc": ""
+            }
+          },
+          "version_slug": "mv1",
+          "authors": [
+            {
+              "name": "Dave Goel",
+              "orcid": "0009-0008-7568-1943",
+              "handle": "davegoel"
+            }
+          ],
+          "pdf_sha256": "932949c252f2a43a0d91bed1dbac434ba00e6167f4ddfcd7a7934a7aa41ea9b7",
+          "pdf_bytes": 1039365,
+          "proofs": {
+            "has_proofs": true,
+            "sha256sums_url": "https://mathpreprints.org/FBVBS.ZGDXT/proofs/v1/SHA256SUMS.txt",
+            "tsr_url": "https://mathpreprints.org/FBVBS.ZGDXT/proofs/v1/lubrication_shape_independent_laws_v1.pdf.tsr",
+            "tsr_sums_url": "https://mathpreprints.org/FBVBS.ZGDXT/proofs/v1/SHA256SUMS.txt.tsr",
+            "ots_url": "https://mathpreprints.org/FBVBS.ZGDXT/proofs/v1/lubrication_shape_independent_laws_v1.pdf.ots",
+            "ots_sums_url": "https://mathpreprints.org/FBVBS.ZGDXT/proofs/v1/SHA256SUMS.txt.ots",
+            "proof_doc_url": "https://mathpreprints.org/FBVBS.ZGDXT/proofs/v1/TIMESTAMP_PROOF.md",
+            "github_timestamps_url": "https://github.com/david44hello/paper_lubrication_shape_independent_laws/tree/main/timestamps/v1",
+            "files": [
+              "SHA256SUMS.txt",
+              "SHA256SUMS.txt.ots",
+              "SHA256SUMS.txt.tsr",
+              "TIMESTAMP_PROOF.md",
+              "TIMESTAMP_PROOF.txt",
+              "lubrication_shape_independent_laws_v1.pdf.ots",
+              "lubrication_shape_independent_laws_v1.pdf.tsr"
+            ]
+          }
+        }
+      ],
+      "mirrors": {
+        "master": {
+          "version": "MV1",
+          "url": "https://mathfolio.org/FBVBS.ZGDXT",
+          "status": "Master",
+          "pdf_url": "https://mathpreprints.org/FBVBS.ZGDXT/v1.pdf"
+        },
+        "zenodo": {
+          "version": "MV1",
+          "doi": "10.5281/zenodo.25747841",
+          "record_id": "25747842",
+          "url": "https://doi.org/10.5281/zenodo.25747841",
+          "status": "Live (MV1)"
+        },
+        "github": {
+          "repo": "david44hello/paper_lubrication_shape_independent_laws",
+          "version": "MV1",
+          "tag": "v1",
+          "url": "https://github.com/david44hello/paper_lubrication_shape_independent_laws",
+          "status": "Live (MV1)"
+        },
+        "hexagon": {
+          "id": "",
+          "version": "",
+          "url": "",
+          "status": "Not on Hexagon"
+        },
+        "palomar": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "arxiv": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "lean4": {
+          "status": "PARTIAL",
+          "verified": false,
+          "label": "Lean 4 (partial)",
+          "summary": "Partial Lean 4 companion (selected steps; see paper footnote)",
+          "url": "https://github.com/david44hello/paper_lubrication_shape_independent_laws"
+        },
+        "lean": {
+          "status": "PARTIAL",
+          "verified": false,
+          "label": "Partial Lean 4 companion (selected steps; see paper footnote)",
+          "url": "https://github.com/david44hello/paper_lubrication_shape_independent_laws"
+        }
+      }
+    },
     {
       "master_id": "JTZGT.XPXVH",
       "user": "davegoel",
@@ -21970,7 +22135,7 @@
           "earliest_utc_iso": "2026-12-26T06:18:13Z",
           "earliest_source": "GitHub",
           "date": "2026-12-26",
-          "pdf_url": "https://mathpreprints.org/HVSQF.DQGGK/v1.pdf",
+          "pdf_url": "https://zenodo.org/records/25649160/files/weighted_extremal_metrics_kahler_classes_v1.pdf",
           "lean4": false,
           "lean4_status": "none",
           "lean4_url": "",
