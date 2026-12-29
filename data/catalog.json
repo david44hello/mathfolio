@@ -1,7 +1,7 @@
 {
   "site_name": "MathPreprints",
   "domain": "mathpreprints.org",
-  "generated_utc": "2026-12-29T17:49:57Z",
+  "generated_utc": "2026-12-29T17:56:19Z",
   "users": [
     {
       "username": "davegoel",
@@ -9,7 +9,7 @@
       "orcid": "0009-0008-7568-1943",
       "affiliation": "Independent",
       "hosting_mode": "hosted",
-      "paper_count": 622,
+      "paper_count": 623,
       "profile_path": "/u/davegoel/",
       "scholar_url": "https://scholar.google.com/citations?user=9O2t-MoAAAAJ",
       "arxiv_url": "https://arxiv.org/a/goel_d_2.html",
@@ -37,8 +37,173 @@
       "external_works": []
     }
   ],
-  "paper_count": 622,
+  "paper_count": 623,
   "papers": [
+    {
+      "master_id": "SZVTR.FMLKG",
+      "user": "davegoel",
+      "lifecycle_state": "ACTIVE",
+      "author": "Dave Goel",
+      "authors": [
+        {
+          "name": "Dave Goel",
+          "orcid": "0009-0008-7568-1943",
+          "handle": "davegoel"
+        }
+      ],
+      "orcid": "0009-0008-7568-1943",
+      "title": "Graph Coloring Proves Hadwiger's (1957) Illumination Conjecture for New Classes of Convex Bodies",
+      "abstract": "Hadwiger's illumination conjecture says that the boundary of every convex body in ℝ^d can be illuminated by at most 2^d directions, and that only parallelotopes need all 2^d. We prove it for classes of convex bodies that have a projection onto an n-polytope B with at most 2^n vertices, where the kernel of the projection has dimension two or three. The conditions concern the fibers over the vertices of B and the outward normals over the rest of B. If the directions at each vertex of B have to do their work alone, then these normals, restricted to the kernel, may fill arcs of length less than 90° in dimension two and, if for example the fibers over the vertices are parallelepipeds, caps of radius less than arcsin(√(3/7)) in dimension three. We let the directions at neighboring vertices work together, and we determine how much is gained. In the worst case, the answer depends on the chromatic number q of the graph of B. For planar kernels there is a gain for all graphs of chromatic number q if all angles of the fibers over the vertices are larger than a critical angle. This angle is 0°, 45° and 54° for q = 2, 3, 5 and 60° for all q ≥ 6. For q = 4 it lies between 45° and 360°/7. For three-dimensional kernels and such parallelepipeds there is always a gain. Its worst case has order q^(-4), and for complete graphs the order is q^(-2). We also construct polytopes for which this method cannot give more, although few directions illuminate them, and we treat kernels of high dimension. The conjecture remains open in general. This work was done with the assistance of AI tools under the author's supervision and steer; the author takes full responsibility for all contents.",
+      "category": "Mathematics",
+      "discipline": "Mathematics",
+      "latest_version": "MV1",
+      "version_count": 1,
+      "first_date": "2026-12-29T17:46:44Z",
+      "latest_date": "2026-12-29T17:46:44Z",
+      "published_date": "2026-12-29",
+      "pdf_url": "https://mathpreprints.org/SZVTR.FMLKG/v1.pdf",
+      "versions": [
+        {
+          "orig_version": "v1",
+          "version": "MV1",
+          "earliest_utc": "2026-12-29 17:46 UTC",
+          "earliest_utc_iso": "2026-12-29T17:46:44Z",
+          "earliest_source": "GitHub",
+          "date": "2026-12-29",
+          "pdf_url": "https://mathpreprints.org/SZVTR.FMLKG/v1.pdf",
+          "lean4": false,
+          "lean4_status": "none",
+          "lean4_url": "",
+          "note": "",
+          "zenodo_record_id": "25763964",
+          "zenodo_url": "https://zenodo.org/records/25763964",
+          "github_tag": "v1",
+          "github_tag_url": "https://github.com/david44hello/paper_hadwiger_illumination_chromatic_number/tree/v1",
+          "hexagon_status": "NONE",
+          "palomar_id": "",
+          "platforms": {
+            "mathfolio": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://mathpreprints.org/SZVTR.FMLKG/mv1/",
+              "utc": "2026-12-29 17:53 UTC",
+              "has_pdf": true
+            },
+            "github": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://github.com/david44hello/paper_hadwiger_illumination_chromatic_number/tree/v1",
+              "tag": "v1",
+              "utc": "2026-12-29 17:46 UTC"
+            },
+            "zenodo": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://zenodo.org/records/25763964",
+              "record_id": "25763964",
+              "doi": "10.5281/zenodo.25763964",
+              "version": "v1",
+              "utc": "2026-12-29 17:50 UTC"
+            },
+            "hexagon": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "version": "",
+              "utc": ""
+            },
+            "palomar": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "utc": ""
+            }
+          },
+          "version_slug": "mv1",
+          "authors": [
+            {
+              "name": "Dave Goel",
+              "orcid": "0009-0008-7568-1943",
+              "handle": "davegoel"
+            }
+          ],
+          "pdf_sha256": "13a25cb493574c7795878a43632c32b5df4cd49cc660c61b28aa7077189d60fb",
+          "pdf_bytes": 1032402,
+          "proofs": {
+            "has_proofs": true,
+            "sha256sums_url": "https://mathpreprints.org/SZVTR.FMLKG/proofs/v1/SHA256SUMS.txt",
+            "tsr_url": "https://mathpreprints.org/SZVTR.FMLKG/proofs/v1/hadwiger_illumination_chromatic_number_v1.pdf.tsr",
+            "tsr_sums_url": "https://mathpreprints.org/SZVTR.FMLKG/proofs/v1/SHA256SUMS.txt.tsr",
+            "ots_url": "https://mathpreprints.org/SZVTR.FMLKG/proofs/v1/hadwiger_illumination_chromatic_number_v1.pdf.ots",
+            "ots_sums_url": "https://mathpreprints.org/SZVTR.FMLKG/proofs/v1/SHA256SUMS.txt.ots",
+            "proof_doc_url": "https://mathpreprints.org/SZVTR.FMLKG/proofs/v1/TIMESTAMP_PROOF.md",
+            "github_timestamps_url": "https://github.com/david44hello/paper_hadwiger_illumination_chromatic_number/tree/main/timestamps/v1",
+            "files": [
+              "SHA256SUMS.txt",
+              "SHA256SUMS.txt.ots",
+              "SHA256SUMS.txt.tsr",
+              "TIMESTAMP_PROOF.md",
+              "TIMESTAMP_PROOF.txt",
+              "hadwiger_illumination_chromatic_number_v1.pdf.ots",
+              "hadwiger_illumination_chromatic_number_v1.pdf.tsr"
+            ]
+          }
+        }
+      ],
+      "mirrors": {
+        "master": {
+          "version": "MV1",
+          "url": "https://mathfolio.org/SZVTR.FMLKG",
+          "status": "Master",
+          "pdf_url": "https://mathpreprints.org/SZVTR.FMLKG/v1.pdf"
+        },
+        "zenodo": {
+          "version": "MV1",
+          "doi": "10.5281/zenodo.25763963",
+          "record_id": "25763964",
+          "url": "https://doi.org/10.5281/zenodo.25763963",
+          "status": "Live (MV1)"
+        },
+        "github": {
+          "repo": "david44hello/paper_hadwiger_illumination_chromatic_number",
+          "version": "MV1",
+          "tag": "v1",
+          "url": "https://github.com/david44hello/paper_hadwiger_illumination_chromatic_number",
+          "status": "Live (MV1)"
+        },
+        "hexagon": {
+          "id": "",
+          "version": "",
+          "url": "",
+          "status": "Not on Hexagon"
+        },
+        "palomar": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "arxiv": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "lean4": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "summary": "",
+          "url": ""
+        },
+        "lean": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "url": ""
+        }
+      }
+    },
     {
       "master_id": "DBZZM.MMWCZ",
       "user": "davegoel",
@@ -14474,16 +14639,88 @@
       ],
       "orcid": "0009-0008-7568-1943",
       "title": "A Nearly Uniform Cube Projection Carries the Sharp Slicing Bound from the Sections to the Whole Symmetric Convex Body",
-      "abstract": "The entropy form of the sharp slicing conjecture for symmetric convex bodies states that the gap G(Z) = 2h(Z) − n log 12 − log det Cov(Z) is never negative when the random vector Z in ℝ^n has an even log-concave density, where h is the differential entropy. The gap is zero for the uniform law on a cube. We split Z = (X, Y) and compare its gap with the gap of X plus the average gap of the conditional laws of Y given X. The difference between this sum and G(Z) is a nonnegative loss. It equals the log determinant of the covariance left after linear regression of Y on X minus the mean log determinant of the conditional covariance of Y given X. Suppose that X is supported on a cube, with density ρ relative to the uniform probability there, and let ε be the uniform mean of log ρ minus its infimum over the interior of the cube. We prove that for 0 0 and C do not depend on the dimensions of X and Y. The order of this bound is best possible already for densities in the plane. It follows that the gap of Z is at least the average conditional gap, and strictly larger unless X is uniform and Y − LX is independent of X for some linear map L. The conditional laws need not be symmetric, and their gaps may be negative. For uniform laws on centrally symmetric convex bodies with such a projection we also obtain linear stability, when the sections are products of planar convex bodies and ellipsoids in fixed complementary subspaces. The gap minus that of the corresponding product P of a cube and Euclidean balls is then at least an absolute constant times the total variation distance to the uniform laws on linear images of P. The planar factors need not be centrally symmetric. The conjecture remains open in general. This work was done with the assistance of AI tools under the author's supervision and steer; the author takes full responsibility for all contents.",
+      "abstract": "The entropy form of the sharp slicing conjecture for symmetric convex bodies states that the gap G(Z) = 2h(Z) − n log 12 − log det Cov(Z) is never negative when the random vector Z in ℝ^n has an even log-concave density, where h is the differential entropy. The gap is zero for the uniform law on a cube. We split Z = (X, Y) and compare its gap with the gap of X plus the average gap of the conditional laws of Y given X. The difference between this sum and G(Z) is a nonnegative loss. It equals the log determinant of the covariance left after linear regression of Y on X minus the mean log determinant of the conditional covariance of Y given X. Suppose that X is supported on a cube, with density ρ relative to the uniform probability there, and let ε be the uniform mean of log ρ minus its infimum over the interior of the cube. We prove that for 0 < ε ≤ ε_* the loss is at most C ε log^4(2/ε) G(X), where the constants ε_* > 0 and C do not depend on the dimensions of X and Y. The order of this bound is best possible already for densities in the plane. It follows that the gap of Z is at least the average conditional gap, and strictly larger unless X is uniform and Y − LX is independent of X for some linear map L. The conditional laws need not be symmetric, and their gaps may be negative. For uniform laws on centrally symmetric convex bodies with such a projection we also obtain linear stability, when the sections are products of planar convex bodies and ellipsoids in fixed complementary subspaces. The gap minus that of the corresponding product P of a cube and Euclidean balls is then at least an absolute constant times the total variation distance to the uniform laws on linear images of P. The planar factors need not be centrally symmetric. The conjecture remains open in general. Lean source link (when available): https://github.com/david44hello/paper_nearly_uniform_cube_marginal/tree/main/lean This work was done with the assistance of AI tools under the author's supervision and steer; the author takes full responsibility for all contents (with machine-checked Lean 4 proofs linked where applicable).",
       "category": "Mathematics",
       "discipline": "Mathematics",
-      "latest_version": "MV1",
-      "version_count": 1,
+      "latest_version": "MV2",
+      "version_count": 2,
       "first_date": "2026-12-27T04:24:15Z",
-      "latest_date": "2026-12-27T04:24:15Z",
+      "latest_date": "2026-12-29T17:47:19Z",
       "published_date": "2026-12-27",
-      "pdf_url": "https://mathpreprints.org/PWRFP.PZNXV/v1.pdf",
+      "pdf_url": "https://mathpreprints.org/PWRFP.PZNXV/v2.pdf",
       "versions": [
+        {
+          "orig_version": "v2",
+          "version": "MV2",
+          "earliest_utc": "2026-12-29 17:47 UTC",
+          "earliest_utc_iso": "2026-12-29T17:47:19Z",
+          "earliest_source": "GitHub",
+          "date": "2026-12-29",
+          "pdf_url": "https://mathpreprints.org/PWRFP.PZNXV/v2.pdf",
+          "lean4": true,
+          "lean4_status": "verified",
+          "lean4_url": "https://github.com/david44hello/paper_nearly_uniform_cube_marginal/tree/v2",
+          "note": "",
+          "zenodo_record_id": "25763906",
+          "zenodo_url": "https://zenodo.org/records/25763906",
+          "github_tag": "v2",
+          "github_tag_url": "https://github.com/david44hello/paper_nearly_uniform_cube_marginal/tree/v2",
+          "hexagon_status": "QUEUED",
+          "palomar_id": "",
+          "platforms": {
+            "mathfolio": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://mathpreprints.org/PWRFP.PZNXV/mv2/",
+              "utc": "2026-12-29 17:51 UTC",
+              "has_pdf": true
+            },
+            "github": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://github.com/david44hello/paper_nearly_uniform_cube_marginal/tree/v2",
+              "tag": "v2",
+              "utc": "2026-12-29 17:47 UTC"
+            },
+            "zenodo": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://zenodo.org/records/25763906",
+              "record_id": "25763906",
+              "doi": "10.5281/zenodo.25763906",
+              "version": "v2",
+              "utc": "2026-12-29 17:51 UTC"
+            },
+            "hexagon": {
+              "present": false,
+              "status": "QUEUED",
+              "url": "",
+              "id": "",
+              "version": "",
+              "utc": ""
+            },
+            "palomar": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "utc": ""
+            }
+          },
+          "version_slug": "mv2",
+          "authors": [
+            {
+              "name": "Dave Goel",
+              "orcid": "0009-0008-7568-1943",
+              "handle": "davegoel"
+            }
+          ],
+          "pdf_sha256": "dac7f1e41806d9448fc4c0974d790e0e652466b004ff7d60a567acc27461a85f",
+          "pdf_bytes": 544837,
+          "proofs": {
+            "has_proofs": false
+          }
+        },
         {
           "orig_version": "v1",
           "version": "MV1",
@@ -14575,24 +14812,24 @@
       ],
       "mirrors": {
         "master": {
-          "version": "MV1",
+          "version": "MV2",
           "url": "https://mathfolio.org/PWRFP.PZNXV",
           "status": "Master",
-          "pdf_url": "https://mathpreprints.org/PWRFP.PZNXV/v1.pdf"
+          "pdf_url": "https://mathpreprints.org/PWRFP.PZNXV/v2.pdf"
         },
         "zenodo": {
-          "version": "MV1",
+          "version": "MV2",
           "doi": "10.5281/zenodo.25675794",
-          "record_id": "25675795",
+          "record_id": "25763906",
           "url": "https://doi.org/10.5281/zenodo.25675794",
-          "status": "Live (MV1)"
+          "status": "Live (MV2)"
         },
         "github": {
           "repo": "david44hello/paper_nearly_uniform_cube_marginal",
-          "version": "MV1",
-          "tag": "v1",
+          "version": "MV2",
+          "tag": "v2",
           "url": "https://github.com/david44hello/paper_nearly_uniform_cube_marginal",
-          "status": "Live (MV1)"
+          "status": "Live (MV2)"
         },
         "hexagon": {
           "id": "",
@@ -14611,17 +14848,17 @@
           "status": ""
         },
         "lean4": {
-          "status": "NONE",
-          "verified": false,
-          "label": "",
-          "summary": "",
-          "url": ""
+          "status": "VERIFIED",
+          "verified": true,
+          "label": "Lean 4",
+          "summary": "Lean 4 verified (7 checked statements)",
+          "url": "https://github.com/david44hello/paper_nearly_uniform_cube_marginal"
         },
         "lean": {
-          "status": "NONE",
-          "verified": false,
-          "label": "",
-          "url": ""
+          "status": "VERIFIED",
+          "verified": true,
+          "label": "Lean 4 verified (7 checked statements)",
+          "url": "https://github.com/david44hello/paper_nearly_uniform_cube_marginal"
         }
       }
     },
