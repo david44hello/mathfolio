@@ -1,7 +1,7 @@
 {
   "site_name": "MathPreprints",
   "domain": "mathpreprints.org",
-  "generated_utc": "2026-12-29T13:39:25Z",
+  "generated_utc": "2026-12-29T13:53:16Z",
   "users": [
     {
       "username": "davegoel",
@@ -297,7 +297,23 @@
           "pdf_sha256": "1c042719545bd0923d0f2e9af84e8f3c30c7258e2ed47b01c8d83d55b59c7027",
           "pdf_bytes": 647804,
           "proofs": {
-            "has_proofs": false
+            "has_proofs": true,
+            "sha256sums_url": "https://mathpreprints.org/BNKJD.NBBNM/proofs/v1/SHA256SUMS.txt",
+            "tsr_url": "https://mathpreprints.org/BNKJD.NBBNM/proofs/v1/hadwiger_illumination_lattice_polytopes_v1.pdf.tsr",
+            "tsr_sums_url": "https://mathpreprints.org/BNKJD.NBBNM/proofs/v1/SHA256SUMS.txt.tsr",
+            "ots_url": "https://mathpreprints.org/BNKJD.NBBNM/proofs/v1/hadwiger_illumination_lattice_polytopes_v1.pdf.ots",
+            "ots_sums_url": "https://mathpreprints.org/BNKJD.NBBNM/proofs/v1/SHA256SUMS.txt.ots",
+            "proof_doc_url": "https://mathpreprints.org/BNKJD.NBBNM/proofs/v1/TIMESTAMP_PROOF.md",
+            "github_timestamps_url": "https://github.com/david44hello/paper_hadwiger_illumination_lattice_polytopes/tree/main/timestamps/v1",
+            "files": [
+              "SHA256SUMS.txt",
+              "SHA256SUMS.txt.ots",
+              "SHA256SUMS.txt.tsr",
+              "TIMESTAMP_PROOF.md",
+              "TIMESTAMP_PROOF.txt",
+              "hadwiger_illumination_lattice_polytopes_v1.pdf.ots",
+              "hadwiger_illumination_lattice_polytopes_v1.pdf.tsr"
+            ]
           }
         }
       ],
@@ -715,15 +731,15 @@
           "earliest_source": "GitHub",
           "date": "2026-12-29",
           "pdf_url": "https://mathpreprints.org/HVMQP.ZHLPL/v1.pdf",
-          "lean4": false,
-          "lean4_status": "none",
-          "lean4_url": "",
+          "lean4": true,
+          "lean4_status": "partial",
+          "lean4_url": "https://github.com/david44hello/paper_hall_ohm_five_laws/tree/main/lean",
           "note": "",
           "zenodo_record_id": "25748994",
           "zenodo_url": "https://zenodo.org/records/25748994",
           "github_tag": "v1",
           "github_tag_url": "https://github.com/david44hello/paper_hall_ohm_five_laws/tree/v1",
-          "hexagon_status": "NONE",
+          "hexagon_status": "QUEUED",
           "palomar_id": "",
           "platforms": {
             "mathfolio": {
@@ -751,7 +767,7 @@
             },
             "hexagon": {
               "present": false,
-              "status": "NONE",
+              "status": "QUEUED",
               "url": "",
               "id": "",
               "version": "",
@@ -834,17 +850,17 @@
           "status": ""
         },
         "lean4": {
-          "status": "NONE",
+          "status": "PARTIAL",
           "verified": false,
-          "label": "",
-          "summary": "",
-          "url": ""
+          "label": "Lean 4 (partial)",
+          "summary": "Partial Lean 4 companion (selected steps; see paper footnote)",
+          "url": "https://github.com/david44hello/paper_hall_ohm_five_laws/tree/main/lean"
         },
         "lean": {
-          "status": "NONE",
+          "status": "PARTIAL",
           "verified": false,
-          "label": "",
-          "url": ""
+          "label": "Partial Lean 4 companion (selected steps; see paper footnote)",
+          "url": "https://github.com/david44hello/paper_hall_ohm_five_laws/tree/main/lean"
         }
       }
     },
@@ -2530,9 +2546,9 @@
           "earliest_source": "GitHub",
           "date": "2026-12-29",
           "pdf_url": "https://mathpreprints.org/BZWVV.KLGGM/v1.pdf",
-          "lean4": false,
-          "lean4_status": "none",
-          "lean4_url": "",
+          "lean4": true,
+          "lean4_status": "partial",
+          "lean4_url": "https://github.com/david44hello/paper_one_material_number_nonreciprocity/tree/v1",
           "note": "",
           "zenodo_record_id": "25746903",
           "zenodo_url": "https://zenodo.org/records/25746903",
@@ -2649,17 +2665,17 @@
           "status": ""
         },
         "lean4": {
-          "status": "NONE",
+          "status": "PARTIAL",
           "verified": false,
-          "label": "",
-          "summary": "",
-          "url": ""
+          "label": "Lean 4 (partial)",
+          "summary": "Partial Lean 4 companion (selected steps; see paper footnote)",
+          "url": "https://github.com/david44hello/paper_one_material_number_nonreciprocity"
         },
         "lean": {
-          "status": "NONE",
+          "status": "PARTIAL",
           "verified": false,
-          "label": "",
-          "url": ""
+          "label": "Partial Lean 4 companion (selected steps; see paper footnote)",
+          "url": "https://github.com/david44hello/paper_one_material_number_nonreciprocity"
         }
       }
     },
