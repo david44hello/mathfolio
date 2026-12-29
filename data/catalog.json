@@ -1,7 +1,7 @@
 {
   "site_name": "MathPreprints",
   "domain": "mathpreprints.org",
-  "generated_utc": "2026-12-29T23:29:40Z",
+  "generated_utc": "2026-12-29T23:34:23Z",
   "users": [
     {
       "username": "davegoel",
@@ -2801,13 +2801,13 @@
           "pdf_url": "https://mathpreprints.org/VLDHJ.MZNNM/v1.pdf",
           "lean4": true,
           "lean4_status": "partial",
-          "lean4_url": "https://github.com/david44hello/paper_radiative_conductive_five_laws/tree/v1",
+          "lean4_url": "https://github.com/david44hello/paper_radiative_conductive_five_laws/tree/main/lean",
           "note": "",
           "zenodo_record_id": "25765025",
           "zenodo_url": "https://zenodo.org/records/25765025",
           "github_tag": "v1",
           "github_tag_url": "https://github.com/david44hello/paper_radiative_conductive_five_laws/tree/v1",
-          "hexagon_status": "NONE",
+          "hexagon_status": "QUEUED",
           "palomar_id": "",
           "platforms": {
             "mathfolio": {
@@ -2835,7 +2835,7 @@
             },
             "hexagon": {
               "present": false,
-              "status": "NONE",
+              "status": "QUEUED",
               "url": "",
               "id": "",
               "version": "",
@@ -2922,13 +2922,13 @@
           "verified": false,
           "label": "Lean 4 (partial)",
           "summary": "Partial Lean 4 companion (selected steps; see paper footnote)",
-          "url": "https://github.com/david44hello/paper_radiative_conductive_five_laws"
+          "url": "https://github.com/david44hello/paper_radiative_conductive_five_laws/tree/main/lean"
         },
         "lean": {
           "status": "PARTIAL",
           "verified": false,
           "label": "Partial Lean 4 companion (selected steps; see paper footnote)",
-          "url": "https://github.com/david44hello/paper_radiative_conductive_five_laws"
+          "url": "https://github.com/david44hello/paper_radiative_conductive_five_laws/tree/main/lean"
         }
       }
     },
@@ -180737,13 +180737,101 @@
       "abstract": "Let S be the class of univalent functions f(z) = z + a2z2 + … in the unit disc. In 1947 Robinson asked for the largest r such that Γf = (f + zf′)/2 is univalent in |z| < r for every f in S. Robinson proved r ≥ 0.38, observed that the Koebe function gives r ≤ 1/2, and conjectured r = 1/2. Barnard proved r ≥ 0.49 in 1978. We prove Robinson's conjecture: for every f in S, Γf is injective on the closed disc |z| ≤ 1/2. By the argument principle it suffices to show that Qf(z,w) = 1 + (zf′(z) − wf′(w))/(f(z) − f(w)) does not vanish for distinct z, w with |z| = |w| = 1/2; we prove that Re Qf > 0 there. For z and w close together we compare the Koebe transform of f at their midpoint with a rotated and dilated Koebe function, using the area theorem and de Branges' theorem. For the other pairs we express Qf through the Grunsky matrix of the odd square root of f and reduce the problem, by the minimum principle, to inequalities in at most four real variables. Both parts end in finite computations in exact rational or rigorous interval arithmetic.",
       "category": "Mathematics",
       "discipline": "Mathematics",
-      "latest_version": "MV5",
-      "version_count": 5,
+      "latest_version": "MV6",
+      "version_count": 6,
       "first_date": "2026-11-16T21:39:42Z",
-      "latest_date": "2026-12-29T22:14:09Z",
+      "latest_date": "2026-12-29T23:26:24Z",
       "published_date": "2026-11-16",
-      "pdf_url": "https://mathpreprints.org/RMRMZ.UMGKY/v5.pdf",
+      "pdf_url": "https://mathpreprints.org/RMRMZ.UMGKY/v6.pdf",
       "versions": [
+        {
+          "orig_version": "v6",
+          "version": "MV6",
+          "earliest_utc": "2026-12-29 23:26 UTC",
+          "earliest_utc_iso": "2026-12-29T23:26:24Z",
+          "earliest_source": "GitHub",
+          "date": "2026-12-29",
+          "pdf_url": "https://mathpreprints.org/RMRMZ.UMGKY/v6.pdf",
+          "lean4": true,
+          "lean4_status": "verified",
+          "lean4_url": "https://github.com/david44hello/paper_robinson-1947-one-half-conjecture/tree/v6",
+          "note": "",
+          "zenodo_record_id": "25772404",
+          "zenodo_url": "https://zenodo.org/records/25772404",
+          "github_tag": "v6",
+          "github_tag_url": "https://github.com/david44hello/paper_robinson-1947-one-half-conjecture/tree/v6",
+          "hexagon_status": "QUEUED",
+          "palomar_id": "",
+          "platforms": {
+            "mathfolio": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://mathpreprints.org/RMRMZ.UMGKY/mv6/",
+              "utc": "2026-12-29 23:32 UTC",
+              "has_pdf": true
+            },
+            "github": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://github.com/david44hello/paper_robinson-1947-one-half-conjecture/tree/v6",
+              "tag": "v6",
+              "utc": "2026-12-29 23:26 UTC"
+            },
+            "zenodo": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://zenodo.org/records/25772404",
+              "record_id": "25772404",
+              "doi": "10.5281/zenodo.25772404",
+              "version": "v6",
+              "utc": "2026-12-29 23:32 UTC"
+            },
+            "hexagon": {
+              "present": false,
+              "status": "QUEUED",
+              "url": "https://hexagonmath.org/2612.06575",
+              "id": "2612.06575",
+              "version": "",
+              "utc": ""
+            },
+            "palomar": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "utc": ""
+            }
+          },
+          "version_slug": "mv6",
+          "authors": [
+            {
+              "name": "Dave Goel",
+              "orcid": "0009-0008-7568-1943",
+              "handle": "davegoel"
+            }
+          ],
+          "pdf_sha256": "a531b5a9d7dcf24c99c5b8d22945d4d4d947b5a8695b71bca9e0de0020693920",
+          "pdf_bytes": 695913,
+          "proofs": {
+            "has_proofs": true,
+            "sha256sums_url": "https://mathpreprints.org/RMRMZ.UMGKY/proofs/v6/SHA256SUMS.txt",
+            "tsr_url": "https://mathpreprints.org/RMRMZ.UMGKY/proofs/v6/Goel_Robinson_one_half_conjecture_v6.pdf.tsr",
+            "tsr_sums_url": "https://mathpreprints.org/RMRMZ.UMGKY/proofs/v6/SHA256SUMS.txt.tsr",
+            "ots_url": "https://mathpreprints.org/RMRMZ.UMGKY/proofs/v6/Goel_Robinson_one_half_conjecture_v6.pdf.ots",
+            "ots_sums_url": "https://mathpreprints.org/RMRMZ.UMGKY/proofs/v6/SHA256SUMS.txt.ots",
+            "proof_doc_url": "https://mathpreprints.org/RMRMZ.UMGKY/proofs/v6/TIMESTAMP_PROOF.md",
+            "github_timestamps_url": "https://github.com/david44hello/paper_robinson-1947-one-half-conjecture/tree/main/timestamps/v6",
+            "files": [
+              "Goel_Robinson_one_half_conjecture_v6.pdf.ots",
+              "Goel_Robinson_one_half_conjecture_v6.pdf.tsr",
+              "SHA256SUMS.txt",
+              "SHA256SUMS.txt.ots",
+              "SHA256SUMS.txt.tsr",
+              "TIMESTAMP_PROOF.md",
+              "TIMESTAMP_PROOF.txt"
+            ]
+          }
+        },
         {
           "orig_version": "v5",
           "version": "MV5",
@@ -180751,7 +180839,7 @@
           "earliest_utc_iso": "2026-12-29T22:14:09Z",
           "earliest_source": "GitHub",
           "date": "2026-12-29",
-          "pdf_url": "https://mathpreprints.org/RMRMZ.UMGKY/v5.pdf",
+          "pdf_url": "https://zenodo.org/records/25770738/files/Goel_Robinson_one_half_conjecture_v5.pdf",
           "lean4": true,
           "lean4_status": "verified",
           "lean4_url": "https://github.com/david44hello/paper_robinson-1947-one-half-conjecture/tree/v5",
@@ -181149,24 +181237,24 @@
       ],
       "mirrors": {
         "master": {
-          "version": "MV5",
+          "version": "MV6",
           "url": "https://mathfolio.org/RMRMZ.UMGKY",
           "status": "Master",
-          "pdf_url": "https://mathpreprints.org/RMRMZ.UMGKY/v5.pdf"
+          "pdf_url": "https://mathpreprints.org/RMRMZ.UMGKY/v6.pdf"
         },
         "zenodo": {
-          "version": "MV5",
+          "version": "MV6",
           "doi": "10.5281/zenodo.23953159",
-          "record_id": "25770738",
+          "record_id": "25772404",
           "url": "https://doi.org/10.5281/zenodo.23953159",
-          "status": "Live (MV5)"
+          "status": "Live (MV6)"
         },
         "github": {
           "repo": "david44hello/paper_robinson-1947-one-half-conjecture",
-          "version": "MV5",
-          "tag": "v5",
+          "version": "MV6",
+          "tag": "v6",
           "url": "https://github.com/david44hello/paper_robinson-1947-one-half-conjecture",
-          "status": "Live (MV5)"
+          "status": "Live (MV6)"
         },
         "hexagon": {
           "id": "2612.06575",
