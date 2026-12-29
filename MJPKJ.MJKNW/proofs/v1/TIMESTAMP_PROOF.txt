@@ -11,7 +11,7 @@ Timestamp Status at a Glance
 - Proof Package Generated: 2026-12-29 06:40:31 UTC
 - Manifest (SHA256SUMS.txt) SHA-256: 556e91fda9a2318c9c03e1e7ed529c0fc29dfe4f5450ae7b950bde4fe92c77ec
 - RFC 3161 Trusted Timestamp (Instant UTC): VERIFIED — 2026-12-29 06:40:25 UTC (signed by DigiCert, serial 0x5DC55D26518316AE5FDE1310A9B094A8; verified locally with OpenSSL against system CA root bundle)
-- OpenTimestamps (Bitcoin Blockchain): Pending Bitcoin confirmation — submitted 2026-12-29 06:40 UTC (4 public Bitcoin calendar(s) committed; Bitcoin block inclusion typically completes in 1–2 hours; not yet Bitcoin-confirmed)
+- OpenTimestamps (Bitcoin Blockchain): Confirmed in Bitcoin block #982120 at 2026-12-29 06:44:26 UTC (block hash 000000000000000000022921955e120558dcc920435a33baf364d5924365ce45; cryptographically verified merkle root)
 
 Certified Files & Exact SHA-256 Fingerprints
 --------------------------------------------
@@ -24,8 +24,8 @@ Cryptographic Proof Files in This Folder
 ----------------------------------------
 - RFC 3161 (.tsr): SHA256SUMS.txt.tsr certifies SHA256SUMS.txt (SHA-256 556e91fda9a2318c9c03e1e7ed529c0fc29dfe4f5450ae7b950bde4fe92c77ec) at 2026-12-29 06:40:25 UTC via DigiCert (http://timestamp.digicert.com), status: VERIFIED.
 - RFC 3161 (.tsr): n_body_meromorphic_first_integrals_v1.pdf.tsr certifies n_body_meromorphic_first_integrals_v1.pdf (SHA-256 1bf8a5360da2977926f5facdeb95b61880e63d8298386faf909b75d11e2b3a01) at 2026-12-29 06:40:25 UTC via DigiCert (http://timestamp.digicert.com), status: VERIFIED.
-- OpenTimestamps (.ots): SHA256SUMS.txt.ots certifies SHA256SUMS.txt (SHA-256 556e91fda9a2318c9c03e1e7ed529c0fc29dfe4f5450ae7b950bde4fe92c77ec) — Pending Bitcoin confirmation — submitted 2026-12-29 06:40 UTC (calendars: https://alice.btc.calendar.opentimestamps.org, https://bob.btc.calendar.opentimestamps.org, https://btc.calendar.catallaxy.com, https://finney.calendar.eternitywall.com).
-- OpenTimestamps (.ots): n_body_meromorphic_first_integrals_v1.pdf.ots certifies n_body_meromorphic_first_integrals_v1.pdf (SHA-256 1bf8a5360da2977926f5facdeb95b61880e63d8298386faf909b75d11e2b3a01) — Pending Bitcoin confirmation — submitted 2026-12-29 06:40 UTC (calendars: https://alice.btc.calendar.opentimestamps.org, https://bob.btc.calendar.opentimestamps.org, https://btc.calendar.catallaxy.com, https://finney.calendar.eternitywall.com).
+- OpenTimestamps (.ots): SHA256SUMS.txt.ots certifies SHA256SUMS.txt (SHA-256 556e91fda9a2318c9c03e1e7ed529c0fc29dfe4f5450ae7b950bde4fe92c77ec) — Confirmed in Bitcoin block #982120 at 2026-12-29 06:44:26 UTC (block 000000000000000000022921955e120558dcc920435a33baf364d5924365ce45).
+- OpenTimestamps (.ots): n_body_meromorphic_first_integrals_v1.pdf.ots certifies n_body_meromorphic_first_integrals_v1.pdf (SHA-256 1bf8a5360da2977926f5facdeb95b61880e63d8298386faf909b75d11e2b3a01) — Confirmed in Bitcoin block #982120 at 2026-12-29 06:44:26 UTC (block 000000000000000000022921955e120558dcc920435a33baf364d5924365ce45).
 
 Public Links & Third-Party Web Archives
 ---------------------------------------

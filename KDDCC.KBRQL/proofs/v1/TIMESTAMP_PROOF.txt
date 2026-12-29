@@ -11,7 +11,7 @@ Timestamp Status at a Glance
 - Proof Package Generated: 2026-12-29 06:35:29 UTC
 - Manifest (SHA256SUMS.txt) SHA-256: a908e4fd53b7b8aeb91504e846f07455404cf282af76446ae20f16842fc6b81b
 - RFC 3161 Trusted Timestamp (Instant UTC): VERIFIED — 2026-12-29 06:35:23 UTC (signed by DigiCert, serial 0xDDD058FC7EB221089EB30E0A6F10B5E0; verified locally with OpenSSL against system CA root bundle)
-- OpenTimestamps (Bitcoin Blockchain): Pending Bitcoin confirmation — submitted 2026-12-29 06:35 UTC (4 public Bitcoin calendar(s) committed; Bitcoin block inclusion typically completes in 1–2 hours; not yet Bitcoin-confirmed)
+- OpenTimestamps (Bitcoin Blockchain): Confirmed in Bitcoin block #982118 at 2026-12-29 06:37:17 UTC (block hash 000000000000000000011626e23dece1c741c7421dfc1d0493d9c55190d3d18d; cryptographically verified merkle root)
 
 Certified Files & Exact SHA-256 Fingerprints
 --------------------------------------------
@@ -24,8 +24,8 @@ Cryptographic Proof Files in This Folder
 ----------------------------------------
 - RFC 3161 (.tsr): SHA256SUMS.txt.tsr certifies SHA256SUMS.txt (SHA-256 a908e4fd53b7b8aeb91504e846f07455404cf282af76446ae20f16842fc6b81b) at 2026-12-29 06:35:23 UTC via DigiCert (http://timestamp.digicert.com), status: VERIFIED.
 - RFC 3161 (.tsr): infinitely_many_attracting_tori_v1.pdf.tsr certifies infinitely_many_attracting_tori_v1.pdf (SHA-256 d1a8256b4bc4f451b5cce34c55aaa7cce3802ad7287eca92794cf53da4911631) at 2026-12-29 06:35:23 UTC via DigiCert (http://timestamp.digicert.com), status: VERIFIED.
-- OpenTimestamps (.ots): SHA256SUMS.txt.ots certifies SHA256SUMS.txt (SHA-256 a908e4fd53b7b8aeb91504e846f07455404cf282af76446ae20f16842fc6b81b) — Pending Bitcoin confirmation — submitted 2026-12-29 06:35 UTC (calendars: https://alice.btc.calendar.opentimestamps.org, https://bob.btc.calendar.opentimestamps.org, https://btc.calendar.catallaxy.com, https://finney.calendar.eternitywall.com).
-- OpenTimestamps (.ots): infinitely_many_attracting_tori_v1.pdf.ots certifies infinitely_many_attracting_tori_v1.pdf (SHA-256 d1a8256b4bc4f451b5cce34c55aaa7cce3802ad7287eca92794cf53da4911631) — Pending Bitcoin confirmation — submitted 2026-12-29 06:35 UTC (calendars: https://alice.btc.calendar.opentimestamps.org, https://bob.btc.calendar.opentimestamps.org, https://btc.calendar.catallaxy.com, https://finney.calendar.eternitywall.com).
+- OpenTimestamps (.ots): SHA256SUMS.txt.ots certifies SHA256SUMS.txt (SHA-256 a908e4fd53b7b8aeb91504e846f07455404cf282af76446ae20f16842fc6b81b) — Confirmed in Bitcoin block #982118 at 2026-12-29 06:37:17 UTC (block 000000000000000000011626e23dece1c741c7421dfc1d0493d9c55190d3d18d).
+- OpenTimestamps (.ots): infinitely_many_attracting_tori_v1.pdf.ots certifies infinitely_many_attracting_tori_v1.pdf (SHA-256 d1a8256b4bc4f451b5cce34c55aaa7cce3802ad7287eca92794cf53da4911631) — Confirmed in Bitcoin block #982118 at 2026-12-29 06:37:17 UTC (block 000000000000000000011626e23dece1c741c7421dfc1d0493d9c55190d3d18d).
 
 Public Links & Third-Party Web Archives
 ---------------------------------------
