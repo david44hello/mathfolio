@@ -1,7 +1,7 @@
 {
   "site_name": "MathPreprints",
   "domain": "mathpreprints.org",
-  "generated_utc": "2026-12-29T01:17:33Z",
+  "generated_utc": "2026-12-29T01:24:08Z",
   "users": [
     {
       "username": "davegoel",
@@ -53,16 +53,104 @@
       ],
       "orcid": "0009-0008-7568-1943",
       "title": "In Codimension Two, the Singleton Section Set of Every Compact Set Has Dimension at Most $3.4995$ for Almost Every $k$-Plane, However Large $k$ Is",
-      "abstract": "For a compact set $K\\subset\\mathbb{R}^n$ and a $k$-dimensional linear subspace $V$, let $S_V(K)$ be the set of points $x\\in K$ for which the affine plane $x+V$ meets $K$ only at $x$. Yuming He, in private correspondence, conjectured that, for $2\\le k<n$, the Hausdorff dimension of $S_V(K)$ is at most $n-k+1$ for almost every $V$. We study codimension two, $n=k+2$, where the conjectured bound is $3$ and the general bound $n-k/2=2+k/2$ grows with $k$. For every compact set $K\\subset\\mathbb{R}^{k+2}$ and almost every $V$, we prove that the dimension of $S_V(K)$ is at most $3.3795$ if $k=3$ and at most $3.4995$ for every $k\\ge4$. In every fixed codimension $m\\ge2$ we also obtain a bound strictly below $2m$ that does not depend on $k$. The bound $3.4995$ uses the Kakeya maximal estimate in three dimensions, which was proved in a 2026 preprint by OpenAI; without it, our argument gives $7/2$. With the same estimate we prove that, if a compactly supported measure on $\\mathbb{R}^6$ gives mass at most $Cr^{3.498}$ to every ball of radius $r\\le1$, then almost every orthogonal projection of it to a plane has a Hölder continuous density. In general, the conjectured bound $3$ remains open. This work was done with the assistance of AI tools under the author's supervision and steer; the author takes full responsibility for all contents.",
+      "abstract": "For a compact set $K\\subset\\mathbb{R}^n$ and a $k$-dimensional linear subspace $V$, let $S_V(K)$ be the set of points $x\\in K$ for which the affine plane $x+V$ meets $K$ only at $x$. Yuming He, in private correspondence, conjectured that, for $2\\le k<n$, the Hausdorff dimension of $S_V(K)$ is at most $n-k+1$ for almost every $V$. We study codimension two, $n=k+2$, where the conjectured bound is $3$ and the general bound $n-k/2=2+k/2$ grows with $k$. For every compact set $K\\subset\\mathbb{R}^{k+2}$ and almost every $V$, we prove that the dimension of $S_V(K)$ is at most $3.3708$ if $k=3$ and at most $3.4995$ for every $k\\ge4$. In every fixed codimension $m\\ge2$ we also obtain a bound strictly below $2m$ that does not depend on $k$. The bound $3.4995$ uses the Kakeya maximal estimate in three dimensions, which was proved in a 2026 preprint by OpenAI; without it, our argument gives $7/2$. With the same estimate we prove that, if a compactly supported measure on $\\mathbb{R}^6$ gives mass at most $Cr^{3.498}$ to every ball of radius $r\\le1$, then almost every orthogonal projection of it to a plane has a Hölder continuous density. In general, the conjectured bound $3$ remains open. This work was done with the assistance of AI tools under the author's supervision and steer; the author takes full responsibility for all contents.",
       "category": "Mathematics",
       "discipline": "Mathematics",
-      "latest_version": "MV1",
-      "version_count": 1,
+      "latest_version": "MV2",
+      "version_count": 2,
       "first_date": "2026-12-28T22:28:26Z",
-      "latest_date": "2026-12-28T22:28:26Z",
+      "latest_date": "2026-12-29T01:17:39Z",
       "published_date": "2026-12-28",
-      "pdf_url": "https://mathpreprints.org/NLRQN.WPRTP/v1.pdf",
+      "pdf_url": "https://mathpreprints.org/NLRQN.WPRTP/v2.pdf",
       "versions": [
+        {
+          "orig_version": "v2",
+          "version": "MV2",
+          "earliest_utc": "2026-12-29 01:17 UTC",
+          "earliest_utc_iso": "2026-12-29T01:17:39Z",
+          "earliest_source": "GitHub",
+          "date": "2026-12-29",
+          "pdf_url": "https://mathpreprints.org/NLRQN.WPRTP/v2.pdf",
+          "lean4": false,
+          "lean4_status": "none",
+          "lean4_url": "",
+          "note": "",
+          "zenodo_record_id": "25734541",
+          "zenodo_url": "https://zenodo.org/records/25734541",
+          "github_tag": "v2",
+          "github_tag_url": "https://github.com/david44hello/paper_singleton_sections_codimension_two/tree/v2",
+          "hexagon_status": "NONE",
+          "palomar_id": "",
+          "platforms": {
+            "mathfolio": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://mathpreprints.org/NLRQN.WPRTP/mv2/",
+              "utc": "2026-12-29 01:21 UTC",
+              "has_pdf": true
+            },
+            "github": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://github.com/david44hello/paper_singleton_sections_codimension_two/tree/v2",
+              "tag": "v2",
+              "utc": "2026-12-29 01:17 UTC"
+            },
+            "zenodo": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://zenodo.org/records/25734541",
+              "record_id": "25734541",
+              "doi": "10.5281/zenodo.25734541",
+              "version": "v2",
+              "utc": "2026-12-29 01:21 UTC"
+            },
+            "hexagon": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "version": "",
+              "utc": ""
+            },
+            "palomar": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "utc": ""
+            }
+          },
+          "version_slug": "mv2",
+          "authors": [
+            {
+              "name": "Dave Goel",
+              "orcid": "0009-0008-7568-1943",
+              "handle": "davegoel"
+            }
+          ],
+          "pdf_sha256": "9214e42bf6d43981ec0291d01f612a1968b051b982ffdc860d526a4c07c6bf63",
+          "pdf_bytes": 1143197,
+          "proofs": {
+            "has_proofs": true,
+            "sha256sums_url": "https://mathpreprints.org/NLRQN.WPRTP/proofs/v2/SHA256SUMS.txt",
+            "tsr_url": "https://mathpreprints.org/NLRQN.WPRTP/proofs/v2/singleton_sections_codimension_two_v2.pdf.tsr",
+            "tsr_sums_url": "https://mathpreprints.org/NLRQN.WPRTP/proofs/v2/SHA256SUMS.txt.tsr",
+            "ots_url": "https://mathpreprints.org/NLRQN.WPRTP/proofs/v2/singleton_sections_codimension_two_v2.pdf.ots",
+            "ots_sums_url": "https://mathpreprints.org/NLRQN.WPRTP/proofs/v2/SHA256SUMS.txt.ots",
+            "proof_doc_url": "https://mathpreprints.org/NLRQN.WPRTP/proofs/v2/TIMESTAMP_PROOF.md",
+            "github_timestamps_url": "https://github.com/david44hello/paper_singleton_sections_codimension_two/tree/main/timestamps/v2",
+            "files": [
+              "SHA256SUMS.txt",
+              "SHA256SUMS.txt.ots",
+              "SHA256SUMS.txt.tsr",
+              "TIMESTAMP_PROOF.md",
+              "TIMESTAMP_PROOF.txt",
+              "singleton_sections_codimension_two_v2.pdf.ots",
+              "singleton_sections_codimension_two_v2.pdf.tsr"
+            ]
+          }
+        },
         {
           "orig_version": "v1",
           "version": "MV1",
@@ -154,24 +242,24 @@
       ],
       "mirrors": {
         "master": {
-          "version": "MV1",
+          "version": "MV2",
           "url": "https://mathfolio.org/NLRQN.WPRTP",
           "status": "Master",
-          "pdf_url": "https://mathpreprints.org/NLRQN.WPRTP/v1.pdf"
+          "pdf_url": "https://mathpreprints.org/NLRQN.WPRTP/v2.pdf"
         },
         "zenodo": {
-          "version": "MV1",
+          "version": "MV2",
           "doi": "10.5281/zenodo.25731253",
-          "record_id": "25731254",
+          "record_id": "25734541",
           "url": "https://doi.org/10.5281/zenodo.25731253",
-          "status": "Live (MV1)"
+          "status": "Live (MV2)"
         },
         "github": {
           "repo": "david44hello/paper_singleton_sections_codimension_two",
-          "version": "MV1",
-          "tag": "v1",
+          "version": "MV2",
+          "tag": "v2",
           "url": "https://github.com/david44hello/paper_singleton_sections_codimension_two",
-          "status": "Live (MV1)"
+          "status": "Live (MV2)"
         },
         "hexagon": {
           "id": "",
@@ -16558,9 +16646,9 @@
           "earliest_source": "GitHub",
           "date": "2026-12-26",
           "pdf_url": "https://mathpreprints.org/TJGWC.JLRLD/v1.pdf",
-          "lean4": false,
-          "lean4_status": "none",
-          "lean4_url": "",
+          "lean4": true,
+          "lean4_status": "partial",
+          "lean4_url": "https://github.com/david44hello/paper_ultrathin_charged_wires/tree/v1",
           "note": "",
           "zenodo_record_id": "25650711",
           "zenodo_url": "https://zenodo.org/records/25650711",
@@ -16677,17 +16765,17 @@
           "status": ""
         },
         "lean4": {
-          "status": "NONE",
+          "status": "PARTIAL",
           "verified": false,
-          "label": "",
-          "summary": "",
-          "url": ""
+          "label": "Lean 4 (partial)",
+          "summary": "Partial Lean 4 companion (selected steps; see paper footnote)",
+          "url": "https://github.com/david44hello/paper_ultrathin_charged_wires"
         },
         "lean": {
-          "status": "NONE",
+          "status": "PARTIAL",
           "verified": false,
-          "label": "",
-          "url": ""
+          "label": "Partial Lean 4 companion (selected steps; see paper footnote)",
+          "url": "https://github.com/david44hello/paper_ultrathin_charged_wires"
         }
       }
     },
