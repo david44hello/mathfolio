@@ -1,7 +1,7 @@
 {
   "site_name": "MathPreprints",
   "domain": "mathpreprints.org",
-  "generated_utc": "2026-12-29T19:55:42Z",
+  "generated_utc": "2026-12-29T20:03:09Z",
   "users": [
     {
       "username": "davegoel",
@@ -9,7 +9,7 @@
       "orcid": "0009-0008-7568-1943",
       "affiliation": "Independent",
       "hosting_mode": "hosted",
-      "paper_count": 626,
+      "paper_count": 627,
       "profile_path": "/u/davegoel/",
       "scholar_url": "https://scholar.google.com/citations?user=9O2t-MoAAAAJ",
       "arxiv_url": "https://arxiv.org/a/goel_d_2.html",
@@ -37,8 +37,173 @@
       "external_works": []
     }
   ],
-  "paper_count": 626,
+  "paper_count": 627,
   "papers": [
+    {
+      "master_id": "WKDCJ.ZNRSQ",
+      "user": "davegoel",
+      "lifecycle_state": "ACTIVE",
+      "author": "Dave Goel",
+      "authors": [
+        {
+          "name": "Dave Goel",
+          "orcid": "0009-0008-7568-1943",
+          "handle": "davegoel"
+        }
+      ],
+      "orcid": "0009-0008-7568-1943",
+      "title": "Maxwell's (1879) Slip Law Never Overestimates Slow Duct Flow or Underestimates Drag, However Rarefied the Gas",
+      "abstract": "Around aerosol particles, in microchannels and in vacuum gaps a gas is neither a continuous fluid nor a beam of free molecules, and its transport is described by the Boltzmann equation. The slip formulas of Maxwell (1879) and Smoluchowski (1898) were derived for a nearly continuous gas. We prove that they give one-sided bounds at every finite Knudsen number, for three-dimensional geometries of any shape. The setting is the steady linearized Boltzmann equation for a monatomic gas with hard-sphere, cutoff hard-potential or cutoff Maxwell collisions, or with the BGK, ES-BGK or linearized Shakhov model. We assume that solutions with finite dissipation exist and, for the slip formulas, that the walls scatter as Maxwell assumed. (1) A pair of minimum and maximum principles turns every admissible trial function into an upper or a lower bound; earlier three-dimensional principles for gases were stationary or of minimax type. (2) Stokes flow with Maxwell slip is a lower bound for the flow through every straight duct and for the permeability of every periodic porous medium. In the BGK model, an explicit upper bound proves that the flow through a circular pipe with diffuse walls has the minimum that Knudsen observed in 1909, more than 7.28 percent below the free-molecular value; the last step is a finite sum evaluated by computer. (3) Stokes drag with slip is an upper bound for the drag on a body of any shape, and for a sphere we also give an explicit lower bound. For convex bodies with $C^{1,1}$ surface, Epstein's free-molecular drag, with a weight that depends on the collision operator, is an asymptotic upper bound at large Knudsen number. (4) Fourier conduction with a temperature jump is an upper bound for the heat flow between two walls of uniform temperature, and for parallel plates it is exact in both limits. (5) Two-sided matrix bounds hold for the coupled flow of mass and heat along a duct, and the force on an unevenly heated body, as in Crookes's radiometer, is bounded in terms of its drag and its wall temperatures. Published kinetic data and our own numerical solutions are consistent with the bounds. This work was done with the assistance of AI tools under the...",
+      "category": "Rarefied Kinetic Theory / Statistical Physics / Fluid Mechanics / Mathematical Physics",
+      "discipline": "Physics & Science",
+      "latest_version": "MV1",
+      "version_count": 1,
+      "first_date": "2026-12-29T19:52:38Z",
+      "latest_date": "2026-12-29T19:52:38Z",
+      "published_date": "2026-12-29",
+      "pdf_url": "https://mathpreprints.org/WKDCJ.ZNRSQ/v1.pdf",
+      "versions": [
+        {
+          "orig_version": "v1",
+          "version": "MV1",
+          "earliest_utc": "2026-12-29 19:52 UTC",
+          "earliest_utc_iso": "2026-12-29T19:52:38Z",
+          "earliest_source": "GitHub",
+          "date": "2026-12-29",
+          "pdf_url": "https://mathpreprints.org/WKDCJ.ZNRSQ/v1.pdf",
+          "lean4": false,
+          "lean4_status": "none",
+          "lean4_url": "",
+          "note": "",
+          "zenodo_record_id": "25766891",
+          "zenodo_url": "https://zenodo.org/records/25766891",
+          "github_tag": "v1",
+          "github_tag_url": "https://github.com/david44hello/paper_rarefied_gas_slip_bounds/tree/v1",
+          "hexagon_status": "NONE",
+          "palomar_id": "",
+          "platforms": {
+            "mathfolio": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://mathpreprints.org/WKDCJ.ZNRSQ/mv1/",
+              "utc": "2026-12-29 20:00 UTC",
+              "has_pdf": true
+            },
+            "github": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://github.com/david44hello/paper_rarefied_gas_slip_bounds/tree/v1",
+              "tag": "v1",
+              "utc": "2026-12-29 19:52 UTC"
+            },
+            "zenodo": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://zenodo.org/records/25766891",
+              "record_id": "25766891",
+              "doi": "10.5281/zenodo.25766891",
+              "version": "v1",
+              "utc": "2026-12-29 19:56 UTC"
+            },
+            "hexagon": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "version": "",
+              "utc": ""
+            },
+            "palomar": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "utc": ""
+            }
+          },
+          "version_slug": "mv1",
+          "authors": [
+            {
+              "name": "Dave Goel",
+              "orcid": "0009-0008-7568-1943",
+              "handle": "davegoel"
+            }
+          ],
+          "pdf_sha256": "f32f1ff87fef54aa72de20e7cc279431a71b8014fcc3d2a379fa80db26194928",
+          "pdf_bytes": 961291,
+          "proofs": {
+            "has_proofs": true,
+            "sha256sums_url": "https://mathpreprints.org/WKDCJ.ZNRSQ/proofs/v1/SHA256SUMS.txt",
+            "tsr_url": "https://mathpreprints.org/WKDCJ.ZNRSQ/proofs/v1/rarefied_gas_slip_bounds_v1.pdf.tsr",
+            "tsr_sums_url": "https://mathpreprints.org/WKDCJ.ZNRSQ/proofs/v1/SHA256SUMS.txt.tsr",
+            "ots_url": "https://mathpreprints.org/WKDCJ.ZNRSQ/proofs/v1/rarefied_gas_slip_bounds_v1.pdf.ots",
+            "ots_sums_url": "https://mathpreprints.org/WKDCJ.ZNRSQ/proofs/v1/SHA256SUMS.txt.ots",
+            "proof_doc_url": "https://mathpreprints.org/WKDCJ.ZNRSQ/proofs/v1/TIMESTAMP_PROOF.md",
+            "github_timestamps_url": "https://github.com/david44hello/paper_rarefied_gas_slip_bounds/tree/main/timestamps/v1",
+            "files": [
+              "SHA256SUMS.txt",
+              "SHA256SUMS.txt.ots",
+              "SHA256SUMS.txt.tsr",
+              "TIMESTAMP_PROOF.md",
+              "TIMESTAMP_PROOF.txt",
+              "rarefied_gas_slip_bounds_v1.pdf.ots",
+              "rarefied_gas_slip_bounds_v1.pdf.tsr"
+            ]
+          }
+        }
+      ],
+      "mirrors": {
+        "master": {
+          "version": "MV1",
+          "url": "https://mathfolio.org/WKDCJ.ZNRSQ",
+          "status": "Master",
+          "pdf_url": "https://mathpreprints.org/WKDCJ.ZNRSQ/v1.pdf"
+        },
+        "zenodo": {
+          "version": "MV1",
+          "doi": "10.5281/zenodo.25766890",
+          "record_id": "25766891",
+          "url": "https://doi.org/10.5281/zenodo.25766890",
+          "status": "Live (MV1)"
+        },
+        "github": {
+          "repo": "david44hello/paper_rarefied_gas_slip_bounds",
+          "version": "MV1",
+          "tag": "v1",
+          "url": "https://github.com/david44hello/paper_rarefied_gas_slip_bounds",
+          "status": "Live (MV1)"
+        },
+        "hexagon": {
+          "id": "",
+          "version": "",
+          "url": "",
+          "status": "Not on Hexagon"
+        },
+        "palomar": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "arxiv": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "lean4": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "summary": "",
+          "url": ""
+        },
+        "lean": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "url": ""
+        }
+      }
+    },
     {
       "master_id": "STJXW.GXHGD",
       "user": "davegoel",
@@ -80124,7 +80289,7 @@
       ],
       "orcid": "0009-0008-7568-1943",
       "title": "A Bogomolov Theorem for Products of Drinfeld Modules of Arbitrary Ranks",
-      "abstract": "Let A be the ring of functions on a smooth projective geometrically integral curve over 𝔽_q that are regular away from a fixed closed point ∞, let K be a finite extension of Frac(A), and let Φ = (φ₁, …, φ_g) be a finite product of Drinfeld A-modules over K (of generic characteristic) of arbitrary, possibly unequal, ranks r₁, …, r_g, acting on 𝔾_a^g and equipped with the sum ĥ of the canonical heights of Denis. We prove that an irreducible closed subvariety X ⊂ 𝔾_a^g over K̄ contains a Zariski-dense sequence of points P_n with ĥ(P_n) → 0 if and only if X = ζ + H, where ζ is a torsion point of Φ and H is a reduced connected algebraic subgroup in which the Φ-torsion points are Zariski-dense. This is an analogue of the Bogomolov conjecture for arbitrary finite products of Drinfeld modules; earlier work of Bosser and Scanlon covers powers of a single Drinfeld module and, by isogeny, products of pairwise isogenous ones. For unequal ranks, H need not be a Φ-submodule, as an example of Denis, worked out by Demangos, shows. We characterize these subgroups as follows. For a nonconstant t ∈ A, let S = (φ_{1,t^{c₁}}, …, φ_{g,t^{c_g}}) with c_i = lcm(r₁, …, r_g)/r_i, so that all components of S are additive polynomials of the same degree (the equal-degree action of Bosser). The subgroups H are exactly the reduced connected algebraic subgroups with S(H) = H; this class does not depend on t, and each such H splits as a product along the classes of coordinates whose ranks have the same prime-to-p part, where p is the characteristic of 𝔽_q. When all ranks are equal, they are exactly the reduced connected algebraic Φ-submodules. As consequences, we obtain a Manin–Mumford theorem for arbitrary finite products of Drinfeld modules (the Zariski closure of the torsion points on a closed subvariety X is a finite union of torsion translates ζ + H as above) and a positive lower bound for ĥ on the complement in X of the union of all such translates contained in X, which is a finite union.",
+      "abstract": "Let A be the ring of functions on a smooth projective geometrically integral curve over 𝔽_q that are regular away from a fixed closed point ∞, let K be a finite extension of Frac(A), and let Φ = (φ₁, …, φ_g) be a finite product of Drinfeld A-modules over K (of generic characteristic) of arbitrary, possibly unequal, ranks r₁, …, r_g, acting on 𝔾_a^g and equipped with the sum ĥ of the canonical heights of Denis. We prove that an irreducible closed subvariety X ⊂ 𝔾_a^g over K̄ contains a Zariski-dense sequence of points P_n with ĥ(P_n) → 0 if and only if X = ζ + H, where ζ is a torsion point of Φ and H is a reduced connected algebraic subgroup in which the Φ-torsion points are Zariski-dense. This is an analogue of the Bogomolov conjecture for arbitrary finite products of Drinfeld modules; earlier work of Bosser and Scanlon covers powers of a single Drinfeld module and, by isogeny, products of pairwise isogenous ones. For unequal ranks, H need not be a Φ-submodule, as an example of Denis, worked out by Demangos, shows. We characterize these subgroups as follows. For a nonconstant t ∈ A, let S = (φ_{1,t^{c₁}}, …, φ_{g,t^{c_g}}) with c_i = lcm(r₁, …, r_g)/r_i, so that all components of S are additive polynomials of the same degree (the equal-degree action of Bosser). The subgroups H are exactly the reduced connected algebraic subgroups with S(H) = H; this class does not depend on t, and each such H splits as a product along the classes of coordinates whose ranks have the same prime-to-p part, where p is the characteristic of 𝔽_q. When all ranks are equal, they are exactly the reduced connected algebraic Φ-submodules. As consequences, we obtain a Manin–Mumford theorem for arbitrary finite products of Drinfeld modules (the Zariski closure of the torsion points on a closed subvariety X is a finite union of torsion translates ζ + H as above) and a positive lower bound for ĥ on the complement in X of the union of all such translates contained in X, which is a finite union. This work was done with the assistance of AI tools under the author's supervision and steer; the author takes full responsibility for all contents.",
       "category": "math.NT — Number Theory",
       "discipline": "Mathematics",
       "latest_version": "MV4",
@@ -80399,7 +80564,7 @@
           "earliest_utc_iso": "2026-12-17T23:12:06Z",
           "earliest_source": "Zenodo",
           "date": "2026-12-17",
-          "pdf_url": "https://mathpreprints.org/TVDIF.BNZUX/v1.pdf",
+          "pdf_url": "https://zenodo.org/records/25361585/files/paper_102-3U_v1.pdf",
           "lean4": false,
           "lean4_status": "none",
           "lean4_url": "",
@@ -80475,7 +80640,7 @@
         "zenodo": {
           "version": "MV4",
           "doi": "10.5281/zenodo.25361584",
-          "record_id": "25453247",
+          "record_id": "25766982",
           "url": "https://doi.org/10.5281/zenodo.25361584",
           "status": "Live (MV4)"
         },
