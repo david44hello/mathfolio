@@ -9,7 +9,7 @@ Only 32-byte SHA-256 hashes left the author's workstation to obtain these proofs
 - **Proof Package Generated:** `2026-12-29 03:51:33 UTC`
 - **Manifest (`SHA256SUMS.txt`) SHA-256:** `905a15c7d4546ff36cab1810fc4ec597fee04d7a0d7fa69d59e7263e618e8b03`
 - **RFC 3161 Trusted Timestamp (Instant UTC):** **VERIFIED — 2026-12-29 03:51:26 UTC** (signed by DigiCert, serial `0xE10224B553990389C1DAEA91CCD5D293`; verified locally with OpenSSL against system CA root bundle)
-- **OpenTimestamps (Bitcoin Blockchain):** **Pending Bitcoin confirmation — submitted 2026-12-29 03:51 UTC** (4 public Bitcoin calendar(s) committed; Bitcoin block inclusion typically completes in 1–2 hours; not yet Bitcoin-confirmed)
+- **OpenTimestamps (Bitcoin Blockchain):** **Confirmed in Bitcoin block #982103 at 2026-12-29 04:13:27 UTC** (block hash `0000000000000000000202895589d55007c3b91f7defbddaa006f01afa71ee27`; cryptographically verified merkle root)
 
 ## Certified Files & Exact SHA-256 Fingerprints
 | File | Size (bytes) | SHA-256 |
@@ -21,8 +21,8 @@ Only 32-byte SHA-256 hashes left the author's workstation to obtain these proofs
 ## Cryptographic Proof Files in This Folder
 - **RFC 3161 (`.tsr`):** `SHA256SUMS.txt.tsr` certifies `SHA256SUMS.txt` (SHA-256 `905a15c7d4546ff36cab1810fc4ec597fee04d7a0d7fa69d59e7263e618e8b03`) at **`2026-12-29 03:51:26 UTC`** via DigiCert (`http://timestamp.digicert.com`), status: **VERIFIED**.
 - **RFC 3161 (`.tsr`):** `stellarator_bootstrap_confinement_laws_v1.pdf.tsr` certifies `stellarator_bootstrap_confinement_laws_v1.pdf` (SHA-256 `40fdd302d364359e1669093fd087283f860bbaa888b0db6842a1937d874b5bb6`) at **`2026-12-29 03:51:26 UTC`** via DigiCert (`http://timestamp.digicert.com`), status: **VERIFIED**.
-- **OpenTimestamps (`.ots`):** `SHA256SUMS.txt.ots` certifies `SHA256SUMS.txt` (SHA-256 `905a15c7d4546ff36cab1810fc4ec597fee04d7a0d7fa69d59e7263e618e8b03`) — **Pending Bitcoin confirmation — submitted 2026-12-29 03:51 UTC** (calendars: `https://alice.btc.calendar.opentimestamps.org`, `https://bob.btc.calendar.opentimestamps.org`, `https://btc.calendar.catallaxy.com`, `https://finney.calendar.eternitywall.com`).
-- **OpenTimestamps (`.ots`):** `stellarator_bootstrap_confinement_laws_v1.pdf.ots` certifies `stellarator_bootstrap_confinement_laws_v1.pdf` (SHA-256 `40fdd302d364359e1669093fd087283f860bbaa888b0db6842a1937d874b5bb6`) — **Pending Bitcoin confirmation — submitted 2026-12-29 03:51 UTC** (calendars: `https://alice.btc.calendar.opentimestamps.org`, `https://bob.btc.calendar.opentimestamps.org`, `https://btc.calendar.catallaxy.com`, `https://finney.calendar.eternitywall.com`).
+- **OpenTimestamps (`.ots`):** `SHA256SUMS.txt.ots` certifies `SHA256SUMS.txt` (SHA-256 `905a15c7d4546ff36cab1810fc4ec597fee04d7a0d7fa69d59e7263e618e8b03`) — **Confirmed in Bitcoin block #982103 at `2026-12-29 04:13:27 UTC`** (block `0000000000000000000202895589d55007c3b91f7defbddaa006f01afa71ee27`).
+- **OpenTimestamps (`.ots`):** `stellarator_bootstrap_confinement_laws_v1.pdf.ots` certifies `stellarator_bootstrap_confinement_laws_v1.pdf` (SHA-256 `40fdd302d364359e1669093fd087283f860bbaa888b0db6842a1937d874b5bb6`) — **Confirmed in Bitcoin block #982103 at `2026-12-29 04:13:27 UTC`** (block `0000000000000000000202895589d55007c3b91f7defbddaa006f01afa71ee27`).
 
 ## Public Links & Third-Party Web Archives
 - **Zenodo:** https://doi.org/10.5281/zenodo.25737281
