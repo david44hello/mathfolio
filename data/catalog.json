@@ -1,7 +1,7 @@
 {
   "site_name": "MathPreprints",
   "domain": "mathpreprints.org",
-  "generated_utc": "2026-12-29T17:56:19Z",
+  "generated_utc": "2026-12-29T18:00:19Z",
   "users": [
     {
       "username": "davegoel",
@@ -9,7 +9,7 @@
       "orcid": "0009-0008-7568-1943",
       "affiliation": "Independent",
       "hosting_mode": "hosted",
-      "paper_count": 623,
+      "paper_count": 624,
       "profile_path": "/u/davegoel/",
       "scholar_url": "https://scholar.google.com/citations?user=9O2t-MoAAAAJ",
       "arxiv_url": "https://arxiv.org/a/goel_d_2.html",
@@ -37,8 +37,173 @@
       "external_works": []
     }
   ],
-  "paper_count": 623,
+  "paper_count": 624,
   "papers": [
+    {
+      "master_id": "BXKDX.WVRMC",
+      "user": "davegoel",
+      "lifecycle_state": "ACTIVE",
+      "author": "Dave Goel",
+      "authors": [
+        {
+          "name": "Dave Goel",
+          "orcid": "0009-0008-7568-1943",
+          "handle": "davegoel"
+        }
+      ],
+      "orcid": "0009-0008-7568-1943",
+      "title": "Two Material Constants Cap Static Magnetoelectric Coupling in Every Linear Strain-Coupled Composite, Whatever Its 3D Geometry",
+      "abstract": "Composites of a piezoelectric and a piezomagnetic phase turn magnetic into electric signals through strain, although neither phase does so alone. How strong can this magnetoelectric coupling be? Let $k_p,k_m<1$ be the largest electromechanical and magnetomechanical coupling factors of the two phases. We prove that every such linear, insulating composite under quasistatic loads, with any measurable three-dimensional geometry, any anisotropy and any passive phases of positive stiffness, stress-free or clamped, has a coupling factor of at most $k_{\\mathrm{ME}}^\\star=k_pk_m/\\bigl(1+\\sqrt{(1-k_p^2)(1-k_m^2)}\\bigr)$. For $\\mathrm{BaTiO}_3/\\mathrm{CoFe}_2\\mathrm{O}_4$ this is $0.03012$, $33$ times below the limit $1$ from stability. The ceiling is the best possible one in terms of $k_p$ and $k_m$ alone, but no composite of fixed materials with $k_pk_m>0$ attains it. An ideal one-dimensional lever has the same optimum; new is the bound for all three-dimensional geometries. We also prove: (1) clamping a laminate can switch on coupling in directions where the free laminate has none, while on a rigid substrate, with a free top face, uniform layers lose all coupling and pillars of height $h$ and lateral period $a$ tend to a clamped bulk limit with error $O(a/h)$; (2) two-sided bounds for the full $12\\times12$ effective tensor under Willis' spectral factorization; (3) a ceiling for the magnetoelectric polarizability of finite bodies with positive clamped susceptibilities, stray fields included; (4) for passive viscoelastic composites, sum rules over all frequencies and a bound at resonance proportional to $\\frac12\\sqrt{Q_{m,p}Q_{m,m}}$, with the mechanical quality factors of the phases. Three-dimensional simulations illustrate the results. This work was done with the assistance of AI tools under the author's supervision and steer; the author takes full responsibility for all contents.",
+      "category": "Continuum Electromechanics / Multiferroic Magnetoelectric Composites / Mathematical Physics",
+      "discipline": "Physics & Science",
+      "latest_version": "MV1",
+      "version_count": 1,
+      "first_date": "2026-12-29T17:51:39Z",
+      "latest_date": "2026-12-29T17:51:39Z",
+      "published_date": "2026-12-29",
+      "pdf_url": "https://mathpreprints.org/BXKDX.WVRMC/v1.pdf",
+      "versions": [
+        {
+          "orig_version": "v1",
+          "version": "MV1",
+          "earliest_utc": "2026-12-29 17:51 UTC",
+          "earliest_utc_iso": "2026-12-29T17:51:39Z",
+          "earliest_source": "GitHub",
+          "date": "2026-12-29",
+          "pdf_url": "https://mathpreprints.org/BXKDX.WVRMC/v1.pdf",
+          "lean4": false,
+          "lean4_status": "none",
+          "lean4_url": "",
+          "note": "",
+          "zenodo_record_id": "25763695",
+          "zenodo_url": "https://zenodo.org/records/25763695",
+          "github_tag": "v1",
+          "github_tag_url": "https://github.com/david44hello/paper_multiferroic_coupling_ceiling/tree/v1",
+          "hexagon_status": "NONE",
+          "palomar_id": "",
+          "platforms": {
+            "mathfolio": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://mathpreprints.org/BXKDX.WVRMC/mv1/",
+              "utc": "2026-12-29 17:58 UTC",
+              "has_pdf": true
+            },
+            "github": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://github.com/david44hello/paper_multiferroic_coupling_ceiling/tree/v1",
+              "tag": "v1",
+              "utc": "2026-12-29 17:51 UTC"
+            },
+            "zenodo": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://zenodo.org/records/25763695",
+              "record_id": "25763695",
+              "doi": "10.5281/zenodo.25763695",
+              "version": "v1",
+              "utc": "2026-12-29 17:57 UTC"
+            },
+            "hexagon": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "version": "",
+              "utc": ""
+            },
+            "palomar": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "utc": ""
+            }
+          },
+          "version_slug": "mv1",
+          "authors": [
+            {
+              "name": "Dave Goel",
+              "orcid": "0009-0008-7568-1943",
+              "handle": "davegoel"
+            }
+          ],
+          "pdf_sha256": "51ed45f925316047acf59d568bf94457e75671b9411dcef91d2a10baacb96265",
+          "pdf_bytes": 1000629,
+          "proofs": {
+            "has_proofs": true,
+            "sha256sums_url": "https://mathpreprints.org/BXKDX.WVRMC/proofs/v1/SHA256SUMS.txt",
+            "tsr_url": "https://mathpreprints.org/BXKDX.WVRMC/proofs/v1/multiferroic_coupling_ceiling_v1.pdf.tsr",
+            "tsr_sums_url": "https://mathpreprints.org/BXKDX.WVRMC/proofs/v1/SHA256SUMS.txt.tsr",
+            "ots_url": "https://mathpreprints.org/BXKDX.WVRMC/proofs/v1/multiferroic_coupling_ceiling_v1.pdf.ots",
+            "ots_sums_url": "https://mathpreprints.org/BXKDX.WVRMC/proofs/v1/SHA256SUMS.txt.ots",
+            "proof_doc_url": "https://mathpreprints.org/BXKDX.WVRMC/proofs/v1/TIMESTAMP_PROOF.md",
+            "github_timestamps_url": "https://github.com/david44hello/paper_multiferroic_coupling_ceiling/tree/main/timestamps/v1",
+            "files": [
+              "SHA256SUMS.txt",
+              "SHA256SUMS.txt.ots",
+              "SHA256SUMS.txt.tsr",
+              "TIMESTAMP_PROOF.md",
+              "TIMESTAMP_PROOF.txt",
+              "multiferroic_coupling_ceiling_v1.pdf.ots",
+              "multiferroic_coupling_ceiling_v1.pdf.tsr"
+            ]
+          }
+        }
+      ],
+      "mirrors": {
+        "master": {
+          "version": "MV1",
+          "url": "https://mathfolio.org/BXKDX.WVRMC",
+          "status": "Master",
+          "pdf_url": "https://mathpreprints.org/BXKDX.WVRMC/v1.pdf"
+        },
+        "zenodo": {
+          "version": "MV1",
+          "doi": "10.5281/zenodo.25763694",
+          "record_id": "25763695",
+          "url": "https://doi.org/10.5281/zenodo.25763694",
+          "status": "Live (MV1)"
+        },
+        "github": {
+          "repo": "david44hello/paper_multiferroic_coupling_ceiling",
+          "version": "MV1",
+          "tag": "v1",
+          "url": "https://github.com/david44hello/paper_multiferroic_coupling_ceiling",
+          "status": "Live (MV1)"
+        },
+        "hexagon": {
+          "id": "",
+          "version": "",
+          "url": "",
+          "status": "Not on Hexagon"
+        },
+        "palomar": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "arxiv": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "lean4": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "summary": "",
+          "url": ""
+        },
+        "lean": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "url": ""
+        }
+      }
+    },
     {
       "master_id": "SZVTR.FMLKG",
       "user": "davegoel",
@@ -14728,7 +14893,7 @@
           "earliest_utc_iso": "2026-12-27T04:24:15Z",
           "earliest_source": "GitHub",
           "date": "2026-12-27",
-          "pdf_url": "https://mathpreprints.org/PWRFP.PZNXV/v1.pdf",
+          "pdf_url": "https://zenodo.org/records/25675795/files/nearly_uniform_cube_marginal_v1.pdf",
           "lean4": false,
           "lean4_status": "none",
           "lean4_url": "",
