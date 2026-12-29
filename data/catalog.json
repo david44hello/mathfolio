@@ -1,7 +1,7 @@
 {
   "site_name": "MathPreprints",
   "domain": "mathpreprints.org",
-  "generated_utc": "2026-12-29T21:37:53Z",
+  "generated_utc": "2026-12-29T21:55:56Z",
   "users": [
     {
       "username": "davegoel",
@@ -9,7 +9,7 @@
       "orcid": "0009-0008-7568-1943",
       "affiliation": "Independent",
       "hosting_mode": "hosted",
-      "paper_count": 631,
+      "paper_count": 633,
       "profile_path": "/u/davegoel/",
       "scholar_url": "https://scholar.google.com/citations?user=9O2t-MoAAAAJ",
       "arxiv_url": "https://arxiv.org/a/goel_d_2.html",
@@ -37,8 +37,322 @@
       "external_works": []
     }
   ],
-  "paper_count": 631,
+  "paper_count": 633,
   "papers": [
+    {
+      "master_id": "GDJRV.VRVQQ",
+      "user": "davegoel",
+      "lifecycle_state": "ACTIVE",
+      "author": "Dave Goel",
+      "authors": [
+        {
+          "name": "Dave Goel",
+          "orcid": "0009-0008-7568-1943",
+          "handle": "davegoel"
+        }
+      ],
+      "orcid": "0009-0008-7568-1943",
+      "title": "No Deeply Submerged Porous Baffle Can Overdamp Sloshing Waves, Whatever Its Resistance",
+      "abstract": "How much damping can a porous baffle give to a sloshing liquid, and how does the liquid act on the vehicle that carries it? We prove five laws for linear, inviscid, irrotational waves with a flat free surface in bounded three-dimensional containers of general shape. (1) The lowest sloshing frequency in a given direction has a ceiling that sharpens Troesch's classical bound by the impulsive mass of the liquid. The mass that sloshes in this mode is bounded from both sides. A family of hyperboloids attains these bounds. (2) Over an uneven Lipschitz bottom, every sloshing eigenvalue has a lower bound at every depth, computed from a two-dimensional problem on the free surface; it is exact for vertical cylinders. (3) Let a porous baffle leave the liquid connected, and let κ be the largest ratio of the kinetic energies that the same surface potential produces without the baffle and with a solid baffle in its place. Then every oscillating mode has a damping ratio ζ ≤ (√κ − 1)/2, whatever the resistance of the baffle. For a submerged baffle, κ < 9 excludes overdamped sloshing modes away from the relaxation spectrum of the baffle, and the number 9 is sharp. If the walls above the baffle do not overhang, every baffle deeper than 1/(8λ) satisfies this condition, where λ is the lowest sloshing eigenvalue with the solid baffle. (4) When the tank moves freely with a rigid vehicle, the ratios of the coupled to the uncoupled squared frequencies, multiplied over all modes, obey exact formulas in terms of inertia and stiffness, for one and three degrees of freedom and for statically stable vehicles with six. (5) The dissipation of a porous baffle, integrated over all frequencies with the weights ω⁻¹ and ω⁻³, does not depend on its resistance. A very resistant baffle without inertia moves dissipation to high frequencies and does not remove it. Simulations illustrate the laws, and we compare the first and the third with published predictions for spherical tanks and with 87 NASA measurements of ring baffles. This work was done with the assistance of AI tools under the author's supervision and steer; the author takes full responsibility for all contents.",
+      "category": "3D Free-Surface Hydrodynamics / Mixed Steklov Spectral Geometry / Coupled Fluid-Structure Interaction",
+      "discipline": "Physics & Science",
+      "latest_version": "MV1",
+      "version_count": 1,
+      "first_date": "2026-12-29T21:47:30Z",
+      "latest_date": "2026-12-29T21:47:30Z",
+      "published_date": "2026-12-29",
+      "pdf_url": "https://mathpreprints.org/GDJRV.VRVQQ/v1.pdf",
+      "versions": [
+        {
+          "orig_version": "v1",
+          "version": "MV1",
+          "earliest_utc": "2026-12-29 21:47 UTC",
+          "earliest_utc_iso": "2026-12-29T21:47:30Z",
+          "earliest_source": "GitHub",
+          "date": "2026-12-29",
+          "pdf_url": "https://mathpreprints.org/GDJRV.VRVQQ/v1.pdf",
+          "lean4": false,
+          "lean4_status": "none",
+          "lean4_url": "",
+          "note": "",
+          "zenodo_record_id": "25769720",
+          "zenodo_url": "https://zenodo.org/records/25769720",
+          "github_tag": "v1",
+          "github_tag_url": "https://github.com/david44hello/paper_sloshing_laws/tree/v1",
+          "hexagon_status": "NONE",
+          "palomar_id": "",
+          "platforms": {
+            "mathfolio": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://mathpreprints.org/GDJRV.VRVQQ/mv1/",
+              "utc": "2026-12-29 21:52 UTC",
+              "has_pdf": true
+            },
+            "github": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://github.com/david44hello/paper_sloshing_laws/tree/v1",
+              "tag": "v1",
+              "utc": "2026-12-29 21:47 UTC"
+            },
+            "zenodo": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://zenodo.org/records/25769720",
+              "record_id": "25769720",
+              "doi": "10.5281/zenodo.25769720",
+              "version": "v1",
+              "utc": "2026-12-29 21:50 UTC"
+            },
+            "hexagon": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "version": "",
+              "utc": ""
+            },
+            "palomar": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "utc": ""
+            }
+          },
+          "version_slug": "mv1",
+          "authors": [
+            {
+              "name": "Dave Goel",
+              "orcid": "0009-0008-7568-1943",
+              "handle": "davegoel"
+            }
+          ],
+          "pdf_sha256": "5fbe470607ce9860d19ff72d1d3a56b23ec4de00292ccee059d996101ca1da22",
+          "pdf_bytes": 910867,
+          "proofs": {
+            "has_proofs": false
+          }
+        }
+      ],
+      "mirrors": {
+        "master": {
+          "version": "MV1",
+          "url": "https://mathfolio.org/GDJRV.VRVQQ",
+          "status": "Master",
+          "pdf_url": "https://mathpreprints.org/GDJRV.VRVQQ/v1.pdf"
+        },
+        "zenodo": {
+          "version": "MV1",
+          "doi": "10.5281/zenodo.25769719",
+          "record_id": "25769720",
+          "url": "https://doi.org/10.5281/zenodo.25769719",
+          "status": "Live (MV1)"
+        },
+        "github": {
+          "repo": "david44hello/paper_sloshing_laws",
+          "version": "MV1",
+          "tag": "v1",
+          "url": "https://github.com/david44hello/paper_sloshing_laws",
+          "status": "Live (MV1)"
+        },
+        "hexagon": {
+          "id": "",
+          "version": "",
+          "url": "",
+          "status": "Not on Hexagon"
+        },
+        "palomar": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "arxiv": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "lean4": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "summary": "",
+          "url": ""
+        },
+        "lean": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "url": ""
+        }
+      }
+    },
+    {
+      "master_id": "WSTFN.RXFWG",
+      "user": "davegoel",
+      "lifecycle_state": "ACTIVE",
+      "author": "Dave Goel",
+      "authors": [
+        {
+          "name": "Dave Goel",
+          "orcid": "0009-0008-7568-1943",
+          "handle": "davegoel"
+        }
+      ],
+      "orcid": "0009-0008-7568-1943",
+      "title": "Planar Viscous Flow Forgets Its Obstacles and Converges to the Lamb–Oseen Vortex, However Strong the Circulation",
+      "abstract": "We prove that planar viscous flow around obstacles converges to the self-similar Lamb–Oseen vortex, for every circulation at infinity and for every initial perturbation of finite energy, however large. The flow solves the incompressible Navier–Stokes equations in a smooth two-dimensional exterior domain with the no-slip condition. The initial velocity is the sum of a vortex of circulation $\\alpha$ at infinity and an arbitrary field of finite energy, that is, a square integrable divergence free field tangent to the boundary. For every real $\\alpha$ the solution converges in the energy norm, the $L^2$ norm of the velocity, to the Lamb–Oseen vortex of circulation $\\alpha$, and the scaled gradient converges as well. We obtain no rate. Earlier results for exterior domains assume that the circulation lies below a threshold. Iftimie, Karch and Lacave proved scaled $L^p$ convergence for $2<p<\\infty$ around one obstacle, and Gallay and Maekawa proved convergence in the energy norm and of the scaled gradient, with rates, for perturbations that also lie in $L^q$ for some $1<q<2$. Our proof shows that the energy of the perturbation stays bounded, and that every rescaled limit of the flow is a flow in the whole plane issued from a point vortex or from rest. Known uniqueness theorems then identify the limit. This work was done with the assistance of AI tools under the author's supervision and steer; the author takes full responsibility for all contents.",
+      "category": "Mathematics",
+      "discipline": "Mathematics",
+      "latest_version": "MV1",
+      "version_count": 1,
+      "first_date": "2026-12-29T21:45:11Z",
+      "latest_date": "2026-12-29T21:45:11Z",
+      "published_date": "2026-12-29",
+      "pdf_url": "https://mathpreprints.org/WSTFN.RXFWG/v1.pdf",
+      "versions": [
+        {
+          "orig_version": "v1",
+          "version": "MV1",
+          "earliest_utc": "2026-12-29 21:45 UTC",
+          "earliest_utc_iso": "2026-12-29T21:45:11Z",
+          "earliest_source": "GitHub",
+          "date": "2026-12-29",
+          "pdf_url": "https://mathpreprints.org/WSTFN.RXFWG/v1.pdf",
+          "lean4": false,
+          "lean4_status": "none",
+          "lean4_url": "",
+          "note": "",
+          "zenodo_record_id": "25769930",
+          "zenodo_url": "https://zenodo.org/records/25769930",
+          "github_tag": "v1",
+          "github_tag_url": "https://github.com/david44hello/paper_viscous_flow_obstacles_lamb_oseen_vortex/tree/v1",
+          "hexagon_status": "NONE",
+          "palomar_id": "",
+          "platforms": {
+            "mathfolio": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://mathpreprints.org/WSTFN.RXFWG/mv1/",
+              "utc": "2026-12-29 21:52 UTC",
+              "has_pdf": true
+            },
+            "github": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://github.com/david44hello/paper_viscous_flow_obstacles_lamb_oseen_vortex/tree/v1",
+              "tag": "v1",
+              "utc": "2026-12-29 21:45 UTC"
+            },
+            "zenodo": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://zenodo.org/records/25769930",
+              "record_id": "25769930",
+              "doi": "10.5281/zenodo.25769930",
+              "version": "v1",
+              "utc": "2026-12-29 21:50 UTC"
+            },
+            "hexagon": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "version": "",
+              "utc": ""
+            },
+            "palomar": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "utc": ""
+            }
+          },
+          "version_slug": "mv1",
+          "authors": [
+            {
+              "name": "Dave Goel",
+              "orcid": "0009-0008-7568-1943",
+              "handle": "davegoel"
+            }
+          ],
+          "pdf_sha256": "0b6293b7eb458bb985bb91544f0480612b8848e7faf3902a1b04712bbb7af8b5",
+          "pdf_bytes": 407667,
+          "proofs": {
+            "has_proofs": true,
+            "sha256sums_url": "https://mathpreprints.org/WSTFN.RXFWG/proofs/v1/SHA256SUMS.txt",
+            "tsr_url": "https://mathpreprints.org/WSTFN.RXFWG/proofs/v1/viscous_flow_obstacles_lamb_oseen_vortex_v1.pdf.tsr",
+            "tsr_sums_url": "https://mathpreprints.org/WSTFN.RXFWG/proofs/v1/SHA256SUMS.txt.tsr",
+            "ots_url": "https://mathpreprints.org/WSTFN.RXFWG/proofs/v1/viscous_flow_obstacles_lamb_oseen_vortex_v1.pdf.ots",
+            "ots_sums_url": "https://mathpreprints.org/WSTFN.RXFWG/proofs/v1/SHA256SUMS.txt.ots",
+            "proof_doc_url": "https://mathpreprints.org/WSTFN.RXFWG/proofs/v1/TIMESTAMP_PROOF.md",
+            "github_timestamps_url": "https://github.com/david44hello/paper_viscous_flow_obstacles_lamb_oseen_vortex/tree/main/timestamps/v1",
+            "files": [
+              "SHA256SUMS.txt",
+              "SHA256SUMS.txt.ots",
+              "SHA256SUMS.txt.tsr",
+              "TIMESTAMP_PROOF.md",
+              "TIMESTAMP_PROOF.txt",
+              "viscous_flow_obstacles_lamb_oseen_vortex_v1.pdf.ots",
+              "viscous_flow_obstacles_lamb_oseen_vortex_v1.pdf.tsr"
+            ]
+          }
+        }
+      ],
+      "mirrors": {
+        "master": {
+          "version": "MV1",
+          "url": "https://mathfolio.org/WSTFN.RXFWG",
+          "status": "Master",
+          "pdf_url": "https://mathpreprints.org/WSTFN.RXFWG/v1.pdf"
+        },
+        "zenodo": {
+          "version": "MV1",
+          "doi": "10.5281/zenodo.25769929",
+          "record_id": "25769930",
+          "url": "https://doi.org/10.5281/zenodo.25769929",
+          "status": "Live (MV1)"
+        },
+        "github": {
+          "repo": "david44hello/paper_viscous_flow_obstacles_lamb_oseen_vortex",
+          "version": "MV1",
+          "tag": "v1",
+          "url": "https://github.com/david44hello/paper_viscous_flow_obstacles_lamb_oseen_vortex",
+          "status": "Live (MV1)"
+        },
+        "hexagon": {
+          "id": "",
+          "version": "",
+          "url": "",
+          "status": "Not on Hexagon"
+        },
+        "palomar": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "arxiv": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "lean4": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "summary": "",
+          "url": ""
+        },
+        "lean": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "url": ""
+        }
+      }
+    },
     {
       "master_id": "VJRBJ.MVQJX",
       "user": "davegoel",
@@ -1886,15 +2200,15 @@
           "earliest_source": "GitHub",
           "date": "2026-12-29",
           "pdf_url": "https://mathpreprints.org/CBWPV.WKHPB/v1.pdf",
-          "lean4": false,
-          "lean4_status": "none",
-          "lean4_url": "",
+          "lean4": true,
+          "lean4_status": "partial",
+          "lean4_url": "https://github.com/david44hello/paper_reduced_baum_connes_rank2_wall_5manifolds/tree/main/lean",
           "note": "",
           "zenodo_record_id": "25762883",
           "zenodo_url": "https://zenodo.org/records/25762883",
           "github_tag": "v1",
           "github_tag_url": "https://github.com/david44hello/paper_reduced_baum_connes_rank2_wall_5manifolds/tree/v1",
-          "hexagon_status": "NONE",
+          "hexagon_status": "QUEUED",
           "palomar_id": "",
           "platforms": {
             "mathfolio": {
@@ -1922,7 +2236,7 @@
             },
             "hexagon": {
               "present": false,
-              "status": "NONE",
+              "status": "QUEUED",
               "url": "",
               "id": "",
               "version": "",
@@ -2005,17 +2319,17 @@
           "status": ""
         },
         "lean4": {
-          "status": "NONE",
+          "status": "PARTIAL",
           "verified": false,
-          "label": "",
-          "summary": "",
-          "url": ""
+          "label": "Lean 4 (partial)",
+          "summary": "Partial Lean 4 companion (selected steps; see paper footnote)",
+          "url": "https://github.com/david44hello/paper_reduced_baum_connes_rank2_wall_5manifolds/tree/main/lean"
         },
         "lean": {
-          "status": "NONE",
+          "status": "PARTIAL",
           "verified": false,
-          "label": "",
-          "url": ""
+          "label": "Partial Lean 4 companion (selected steps; see paper footnote)",
+          "url": "https://github.com/david44hello/paper_reduced_baum_connes_rank2_wall_5manifolds/tree/main/lean"
         }
       }
     },
@@ -3206,15 +3520,15 @@
           "earliest_source": "GitHub",
           "date": "2026-12-29",
           "pdf_url": "https://mathpreprints.org/SQZKW.LNNWG/v1.pdf",
-          "lean4": false,
-          "lean4_status": "none",
-          "lean4_url": "",
+          "lean4": true,
+          "lean4_status": "verified",
+          "lean4_url": "https://github.com/david44hello/paper_singleton_sections_digit_sets/tree/v1",
           "note": "",
           "zenodo_record_id": "25748402",
           "zenodo_url": "https://zenodo.org/records/25748402",
           "github_tag": "v1",
           "github_tag_url": "https://github.com/david44hello/paper_singleton_sections_digit_sets/tree/v1",
-          "hexagon_status": "NONE",
+          "hexagon_status": "QUEUED",
           "palomar_id": "",
           "platforms": {
             "mathfolio": {
@@ -3242,7 +3556,7 @@
             },
             "hexagon": {
               "present": false,
-              "status": "NONE",
+              "status": "QUEUED",
               "url": "",
               "id": "",
               "version": "",
@@ -3325,17 +3639,17 @@
           "status": ""
         },
         "lean4": {
-          "status": "NONE",
-          "verified": false,
-          "label": "",
-          "summary": "",
-          "url": ""
+          "status": "VERIFIED",
+          "verified": true,
+          "label": "Lean 4",
+          "summary": "Lean 4 verified (7 checked statements)",
+          "url": "https://github.com/david44hello/paper_singleton_sections_digit_sets/tree/main/lean"
         },
         "lean": {
-          "status": "NONE",
-          "verified": false,
-          "label": "",
-          "url": ""
+          "status": "VERIFIED",
+          "verified": true,
+          "label": "Lean 4 verified (7 checked statements)",
+          "url": "https://github.com/david44hello/paper_singleton_sections_digit_sets/tree/main/lean"
         }
       }
     },
@@ -6983,16 +7297,88 @@
       ],
       "orcid": "0009-0008-7568-1943",
       "title": "Fixed-Profile Soliton Resolution Fails for the 5D Energy-Critical Heat Equation: A Bounded Solution Changes Shape Forever",
-      "abstract": "We construct a solution of the five-dimensional focusing energy-critical heat equation that exists for all positive times, stays bounded, and never settles to one shape. Its trajectory is precompact in the homogeneous energy space, and its strong omega limit is an arc of sign-changing stationary states, no two of which agree up to translation, scaling, orthogonal transformation and sign. In particular, no finite list of fixed profiles with asymptotically separated parameters gives soliton resolution along the full time axis. All limiting states belong to a single conformal orbit. The initial data lie in the homogeneous energy space but not in $L^2$. The energy of their slowly decaying tail tends to zero under the free heat flow, and yet this tail drives a persistent motion along that orbit. We identify the vector field generating the motion by testing on growing balls and absorb the remaining error by a change of coordinates. This work was done with the assistance of AI tools under the author's supervision and steer; the author takes full responsibility for all contents.",
+      "abstract": "We construct a solution of the five-dimensional focusing energy-critical heat equation that exists for all positive times, stays bounded, and never settles to one shape. Its trajectory is precompact in the homogeneous energy space, and its strong omega limit is an arc of sign-changing stationary states, no two of which agree up to translation, scaling, orthogonal transformation and sign. In particular, no finite list of fixed profiles with asymptotically separated parameters gives soliton resolution along the full time axis. All limiting states belong to a single conformal orbit. The initial data lie in the homogeneous energy space but not in L². The energy of their slowly decaying tail tends to zero under the free heat flow, and yet this tail drives a persistent motion along that orbit. We identify the vector field generating the motion by testing on growing balls and absorb the remaining error by a change of coordinates. For precompact trajectories with a nondegenerate limiting state, finite mass restores convergence. In dimensions five and six, if the data are also in L² and one limiting state is nondegenerate, in the sense that the kernel of its linearization is generated by conformal transformations, then the solution converges strongly to this state. Harada proved this for the positive state in dimension six. Here the state may change sign. Lean source link (when available): https://github.com/david44hello/paper_critical_heat_changing_shapes/tree/main/lean This work was done with the assistance of AI tools under the author's supervision and steer; the author takes full responsibility for all contents.",
       "category": "Mathematics",
       "discipline": "Mathematics",
-      "latest_version": "MV1",
-      "version_count": 1,
+      "latest_version": "MV2",
+      "version_count": 2,
       "first_date": "2026-12-29T03:36:19Z",
-      "latest_date": "2026-12-29T03:36:19Z",
+      "latest_date": "2026-12-29T21:52:55Z",
       "published_date": "2026-12-29",
-      "pdf_url": "https://mathpreprints.org/XVTTN.VMQVP/v1.pdf",
+      "pdf_url": "https://mathpreprints.org/XVTTN.VMQVP/v2.pdf",
       "versions": [
+        {
+          "orig_version": "v2",
+          "version": "MV2",
+          "earliest_utc": "2026-12-29 21:52 UTC",
+          "earliest_utc_iso": "2026-12-29T21:52:55Z",
+          "earliest_source": "GitHub",
+          "date": "2026-12-29",
+          "pdf_url": "https://mathpreprints.org/XVTTN.VMQVP/v2.pdf",
+          "lean4": false,
+          "lean4_status": "none",
+          "lean4_url": "",
+          "note": "",
+          "zenodo_record_id": "25770141",
+          "zenodo_url": "https://zenodo.org/records/25770141",
+          "github_tag": "v2",
+          "github_tag_url": "https://github.com/david44hello/paper_critical_heat_changing_shapes/tree/v2",
+          "hexagon_status": "NONE",
+          "palomar_id": "",
+          "platforms": {
+            "mathfolio": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://mathpreprints.org/XVTTN.VMQVP/mv2/",
+              "utc": "2026-12-29 21:55 UTC",
+              "has_pdf": true
+            },
+            "github": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://github.com/david44hello/paper_critical_heat_changing_shapes/tree/v2",
+              "tag": "v2",
+              "utc": "2026-12-29 21:52 UTC"
+            },
+            "zenodo": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://zenodo.org/records/25770141",
+              "record_id": "25770141",
+              "doi": "10.5281/zenodo.25770141",
+              "version": "v2",
+              "utc": "2026-12-29 21:55 UTC"
+            },
+            "hexagon": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "version": "",
+              "utc": ""
+            },
+            "palomar": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "utc": ""
+            }
+          },
+          "version_slug": "mv2",
+          "authors": [
+            {
+              "name": "Dave Goel",
+              "orcid": "0009-0008-7568-1943",
+              "handle": "davegoel"
+            }
+          ],
+          "pdf_sha256": "47b0530159a1b43af1337d6bb0f3f44e0e5a5aecb5bcb7fab297ef0e0e238d7f",
+          "pdf_bytes": 455269,
+          "proofs": {
+            "has_proofs": false
+          }
+        },
         {
           "orig_version": "v1",
           "version": "MV1",
@@ -7084,24 +7470,24 @@
       ],
       "mirrors": {
         "master": {
-          "version": "MV1",
+          "version": "MV2",
           "url": "https://mathfolio.org/XVTTN.VMQVP",
           "status": "Master",
-          "pdf_url": "https://mathpreprints.org/XVTTN.VMQVP/v1.pdf"
+          "pdf_url": "https://mathpreprints.org/XVTTN.VMQVP/v2.pdf"
         },
         "zenodo": {
-          "version": "MV1",
+          "version": "MV2",
           "doi": "10.5281/zenodo.25737132",
-          "record_id": "25737133",
+          "record_id": "25770141",
           "url": "https://doi.org/10.5281/zenodo.25737132",
-          "status": "Live (MV1)"
+          "status": "Live (MV2)"
         },
         "github": {
           "repo": "david44hello/paper_critical_heat_changing_shapes",
-          "version": "MV1",
-          "tag": "v1",
+          "version": "MV2",
+          "tag": "v2",
           "url": "https://github.com/david44hello/paper_critical_heat_changing_shapes",
-          "status": "Live (MV1)"
+          "status": "Live (MV2)"
         },
         "hexagon": {
           "id": "2612.11031",
@@ -7916,13 +8302,13 @@
           "pdf_url": "https://mathpreprints.org/NLRQN.WPRTP/v3.pdf",
           "lean4": true,
           "lean4_status": "partial",
-          "lean4_url": "https://github.com/david44hello/paper_singleton_sections_codimension_two/tree/v3",
+          "lean4_url": "https://github.com/david44hello/paper_singleton_sections_codimension_two/tree/main/lean",
           "note": "",
           "zenodo_record_id": "25748863",
           "zenodo_url": "https://zenodo.org/records/25748863",
           "github_tag": "v3",
           "github_tag_url": "https://github.com/david44hello/paper_singleton_sections_codimension_two/tree/v3",
-          "hexagon_status": "NONE",
+          "hexagon_status": "QUEUED",
           "palomar_id": "",
           "platforms": {
             "mathfolio": {
@@ -7950,7 +8336,7 @@
             },
             "hexagon": {
               "present": false,
-              "status": "NONE",
+              "status": "QUEUED",
               "url": "",
               "id": "",
               "version": "",
@@ -8213,13 +8599,13 @@
           "verified": false,
           "label": "Lean 4 (partial)",
           "summary": "Partial Lean 4 companion (selected steps; see paper footnote)",
-          "url": "https://github.com/david44hello/paper_singleton_sections_codimension_two"
+          "url": "https://github.com/david44hello/paper_singleton_sections_codimension_two/tree/main/lean"
         },
         "lean": {
           "status": "PARTIAL",
           "verified": false,
           "label": "Partial Lean 4 companion (selected steps; see paper footnote)",
-          "url": "https://github.com/david44hello/paper_singleton_sections_codimension_two"
+          "url": "https://github.com/david44hello/paper_singleton_sections_codimension_two/tree/main/lean"
         }
       }
     },
@@ -42349,7 +42735,7 @@
           "pdf_url": "https://mathpreprints.org/XVJFQ.HJSBS/v1.pdf",
           "lean4": true,
           "lean4_status": "partial",
-          "lean4_url": "https://github.com/david44hello/paper_hubbard-model-phase-separation-at-small-positive-temperature/tree/v1",
+          "lean4_url": "https://github.com/david44hello/paper_hubbard-model-phase-separation-at-small-positive-temperature",
           "note": "",
           "zenodo_record_id": "25603589",
           "zenodo_url": "https://zenodo.org/records/25603589",
@@ -114543,17 +114929,89 @@
         }
       ],
       "orcid": "0009-0008-7568-1943",
-      "title": "Pillai's (1936) Conjecture Proved Without abc; Sierpiński's (1970) Question Settled",
+      "title": "Pillai's (1936) Conjecture Proven Without abc; Sierpiński's (1970) Question Settled",
       "abstract": "We prove Pillai's 1936 conjecture effectively without abc, obtaining explicit polynomial-size bounds in the gap k outside four low-exponent square cases and classifying all fourteen gaps 1 <= k <= 14. We settle Sierpiński's 1970 question by showing that 6 is the smallest positive integer not a difference of two proper powers (m^e, integers m, e >= 2), and 14 is the second; 3^3 - 5^2 = 2, 2^7 - 5^3 = 3, and 13^3 - 3^7 = 10 are unique at gaps 2, 3, and 10. For distinct powers with odd prime exponents p >= 5, q >= 3 and integers x, y >= 2 without coprimality, max(x^p, y^q) < 2^89 |x^p - y^q|^43. For integer solutions of x^2 - D = y^p (y >= 2, D != 0, prime p >= 13), p log y < 21.44 log |D| + 160, closing all 26 open prime intervals in Barros's tables for 1 <= D <= 100.",
       "category": "math.NT — Number Theory",
       "discipline": "Mathematics",
-      "latest_version": "MV2",
-      "version_count": 2,
+      "latest_version": "MV3",
+      "version_count": 3,
       "first_date": "2026-12-15T15:44:06Z",
-      "latest_date": "2026-12-23T11:51:09Z",
+      "latest_date": "2026-12-29T21:52:14Z",
       "published_date": "2026-12-15",
-      "pdf_url": "https://mathpreprints.org/SOJPR.RCNCA/v2.pdf",
+      "pdf_url": "https://mathpreprints.org/SOJPR.RCNCA/v3.pdf",
       "versions": [
+        {
+          "orig_version": "v3",
+          "version": "MV3",
+          "earliest_utc": "2026-12-29 21:52 UTC",
+          "earliest_utc_iso": "2026-12-29T21:52:14Z",
+          "earliest_source": "GitHub",
+          "date": "2026-12-29",
+          "pdf_url": "https://mathpreprints.org/SOJPR.RCNCA/v3.pdf",
+          "lean4": true,
+          "lean4_status": "partial",
+          "lean4_url": "https://github.com/david44hello/paper_pillai-gaps-lebesgue-nagell/tree/v3",
+          "note": "",
+          "zenodo_record_id": "25769888",
+          "zenodo_url": "https://zenodo.org/records/25769888",
+          "github_tag": "v3",
+          "github_tag_url": "https://github.com/david44hello/paper_pillai-gaps-lebesgue-nagell/tree/v3",
+          "hexagon_status": "QUEUED",
+          "palomar_id": "",
+          "platforms": {
+            "mathfolio": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://mathpreprints.org/SOJPR.RCNCA/mv3/",
+              "utc": "2026-12-29 21:55 UTC",
+              "has_pdf": true
+            },
+            "github": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://github.com/david44hello/paper_pillai-gaps-lebesgue-nagell/tree/v3",
+              "tag": "v3",
+              "utc": "2026-12-29 21:52 UTC"
+            },
+            "zenodo": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://zenodo.org/records/25769888",
+              "record_id": "25769888",
+              "doi": "10.5281/zenodo.25769888",
+              "version": "v3",
+              "utc": "2026-12-29 21:55 UTC"
+            },
+            "hexagon": {
+              "present": false,
+              "status": "QUEUED",
+              "url": "https://hexagonmath.org/2612.02411",
+              "id": "2612.02411",
+              "version": "",
+              "utc": ""
+            },
+            "palomar": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "utc": ""
+            }
+          },
+          "version_slug": "mv3",
+          "authors": [
+            {
+              "name": "Dave Goel",
+              "orcid": "0009-0008-7568-1943",
+              "handle": "davegoel"
+            }
+          ],
+          "pdf_sha256": "7b1100fef692d953795adb2d8a3b4b34b79a953fd1af9e5cfa3135b611343816",
+          "pdf_bytes": 793265,
+          "proofs": {
+            "has_proofs": false
+          }
+        },
         {
           "orig_version": "v2",
           "version": "MV2",
@@ -114561,7 +115019,7 @@
           "earliest_utc_iso": "2026-12-23T11:51:09Z",
           "earliest_source": "Zenodo",
           "date": "2026-12-23",
-          "pdf_url": "https://mathpreprints.org/SOJPR.RCNCA/v2.pdf",
+          "pdf_url": "https://zenodo.org/records/25564610/files/pillai_lebesgue_nagell_156_v2.pdf",
           "lean4": true,
           "lean4_status": "partial",
           "lean4_url": "https://github.com/david44hello/paper_pillai-gaps-lebesgue-nagell/tree/v2",
@@ -114727,24 +115185,24 @@
       ],
       "mirrors": {
         "master": {
-          "version": "MV2",
+          "version": "MV3",
           "url": "https://mathfolio.org/SOJPR.RCNCA",
           "status": "Master",
-          "pdf_url": "https://mathpreprints.org/SOJPR.RCNCA/v2.pdf"
+          "pdf_url": "https://mathpreprints.org/SOJPR.RCNCA/v3.pdf"
         },
         "zenodo": {
-          "version": "MV2",
+          "version": "MV3",
           "doi": "10.5281/zenodo.25245096",
-          "record_id": "25564610",
+          "record_id": "25769888",
           "url": "https://doi.org/10.5281/zenodo.25245096",
-          "status": "Live (MV2)"
+          "status": "Live (MV3)"
         },
         "github": {
           "repo": "david44hello/paper_pillai-gaps-lebesgue-nagell",
-          "version": "MV2",
-          "tag": "v2",
+          "version": "MV3",
+          "tag": "v3",
           "url": "https://github.com/david44hello/paper_pillai-gaps-lebesgue-nagell",
-          "status": "Live (MV2)"
+          "status": "Live (MV3)"
         },
         "hexagon": {
           "id": "2612.02411",
