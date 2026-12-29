@@ -9,7 +9,7 @@ Only 32-byte SHA-256 hashes left the author's workstation to obtain these proofs
 - **Proof Package Generated:** `2026-12-28 21:55:24 UTC`
 - **Manifest (`SHA256SUMS.txt`) SHA-256:** `6f8954110999025c55e97a4c1bff58aba02df1b82de525ad6d8a30bd76cce107`
 - **RFC 3161 Trusted Timestamp (Instant UTC):** **VERIFIED — 2026-12-28 21:55:18 UTC** (signed by DigiCert, serial `0x4C4D33C827C5165255674339E7F2FA32`; verified locally with OpenSSL against system CA root bundle)
-- **OpenTimestamps (Bitcoin Blockchain):** **Pending Bitcoin confirmation — submitted 2026-12-28 21:55 UTC** (4 public Bitcoin calendar(s) committed; Bitcoin block inclusion typically completes in 1–2 hours; not yet Bitcoin-confirmed)
+- **OpenTimestamps (Bitcoin Blockchain):** **Confirmed in Bitcoin block #982068 at 2026-12-28 22:18:55 UTC** (block hash `00000000000000000001da3f6166db3aeee6efec945a05ce7a20264f08075df7`; cryptographically verified merkle root)
 
 ## Certified Files & Exact SHA-256 Fingerprints
 | File | Size (bytes) | SHA-256 |
@@ -21,8 +21,8 @@ Only 32-byte SHA-256 hashes left the author's workstation to obtain these proofs
 ## Cryptographic Proof Files in This Folder
 - **RFC 3161 (`.tsr`):** `SHA256SUMS.txt.tsr` certifies `SHA256SUMS.txt` (SHA-256 `6f8954110999025c55e97a4c1bff58aba02df1b82de525ad6d8a30bd76cce107`) at **`2026-12-28 21:55:18 UTC`** via DigiCert (`http://timestamp.digicert.com`), status: **VERIFIED**.
 - **RFC 3161 (`.tsr`):** `axial_dipole_dynamo_bounds_v1.pdf.tsr` certifies `axial_dipole_dynamo_bounds_v1.pdf` (SHA-256 `bca09fc4e4e23939af26040cd5518d413be50b58014d666018c9b494a9570016`) at **`2026-12-28 21:55:18 UTC`** via DigiCert (`http://timestamp.digicert.com`), status: **VERIFIED**.
-- **OpenTimestamps (`.ots`):** `SHA256SUMS.txt.ots` certifies `SHA256SUMS.txt` (SHA-256 `6f8954110999025c55e97a4c1bff58aba02df1b82de525ad6d8a30bd76cce107`) — **Pending Bitcoin confirmation — submitted 2026-12-28 21:55 UTC** (calendars: `https://alice.btc.calendar.opentimestamps.org`, `https://bob.btc.calendar.opentimestamps.org`, `https://btc.calendar.catallaxy.com`, `https://finney.calendar.eternitywall.com`).
-- **OpenTimestamps (`.ots`):** `axial_dipole_dynamo_bounds_v1.pdf.ots` certifies `axial_dipole_dynamo_bounds_v1.pdf` (SHA-256 `bca09fc4e4e23939af26040cd5518d413be50b58014d666018c9b494a9570016`) — **Pending Bitcoin confirmation — submitted 2026-12-28 21:55 UTC** (calendars: `https://alice.btc.calendar.opentimestamps.org`, `https://bob.btc.calendar.opentimestamps.org`, `https://btc.calendar.catallaxy.com`, `https://finney.calendar.eternitywall.com`).
+- **OpenTimestamps (`.ots`):** `SHA256SUMS.txt.ots` certifies `SHA256SUMS.txt` (SHA-256 `6f8954110999025c55e97a4c1bff58aba02df1b82de525ad6d8a30bd76cce107`) — **Confirmed in Bitcoin block #982068 at `2026-12-28 22:18:55 UTC`** (block `00000000000000000001da3f6166db3aeee6efec945a05ce7a20264f08075df7`).
+- **OpenTimestamps (`.ots`):** `axial_dipole_dynamo_bounds_v1.pdf.ots` certifies `axial_dipole_dynamo_bounds_v1.pdf` (SHA-256 `bca09fc4e4e23939af26040cd5518d413be50b58014d666018c9b494a9570016`) — **Confirmed in Bitcoin block #982068 at `2026-12-28 22:18:55 UTC`** (block `00000000000000000001da3f6166db3aeee6efec945a05ce7a20264f08075df7`).
 
 ## Public Links & Third-Party Web Archives
 - **Zenodo:** https://doi.org/10.5281/zenodo.25730286
