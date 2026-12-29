@@ -1,7 +1,7 @@
 {
   "site_name": "MathPreprints",
   "domain": "mathpreprints.org",
-  "generated_utc": "2026-12-29T00:14:51Z",
+  "generated_utc": "2026-12-29T00:45:23Z",
   "users": [
     {
       "username": "davegoel",
@@ -2975,9 +2975,9 @@
           "earliest_source": "GitHub",
           "date": "2026-12-27",
           "pdf_url": "https://mathpreprints.org/XLTPZ.CMCLQ/v1.pdf",
-          "lean4": false,
-          "lean4_status": "none",
-          "lean4_url": "",
+          "lean4": true,
+          "lean4_status": "partial",
+          "lean4_url": "https://github.com/david44hello/paper_capillary_wetting_laws/tree/v1",
           "note": "",
           "zenodo_record_id": "25700491",
           "zenodo_url": "https://zenodo.org/records/25700491",
@@ -3094,17 +3094,17 @@
           "status": ""
         },
         "lean4": {
-          "status": "NONE",
+          "status": "PARTIAL",
           "verified": false,
-          "label": "",
-          "summary": "",
-          "url": ""
+          "label": "Lean 4 (partial)",
+          "summary": "Partial Lean 4 companion (selected steps; see paper footnote)",
+          "url": "https://github.com/david44hello/paper_capillary_wetting_laws"
         },
         "lean": {
-          "status": "NONE",
+          "status": "PARTIAL",
           "verified": false,
-          "label": "",
-          "url": ""
+          "label": "Partial Lean 4 companion (selected steps; see paper footnote)",
+          "url": "https://github.com/david44hello/paper_capillary_wetting_laws"
         }
       }
     },
@@ -35028,7 +35028,7 @@
           "zenodo_url": "https://zenodo.org/records/25703934",
           "github_tag": "v2",
           "github_tag_url": "https://github.com/david44hello/paper_weak-exchange-phase-separation-t-j-model-square-lattice/tree/v2",
-          "hexagon_status": "MODERATION",
+          "hexagon_status": "LIVE",
           "palomar_id": "",
           "platforms": {
             "mathfolio": {
@@ -35055,12 +35055,12 @@
               "utc": "2026-12-28 03:35 UTC"
             },
             "hexagon": {
-              "present": false,
-              "status": "MODERATION",
-              "url": "",
-              "id": "",
+              "present": true,
+              "status": "LIVE",
+              "url": "https://hexagonmath.org/2612.10693",
+              "id": "2612.10693",
               "version": "",
-              "utc": ""
+              "utc": "2026-12-29 00:01 UTC"
             },
             "palomar": {
               "present": false,
@@ -35211,10 +35211,10 @@
           "status": "Live (MV2)"
         },
         "hexagon": {
-          "id": "",
-          "version": "",
-          "url": "",
-          "status": "Not on Hexagon"
+          "id": "2612.10693",
+          "version": "MV2",
+          "url": "https://hexagonmath.org/2612.10693",
+          "status": "Live (MV2)"
         },
         "palomar": {
           "id": "",
@@ -35281,7 +35281,7 @@
           "zenodo_url": "https://zenodo.org/records/25705469",
           "github_tag": "v2",
           "github_tag_url": "https://github.com/david44hello/paper_weak-exchange-phase-separation-t-j-model/tree/v2",
-          "hexagon_status": "QUEUED",
+          "hexagon_status": "MODERATION",
           "palomar_id": "",
           "platforms": {
             "mathfolio": {
@@ -35309,7 +35309,7 @@
             },
             "hexagon": {
               "present": false,
-              "status": "QUEUED",
+              "status": "MODERATION",
               "url": "",
               "id": "",
               "version": "",
@@ -74064,7 +74064,7 @@
           "zenodo_url": "https://zenodo.org/records/25679729",
           "github_tag": "v2",
           "github_tag_url": "https://github.com/david44hello/paper_rank6-big-image/tree/v2",
-          "hexagon_status": "NONE",
+          "hexagon_status": "QUEUED",
           "palomar_id": "",
           "platforms": {
             "mathfolio": {
@@ -74092,7 +74092,7 @@
             },
             "hexagon": {
               "present": false,
-              "status": "NONE",
+              "status": "QUEUED",
               "url": "",
               "id": "",
               "version": "",
@@ -74558,7 +74558,7 @@
           "zenodo_url": "https://zenodo.org/records/25680637",
           "github_tag": "v2",
           "github_tag_url": "https://github.com/david44hello/paper_siegel-weight-k-2/tree/v2",
-          "hexagon_status": "NONE",
+          "hexagon_status": "QUEUED",
           "palomar_id": "",
           "platforms": {
             "mathfolio": {
@@ -74586,7 +74586,7 @@
             },
             "hexagon": {
               "present": false,
-              "status": "NONE",
+              "status": "QUEUED",
               "url": "",
               "id": "",
               "version": "",
