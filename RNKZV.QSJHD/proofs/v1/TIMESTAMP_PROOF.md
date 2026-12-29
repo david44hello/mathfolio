@@ -9,7 +9,7 @@ Only 32-byte SHA-256 hashes left the author's workstation to obtain these proofs
 - **Proof Package Generated:** `2026-12-29 12:06:56 UTC`
 - **Manifest (`SHA256SUMS.txt`) SHA-256:** `22ca7563958c616f0db37e67d0f704eda5dfcada17e7bdbadb52da9834710fea`
 - **RFC 3161 Trusted Timestamp (Instant UTC):** **VERIFIED — 2026-12-29 12:06:49 UTC** (signed by DigiCert, serial `0x7322452E56C3572ABEAC83F6DAA71825`; verified locally with OpenSSL against system CA root bundle)
-- **OpenTimestamps (Bitcoin Blockchain):** **Pending Bitcoin confirmation — submitted 2026-12-29 12:06 UTC** (4 public Bitcoin calendar(s) committed; Bitcoin block inclusion typically completes in 1–2 hours; not yet Bitcoin-confirmed)
+- **OpenTimestamps (Bitcoin Blockchain):** **Confirmed in Bitcoin block #982168 at 2026-12-29 12:53:27 UTC** (block hash `00000000000000000000e68b7edbfff3ac3a75475803c91023626622af962ad2`; cryptographically verified merkle root)
 
 ## Certified Files & Exact SHA-256 Fingerprints
 | File | Size (bytes) | SHA-256 |
@@ -21,8 +21,8 @@ Only 32-byte SHA-256 hashes left the author's workstation to obtain these proofs
 ## Cryptographic Proof Files in This Folder
 - **RFC 3161 (`.tsr`):** `SHA256SUMS.txt.tsr` certifies `SHA256SUMS.txt` (SHA-256 `22ca7563958c616f0db37e67d0f704eda5dfcada17e7bdbadb52da9834710fea`) at **`2026-12-29 12:06:49 UTC`** via DigiCert (`http://timestamp.digicert.com`), status: **VERIFIED**.
 - **RFC 3161 (`.tsr`):** `glen_law_ice_flow_five_laws_v1.pdf.tsr` certifies `glen_law_ice_flow_five_laws_v1.pdf` (SHA-256 `8a7cee5f42e491b42f8e98a916ace05fd4f8d8f83b44b061d8a38d50f1e2068e`) at **`2026-12-29 12:06:49 UTC`** via DigiCert (`http://timestamp.digicert.com`), status: **VERIFIED**.
-- **OpenTimestamps (`.ots`):** `SHA256SUMS.txt.ots` certifies `SHA256SUMS.txt` (SHA-256 `22ca7563958c616f0db37e67d0f704eda5dfcada17e7bdbadb52da9834710fea`) — **Pending Bitcoin confirmation — submitted 2026-12-29 12:06 UTC** (calendars: `https://alice.btc.calendar.opentimestamps.org`, `https://bob.btc.calendar.opentimestamps.org`, `https://btc.calendar.catallaxy.com`, `https://finney.calendar.eternitywall.com`).
-- **OpenTimestamps (`.ots`):** `glen_law_ice_flow_five_laws_v1.pdf.ots` certifies `glen_law_ice_flow_five_laws_v1.pdf` (SHA-256 `8a7cee5f42e491b42f8e98a916ace05fd4f8d8f83b44b061d8a38d50f1e2068e`) — **Pending Bitcoin confirmation — submitted 2026-12-29 12:06 UTC** (calendars: `https://alice.btc.calendar.opentimestamps.org`, `https://bob.btc.calendar.opentimestamps.org`, `https://btc.calendar.catallaxy.com`, `https://finney.calendar.eternitywall.com`).
+- **OpenTimestamps (`.ots`):** `SHA256SUMS.txt.ots` certifies `SHA256SUMS.txt` (SHA-256 `22ca7563958c616f0db37e67d0f704eda5dfcada17e7bdbadb52da9834710fea`) — **Confirmed in Bitcoin block #982168 at `2026-12-29 12:53:27 UTC`** (block `00000000000000000000e68b7edbfff3ac3a75475803c91023626622af962ad2`).
+- **OpenTimestamps (`.ots`):** `glen_law_ice_flow_five_laws_v1.pdf.ots` certifies `glen_law_ice_flow_five_laws_v1.pdf` (SHA-256 `8a7cee5f42e491b42f8e98a916ace05fd4f8d8f83b44b061d8a38d50f1e2068e`) — **Confirmed in Bitcoin block #982168 at `2026-12-29 12:53:27 UTC`** (block `00000000000000000000e68b7edbfff3ac3a75475803c91023626622af962ad2`).
 
 ## Public Links & Third-Party Web Archives
 - **Zenodo:** https://doi.org/10.5281/zenodo.25749360
