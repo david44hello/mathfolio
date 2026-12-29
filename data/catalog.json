@@ -1,7 +1,7 @@
 {
   "site_name": "MathPreprints",
   "domain": "mathpreprints.org",
-  "generated_utc": "2026-12-29T10:09:33Z",
+  "generated_utc": "2026-12-29T10:19:50Z",
   "users": [
     {
       "username": "davegoel",
@@ -9,7 +9,7 @@
       "orcid": "0009-0008-7568-1943",
       "affiliation": "Independent",
       "hosting_mode": "hosted",
-      "paper_count": 607,
+      "paper_count": 608,
       "profile_path": "/u/davegoel/",
       "scholar_url": "https://scholar.google.com/citations?user=9O2t-MoAAAAJ",
       "arxiv_url": "https://arxiv.org/a/goel_d_2.html",
@@ -37,8 +37,173 @@
       "external_works": []
     }
   ],
-  "paper_count": 607,
+  "paper_count": 608,
   "papers": [
+    {
+      "master_id": "NCKLH.PFHTF",
+      "user": "davegoel",
+      "lifecycle_state": "ACTIVE",
+      "author": "Dave Goel",
+      "authors": [
+        {
+          "name": "Dave Goel",
+          "orcid": "0009-0008-7568-1943",
+          "handle": "davegoel"
+        }
+      ],
+      "orcid": "0009-0008-7568-1943",
+      "title": "Two-Fluid Theory Puts a Hard Ceiling on Superfluid Heat Flow in Channels of Every Shape, Even in Turbulence",
+      "abstract": "Below its transition temperature a superfluid moves like two fluids at once: a viscous normal fluid that sticks to solid walls, and a superfluid that slides along them, coupled by the friction of quantized vortices. We prove five laws for the standard continuum equations of this two-fluid picture, in channels, porous media and around obstacles of general (Lipschitz) shape. (1) With Gorter–Mellink friction, incompressible thermal counterflow without net mass flux has a heat-flux ceiling, turbulent or not: the long-time heat flux Q driven by a temperature gradient G at temperature T satisfies GQ/T ≥ aQ² + bQ⁴. The explicit coefficients depend on the geometry only through porosity, permeability and one capacity, which the tortuosity seen by fourth sound bounds from one side. Among straight pipes of equal cross-sectional area, the circular pipe has the highest ceiling. If the superflow is irrotational, the energy balance in a straight duct needs a wall-layer cost of order |Q|³ above the quartic term, with an explicit coefficient in planar slits and in the thin-layer limit. The equations without superfluid viscosity allow no such flow with nonzero heat flux when the cross-section is simply connected, so the superfluid must then carry vorticity. (2) For the diffusive Vinen equation, a vortex tangle whose density stays above a positive constant, and which loses nothing at the walls, dissipates at least as much as the homogeneous Gorter–Mellink law at the mean counterflow speed, and at most as much as the local law. If the vortex density vanishes at the walls, every tangle dies out when the counterflow speed stays below an explicit threshold. (3) In the linearized equations of a rotating superfluid, Coriolis forces and reactive mutual friction never lower the thermal resistance along the heat flow. (4) In rigid porous media with tortuosity τ_s, the dimensionless viscous loss of the oscillating normal fluid, integrated over the logarithm of the frequency, equals π/(2τ_s) whatever the viscosity, and its peak stays strictly below 1/(2τ_s). (5) For a rigid obstacle in slow flow, with linear mutual friction and a scalar eddy viscosity for the superfluid, the 6 × 6...",
+      "category": "Condensed Matter / Quantum Fluids / Fluid Mechanics / Mathematical Physics",
+      "discipline": "Physics & Science",
+      "latest_version": "MV1",
+      "version_count": 1,
+      "first_date": "2026-12-29T10:11:33Z",
+      "latest_date": "2026-12-29T10:11:33Z",
+      "published_date": "2026-12-29",
+      "pdf_url": "https://mathpreprints.org/NCKLH.PFHTF/v1.pdf",
+      "versions": [
+        {
+          "orig_version": "v1",
+          "version": "MV1",
+          "earliest_utc": "2026-12-29 10:11 UTC",
+          "earliest_utc_iso": "2026-12-29T10:11:33Z",
+          "earliest_source": "GitHub",
+          "date": "2026-12-29",
+          "pdf_url": "https://mathpreprints.org/NCKLH.PFHTF/v1.pdf",
+          "lean4": false,
+          "lean4_status": "none",
+          "lean4_url": "",
+          "note": "",
+          "zenodo_record_id": "25747983",
+          "zenodo_url": "https://zenodo.org/records/25747983",
+          "github_tag": "v1",
+          "github_tag_url": "https://github.com/david44hello/paper_superfluid_two_fluid_five_laws/tree/v1",
+          "hexagon_status": "NONE",
+          "palomar_id": "",
+          "platforms": {
+            "mathfolio": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://mathpreprints.org/NCKLH.PFHTF/mv1/",
+              "utc": "2026-12-29 10:18 UTC",
+              "has_pdf": true
+            },
+            "github": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://github.com/david44hello/paper_superfluid_two_fluid_five_laws/tree/v1",
+              "tag": "v1",
+              "utc": "2026-12-29 10:11 UTC"
+            },
+            "zenodo": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://zenodo.org/records/25747983",
+              "record_id": "25747983",
+              "doi": "10.5281/zenodo.25747983",
+              "version": "v1",
+              "utc": "2026-12-29 10:16 UTC"
+            },
+            "hexagon": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "version": "",
+              "utc": ""
+            },
+            "palomar": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "utc": ""
+            }
+          },
+          "version_slug": "mv1",
+          "authors": [
+            {
+              "name": "Dave Goel",
+              "orcid": "0009-0008-7568-1943",
+              "handle": "davegoel"
+            }
+          ],
+          "pdf_sha256": "f545e8b9396b41103adc6936ecd7cafe35482befa7c81c3a43488bcf45bfdd7c",
+          "pdf_bytes": 1014146,
+          "proofs": {
+            "has_proofs": true,
+            "sha256sums_url": "https://mathpreprints.org/NCKLH.PFHTF/proofs/v1/SHA256SUMS.txt",
+            "tsr_url": "https://mathpreprints.org/NCKLH.PFHTF/proofs/v1/superfluid_two_fluid_five_laws_v1.pdf.tsr",
+            "tsr_sums_url": "https://mathpreprints.org/NCKLH.PFHTF/proofs/v1/SHA256SUMS.txt.tsr",
+            "ots_url": "https://mathpreprints.org/NCKLH.PFHTF/proofs/v1/superfluid_two_fluid_five_laws_v1.pdf.ots",
+            "ots_sums_url": "https://mathpreprints.org/NCKLH.PFHTF/proofs/v1/SHA256SUMS.txt.ots",
+            "proof_doc_url": "https://mathpreprints.org/NCKLH.PFHTF/proofs/v1/TIMESTAMP_PROOF.md",
+            "github_timestamps_url": "https://github.com/david44hello/paper_superfluid_two_fluid_five_laws/tree/main/timestamps/v1",
+            "files": [
+              "SHA256SUMS.txt",
+              "SHA256SUMS.txt.ots",
+              "SHA256SUMS.txt.tsr",
+              "TIMESTAMP_PROOF.md",
+              "TIMESTAMP_PROOF.txt",
+              "superfluid_two_fluid_five_laws_v1.pdf.ots",
+              "superfluid_two_fluid_five_laws_v1.pdf.tsr"
+            ]
+          }
+        }
+      ],
+      "mirrors": {
+        "master": {
+          "version": "MV1",
+          "url": "https://mathfolio.org/NCKLH.PFHTF",
+          "status": "Master",
+          "pdf_url": "https://mathpreprints.org/NCKLH.PFHTF/v1.pdf"
+        },
+        "zenodo": {
+          "version": "MV1",
+          "doi": "10.5281/zenodo.25747982",
+          "record_id": "25747983",
+          "url": "https://doi.org/10.5281/zenodo.25747982",
+          "status": "Live (MV1)"
+        },
+        "github": {
+          "repo": "david44hello/paper_superfluid_two_fluid_five_laws",
+          "version": "MV1",
+          "tag": "v1",
+          "url": "https://github.com/david44hello/paper_superfluid_two_fluid_five_laws",
+          "status": "Live (MV1)"
+        },
+        "hexagon": {
+          "id": "",
+          "version": "",
+          "url": "",
+          "status": "Not on Hexagon"
+        },
+        "palomar": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "arxiv": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "lean4": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "summary": "",
+          "url": ""
+        },
+        "lean": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "url": ""
+        }
+      }
+    },
     {
       "master_id": "FBVBS.ZGDXT",
       "user": "davegoel",
@@ -2681,13 +2846,13 @@
           "pdf_url": "https://mathpreprints.org/PBHQF.TCMLH/v1.pdf",
           "lean4": true,
           "lean4_status": "partial",
-          "lean4_url": "https://github.com/david44hello/paper_magnon_three_dimensional_laws/tree/v1",
+          "lean4_url": "https://github.com/david44hello/paper_magnon_three_dimensional_laws/tree/main/lean",
           "note": "",
           "zenodo_record_id": "25738091",
           "zenodo_url": "https://zenodo.org/records/25738091",
           "github_tag": "v1",
           "github_tag_url": "https://github.com/david44hello/paper_magnon_three_dimensional_laws/tree/v1",
-          "hexagon_status": "NONE",
+          "hexagon_status": "QUEUED",
           "palomar_id": "",
           "platforms": {
             "mathfolio": {
@@ -2715,7 +2880,7 @@
             },
             "hexagon": {
               "present": false,
-              "status": "NONE",
+              "status": "QUEUED",
               "url": "",
               "id": "",
               "version": "",
@@ -2802,13 +2967,13 @@
           "verified": false,
           "label": "Lean 4 (partial)",
           "summary": "Partial Lean 4 companion (selected steps; see paper footnote)",
-          "url": "https://github.com/david44hello/paper_magnon_three_dimensional_laws"
+          "url": "https://github.com/david44hello/paper_magnon_three_dimensional_laws/tree/main/lean"
         },
         "lean": {
           "status": "PARTIAL",
           "verified": false,
           "label": "Partial Lean 4 companion (selected steps; see paper footnote)",
-          "url": "https://github.com/david44hello/paper_magnon_three_dimensional_laws"
+          "url": "https://github.com/david44hello/paper_magnon_three_dimensional_laws/tree/main/lean"
         }
       }
     },
