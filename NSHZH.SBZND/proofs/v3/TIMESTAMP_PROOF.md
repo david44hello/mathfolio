@@ -9,7 +9,7 @@ Only 32-byte SHA-256 hashes left the author's workstation to obtain these proofs
 - **Proof Package Generated:** `2026-12-28 23:30:37 UTC`
 - **Manifest (`SHA256SUMS.txt`) SHA-256:** `7fd541e48382df778bacb0e170b04477428ad83869203284bc684280bcb7b24b`
 - **RFC 3161 Trusted Timestamp (Instant UTC):** **VERIFIED — 2026-12-28 23:30:31 UTC** (signed by DigiCert, serial `0x9C426541EE8C32089C1C1122366D26EC`; verified locally with OpenSSL against system CA root bundle)
-- **OpenTimestamps (Bitcoin Blockchain):** **Pending Bitcoin confirmation — submitted 2026-12-28 23:30 UTC** (4 public Bitcoin calendar(s) committed; Bitcoin block inclusion typically completes in 1–2 hours; not yet Bitcoin-confirmed)
+- **OpenTimestamps (Bitcoin Blockchain):** **Confirmed in Bitcoin block #982078 at 2026-12-28 23:51:36 UTC** (block hash `00000000000000000000a3a99ae37a6b3c1d911ae7656fe61a49926fdee6b8e9`; cryptographically verified merkle root)
 
 ## Certified Files & Exact SHA-256 Fingerprints
 | File | Size (bytes) | SHA-256 |
@@ -21,8 +21,8 @@ Only 32-byte SHA-256 hashes left the author's workstation to obtain these proofs
 ## Cryptographic Proof Files in This Folder
 - **RFC 3161 (`.tsr`):** `SHA256SUMS.txt.tsr` certifies `SHA256SUMS.txt` (SHA-256 `7fd541e48382df778bacb0e170b04477428ad83869203284bc684280bcb7b24b`) at **`2026-12-28 23:30:31 UTC`** via DigiCert (`http://timestamp.digicert.com`), status: **VERIFIED**.
 - **RFC 3161 (`.tsr`):** `polyhedral_billiards_weak_mixing_v3.pdf.tsr` certifies `polyhedral_billiards_weak_mixing_v3.pdf` (SHA-256 `132e97bca7956c13ca116525d49be24dd1a8ee0cb251b2b14f8b874a15edc883`) at **`2026-12-28 23:30:31 UTC`** via DigiCert (`http://timestamp.digicert.com`), status: **VERIFIED**.
-- **OpenTimestamps (`.ots`):** `SHA256SUMS.txt.ots` certifies `SHA256SUMS.txt` (SHA-256 `7fd541e48382df778bacb0e170b04477428ad83869203284bc684280bcb7b24b`) — **Pending Bitcoin confirmation — submitted 2026-12-28 23:30 UTC** (calendars: `https://alice.btc.calendar.opentimestamps.org`, `https://bob.btc.calendar.opentimestamps.org`, `https://btc.calendar.catallaxy.com`, `https://finney.calendar.eternitywall.com`).
-- **OpenTimestamps (`.ots`):** `polyhedral_billiards_weak_mixing_v3.pdf.ots` certifies `polyhedral_billiards_weak_mixing_v3.pdf` (SHA-256 `132e97bca7956c13ca116525d49be24dd1a8ee0cb251b2b14f8b874a15edc883`) — **Pending Bitcoin confirmation — submitted 2026-12-28 23:30 UTC** (calendars: `https://alice.btc.calendar.opentimestamps.org`, `https://bob.btc.calendar.opentimestamps.org`, `https://btc.calendar.catallaxy.com`, `https://finney.calendar.eternitywall.com`).
+- **OpenTimestamps (`.ots`):** `SHA256SUMS.txt.ots` certifies `SHA256SUMS.txt` (SHA-256 `7fd541e48382df778bacb0e170b04477428ad83869203284bc684280bcb7b24b`) — **Confirmed in Bitcoin block #982078 at `2026-12-28 23:51:36 UTC`** (block `00000000000000000000a3a99ae37a6b3c1d911ae7656fe61a49926fdee6b8e9`).
+- **OpenTimestamps (`.ots`):** `polyhedral_billiards_weak_mixing_v3.pdf.ots` certifies `polyhedral_billiards_weak_mixing_v3.pdf` (SHA-256 `132e97bca7956c13ca116525d49be24dd1a8ee0cb251b2b14f8b874a15edc883`) — **Confirmed in Bitcoin block #982078 at `2026-12-28 23:51:36 UTC`** (block `00000000000000000000a3a99ae37a6b3c1d911ae7656fe61a49926fdee6b8e9`).
 
 ## Public Links & Third-Party Web Archives
 - **Zenodo:** https://doi.org/10.5281/zenodo.25732659
