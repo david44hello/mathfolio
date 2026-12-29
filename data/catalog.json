@@ -1,7 +1,7 @@
 {
   "site_name": "MathPreprints",
   "domain": "mathpreprints.org",
-  "generated_utc": "2026-12-29T21:12:31Z",
+  "generated_utc": "2026-12-29T21:28:24Z",
   "users": [
     {
       "username": "davegoel",
@@ -10169,9 +10169,9 @@
           "earliest_source": "GitHub",
           "date": "2026-12-28",
           "pdf_url": "https://mathpreprints.org/WTJFS.MSMBZ/v1.pdf",
-          "lean4": false,
-          "lean4_status": "none",
-          "lean4_url": "",
+          "lean4": true,
+          "lean4_status": "partial",
+          "lean4_url": "https://github.com/david44hello/paper_seidel_tang_exchange_estimates_closed_surfaces/tree/v1",
           "note": "",
           "zenodo_record_id": "25709158",
           "zenodo_url": "https://zenodo.org/records/25709158",
@@ -10288,17 +10288,17 @@
           "status": ""
         },
         "lean4": {
-          "status": "NONE",
+          "status": "PARTIAL",
           "verified": false,
-          "label": "",
-          "summary": "",
-          "url": ""
+          "label": "Lean 4 (partial)",
+          "summary": "Partial Lean 4 companion (selected steps; see paper footnote)",
+          "url": "https://github.com/david44hello/paper_seidel_tang_exchange_estimates_closed_surfaces"
         },
         "lean": {
-          "status": "NONE",
+          "status": "PARTIAL",
           "verified": false,
-          "label": "",
-          "url": ""
+          "label": "Partial Lean 4 companion (selected steps; see paper footnote)",
+          "url": "https://github.com/david44hello/paper_seidel_tang_exchange_estimates_closed_surfaces"
         }
       }
     },
