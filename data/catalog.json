@@ -1,7 +1,7 @@
 {
   "site_name": "MathPreprints",
   "domain": "mathpreprints.org",
-  "generated_utc": "2026-12-29T04:48:02Z",
+  "generated_utc": "2026-12-29T05:04:05Z",
   "users": [
     {
       "username": "davegoel",
@@ -9,7 +9,7 @@
       "orcid": "0009-0008-7568-1943",
       "affiliation": "Independent",
       "hosting_mode": "hosted",
-      "paper_count": 591,
+      "paper_count": 594,
       "profile_path": "/u/davegoel/",
       "scholar_url": "https://scholar.google.com/citations?user=9O2t-MoAAAAJ",
       "arxiv_url": "https://arxiv.org/a/goel_d_2.html",
@@ -37,8 +37,471 @@
       "external_works": []
     }
   ],
-  "paper_count": 591,
+  "paper_count": 594,
   "papers": [
+    {
+      "master_id": "XWNSG.KDTGB",
+      "user": "davegoel",
+      "lifecycle_state": "ACTIVE",
+      "author": "Dave Goel",
+      "authors": [
+        {
+          "name": "Dave Goel",
+          "orcid": "0009-0008-7568-1943",
+          "handle": "davegoel"
+        }
+      ],
+      "orcid": "0009-0008-7568-1943",
+      "title": "Multiple Ergodic Averages Converge Pointwise After Averaging the Starting Point Along All but Two Commuting Maps",
+      "abstract": "Take commuting invertible probability-preserving transformations $S_1,\\ldots,S_k$ and bounded functions $f_1,\\ldots,f_k$, and let $A_N(x)$ be the average of the product $f_1(S_1^n x)\\cdots f_k(S_k^n x)$ over $1\\le n\\le N$. These averages converge in $L^2$ by a theorem of Tao. We prove for every $k\\ge2$ that they converge pointwise after averaging the starting point $x$ along any $k-2$ of the transformations: the spatial mean of the absolute error from the $L^2$ limit tends to zero almost everywhere. All spatial lengths and $N$ tend to infinity independently, and the error may be maximized separately at each starting point over lengths between $N$ and $CN$ for any fixed $C\\ge1$. The proof builds on the recent pointwise theorem for two commuting transformations. More generally, for $2\\le r\\le k$, averaging along only $k-r$ of the transformations suffices for all systems if and only if pointwise convergence without spatial averaging holds for any choice of $r$ commuting transformations. We also extend the theorem to unbounded functions and find the sharp logarithmic threshold when a single input is integrable and the others are bounded. This work was done with the assistance of AI tools under the author's supervision and steer; the author takes full responsibility for all contents.",
+      "category": "Mathematics",
+      "discipline": "Mathematics",
+      "latest_version": "MV1",
+      "version_count": 1,
+      "first_date": "2026-12-29T04:57:47Z",
+      "latest_date": "2026-12-29T04:57:47Z",
+      "published_date": "2026-12-29",
+      "pdf_url": "https://mathpreprints.org/XWNSG.KDTGB/v1.pdf",
+      "versions": [
+        {
+          "orig_version": "v1",
+          "version": "MV1",
+          "earliest_utc": "2026-12-29 04:57 UTC",
+          "earliest_utc_iso": "2026-12-29T04:57:47Z",
+          "earliest_source": "GitHub",
+          "date": "2026-12-29",
+          "pdf_url": "https://mathpreprints.org/XWNSG.KDTGB/v1.pdf",
+          "lean4": false,
+          "lean4_status": "none",
+          "lean4_url": "",
+          "note": "",
+          "zenodo_record_id": "25738766",
+          "zenodo_url": "https://zenodo.org/records/25738766",
+          "github_tag": "v1",
+          "github_tag_url": "https://github.com/david44hello/paper_multiple_ergodic_averages/tree/v1",
+          "hexagon_status": "NONE",
+          "palomar_id": "",
+          "platforms": {
+            "mathfolio": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://mathpreprints.org/XWNSG.KDTGB/mv1/",
+              "utc": "2026-12-29 05:03 UTC",
+              "has_pdf": true
+            },
+            "github": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://github.com/david44hello/paper_multiple_ergodic_averages/tree/v1",
+              "tag": "v1",
+              "utc": "2026-12-29 04:57 UTC"
+            },
+            "zenodo": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://zenodo.org/records/25738766",
+              "record_id": "25738766",
+              "doi": "10.5281/zenodo.25738766",
+              "version": "v1",
+              "utc": "2026-12-29 05:00 UTC"
+            },
+            "hexagon": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "version": "",
+              "utc": ""
+            },
+            "palomar": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "utc": ""
+            }
+          },
+          "version_slug": "mv1",
+          "authors": [
+            {
+              "name": "Dave Goel",
+              "orcid": "0009-0008-7568-1943",
+              "handle": "davegoel"
+            }
+          ],
+          "pdf_sha256": "ed649b63c9bb50479cac72e4e83fdafface2d493d66d4d97f4895b99c740b53b",
+          "pdf_bytes": 443267,
+          "proofs": {
+            "has_proofs": false
+          }
+        }
+      ],
+      "mirrors": {
+        "master": {
+          "version": "MV1",
+          "url": "https://mathfolio.org/XWNSG.KDTGB",
+          "status": "Master",
+          "pdf_url": "https://mathpreprints.org/XWNSG.KDTGB/v1.pdf"
+        },
+        "zenodo": {
+          "version": "MV1",
+          "doi": "10.5281/zenodo.25738765",
+          "record_id": "25738766",
+          "url": "https://doi.org/10.5281/zenodo.25738765",
+          "status": "Live (MV1)"
+        },
+        "github": {
+          "repo": "david44hello/paper_multiple_ergodic_averages",
+          "version": "MV1",
+          "tag": "v1",
+          "url": "https://github.com/david44hello/paper_multiple_ergodic_averages",
+          "status": "Live (MV1)"
+        },
+        "hexagon": {
+          "id": "",
+          "version": "",
+          "url": "",
+          "status": "Not on Hexagon"
+        },
+        "palomar": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "arxiv": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "lean4": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "summary": "",
+          "url": ""
+        },
+        "lean": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "url": ""
+        }
+      }
+    },
+    {
+      "master_id": "SWNMG.MMNVV",
+      "user": "davegoel",
+      "lifecycle_state": "ACTIVE",
+      "author": "Dave Goel",
+      "authors": [
+        {
+          "name": "Dave Goel",
+          "orcid": "0009-0008-7568-1943",
+          "handle": "davegoel"
+        }
+      ],
+      "orcid": "0009-0008-7568-1943",
+      "title": "Symmetry Is the Only Constraint on Lebesgue Spectral Multiplicity for Smooth Volume-Preserving Maps of the 3-Torus",
+      "abstract": "A volume-preserving map acts on square-integrable functions by composition. The spectral theorem describes this action by a class of measures on the circle of frequencies and by a multiplicity function, which says how many independent copies of each frequency occur. Complex conjugation forces the multiplicity function to be symmetric under $z\\mapsto-z$. We prove that for Lebesgue spectrum this is the only restriction, even for smooth maps. For every measurable function $m$ on the circle with values in $\\{1,2,\\ldots,\\infty\\}$ and $m(z)=m(-z)$ almost everywhere, there is a smooth volume-preserving diffeomorphism of the three-torus whose action on all functions of mean zero has Lebesgue maximal spectral type and multiplicity function $m$. All these maps are mixing. For example, the multiplicity can be two on a symmetric nowhere dense set of positive measure and one everywhere else. The construction extends the smooth map with simple Lebesgue spectrum found by OpenAI in September 2026, which is the case $m=1$. It builds several mutually orthogonal cyclic subspaces at the same time, gives each of them a prescribed measurable set of frequencies, and makes their sum fill the whole mean-zero space. This work was done with the assistance of AI tools under the author's supervision and steer; the author takes full responsibility for all contents.",
+      "category": "Mathematics",
+      "discipline": "Mathematics",
+      "latest_version": "MV1",
+      "version_count": 1,
+      "first_date": "2026-12-29T04:56:46Z",
+      "latest_date": "2026-12-29T04:56:46Z",
+      "published_date": "2026-12-29",
+      "pdf_url": "https://mathpreprints.org/SWNMG.MMNVV/v1.pdf",
+      "versions": [
+        {
+          "orig_version": "v1",
+          "version": "MV1",
+          "earliest_utc": "2026-12-29 04:56 UTC",
+          "earliest_utc_iso": "2026-12-29T04:56:46Z",
+          "earliest_source": "GitHub",
+          "date": "2026-12-29",
+          "pdf_url": "https://mathpreprints.org/SWNMG.MMNVV/v1.pdf",
+          "lean4": false,
+          "lean4_status": "none",
+          "lean4_url": "",
+          "note": "",
+          "zenodo_record_id": "25738830",
+          "zenodo_url": "https://zenodo.org/records/25738830",
+          "github_tag": "v1",
+          "github_tag_url": "https://github.com/david44hello/paper_lebesgue_spectral_multiplicity/tree/v1",
+          "hexagon_status": "NONE",
+          "palomar_id": "",
+          "platforms": {
+            "mathfolio": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://mathpreprints.org/SWNMG.MMNVV/mv1/",
+              "utc": "2026-12-29 05:03 UTC",
+              "has_pdf": true
+            },
+            "github": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://github.com/david44hello/paper_lebesgue_spectral_multiplicity/tree/v1",
+              "tag": "v1",
+              "utc": "2026-12-29 04:56 UTC"
+            },
+            "zenodo": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://zenodo.org/records/25738830",
+              "record_id": "25738830",
+              "doi": "10.5281/zenodo.25738830",
+              "version": "v1",
+              "utc": "2026-12-29 05:00 UTC"
+            },
+            "hexagon": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "version": "",
+              "utc": ""
+            },
+            "palomar": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "utc": ""
+            }
+          },
+          "version_slug": "mv1",
+          "authors": [
+            {
+              "name": "Dave Goel",
+              "orcid": "0009-0008-7568-1943",
+              "handle": "davegoel"
+            }
+          ],
+          "pdf_sha256": "550d5b0ea9ef59448c7f77cbfc26cd4ed633a5d124f47c7b9dea3f92e29974f9",
+          "pdf_bytes": 415902,
+          "proofs": {
+            "has_proofs": false
+          }
+        }
+      ],
+      "mirrors": {
+        "master": {
+          "version": "MV1",
+          "url": "https://mathfolio.org/SWNMG.MMNVV",
+          "status": "Master",
+          "pdf_url": "https://mathpreprints.org/SWNMG.MMNVV/v1.pdf"
+        },
+        "zenodo": {
+          "version": "MV1",
+          "doi": "10.5281/zenodo.25738829",
+          "record_id": "25738830",
+          "url": "https://doi.org/10.5281/zenodo.25738829",
+          "status": "Live (MV1)"
+        },
+        "github": {
+          "repo": "david44hello/paper_lebesgue_spectral_multiplicity",
+          "version": "MV1",
+          "tag": "v1",
+          "url": "https://github.com/david44hello/paper_lebesgue_spectral_multiplicity",
+          "status": "Live (MV1)"
+        },
+        "hexagon": {
+          "id": "",
+          "version": "",
+          "url": "",
+          "status": "Not on Hexagon"
+        },
+        "palomar": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "arxiv": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "lean4": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "summary": "",
+          "url": ""
+        },
+        "lean": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "url": ""
+        }
+      }
+    },
+    {
+      "master_id": "GGDCJ.JMFXV",
+      "user": "davegoel",
+      "lifecycle_state": "ACTIVE",
+      "author": "Dave Goel",
+      "authors": [
+        {
+          "name": "Dave Goel",
+          "orcid": "0009-0008-7568-1943",
+          "handle": "davegoel"
+        }
+      ],
+      "orcid": "0009-0008-7568-1943",
+      "title": "Energy-Minimizing Griffith Cracks Are Regular Almost Everywhere in Every Dimension, Solving Labourie and Lemenant's (2023) Open Problem",
+      "abstract": "In the variational theory of brittle fracture, a crack $K$ and the displacement $u$ of a linearly elastic body minimize the Griffith energy, which is the elastic energy of $u$ outside $K$ plus the surface area $\\mathcal{H}^{N-1}(K)$ of the crack. We prove that in every dimension $N\\ge 2$, and for every constant symmetric positive-definite elasticity tensor, the crack of a local minimizer is a $C^{1,1/2}$ hypersurface outside a relatively closed set of $\\mathcal{H}^{N-1}$-measure zero. Labourie and Lemenant (2023) proved regularity in every dimension at places where the crack is flat and separates the two sides of a ball, and they named it a difficult open problem to show that this separation holds almost everywhere. We remove the separation assumption. In the plane this was done by Friedrich, Labourie and Stinson with a piecewise Korn inequality that is known, to our knowledge, only for $N=2$. Our main result is an $\\varepsilon$-regularity theorem for local almost-minimizers with gauge $h(t)=h(1)t^\\alpha$, $0<\\alpha<1$: if, in a ball centered on the crack, the crack is flat enough, the normalized jump of the displacement across it is large enough and the gauge is small enough, then in a smaller concentric ball the crack is a $C^{1,\\alpha/2}$ graph, and a $C^{1,1/2}$ hypersurface if $h\\equiv 0$. The new step is a quantitative separation theorem in every dimension, which uses no piecewise Korn inequality and does not assume that the crack is rectifiable: if a flat crack in a ball has nearly minimal area, the elastic energy is small, and the displacement has a definite and nearly constant jump across the crack, then a smaller concentric ball is separated by a Lipschitz graph that lies in the crack up to a set of small area. The proof integrates the symmetric gradient along lines in an open cone of directions, and combines the Besicovitch–Federer projection theorem with the Hardy–Littlewood maximal inequality. This work was done with the assistance of AI tools under the author's supervision and steer; the author takes full responsibility for all contents.",
+      "category": "Mathematics",
+      "discipline": "Mathematics",
+      "latest_version": "MV1",
+      "version_count": 1,
+      "first_date": "2026-12-29T04:52:46Z",
+      "latest_date": "2026-12-29T04:52:46Z",
+      "published_date": "2026-12-29",
+      "pdf_url": "https://mathpreprints.org/GGDCJ.JMFXV/v1.pdf",
+      "versions": [
+        {
+          "orig_version": "v1",
+          "version": "MV1",
+          "earliest_utc": "2026-12-29 04:52 UTC",
+          "earliest_utc_iso": "2026-12-29T04:52:46Z",
+          "earliest_source": "GitHub",
+          "date": "2026-12-29",
+          "pdf_url": "https://mathpreprints.org/GGDCJ.JMFXV/v1.pdf",
+          "lean4": false,
+          "lean4_status": "none",
+          "lean4_url": "",
+          "note": "",
+          "zenodo_record_id": "25738413",
+          "zenodo_url": "https://zenodo.org/records/25738413",
+          "github_tag": "v1",
+          "github_tag_url": "https://github.com/david44hello/paper_griffith_crack_regularity/tree/v1",
+          "hexagon_status": "NONE",
+          "palomar_id": "",
+          "platforms": {
+            "mathfolio": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://mathpreprints.org/GGDCJ.JMFXV/mv1/",
+              "utc": "2026-12-29 05:03 UTC",
+              "has_pdf": true
+            },
+            "github": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://github.com/david44hello/paper_griffith_crack_regularity/tree/v1",
+              "tag": "v1",
+              "utc": "2026-12-29 04:52 UTC"
+            },
+            "zenodo": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://zenodo.org/records/25738413",
+              "record_id": "25738413",
+              "doi": "10.5281/zenodo.25738413",
+              "version": "v1",
+              "utc": "2026-12-29 04:55 UTC"
+            },
+            "hexagon": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "version": "",
+              "utc": ""
+            },
+            "palomar": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "utc": ""
+            }
+          },
+          "version_slug": "mv1",
+          "authors": [
+            {
+              "name": "Dave Goel",
+              "orcid": "0009-0008-7568-1943",
+              "handle": "davegoel"
+            }
+          ],
+          "pdf_sha256": "5b541f082337f6875c2c79071db82d3447d7e0c4115850057acac5815ee896f6",
+          "pdf_bytes": 797644,
+          "proofs": {
+            "has_proofs": true,
+            "sha256sums_url": "https://mathpreprints.org/GGDCJ.JMFXV/proofs/v1/SHA256SUMS.txt",
+            "tsr_url": "https://mathpreprints.org/GGDCJ.JMFXV/proofs/v1/griffith_crack_regularity_v1.pdf.tsr",
+            "tsr_sums_url": "https://mathpreprints.org/GGDCJ.JMFXV/proofs/v1/SHA256SUMS.txt.tsr",
+            "ots_url": "https://mathpreprints.org/GGDCJ.JMFXV/proofs/v1/griffith_crack_regularity_v1.pdf.ots",
+            "ots_sums_url": "https://mathpreprints.org/GGDCJ.JMFXV/proofs/v1/SHA256SUMS.txt.ots",
+            "proof_doc_url": "https://mathpreprints.org/GGDCJ.JMFXV/proofs/v1/TIMESTAMP_PROOF.md",
+            "github_timestamps_url": "https://github.com/david44hello/paper_griffith_crack_regularity/tree/main/timestamps/v1",
+            "files": [
+              "SHA256SUMS.txt",
+              "SHA256SUMS.txt.ots",
+              "SHA256SUMS.txt.tsr",
+              "TIMESTAMP_PROOF.md",
+              "TIMESTAMP_PROOF.txt",
+              "griffith_crack_regularity_v1.pdf.ots",
+              "griffith_crack_regularity_v1.pdf.tsr"
+            ]
+          }
+        }
+      ],
+      "mirrors": {
+        "master": {
+          "version": "MV1",
+          "url": "https://mathfolio.org/GGDCJ.JMFXV",
+          "status": "Master",
+          "pdf_url": "https://mathpreprints.org/GGDCJ.JMFXV/v1.pdf"
+        },
+        "zenodo": {
+          "version": "MV1",
+          "doi": "10.5281/zenodo.25738412",
+          "record_id": "25738413",
+          "url": "https://doi.org/10.5281/zenodo.25738412",
+          "status": "Live (MV1)"
+        },
+        "github": {
+          "repo": "david44hello/paper_griffith_crack_regularity",
+          "version": "MV1",
+          "tag": "v1",
+          "url": "https://github.com/david44hello/paper_griffith_crack_regularity",
+          "status": "Live (MV1)"
+        },
+        "hexagon": {
+          "id": "",
+          "version": "",
+          "url": "",
+          "status": "Not on Hexagon"
+        },
+        "palomar": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "arxiv": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "lean4": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "summary": "",
+          "url": ""
+        },
+        "lean": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "url": ""
+        }
+      }
+    },
     {
       "master_id": "PBHQF.TCMLH",
       "user": "davegoel",
@@ -10892,7 +11355,7 @@
           "zenodo_url": "https://zenodo.org/records/25703079",
           "github_tag": "v2",
           "github_tag_url": "https://github.com/david44hello/paper_viterbo_inequality_parallelotopes/tree/v2",
-          "hexagon_status": "MODERATION",
+          "hexagon_status": "LIVE",
           "palomar_id": "",
           "platforms": {
             "mathfolio": {
@@ -10919,12 +11382,12 @@
               "utc": "2026-12-28 02:45 UTC"
             },
             "hexagon": {
-              "present": false,
-              "status": "MODERATION",
-              "url": "",
-              "id": "",
+              "present": true,
+              "status": "LIVE",
+              "url": "https://hexagonmath.org/2612.10900",
+              "id": "2612.10900",
               "version": "",
-              "utc": ""
+              "utc": "2026-12-29 04:21 UTC"
             },
             "palomar": {
               "present": false,
@@ -11075,10 +11538,10 @@
           "status": "Live (MV2)"
         },
         "hexagon": {
-          "id": "",
-          "version": "",
-          "url": "",
-          "status": "Not on Hexagon"
+          "id": "2612.10900",
+          "version": "MV2",
+          "url": "https://hexagonmath.org/2612.10900",
+          "status": "Live (MV2)"
         },
         "palomar": {
           "id": "",
