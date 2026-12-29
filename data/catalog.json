@@ -1,7 +1,7 @@
 {
   "site_name": "MathPreprints",
   "domain": "mathpreprints.org",
-  "generated_utc": "2026-12-29T20:11:39Z",
+  "generated_utc": "2026-12-29T20:13:52Z",
   "users": [
     {
       "username": "davegoel",
@@ -61,7 +61,7 @@
       "first_date": "2026-12-29T20:07:44Z",
       "latest_date": "2026-12-29T20:07:44Z",
       "published_date": "2026-12-29",
-      "pdf_url": "",
+      "pdf_url": "https://mathpreprints.org/FLNPK.CZDMC/v1.pdf",
       "versions": [
         {
           "orig_version": "v1",
@@ -70,7 +70,7 @@
           "earliest_utc_iso": "2026-12-29T20:07:44Z",
           "earliest_source": "GitHub",
           "date": "2026-12-29",
-          "pdf_url": "",
+          "pdf_url": "https://mathpreprints.org/FLNPK.CZDMC/v1.pdf",
           "lean4": false,
           "lean4_status": "none",
           "lean4_url": "",
@@ -87,7 +87,7 @@
               "status": "LIVE",
               "url": "https://mathpreprints.org/FLNPK.CZDMC/mv1/",
               "utc": "2026-12-29 20:11 UTC",
-              "has_pdf": false
+              "has_pdf": true
             },
             "github": {
               "present": true,
@@ -129,10 +129,26 @@
               "handle": "davegoel"
             }
           ],
-          "pdf_sha256": "",
-          "pdf_bytes": 0,
+          "pdf_sha256": "a8c35af36eb2724b8ff3eb446bca9f9347ee1e4c9c42cd00b27783f84b5fa7ac",
+          "pdf_bytes": 1031712,
           "proofs": {
-            "has_proofs": false
+            "has_proofs": true,
+            "sha256sums_url": "https://mathpreprints.org/FLNPK.CZDMC/proofs/v1/SHA256SUMS.txt",
+            "tsr_url": "https://mathpreprints.org/FLNPK.CZDMC/proofs/v1/thermoviscous_sound_five_laws_v1.pdf.tsr",
+            "tsr_sums_url": "https://mathpreprints.org/FLNPK.CZDMC/proofs/v1/SHA256SUMS.txt.tsr",
+            "ots_url": "https://mathpreprints.org/FLNPK.CZDMC/proofs/v1/thermoviscous_sound_five_laws_v1.pdf.ots",
+            "ots_sums_url": "https://mathpreprints.org/FLNPK.CZDMC/proofs/v1/SHA256SUMS.txt.ots",
+            "proof_doc_url": "https://mathpreprints.org/FLNPK.CZDMC/proofs/v1/TIMESTAMP_PROOF.md",
+            "github_timestamps_url": "https://github.com/david44hello/paper_thermoviscous_sound_five_laws/tree/main/timestamps/v1",
+            "files": [
+              "SHA256SUMS.txt",
+              "SHA256SUMS.txt.ots",
+              "SHA256SUMS.txt.tsr",
+              "TIMESTAMP_PROOF.md",
+              "TIMESTAMP_PROOF.txt",
+              "thermoviscous_sound_five_laws_v1.pdf.ots",
+              "thermoviscous_sound_five_laws_v1.pdf.tsr"
+            ]
           }
         }
       ],
@@ -140,7 +156,8 @@
         "master": {
           "version": "MV1",
           "url": "https://mathfolio.org/FLNPK.CZDMC",
-          "status": "Master"
+          "status": "Master",
+          "pdf_url": "https://mathpreprints.org/FLNPK.CZDMC/v1.pdf"
         },
         "zenodo": {
           "version": "MV1",
@@ -1706,13 +1723,13 @@
           "pdf_url": "https://mathpreprints.org/DXMWV.GVJQD/v1.pdf",
           "lean4": true,
           "lean4_status": "partial",
-          "lean4_url": "https://github.com/david44hello/paper_heat_kernel_decay_quasi_isometry/tree/v1",
+          "lean4_url": "https://github.com/david44hello/paper_heat_kernel_decay_quasi_isometry/tree/main/lean",
           "note": "",
           "zenodo_record_id": "25755727",
           "zenodo_url": "https://zenodo.org/records/25755727",
           "github_tag": "v1",
           "github_tag_url": "https://github.com/david44hello/paper_heat_kernel_decay_quasi_isometry/tree/v1",
-          "hexagon_status": "NONE",
+          "hexagon_status": "QUEUED",
           "palomar_id": "",
           "platforms": {
             "mathfolio": {
@@ -1740,7 +1757,7 @@
             },
             "hexagon": {
               "present": false,
-              "status": "NONE",
+              "status": "QUEUED",
               "url": "",
               "id": "",
               "version": "",
@@ -1827,13 +1844,13 @@
           "verified": false,
           "label": "Lean 4 (partial)",
           "summary": "Partial Lean 4 companion (selected steps; see paper footnote)",
-          "url": "https://github.com/david44hello/paper_heat_kernel_decay_quasi_isometry"
+          "url": "https://github.com/david44hello/paper_heat_kernel_decay_quasi_isometry/tree/main/lean"
         },
         "lean": {
           "status": "PARTIAL",
           "verified": false,
           "label": "Partial Lean 4 companion (selected steps; see paper footnote)",
-          "url": "https://github.com/david44hello/paper_heat_kernel_decay_quasi_isometry"
+          "url": "https://github.com/david44hello/paper_heat_kernel_decay_quasi_isometry/tree/main/lean"
         }
       }
     },
@@ -70812,7 +70829,7 @@
           "earliest_utc_iso": "2026-12-20T04:18:06Z",
           "earliest_source": "Zenodo",
           "date": "2026-12-20",
-          "pdf_url": "https://mathpreprints.org/TCMOX.STEPC/v1.pdf",
+          "pdf_url": "https://zenodo.org/records/25438018/files/paper_178_v1.pdf",
           "lean4": false,
           "lean4_status": "none",
           "lean4_url": "",
