@@ -1,7 +1,7 @@
 {
   "site_name": "MathPreprints",
   "domain": "mathpreprints.org",
-  "generated_utc": "2026-12-29T13:31:13Z",
+  "generated_utc": "2026-12-29T13:39:25Z",
   "users": [
     {
       "username": "davegoel",
@@ -9,7 +9,7 @@
       "orcid": "0009-0008-7568-1943",
       "affiliation": "Independent",
       "hosting_mode": "hosted",
-      "paper_count": 617,
+      "paper_count": 618,
       "profile_path": "/u/davegoel/",
       "scholar_url": "https://scholar.google.com/citations?user=9O2t-MoAAAAJ",
       "arxiv_url": "https://arxiv.org/a/goel_d_2.html",
@@ -37,8 +37,173 @@
       "external_works": []
     }
   ],
-  "paper_count": 617,
+  "paper_count": 618,
   "papers": [
+    {
+      "master_id": "DXMWV.GVJQD",
+      "user": "davegoel",
+      "lifecycle_state": "ACTIVE",
+      "author": "Dave Goel",
+      "authors": [
+        {
+          "name": "Dave Goel",
+          "orcid": "0009-0008-7568-1943",
+          "handle": "davegoel"
+        }
+      ],
+      "orcid": "0009-0008-7568-1943",
+      "title": "Saloff-Coste's (2004) Heat Kernel Question Answered: Long-Time Decay Is Not a Quasi-Isometry Invariant",
+      "abstract": "Saloff-Coste asked in 2004 whether, among complete Riemannian manifolds of bounded geometry, the long-time decay of the heat kernel on the diagonal is invariant under quasi-isometry, either at a fixed point or for the supremum over all points. For regular covers of closed manifolds this is a theorem of Pittet and Saloff-Coste. We show that both answers are negative in general. For any two exponents a and b larger than 3/2 we construct a surface with two complete metrics of bounded geometry, each bounded by a constant times the other, whose heat kernels at every point of the diagonal decay like t^(-a+o(1)) and like t^(-b+o(1)). We also construct two such metrics for which the suprema of the heat kernels are not equivalent, even after a constant change of time. The second construction develops an idea of Hermon on mixing times of finite graphs. On graphs, the decay at a fixed vertex can change already between two weights on the edges of one tree that take only the values 1 and 1 + ε, with ε > 0 as small as we like. This work was done with the assistance of AI tools under the author's supervision and steer; the author takes full responsibility for all contents.",
+      "category": "Mathematics",
+      "discipline": "Mathematics",
+      "latest_version": "MV1",
+      "version_count": 1,
+      "first_date": "2026-12-29T13:31:40Z",
+      "latest_date": "2026-12-29T13:31:40Z",
+      "published_date": "2026-12-29",
+      "pdf_url": "https://mathpreprints.org/DXMWV.GVJQD/v1.pdf",
+      "versions": [
+        {
+          "orig_version": "v1",
+          "version": "MV1",
+          "earliest_utc": "2026-12-29 13:31 UTC",
+          "earliest_utc_iso": "2026-12-29T13:31:40Z",
+          "earliest_source": "GitHub",
+          "date": "2026-12-29",
+          "pdf_url": "https://mathpreprints.org/DXMWV.GVJQD/v1.pdf",
+          "lean4": false,
+          "lean4_status": "none",
+          "lean4_url": "",
+          "note": "",
+          "zenodo_record_id": "25755727",
+          "zenodo_url": "https://zenodo.org/records/25755727",
+          "github_tag": "v1",
+          "github_tag_url": "https://github.com/david44hello/paper_heat_kernel_decay_quasi_isometry/tree/v1",
+          "hexagon_status": "NONE",
+          "palomar_id": "",
+          "platforms": {
+            "mathfolio": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://mathpreprints.org/DXMWV.GVJQD/mv1/",
+              "utc": "2026-12-29 13:38 UTC",
+              "has_pdf": true
+            },
+            "github": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://github.com/david44hello/paper_heat_kernel_decay_quasi_isometry/tree/v1",
+              "tag": "v1",
+              "utc": "2026-12-29 13:31 UTC"
+            },
+            "zenodo": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://zenodo.org/records/25755727",
+              "record_id": "25755727",
+              "doi": "10.5281/zenodo.25755727",
+              "version": "v1",
+              "utc": "2026-12-29 13:36 UTC"
+            },
+            "hexagon": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "version": "",
+              "utc": ""
+            },
+            "palomar": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "utc": ""
+            }
+          },
+          "version_slug": "mv1",
+          "authors": [
+            {
+              "name": "Dave Goel",
+              "orcid": "0009-0008-7568-1943",
+              "handle": "davegoel"
+            }
+          ],
+          "pdf_sha256": "b14f0e68f171c28b937e2f43c84bcd3217d795a3d633d9c0aab267674885f2ba",
+          "pdf_bytes": 492970,
+          "proofs": {
+            "has_proofs": true,
+            "sha256sums_url": "https://mathpreprints.org/DXMWV.GVJQD/proofs/v1/SHA256SUMS.txt",
+            "tsr_url": "https://mathpreprints.org/DXMWV.GVJQD/proofs/v1/heat_kernel_decay_quasi_isometry_v1.pdf.tsr",
+            "tsr_sums_url": "https://mathpreprints.org/DXMWV.GVJQD/proofs/v1/SHA256SUMS.txt.tsr",
+            "ots_url": "https://mathpreprints.org/DXMWV.GVJQD/proofs/v1/heat_kernel_decay_quasi_isometry_v1.pdf.ots",
+            "ots_sums_url": "https://mathpreprints.org/DXMWV.GVJQD/proofs/v1/SHA256SUMS.txt.ots",
+            "proof_doc_url": "https://mathpreprints.org/DXMWV.GVJQD/proofs/v1/TIMESTAMP_PROOF.md",
+            "github_timestamps_url": "https://github.com/david44hello/paper_heat_kernel_decay_quasi_isometry/tree/main/timestamps/v1",
+            "files": [
+              "SHA256SUMS.txt",
+              "SHA256SUMS.txt.ots",
+              "SHA256SUMS.txt.tsr",
+              "TIMESTAMP_PROOF.md",
+              "TIMESTAMP_PROOF.txt",
+              "heat_kernel_decay_quasi_isometry_v1.pdf.ots",
+              "heat_kernel_decay_quasi_isometry_v1.pdf.tsr"
+            ]
+          }
+        }
+      ],
+      "mirrors": {
+        "master": {
+          "version": "MV1",
+          "url": "https://mathfolio.org/DXMWV.GVJQD",
+          "status": "Master",
+          "pdf_url": "https://mathpreprints.org/DXMWV.GVJQD/v1.pdf"
+        },
+        "zenodo": {
+          "version": "MV1",
+          "doi": "10.5281/zenodo.25755726",
+          "record_id": "25755727",
+          "url": "https://doi.org/10.5281/zenodo.25755726",
+          "status": "Live (MV1)"
+        },
+        "github": {
+          "repo": "david44hello/paper_heat_kernel_decay_quasi_isometry",
+          "version": "MV1",
+          "tag": "v1",
+          "url": "https://github.com/david44hello/paper_heat_kernel_decay_quasi_isometry",
+          "status": "Live (MV1)"
+        },
+        "hexagon": {
+          "id": "",
+          "version": "",
+          "url": "",
+          "status": "Not on Hexagon"
+        },
+        "palomar": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "arxiv": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "lean4": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "summary": "",
+          "url": ""
+        },
+        "lean": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "url": ""
+        }
+      }
+    },
     {
       "master_id": "BNKJD.NBBNM",
       "user": "davegoel",
@@ -40432,7 +40597,7 @@
           "earliest_utc_iso": "2026-12-24T12:51:02Z",
           "earliest_source": "GitHub",
           "date": "2026-12-24",
-          "pdf_url": "https://mathpreprints.org/SQGGV.HMGXZ/v1.pdf",
+          "pdf_url": "https://zenodo.org/records/25601416/files/hubbard_model_one_nearly_round_drop_v1.pdf",
           "lean4": false,
           "lean4_status": "none",
           "lean4_url": "",
