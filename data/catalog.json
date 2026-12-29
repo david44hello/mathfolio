@@ -1,7 +1,7 @@
 {
   "site_name": "MathPreprints",
   "domain": "mathpreprints.org",
-  "generated_utc": "2026-12-29T02:59:39Z",
+  "generated_utc": "2026-12-29T03:09:25Z",
   "users": [
     {
       "username": "davegoel",
@@ -2576,7 +2576,7 @@
           "zenodo_url": "https://zenodo.org/records/25714198",
           "github_tag": "v2",
           "github_tag_url": "https://github.com/david44hello/paper_singleton_sections_affine_planes/tree/v2",
-          "hexagon_status": "MODERATION",
+          "hexagon_status": "LIVE",
           "palomar_id": "",
           "platforms": {
             "mathfolio": {
@@ -2603,12 +2603,12 @@
               "utc": "2026-12-28 13:11 UTC"
             },
             "hexagon": {
-              "present": false,
-              "status": "MODERATION",
-              "url": "",
-              "id": "",
+              "present": true,
+              "status": "LIVE",
+              "url": "https://hexagonmath.org/2612.10824",
+              "id": "2612.10824",
               "version": "",
-              "utc": ""
+              "utc": "2026-12-29 02:41 UTC"
             },
             "palomar": {
               "present": false,
@@ -2759,10 +2759,10 @@
           "status": "Live (MV2)"
         },
         "hexagon": {
-          "id": "",
-          "version": "",
-          "url": "",
-          "status": "Not on Hexagon"
+          "id": "2612.10824",
+          "version": "MV2",
+          "url": "https://hexagonmath.org/2612.10824",
+          "status": "Live (MV2)"
         },
         "palomar": {
           "id": "",
@@ -5637,15 +5637,15 @@
           "earliest_source": "GitHub",
           "date": "2026-12-27",
           "pdf_url": "https://mathpreprints.org/JXWRK.BWFMS/v1.pdf",
-          "lean4": false,
-          "lean4_status": "none",
-          "lean4_url": "",
+          "lean4": true,
+          "lean4_status": "verified",
+          "lean4_url": "https://github.com/david44hello/paper_zonotopes_two_extra_generators_slicing/tree/v1",
           "note": "",
           "zenodo_record_id": "25687099",
           "zenodo_url": "https://zenodo.org/records/25687099",
           "github_tag": "v1",
           "github_tag_url": "https://github.com/david44hello/paper_zonotopes_two_extra_generators_slicing/tree/v1",
-          "hexagon_status": "NONE",
+          "hexagon_status": "QUEUED",
           "palomar_id": "",
           "platforms": {
             "mathfolio": {
@@ -5673,7 +5673,7 @@
             },
             "hexagon": {
               "present": false,
-              "status": "NONE",
+              "status": "QUEUED",
               "url": "",
               "id": "",
               "version": "",
@@ -5756,17 +5756,17 @@
           "status": ""
         },
         "lean4": {
-          "status": "NONE",
-          "verified": false,
-          "label": "",
-          "summary": "",
-          "url": ""
+          "status": "VERIFIED",
+          "verified": true,
+          "label": "Lean 4",
+          "summary": "Lean 4 verified (5 checked statements)",
+          "url": "https://github.com/david44hello/paper_zonotopes_two_extra_generators_slicing/tree/main/lean"
         },
         "lean": {
-          "status": "NONE",
-          "verified": false,
-          "label": "",
-          "url": ""
+          "status": "VERIFIED",
+          "verified": true,
+          "label": "Lean 4 verified (5 checked statements)",
+          "url": "https://github.com/david44hello/paper_zonotopes_two_extra_generators_slicing/tree/main/lean"
         }
       }
     },
@@ -11838,7 +11838,7 @@
           "zenodo_url": "https://zenodo.org/records/25711503",
           "github_tag": "v2",
           "github_tag_url": "https://github.com/david44hello/paper_packing_bounds_dirichlet_overlap/tree/v2",
-          "hexagon_status": "QUEUED",
+          "hexagon_status": "MODERATION",
           "palomar_id": "",
           "platforms": {
             "mathfolio": {
@@ -11866,7 +11866,7 @@
             },
             "hexagon": {
               "present": false,
-              "status": "QUEUED",
+              "status": "MODERATION",
               "url": "",
               "id": "",
               "version": "",
@@ -16983,13 +16983,101 @@
       "abstract": "Pressure that drives salt water through a charged pore also drives an electric current. What fraction of the pressure work can become electrical work? We study this question for nonlinear Poisson-Boltzmann equilibria and the steady linearized Poisson-Nernst-Planck-Stokes equations. There the maximum efficiency is an increasing function of a figure of merit β, and it tends to 100% as β → ∞. For counter-ions of valence z and diffusivity D in a liquid of permittivity ε and viscosity μ, let m = 2ε(k_B T/e)²/(μD). (1) For three-dimensional periodic or port-matched pores with no-slip walls and a bounded equilibrium potential, we bound β by an electrolyte constant times a weighted Stokes eigenvalue. The surface charge may vary in size and sign, and concentration polarization is kept in full. (2) Enclosed pores have universal ceilings. In a straight channel that contains only counter-ions, with axially uniform charge and finite conductance, β ≤ 4m/z² for every bounded simply connected cross-section and for every concentric annulus with two no-slip walls, whatever the size, the shape and the charge. Similar ceilings hold for symmetric salts of every concentration in simply connected cross-sections, and for three-dimensional pores in which the distance to the wall is superharmonic. (3) Without an outer no-slip wall, the efficiency can approach 100% at zero slip. For a charged wire of radius a in a cell of radius R with a stress-free outer boundary, every radial counter-ion state of finite charge obeys β ≤ (m/z²)(ln(R/a) + 4), and for an explicit family of charges β grows in proportion to ln(R/a). Logarithmic growth also holds on the two-dimensional periodic lattice of such wires, and for a charged sphere in a spherical cell with zero outer vorticity. (4) We extend the bounds to Navier slip and to ions of finite size. (5) For symmetric salts with an additional salt difference, the same eigenvalue bounds the combined electrical and osmotic output, the convective gain of the conductance matrix, and the electroviscous rise of the apparent viscosity. Numerical solutions in one, two and three dimensions are consistent with the bounds. On a computed square lattice of thin...",
       "category": "Electrochemistry / Nanofluidics / Physical Chemistry / Continuum Electrokinetics",
       "discipline": "Physics & Science",
-      "latest_version": "MV1",
-      "version_count": 1,
+      "latest_version": "MV2",
+      "version_count": 2,
       "first_date": "2026-12-26T07:54:20Z",
-      "latest_date": "2026-12-26T07:54:20Z",
+      "latest_date": "2026-12-29T03:06:03Z",
       "published_date": "2026-12-26",
-      "pdf_url": "https://mathpreprints.org/TJGWC.JLRLD/v1.pdf",
+      "pdf_url": "https://mathpreprints.org/TJGWC.JLRLD/v2.pdf",
       "versions": [
+        {
+          "orig_version": "v2",
+          "version": "MV2",
+          "earliest_utc": "2026-12-29 03:06 UTC",
+          "earliest_utc_iso": "2026-12-29T03:06:03Z",
+          "earliest_source": "GitHub",
+          "date": "2026-12-29",
+          "pdf_url": "https://mathpreprints.org/TJGWC.JLRLD/v2.pdf",
+          "lean4": true,
+          "lean4_status": "partial",
+          "lean4_url": "https://github.com/david44hello/paper_ultrathin_charged_wires",
+          "note": "",
+          "zenodo_record_id": "25736332",
+          "zenodo_url": "https://zenodo.org/records/25736332",
+          "github_tag": "v2",
+          "github_tag_url": "https://github.com/david44hello/paper_ultrathin_charged_wires/tree/v2",
+          "hexagon_status": "QUEUED",
+          "palomar_id": "",
+          "platforms": {
+            "mathfolio": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://mathpreprints.org/TJGWC.JLRLD/mv2/",
+              "utc": "2026-12-29 03:06 UTC",
+              "has_pdf": true
+            },
+            "github": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://github.com/david44hello/paper_ultrathin_charged_wires/tree/v2",
+              "tag": "v2",
+              "utc": "2026-12-29 03:06 UTC"
+            },
+            "zenodo": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://zenodo.org/records/25736332",
+              "record_id": "25736332",
+              "doi": "10.5281/zenodo.25736332",
+              "version": "v2",
+              "utc": "2026-12-29 03:06 UTC"
+            },
+            "hexagon": {
+              "present": false,
+              "status": "QUEUED",
+              "url": "",
+              "id": "",
+              "version": "",
+              "utc": ""
+            },
+            "palomar": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "utc": ""
+            }
+          },
+          "version_slug": "mv2",
+          "authors": [
+            {
+              "name": "Dave Goel",
+              "orcid": "0009-0008-7568-1943",
+              "handle": "davegoel"
+            }
+          ],
+          "pdf_sha256": "980eefe5d8c39427f4648a05b44a419810fa5c871536420e4095c7804ef779ae",
+          "pdf_bytes": 1002710,
+          "proofs": {
+            "has_proofs": true,
+            "sha256sums_url": "https://mathpreprints.org/TJGWC.JLRLD/proofs/v2/SHA256SUMS.txt",
+            "tsr_url": "https://mathpreprints.org/TJGWC.JLRLD/proofs/v2/ultrathin_charged_wires_v2.pdf.tsr",
+            "tsr_sums_url": "https://mathpreprints.org/TJGWC.JLRLD/proofs/v2/SHA256SUMS.txt.tsr",
+            "ots_url": "https://mathpreprints.org/TJGWC.JLRLD/proofs/v2/ultrathin_charged_wires_v2.pdf.ots",
+            "ots_sums_url": "https://mathpreprints.org/TJGWC.JLRLD/proofs/v2/SHA256SUMS.txt.ots",
+            "proof_doc_url": "https://mathpreprints.org/TJGWC.JLRLD/proofs/v2/TIMESTAMP_PROOF.md",
+            "github_timestamps_url": "https://github.com/david44hello/paper_ultrathin_charged_wires/tree/main/timestamps/v2",
+            "files": [
+              "SHA256SUMS.txt",
+              "SHA256SUMS.txt.ots",
+              "SHA256SUMS.txt.tsr",
+              "TIMESTAMP_PROOF.md",
+              "TIMESTAMP_PROOF.txt",
+              "ultrathin_charged_wires_v2.pdf.ots",
+              "ultrathin_charged_wires_v2.pdf.tsr"
+            ]
+          }
+        },
         {
           "orig_version": "v1",
           "version": "MV1",
@@ -16998,9 +17086,9 @@
           "earliest_source": "GitHub",
           "date": "2026-12-26",
           "pdf_url": "https://mathpreprints.org/TJGWC.JLRLD/v1.pdf",
-          "lean4": true,
-          "lean4_status": "partial",
-          "lean4_url": "https://github.com/david44hello/paper_ultrathin_charged_wires",
+          "lean4": false,
+          "lean4_status": "none",
+          "lean4_url": "",
           "note": "",
           "zenodo_record_id": "25650711",
           "zenodo_url": "https://zenodo.org/records/25650711",
@@ -17081,24 +17169,24 @@
       ],
       "mirrors": {
         "master": {
-          "version": "MV1",
+          "version": "MV2",
           "url": "https://mathfolio.org/TJGWC.JLRLD",
           "status": "Master",
-          "pdf_url": "https://mathpreprints.org/TJGWC.JLRLD/v1.pdf"
+          "pdf_url": "https://mathpreprints.org/TJGWC.JLRLD/v2.pdf"
         },
         "zenodo": {
-          "version": "MV1",
+          "version": "MV2",
           "doi": "10.5281/zenodo.25650710",
-          "record_id": "25650711",
+          "record_id": "25736332",
           "url": "https://doi.org/10.5281/zenodo.25650710",
-          "status": "Live (MV1)"
+          "status": "Live (MV2)"
         },
         "github": {
           "repo": "david44hello/paper_ultrathin_charged_wires",
-          "version": "MV1",
-          "tag": "v1",
+          "version": "MV2",
+          "tag": "v2",
           "url": "https://github.com/david44hello/paper_ultrathin_charged_wires",
-          "status": "Live (MV1)"
+          "status": "Live (MV2)"
         },
         "hexagon": {
           "id": "",
@@ -18603,7 +18691,7 @@
           "earliest_utc_iso": "2026-12-26T05:49:00Z",
           "earliest_source": "GitHub",
           "date": "2026-12-26",
-          "pdf_url": "https://mathpreprints.org/TPTCP.CPJPF/v1.pdf",
+          "pdf_url": "https://zenodo.org/records/25648389/files/navier_stokes_closed_manifold_singular_points_v1.pdf",
           "lean4": false,
           "lean4_status": "none",
           "lean4_url": "",
