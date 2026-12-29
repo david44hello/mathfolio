@@ -1,7 +1,7 @@
 {
   "site_name": "MathPreprints",
   "domain": "mathpreprints.org",
-  "generated_utc": "2026-12-29T13:14:20Z",
+  "generated_utc": "2026-12-29T13:22:16Z",
   "users": [
     {
       "username": "davegoel",
@@ -9,7 +9,7 @@
       "orcid": "0009-0008-7568-1943",
       "affiliation": "Independent",
       "hosting_mode": "hosted",
-      "paper_count": 615,
+      "paper_count": 616,
       "profile_path": "/u/davegoel/",
       "scholar_url": "https://scholar.google.com/citations?user=9O2t-MoAAAAJ",
       "arxiv_url": "https://arxiv.org/a/goel_d_2.html",
@@ -37,8 +37,173 @@
       "external_works": []
     }
   ],
-  "paper_count": 615,
+  "paper_count": 616,
   "papers": [
+    {
+      "master_id": "VKQFB.JDHNL",
+      "user": "davegoel",
+      "lifecycle_state": "ACTIVE",
+      "author": "Dave Goel",
+      "authors": [
+        {
+          "name": "Dave Goel",
+          "orcid": "0009-0008-7568-1943",
+          "handle": "davegoel"
+        }
+      ],
+      "orcid": "0009-0008-7568-1943",
+      "title": "The Liouville Property of a Regular Cover Can Depend on the Metric: Answering a Question of Saloff-Coste (2004)",
+      "abstract": "A Riemannian manifold is Liouville if its bounded harmonic functions are constant. Saloff-Coste asked in 2004 whether, for a regular cover of a closed manifold, this property depends on the metric that is lifted from the base. We show that it does. For every $d\\ge 2$ there are two metrics on the connected sum of nine copies of $\\mathbb{R}P^d$ and a regular cover of it such that the cover carries nonconstant bounded harmonic functions for the first lifted metric and is Liouville for the second. Brownian motion on this cover has positive speed for the first metric and speed zero for the second. The proof extends a recent construction of D'Ambrosio for Cayley graphs from walks with nearest neighbour steps to all symmetric walks with full support and exponential tails. Two such laws can be separated on a common quotient, in either order, as soon as a certain ratio of two effective conductances differs. For Brownian motion this ratio is a ratio of two Dirichlet energies on the base. This work was done with the assistance of AI tools under the author's supervision and steer; the author takes full responsibility for all contents.",
+      "category": "Mathematics",
+      "discipline": "Mathematics",
+      "latest_version": "MV1",
+      "version_count": 1,
+      "first_date": "2026-12-29T13:12:05Z",
+      "latest_date": "2026-12-29T13:12:05Z",
+      "published_date": "2026-12-29",
+      "pdf_url": "https://mathpreprints.org/VKQFB.JDHNL/v1.pdf",
+      "versions": [
+        {
+          "orig_version": "v1",
+          "version": "MV1",
+          "earliest_utc": "2026-12-29 13:12 UTC",
+          "earliest_utc_iso": "2026-12-29T13:12:05Z",
+          "earliest_source": "GitHub",
+          "date": "2026-12-29",
+          "pdf_url": "https://mathpreprints.org/VKQFB.JDHNL/v1.pdf",
+          "lean4": false,
+          "lean4_status": "none",
+          "lean4_url": "",
+          "note": "",
+          "zenodo_record_id": "25754603",
+          "zenodo_url": "https://zenodo.org/records/25754603",
+          "github_tag": "v1",
+          "github_tag_url": "https://github.com/david44hello/paper_liouville_property_regular_covers/tree/v1",
+          "hexagon_status": "NONE",
+          "palomar_id": "",
+          "platforms": {
+            "mathfolio": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://mathpreprints.org/VKQFB.JDHNL/mv1/",
+              "utc": "2026-12-29 13:21 UTC",
+              "has_pdf": true
+            },
+            "github": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://github.com/david44hello/paper_liouville_property_regular_covers/tree/v1",
+              "tag": "v1",
+              "utc": "2026-12-29 13:12 UTC"
+            },
+            "zenodo": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://zenodo.org/records/25754603",
+              "record_id": "25754603",
+              "doi": "10.5281/zenodo.25754603",
+              "version": "v1",
+              "utc": "2026-12-29 13:15 UTC"
+            },
+            "hexagon": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "version": "",
+              "utc": ""
+            },
+            "palomar": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "utc": ""
+            }
+          },
+          "version_slug": "mv1",
+          "authors": [
+            {
+              "name": "Dave Goel",
+              "orcid": "0009-0008-7568-1943",
+              "handle": "davegoel"
+            }
+          ],
+          "pdf_sha256": "90d75709f7fc1a040b06f6ac0326295a7b537750adf95820d93588c67577cee8",
+          "pdf_bytes": 476434,
+          "proofs": {
+            "has_proofs": true,
+            "sha256sums_url": "https://mathpreprints.org/VKQFB.JDHNL/proofs/v1/SHA256SUMS.txt",
+            "tsr_url": "https://mathpreprints.org/VKQFB.JDHNL/proofs/v1/liouville_property_regular_covers_v1.pdf.tsr",
+            "tsr_sums_url": "https://mathpreprints.org/VKQFB.JDHNL/proofs/v1/SHA256SUMS.txt.tsr",
+            "ots_url": "https://mathpreprints.org/VKQFB.JDHNL/proofs/v1/liouville_property_regular_covers_v1.pdf.ots",
+            "ots_sums_url": "https://mathpreprints.org/VKQFB.JDHNL/proofs/v1/SHA256SUMS.txt.ots",
+            "proof_doc_url": "https://mathpreprints.org/VKQFB.JDHNL/proofs/v1/TIMESTAMP_PROOF.md",
+            "github_timestamps_url": "https://github.com/david44hello/paper_liouville_property_regular_covers/tree/main/timestamps/v1",
+            "files": [
+              "SHA256SUMS.txt",
+              "SHA256SUMS.txt.ots",
+              "SHA256SUMS.txt.tsr",
+              "TIMESTAMP_PROOF.md",
+              "TIMESTAMP_PROOF.txt",
+              "liouville_property_regular_covers_v1.pdf.ots",
+              "liouville_property_regular_covers_v1.pdf.tsr"
+            ]
+          }
+        }
+      ],
+      "mirrors": {
+        "master": {
+          "version": "MV1",
+          "url": "https://mathfolio.org/VKQFB.JDHNL",
+          "status": "Master",
+          "pdf_url": "https://mathpreprints.org/VKQFB.JDHNL/v1.pdf"
+        },
+        "zenodo": {
+          "version": "MV1",
+          "doi": "10.5281/zenodo.25754602",
+          "record_id": "25754603",
+          "url": "https://doi.org/10.5281/zenodo.25754602",
+          "status": "Live (MV1)"
+        },
+        "github": {
+          "repo": "david44hello/paper_liouville_property_regular_covers",
+          "version": "MV1",
+          "tag": "v1",
+          "url": "https://github.com/david44hello/paper_liouville_property_regular_covers",
+          "status": "Live (MV1)"
+        },
+        "hexagon": {
+          "id": "",
+          "version": "",
+          "url": "",
+          "status": "Not on Hexagon"
+        },
+        "palomar": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "arxiv": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "lean4": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "summary": "",
+          "url": ""
+        },
+        "lean": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "url": ""
+        }
+      }
+    },
     {
       "master_id": "RNKZV.QSJHD",
       "user": "davegoel",
@@ -1558,13 +1723,13 @@
           "pdf_url": "https://mathpreprints.org/JTZGT.XPXVH/v1.pdf",
           "lean4": true,
           "lean4_status": "partial",
-          "lean4_url": "https://github.com/david44hello/paper_gel_swelling_general_shape/tree/v1",
+          "lean4_url": "https://github.com/david44hello/paper_gel_swelling_general_shape/tree/main/lean",
           "note": "",
           "zenodo_record_id": "25747388",
           "zenodo_url": "https://zenodo.org/records/25747388",
           "github_tag": "v1",
           "github_tag_url": "https://github.com/david44hello/paper_gel_swelling_general_shape/tree/v1",
-          "hexagon_status": "NONE",
+          "hexagon_status": "QUEUED",
           "palomar_id": "",
           "platforms": {
             "mathfolio": {
@@ -1592,7 +1757,7 @@
             },
             "hexagon": {
               "present": false,
-              "status": "NONE",
+              "status": "QUEUED",
               "url": "",
               "id": "",
               "version": "",
@@ -1679,13 +1844,13 @@
           "verified": false,
           "label": "Lean 4 (partial)",
           "summary": "Partial Lean 4 companion (selected steps; see paper footnote)",
-          "url": "https://github.com/david44hello/paper_gel_swelling_general_shape"
+          "url": "https://github.com/david44hello/paper_gel_swelling_general_shape/tree/main/lean"
         },
         "lean": {
           "status": "PARTIAL",
           "verified": false,
           "label": "Partial Lean 4 companion (selected steps; see paper footnote)",
-          "url": "https://github.com/david44hello/paper_gel_swelling_general_shape"
+          "url": "https://github.com/david44hello/paper_gel_swelling_general_shape/tree/main/lean"
         }
       }
     },
