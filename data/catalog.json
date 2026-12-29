@@ -1,7 +1,7 @@
 {
   "site_name": "MathPreprints",
   "domain": "mathpreprints.org",
-  "generated_utc": "2026-12-29T07:49:36Z",
+  "generated_utc": "2026-12-29T08:10:43Z",
   "users": [
     {
       "username": "davegoel",
@@ -9,7 +9,7 @@
       "orcid": "0009-0008-7568-1943",
       "affiliation": "Independent",
       "hosting_mode": "hosted",
-      "paper_count": 598,
+      "paper_count": 599,
       "profile_path": "/u/davegoel/",
       "scholar_url": "https://scholar.google.com/citations?user=9O2t-MoAAAAJ",
       "arxiv_url": "https://arxiv.org/a/goel_d_2.html",
@@ -37,8 +37,173 @@
       "external_works": []
     }
   ],
-  "paper_count": 598,
+  "paper_count": 599,
   "papers": [
+    {
+      "master_id": "JDXDV.PJRLF",
+      "user": "davegoel",
+      "lifecycle_state": "ACTIVE",
+      "author": "Dave Goel",
+      "authors": [
+        {
+          "name": "Dave Goel",
+          "orcid": "0009-0008-7568-1943",
+          "handle": "davegoel"
+        }
+      ],
+      "orcid": "0009-0008-7568-1943",
+      "title": "Five Laws Cap How Well Passive Quadratic Crystals Convert, Squeeze and Compress Light",
+      "abstract": "Quadratic nonlinear crystals double the frequency of light, squeeze its quantum noise and compress ultrashort pulses. How far can such a device go? We prove five laws for passive media whose quadratic response is lossless and permutation-symmetric. (1) In absorbing structures of any shape, second-harmonic generation with full pump depletion obeys closed-form ceilings strictly below one, set by two-photon absorption, by optical breakdown, or by the volume that the depleted pump field fills. Quantum frequency conversion with a fixed pump obeys a similar ceiling. (2) A degenerate parametric oscillator in a reciprocal medium without trapped lossless modes cannot reach threshold unless the local gain reaches the local loss. Below threshold, in canonical multi-port quantum models, the noise of squeezed and of entangled light has explicit floors, and with vacuum at the ports no squeezing survives if the gain-to-loss ratio is at most twice the thermal photon number. (3) The phase-coherent amplitude of sum-frequency conversion over a finite bandwidth has a closed-form ceiling if the coupling by the pump is below an explicit limit. Apart from a factor for the delay, this ceiling is less than one even in a lossless dielectric. (4) In lossless waveguides, the longitudinal share of the field energy and the material dispersion fix the ratio of group index to effective index. This gives a necessary condition for group-velocity matching and a ceiling for the nonlinear overlap of phase-matched forward modes. (5) In lossless envelope models with dispersion of definite sign, a pulse and its second harmonic have an explicit minimum joint duration at every propagation distance, and three-dimensional light bullets also a minimum volume. All 467 numerical tests respect the laws, and 24 published experiments give context. This work was done with the assistance of AI tools under the author's supervision and steer; the author takes full responsibility for all contents.",
+      "category": "Nonlinear Electrodynamics / Macroscopic Quantum Optics / Nonlinear Photonics / Mathematical Physics",
+      "discipline": "Physics & Science",
+      "latest_version": "MV1",
+      "version_count": 1,
+      "first_date": "2026-12-29T08:01:18Z",
+      "latest_date": "2026-12-29T08:01:18Z",
+      "published_date": "2026-12-29",
+      "pdf_url": "https://mathpreprints.org/JDXDV.PJRLF/v1.pdf",
+      "versions": [
+        {
+          "orig_version": "v1",
+          "version": "MV1",
+          "earliest_utc": "2026-12-29 08:01 UTC",
+          "earliest_utc_iso": "2026-12-29T08:01:18Z",
+          "earliest_source": "GitHub",
+          "date": "2026-12-29",
+          "pdf_url": "https://mathpreprints.org/JDXDV.PJRLF/v1.pdf",
+          "lean4": false,
+          "lean4_status": "none",
+          "lean4_url": "",
+          "note": "",
+          "zenodo_record_id": "25744628",
+          "zenodo_url": "https://zenodo.org/records/25744628",
+          "github_tag": "v1",
+          "github_tag_url": "https://github.com/david44hello/paper_quadratic_nonlinear_optics_five_laws/tree/v1",
+          "hexagon_status": "NONE",
+          "palomar_id": "",
+          "platforms": {
+            "mathfolio": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://mathpreprints.org/JDXDV.PJRLF/mv1/",
+              "utc": "2026-12-29 08:09 UTC",
+              "has_pdf": true
+            },
+            "github": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://github.com/david44hello/paper_quadratic_nonlinear_optics_five_laws/tree/v1",
+              "tag": "v1",
+              "utc": "2026-12-29 08:01 UTC"
+            },
+            "zenodo": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://zenodo.org/records/25744628",
+              "record_id": "25744628",
+              "doi": "10.5281/zenodo.25744628",
+              "version": "v1",
+              "utc": "2026-12-29 08:05 UTC"
+            },
+            "hexagon": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "version": "",
+              "utc": ""
+            },
+            "palomar": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "utc": ""
+            }
+          },
+          "version_slug": "mv1",
+          "authors": [
+            {
+              "name": "Dave Goel",
+              "orcid": "0009-0008-7568-1943",
+              "handle": "davegoel"
+            }
+          ],
+          "pdf_sha256": "654ca398f69f0737673cb835115b9cb84655415ddd0f3d47938e82c2905262cd",
+          "pdf_bytes": 1041906,
+          "proofs": {
+            "has_proofs": true,
+            "sha256sums_url": "https://mathpreprints.org/JDXDV.PJRLF/proofs/v1/SHA256SUMS.txt",
+            "tsr_url": "https://mathpreprints.org/JDXDV.PJRLF/proofs/v1/quadratic_nonlinear_optics_five_laws_v1.pdf.tsr",
+            "tsr_sums_url": "https://mathpreprints.org/JDXDV.PJRLF/proofs/v1/SHA256SUMS.txt.tsr",
+            "ots_url": "https://mathpreprints.org/JDXDV.PJRLF/proofs/v1/quadratic_nonlinear_optics_five_laws_v1.pdf.ots",
+            "ots_sums_url": "https://mathpreprints.org/JDXDV.PJRLF/proofs/v1/SHA256SUMS.txt.ots",
+            "proof_doc_url": "https://mathpreprints.org/JDXDV.PJRLF/proofs/v1/TIMESTAMP_PROOF.md",
+            "github_timestamps_url": "https://github.com/david44hello/paper_quadratic_nonlinear_optics_five_laws/tree/main/timestamps/v1",
+            "files": [
+              "SHA256SUMS.txt",
+              "SHA256SUMS.txt.ots",
+              "SHA256SUMS.txt.tsr",
+              "TIMESTAMP_PROOF.md",
+              "TIMESTAMP_PROOF.txt",
+              "quadratic_nonlinear_optics_five_laws_v1.pdf.ots",
+              "quadratic_nonlinear_optics_five_laws_v1.pdf.tsr"
+            ]
+          }
+        }
+      ],
+      "mirrors": {
+        "master": {
+          "version": "MV1",
+          "url": "https://mathfolio.org/JDXDV.PJRLF",
+          "status": "Master",
+          "pdf_url": "https://mathpreprints.org/JDXDV.PJRLF/v1.pdf"
+        },
+        "zenodo": {
+          "version": "MV1",
+          "doi": "10.5281/zenodo.25744627",
+          "record_id": "25744628",
+          "url": "https://doi.org/10.5281/zenodo.25744627",
+          "status": "Live (MV1)"
+        },
+        "github": {
+          "repo": "david44hello/paper_quadratic_nonlinear_optics_five_laws",
+          "version": "MV1",
+          "tag": "v1",
+          "url": "https://github.com/david44hello/paper_quadratic_nonlinear_optics_five_laws",
+          "status": "Live (MV1)"
+        },
+        "hexagon": {
+          "id": "",
+          "version": "",
+          "url": "",
+          "status": "Not on Hexagon"
+        },
+        "palomar": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "arxiv": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "lean4": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "summary": "",
+          "url": ""
+        },
+        "lean": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "url": ""
+        }
+      }
+    },
     {
       "master_id": "MJPKJ.MJKNW",
       "user": "davegoel",
@@ -904,7 +1069,7 @@
           "zenodo_url": "https://zenodo.org/records/25738830",
           "github_tag": "v1",
           "github_tag_url": "https://github.com/david44hello/paper_lebesgue_spectral_multiplicity/tree/v1",
-          "hexagon_status": "MODERATION",
+          "hexagon_status": "LIVE",
           "palomar_id": "",
           "platforms": {
             "mathfolio": {
@@ -931,12 +1096,12 @@
               "utc": "2026-12-29 05:00 UTC"
             },
             "hexagon": {
-              "present": false,
-              "status": "MODERATION",
-              "url": "",
-              "id": "",
+              "present": true,
+              "status": "LIVE",
+              "url": "https://hexagonmath.org/2612.10993",
+              "id": "2612.10993",
               "version": "",
-              "utc": ""
+              "utc": "2026-12-29 07:41 UTC"
             },
             "palomar": {
               "present": false,
@@ -999,10 +1164,10 @@
           "status": "Live (MV1)"
         },
         "hexagon": {
-          "id": "",
-          "version": "",
-          "url": "",
-          "status": "Not on Hexagon"
+          "id": "2612.10993",
+          "version": "MV1",
+          "url": "https://hexagonmath.org/2612.10993",
+          "status": "Live (MV1)"
         },
         "palomar": {
           "id": "",
@@ -13477,7 +13642,7 @@
           "zenodo_url": "https://zenodo.org/records/25744081",
           "github_tag": "v2",
           "github_tag_url": "https://github.com/david44hello/paper_entropy_near_the_cube/tree/v2",
-          "hexagon_status": "QUEUED",
+          "hexagon_status": "MODERATION",
           "palomar_id": "",
           "platforms": {
             "mathfolio": {
@@ -13505,7 +13670,7 @@
             },
             "hexagon": {
               "present": false,
-              "status": "QUEUED",
+              "status": "MODERATION",
               "url": "",
               "id": "",
               "version": "",
