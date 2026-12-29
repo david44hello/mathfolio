@@ -1,7 +1,7 @@
 {
   "site_name": "MathPreprints",
   "domain": "mathpreprints.org",
-  "generated_utc": "2026-12-29T20:03:09Z",
+  "generated_utc": "2026-12-29T20:11:39Z",
   "users": [
     {
       "username": "davegoel",
@@ -9,7 +9,7 @@
       "orcid": "0009-0008-7568-1943",
       "affiliation": "Independent",
       "hosting_mode": "hosted",
-      "paper_count": 627,
+      "paper_count": 628,
       "profile_path": "/u/davegoel/",
       "scholar_url": "https://scholar.google.com/citations?user=9O2t-MoAAAAJ",
       "arxiv_url": "https://arxiv.org/a/goel_d_2.html",
@@ -37,8 +37,156 @@
       "external_works": []
     }
   ],
-  "paper_count": 627,
+  "paper_count": 628,
   "papers": [
+    {
+      "master_id": "FLNPK.CZDMC",
+      "user": "davegoel",
+      "lifecycle_state": "ACTIVE",
+      "author": "Dave Goel",
+      "authors": [
+        {
+          "name": "Dave Goel",
+          "orcid": "0009-0008-7568-1943",
+          "handle": "davegoel"
+        }
+      ],
+      "orcid": "0009-0008-7568-1943",
+      "title": "No Homogenized Rigid Porous Material Can Damp Sound per Wavelength Beyond a Limit Set by the Gas Alone",
+      "abstract": "A sound wave in a narrow pore loses energy to viscosity and to heat conduction. If the pore also carries a temperature gradient, the wave can gain energy, and thermoacoustic engines turn heat into sound in this way. We prove five laws that bound these losses and gains, many of them for pores of general three-dimensional shape, within linear time-harmonic models of a viscous, heat-conducting ideal gas in a rigid solid. The simplest law concerns homogenized rigid porous materials, whose pores are much smaller than the wavelength. No such material can damp sound per wavelength beyond a limit set by the gas alone (law 4 below). (1) Take a closed resonator with a linear background temperature $T_0$, constant viscosity and conductivity, and walls that are isothermal or conduct heat like the gas. An oscillation of constant amplitude and angular frequency $\\omega$ is possible there only if $(c_s/\\omega)|\\nabla\\ln T_0|$ exceeds $2\\sqrt{\\mathrm{Pr}(\\gamma-1)}$ somewhere in the gas, where $c_s$ is the speed of sound, $\\mathrm{Pr}$ the Prandtl number and $\\gamma$ the ratio of specific heats. This condition is necessary, and we know of no unstable resonator of this class. In one-dimensional channel models the same argument gives ceilings for the efficiency of engines and refrigerators. (2) For straight pores without heat conduction along the pore, in the limit of steep gradients and then of narrow pores, the best efficiency of a standing-wave stack tends to a value strictly below the Carnot efficiency. The shape of the cross-section alone fixes this value: $80.4\\%$ of Carnot for parallel plates and $70.3\\%$ for circular tubes. In regenerators with three-dimensional pores, our lower bound for the relative loss at low frequency is larger than for straight pores by the factor $\\sqrt{k_0'/k_0}\\ge 1$, where $k_0$ is the viscous and $k_0'$ the thermal permeability. (3) With heat conduction along the pore, the local efficiency, as a fraction of Carnot, is bounded by a function of one dimensionless number. This number contains the pressure amplitude and the frequency, but not the temperature gradient. (4) In every homogenized rigid periodic porous medium, the wavenumber $k$ of...",
+      "category": "Fluid Mechanics / Acoustics / Nonequilibrium Thermodynamics / Mathematical Physics",
+      "discipline": "Physics & Science",
+      "latest_version": "MV1",
+      "version_count": 1,
+      "first_date": "2026-12-29T20:07:44Z",
+      "latest_date": "2026-12-29T20:07:44Z",
+      "published_date": "2026-12-29",
+      "pdf_url": "",
+      "versions": [
+        {
+          "orig_version": "v1",
+          "version": "MV1",
+          "earliest_utc": "2026-12-29 20:07 UTC",
+          "earliest_utc_iso": "2026-12-29T20:07:44Z",
+          "earliest_source": "GitHub",
+          "date": "2026-12-29",
+          "pdf_url": "",
+          "lean4": false,
+          "lean4_status": "none",
+          "lean4_url": "",
+          "note": "",
+          "zenodo_record_id": "25766931",
+          "zenodo_url": "https://zenodo.org/records/25766931",
+          "github_tag": "v1",
+          "github_tag_url": "https://github.com/david44hello/paper_thermoviscous_sound_five_laws/tree/v1",
+          "hexagon_status": "NONE",
+          "palomar_id": "",
+          "platforms": {
+            "mathfolio": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://mathpreprints.org/FLNPK.CZDMC/mv1/",
+              "utc": "2026-12-29 20:11 UTC",
+              "has_pdf": false
+            },
+            "github": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://github.com/david44hello/paper_thermoviscous_sound_five_laws/tree/v1",
+              "tag": "v1",
+              "utc": "2026-12-29 20:07 UTC"
+            },
+            "zenodo": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://zenodo.org/records/25766931",
+              "record_id": "25766931",
+              "doi": "10.5281/zenodo.25766931",
+              "version": "v1",
+              "utc": "2026-12-29 20:10 UTC"
+            },
+            "hexagon": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "version": "",
+              "utc": ""
+            },
+            "palomar": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "utc": ""
+            }
+          },
+          "version_slug": "mv1",
+          "authors": [
+            {
+              "name": "Dave Goel",
+              "orcid": "0009-0008-7568-1943",
+              "handle": "davegoel"
+            }
+          ],
+          "pdf_sha256": "",
+          "pdf_bytes": 0,
+          "proofs": {
+            "has_proofs": false
+          }
+        }
+      ],
+      "mirrors": {
+        "master": {
+          "version": "MV1",
+          "url": "https://mathfolio.org/FLNPK.CZDMC",
+          "status": "Master"
+        },
+        "zenodo": {
+          "version": "MV1",
+          "doi": "10.5281/zenodo.25766930",
+          "record_id": "25766931",
+          "url": "https://doi.org/10.5281/zenodo.25766930",
+          "status": "Live (MV1)"
+        },
+        "github": {
+          "repo": "david44hello/paper_thermoviscous_sound_five_laws",
+          "version": "MV1",
+          "tag": "v1",
+          "url": "https://github.com/david44hello/paper_thermoviscous_sound_five_laws",
+          "status": "Live (MV1)"
+        },
+        "hexagon": {
+          "id": "",
+          "version": "",
+          "url": "",
+          "status": "Not on Hexagon"
+        },
+        "palomar": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "arxiv": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "lean4": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "summary": "",
+          "url": ""
+        },
+        "lean": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "url": ""
+        }
+      }
+    },
     {
       "master_id": "WKDCJ.ZNRSQ",
       "user": "davegoel",
@@ -1556,9 +1704,9 @@
           "earliest_source": "GitHub",
           "date": "2026-12-29",
           "pdf_url": "https://mathpreprints.org/DXMWV.GVJQD/v1.pdf",
-          "lean4": false,
-          "lean4_status": "none",
-          "lean4_url": "",
+          "lean4": true,
+          "lean4_status": "partial",
+          "lean4_url": "https://github.com/david44hello/paper_heat_kernel_decay_quasi_isometry/tree/v1",
           "note": "",
           "zenodo_record_id": "25755727",
           "zenodo_url": "https://zenodo.org/records/25755727",
@@ -1675,17 +1823,17 @@
           "status": ""
         },
         "lean4": {
-          "status": "NONE",
+          "status": "PARTIAL",
           "verified": false,
-          "label": "",
-          "summary": "",
-          "url": ""
+          "label": "Lean 4 (partial)",
+          "summary": "Partial Lean 4 companion (selected steps; see paper footnote)",
+          "url": "https://github.com/david44hello/paper_heat_kernel_decay_quasi_isometry"
         },
         "lean": {
-          "status": "NONE",
+          "status": "PARTIAL",
           "verified": false,
-          "label": "",
-          "url": ""
+          "label": "Partial Lean 4 companion (selected steps; see paper footnote)",
+          "url": "https://github.com/david44hello/paper_heat_kernel_decay_quasi_isometry"
         }
       }
     },
@@ -7009,7 +7157,7 @@
           "zenodo_url": "https://zenodo.org/records/25747536",
           "github_tag": "v2",
           "github_tag_url": "https://github.com/david44hello/paper_hard_spheres_euler_shocks/tree/v2",
-          "hexagon_status": "QUEUED",
+          "hexagon_status": "NONE",
           "palomar_id": "",
           "platforms": {
             "mathfolio": {
@@ -7037,7 +7185,7 @@
             },
             "hexagon": {
               "present": false,
-              "status": "QUEUED",
+              "status": "NONE",
               "url": "",
               "id": "",
               "version": "",
@@ -70470,17 +70618,105 @@
         }
       ],
       "orcid": "0009-0008-7568-1943",
-      "title": "3D Ising Field Theory Proven Unique with a Mass Gap Above the Curie Point",
-      "abstract": "We construct the unique massive continuum field theory obtained by approaching the Curie point of the nearest-neighbor ferromagnetic Ising model on the three-dimensional cubic lattice from the disordered phase at zero magnetic field. Measured in units of the second-moment correlation length and magnetic susceptibility, the magnetization field converges along the full approach to criticality to a Euclidean invariant, reflection-positive, non-Gaussian field with a strictly positive finite mass gap. We identify its short-distance scaling limit with the critical three-dimensional Ising conformal field theory and prove that the ratio of the second-moment and exponential correlation lengths converges to this mass gap. We also construct the scaling equation of state for an added nonnegative scaled magnetic field and prove convergence of all dimensionless zero-field nonlinear susceptibilities, including a finite strictly positive renormalized four-point coupling. A key ingredient of independent interest in the critical theory is a proof, without numerical assumptions on the critical spectrum, that the first positive spin-even scaling dimension is simple. We deduce that a local change of the temperature at criticality acts, to every order, through the one corresponding scalar field.",
+      "title": "The 3D Ising Model Has One Scaling Limit Just Above the Curie Point, with a Mass Gap",
+      "abstract": "In units of its correlation length, the three-dimensional Ising model is expected to converge to one random field as the temperature approaches its critical value from above. Critical exponents were proved to exist there, but the convergence remained open. We prove that the nearest-neighbor model on the cubic lattice has exactly one scaling limit as the temperature decreases to its critical value at zero magnetic field. The limit is not Gaussian, it has a positive and finite mass gap, and at short distances it looks like the critical Ising field. In a weak magnetic field the rescaled magnetization converges to one curve, and at zero field all dimensionless nonlinear susceptibilities converge. The key step is that at the critical point the even local field of lowest positive dimension is unique up to a constant factor. We deduce that a local change of the temperature at criticality acts, to every order, through the one corresponding scalar field.",
       "category": "Mathematics",
       "discipline": "Mathematics",
-      "latest_version": "MV2",
-      "version_count": 2,
+      "latest_version": "MV3",
+      "version_count": 3,
       "first_date": "2026-12-20T04:18:06Z",
-      "latest_date": "2026-12-24T03:27:35Z",
+      "latest_date": "2026-12-29T19:56:02Z",
       "published_date": "2026-12-20",
-      "pdf_url": "https://mathpreprints.org/TCMOX.STEPC/v2.pdf",
+      "pdf_url": "https://mathpreprints.org/TCMOX.STEPC/v3.pdf",
       "versions": [
+        {
+          "orig_version": "v3",
+          "version": "MV3",
+          "earliest_utc": "2026-12-29 19:56 UTC",
+          "earliest_utc_iso": "2026-12-29T19:56:02Z",
+          "earliest_source": "GitHub",
+          "date": "2026-12-29",
+          "pdf_url": "https://mathpreprints.org/TCMOX.STEPC/v3.pdf",
+          "lean4": true,
+          "lean4_status": "verified",
+          "lean4_url": "https://github.com/david44hello/paper_3d-ising-massive-continuum-limit/tree/v3",
+          "note": "",
+          "zenodo_record_id": "25767368",
+          "zenodo_url": "https://zenodo.org/records/25767368",
+          "github_tag": "v3",
+          "github_tag_url": "https://github.com/david44hello/paper_3d-ising-massive-continuum-limit/tree/v3",
+          "hexagon_status": "QUEUED",
+          "palomar_id": "PALOMAR-2026-12-24-000196",
+          "platforms": {
+            "mathfolio": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://mathpreprints.org/TCMOX.STEPC/mv3/",
+              "utc": "2026-12-29 20:07 UTC",
+              "has_pdf": true
+            },
+            "github": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://github.com/david44hello/paper_3d-ising-massive-continuum-limit/tree/v3",
+              "tag": "v3",
+              "utc": "2026-12-29 19:56 UTC"
+            },
+            "zenodo": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://zenodo.org/records/25767368",
+              "record_id": "25767368",
+              "doi": "10.5281/zenodo.25767368",
+              "version": "v3",
+              "utc": "2026-12-29 20:07 UTC"
+            },
+            "hexagon": {
+              "present": false,
+              "status": "QUEUED",
+              "url": "https://hexagonmath.org/2612.07009",
+              "id": "2612.07009",
+              "version": "",
+              "utc": ""
+            },
+            "palomar": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://palomar-registry.org/entry?id=PALOMAR-2026-12-24-000196",
+              "id": "PALOMAR-2026-12-24-000196",
+              "utc": ""
+            }
+          },
+          "version_slug": "mv3",
+          "authors": [
+            {
+              "name": "Dave Goel",
+              "orcid": "0009-0008-7568-1943",
+              "handle": "davegoel"
+            }
+          ],
+          "pdf_sha256": "98c6363c5e4815783f20368705e0aaab12a2316744c01fd1bce636683fd4dea8",
+          "pdf_bytes": 987413,
+          "proofs": {
+            "has_proofs": true,
+            "sha256sums_url": "https://mathpreprints.org/TCMOX.STEPC/proofs/v3/SHA256SUMS.txt",
+            "tsr_url": "https://mathpreprints.org/TCMOX.STEPC/proofs/v3/3d_ising_massive_continuum_limit_v3.pdf.tsr",
+            "tsr_sums_url": "https://mathpreprints.org/TCMOX.STEPC/proofs/v3/SHA256SUMS.txt.tsr",
+            "ots_url": "https://mathpreprints.org/TCMOX.STEPC/proofs/v3/3d_ising_massive_continuum_limit_v3.pdf.ots",
+            "ots_sums_url": "https://mathpreprints.org/TCMOX.STEPC/proofs/v3/SHA256SUMS.txt.ots",
+            "proof_doc_url": "https://mathpreprints.org/TCMOX.STEPC/proofs/v3/TIMESTAMP_PROOF.md",
+            "github_timestamps_url": "https://github.com/david44hello/paper_3d-ising-massive-continuum-limit/tree/main/timestamps/v3",
+            "files": [
+              "3d_ising_massive_continuum_limit_v3.pdf.ots",
+              "3d_ising_massive_continuum_limit_v3.pdf.tsr",
+              "SHA256SUMS.txt",
+              "SHA256SUMS.txt.ots",
+              "SHA256SUMS.txt.tsr",
+              "TIMESTAMP_PROOF.md",
+              "TIMESTAMP_PROOF.txt"
+            ]
+          }
+        },
         {
           "orig_version": "v2",
           "version": "MV2",
@@ -70488,7 +70724,7 @@
           "earliest_utc_iso": "2026-12-24T03:27:35Z",
           "earliest_source": "GitHub",
           "date": "2026-12-24",
-          "pdf_url": "https://mathpreprints.org/TCMOX.STEPC/v2.pdf",
+          "pdf_url": "https://zenodo.org/records/25582076/files/3d_ising_massive_continuum_limit_v2.pdf",
           "lean4": true,
           "lean4_status": "verified",
           "lean4_url": "https://github.com/david44hello/paper_3d-ising-massive-continuum-limit/tree/v2",
@@ -70498,7 +70734,7 @@
           "github_tag": "v2",
           "github_tag_url": "https://github.com/david44hello/paper_3d-ising-massive-continuum-limit/tree/v2",
           "hexagon_status": "LIVE",
-          "palomar_id": "PALOMAR-2026-12-24-000196",
+          "palomar_id": "",
           "platforms": {
             "mathfolio": {
               "present": true,
@@ -70532,10 +70768,10 @@
               "utc": "2026-12-24 05:24 UTC"
             },
             "palomar": {
-              "present": true,
-              "status": "LIVE",
-              "url": "https://palomar-registry.org/entry?id=PALOMAR-2026-12-24-000196",
-              "id": "PALOMAR-2026-12-24-000196",
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
               "utc": ""
             }
           },
@@ -70576,7 +70812,7 @@
           "earliest_utc_iso": "2026-12-20T04:18:06Z",
           "earliest_source": "Zenodo",
           "date": "2026-12-20",
-          "pdf_url": "https://zenodo.org/records/25438018/files/paper_178_v1.pdf",
+          "pdf_url": "https://mathpreprints.org/TCMOX.STEPC/v1.pdf",
           "lean4": false,
           "lean4_status": "none",
           "lean4_url": "",
@@ -70660,24 +70896,24 @@
       ],
       "mirrors": {
         "master": {
-          "version": "MV2",
+          "version": "MV3",
           "url": "https://mathfolio.org/TCMOX.STEPC",
           "status": "Master",
-          "pdf_url": "https://mathpreprints.org/TCMOX.STEPC/v2.pdf"
+          "pdf_url": "https://mathpreprints.org/TCMOX.STEPC/v3.pdf"
         },
         "zenodo": {
-          "version": "MV2",
+          "version": "MV3",
           "doi": "10.5281/zenodo.25438017",
-          "record_id": "25582076",
+          "record_id": "25767368",
           "url": "https://doi.org/10.5281/zenodo.25438017",
-          "status": "Live (MV2)"
+          "status": "Live (MV3)"
         },
         "github": {
           "repo": "david44hello/paper_3d-ising-massive-continuum-limit",
-          "version": "MV2",
-          "tag": "v2",
+          "version": "MV3",
+          "tag": "v3",
           "url": "https://github.com/david44hello/paper_3d-ising-massive-continuum-limit",
-          "status": "Live (MV2)"
+          "status": "Live (MV3)"
         },
         "hexagon": {
           "id": "2612.07009",
