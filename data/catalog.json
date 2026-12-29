@@ -1,7 +1,7 @@
 {
   "site_name": "MathPreprints",
   "domain": "mathpreprints.org",
-  "generated_utc": "2026-12-29T09:10:57Z",
+  "generated_utc": "2026-12-29T09:17:34Z",
   "users": [
     {
       "username": "davegoel",
@@ -9,7 +9,7 @@
       "orcid": "0009-0008-7568-1943",
       "affiliation": "Independent",
       "hosting_mode": "hosted",
-      "paper_count": 602,
+      "paper_count": 603,
       "profile_path": "/u/davegoel/",
       "scholar_url": "https://scholar.google.com/citations?user=9O2t-MoAAAAJ",
       "arxiv_url": "https://arxiv.org/a/goel_d_2.html",
@@ -37,8 +37,173 @@
       "external_works": []
     }
   ],
-  "paper_count": 602,
+  "paper_count": 603,
   "papers": [
+    {
+      "master_id": "BZWVV.KLGGM",
+      "user": "davegoel",
+      "lifecycle_state": "ACTIVE",
+      "author": "Dave Goel",
+      "authors": [
+        {
+          "name": "Dave Goel",
+          "orcid": "0009-0008-7568-1943",
+          "handle": "davegoel"
+        }
+      ],
+      "orcid": "0009-0008-7568-1943",
+      "title": "One Material Number Limits Optical Isolators and Violations of Kirchhoff's (1860) Radiation Law in Linear Passive Bodies of Any Shape",
+      "abstract": "Magnetized semiconductors and magneto-optical garnets break Lorentz reciprocity. That makes optical isolators possible, and it lets a hot body emit into a channel more, or less, than it absorbs from it, against Kirchhoff's law of thermal radiation. We prove that one number limits both effects for every bounded three-dimensional body made of local, linear, time-invariant, passive material, whatever its shape and whatever passive reciprocal surroundings it has. This number Γ is the largest pointwise ratio of nonreciprocity to loss in the material; for a magnetized Drude semiconductor it is the electron mobility times the magnetic field, at every frequency. Kirchhoff's law: in every channel of a body at uniform temperature, the emissivity e and the absorptivity α satisfy |e − α| ≤ Δ_max(Γ) < 1 with an explicit function Δ_max, for example Δ_max(1) = √(10√5 − 22) ≈ 0.60, and |e − α| ≤ Γ(1 + Γ^2)^(-1/2)(e + α). Ideal passive networks attain the ceiling Δ_max, and computed slabs with the Drude parameters of InAs, magnetized along the incident light, reach 96.8 to 99.99 percent of it for Γ from 0.1 to 5. Isolators and circulators: an ideal two-port isolator loses at least the fraction 1/(1 + Γ^2) of the forward power, whereas an ideal symmetric circulator with N ≥ 3 ports, matched and without leakage, loses at least an explicit fraction that decays only like c_N/Γ, with c_3 = √3 and c_4 = 2. Ideal passive networks attain both floors. Leakage between the ports can lower the constant c_N but not the order 1/Γ. Near-field heat transfer: we extend the known singular-value bound to nonreciprocal bodies. For two bodies in vacuum, the difference between the two directions of heat transfer is at most their coupling to the far field, and the circulating heat current that a third, nonreciprocal body drives between two reciprocal ones is bounded by its Γ and its coupling to both. Broadband limits: for causal materials with standard regularity at low and high frequency, the violation of Kirchhoff's law integrated over all wavelengths is bounded by the thickness of a slab on a mirror, or by the static polarizability of a body. Torque: a rotationally symmetric body radiates, in...",
+      "category": "Electrodynamics / Photonics / Thermal Radiation / Mathematical Physics",
+      "discipline": "Physics & Science",
+      "latest_version": "MV1",
+      "version_count": 1,
+      "first_date": "2026-12-29T09:11:35Z",
+      "latest_date": "2026-12-29T09:11:35Z",
+      "published_date": "2026-12-29",
+      "pdf_url": "https://mathpreprints.org/BZWVV.KLGGM/v1.pdf",
+      "versions": [
+        {
+          "orig_version": "v1",
+          "version": "MV1",
+          "earliest_utc": "2026-12-29 09:11 UTC",
+          "earliest_utc_iso": "2026-12-29T09:11:35Z",
+          "earliest_source": "GitHub",
+          "date": "2026-12-29",
+          "pdf_url": "https://mathpreprints.org/BZWVV.KLGGM/v1.pdf",
+          "lean4": false,
+          "lean4_status": "none",
+          "lean4_url": "",
+          "note": "",
+          "zenodo_record_id": "25746903",
+          "zenodo_url": "https://zenodo.org/records/25746903",
+          "github_tag": "v1",
+          "github_tag_url": "https://github.com/david44hello/paper_one_material_number_nonreciprocity/tree/v1",
+          "hexagon_status": "NONE",
+          "palomar_id": "",
+          "platforms": {
+            "mathfolio": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://mathpreprints.org/BZWVV.KLGGM/mv1/",
+              "utc": "2026-12-29 09:16 UTC",
+              "has_pdf": true
+            },
+            "github": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://github.com/david44hello/paper_one_material_number_nonreciprocity/tree/v1",
+              "tag": "v1",
+              "utc": "2026-12-29 09:11 UTC"
+            },
+            "zenodo": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://zenodo.org/records/25746903",
+              "record_id": "25746903",
+              "doi": "10.5281/zenodo.25746903",
+              "version": "v1",
+              "utc": "2026-12-29 09:15 UTC"
+            },
+            "hexagon": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "version": "",
+              "utc": ""
+            },
+            "palomar": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "utc": ""
+            }
+          },
+          "version_slug": "mv1",
+          "authors": [
+            {
+              "name": "Dave Goel",
+              "orcid": "0009-0008-7568-1943",
+              "handle": "davegoel"
+            }
+          ],
+          "pdf_sha256": "448e2b79e2827a6d9709b2acca2c27fb9c3d6dafd7b881c6a1c926af625ff347",
+          "pdf_bytes": 891577,
+          "proofs": {
+            "has_proofs": true,
+            "sha256sums_url": "https://mathpreprints.org/BZWVV.KLGGM/proofs/v1/SHA256SUMS.txt",
+            "tsr_url": "https://mathpreprints.org/BZWVV.KLGGM/proofs/v1/one_material_number_nonreciprocity_v1.pdf.tsr",
+            "tsr_sums_url": "https://mathpreprints.org/BZWVV.KLGGM/proofs/v1/SHA256SUMS.txt.tsr",
+            "ots_url": "https://mathpreprints.org/BZWVV.KLGGM/proofs/v1/one_material_number_nonreciprocity_v1.pdf.ots",
+            "ots_sums_url": "https://mathpreprints.org/BZWVV.KLGGM/proofs/v1/SHA256SUMS.txt.ots",
+            "proof_doc_url": "https://mathpreprints.org/BZWVV.KLGGM/proofs/v1/TIMESTAMP_PROOF.md",
+            "github_timestamps_url": "https://github.com/david44hello/paper_one_material_number_nonreciprocity/tree/main/timestamps/v1",
+            "files": [
+              "SHA256SUMS.txt",
+              "SHA256SUMS.txt.ots",
+              "SHA256SUMS.txt.tsr",
+              "TIMESTAMP_PROOF.md",
+              "TIMESTAMP_PROOF.txt",
+              "one_material_number_nonreciprocity_v1.pdf.ots",
+              "one_material_number_nonreciprocity_v1.pdf.tsr"
+            ]
+          }
+        }
+      ],
+      "mirrors": {
+        "master": {
+          "version": "MV1",
+          "url": "https://mathfolio.org/BZWVV.KLGGM",
+          "status": "Master",
+          "pdf_url": "https://mathpreprints.org/BZWVV.KLGGM/v1.pdf"
+        },
+        "zenodo": {
+          "version": "MV1",
+          "doi": "10.5281/zenodo.25746902",
+          "record_id": "25746903",
+          "url": "https://doi.org/10.5281/zenodo.25746902",
+          "status": "Live (MV1)"
+        },
+        "github": {
+          "repo": "david44hello/paper_one_material_number_nonreciprocity",
+          "version": "MV1",
+          "tag": "v1",
+          "url": "https://github.com/david44hello/paper_one_material_number_nonreciprocity",
+          "status": "Live (MV1)"
+        },
+        "hexagon": {
+          "id": "",
+          "version": "",
+          "url": "",
+          "status": "Not on Hexagon"
+        },
+        "palomar": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "arxiv": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "lean4": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "summary": "",
+          "url": ""
+        },
+        "lean": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "url": ""
+        }
+      }
+    },
     {
       "master_id": "KHWRF.LSLDG",
       "user": "davegoel",
