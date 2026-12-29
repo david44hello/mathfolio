@@ -1,7 +1,7 @@
 {
   "site_name": "MathPreprints",
   "domain": "mathpreprints.org",
-  "generated_utc": "2026-12-29T19:39:45Z",
+  "generated_utc": "2026-12-29T19:45:49Z",
   "users": [
     {
       "username": "davegoel",
@@ -9,7 +9,7 @@
       "orcid": "0009-0008-7568-1943",
       "affiliation": "Independent",
       "hosting_mode": "hosted",
-      "paper_count": 625,
+      "paper_count": 626,
       "profile_path": "/u/davegoel/",
       "scholar_url": "https://scholar.google.com/citations?user=9O2t-MoAAAAJ",
       "arxiv_url": "https://arxiv.org/a/goel_d_2.html",
@@ -37,8 +37,173 @@
       "external_works": []
     }
   ],
-  "paper_count": 625,
+  "paper_count": 626,
   "papers": [
+    {
+      "master_id": "STJXW.GXHGD",
+      "user": "davegoel",
+      "lifecycle_state": "ACTIVE",
+      "author": "Dave Goel",
+      "authors": [
+        {
+          "name": "Dave Goel",
+          "orcid": "0009-0008-7568-1943",
+          "handle": "davegoel"
+        }
+      ],
+      "orcid": "0009-0008-7568-1943",
+      "title": "Every Anti-Blocking Convex Body Satisfies Hadwiger's (1957) Illumination Conjecture",
+      "abstract": "Hadwiger's illumination conjecture says that the boundary of every convex body in $\\mathbb{R}^d$ can be illuminated by at most $2^d$ directions, and that only parallelotopes need all $2^d$. We prove it, in every dimension, for all anti-blocking convex bodies. These are the convex bodies in the nonnegative orthant that contain with each point $x$ every point $y$ with $0\\le y\\le x$. They need not be polytopes. Scale such a body so that it lies in the unit cube and touches all its facets. If it is not the whole cube, then at most $2^d-2^{d-k}$ directions are needed, where $k$ is the least number of ones in a cube vertex outside the body, and this bound is sharp. We also reduce the illumination of anti-blocking bodies to a covering condition on sets of coordinates, and we determine when the cube vertices in the body alone fix the illumination number. The second subject is combinatorial cubes, that is, polytopes with the face lattice of a cube. They have $2^d$ vertices, and for them the conjecture is known. We prove that there are gaps below $2^d$: a combinatorial cube that needs more than $2^{d-1}$ directions needs exactly $2^{d-1}+2^j$ for some $j$ with $0\\le j\\le d-1$. All these values occur, and we classify the combinatorial cubes that attain them by means of directed graphs. Finally, under conditions on the normal vectors or on the fibers, we bound the illumination number of a convex body in terms of that of a projection, and we deduce the conjecture for the body, with its equality case, from the conjecture for bodies of lower dimension. It follows that if the conjecture fails for some polytope, then every such polytope of least dimension stays bounded when any one of its facet inequalities is deleted. The conjecture for all convex bodies remains open. This work was done with the assistance of AI tools under the author's supervision and steer; the author takes full responsibility for all contents.",
+      "category": "Mathematics",
+      "discipline": "Mathematics",
+      "latest_version": "MV1",
+      "version_count": 1,
+      "first_date": "2026-12-29T19:37:39Z",
+      "latest_date": "2026-12-29T19:37:39Z",
+      "published_date": "2026-12-29",
+      "pdf_url": "https://mathpreprints.org/STJXW.GXHGD/v1.pdf",
+      "versions": [
+        {
+          "orig_version": "v1",
+          "version": "MV1",
+          "earliest_utc": "2026-12-29 19:37 UTC",
+          "earliest_utc_iso": "2026-12-29T19:37:39Z",
+          "earliest_source": "GitHub",
+          "date": "2026-12-29",
+          "pdf_url": "https://mathpreprints.org/STJXW.GXHGD/v1.pdf",
+          "lean4": false,
+          "lean4_status": "none",
+          "lean4_url": "",
+          "note": "",
+          "zenodo_record_id": "25766531",
+          "zenodo_url": "https://zenodo.org/records/25766531",
+          "github_tag": "v1",
+          "github_tag_url": "https://github.com/david44hello/paper_hadwiger_illumination_anti_blocking/tree/v1",
+          "hexagon_status": "NONE",
+          "palomar_id": "",
+          "platforms": {
+            "mathfolio": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://mathpreprints.org/STJXW.GXHGD/mv1/",
+              "utc": "2026-12-29 19:43 UTC",
+              "has_pdf": true
+            },
+            "github": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://github.com/david44hello/paper_hadwiger_illumination_anti_blocking/tree/v1",
+              "tag": "v1",
+              "utc": "2026-12-29 19:37 UTC"
+            },
+            "zenodo": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://zenodo.org/records/25766531",
+              "record_id": "25766531",
+              "doi": "10.5281/zenodo.25766531",
+              "version": "v1",
+              "utc": "2026-12-29 19:40 UTC"
+            },
+            "hexagon": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "version": "",
+              "utc": ""
+            },
+            "palomar": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "utc": ""
+            }
+          },
+          "version_slug": "mv1",
+          "authors": [
+            {
+              "name": "Dave Goel",
+              "orcid": "0009-0008-7568-1943",
+              "handle": "davegoel"
+            }
+          ],
+          "pdf_sha256": "47be750d9061b6d827b09f7fb7fca7ba6a017bd4e55dd762f141f3b3319c67a0",
+          "pdf_bytes": 540974,
+          "proofs": {
+            "has_proofs": true,
+            "sha256sums_url": "https://mathpreprints.org/STJXW.GXHGD/proofs/v1/SHA256SUMS.txt",
+            "tsr_url": "https://mathpreprints.org/STJXW.GXHGD/proofs/v1/hadwiger_illumination_anti_blocking_v1.pdf.tsr",
+            "tsr_sums_url": "https://mathpreprints.org/STJXW.GXHGD/proofs/v1/SHA256SUMS.txt.tsr",
+            "ots_url": "https://mathpreprints.org/STJXW.GXHGD/proofs/v1/hadwiger_illumination_anti_blocking_v1.pdf.ots",
+            "ots_sums_url": "https://mathpreprints.org/STJXW.GXHGD/proofs/v1/SHA256SUMS.txt.ots",
+            "proof_doc_url": "https://mathpreprints.org/STJXW.GXHGD/proofs/v1/TIMESTAMP_PROOF.md",
+            "github_timestamps_url": "https://github.com/david44hello/paper_hadwiger_illumination_anti_blocking/tree/main/timestamps/v1",
+            "files": [
+              "SHA256SUMS.txt",
+              "SHA256SUMS.txt.ots",
+              "SHA256SUMS.txt.tsr",
+              "TIMESTAMP_PROOF.md",
+              "TIMESTAMP_PROOF.txt",
+              "hadwiger_illumination_anti_blocking_v1.pdf.ots",
+              "hadwiger_illumination_anti_blocking_v1.pdf.tsr"
+            ]
+          }
+        }
+      ],
+      "mirrors": {
+        "master": {
+          "version": "MV1",
+          "url": "https://mathfolio.org/STJXW.GXHGD",
+          "status": "Master",
+          "pdf_url": "https://mathpreprints.org/STJXW.GXHGD/v1.pdf"
+        },
+        "zenodo": {
+          "version": "MV1",
+          "doi": "10.5281/zenodo.25766530",
+          "record_id": "25766531",
+          "url": "https://doi.org/10.5281/zenodo.25766530",
+          "status": "Live (MV1)"
+        },
+        "github": {
+          "repo": "david44hello/paper_hadwiger_illumination_anti_blocking",
+          "version": "MV1",
+          "tag": "v1",
+          "url": "https://github.com/david44hello/paper_hadwiger_illumination_anti_blocking",
+          "status": "Live (MV1)"
+        },
+        "hexagon": {
+          "id": "",
+          "version": "",
+          "url": "",
+          "status": "Not on Hexagon"
+        },
+        "palomar": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "arxiv": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "lean4": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "summary": "",
+          "url": ""
+        },
+        "lean": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "url": ""
+        }
+      }
+    },
     {
       "master_id": "VLDHJ.MZNNM",
       "user": "davegoel",
