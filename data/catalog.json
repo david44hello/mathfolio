@@ -1,7 +1,7 @@
 {
   "site_name": "MathPreprints",
   "domain": "mathpreprints.org",
-  "generated_utc": "2026-12-29T08:14:25Z",
+  "generated_utc": "2026-12-29T08:16:42Z",
   "users": [
     {
       "username": "davegoel",
@@ -226,7 +226,7 @@
       "first_date": "2026-12-29T07:51:21Z",
       "latest_date": "2026-12-29T07:51:21Z",
       "published_date": "2026-12-29",
-      "pdf_url": "",
+      "pdf_url": "https://mathpreprints.org/XNXNN.NTSVG/v1.pdf",
       "versions": [
         {
           "orig_version": "v1",
@@ -235,7 +235,7 @@
           "earliest_utc_iso": "2026-12-29T07:51:21Z",
           "earliest_source": "GitHub",
           "date": "2026-12-29",
-          "pdf_url": "",
+          "pdf_url": "https://mathpreprints.org/XNXNN.NTSVG/v1.pdf",
           "lean4": false,
           "lean4_status": "none",
           "lean4_url": "",
@@ -252,7 +252,7 @@
               "status": "LIVE",
               "url": "https://mathpreprints.org/XNXNN.NTSVG/mv1/",
               "utc": "2026-12-29 08:14 UTC",
-              "has_pdf": false
+              "has_pdf": true
             },
             "github": {
               "present": true,
@@ -294,10 +294,26 @@
               "handle": "davegoel"
             }
           ],
-          "pdf_sha256": "",
-          "pdf_bytes": 0,
+          "pdf_sha256": "5e6878eb0db9e5f29030d9bd22858e726555562d91b3266b396028cca7152afb",
+          "pdf_bytes": 681983,
           "proofs": {
-            "has_proofs": false
+            "has_proofs": true,
+            "sha256sums_url": "https://mathpreprints.org/XNXNN.NTSVG/proofs/v1/SHA256SUMS.txt",
+            "tsr_url": "https://mathpreprints.org/XNXNN.NTSVG/proofs/v1/hadwiger_illumination_common_vertex_v1.pdf.tsr",
+            "tsr_sums_url": "https://mathpreprints.org/XNXNN.NTSVG/proofs/v1/SHA256SUMS.txt.tsr",
+            "ots_url": "https://mathpreprints.org/XNXNN.NTSVG/proofs/v1/hadwiger_illumination_common_vertex_v1.pdf.ots",
+            "ots_sums_url": "https://mathpreprints.org/XNXNN.NTSVG/proofs/v1/SHA256SUMS.txt.ots",
+            "proof_doc_url": "https://mathpreprints.org/XNXNN.NTSVG/proofs/v1/TIMESTAMP_PROOF.md",
+            "github_timestamps_url": "https://github.com/david44hello/paper_hadwiger_illumination_common_vertex/tree/main/timestamps/v1",
+            "files": [
+              "SHA256SUMS.txt",
+              "SHA256SUMS.txt.ots",
+              "SHA256SUMS.txt.tsr",
+              "TIMESTAMP_PROOF.md",
+              "TIMESTAMP_PROOF.txt",
+              "hadwiger_illumination_common_vertex_v1.pdf.ots",
+              "hadwiger_illumination_common_vertex_v1.pdf.tsr"
+            ]
           }
         }
       ],
@@ -305,7 +321,8 @@
         "master": {
           "version": "MV1",
           "url": "https://mathfolio.org/XNXNN.NTSVG",
-          "status": "Master"
+          "status": "Master",
+          "pdf_url": "https://mathpreprints.org/XNXNN.NTSVG/v1.pdf"
         },
         "zenodo": {
           "version": "MV1",
@@ -37263,7 +37280,7 @@
           "earliest_utc_iso": "2026-12-24T11:36:53Z",
           "earliest_source": "GitHub",
           "date": "2026-12-24",
-          "pdf_url": "https://mathpreprints.org/RBSTR.BZKPD/v1.pdf",
+          "pdf_url": "https://zenodo.org/records/25599282/files/hubbard_model_undoped_and_hole_rich_v1.pdf",
           "lean4": false,
           "lean4_status": "none",
           "lean4_url": "",
