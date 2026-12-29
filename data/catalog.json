@@ -1,7 +1,7 @@
 {
   "site_name": "MathPreprints",
   "domain": "mathpreprints.org",
-  "generated_utc": "2026-12-29T10:22:41Z",
+  "generated_utc": "2026-12-29T10:27:01Z",
   "users": [
     {
       "username": "davegoel",
@@ -9,7 +9,7 @@
       "orcid": "0009-0008-7568-1943",
       "affiliation": "Independent",
       "hosting_mode": "hosted",
-      "paper_count": 608,
+      "paper_count": 610,
       "profile_path": "/u/davegoel/",
       "scholar_url": "https://scholar.google.com/citations?user=9O2t-MoAAAAJ",
       "arxiv_url": "https://arxiv.org/a/goel_d_2.html",
@@ -37,8 +37,338 @@
       "external_works": []
     }
   ],
-  "paper_count": 608,
+  "paper_count": 610,
   "papers": [
+    {
+      "master_id": "WGRGV.WVLCV",
+      "user": "davegoel",
+      "lifecycle_state": "ACTIVE",
+      "author": "Dave Goel",
+      "authors": [
+        {
+          "name": "Dave Goel",
+          "orcid": "0009-0008-7568-1943",
+          "handle": "davegoel"
+        }
+      ],
+      "orcid": "0009-0008-7568-1943",
+      "title": "For Almost Every $k$-Plane of Codimension $m\\le j$, the Points of a Fixed Compact Set on Parallel Slices of Zero $j$-Dimensional Measure Have Dimension at Most $m+j$, and This Is Sharp",
+      "abstract": "Let $K\\subset\\mathbb{R}^{m+k}$ be a compact set, where $m\\ge1$, and let $1\\le j<k$ be integers. For a $k$-dimensional linear subspace $V$, consider the points $x\\in K$ for which the section $K\\cap(x+V)$ has zero $j$-dimensional Hausdorff measure. We prove that for almost every $V$ the set of these points has Hausdorff dimension at most $m+j$, whenever $j\\ge m$ or $k\\le 2j$. The bound $m+j$ is sharp. For $j\\ge m$ and $0<\\delta<1$ we also bound the Hausdorff dimension of the set of all $V$ for which this dimension is greater than $m+j+\\delta$. In the opposite order, where the point is fixed first, we prove a result for all $1\\le j<k$: outside a set of points $x$ of dimension at most $m+j$, the subspaces $V$ for which $K\\cap(x+V)$ has zero $j$-dimensional measure form a set of dimension at most $mk-j$, while the space of all $V$ has dimension $mk$. For $j=1$ the bound $m+1$ is the value that Yuming He conjectured, and obtained for $k=2$ and for $m=1$, for almost every $V$ and the smaller set of points $x$ that are alone in $K$ on $x+V$. In general that conjecture remains open. The proofs compare projected measures with their translates and averages parallel to the projected sections, and do not use a Kakeya maximal estimate. This work was done with the assistance of AI tools under the author's supervision and steer; the author takes full responsibility for all contents.",
+      "category": "Mathematics",
+      "discipline": "Mathematics",
+      "latest_version": "MV1",
+      "version_count": 1,
+      "first_date": "2026-12-29T10:22:06Z",
+      "latest_date": "2026-12-29T10:22:06Z",
+      "published_date": "2026-12-29",
+      "pdf_url": "https://mathpreprints.org/WGRGV.WVLCV/v1.pdf",
+      "versions": [
+        {
+          "orig_version": "v1",
+          "version": "MV1",
+          "earliest_utc": "2026-12-29 10:22 UTC",
+          "earliest_utc_iso": "2026-12-29T10:22:06Z",
+          "earliest_source": "GitHub",
+          "date": "2026-12-29",
+          "pdf_url": "https://mathpreprints.org/WGRGV.WVLCV/v1.pdf",
+          "lean4": false,
+          "lean4_status": "none",
+          "lean4_url": "",
+          "note": "",
+          "zenodo_record_id": "25748852",
+          "zenodo_url": "https://zenodo.org/records/25748852",
+          "github_tag": "v1",
+          "github_tag_url": "https://github.com/david44hello/paper_null_sections_affine_planes/tree/v1",
+          "hexagon_status": "NONE",
+          "palomar_id": "",
+          "platforms": {
+            "mathfolio": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://mathpreprints.org/WGRGV.WVLCV/mv1/",
+              "utc": "2026-12-29 10:26 UTC",
+              "has_pdf": true
+            },
+            "github": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://github.com/david44hello/paper_null_sections_affine_planes/tree/v1",
+              "tag": "v1",
+              "utc": "2026-12-29 10:22 UTC"
+            },
+            "zenodo": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://zenodo.org/records/25748852",
+              "record_id": "25748852",
+              "doi": "10.5281/zenodo.25748852",
+              "version": "v1",
+              "utc": "2026-12-29 10:25 UTC"
+            },
+            "hexagon": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "version": "",
+              "utc": ""
+            },
+            "palomar": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "utc": ""
+            }
+          },
+          "version_slug": "mv1",
+          "authors": [
+            {
+              "name": "Dave Goel",
+              "orcid": "0009-0008-7568-1943",
+              "handle": "davegoel"
+            }
+          ],
+          "pdf_sha256": "d46145d51cf30a31163528d1173fa4f9a287326be76484f5f7e43627dab1b2a3",
+          "pdf_bytes": 518179,
+          "proofs": {
+            "has_proofs": true,
+            "sha256sums_url": "https://mathpreprints.org/WGRGV.WVLCV/proofs/v1/SHA256SUMS.txt",
+            "tsr_url": "https://mathpreprints.org/WGRGV.WVLCV/proofs/v1/null_sections_affine_planes_v1.pdf.tsr",
+            "tsr_sums_url": "https://mathpreprints.org/WGRGV.WVLCV/proofs/v1/SHA256SUMS.txt.tsr",
+            "ots_url": "https://mathpreprints.org/WGRGV.WVLCV/proofs/v1/null_sections_affine_planes_v1.pdf.ots",
+            "ots_sums_url": "https://mathpreprints.org/WGRGV.WVLCV/proofs/v1/SHA256SUMS.txt.ots",
+            "proof_doc_url": "https://mathpreprints.org/WGRGV.WVLCV/proofs/v1/TIMESTAMP_PROOF.md",
+            "github_timestamps_url": "https://github.com/david44hello/paper_null_sections_affine_planes/tree/main/timestamps/v1",
+            "files": [
+              "SHA256SUMS.txt",
+              "SHA256SUMS.txt.ots",
+              "SHA256SUMS.txt.tsr",
+              "TIMESTAMP_PROOF.md",
+              "TIMESTAMP_PROOF.txt",
+              "null_sections_affine_planes_v1.pdf.ots",
+              "null_sections_affine_planes_v1.pdf.tsr"
+            ]
+          }
+        }
+      ],
+      "mirrors": {
+        "master": {
+          "version": "MV1",
+          "url": "https://mathfolio.org/WGRGV.WVLCV",
+          "status": "Master",
+          "pdf_url": "https://mathpreprints.org/WGRGV.WVLCV/v1.pdf"
+        },
+        "zenodo": {
+          "version": "MV1",
+          "doi": "10.5281/zenodo.25748851",
+          "record_id": "25748852",
+          "url": "https://doi.org/10.5281/zenodo.25748851",
+          "status": "Live (MV1)"
+        },
+        "github": {
+          "repo": "david44hello/paper_null_sections_affine_planes",
+          "version": "MV1",
+          "tag": "v1",
+          "url": "https://github.com/david44hello/paper_null_sections_affine_planes",
+          "status": "Live (MV1)"
+        },
+        "hexagon": {
+          "id": "",
+          "version": "",
+          "url": "",
+          "status": "Not on Hexagon"
+        },
+        "palomar": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "arxiv": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "lean4": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "summary": "",
+          "url": ""
+        },
+        "lean": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "url": ""
+        }
+      }
+    },
+    {
+      "master_id": "XFZFV.CBDQC",
+      "user": "davegoel",
+      "lifecycle_state": "ACTIVE",
+      "author": "Dave Goel",
+      "authors": [
+        {
+          "name": "Dave Goel",
+          "orcid": "0009-0008-7568-1943",
+          "handle": "davegoel"
+        }
+      ],
+      "orcid": "0009-0008-7568-1943",
+      "title": "Strongly Polarized Unitary Fermi Gases Keep Their Full Fermi Pressure, and the Bertsch Parameter Exceeds 1/5",
+      "abstract": "Two species of fermions of equal mass that attract each other at zero range are a standard model of ultracold atomic gases. Goto (2026) proved that these systems are stable in two and three dimensions. In three dimensions at infinite scattering length (unitarity) the lower bound obtained there is zero, so it does not show how much Fermi pressure survives the attraction. We prove explicit lower bounds on the Dirichlet ground-state energy E for all particle numbers N, M ≥ 1 and every nonempty bounded open set, and compare them with the free Thomas–Fermi energy E_free. In three dimensions at unitarity and for M ≤ N we show that E / E_free ≥ 1 − (5 / (9π²)^(1/3)) (M/N)^(1/3) − (M/N)^(2/3) ln(2 + N/M), so a strongly polarized gas keeps the full Fermi pressure of its majority species. For all N and M we show E ≥ t_*^(10/3) E_free with an explicit constant t_*^(10/3) = 0.2067..., and hence the Bertsch parameter satisfies ξ_B ≥ t_*^(10/3) > 1/5. Explicit lower bounds hold across the whole BCS–BEC crossover, and for N = M they stay positive up to an explicit point beyond unitarity. In two dimensions the ultraviolet logarithm cancels exactly, and for N = M the ratio E / E_free is at least 1 − (2 + o(1)) / ln(2 k_F² / |E_b|) at high density, where k_F is the Fermi momentum and E_b the two-body binding energy. The proof splits off a bounded part of the kinetic energy, chosen separately for each species, applies Goto's lattice reflection-positivity method to the rest, and turns the bounded part into Fermi pressure by the Berezin–Li–Yau inequality. We also prove that for N = M at unitarity no splitting of this kind, even with different choices for the two species, gives a constant larger than t_*^(10/3). Given Goto's results, all proofs are elementary and computer-free. This work was done with the assistance of AI tools under the author's supervision and steer; the author takes full responsibility for all contents.",
+      "category": "Mathematics",
+      "discipline": "Mathematics",
+      "latest_version": "MV1",
+      "version_count": 1,
+      "first_date": "2026-12-29T10:21:40Z",
+      "latest_date": "2026-12-29T10:21:40Z",
+      "published_date": "2026-12-29",
+      "pdf_url": "https://mathpreprints.org/XFZFV.CBDQC/v1.pdf",
+      "versions": [
+        {
+          "orig_version": "v1",
+          "version": "MV1",
+          "earliest_utc": "2026-12-29 10:21 UTC",
+          "earliest_utc_iso": "2026-12-29T10:21:40Z",
+          "earliest_source": "GitHub",
+          "date": "2026-12-29",
+          "pdf_url": "https://mathpreprints.org/XFZFV.CBDQC/v1.pdf",
+          "lean4": true,
+          "lean4_status": "partial",
+          "lean4_url": "https://github.com/david44hello/paper_zero_range_fermi_gas_fermi_pressure/tree/v1",
+          "note": "",
+          "zenodo_record_id": "25748034",
+          "zenodo_url": "https://zenodo.org/records/25748034",
+          "github_tag": "v1",
+          "github_tag_url": "https://github.com/david44hello/paper_zero_range_fermi_gas_fermi_pressure/tree/v1",
+          "hexagon_status": "NONE",
+          "palomar_id": "",
+          "platforms": {
+            "mathfolio": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://mathpreprints.org/XFZFV.CBDQC/mv1/",
+              "utc": "2026-12-29 10:26 UTC",
+              "has_pdf": true
+            },
+            "github": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://github.com/david44hello/paper_zero_range_fermi_gas_fermi_pressure/tree/v1",
+              "tag": "v1",
+              "utc": "2026-12-29 10:21 UTC"
+            },
+            "zenodo": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://zenodo.org/records/25748034",
+              "record_id": "25748034",
+              "doi": "10.5281/zenodo.25748034",
+              "version": "v1",
+              "utc": "2026-12-29 10:25 UTC"
+            },
+            "hexagon": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "version": "",
+              "utc": ""
+            },
+            "palomar": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "utc": ""
+            }
+          },
+          "version_slug": "mv1",
+          "authors": [
+            {
+              "name": "Dave Goel",
+              "orcid": "0009-0008-7568-1943",
+              "handle": "davegoel"
+            }
+          ],
+          "pdf_sha256": "d26f9d4c88e96524752fe09cff19b4101db82d0435e98fca5838a7333daa9b17",
+          "pdf_bytes": 588581,
+          "proofs": {
+            "has_proofs": true,
+            "sha256sums_url": "https://mathpreprints.org/XFZFV.CBDQC/proofs/v1/SHA256SUMS.txt",
+            "tsr_url": "https://mathpreprints.org/XFZFV.CBDQC/proofs/v1/zero_range_fermi_gas_fermi_pressure_v1.pdf.tsr",
+            "tsr_sums_url": "https://mathpreprints.org/XFZFV.CBDQC/proofs/v1/SHA256SUMS.txt.tsr",
+            "ots_url": "https://mathpreprints.org/XFZFV.CBDQC/proofs/v1/zero_range_fermi_gas_fermi_pressure_v1.pdf.ots",
+            "ots_sums_url": "https://mathpreprints.org/XFZFV.CBDQC/proofs/v1/SHA256SUMS.txt.ots",
+            "proof_doc_url": "https://mathpreprints.org/XFZFV.CBDQC/proofs/v1/TIMESTAMP_PROOF.md",
+            "github_timestamps_url": "https://github.com/david44hello/paper_zero_range_fermi_gas_fermi_pressure/tree/main/timestamps/v1",
+            "files": [
+              "SHA256SUMS.txt",
+              "SHA256SUMS.txt.ots",
+              "SHA256SUMS.txt.tsr",
+              "TIMESTAMP_PROOF.md",
+              "TIMESTAMP_PROOF.txt",
+              "zero_range_fermi_gas_fermi_pressure_v1.pdf.ots",
+              "zero_range_fermi_gas_fermi_pressure_v1.pdf.tsr"
+            ]
+          }
+        }
+      ],
+      "mirrors": {
+        "master": {
+          "version": "MV1",
+          "url": "https://mathfolio.org/XFZFV.CBDQC",
+          "status": "Master",
+          "pdf_url": "https://mathpreprints.org/XFZFV.CBDQC/v1.pdf"
+        },
+        "zenodo": {
+          "version": "MV1",
+          "doi": "10.5281/zenodo.25748033",
+          "record_id": "25748034",
+          "url": "https://doi.org/10.5281/zenodo.25748033",
+          "status": "Live (MV1)"
+        },
+        "github": {
+          "repo": "david44hello/paper_zero_range_fermi_gas_fermi_pressure",
+          "version": "MV1",
+          "tag": "v1",
+          "url": "https://github.com/david44hello/paper_zero_range_fermi_gas_fermi_pressure",
+          "status": "Live (MV1)"
+        },
+        "hexagon": {
+          "id": "",
+          "version": "",
+          "url": "",
+          "status": "Not on Hexagon"
+        },
+        "palomar": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "arxiv": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "lean4": {
+          "status": "PARTIAL",
+          "verified": false,
+          "label": "Lean 4 (partial)",
+          "summary": "Partial Lean 4 companion (selected steps; see paper footnote)",
+          "url": "https://github.com/david44hello/paper_zero_range_fermi_gas_fermi_pressure"
+        },
+        "lean": {
+          "status": "PARTIAL",
+          "verified": false,
+          "label": "Partial Lean 4 companion (selected steps; see paper footnote)",
+          "url": "https://github.com/david44hello/paper_zero_range_fermi_gas_fermi_pressure"
+        }
+      }
+    },
     {
       "master_id": "NCKLH.PFHTF",
       "user": "davegoel",
@@ -238,13 +568,13 @@
           "pdf_url": "https://mathpreprints.org/FBVBS.ZGDXT/v1.pdf",
           "lean4": true,
           "lean4_status": "partial",
-          "lean4_url": "https://github.com/david44hello/paper_lubrication_shape_independent_laws/tree/v1",
+          "lean4_url": "https://github.com/david44hello/paper_lubrication_shape_independent_laws/tree/main/lean",
           "note": "",
           "zenodo_record_id": "25747842",
           "zenodo_url": "https://zenodo.org/records/25747842",
           "github_tag": "v1",
           "github_tag_url": "https://github.com/david44hello/paper_lubrication_shape_independent_laws/tree/v1",
-          "hexagon_status": "NONE",
+          "hexagon_status": "QUEUED",
           "palomar_id": "",
           "platforms": {
             "mathfolio": {
@@ -272,7 +602,7 @@
             },
             "hexagon": {
               "present": false,
-              "status": "NONE",
+              "status": "QUEUED",
               "url": "",
               "id": "",
               "version": "",
@@ -359,13 +689,13 @@
           "verified": false,
           "label": "Lean 4 (partial)",
           "summary": "Partial Lean 4 companion (selected steps; see paper footnote)",
-          "url": "https://github.com/david44hello/paper_lubrication_shape_independent_laws"
+          "url": "https://github.com/david44hello/paper_lubrication_shape_independent_laws/tree/main/lean"
         },
         "lean": {
           "status": "PARTIAL",
           "verified": false,
           "label": "Partial Lean 4 companion (selected steps; see paper footnote)",
-          "url": "https://github.com/david44hello/paper_lubrication_shape_independent_laws"
+          "url": "https://github.com/david44hello/paper_lubrication_shape_independent_laws/tree/main/lean"
         }
       }
     },
@@ -3049,7 +3379,7 @@
           "zenodo_url": "https://zenodo.org/records/25737281",
           "github_tag": "v1",
           "github_tag_url": "https://github.com/david44hello/paper_stellarator_bootstrap_confinement_laws/tree/v1",
-          "hexagon_status": "NONE",
+          "hexagon_status": "QUEUED",
           "palomar_id": "",
           "platforms": {
             "mathfolio": {
@@ -3077,7 +3407,7 @@
             },
             "hexagon": {
               "present": false,
-              "status": "NONE",
+              "status": "QUEUED",
               "url": "",
               "id": "",
               "version": "",
