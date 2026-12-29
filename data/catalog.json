@@ -1,7 +1,7 @@
 {
   "site_name": "MathPreprints",
   "domain": "mathpreprints.org",
-  "generated_utc": "2026-12-29T21:55:56Z",
+  "generated_utc": "2026-12-29T22:07:47Z",
   "users": [
     {
       "username": "davegoel",
@@ -9,7 +9,7 @@
       "orcid": "0009-0008-7568-1943",
       "affiliation": "Independent",
       "hosting_mode": "hosted",
-      "paper_count": 633,
+      "paper_count": 636,
       "profile_path": "/u/davegoel/",
       "scholar_url": "https://scholar.google.com/citations?user=9O2t-MoAAAAJ",
       "arxiv_url": "https://arxiv.org/a/goel_d_2.html",
@@ -37,8 +37,471 @@
       "external_works": []
     }
   ],
-  "paper_count": 633,
+  "paper_count": 636,
   "papers": [
+    {
+      "master_id": "BXLVV.JRKZH",
+      "user": "davegoel",
+      "lifecycle_state": "ACTIVE",
+      "author": "Dave Goel",
+      "authors": [
+        {
+          "name": "Dave Goel",
+          "orcid": "0009-0008-7568-1943",
+          "handle": "davegoel"
+        }
+      ],
+      "orcid": "0009-0008-7568-1943",
+      "title": "The Unique-Threshold Conjecture Raised by Alfaro–Hamel–Roques (2024) Fails in General: Scaling Up an Invading Set Can Cause Extinction",
+      "abstract": "Start a bistable reaction–diffusion equation $u_t=\\Delta u+f(u)$ in $\\mathbb R^N$, with $\\int_0^1f>0$, from the indicator function of a bounded set $E$ of positive measure. Small dilations $\\mu E$ of the set lead to extinction and large ones to invasion. Alfaro, Hamel and Roques wrote that it is tempting to conjecture that exactly one dilation separates the two, as for star-shaped sets, and left the question open. We show that this fails in every dimension, under an explicit condition on $f$. There are a finite union $E$ of boxes and $\\mu_1<\\mu_2$ such that $\\mu_1E$ leads to invasion and the larger copy $\\mu_2E$ to extinction, so at least three dilations of $E$ are threshold cases. The condition holds whenever $f$ is strictly concave near its unstable zero $\\theta$, and also for the cubic $f(s)=s(1-s)(s-\\theta)$ with $\\frac{265}{608}<\\theta<\\frac12$. The reason is that in the larger copy the reaction has time to act before diffusion has evened out the pattern, and this can push the mean density below $\\theta$. This work was done with the assistance of AI tools under the author's supervision and steer; the author takes full responsibility for all contents.",
+      "category": "Mathematics",
+      "discipline": "Mathematics",
+      "latest_version": "MV1",
+      "version_count": 1,
+      "first_date": "2026-12-29T22:01:39Z",
+      "latest_date": "2026-12-29T22:01:39Z",
+      "published_date": "2026-12-29",
+      "pdf_url": "https://mathpreprints.org/BXLVV.JRKZH/v1.pdf",
+      "versions": [
+        {
+          "orig_version": "v1",
+          "version": "MV1",
+          "earliest_utc": "2026-12-29 22:01 UTC",
+          "earliest_utc_iso": "2026-12-29T22:01:39Z",
+          "earliest_source": "GitHub",
+          "date": "2026-12-29",
+          "pdf_url": "https://mathpreprints.org/BXLVV.JRKZH/v1.pdf",
+          "lean4": false,
+          "lean4_status": "none",
+          "lean4_url": "",
+          "note": "",
+          "zenodo_record_id": "25770016",
+          "zenodo_url": "https://zenodo.org/records/25770016",
+          "github_tag": "v1",
+          "github_tag_url": "https://github.com/david44hello/paper_dilation_extinction/tree/v1",
+          "hexagon_status": "NONE",
+          "palomar_id": "",
+          "platforms": {
+            "mathfolio": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://mathpreprints.org/BXLVV.JRKZH/mv1/",
+              "utc": "2026-12-29 22:07 UTC",
+              "has_pdf": true
+            },
+            "github": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://github.com/david44hello/paper_dilation_extinction/tree/v1",
+              "tag": "v1",
+              "utc": "2026-12-29 22:01 UTC"
+            },
+            "zenodo": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://zenodo.org/records/25770016",
+              "record_id": "25770016",
+              "doi": "10.5281/zenodo.25770016",
+              "version": "v1",
+              "utc": "2026-12-29 22:05 UTC"
+            },
+            "hexagon": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "version": "",
+              "utc": ""
+            },
+            "palomar": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "utc": ""
+            }
+          },
+          "version_slug": "mv1",
+          "authors": [
+            {
+              "name": "Dave Goel",
+              "orcid": "0009-0008-7568-1943",
+              "handle": "davegoel"
+            }
+          ],
+          "pdf_sha256": "15a500dcab50bd27dd624fda5b3992740d3d0933553cbae5353e037e2b27d8f1",
+          "pdf_bytes": 367762,
+          "proofs": {
+            "has_proofs": true,
+            "sha256sums_url": "https://mathpreprints.org/BXLVV.JRKZH/proofs/v1/SHA256SUMS.txt",
+            "tsr_url": "https://mathpreprints.org/BXLVV.JRKZH/proofs/v1/dilation_extinction_v1.pdf.tsr",
+            "tsr_sums_url": "https://mathpreprints.org/BXLVV.JRKZH/proofs/v1/SHA256SUMS.txt.tsr",
+            "ots_url": "https://mathpreprints.org/BXLVV.JRKZH/proofs/v1/dilation_extinction_v1.pdf.ots",
+            "ots_sums_url": "https://mathpreprints.org/BXLVV.JRKZH/proofs/v1/SHA256SUMS.txt.ots",
+            "proof_doc_url": "https://mathpreprints.org/BXLVV.JRKZH/proofs/v1/TIMESTAMP_PROOF.md",
+            "github_timestamps_url": "https://github.com/david44hello/paper_dilation_extinction/tree/main/timestamps/v1",
+            "files": [
+              "SHA256SUMS.txt",
+              "SHA256SUMS.txt.ots",
+              "SHA256SUMS.txt.tsr",
+              "TIMESTAMP_PROOF.md",
+              "TIMESTAMP_PROOF.txt",
+              "dilation_extinction_v1.pdf.ots",
+              "dilation_extinction_v1.pdf.tsr"
+            ]
+          }
+        }
+      ],
+      "mirrors": {
+        "master": {
+          "version": "MV1",
+          "url": "https://mathfolio.org/BXLVV.JRKZH",
+          "status": "Master",
+          "pdf_url": "https://mathpreprints.org/BXLVV.JRKZH/v1.pdf"
+        },
+        "zenodo": {
+          "version": "MV1",
+          "doi": "10.5281/zenodo.25770015",
+          "record_id": "25770016",
+          "url": "https://doi.org/10.5281/zenodo.25770015",
+          "status": "Live (MV1)"
+        },
+        "github": {
+          "repo": "david44hello/paper_dilation_extinction",
+          "version": "MV1",
+          "tag": "v1",
+          "url": "https://github.com/david44hello/paper_dilation_extinction",
+          "status": "Live (MV1)"
+        },
+        "hexagon": {
+          "id": "",
+          "version": "",
+          "url": "",
+          "status": "Not on Hexagon"
+        },
+        "palomar": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "arxiv": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "lean4": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "summary": "",
+          "url": ""
+        },
+        "lean": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "url": ""
+        }
+      }
+    },
+    {
+      "master_id": "PKNVN.XLCXX",
+      "user": "davegoel",
+      "lifecycle_state": "ACTIVE",
+      "author": "Dave Goel",
+      "authors": [
+        {
+          "name": "Dave Goel",
+          "orcid": "0009-0008-7568-1943",
+          "handle": "davegoel"
+        }
+      ],
+      "orcid": "0009-0008-7568-1943",
+      "title": "Finite Tests at Each Large Prime Period Decide Whether an Exponentially Scaled Chain's Critical Values All Vanish",
+      "abstract": "We study real analytic nearest-neighbor actions on a cycle of q sites with step t = 2πp/q and positive edge weights, in which the perturbation at each site enters through the product of a common amplitude s and exp(λu), where u is the displacement of that site and λ ≠ 0 is real. With one vertex fixed, the action has a critical value near the undisplaced configuration, and this value is an analytic function of s and of the starting phase. We show that finitely many Taylor coefficients at each large prime period determine whether these critical values vanish at all periods. Let I ⊂ (0, π) be an open interval. Suppose that for every step in I whose reduced denominator is a sufficiently large prime q, and for every starting phase, the critical value vanishes through order N(q) in s, where N(q) → ∞ arbitrarily slowly. Then the critical values vanish identically at every rational step in I, on a common range of amplitudes over each compact subinterval. This follows from a joint analytic normal form. Locally in the step, after an analytic change of the vertex coordinate and subtraction of consecutive differences, each edge is the negative square of the displacement increment times a positive analytic function. No fixed finite order of vanishing suffices, and for λ = 0 the normal form can fail. In the proof we approach each rational step through long tested cycles and obtain a periodic variational equation in the limit. A comparison of its actions for both signs of the amplitude eliminates the resonant terms. This work was done with the assistance of AI tools under the author's supervision and steer; the author takes full responsibility for all contents.",
+      "category": "Mathematics",
+      "discipline": "Mathematics",
+      "latest_version": "MV1",
+      "version_count": 1,
+      "first_date": "2026-12-29T22:00:56Z",
+      "latest_date": "2026-12-29T22:00:56Z",
+      "published_date": "2026-12-29",
+      "pdf_url": "https://mathpreprints.org/PKNVN.XLCXX/v1.pdf",
+      "versions": [
+        {
+          "orig_version": "v1",
+          "version": "MV1",
+          "earliest_utc": "2026-12-29 22:00 UTC",
+          "earliest_utc_iso": "2026-12-29T22:00:56Z",
+          "earliest_source": "GitHub",
+          "date": "2026-12-29",
+          "pdf_url": "https://mathpreprints.org/PKNVN.XLCXX/v1.pdf",
+          "lean4": false,
+          "lean4_status": "none",
+          "lean4_url": "",
+          "note": "",
+          "zenodo_record_id": "25770105",
+          "zenodo_url": "https://zenodo.org/records/25770105",
+          "github_tag": "v1",
+          "github_tag_url": "https://github.com/david44hello/paper_prime_period_normal_form/tree/v1",
+          "hexagon_status": "NONE",
+          "palomar_id": "",
+          "platforms": {
+            "mathfolio": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://mathpreprints.org/PKNVN.XLCXX/mv1/",
+              "utc": "2026-12-29 22:07 UTC",
+              "has_pdf": true
+            },
+            "github": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://github.com/david44hello/paper_prime_period_normal_form/tree/v1",
+              "tag": "v1",
+              "utc": "2026-12-29 22:00 UTC"
+            },
+            "zenodo": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://zenodo.org/records/25770105",
+              "record_id": "25770105",
+              "doi": "10.5281/zenodo.25770105",
+              "version": "v1",
+              "utc": "2026-12-29 22:05 UTC"
+            },
+            "hexagon": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "version": "",
+              "utc": ""
+            },
+            "palomar": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "utc": ""
+            }
+          },
+          "version_slug": "mv1",
+          "authors": [
+            {
+              "name": "Dave Goel",
+              "orcid": "0009-0008-7568-1943",
+              "handle": "davegoel"
+            }
+          ],
+          "pdf_sha256": "bebf3058f89da3a228ec9f00928a2cd306b5fef1f271e8fa08d1d5e612e14e0e",
+          "pdf_bytes": 453549,
+          "proofs": {
+            "has_proofs": false
+          }
+        }
+      ],
+      "mirrors": {
+        "master": {
+          "version": "MV1",
+          "url": "https://mathfolio.org/PKNVN.XLCXX",
+          "status": "Master",
+          "pdf_url": "https://mathpreprints.org/PKNVN.XLCXX/v1.pdf"
+        },
+        "zenodo": {
+          "version": "MV1",
+          "doi": "10.5281/zenodo.25770104",
+          "record_id": "25770105",
+          "url": "https://doi.org/10.5281/zenodo.25770104",
+          "status": "Live (MV1)"
+        },
+        "github": {
+          "repo": "david44hello/paper_prime_period_normal_form",
+          "version": "MV1",
+          "tag": "v1",
+          "url": "https://github.com/david44hello/paper_prime_period_normal_form",
+          "status": "Live (MV1)"
+        },
+        "hexagon": {
+          "id": "",
+          "version": "",
+          "url": "",
+          "status": "Not on Hexagon"
+        },
+        "palomar": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "arxiv": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "lean4": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "summary": "",
+          "url": ""
+        },
+        "lean": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "url": ""
+        }
+      }
+    },
+    {
+      "master_id": "DXPWG.TPNSG",
+      "user": "davegoel",
+      "lifecycle_state": "ACTIVE",
+      "author": "Dave Goel",
+      "authors": [
+        {
+          "name": "Dave Goel",
+          "orcid": "0009-0008-7568-1943",
+          "handle": "davegoel"
+        }
+      ],
+      "orcid": "0009-0008-7568-1943",
+      "title": "One Circle Bi-Lipschitz Conjugate to an Irrational Rotation Makes a Foliated Analytic Exact Twist Map Analytically Integrable Nearby",
+      "abstract": "Let a real analytic exact symplectic positive twist map preserve each graph of a continuous foliation of an open band. We prove that an irrational leaf has a neighborhood with analytic action-angle coordinates if and only if its base dynamics is bi-Lipschitz conjugate to a rotation. There is no arithmetic restriction on the rotation number. In particular, if the foliation has a locally bi-Lipschitz parametrization by graphs, it admits analytic action-angle coordinates throughout the band. Outside a set of rotation numbers of Hausdorff dimension at most one half, a bi-Lipschitz conjugacy on a single continuous invariant graph implies that the graph and the conjugacy are analytic, even without a surrounding foliation. The proof first obtains square-integrable curvature on a single graph by comparing opposite secants. In a filled band an iteration at the scale of a convergent denominator then uses the nearby periodic graphs to remove the small divisors. This work was done with the assistance of AI tools under the author's supervision and steer; the author takes full responsibility for all contents.",
+      "category": "Mathematics",
+      "discipline": "Mathematics",
+      "latest_version": "MV1",
+      "version_count": 1,
+      "first_date": "2026-12-29T21:57:03Z",
+      "latest_date": "2026-12-29T21:57:03Z",
+      "published_date": "2026-12-29",
+      "pdf_url": "https://mathpreprints.org/DXPWG.TPNSG/v1.pdf",
+      "versions": [
+        {
+          "orig_version": "v1",
+          "version": "MV1",
+          "earliest_utc": "2026-12-29 21:57 UTC",
+          "earliest_utc_iso": "2026-12-29T21:57:03Z",
+          "earliest_source": "GitHub",
+          "date": "2026-12-29",
+          "pdf_url": "https://mathpreprints.org/DXPWG.TPNSG/v1.pdf",
+          "lean4": false,
+          "lean4_status": "none",
+          "lean4_url": "",
+          "note": "",
+          "zenodo_record_id": "25770070",
+          "zenodo_url": "https://zenodo.org/records/25770070",
+          "github_tag": "v1",
+          "github_tag_url": "https://github.com/david44hello/paper_twist_band_integrability/tree/v1",
+          "hexagon_status": "NONE",
+          "palomar_id": "",
+          "platforms": {
+            "mathfolio": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://mathpreprints.org/DXPWG.TPNSG/mv1/",
+              "utc": "2026-12-29 22:07 UTC",
+              "has_pdf": true
+            },
+            "github": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://github.com/david44hello/paper_twist_band_integrability/tree/v1",
+              "tag": "v1",
+              "utc": "2026-12-29 21:57 UTC"
+            },
+            "zenodo": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://zenodo.org/records/25770070",
+              "record_id": "25770070",
+              "doi": "10.5281/zenodo.25770070",
+              "version": "v1",
+              "utc": "2026-12-29 22:00 UTC"
+            },
+            "hexagon": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "version": "",
+              "utc": ""
+            },
+            "palomar": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "utc": ""
+            }
+          },
+          "version_slug": "mv1",
+          "authors": [
+            {
+              "name": "Dave Goel",
+              "orcid": "0009-0008-7568-1943",
+              "handle": "davegoel"
+            }
+          ],
+          "pdf_sha256": "fae34fdfbd1fbfb0bd553e06c2e2d90e19fe47696526514cc102d22c3f62f845",
+          "pdf_bytes": 464192,
+          "proofs": {
+            "has_proofs": false
+          }
+        }
+      ],
+      "mirrors": {
+        "master": {
+          "version": "MV1",
+          "url": "https://mathfolio.org/DXPWG.TPNSG",
+          "status": "Master",
+          "pdf_url": "https://mathpreprints.org/DXPWG.TPNSG/v1.pdf"
+        },
+        "zenodo": {
+          "version": "MV1",
+          "doi": "10.5281/zenodo.25770069",
+          "record_id": "25770070",
+          "url": "https://doi.org/10.5281/zenodo.25770069",
+          "status": "Live (MV1)"
+        },
+        "github": {
+          "repo": "david44hello/paper_twist_band_integrability",
+          "version": "MV1",
+          "tag": "v1",
+          "url": "https://github.com/david44hello/paper_twist_band_integrability",
+          "status": "Live (MV1)"
+        },
+        "hexagon": {
+          "id": "",
+          "version": "",
+          "url": "",
+          "status": "Not on Hexagon"
+        },
+        "palomar": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "arxiv": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "lean4": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "summary": "",
+          "url": ""
+        },
+        "lean": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "url": ""
+        }
+      }
+    },
     {
       "master_id": "GDJRV.VRVQQ",
       "user": "davegoel",
@@ -7386,7 +7849,7 @@
           "earliest_utc_iso": "2026-12-29T03:36:19Z",
           "earliest_source": "GitHub",
           "date": "2026-12-29",
-          "pdf_url": "https://mathpreprints.org/XVTTN.VMQVP/v1.pdf",
+          "pdf_url": "https://zenodo.org/records/25737133/files/critical_heat_changing_shapes_v1.pdf",
           "lean4": true,
           "lean4_status": "verified",
           "lean4_url": "https://github.com/david44hello/paper_critical_heat_changing_shapes/tree/v1",
@@ -13129,15 +13592,15 @@
           "earliest_source": "GitHub",
           "date": "2026-12-27",
           "pdf_url": "https://mathpreprints.org/BXPHB.KBZBM/v1.pdf",
-          "lean4": false,
-          "lean4_status": "none",
-          "lean4_url": "",
+          "lean4": true,
+          "lean4_status": "partial",
+          "lean4_url": "https://github.com/david44hello/paper_zonotope_radii_stationary_threshold/tree/main/lean",
           "note": "",
           "zenodo_record_id": "25692127",
           "zenodo_url": "https://zenodo.org/records/25692127",
           "github_tag": "v1",
           "github_tag_url": "https://github.com/david44hello/paper_zonotope_radii_stationary_threshold/tree/v1",
-          "hexagon_status": "NONE",
+          "hexagon_status": "QUEUED",
           "palomar_id": "",
           "platforms": {
             "mathfolio": {
@@ -13165,7 +13628,7 @@
             },
             "hexagon": {
               "present": false,
-              "status": "NONE",
+              "status": "QUEUED",
               "url": "",
               "id": "",
               "version": "",
@@ -13248,17 +13711,17 @@
           "status": ""
         },
         "lean4": {
-          "status": "NONE",
+          "status": "PARTIAL",
           "verified": false,
-          "label": "",
-          "summary": "",
-          "url": ""
+          "label": "Lean 4 (partial)",
+          "summary": "Partial Lean 4 companion (selected steps; see paper footnote)",
+          "url": "https://github.com/david44hello/paper_zonotope_radii_stationary_threshold/tree/main/lean"
         },
         "lean": {
-          "status": "NONE",
+          "status": "PARTIAL",
           "verified": false,
-          "label": "",
-          "url": ""
+          "label": "Partial Lean 4 companion (selected steps; see paper footnote)",
+          "url": "https://github.com/david44hello/paper_zonotope_radii_stationary_threshold/tree/main/lean"
         }
       }
     },
