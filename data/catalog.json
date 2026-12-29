@@ -1,7 +1,7 @@
 {
   "site_name": "MathPreprints",
   "domain": "mathpreprints.org",
-  "generated_utc": "2026-12-29T08:10:43Z",
+  "generated_utc": "2026-12-29T08:14:25Z",
   "users": [
     {
       "username": "davegoel",
@@ -9,7 +9,7 @@
       "orcid": "0009-0008-7568-1943",
       "affiliation": "Independent",
       "hosting_mode": "hosted",
-      "paper_count": 599,
+      "paper_count": 600,
       "profile_path": "/u/davegoel/",
       "scholar_url": "https://scholar.google.com/citations?user=9O2t-MoAAAAJ",
       "arxiv_url": "https://arxiv.org/a/goel_d_2.html",
@@ -37,7 +37,7 @@
       "external_works": []
     }
   ],
-  "paper_count": 599,
+  "paper_count": 600,
   "papers": [
     {
       "master_id": "JDXDV.PJRLF",
@@ -171,6 +171,154 @@
           "version": "MV1",
           "tag": "v1",
           "url": "https://github.com/david44hello/paper_quadratic_nonlinear_optics_five_laws",
+          "status": "Live (MV1)"
+        },
+        "hexagon": {
+          "id": "",
+          "version": "",
+          "url": "",
+          "status": "Not on Hexagon"
+        },
+        "palomar": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "arxiv": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "lean4": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "summary": "",
+          "url": ""
+        },
+        "lean": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "url": ""
+        }
+      }
+    },
+    {
+      "master_id": "XNXNN.NTSVG",
+      "user": "davegoel",
+      "lifecycle_state": "ACTIVE",
+      "author": "Dave Goel",
+      "authors": [
+        {
+          "name": "Dave Goel",
+          "orcid": "0009-0008-7568-1943",
+          "handle": "davegoel"
+        }
+      ],
+      "orcid": "0009-0008-7568-1943",
+      "title": "Polytopes Whose Pairwise Co-Illuminated Vertex Triples All Share Two Vertices Satisfy Hadwiger's (1957) Illumination Conjecture",
+      "abstract": "Hadwiger's illumination conjecture says that the boundary of every convex body in $\\mathbb{R}^d$ can be illuminated by at most $2^d$ directions, and that only parallelotopes need all $2^d$. Call two vertices of a polytope compatible, or co-illuminated, if one direction illuminates both. We prove the conjecture for every polytope that has two vertices $q$ and $y$ such that any three pairwise compatible vertices include both $q$ and $y$. For the bound $2^d$ alone it is enough that no direction illuminates three vertices other than $q$. More generally, let $C$ be a finite set of boundary points of a convex body $K$, no three of them pairwise compatible, and let $Z$ consist of $C$ and one more boundary point. We compare the minimum number $m(Z)$ of directions that illuminate $Z$ with the volume of $K+Z$ divided by the volume of $K$, and with the least mass $V_\\mu(Z)$ of a measure that majorizes all translates, by points of $Z$, of a probability measure $\\mu$ on the interior of $K$. We reduce the inequality $m(Z)\\le V_\\mu(Z)$, and its strict form, to the connected components of a graph on a part of $C$, and we prove the inequality under each of three conditions that can be checked on every component separately. The main tool is a lower bound, for any finite number of additional points, in terms of the odd components of the graph that remains on the points of $C$ not illuminated from the additional ones. Without such conditions the inequality remains open, and so does the general conjecture. This work was done with the assistance of AI tools under the author's supervision and steer; the author takes full responsibility for all contents.",
+      "category": "Mathematics",
+      "discipline": "Mathematics",
+      "latest_version": "MV1",
+      "version_count": 1,
+      "first_date": "2026-12-29T07:51:21Z",
+      "latest_date": "2026-12-29T07:51:21Z",
+      "published_date": "2026-12-29",
+      "pdf_url": "",
+      "versions": [
+        {
+          "orig_version": "v1",
+          "version": "MV1",
+          "earliest_utc": "2026-12-29 07:51 UTC",
+          "earliest_utc_iso": "2026-12-29T07:51:21Z",
+          "earliest_source": "GitHub",
+          "date": "2026-12-29",
+          "pdf_url": "",
+          "lean4": false,
+          "lean4_status": "none",
+          "lean4_url": "",
+          "note": "",
+          "zenodo_record_id": "25744263",
+          "zenodo_url": "https://zenodo.org/records/25744263",
+          "github_tag": "v1",
+          "github_tag_url": "https://github.com/david44hello/paper_hadwiger_illumination_common_vertex/tree/v1",
+          "hexagon_status": "NONE",
+          "palomar_id": "",
+          "platforms": {
+            "mathfolio": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://mathpreprints.org/XNXNN.NTSVG/mv1/",
+              "utc": "2026-12-29 08:14 UTC",
+              "has_pdf": false
+            },
+            "github": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://github.com/david44hello/paper_hadwiger_illumination_common_vertex/tree/v1",
+              "tag": "v1",
+              "utc": "2026-12-29 07:51 UTC"
+            },
+            "zenodo": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://zenodo.org/records/25744263",
+              "record_id": "25744263",
+              "doi": "10.5281/zenodo.25744263",
+              "version": "v1",
+              "utc": "2026-12-29 07:55 UTC"
+            },
+            "hexagon": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "version": "",
+              "utc": ""
+            },
+            "palomar": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "utc": ""
+            }
+          },
+          "version_slug": "mv1",
+          "authors": [
+            {
+              "name": "Dave Goel",
+              "orcid": "0009-0008-7568-1943",
+              "handle": "davegoel"
+            }
+          ],
+          "pdf_sha256": "",
+          "pdf_bytes": 0,
+          "proofs": {
+            "has_proofs": false
+          }
+        }
+      ],
+      "mirrors": {
+        "master": {
+          "version": "MV1",
+          "url": "https://mathfolio.org/XNXNN.NTSVG",
+          "status": "Master"
+        },
+        "zenodo": {
+          "version": "MV1",
+          "doi": "10.5281/zenodo.25744262",
+          "record_id": "25744263",
+          "url": "https://doi.org/10.5281/zenodo.25744262",
+          "status": "Live (MV1)"
+        },
+        "github": {
+          "repo": "david44hello/paper_hadwiger_illumination_common_vertex",
+          "version": "MV1",
+          "tag": "v1",
+          "url": "https://github.com/david44hello/paper_hadwiger_illumination_common_vertex",
           "status": "Live (MV1)"
         },
         "hexagon": {
@@ -37010,16 +37158,104 @@
       ],
       "orcid": "0009-0008-7568-1943",
       "title": "Light Doping Splits the Hubbard Model into an Undoped Phase and a Hole-Rich Phase at Every Fixed Strong Repulsion U",
-      "abstract": "We consider the Hubbard model with nearest-neighbor hopping on the square and on the simple cubic lattice, in the ground state and in the thermodynamic limit. We prove that for every fixed large repulsion U the energy per site is exactly an affine function of the density of holes on an interval [0, δ_U] with δ_U > 0. So a lightly doped system separates into the undoped one and a phase that is rich in holes. For the t-J model this was proposed by Emery, Kivelson and Lin in 1990. In units of (4/U)^(d/(d+2)), where d is 2 or 3, the length δ_U of the interval tends to a constant for large U, which is given explicitly in terms of the ground state energy of the undoped antiferromagnet. Let ν > 0, and let U be large depending on ν. In the ground states with a density of at most 1 - ν times the leading-order value of δ_U, nearly all large cubes, in the mean and for a suitable position of their grid, are nearly undoped, or have a density of at least 1 - ν times this value, on arbitrarily large scales. In a companion paper we proved that the energy is an affine function on an interval that begins at a small positive density, and it was open if the phase with few holes has any. The difficulty is that the undoped ground state contains empty sites too, in virtual pairs with doubly occupied sites, and that no local measurement that we know tells a real hole from a virtual one without a cost per volume. Here we define the real holes by a random matching of the doubly occupied sites with empty sites. The empty sites without a partner are the real holes, and their number is always the doping. The main new tool is an operator inequality for all states: the doubly occupied sites in a random neighborhood of the real holes cost the energy U/2 each, with an error that is proportional to the number of the real holes and not to the volume. This work was done with the assistance of AI tools under the author's supervision and steer; the author takes full responsibility for all contents.",
+      "abstract": "We consider the Hubbard model with nearest-neighbor hopping on the square and on the simple cubic lattice, in the ground state and in the thermodynamic limit. We prove that for every fixed large repulsion U the energy per site is exactly an affine function of the density of holes on an interval [0, δ_U] with δ_U > 0. So a lightly doped system separates into the undoped one and a phase that is rich in holes. For the t-J model this was proposed by Emery, Kivelson and Lin in 1990. In units of (4/U)^(d/(d+2)), where d is 2 or 3, the length δ_U of the interval tends to a constant for large U, which is given explicitly in terms of the ground state energy of the undoped antiferromagnet. Let ν > 0, and let U be large depending on ν. In the ground states with a density of at most 1 - ν times the leading-order value of δ_U, nearly all large cubes, in the mean and for a suitable position of their grid, are nearly undoped, or have a density of at least 1 - ν times this value, on arbitrarily large scales. In a companion paper we proved that the energy is an affine function on an interval that begins at a small positive density, and it was open if the phase with few holes has any. The difficulty is that the undoped ground state contains empty sites too, in virtual pairs with doubly occupied sites, and that no local measurement that we know tells a real hole from a virtual one without a cost per volume. Here we define the real holes by a random matching of the doubly occupied sites with empty sites. The empty sites without a partner are the real holes, and their number is always the doping. The main new tool is an operator inequality for all states: the doubly occupied sites in a random neighborhood of the real holes cost the energy U/2 each, with an error that is proportional to the number of the real holes and not to the volume. Lean source link (when available): https://github.com/david44hello/paper_hubbard-model-phase-separation-from-zero-doping/tree/main/lean This work was done with the assistance of AI tools under the author's supervision and steer; the author takes full responsibility for all contents (with machine-checked Lean 4 proofs linked where applicable).",
       "category": "Mathematics",
       "discipline": "Mathematics",
-      "latest_version": "MV1",
-      "version_count": 1,
+      "latest_version": "MV2",
+      "version_count": 2,
       "first_date": "2026-12-24T11:36:53Z",
-      "latest_date": "2026-12-24T11:36:53Z",
+      "latest_date": "2026-12-29T08:07:05Z",
       "published_date": "2026-12-24",
-      "pdf_url": "https://mathpreprints.org/RBSTR.BZKPD/v1.pdf",
+      "pdf_url": "https://mathpreprints.org/RBSTR.BZKPD/v2.pdf",
       "versions": [
+        {
+          "orig_version": "v2",
+          "version": "MV2",
+          "earliest_utc": "2026-12-29 08:07 UTC",
+          "earliest_utc_iso": "2026-12-29T08:07:05Z",
+          "earliest_source": "GitHub",
+          "date": "2026-12-29",
+          "pdf_url": "https://mathpreprints.org/RBSTR.BZKPD/v2.pdf",
+          "lean4": true,
+          "lean4_status": "verified",
+          "lean4_url": "https://github.com/david44hello/paper_hubbard-model-phase-separation-from-zero-doping/tree/v2",
+          "note": "",
+          "zenodo_record_id": "25745051",
+          "zenodo_url": "https://zenodo.org/records/25745051",
+          "github_tag": "v2",
+          "github_tag_url": "https://github.com/david44hello/paper_hubbard-model-phase-separation-from-zero-doping/tree/v2",
+          "hexagon_status": "QUEUED",
+          "palomar_id": "",
+          "platforms": {
+            "mathfolio": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://mathpreprints.org/RBSTR.BZKPD/mv2/",
+              "utc": "2026-12-29 08:10 UTC",
+              "has_pdf": true
+            },
+            "github": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://github.com/david44hello/paper_hubbard-model-phase-separation-from-zero-doping/tree/v2",
+              "tag": "v2",
+              "utc": "2026-12-29 08:07 UTC"
+            },
+            "zenodo": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://zenodo.org/records/25745051",
+              "record_id": "25745051",
+              "doi": "10.5281/zenodo.25745051",
+              "version": "v2",
+              "utc": "2026-12-29 08:10 UTC"
+            },
+            "hexagon": {
+              "present": false,
+              "status": "QUEUED",
+              "url": "",
+              "id": "",
+              "version": "",
+              "utc": ""
+            },
+            "palomar": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "utc": ""
+            }
+          },
+          "version_slug": "mv2",
+          "authors": [
+            {
+              "name": "Dave Goel",
+              "orcid": "0009-0008-7568-1943",
+              "handle": "davegoel"
+            }
+          ],
+          "pdf_sha256": "cd875f6930b32ba6ef24205314ba7d63b0ec9d4fad016596893b5183c9021d31",
+          "pdf_bytes": 609482,
+          "proofs": {
+            "has_proofs": true,
+            "sha256sums_url": "https://mathpreprints.org/RBSTR.BZKPD/proofs/v2/SHA256SUMS.txt",
+            "tsr_url": "https://mathpreprints.org/RBSTR.BZKPD/proofs/v2/hubbard_model_undoped_and_hole_rich_v2.pdf.tsr",
+            "tsr_sums_url": "https://mathpreprints.org/RBSTR.BZKPD/proofs/v2/SHA256SUMS.txt.tsr",
+            "ots_url": "https://mathpreprints.org/RBSTR.BZKPD/proofs/v2/hubbard_model_undoped_and_hole_rich_v2.pdf.ots",
+            "ots_sums_url": "https://mathpreprints.org/RBSTR.BZKPD/proofs/v2/SHA256SUMS.txt.ots",
+            "proof_doc_url": "https://mathpreprints.org/RBSTR.BZKPD/proofs/v2/TIMESTAMP_PROOF.md",
+            "github_timestamps_url": "https://github.com/david44hello/paper_hubbard-model-phase-separation-from-zero-doping/tree/main/timestamps/v2",
+            "files": [
+              "SHA256SUMS.txt",
+              "SHA256SUMS.txt.ots",
+              "SHA256SUMS.txt.tsr",
+              "TIMESTAMP_PROOF.md",
+              "TIMESTAMP_PROOF.txt",
+              "hubbard_model_undoped_and_hole_rich_v2.pdf.ots",
+              "hubbard_model_undoped_and_hole_rich_v2.pdf.tsr"
+            ]
+          }
+        },
         {
           "orig_version": "v1",
           "version": "MV1",
@@ -37111,24 +37347,24 @@
       ],
       "mirrors": {
         "master": {
-          "version": "MV1",
+          "version": "MV2",
           "url": "https://mathfolio.org/RBSTR.BZKPD",
           "status": "Master",
-          "pdf_url": "https://mathpreprints.org/RBSTR.BZKPD/v1.pdf"
+          "pdf_url": "https://mathpreprints.org/RBSTR.BZKPD/v2.pdf"
         },
         "zenodo": {
-          "version": "MV1",
+          "version": "MV2",
           "doi": "10.5281/zenodo.25599281",
-          "record_id": "25599282",
+          "record_id": "25745051",
           "url": "https://doi.org/10.5281/zenodo.25599281",
-          "status": "Live (MV1)"
+          "status": "Live (MV2)"
         },
         "github": {
           "repo": "david44hello/paper_hubbard-model-phase-separation-from-zero-doping",
-          "version": "MV1",
-          "tag": "v1",
+          "version": "MV2",
+          "tag": "v2",
           "url": "https://github.com/david44hello/paper_hubbard-model-phase-separation-from-zero-doping",
-          "status": "Live (MV1)"
+          "status": "Live (MV2)"
         },
         "hexagon": {
           "id": "",
@@ -37147,17 +37383,17 @@
           "status": ""
         },
         "lean4": {
-          "status": "NONE",
-          "verified": false,
-          "label": "",
-          "summary": "",
-          "url": ""
+          "status": "VERIFIED",
+          "verified": true,
+          "label": "Lean 4",
+          "summary": "Lean 4 verified (4 checked statements)",
+          "url": "https://github.com/david44hello/paper_hubbard-model-phase-separation-from-zero-doping"
         },
         "lean": {
-          "status": "NONE",
-          "verified": false,
-          "label": "",
-          "url": ""
+          "status": "VERIFIED",
+          "verified": true,
+          "label": "Lean 4 verified (4 checked statements)",
+          "url": "https://github.com/david44hello/paper_hubbard-model-phase-separation-from-zero-doping"
         }
       }
     },
