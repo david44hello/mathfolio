@@ -1,7 +1,7 @@
 {
   "site_name": "MathPreprints",
   "domain": "mathpreprints.org",
-  "generated_utc": "2026-12-29T11:11:18Z",
+  "generated_utc": "2026-12-29T11:19:06Z",
   "users": [
     {
       "username": "davegoel",
@@ -9,7 +9,7 @@
       "orcid": "0009-0008-7568-1943",
       "affiliation": "Independent",
       "hosting_mode": "hosted",
-      "paper_count": 613,
+      "paper_count": 614,
       "profile_path": "/u/davegoel/",
       "scholar_url": "https://scholar.google.com/citations?user=9O2t-MoAAAAJ",
       "arxiv_url": "https://arxiv.org/a/goel_d_2.html",
@@ -37,8 +37,173 @@
       "external_works": []
     }
   ],
-  "paper_count": 613,
+  "paper_count": 614,
   "papers": [
+    {
+      "master_id": "HVMQP.ZHLPL",
+      "user": "davegoel",
+      "lifecycle_state": "ACTIVE",
+      "author": "Dave Goel",
+      "authors": [
+        {
+          "name": "Dave Goel",
+          "orcid": "0009-0008-7568-1943",
+          "handle": "davegoel"
+        }
+      ],
+      "orcid": "0009-0008-7568-1943",
+      "title": "Hall Drift Alone Cannot Expose a Neutron Star's Buried Magnetic Field: Five Exact 3D Laws",
+      "abstract": "Magnetic fields in the crusts of neutron stars, and in other plasmas in which only the electrons move, obey the nonlinear Hall–Ohm equation. We prove five laws for this equation in three dimensions. They need no symmetry of the field and no small amplitude, and they hold as long as a solution with the regularity stated in each theorem exists. (1) If the resistivity vanishes at the surface, Hall drift cannot change the total unsigned magnetic flux through it. A buried field stays buried, and the moment of an initially pure dipole never grows by more than a factor 3/2. (2) If the resistivity depends only on depth, the net gain of poloidal energy is at most the fraction (√(1 + Ha²) − 1)/(√(1 + Ha²) + 1) of the initial toroidal energy, where Ha is the peak Hall parameter, and the same holds in the other direction. (3) States of rigidly rotating electrons, kept up by a fixed forcing or decaying freely in a solid ball with matched coefficients, are stable against perturbations of any size at any Hall parameter. An explicit bound on the shear of the electron flow is also sufficient for stability. (4) In a closed domain, magnetic helicity limits how fast a Hall cascade can destroy magnetic energy. For uniform resistivity in a periodic box, we find the best energy floor that follows from the energy balance, the helicity balance and the spectral gap alone. (5) If the core of a star expels the field and the conductivity depends only on depth, the crust must produce a minimum Ohmic heat, fixed by the structure of the crust and by the field at the surface. In a stratified crust model in steady balance without neutrino losses, this minimum exceeds the observed thermal luminosity of all six X-ray dim isolated neutron stars with measured timing, also after corrections for stellar radius and redshift. In uniform crust models these corrections remove most of the excesses. Simulations in three dimensions are consistent with all five laws. This work was done with the assistance of AI tools under the author's supervision and steer; the author takes full responsibility for all contents.",
+      "category": "Astrophysics / Plasma Physics / Nonlinear Hall-Ohm Electrodynamics / Mathematical Physics",
+      "discipline": "Physics & Science",
+      "latest_version": "MV1",
+      "version_count": 1,
+      "first_date": "2026-12-29T11:11:42Z",
+      "latest_date": "2026-12-29T11:11:42Z",
+      "published_date": "2026-12-29",
+      "pdf_url": "https://mathpreprints.org/HVMQP.ZHLPL/v1.pdf",
+      "versions": [
+        {
+          "orig_version": "v1",
+          "version": "MV1",
+          "earliest_utc": "2026-12-29 11:11 UTC",
+          "earliest_utc_iso": "2026-12-29T11:11:42Z",
+          "earliest_source": "GitHub",
+          "date": "2026-12-29",
+          "pdf_url": "https://mathpreprints.org/HVMQP.ZHLPL/v1.pdf",
+          "lean4": false,
+          "lean4_status": "none",
+          "lean4_url": "",
+          "note": "",
+          "zenodo_record_id": "25748994",
+          "zenodo_url": "https://zenodo.org/records/25748994",
+          "github_tag": "v1",
+          "github_tag_url": "https://github.com/david44hello/paper_hall_ohm_five_laws/tree/v1",
+          "hexagon_status": "NONE",
+          "palomar_id": "",
+          "platforms": {
+            "mathfolio": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://mathpreprints.org/HVMQP.ZHLPL/mv1/",
+              "utc": "2026-12-29 11:18 UTC",
+              "has_pdf": true
+            },
+            "github": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://github.com/david44hello/paper_hall_ohm_five_laws/tree/v1",
+              "tag": "v1",
+              "utc": "2026-12-29 11:11 UTC"
+            },
+            "zenodo": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://zenodo.org/records/25748994",
+              "record_id": "25748994",
+              "doi": "10.5281/zenodo.25748994",
+              "version": "v1",
+              "utc": "2026-12-29 11:15 UTC"
+            },
+            "hexagon": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "version": "",
+              "utc": ""
+            },
+            "palomar": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "utc": ""
+            }
+          },
+          "version_slug": "mv1",
+          "authors": [
+            {
+              "name": "Dave Goel",
+              "orcid": "0009-0008-7568-1943",
+              "handle": "davegoel"
+            }
+          ],
+          "pdf_sha256": "4260bd5d80ca1a8e7c1f74be3f4b1c72ec875983dafd3ca3616c9049ef1a437b",
+          "pdf_bytes": 1003924,
+          "proofs": {
+            "has_proofs": true,
+            "sha256sums_url": "https://mathpreprints.org/HVMQP.ZHLPL/proofs/v1/SHA256SUMS.txt",
+            "tsr_url": "https://mathpreprints.org/HVMQP.ZHLPL/proofs/v1/hall_ohm_five_laws_v1.pdf.tsr",
+            "tsr_sums_url": "https://mathpreprints.org/HVMQP.ZHLPL/proofs/v1/SHA256SUMS.txt.tsr",
+            "ots_url": "https://mathpreprints.org/HVMQP.ZHLPL/proofs/v1/hall_ohm_five_laws_v1.pdf.ots",
+            "ots_sums_url": "https://mathpreprints.org/HVMQP.ZHLPL/proofs/v1/SHA256SUMS.txt.ots",
+            "proof_doc_url": "https://mathpreprints.org/HVMQP.ZHLPL/proofs/v1/TIMESTAMP_PROOF.md",
+            "github_timestamps_url": "https://github.com/david44hello/paper_hall_ohm_five_laws/tree/main/timestamps/v1",
+            "files": [
+              "SHA256SUMS.txt",
+              "SHA256SUMS.txt.ots",
+              "SHA256SUMS.txt.tsr",
+              "TIMESTAMP_PROOF.md",
+              "TIMESTAMP_PROOF.txt",
+              "hall_ohm_five_laws_v1.pdf.ots",
+              "hall_ohm_five_laws_v1.pdf.tsr"
+            ]
+          }
+        }
+      ],
+      "mirrors": {
+        "master": {
+          "version": "MV1",
+          "url": "https://mathfolio.org/HVMQP.ZHLPL",
+          "status": "Master",
+          "pdf_url": "https://mathpreprints.org/HVMQP.ZHLPL/v1.pdf"
+        },
+        "zenodo": {
+          "version": "MV1",
+          "doi": "10.5281/zenodo.25748993",
+          "record_id": "25748994",
+          "url": "https://doi.org/10.5281/zenodo.25748993",
+          "status": "Live (MV1)"
+        },
+        "github": {
+          "repo": "david44hello/paper_hall_ohm_five_laws",
+          "version": "MV1",
+          "tag": "v1",
+          "url": "https://github.com/david44hello/paper_hall_ohm_five_laws",
+          "status": "Live (MV1)"
+        },
+        "hexagon": {
+          "id": "",
+          "version": "",
+          "url": "",
+          "status": "Not on Hexagon"
+        },
+        "palomar": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "arxiv": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "lean4": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "summary": "",
+          "url": ""
+        },
+        "lean": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "url": ""
+        }
+      }
+    },
     {
       "master_id": "NBZJX.RRRVR",
       "user": "davegoel",
@@ -733,13 +898,13 @@
           "pdf_url": "https://mathpreprints.org/XFZFV.CBDQC/v1.pdf",
           "lean4": true,
           "lean4_status": "partial",
-          "lean4_url": "https://github.com/david44hello/paper_zero_range_fermi_gas_fermi_pressure/tree/v1",
+          "lean4_url": "https://github.com/david44hello/paper_zero_range_fermi_gas_fermi_pressure/tree/main/lean",
           "note": "",
           "zenodo_record_id": "25748034",
           "zenodo_url": "https://zenodo.org/records/25748034",
           "github_tag": "v1",
           "github_tag_url": "https://github.com/david44hello/paper_zero_range_fermi_gas_fermi_pressure/tree/v1",
-          "hexagon_status": "NONE",
+          "hexagon_status": "QUEUED",
           "palomar_id": "",
           "platforms": {
             "mathfolio": {
@@ -767,7 +932,7 @@
             },
             "hexagon": {
               "present": false,
-              "status": "NONE",
+              "status": "QUEUED",
               "url": "",
               "id": "",
               "version": "",
@@ -854,13 +1019,13 @@
           "verified": false,
           "label": "Lean 4 (partial)",
           "summary": "Partial Lean 4 companion (selected steps; see paper footnote)",
-          "url": "https://github.com/david44hello/paper_zero_range_fermi_gas_fermi_pressure"
+          "url": "https://github.com/david44hello/paper_zero_range_fermi_gas_fermi_pressure/tree/main/lean"
         },
         "lean": {
           "status": "PARTIAL",
           "verified": false,
           "label": "Partial Lean 4 companion (selected steps; see paper footnote)",
-          "url": "https://github.com/david44hello/paper_zero_range_fermi_gas_fermi_pressure"
+          "url": "https://github.com/david44hello/paper_zero_range_fermi_gas_fermi_pressure/tree/main/lean"
         }
       }
     },
