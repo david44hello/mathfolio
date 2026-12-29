@@ -1,7 +1,7 @@
 {
   "site_name": "MathPreprints",
   "domain": "mathpreprints.org",
-  "generated_utc": "2026-12-29T19:45:49Z",
+  "generated_utc": "2026-12-29T19:55:42Z",
   "users": [
     {
       "username": "davegoel",
@@ -6507,8 +6507,8 @@
           "date": "2026-12-29",
           "pdf_url": "https://mathpreprints.org/TTBHC.CHSHD/v1.pdf",
           "lean4": true,
-          "lean4_status": "partial",
-          "lean4_url": "https://github.com/david44hello/paper_uniformly_convex_flow_blowup/tree/main/lean",
+          "lean4_status": "verified",
+          "lean4_url": "https://github.com/david44hello/paper_uniformly_convex_flow_blowup/tree/v1",
           "note": "",
           "zenodo_record_id": "25737079",
           "zenodo_url": "https://zenodo.org/records/25737079",
@@ -6625,16 +6625,16 @@
           "status": ""
         },
         "lean4": {
-          "status": "PARTIAL",
-          "verified": false,
-          "label": "Lean 4 (partial)",
-          "summary": "Partial Lean 4 companion (selected steps; see paper footnote)",
+          "status": "VERIFIED",
+          "verified": true,
+          "label": "Lean 4",
+          "summary": "Lean 4 verified (3 checked statements)",
           "url": "https://github.com/david44hello/paper_uniformly_convex_flow_blowup/tree/main/lean"
         },
         "lean": {
-          "status": "PARTIAL",
-          "verified": false,
-          "label": "Partial Lean 4 companion (selected steps; see paper footnote)",
+          "status": "VERIFIED",
+          "verified": true,
+          "label": "Lean 4 verified (3 checked statements)",
           "url": "https://github.com/david44hello/paper_uniformly_convex_flow_blowup/tree/main/lean"
         }
       }
@@ -6838,13 +6838,13 @@
           "pdf_url": "https://mathpreprints.org/GQHGZ.NHFRC/v2.pdf",
           "lean4": true,
           "lean4_status": "partial",
-          "lean4_url": "https://github.com/david44hello/paper_hard_spheres_euler_shocks/tree/v2",
+          "lean4_url": "https://github.com/david44hello/paper_hard_spheres_euler_shocks/tree/main/lean",
           "note": "",
           "zenodo_record_id": "25747536",
           "zenodo_url": "https://zenodo.org/records/25747536",
           "github_tag": "v2",
           "github_tag_url": "https://github.com/david44hello/paper_hard_spheres_euler_shocks/tree/v2",
-          "hexagon_status": "NONE",
+          "hexagon_status": "QUEUED",
           "palomar_id": "",
           "platforms": {
             "mathfolio": {
@@ -6872,7 +6872,7 @@
             },
             "hexagon": {
               "present": false,
-              "status": "NONE",
+              "status": "QUEUED",
               "url": "",
               "id": "",
               "version": "",
@@ -7047,13 +7047,13 @@
           "verified": false,
           "label": "Lean 4 (partial)",
           "summary": "Partial Lean 4 companion (selected steps; see paper footnote)",
-          "url": "https://github.com/david44hello/paper_hard_spheres_euler_shocks"
+          "url": "https://github.com/david44hello/paper_hard_spheres_euler_shocks/tree/main/lean"
         },
         "lean": {
           "status": "PARTIAL",
           "verified": false,
           "label": "Partial Lean 4 companion (selected steps; see paper footnote)",
-          "url": "https://github.com/david44hello/paper_hard_spheres_euler_shocks"
+          "url": "https://github.com/david44hello/paper_hard_spheres_euler_shocks/tree/main/lean"
         }
       }
     },
@@ -80127,13 +80127,101 @@
       "abstract": "Let A be the ring of functions on a smooth projective geometrically integral curve over 𝔽_q that are regular away from a fixed closed point ∞, let K be a finite extension of Frac(A), and let Φ = (φ₁, …, φ_g) be a finite product of Drinfeld A-modules over K (of generic characteristic) of arbitrary, possibly unequal, ranks r₁, …, r_g, acting on 𝔾_a^g and equipped with the sum ĥ of the canonical heights of Denis. We prove that an irreducible closed subvariety X ⊂ 𝔾_a^g over K̄ contains a Zariski-dense sequence of points P_n with ĥ(P_n) → 0 if and only if X = ζ + H, where ζ is a torsion point of Φ and H is a reduced connected algebraic subgroup in which the Φ-torsion points are Zariski-dense. This is an analogue of the Bogomolov conjecture for arbitrary finite products of Drinfeld modules; earlier work of Bosser and Scanlon covers powers of a single Drinfeld module and, by isogeny, products of pairwise isogenous ones. For unequal ranks, H need not be a Φ-submodule, as an example of Denis, worked out by Demangos, shows. We characterize these subgroups as follows. For a nonconstant t ∈ A, let S = (φ_{1,t^{c₁}}, …, φ_{g,t^{c_g}}) with c_i = lcm(r₁, …, r_g)/r_i, so that all components of S are additive polynomials of the same degree (the equal-degree action of Bosser). The subgroups H are exactly the reduced connected algebraic subgroups with S(H) = H; this class does not depend on t, and each such H splits as a product along the classes of coordinates whose ranks have the same prime-to-p part, where p is the characteristic of 𝔽_q. When all ranks are equal, they are exactly the reduced connected algebraic Φ-submodules. As consequences, we obtain a Manin–Mumford theorem for arbitrary finite products of Drinfeld modules (the Zariski closure of the torsion points on a closed subvariety X is a finite union of torsion translates ζ + H as above) and a positive lower bound for ĥ on the complement in X of the union of all such translates contained in X, which is a finite union.",
       "category": "math.NT — Number Theory",
       "discipline": "Mathematics",
-      "latest_version": "MV3",
-      "version_count": 3,
+      "latest_version": "MV4",
+      "version_count": 4,
       "first_date": "2026-12-17T23:12:06Z",
-      "latest_date": "2026-12-23T02:05:16Z",
+      "latest_date": "2026-12-29T19:42:57Z",
       "published_date": "2026-12-17",
-      "pdf_url": "https://mathpreprints.org/TVDIF.BNZUX/v3.pdf",
+      "pdf_url": "https://mathpreprints.org/TVDIF.BNZUX/v4.pdf",
       "versions": [
+        {
+          "orig_version": "v4",
+          "version": "MV4",
+          "earliest_utc": "2026-12-29 19:42 UTC",
+          "earliest_utc_iso": "2026-12-29T19:42:57Z",
+          "earliest_source": "GitHub",
+          "date": "2026-12-29",
+          "pdf_url": "https://mathpreprints.org/TVDIF.BNZUX/v4.pdf",
+          "lean4": true,
+          "lean4_status": "partial",
+          "lean4_url": "https://github.com/david44hello/paper_bogomolov-conjecture-products-drinfeld-modules/tree/v4",
+          "note": "",
+          "zenodo_record_id": "25766982",
+          "zenodo_url": "https://zenodo.org/records/25766982",
+          "github_tag": "v4",
+          "github_tag_url": "https://github.com/david44hello/paper_bogomolov-conjecture-products-drinfeld-modules/tree/v4",
+          "hexagon_status": "QUEUED",
+          "palomar_id": "",
+          "platforms": {
+            "mathfolio": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://mathpreprints.org/TVDIF.BNZUX/mv4/",
+              "utc": "2026-12-29 19:46 UTC",
+              "has_pdf": true
+            },
+            "github": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://github.com/david44hello/paper_bogomolov-conjecture-products-drinfeld-modules/tree/v4",
+              "tag": "v4",
+              "utc": "2026-12-29 19:42 UTC"
+            },
+            "zenodo": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://zenodo.org/records/25766982",
+              "record_id": "25766982",
+              "doi": "10.5281/zenodo.25766982",
+              "version": "v4",
+              "utc": "2026-12-29 19:46 UTC"
+            },
+            "hexagon": {
+              "present": false,
+              "status": "QUEUED",
+              "url": "https://hexagonmath.org/2612.03663",
+              "id": "2612.03663",
+              "version": "",
+              "utc": ""
+            },
+            "palomar": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "utc": ""
+            }
+          },
+          "version_slug": "mv4",
+          "authors": [
+            {
+              "name": "Dave Goel",
+              "orcid": "0009-0008-7568-1943",
+              "handle": "davegoel"
+            }
+          ],
+          "pdf_sha256": "7f08f820a2212fecec8254c65dc2624149ec759c907ef90a7cd3229bc4edd629",
+          "pdf_bytes": 618962,
+          "proofs": {
+            "has_proofs": true,
+            "sha256sums_url": "https://mathpreprints.org/TVDIF.BNZUX/proofs/v4/SHA256SUMS.txt",
+            "tsr_url": "https://mathpreprints.org/TVDIF.BNZUX/proofs/v4/bogomolov_drinfeld_products_v4.pdf.tsr",
+            "tsr_sums_url": "https://mathpreprints.org/TVDIF.BNZUX/proofs/v4/SHA256SUMS.txt.tsr",
+            "ots_url": "https://mathpreprints.org/TVDIF.BNZUX/proofs/v4/bogomolov_drinfeld_products_v4.pdf.ots",
+            "ots_sums_url": "https://mathpreprints.org/TVDIF.BNZUX/proofs/v4/SHA256SUMS.txt.ots",
+            "proof_doc_url": "https://mathpreprints.org/TVDIF.BNZUX/proofs/v4/TIMESTAMP_PROOF.md",
+            "github_timestamps_url": "https://github.com/david44hello/paper_bogomolov-conjecture-products-drinfeld-modules/tree/main/timestamps/v4",
+            "files": [
+              "SHA256SUMS.txt",
+              "SHA256SUMS.txt.ots",
+              "SHA256SUMS.txt.tsr",
+              "TIMESTAMP_PROOF.md",
+              "TIMESTAMP_PROOF.txt",
+              "bogomolov_drinfeld_products_v4.pdf.ots",
+              "bogomolov_drinfeld_products_v4.pdf.tsr"
+            ]
+          }
+        },
         {
           "orig_version": "v3",
           "version": "MV3",
@@ -80141,7 +80229,7 @@
           "earliest_utc_iso": "2026-12-23T02:05:16Z",
           "earliest_source": "GitHub",
           "date": "2026-12-23",
-          "pdf_url": "https://mathpreprints.org/TVDIF.BNZUX/v3.pdf",
+          "pdf_url": "https://zenodo.org/records/25453247/files/bogomolov_drinfeld_products_v3.pdf",
           "lean4": true,
           "lean4_status": "partial",
           "lean4_url": "https://github.com/david44hello/paper_bogomolov-conjecture-products-drinfeld-modules/tree/v3",
@@ -80311,7 +80399,7 @@
           "earliest_utc_iso": "2026-12-17T23:12:06Z",
           "earliest_source": "Zenodo",
           "date": "2026-12-17",
-          "pdf_url": "https://zenodo.org/records/25361585/files/paper_102-3U_v1.pdf",
+          "pdf_url": "https://mathpreprints.org/TVDIF.BNZUX/v1.pdf",
           "lean4": false,
           "lean4_status": "none",
           "lean4_url": "",
@@ -80379,24 +80467,24 @@
       ],
       "mirrors": {
         "master": {
-          "version": "MV3",
+          "version": "MV4",
           "url": "https://mathfolio.org/TVDIF.BNZUX",
           "status": "Master",
-          "pdf_url": "https://mathpreprints.org/TVDIF.BNZUX/v3.pdf"
+          "pdf_url": "https://mathpreprints.org/TVDIF.BNZUX/v4.pdf"
         },
         "zenodo": {
-          "version": "MV3",
+          "version": "MV4",
           "doi": "10.5281/zenodo.25361584",
           "record_id": "25453247",
           "url": "https://doi.org/10.5281/zenodo.25361584",
-          "status": "Live (MV3)"
+          "status": "Live (MV4)"
         },
         "github": {
           "repo": "david44hello/paper_bogomolov-conjecture-products-drinfeld-modules",
-          "version": "MV3",
-          "tag": "v3",
+          "version": "MV4",
+          "tag": "v4",
           "url": "https://github.com/david44hello/paper_bogomolov-conjecture-products-drinfeld-modules",
-          "status": "Live (MV3)"
+          "status": "Live (MV4)"
         },
         "hexagon": {
           "id": "2612.03663",
