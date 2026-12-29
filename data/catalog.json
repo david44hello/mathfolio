@@ -1,7 +1,7 @@
 {
   "site_name": "MathPreprints",
   "domain": "mathpreprints.org",
-  "generated_utc": "2026-12-29T02:24:33Z",
+  "generated_utc": "2026-12-29T02:29:49Z",
   "users": [
     {
       "username": "davegoel",
@@ -6055,15 +6055,15 @@
           "earliest_source": "GitHub",
           "date": "2026-12-27",
           "pdf_url": "https://mathpreprints.org/KLMFX.BSDQZ/v1.pdf",
-          "lean4": false,
-          "lean4_status": "none",
-          "lean4_url": "",
+          "lean4": true,
+          "lean4_status": "verified",
+          "lean4_url": "https://github.com/david44hello/paper_lp_subspaces_slicing_constant/tree/v1",
           "note": "",
           "zenodo_record_id": "25686558",
           "zenodo_url": "https://zenodo.org/records/25686558",
           "github_tag": "v1",
           "github_tag_url": "https://github.com/david44hello/paper_lp_subspaces_slicing_constant/tree/v1",
-          "hexagon_status": "NONE",
+          "hexagon_status": "QUEUED",
           "palomar_id": "",
           "platforms": {
             "mathfolio": {
@@ -6091,7 +6091,7 @@
             },
             "hexagon": {
               "present": false,
-              "status": "NONE",
+              "status": "QUEUED",
               "url": "",
               "id": "",
               "version": "",
@@ -6174,17 +6174,17 @@
           "status": ""
         },
         "lean4": {
-          "status": "NONE",
-          "verified": false,
-          "label": "",
-          "summary": "",
-          "url": ""
+          "status": "VERIFIED",
+          "verified": true,
+          "label": "Lean 4",
+          "summary": "Lean 4 verified (4 checked statements)",
+          "url": "https://github.com/david44hello/paper_lp_subspaces_slicing_constant/tree/main/lean"
         },
         "lean": {
-          "status": "NONE",
-          "verified": false,
-          "label": "",
-          "url": ""
+          "status": "VERIFIED",
+          "verified": true,
+          "label": "Lean 4 verified (4 checked statements)",
+          "url": "https://github.com/david44hello/paper_lp_subspaces_slicing_constant/tree/main/lean"
         }
       }
     },
@@ -14864,7 +14864,7 @@
           "earliest_utc_iso": "2026-12-26T11:22:38Z",
           "earliest_source": "GitHub",
           "date": "2026-12-26",
-          "pdf_url": "https://mathpreprints.org/HFJCG.WCVTH/v1.pdf",
+          "pdf_url": "https://zenodo.org/records/25655145/files/radiative_cooling_caps_atmospheric_outflow_v1.pdf",
           "lean4": false,
           "lean4_status": "none",
           "lean4_url": "",
@@ -16623,16 +16623,104 @@
       ],
       "orcid": "0009-0008-7568-1943",
       "title": "Boltzmann's Ergodic Hypothesis Holds for Equal-Sized Hard Balls in Any Roomy Rectangular Box",
-      "abstract": "We prove ergodicity, under a geometric condition, for a gas of N ≥ 2 hard balls of equal radius r and arbitrary positive masses that move in a rectangular container of dimension ν ≥ 2 and collide elastically with each other and with the walls. Each axis of the container is either bounded by two hard walls or periodic, in any combination. We fix the energy, and on the periodic axes we also set the total momentum to zero and factor out common translations. The resulting flow is completely hyperbolic, ergodic, K-mixing and Bernoulli. The condition concerns every system obtained by keeping at least two of the balls and unfolding any subset of the wall axes into periodic ones, including the original system. Its configuration space must have nonempty connected interior, and at each boundary point the inward normals of all active contacts, with balls and with walls, must be positively independent, that is, no nontrivial nonnegative combination of them vanishes. When two balls touch in several ways around the periodic axes, each way counts as a separate contact. The condition holds in every roomy container, by which we mean that every side is longer than 2Nr. For hard walls our starting point is the theorem of Simányi (1999) for two balls of equal mass. A wall reverses one velocity coordinate, which destroys a conserved momentum but adds no dispersing curvature. We unfold the walls and follow the induction that Simányi and his collaborators developed for periodic containers. New ingredients are a signed-graph criterion for the sets of collisions that couple all degrees of freedom; finite Fourier tests for collision avoidance in the presence of center-of-mass drift; a proof that a singular flow-out cannot coincide with a set of exceptional neutral rank, for collision words that start in the first free flight after the singularity, by varying the impact times at fixed endpoint velocities; a divergence estimate that controls visits from the singular sections; and a recurrence argument with a fixed time step that excludes a hypersurface separating two ergodic components.",
+      "abstract": "We prove that equal-sized hard balls, with arbitrary masses, form an ergodic system in every roomy rectangular box. For balls on a torus this is the Boltzmann–Sinai hypothesis, whose proof Simányi completed in 2013. For a rectangular box with hard walls only two balls had been treated (Simányi, 1999), and Szász (2008) listed hard balls in a box as an open problem. Our theorem holds for any number N ≥ 2 of balls of radius r in every dimension at least two, and each axis of the box either ends at two hard walls or is periodic. Roomy means that every side is longer than 2Nr, so that the balls fit in a row with space to spare. At fixed positive energy, with zero total momentum along the periodic axes and with common translations along these axes factored out, the flow is ergodic, completely hyperbolic, K-mixing and Bernoulli. The same conclusions hold in narrower boxes under a weaker geometric condition.",
       "category": "Mathematics",
       "discipline": "Mathematics",
-      "latest_version": "MV2",
-      "version_count": 2,
+      "latest_version": "MV3",
+      "version_count": 3,
       "first_date": "2026-12-26T08:23:57Z",
-      "latest_date": "2026-12-26T18:50:25Z",
+      "latest_date": "2026-12-29T02:22:38Z",
       "published_date": "2026-12-26",
-      "pdf_url": "https://mathpreprints.org/QVVQK.VCQJS/v2.pdf",
+      "pdf_url": "https://mathpreprints.org/QVVQK.VCQJS/v3.pdf",
       "versions": [
+        {
+          "orig_version": "v3",
+          "version": "MV3",
+          "earliest_utc": "2026-12-29 02:22 UTC",
+          "earliest_utc_iso": "2026-12-29T02:22:38Z",
+          "earliest_source": "GitHub",
+          "date": "2026-12-29",
+          "pdf_url": "https://mathpreprints.org/QVVQK.VCQJS/v3.pdf",
+          "lean4": true,
+          "lean4_status": "verified",
+          "lean4_url": "https://github.com/david44hello/paper_hard_balls_rectangular_boxes/tree/v3",
+          "note": "",
+          "zenodo_record_id": "25735686",
+          "zenodo_url": "https://zenodo.org/records/25735686",
+          "github_tag": "v3",
+          "github_tag_url": "https://github.com/david44hello/paper_hard_balls_rectangular_boxes/tree/v3",
+          "hexagon_status": "QUEUED",
+          "palomar_id": "",
+          "platforms": {
+            "mathfolio": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://mathpreprints.org/QVVQK.VCQJS/mv3/",
+              "utc": "2026-12-29 02:25 UTC",
+              "has_pdf": true
+            },
+            "github": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://github.com/david44hello/paper_hard_balls_rectangular_boxes/tree/v3",
+              "tag": "v3",
+              "utc": "2026-12-29 02:22 UTC"
+            },
+            "zenodo": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://zenodo.org/records/25735686",
+              "record_id": "25735686",
+              "doi": "10.5281/zenodo.25735686",
+              "version": "v3",
+              "utc": "2026-12-29 02:25 UTC"
+            },
+            "hexagon": {
+              "present": false,
+              "status": "QUEUED",
+              "url": "https://hexagonmath.org/2612.08820",
+              "id": "2612.08820",
+              "version": "",
+              "utc": ""
+            },
+            "palomar": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "utc": ""
+            }
+          },
+          "version_slug": "mv3",
+          "authors": [
+            {
+              "name": "Dave Goel",
+              "orcid": "0009-0008-7568-1943",
+              "handle": "davegoel"
+            }
+          ],
+          "pdf_sha256": "51f845f03c01b82840f55a94a97067c83c41663d4bd0f32dea16a9570b724256",
+          "pdf_bytes": 869085,
+          "proofs": {
+            "has_proofs": true,
+            "sha256sums_url": "https://mathpreprints.org/QVVQK.VCQJS/proofs/v3/SHA256SUMS.txt",
+            "tsr_url": "https://mathpreprints.org/QVVQK.VCQJS/proofs/v3/ergodicity_hard_balls_rectangular_boxes_v3.pdf.tsr",
+            "tsr_sums_url": "https://mathpreprints.org/QVVQK.VCQJS/proofs/v3/SHA256SUMS.txt.tsr",
+            "ots_url": "https://mathpreprints.org/QVVQK.VCQJS/proofs/v3/ergodicity_hard_balls_rectangular_boxes_v3.pdf.ots",
+            "ots_sums_url": "https://mathpreprints.org/QVVQK.VCQJS/proofs/v3/SHA256SUMS.txt.ots",
+            "proof_doc_url": "https://mathpreprints.org/QVVQK.VCQJS/proofs/v3/TIMESTAMP_PROOF.md",
+            "github_timestamps_url": "https://github.com/david44hello/paper_hard_balls_rectangular_boxes/tree/main/timestamps/v3",
+            "files": [
+              "SHA256SUMS.txt",
+              "SHA256SUMS.txt.ots",
+              "SHA256SUMS.txt.tsr",
+              "TIMESTAMP_PROOF.md",
+              "TIMESTAMP_PROOF.txt",
+              "ergodicity_hard_balls_rectangular_boxes_v3.pdf.ots",
+              "ergodicity_hard_balls_rectangular_boxes_v3.pdf.tsr"
+            ]
+          }
+        },
         {
           "orig_version": "v2",
           "version": "MV2",
@@ -16640,7 +16728,7 @@
           "earliest_utc_iso": "2026-12-26T18:50:25Z",
           "earliest_source": "GitHub",
           "date": "2026-12-26",
-          "pdf_url": "https://mathpreprints.org/QVVQK.VCQJS/v2.pdf",
+          "pdf_url": "https://zenodo.org/records/25665141/files/ergodicity_hard_balls_rectangular_boxes_v2.pdf",
           "lean4": true,
           "lean4_status": "verified",
           "lean4_url": "https://github.com/david44hello/paper_hard_balls_rectangular_boxes/tree/v2",
@@ -16728,7 +16816,7 @@
           "earliest_utc_iso": "2026-12-26T08:23:57Z",
           "earliest_source": "GitHub",
           "date": "2026-12-26",
-          "pdf_url": "https://zenodo.org/records/25651131/files/ergodicity_hard_balls_rectangular_boxes_v1.pdf",
+          "pdf_url": "https://mathpreprints.org/QVVQK.VCQJS/v1.pdf",
           "lean4": false,
           "lean4_status": "none",
           "lean4_url": "",
@@ -16812,24 +16900,24 @@
       ],
       "mirrors": {
         "master": {
-          "version": "MV2",
+          "version": "MV3",
           "url": "https://mathfolio.org/QVVQK.VCQJS",
           "status": "Master",
-          "pdf_url": "https://mathpreprints.org/QVVQK.VCQJS/v2.pdf"
+          "pdf_url": "https://mathpreprints.org/QVVQK.VCQJS/v3.pdf"
         },
         "zenodo": {
-          "version": "MV2",
+          "version": "MV3",
           "doi": "10.5281/zenodo.25651130",
-          "record_id": "25665141",
+          "record_id": "25735686",
           "url": "https://doi.org/10.5281/zenodo.25651130",
-          "status": "Live (MV2)"
+          "status": "Live (MV3)"
         },
         "github": {
           "repo": "david44hello/paper_hard_balls_rectangular_boxes",
-          "version": "MV2",
-          "tag": "v2",
+          "version": "MV3",
+          "tag": "v3",
           "url": "https://github.com/david44hello/paper_hard_balls_rectangular_boxes",
-          "status": "Live (MV2)"
+          "status": "Live (MV3)"
         },
         "hexagon": {
           "id": "2612.08820",
@@ -43665,7 +43753,7 @@
           "earliest_utc_iso": "2026-12-22T05:41:37Z",
           "earliest_source": "Zenodo",
           "date": "2026-12-22",
-          "pdf_url": "https://mathpreprints.org/NDOKJ.UYBPT/v1.pdf",
+          "pdf_url": "https://zenodo.org/records/25514123/files/blackadar_1985_semiprojective_two_sphere_v1.pdf",
           "lean4": false,
           "lean4_status": "none",
           "lean4_url": "",
