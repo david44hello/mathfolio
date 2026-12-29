@@ -1,7 +1,7 @@
 {
   "site_name": "MathPreprints",
   "domain": "mathpreprints.org",
-  "generated_utc": "2026-12-29T09:47:48Z",
+  "generated_utc": "2026-12-29T09:59:05Z",
   "users": [
     {
       "username": "davegoel",
@@ -3591,7 +3591,7 @@
           "earliest_utc_iso": "2026-12-29T03:12:42Z",
           "earliest_source": "GitHub",
           "date": "2026-12-29",
-          "pdf_url": "https://mathpreprints.org/GQHGZ.NHFRC/v1.pdf",
+          "pdf_url": "https://zenodo.org/records/25736539/files/hard_spheres_euler_shocks_v1.pdf",
           "lean4": false,
           "lean4_status": "none",
           "lean4_url": "",
@@ -21776,17 +21776,105 @@
         }
       ],
       "orcid": "0009-0008-7568-1943",
-      "title": "Uniform Stability Decides Which Kähler Classes Carry Weighted Extremal Metrics",
-      "abstract": "We prove, for arbitrary smooth positive weights, that a real Kähler class on a compact connected Kähler manifold of positive dimension contains a weighted extremal metric if and only if it is uniformly stable relative to a fixed maximal compact torus of reduced automorphisms. Stability means that one positive constant bounds the weighted Donaldson–Futaki invariant from below by the reduced norm on all test configurations that are smooth and Kähler, dominate the product, have reduced simple normal crossing central fiber, and carry the action of that torus. The class need not come from a projective embedding, and the manifold may have symmetries. The result includes Calabi's extremal metrics and metrics of constant scalar curvature. We also show that the optimal coercivity coefficient of the weighted Mabuchi functional, for the reduced d₁ distance, is the infimum of the corresponding slope quotients. The main new step is an equivariant approximation. Given an invariant weak geodesic ray from zero, normalized to have zero energy and of finite ordinary Mabuchi slope, we move the mass of its non-Archimedean Monge–Ampère measure to the vertices of one equivariant resolution for each positive integer m. The dual energy gap between the new measure and the potential of the ray is at most (1+H)/m, where H is the entropy of the original measure. One sequence of positively time-rescaled configuration rays then recovers the slopes for all smooth balanced pairs of weights with positive first weight.",
+      "title": "The Uniform Weighted Yau–Tian–Donaldson Conjecture Holds for All Real Kähler Classes on Compact Manifolds",
+      "abstract": "We prove the uniform weighted Yau–Tian–Donaldson conjecture for every real Kähler class on a compact connected Kähler manifold of positive dimension. Earlier results required either a polarized class or no continuous symmetries; we remove both restrictions and allow arbitrary smooth positive weights v, w on the moment polytope. Fix a maximal compact torus T of reduced automorphisms. We show that a real Kähler class admits a (v, w)-extremal metric if and only if a single positive constant bounds the weighted Donaldson–Futaki invariant from below by the reduced d₁-norm, or up to scaling by the reduced J-slope, across all smooth dominating T-equivariant Kähler test configurations with reduced simple normal crossing central fiber. Calabi's extremal metrics appear as a special case, and taking v = 1 with constant scalar average yields the constant scalar curvature criterion without imposing vanishing of the Futaki character in advance. We also identify the reduced-d₁ coercivity threshold with the infimum of these slope quotients over positive-norm configurations. The proof combines equivariant barycentric vertex approximation with complementary-weight transfer.",
       "category": "Mathematics",
       "discipline": "Mathematics",
-      "latest_version": "MV2",
-      "version_count": 2,
+      "latest_version": "MV3",
+      "version_count": 3,
       "first_date": "2026-12-26T06:18:13Z",
-      "latest_date": "2026-12-26T19:00:03Z",
+      "latest_date": "2026-12-29T09:51:45Z",
       "published_date": "2026-12-26",
-      "pdf_url": "https://mathpreprints.org/HVSQF.DQGGK/v2.pdf",
+      "pdf_url": "https://mathpreprints.org/HVSQF.DQGGK/v3.pdf",
       "versions": [
+        {
+          "orig_version": "v3",
+          "version": "MV3",
+          "earliest_utc": "2026-12-29 09:51 UTC",
+          "earliest_utc_iso": "2026-12-29T09:51:45Z",
+          "earliest_source": "GitHub",
+          "date": "2026-12-29",
+          "pdf_url": "https://mathpreprints.org/HVSQF.DQGGK/v3.pdf",
+          "lean4": true,
+          "lean4_status": "verified",
+          "lean4_url": "https://github.com/david44hello/paper_weighted_extremal_metrics_kahler_classes/tree/v3",
+          "note": "",
+          "zenodo_record_id": "25747769",
+          "zenodo_url": "https://zenodo.org/records/25747769",
+          "github_tag": "v3",
+          "github_tag_url": "https://github.com/david44hello/paper_weighted_extremal_metrics_kahler_classes/tree/v3",
+          "hexagon_status": "QUEUED",
+          "palomar_id": "",
+          "platforms": {
+            "mathfolio": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://mathpreprints.org/HVSQF.DQGGK/mv3/",
+              "utc": "2026-12-29 09:55 UTC",
+              "has_pdf": true
+            },
+            "github": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://github.com/david44hello/paper_weighted_extremal_metrics_kahler_classes/tree/v3",
+              "tag": "v3",
+              "utc": "2026-12-29 09:51 UTC"
+            },
+            "zenodo": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://zenodo.org/records/25747769",
+              "record_id": "25747769",
+              "doi": "10.5281/zenodo.25747769",
+              "version": "v3",
+              "utc": "2026-12-29 09:55 UTC"
+            },
+            "hexagon": {
+              "present": false,
+              "status": "QUEUED",
+              "url": "https://hexagonmath.org/2612.08806",
+              "id": "2612.08806",
+              "version": "",
+              "utc": ""
+            },
+            "palomar": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "utc": ""
+            }
+          },
+          "version_slug": "mv3",
+          "authors": [
+            {
+              "name": "Dave Goel",
+              "orcid": "0009-0008-7568-1943",
+              "handle": "davegoel"
+            }
+          ],
+          "pdf_sha256": "d53f0f6c4495153bd24cc92e9f8d9455928aa4575361c90c6f58bc6e398986a8",
+          "pdf_bytes": 764758,
+          "proofs": {
+            "has_proofs": true,
+            "sha256sums_url": "https://mathpreprints.org/HVSQF.DQGGK/proofs/v3/SHA256SUMS.txt",
+            "tsr_url": "https://mathpreprints.org/HVSQF.DQGGK/proofs/v3/weighted_extremal_metrics_kahler_classes_v3.pdf.tsr",
+            "tsr_sums_url": "https://mathpreprints.org/HVSQF.DQGGK/proofs/v3/SHA256SUMS.txt.tsr",
+            "ots_url": "https://mathpreprints.org/HVSQF.DQGGK/proofs/v3/weighted_extremal_metrics_kahler_classes_v3.pdf.ots",
+            "ots_sums_url": "https://mathpreprints.org/HVSQF.DQGGK/proofs/v3/SHA256SUMS.txt.ots",
+            "proof_doc_url": "https://mathpreprints.org/HVSQF.DQGGK/proofs/v3/TIMESTAMP_PROOF.md",
+            "github_timestamps_url": "https://github.com/david44hello/paper_weighted_extremal_metrics_kahler_classes/tree/main/timestamps/v3",
+            "files": [
+              "SHA256SUMS.txt",
+              "SHA256SUMS.txt.ots",
+              "SHA256SUMS.txt.tsr",
+              "TIMESTAMP_PROOF.md",
+              "TIMESTAMP_PROOF.txt",
+              "weighted_extremal_metrics_kahler_classes_v3.pdf.ots",
+              "weighted_extremal_metrics_kahler_classes_v3.pdf.tsr"
+            ]
+          }
+        },
         {
           "orig_version": "v2",
           "version": "MV2",
@@ -21794,7 +21882,7 @@
           "earliest_utc_iso": "2026-12-26T19:00:03Z",
           "earliest_source": "GitHub",
           "date": "2026-12-26",
-          "pdf_url": "https://mathpreprints.org/HVSQF.DQGGK/v2.pdf",
+          "pdf_url": "https://zenodo.org/records/25665584/files/weighted_extremal_metrics_kahler_classes_v2.pdf",
           "lean4": true,
           "lean4_status": "verified",
           "lean4_url": "https://github.com/david44hello/paper_weighted_extremal_metrics_kahler_classes/tree/v2",
@@ -21882,7 +21970,7 @@
           "earliest_utc_iso": "2026-12-26T06:18:13Z",
           "earliest_source": "GitHub",
           "date": "2026-12-26",
-          "pdf_url": "https://zenodo.org/records/25649160/files/weighted_extremal_metrics_kahler_classes_v1.pdf",
+          "pdf_url": "https://mathpreprints.org/HVSQF.DQGGK/v1.pdf",
           "lean4": false,
           "lean4_status": "none",
           "lean4_url": "",
@@ -21966,24 +22054,24 @@
       ],
       "mirrors": {
         "master": {
-          "version": "MV2",
+          "version": "MV3",
           "url": "https://mathfolio.org/HVSQF.DQGGK",
           "status": "Master",
-          "pdf_url": "https://mathpreprints.org/HVSQF.DQGGK/v2.pdf"
+          "pdf_url": "https://mathpreprints.org/HVSQF.DQGGK/v3.pdf"
         },
         "zenodo": {
-          "version": "MV2",
+          "version": "MV3",
           "doi": "10.5281/zenodo.25649159",
-          "record_id": "25665584",
+          "record_id": "25747769",
           "url": "https://doi.org/10.5281/zenodo.25649159",
-          "status": "Live (MV2)"
+          "status": "Live (MV3)"
         },
         "github": {
           "repo": "david44hello/paper_weighted_extremal_metrics_kahler_classes",
-          "version": "MV2",
-          "tag": "v2",
+          "version": "MV3",
+          "tag": "v3",
           "url": "https://github.com/david44hello/paper_weighted_extremal_metrics_kahler_classes",
-          "status": "Live (MV2)"
+          "status": "Live (MV3)"
         },
         "hexagon": {
           "id": "2612.08806",
