@@ -1,7 +1,7 @@
 {
   "site_name": "MathPreprints",
   "domain": "mathpreprints.org",
-  "generated_utc": "2026-12-29T02:29:49Z",
+  "generated_utc": "2026-12-29T02:38:21Z",
   "users": [
     {
       "username": "davegoel",
@@ -1402,9 +1402,9 @@
           "earliest_source": "GitHub",
           "date": "2026-12-28",
           "pdf_url": "https://mathpreprints.org/NKDXF.VJFBR/v1.pdf",
-          "lean4": false,
-          "lean4_status": "none",
-          "lean4_url": "",
+          "lean4": true,
+          "lean4_status": "partial",
+          "lean4_url": "https://github.com/david44hello/paper_ferroelectric_and_flexoelectric_limits/tree/v1",
           "note": "",
           "zenodo_record_id": "25721537",
           "zenodo_url": "https://zenodo.org/records/25721537",
@@ -1521,17 +1521,17 @@
           "status": ""
         },
         "lean4": {
-          "status": "NONE",
+          "status": "PARTIAL",
           "verified": false,
-          "label": "",
-          "summary": "",
-          "url": ""
+          "label": "Lean 4 (partial)",
+          "summary": "Partial Lean 4 companion (selected steps; see paper footnote)",
+          "url": "https://github.com/david44hello/paper_ferroelectric_and_flexoelectric_limits"
         },
         "lean": {
-          "status": "NONE",
+          "status": "PARTIAL",
           "verified": false,
-          "label": "",
-          "url": ""
+          "label": "Partial Lean 4 companion (selected steps; see paper footnote)",
+          "url": "https://github.com/david44hello/paper_ferroelectric_and_flexoelectric_limits"
         }
       }
     },
@@ -16816,7 +16816,7 @@
           "earliest_utc_iso": "2026-12-26T08:23:57Z",
           "earliest_source": "GitHub",
           "date": "2026-12-26",
-          "pdf_url": "https://mathpreprints.org/QVVQK.VCQJS/v1.pdf",
+          "pdf_url": "https://zenodo.org/records/25651131/files/ergodicity_hard_balls_rectangular_boxes_v1.pdf",
           "lean4": false,
           "lean4_status": "none",
           "lean4_url": "",
@@ -19405,17 +19405,89 @@
         }
       ],
       "orcid": "0009-0008-7568-1943",
-      "title": "A Knotted Dent Can Stop Elastic Energy Minimizers from Satisfying the Euler-Lagrange Equation",
-      "abstract": "In nonlinear elasticity the stored energy W(A) tends to infinity as det A → 0⁺, and it has been open whether energy minimizers satisfy the weak form of the equilibrium equations. This is Problem 5 in Ball's list of open problems in elasticity (2002). We answer it in the negative for the pure displacement problem in three dimensions and for a range of stored energies with polynomial growth in A and A⁻¹. The body is diffeomorphic to a ball, but it is not a round ball, and the boundary data are smooth and extend to a diffeomorphism of the closed body onto its image. The examples include isotropic, frame-indifferent and polyconvex stored energies such as W(A) = |A|^p + |cof A|^p + (det A)^(−s) with any p > 3 and 1/(p − 2) ≤ s < p/(p − 2). Minimizers exist, but the Piola-Kirchhoff stress of every minimizer fails to be locally integrable, so for some test functions the integral in the weak equation does not exist as a finite Lebesgue integral. The Jacobian of a minimizer is not bounded away from zero, which answers Problem 6 of the same list in the negative, and no homeomorphism has energy close to the minimum. For 1 ≤ s < p/(p − 2) and bodies of the same kind, the infimum of the energy over Lipschitz deformations is strictly larger than the minimum, although all deformations of finite energy are continuous. The body is a ball with a knotted dent that almost closes up, and the boundary data untie the knot.",
+      "title": "Ball's (2002) Elasticity Problems 5 and 6: 3D Minimizers Need Not Satisfy the Euler–Lagrange Equation",
+      "abstract": "In three-dimensional nonlinear elasticity, the stored energy W(A) blows up as det A → 0⁺ for 3×3 deformation gradients A, which can block the standard additive-variation argument. Problems 5 and 6 of Ball's list of open problems in elasticity (2002) ask whether energy minimizers satisfy the weak Euler–Lagrange equation and have Jacobian bounded away from zero. We answer both questions in the negative for the pure displacement problem on smooth domains that are diffeomorphic to a ball, though not round balls, with smooth boundary data extending to an orientation-preserving diffeomorphism. The examples cover a class of polyconvex stored energies with polynomial and inverse-determinant growth and stress-coercivity bounds, including the isotropic, frame-indifferent energies W(A) = |A|^p + |cof A|^p + (det A)^(−s) for p > 3 and 1/(p − 2) ≤ s < p/(p − 2), with W = ∞ for det A ≤ 0. Minimizers exist, but the Piola–Kirchhoff stress of every minimizer is not locally integrable, so for each minimizer there is a smooth compactly supported test field whose Euler–Lagrange integral does not exist as a finite Lebesgue integral. Every minimizer also has Jacobian essential infimum zero and has energy strictly below that of every admissible homeomorphism. For 1 ≤ s < p/(p − 2), the same bodies give a strict Lavrentiev gap between continuous finite-energy and Lipschitz admissible deformations. The body is a ball with a knotted dent that almost closes up, and the boundary data untie the knot.",
       "category": "Mathematics",
       "discipline": "Mathematics",
-      "latest_version": "MV2",
-      "version_count": 2,
+      "latest_version": "MV3",
+      "version_count": 3,
       "first_date": "2026-12-26T04:10:54Z",
-      "latest_date": "2026-12-26T10:04:40Z",
+      "latest_date": "2026-12-29T02:32:05Z",
       "published_date": "2026-12-26",
-      "pdf_url": "https://mathpreprints.org/TCJXW.DVLGB/v2.pdf",
+      "pdf_url": "https://mathpreprints.org/TCJXW.DVLGB/v3.pdf",
       "versions": [
+        {
+          "orig_version": "v3",
+          "version": "MV3",
+          "earliest_utc": "2026-12-29 02:32 UTC",
+          "earliest_utc_iso": "2026-12-29T02:32:05Z",
+          "earliest_source": "GitHub",
+          "date": "2026-12-29",
+          "pdf_url": "https://mathpreprints.org/TCJXW.DVLGB/v3.pdf",
+          "lean4": true,
+          "lean4_status": "verified",
+          "lean4_url": "https://github.com/david44hello/paper_elastic_minimizers_euler_lagrange/tree/v3",
+          "note": "",
+          "zenodo_record_id": "25735807",
+          "zenodo_url": "https://zenodo.org/records/25735807",
+          "github_tag": "v3",
+          "github_tag_url": "https://github.com/david44hello/paper_elastic_minimizers_euler_lagrange/tree/v3",
+          "hexagon_status": "QUEUED",
+          "palomar_id": "",
+          "platforms": {
+            "mathfolio": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://mathpreprints.org/TCJXW.DVLGB/mv3/",
+              "utc": "2026-12-29 02:35 UTC",
+              "has_pdf": true
+            },
+            "github": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://github.com/david44hello/paper_elastic_minimizers_euler_lagrange/tree/v3",
+              "tag": "v3",
+              "utc": "2026-12-29 02:32 UTC"
+            },
+            "zenodo": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://zenodo.org/records/25735807",
+              "record_id": "25735807",
+              "doi": "10.5281/zenodo.25735807",
+              "version": "v3",
+              "utc": "2026-12-29 02:35 UTC"
+            },
+            "hexagon": {
+              "present": false,
+              "status": "QUEUED",
+              "url": "https://hexagonmath.org/2612.08329",
+              "id": "2612.08329",
+              "version": "",
+              "utc": ""
+            },
+            "palomar": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "utc": ""
+            }
+          },
+          "version_slug": "mv3",
+          "authors": [
+            {
+              "name": "Dave Goel",
+              "orcid": "0009-0008-7568-1943",
+              "handle": "davegoel"
+            }
+          ],
+          "pdf_sha256": "12bde6318739f98271e1471fc7226480729f8db9fb93ba6883e466210a751935",
+          "pdf_bytes": 634076,
+          "proofs": {
+            "has_proofs": false
+          }
+        },
         {
           "orig_version": "v2",
           "version": "MV2",
@@ -19423,7 +19495,7 @@
           "earliest_utc_iso": "2026-12-26T10:04:40Z",
           "earliest_source": "GitHub",
           "date": "2026-12-26",
-          "pdf_url": "https://mathpreprints.org/TCJXW.DVLGB/v2.pdf",
+          "pdf_url": "https://zenodo.org/records/25653317/files/elastic_minimizers_euler_lagrange_v2.pdf",
           "lean4": true,
           "lean4_status": "verified",
           "lean4_url": "https://github.com/david44hello/paper_elastic_minimizers_euler_lagrange/tree/v2",
@@ -19511,7 +19583,7 @@
           "earliest_utc_iso": "2026-12-26T04:10:54Z",
           "earliest_source": "GitHub",
           "date": "2026-12-26",
-          "pdf_url": "https://zenodo.org/records/25646632/files/elastic_minimizers_euler_lagrange_v1.pdf",
+          "pdf_url": "https://mathpreprints.org/TCJXW.DVLGB/v1.pdf",
           "lean4": false,
           "lean4_status": "none",
           "lean4_url": "",
@@ -19595,24 +19667,24 @@
       ],
       "mirrors": {
         "master": {
-          "version": "MV2",
+          "version": "MV3",
           "url": "https://mathfolio.org/TCJXW.DVLGB",
           "status": "Master",
-          "pdf_url": "https://mathpreprints.org/TCJXW.DVLGB/v2.pdf"
+          "pdf_url": "https://mathpreprints.org/TCJXW.DVLGB/v3.pdf"
         },
         "zenodo": {
-          "version": "MV2",
+          "version": "MV3",
           "doi": "10.5281/zenodo.25646631",
-          "record_id": "25653317",
+          "record_id": "25735807",
           "url": "https://doi.org/10.5281/zenodo.25646631",
-          "status": "Live (MV2)"
+          "status": "Live (MV3)"
         },
         "github": {
           "repo": "david44hello/paper_elastic_minimizers_euler_lagrange",
-          "version": "MV2",
-          "tag": "v2",
+          "version": "MV3",
+          "tag": "v3",
           "url": "https://github.com/david44hello/paper_elastic_minimizers_euler_lagrange",
-          "status": "Live (MV2)"
+          "status": "Live (MV3)"
         },
         "hexagon": {
           "id": "2612.08329",
@@ -22023,17 +22095,105 @@
         }
       ],
       "orcid": "0009-0008-7568-1943",
-      "title": "Causality and Passivity Cap Total Far-Field Thermal Radiation Below 4.39 Times the Bounding-Sphere Blackbody Limit",
-      "abstract": "The Stefan–Boltzmann law caps the total thermal power radiated by a macroscopic body of convex surface area A at temperature T by σ A T⁴, but it fails for wavelength-scale and subwavelength bodies, where resonant multipoles exceed geometric cross sections and earlier single-frequency analyses concluded that finite passive bodies admit no material-independent upper bound on far-field thermal emission. We prove that relativistic causality and electromagnetic passivity alone impose an exact, material-independent, universal ceiling on the total broadband thermal radiation power emitted into vacuum by any passive, causal, linear, time-invariant three-dimensional body enclosed in a sphere of radius R at uniform temperature T, regardless of spatial inhomogeneity, anisotropy, magnetism, nonlocality, nanostructuring, or nonreciprocity. Using a hybrid vector-spherical-harmonic immittance formulation and a Cayley-transform reflection operator, we prove an exact nonlinear Herglotz–Kramers–Kronig sum rule for every multipole channel α = (ℓ, m, p) (ℓ ≥ 1, p ∈ {TM, TE}), ∫₀^∞ |h_ℓ^(1)(x)|² (1 - √(1 - e_α(x))) dx ≤ π/ℓ (x = ωR/c), together with the identical bound for absorptivity a_α(x) without assuming reciprocity, and a strictly tighter full-wave bound ≤ π/(2ℓ+1) on every TE channel of any non-bianisotropic, non-magnetic (μ ≡ μ₀) passive body with (1/2)(ε(s) + ε(s)ᵀ) ≽ I on s > 0; both constants are analytically sharp as boundary-port limits. Exact convex optimization against the Planck spectrum proves a universal finite-size Stefan–Boltzmann law P_rad(T) ≤ 4π R² σ T⁴ Ψ(ξ) in the single dimensionless variable ξ = R k_B T / (ħ c) ∈ (0, ∞). The universal function Ψ(ξ) establishes: (i) a global super-Planckian ceiling Ψ_gen(ξ) ≤ Ψ_max^gen ≈ 4.389 (≤ 4.39) for general passive bodies and Ψ_{μ=1}(ξ) ≤ Ψ_max^{μ=1} ≈ 3.154 (≤ 3.16) for such non-magnetic bodies (tightening to ≤ 4.03 and ≤ 2.71, respectively, for spatially causal non-bianisotropic bodies with relativistic front speed ≤ c and electrically/magnetically passive response (1/2)(ε(s)+ε(s)ᵀ) ≽ I, (1/2)(μ(s)+μ(s)ᵀ) ≽ I on s > 0), refuting unbounded broadband far-field thermal emission; (ii) an exact subwavelength R³ T⁵ law...",
+      "title": "No Passive Body Radiates More Than 4.39 Times as Much as Its Enclosing Blackbody Sphere",
+      "abstract": "The Stefan–Boltzmann law limits the heat that a body much larger than the thermal wavelength can radiate. Smaller bodies can radiate more than a blackbody of their size, and it was open whether a single limit holds for every size and every material. We prove that one does. Whatever its material, a linear, time-invariant, causal and passive body at uniform temperature radiates into empty space at most 4.39 times as much power as an enclosing black sphere at the same temperature. The limit is a universal function of the radius of this sphere in units of the thermal wavelength, and 4.39 is its computed maximum. If no signal in the body travels faster than light, as in every real body, the number drops to 4.03. For small bodies the limit becomes proportional to the radius, like the one that Purcell found in 1969 for small non-magnetic grains. For large bodies it tends to 1, the value of the Stefan–Boltzmann law. The proof uses causality, which ties the emission at one frequency to the emission at all others, separately for each multipole.",
       "category": "Statistical Mechanics / Nonequilibrium Thermodynamics / Quantum Optics",
       "discipline": "Physics & Science",
-      "latest_version": "MV2",
-      "version_count": 2,
+      "latest_version": "MV3",
+      "version_count": 3,
       "first_date": "2026-12-26T01:19:23Z",
-      "latest_date": "2026-12-26T09:44:25Z",
+      "latest_date": "2026-12-29T02:33:02Z",
       "published_date": "2026-12-26",
-      "pdf_url": "https://mathpreprints.org/VMGFP.XKFXJ/v2.pdf",
+      "pdf_url": "https://mathpreprints.org/VMGFP.XKFXJ/v3.pdf",
       "versions": [
+        {
+          "orig_version": "v3",
+          "version": "MV3",
+          "earliest_utc": "2026-12-29 02:33 UTC",
+          "earliest_utc_iso": "2026-12-29T02:33:02Z",
+          "earliest_source": "GitHub",
+          "date": "2026-12-29",
+          "pdf_url": "https://mathpreprints.org/VMGFP.XKFXJ/v3.pdf",
+          "lean4": true,
+          "lean4_status": "verified",
+          "lean4_url": "https://github.com/david44hello/paper_finite_stefan_boltzmann/tree/v3",
+          "note": "",
+          "zenodo_record_id": "25735898",
+          "zenodo_url": "https://zenodo.org/records/25735898",
+          "github_tag": "v3",
+          "github_tag_url": "https://github.com/david44hello/paper_finite_stefan_boltzmann/tree/v3",
+          "hexagon_status": "QUEUED",
+          "palomar_id": "",
+          "platforms": {
+            "mathfolio": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://mathpreprints.org/VMGFP.XKFXJ/mv3/",
+              "utc": "2026-12-29 02:35 UTC",
+              "has_pdf": true
+            },
+            "github": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://github.com/david44hello/paper_finite_stefan_boltzmann/tree/v3",
+              "tag": "v3",
+              "utc": "2026-12-29 02:33 UTC"
+            },
+            "zenodo": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://zenodo.org/records/25735898",
+              "record_id": "25735898",
+              "doi": "10.5281/zenodo.25735898",
+              "version": "v3",
+              "utc": "2026-12-29 02:35 UTC"
+            },
+            "hexagon": {
+              "present": false,
+              "status": "QUEUED",
+              "url": "https://hexagonmath.org/2612.08335",
+              "id": "2612.08335",
+              "version": "",
+              "utc": ""
+            },
+            "palomar": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "utc": ""
+            }
+          },
+          "version_slug": "mv3",
+          "authors": [
+            {
+              "name": "Dave Goel",
+              "orcid": "0009-0008-7568-1943",
+              "handle": "davegoel"
+            }
+          ],
+          "pdf_sha256": "cdd529b0af42b7660d2b44f54409e765ee222899c61e250bb4587fbe7d1c6d79",
+          "pdf_bytes": 1662274,
+          "proofs": {
+            "has_proofs": true,
+            "sha256sums_url": "https://mathpreprints.org/VMGFP.XKFXJ/proofs/v3/SHA256SUMS.txt",
+            "tsr_url": "https://mathpreprints.org/VMGFP.XKFXJ/proofs/v3/finite_stefan_boltzmann_law_v3.pdf.tsr",
+            "tsr_sums_url": "https://mathpreprints.org/VMGFP.XKFXJ/proofs/v3/SHA256SUMS.txt.tsr",
+            "ots_url": "https://mathpreprints.org/VMGFP.XKFXJ/proofs/v3/finite_stefan_boltzmann_law_v3.pdf.ots",
+            "ots_sums_url": "https://mathpreprints.org/VMGFP.XKFXJ/proofs/v3/SHA256SUMS.txt.ots",
+            "proof_doc_url": "https://mathpreprints.org/VMGFP.XKFXJ/proofs/v3/TIMESTAMP_PROOF.md",
+            "github_timestamps_url": "https://github.com/david44hello/paper_finite_stefan_boltzmann/tree/main/timestamps/v3",
+            "files": [
+              "SHA256SUMS.txt",
+              "SHA256SUMS.txt.ots",
+              "SHA256SUMS.txt.tsr",
+              "TIMESTAMP_PROOF.md",
+              "TIMESTAMP_PROOF.txt",
+              "finite_stefan_boltzmann_law_v3.pdf.ots",
+              "finite_stefan_boltzmann_law_v3.pdf.tsr"
+            ]
+          }
+        },
         {
           "orig_version": "v2",
           "version": "MV2",
@@ -22041,7 +22201,7 @@
           "earliest_utc_iso": "2026-12-26T09:44:25Z",
           "earliest_source": "GitHub",
           "date": "2026-12-26",
-          "pdf_url": "https://mathpreprints.org/VMGFP.XKFXJ/v2.pdf",
+          "pdf_url": "https://zenodo.org/records/25651595/files/finite_stefan_boltzmann_law_v2.pdf",
           "lean4": true,
           "lean4_status": "verified",
           "lean4_url": "https://github.com/david44hello/paper_finite_stefan_boltzmann/tree/v2",
@@ -22129,7 +22289,7 @@
           "earliest_utc_iso": "2026-12-26T01:19:23Z",
           "earliest_source": "GitHub",
           "date": "2026-12-26",
-          "pdf_url": "https://zenodo.org/records/25644381/files/finite_stefan_boltzmann_law.pdf",
+          "pdf_url": "https://mathpreprints.org/VMGFP.XKFXJ/v1.pdf",
           "lean4": false,
           "lean4_status": "none",
           "lean4_url": "",
@@ -22213,24 +22373,24 @@
       ],
       "mirrors": {
         "master": {
-          "version": "MV2",
+          "version": "MV3",
           "url": "https://mathfolio.org/VMGFP.XKFXJ",
           "status": "Master",
-          "pdf_url": "https://mathpreprints.org/VMGFP.XKFXJ/v2.pdf"
+          "pdf_url": "https://mathpreprints.org/VMGFP.XKFXJ/v3.pdf"
         },
         "zenodo": {
-          "version": "MV2",
+          "version": "MV3",
           "doi": "10.5281/zenodo.25644380",
-          "record_id": "25651595",
+          "record_id": "25735898",
           "url": "https://doi.org/10.5281/zenodo.25644380",
-          "status": "Live (MV2)"
+          "status": "Live (MV3)"
         },
         "github": {
           "repo": "david44hello/paper_finite_stefan_boltzmann",
-          "version": "MV2",
-          "tag": "v2",
+          "version": "MV3",
+          "tag": "v3",
           "url": "https://github.com/david44hello/paper_finite_stefan_boltzmann",
-          "status": "Live (MV2)"
+          "status": "Live (MV3)"
         },
         "hexagon": {
           "id": "2612.08335",
@@ -36645,7 +36805,7 @@
           "zenodo_url": "https://zenodo.org/records/25713370",
           "github_tag": "v2",
           "github_tag_url": "https://github.com/david44hello/paper_round-hole-drops-hubbard-model/tree/v2",
-          "hexagon_status": "MODERATION",
+          "hexagon_status": "LIVE",
           "palomar_id": "",
           "platforms": {
             "mathfolio": {
@@ -36672,12 +36832,12 @@
               "utc": "2026-12-28 13:55 UTC"
             },
             "hexagon": {
-              "present": false,
-              "status": "MODERATION",
-              "url": "",
-              "id": "",
+              "present": true,
+              "status": "LIVE",
+              "url": "https://hexagonmath.org/2612.10813",
+              "id": "2612.10813",
               "version": "",
-              "utc": ""
+              "utc": "2026-12-29 02:16 UTC"
             },
             "palomar": {
               "present": false,
@@ -36828,10 +36988,10 @@
           "status": "Live (MV2)"
         },
         "hexagon": {
-          "id": "",
-          "version": "",
-          "url": "",
-          "status": "Not on Hexagon"
+          "id": "2612.10813",
+          "version": "MV2",
+          "url": "https://hexagonmath.org/2612.10813",
+          "status": "Live (MV2)"
         },
         "palomar": {
           "id": "",
@@ -75422,7 +75582,7 @@
           "zenodo_url": "https://zenodo.org/records/25680637",
           "github_tag": "v2",
           "github_tag_url": "https://github.com/david44hello/paper_siegel-weight-k-2/tree/v2",
-          "hexagon_status": "NONE",
+          "hexagon_status": "QUEUED",
           "palomar_id": "",
           "platforms": {
             "mathfolio": {
@@ -75450,7 +75610,7 @@
             },
             "hexagon": {
               "present": false,
-              "status": "NONE",
+              "status": "QUEUED",
               "url": "",
               "id": "",
               "version": "",
