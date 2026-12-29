@@ -1,7 +1,7 @@
 {
   "site_name": "MathPreprints",
   "domain": "mathpreprints.org",
-  "generated_utc": "2026-12-29T10:47:26Z",
+  "generated_utc": "2026-12-29T10:53:37Z",
   "users": [
     {
       "username": "davegoel",
@@ -15353,17 +15353,105 @@
         }
       ],
       "orcid": "0009-0008-7568-1943",
-      "title": "The Cube Locally Maximizes the Isotropic Constant among Origin-Symmetric Convex Bodies",
-      "abstract": "The sharp slicing conjecture states that no origin-symmetric convex body has a larger isotropic constant than the cube, that is, L_K ≤ 1/√12. We prove that in every dimension n ≥ 2 the cube is a strict local maximizer, up to invertible linear maps: every such body K ⊂ ℝ^n at Banach–Mazur distance at most 1 + 10^(−6)/n from the cube satisfies this bound, with equality exactly when K is a parallelepiped. No assumption on the faces of K is needed. The entropy form of the conjecture states that the gap G(X) = 2h(X) − n log 12 − log det Cov(X) is never negative for random vectors X in ℝ^n with an even log-concave density, where h is the differential entropy. For the uniform law on K the gap is −2n log(√12 L_K). We prove G(X) ≥ 0 whenever two superlevel sets of the density are close enough, in an explicit sense, to one common cube. In each fixed dimension this covers all even log-concave laws with densities in a weak neighborhood of the uniform law on any centered parallelepiped. In both results the gap is at least an absolute positive constant times the total variation distance d from the law to the uniform laws on centered parallelepipeds. Conversely, G(X) ≤ 12nd for every even log-concave law with a density and d ≤ 1/(6n). Cutting off the corners of the cube shows that the first power of d is optimal in both bounds and a factor of order n is necessary in the second. For even log-concave densities with identity covariance and 0 < d < 1/(64n²), the squared quadratic Wasserstein distance to the nearest rotated cube with identity covariance is at most C d^(1 + 2/n) if n ≥ 3 and C d² log(e + 1/d) if n = 2, with an absolute constant C. In a smaller total variation neighborhood the same bounds hold with G(X) in place of d. These rates are sharp in each fixed dimension. Both conjectures remain open in general. Lean source link (when available): https://github.com/david44hello/paper_cube_local_maximizer_isotropic_constant/tree/main/lean This work was done with the assistance of AI tools under the author's supervision and steer; the author takes full responsibility for all contents (with machine-checked Lean 4 proofs linked where applicable).",
+      "title": "The Sharp Slicing Conjecture for Symmetric Convex Bodies Holds Near the Cube in Every Dimension",
+      "abstract": "The sharp slicing conjecture for symmetric bodies states that the cube has the largest isotropic constant among all origin-symmetric convex bodies in ℝ^n. We prove that in every dimension n ≥ 2 the cube is a strict local maximizer, up to invertible linear maps, among all such bodies within Banach–Mazur distance 1 + 10^(−6)/n of it. The entropy form of the conjecture states that among all even log-concave densities with a given covariance matrix the uniform density on a centered parallelepiped has the smallest entropy. In each fixed dimension n ≥ 2 we prove this for all such densities close enough to one of these uniform densities. In both cases the entropy (for a body, that of its uniform density) exceeds the conjectured minimum by at least an absolute positive constant times the total variation distance to the set of uniform densities on centered parallelepipeds, and this linear rate is optimal. For such densities with identity covariance we also bound the quadratic transport distance to the nearest rotated cube, at a rate that is sharp in each fixed dimension. Both conjectures remain open in general. Lean source link (when available): https://github.com/david44hello/paper_cube_local_maximizer_isotropic_constant/tree/main/lean This work was done with the assistance of AI tools under the author's supervision and steer; the author takes full responsibility for all contents (with machine-checked Lean 4 proofs linked where applicable).",
       "category": "Mathematics",
       "discipline": "Mathematics",
-      "latest_version": "MV2",
-      "version_count": 2,
+      "latest_version": "MV3",
+      "version_count": 3,
       "first_date": "2026-12-26T23:36:53Z",
-      "latest_date": "2026-12-27T18:57:17Z",
+      "latest_date": "2026-12-29T10:42:06Z",
       "published_date": "2026-12-26",
-      "pdf_url": "https://mathpreprints.org/BCZCM.CQVCS/v2.pdf",
+      "pdf_url": "https://mathpreprints.org/BCZCM.CQVCS/v3.pdf",
       "versions": [
+        {
+          "orig_version": "v3",
+          "version": "MV3",
+          "earliest_utc": "2026-12-29 10:42 UTC",
+          "earliest_utc_iso": "2026-12-29T10:42:06Z",
+          "earliest_source": "GitHub",
+          "date": "2026-12-29",
+          "pdf_url": "https://mathpreprints.org/BCZCM.CQVCS/v3.pdf",
+          "lean4": true,
+          "lean4_status": "verified",
+          "lean4_url": "https://github.com/david44hello/paper_cube_local_maximizer_isotropic_constant/tree/v3",
+          "note": "",
+          "zenodo_record_id": "25748298",
+          "zenodo_url": "https://zenodo.org/records/25748298",
+          "github_tag": "v3",
+          "github_tag_url": "https://github.com/david44hello/paper_cube_local_maximizer_isotropic_constant/tree/v3",
+          "hexagon_status": "QUEUED",
+          "palomar_id": "",
+          "platforms": {
+            "mathfolio": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://mathpreprints.org/BCZCM.CQVCS/mv3/",
+              "utc": "2026-12-29 10:50 UTC",
+              "has_pdf": true
+            },
+            "github": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://github.com/david44hello/paper_cube_local_maximizer_isotropic_constant/tree/v3",
+              "tag": "v3",
+              "utc": "2026-12-29 10:42 UTC"
+            },
+            "zenodo": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://zenodo.org/records/25748298",
+              "record_id": "25748298",
+              "doi": "10.5281/zenodo.25748298",
+              "version": "v3",
+              "utc": "2026-12-29 10:50 UTC"
+            },
+            "hexagon": {
+              "present": false,
+              "status": "QUEUED",
+              "url": "https://hexagonmath.org/2612.09853",
+              "id": "2612.09853",
+              "version": "",
+              "utc": ""
+            },
+            "palomar": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "utc": ""
+            }
+          },
+          "version_slug": "mv3",
+          "authors": [
+            {
+              "name": "Dave Goel",
+              "orcid": "0009-0008-7568-1943",
+              "handle": "davegoel"
+            }
+          ],
+          "pdf_sha256": "ee4a8fdf8a5102a3d65d84ba5d9859d82147d6caf58083d055ed0fb51e4b9be4",
+          "pdf_bytes": 539983,
+          "proofs": {
+            "has_proofs": true,
+            "sha256sums_url": "https://mathpreprints.org/BCZCM.CQVCS/proofs/v3/SHA256SUMS.txt",
+            "tsr_url": "https://mathpreprints.org/BCZCM.CQVCS/proofs/v3/cube_local_maximizer_isotropic_constant_v3.pdf.tsr",
+            "tsr_sums_url": "https://mathpreprints.org/BCZCM.CQVCS/proofs/v3/SHA256SUMS.txt.tsr",
+            "ots_url": "https://mathpreprints.org/BCZCM.CQVCS/proofs/v3/cube_local_maximizer_isotropic_constant_v3.pdf.ots",
+            "ots_sums_url": "https://mathpreprints.org/BCZCM.CQVCS/proofs/v3/SHA256SUMS.txt.ots",
+            "proof_doc_url": "https://mathpreprints.org/BCZCM.CQVCS/proofs/v3/TIMESTAMP_PROOF.md",
+            "github_timestamps_url": "https://github.com/david44hello/paper_cube_local_maximizer_isotropic_constant/tree/main/timestamps/v3",
+            "files": [
+              "SHA256SUMS.txt",
+              "SHA256SUMS.txt.ots",
+              "SHA256SUMS.txt.tsr",
+              "TIMESTAMP_PROOF.md",
+              "TIMESTAMP_PROOF.txt",
+              "cube_local_maximizer_isotropic_constant_v3.pdf.ots",
+              "cube_local_maximizer_isotropic_constant_v3.pdf.tsr"
+            ]
+          }
+        },
         {
           "orig_version": "v2",
           "version": "MV2",
@@ -15371,7 +15459,7 @@
           "earliest_utc_iso": "2026-12-27T18:57:17Z",
           "earliest_source": "GitHub",
           "date": "2026-12-27",
-          "pdf_url": "https://mathpreprints.org/BCZCM.CQVCS/v2.pdf",
+          "pdf_url": "https://zenodo.org/records/25695233/files/cube_local_maximizer_isotropic_constant_v2.pdf",
           "lean4": true,
           "lean4_status": "verified",
           "lean4_url": "https://github.com/david44hello/paper_cube_local_maximizer_isotropic_constant/tree/v2",
@@ -15459,7 +15547,7 @@
           "earliest_utc_iso": "2026-12-26T23:36:53Z",
           "earliest_source": "GitHub",
           "date": "2026-12-26",
-          "pdf_url": "https://zenodo.org/records/25671062/files/cube_local_maximizer_isotropic_constant_v1.pdf",
+          "pdf_url": "https://mathpreprints.org/BCZCM.CQVCS/v1.pdf",
           "lean4": false,
           "lean4_status": "none",
           "lean4_url": "",
@@ -15543,24 +15631,24 @@
       ],
       "mirrors": {
         "master": {
-          "version": "MV2",
+          "version": "MV3",
           "url": "https://mathfolio.org/BCZCM.CQVCS",
           "status": "Master",
-          "pdf_url": "https://mathpreprints.org/BCZCM.CQVCS/v2.pdf"
+          "pdf_url": "https://mathpreprints.org/BCZCM.CQVCS/v3.pdf"
         },
         "zenodo": {
-          "version": "MV2",
+          "version": "MV3",
           "doi": "10.5281/zenodo.25671061",
-          "record_id": "25695233",
+          "record_id": "25748298",
           "url": "https://doi.org/10.5281/zenodo.25671061",
-          "status": "Live (MV2)"
+          "status": "Live (MV3)"
         },
         "github": {
           "repo": "david44hello/paper_cube_local_maximizer_isotropic_constant",
-          "version": "MV2",
-          "tag": "v2",
+          "version": "MV3",
+          "tag": "v3",
           "url": "https://github.com/david44hello/paper_cube_local_maximizer_isotropic_constant",
-          "status": "Live (MV2)"
+          "status": "Live (MV3)"
         },
         "hexagon": {
           "id": "2612.09853",
