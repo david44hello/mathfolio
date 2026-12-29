@@ -1,7 +1,7 @@
 {
   "site_name": "MathPreprints",
   "domain": "mathpreprints.org",
-  "generated_utc": "2026-12-29T08:16:42Z",
+  "generated_utc": "2026-12-29T08:48:19Z",
   "users": [
     {
       "username": "davegoel",
@@ -1721,9 +1721,9 @@
           "earliest_source": "GitHub",
           "date": "2026-12-29",
           "pdf_url": "https://mathpreprints.org/HDLDG.RMTCS/v1.pdf",
-          "lean4": false,
-          "lean4_status": "none",
-          "lean4_url": "",
+          "lean4": true,
+          "lean4_status": "partial",
+          "lean4_url": "https://github.com/david44hello/paper_stellarator_bootstrap_confinement_laws/tree/main/lean",
           "note": "",
           "zenodo_record_id": "25737281",
           "zenodo_url": "https://zenodo.org/records/25737281",
@@ -1840,17 +1840,17 @@
           "status": ""
         },
         "lean4": {
-          "status": "NONE",
+          "status": "PARTIAL",
           "verified": false,
-          "label": "",
-          "summary": "",
-          "url": ""
+          "label": "Lean 4 (partial)",
+          "summary": "Partial Lean 4 companion (selected steps; see paper footnote)",
+          "url": "https://github.com/david44hello/paper_stellarator_bootstrap_confinement_laws/tree/main/lean"
         },
         "lean": {
-          "status": "NONE",
+          "status": "PARTIAL",
           "verified": false,
-          "label": "",
-          "url": ""
+          "label": "Partial Lean 4 companion (selected steps; see paper footnote)",
+          "url": "https://github.com/david44hello/paper_stellarator_bootstrap_confinement_laws/tree/main/lean"
         }
       }
     },
@@ -1886,15 +1886,15 @@
           "earliest_source": "GitHub",
           "date": "2026-12-29",
           "pdf_url": "https://mathpreprints.org/XVTTN.VMQVP/v1.pdf",
-          "lean4": false,
-          "lean4_status": "none",
-          "lean4_url": "",
+          "lean4": true,
+          "lean4_status": "verified",
+          "lean4_url": "https://github.com/david44hello/paper_critical_heat_changing_shapes/tree/v1",
           "note": "",
           "zenodo_record_id": "25737133",
           "zenodo_url": "https://zenodo.org/records/25737133",
           "github_tag": "v1",
           "github_tag_url": "https://github.com/david44hello/paper_critical_heat_changing_shapes/tree/v1",
-          "hexagon_status": "NONE",
+          "hexagon_status": "QUEUED",
           "palomar_id": "",
           "platforms": {
             "mathfolio": {
@@ -1922,7 +1922,7 @@
             },
             "hexagon": {
               "present": false,
-              "status": "NONE",
+              "status": "QUEUED",
               "url": "",
               "id": "",
               "version": "",
@@ -2005,17 +2005,17 @@
           "status": ""
         },
         "lean4": {
-          "status": "NONE",
-          "verified": false,
-          "label": "",
-          "summary": "",
-          "url": ""
+          "status": "VERIFIED",
+          "verified": true,
+          "label": "Lean 4",
+          "summary": "Lean 4 verified (1 checked statements)",
+          "url": "https://github.com/david44hello/paper_critical_heat_changing_shapes/tree/main/lean"
         },
         "lean": {
-          "status": "NONE",
-          "verified": false,
-          "label": "",
-          "url": ""
+          "status": "VERIFIED",
+          "verified": true,
+          "label": "Lean 4 verified (1 checked statements)",
+          "url": "https://github.com/david44hello/paper_critical_heat_changing_shapes/tree/main/lean"
         }
       }
     },
@@ -3624,15 +3624,15 @@
           "earliest_source": "GitHub",
           "date": "2026-12-28",
           "pdf_url": "https://mathpreprints.org/HXXWC.KZGDH/v1.pdf",
-          "lean4": false,
-          "lean4_status": "none",
-          "lean4_url": "",
+          "lean4": true,
+          "lean4_status": "verified",
+          "lean4_url": "https://github.com/david44hello/paper_hadwiger_illumination_few_level_polytopes/tree/v1",
           "note": "",
           "zenodo_record_id": "25725045",
           "zenodo_url": "https://zenodo.org/records/25725045",
           "github_tag": "v1",
           "github_tag_url": "https://github.com/david44hello/paper_hadwiger_illumination_few_level_polytopes/tree/v1",
-          "hexagon_status": "NONE",
+          "hexagon_status": "QUEUED",
           "palomar_id": "",
           "platforms": {
             "mathfolio": {
@@ -3660,7 +3660,7 @@
             },
             "hexagon": {
               "present": false,
-              "status": "NONE",
+              "status": "QUEUED",
               "url": "",
               "id": "",
               "version": "",
@@ -3743,17 +3743,17 @@
           "status": ""
         },
         "lean4": {
-          "status": "NONE",
-          "verified": false,
-          "label": "",
-          "summary": "",
-          "url": ""
+          "status": "VERIFIED",
+          "verified": true,
+          "label": "Lean 4",
+          "summary": "Lean 4 verified (18 checked statements)",
+          "url": "https://github.com/david44hello/paper_hadwiger_illumination_few_level_polytopes/tree/main/lean"
         },
         "lean": {
-          "status": "NONE",
-          "verified": false,
-          "label": "",
-          "url": ""
+          "status": "VERIFIED",
+          "verified": true,
+          "label": "Lean 4 verified (18 checked statements)",
+          "url": "https://github.com/david44hello/paper_hadwiger_illumination_few_level_polytopes/tree/main/lean"
         }
       }
     },
@@ -7180,17 +7180,105 @@
         }
       ],
       "orcid": "0009-0008-7568-1943",
-      "title": "A Computation Gives 350 and 379 for the Schur–van der Waerden Numbers at Lengths 13 and 14",
-      "abstract": "Let $\\mathrm{SW}(t)$ be the least positive integer $N$ such that every red–blue coloring of $\\{1,\\ldots,N\\}$ contains a red solution of $x+y=z$, allowing $x=y$, or a blue $t$-term arithmetic progression of positive common difference. Subject to the computer-assisted checks reported in Section 3, $\\mathrm{SW}(13)=350$ and $\\mathrm{SW}(14)=379$. At both thresholds we partitioned the unrestricted problem into cases and verified a refutation of each case with two different checker implementations. It follows that $29$ is the largest admissible cyclic modulus for both lengths, with no modulus cutoff. On the intervals of lengths $349$ and $378$, respectively, exactly two and nine admissible colorings have the shortest possible period, $29$. We specify both base formulas in full. The proof files are not distributed, so independent verification of the upper bounds requires fresh refutations. This work was done with the assistance of AI tools under the author's supervision and steer; the author takes full responsibility for all contents.",
+      "title": "A Computation Gives 350, 379, and 576 for the Schur–van der Waerden Numbers at Lengths 13, 14, and 15",
+      "abstract": "Let SW(t) be the least positive integer N such that every red–blue coloring of {1,...,N} contains a red solution of x+y=z, allowing x=y, or a blue t-term arithmetic progression of positive common difference, with no symmetry or periodicity restriction. Subject to the computer-assisted checks reported in Section 3, SW(13)=350, SW(14)=379, and SW(15)=576. At each threshold we partitioned the unrestricted Boolean formula into cases and checked full partition coverage with two different checker implementations. At lengths 13 and 14, every terminal refutation was verified by both implementations. At length 15, every terminal refutation passed two builds of one LRAT checker implementation, while a second independent implementation replayed only the 86 retained terminal proof files out of 158,478. Under the same computational premises, the largest admissible cyclic modulus is 29 at lengths 13 and 14 and 41 at length 15, with no modulus cutoff and allowing composite moduli and all nonzero cyclic steps. Separately, small finite checks independent of the large refutations show that the intervals of lengths 349 and 378 admit exactly two and nine colorings of shortest period 29, respectively, and that on length 575 at t=15 there is a unique admissible coloring of shortest period 41, from which any other admissible coloring must differ in at least thirty positions (without asserting that another coloring exists). We specify all three base formulas in full. The proof files are not distributed, so independent verification of the upper bounds requires fresh refutations. Lean source link (when available): https://github.com/david44hello/paper_schur-van-der-waerden-13-14/tree/main/lean This work was done with the assistance of AI tools under the author's supervision and steer; the author takes full responsibility for all contents.",
       "category": "Mathematics",
       "discipline": "Mathematics",
-      "latest_version": "MV1",
-      "version_count": 1,
+      "latest_version": "MV2",
+      "version_count": 2,
       "first_date": "2026-12-27T17:21:02Z",
-      "latest_date": "2026-12-27T17:21:02Z",
+      "latest_date": "2026-12-29T08:44:30Z",
       "published_date": "2026-12-27",
-      "pdf_url": "https://mathpreprints.org/RHHTF.MVNTG/v1.pdf",
+      "pdf_url": "https://mathpreprints.org/RHHTF.MVNTG/v2.pdf",
       "versions": [
+        {
+          "orig_version": "v2",
+          "version": "MV2",
+          "earliest_utc": "2026-12-29 08:44 UTC",
+          "earliest_utc_iso": "2026-12-29T08:44:30Z",
+          "earliest_source": "GitHub",
+          "date": "2026-12-29",
+          "pdf_url": "https://mathpreprints.org/RHHTF.MVNTG/v2.pdf",
+          "lean4": false,
+          "lean4_status": "none",
+          "lean4_url": "",
+          "note": "",
+          "zenodo_record_id": "25746341",
+          "zenodo_url": "https://zenodo.org/records/25746341",
+          "github_tag": "v2",
+          "github_tag_url": "https://github.com/david44hello/paper_schur-van-der-waerden-13-14/tree/v2",
+          "hexagon_status": "NONE",
+          "palomar_id": "",
+          "platforms": {
+            "mathfolio": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://mathpreprints.org/RHHTF.MVNTG/mv2/",
+              "utc": "2026-12-29 08:46 UTC",
+              "has_pdf": true
+            },
+            "github": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://github.com/david44hello/paper_schur-van-der-waerden-13-14/tree/v2",
+              "tag": "v2",
+              "utc": "2026-12-29 08:44 UTC"
+            },
+            "zenodo": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://zenodo.org/records/25746341",
+              "record_id": "25746341",
+              "doi": "10.5281/zenodo.25746341",
+              "version": "v2",
+              "utc": "2026-12-29 08:46 UTC"
+            },
+            "hexagon": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "version": "",
+              "utc": ""
+            },
+            "palomar": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "utc": ""
+            }
+          },
+          "version_slug": "mv2",
+          "authors": [
+            {
+              "name": "Dave Goel",
+              "orcid": "0009-0008-7568-1943",
+              "handle": "davegoel"
+            }
+          ],
+          "pdf_sha256": "dd86a53dcbc4398deb6455a6bcbb5c2bdc5be3091c03821114b3dd1a9ae38305",
+          "pdf_bytes": 423633,
+          "proofs": {
+            "has_proofs": true,
+            "sha256sums_url": "https://mathpreprints.org/RHHTF.MVNTG/proofs/v2/SHA256SUMS.txt",
+            "tsr_url": "https://mathpreprints.org/RHHTF.MVNTG/proofs/v2/schur_van_der_waerden_13_14_v2.pdf.tsr",
+            "tsr_sums_url": "https://mathpreprints.org/RHHTF.MVNTG/proofs/v2/SHA256SUMS.txt.tsr",
+            "ots_url": "https://mathpreprints.org/RHHTF.MVNTG/proofs/v2/schur_van_der_waerden_13_14_v2.pdf.ots",
+            "ots_sums_url": "https://mathpreprints.org/RHHTF.MVNTG/proofs/v2/SHA256SUMS.txt.ots",
+            "proof_doc_url": "https://mathpreprints.org/RHHTF.MVNTG/proofs/v2/TIMESTAMP_PROOF.md",
+            "github_timestamps_url": "https://github.com/david44hello/paper_schur-van-der-waerden-13-14/tree/main/timestamps/v2",
+            "files": [
+              "SHA256SUMS.txt",
+              "SHA256SUMS.txt.ots",
+              "SHA256SUMS.txt.tsr",
+              "TIMESTAMP_PROOF.md",
+              "TIMESTAMP_PROOF.txt",
+              "schur_van_der_waerden_13_14_v2.pdf.ots",
+              "schur_van_der_waerden_13_14_v2.pdf.tsr"
+            ]
+          }
+        },
         {
           "orig_version": "v1",
           "version": "MV1",
@@ -7282,24 +7370,24 @@
       ],
       "mirrors": {
         "master": {
-          "version": "MV1",
+          "version": "MV2",
           "url": "https://mathfolio.org/RHHTF.MVNTG",
           "status": "Master",
-          "pdf_url": "https://mathpreprints.org/RHHTF.MVNTG/v1.pdf"
+          "pdf_url": "https://mathpreprints.org/RHHTF.MVNTG/v2.pdf"
         },
         "zenodo": {
-          "version": "MV1",
+          "version": "MV2",
           "doi": "10.5281/zenodo.25693338",
-          "record_id": "25693339",
+          "record_id": "25746341",
           "url": "https://doi.org/10.5281/zenodo.25693338",
-          "status": "Live (MV1)"
+          "status": "Live (MV2)"
         },
         "github": {
           "repo": "david44hello/paper_schur-van-der-waerden-13-14",
-          "version": "MV1",
-          "tag": "v1",
+          "version": "MV2",
+          "tag": "v2",
           "url": "https://github.com/david44hello/paper_schur-van-der-waerden-13-14",
-          "status": "Live (MV1)"
+          "status": "Live (MV2)"
         },
         "hexagon": {
           "id": "",
@@ -37201,7 +37289,7 @@
           "zenodo_url": "https://zenodo.org/records/25745051",
           "github_tag": "v2",
           "github_tag_url": "https://github.com/david44hello/paper_hubbard-model-phase-separation-from-zero-doping/tree/v2",
-          "hexagon_status": "QUEUED",
+          "hexagon_status": "MODERATION",
           "palomar_id": "",
           "platforms": {
             "mathfolio": {
@@ -37229,7 +37317,7 @@
             },
             "hexagon": {
               "present": false,
-              "status": "QUEUED",
+              "status": "MODERATION",
               "url": "",
               "id": "",
               "version": "",
