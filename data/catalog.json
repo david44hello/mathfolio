@@ -1,7 +1,7 @@
 {
   "site_name": "MathPreprints",
   "domain": "mathpreprints.org",
-  "generated_utc": "2026-12-29T10:55:58Z",
+  "generated_utc": "2026-12-29T10:57:29Z",
   "users": [
     {
       "username": "davegoel",
@@ -9,7 +9,7 @@
       "orcid": "0009-0008-7568-1943",
       "affiliation": "Independent",
       "hosting_mode": "hosted",
-      "paper_count": 611,
+      "paper_count": 612,
       "profile_path": "/u/davegoel/",
       "scholar_url": "https://scholar.google.com/citations?user=9O2t-MoAAAAJ",
       "arxiv_url": "https://arxiv.org/a/goel_d_2.html",
@@ -37,8 +37,173 @@
       "external_works": []
     }
   ],
-  "paper_count": 611,
+  "paper_count": 612,
   "papers": [
+    {
+      "master_id": "SQZKW.LNNWG",
+      "user": "davegoel",
+      "lifecycle_state": "ACTIVE",
+      "author": "Dave Goel",
+      "authors": [
+        {
+          "name": "Dave Goel",
+          "orcid": "0009-0008-7568-1943",
+          "handle": "davegoel"
+        }
+      ],
+      "orcid": "0009-0008-7568-1943",
+      "title": "Digit Sets with Few Continuations Obey the n-k+1 Dimension Bound for Singleton k-Plane Sections, Whatever Their Own Dimension",
+      "abstract": "For a compact set K ⊂ ℝ^n and a k-dimensional linear subspace V, let S_V(K) be the set of points x ∈ K for which the affine plane x + V meets K only at x. Yuming He, in private correspondence, conjectured that, for 2 ≤ k < n, the Hausdorff dimension of S_V(K) is at most n − k + 1 for almost every V. We prove this bound for a class of digit sets that contains sets of every Hausdorff dimension from 0 to n. A digit set is given by a closed set of allowed sequences of base b digits. Fixing the first i digits leaves a scaled copy of another digit set, a continuation, and we count the different continuations at depth i. The bound holds whenever their number grows subexponentially in i, for example when an arbitrary set of digits is allowed at each step, independently of the earlier digits. If only finitely many different sets of allowed sequences remain after all possible beginnings, as for a self-similar set with the same digits allowed at every step, then the same bound holds for the upper box dimension. Both results extend to points whose section has zero one-dimensional Hausdorff measure. In both cases, for each fixed s with n − k + 1 < s < n − k + 2, the planes V for which the dimension is larger than s form a set of Hausdorff dimension strictly less than k(n − k), the dimension of the space of all V. The proof combines a test for singleton points, based on the Kakeya maximal estimate in dimension n − k + 1, with bounds on the entropy per digit in longer and longer blocks. For n − k ≥ 3 we take this estimate from a 2026 preprint by OpenAI. For arbitrary compact sets the conjecture remains open in general. This work was done with the assistance of AI tools under the author's supervision and steer; the author takes full responsibility for all contents.",
+      "category": "Mathematics",
+      "discipline": "Mathematics",
+      "latest_version": "MV1",
+      "version_count": 1,
+      "first_date": "2026-12-29T10:51:47Z",
+      "latest_date": "2026-12-29T10:51:47Z",
+      "published_date": "2026-12-29",
+      "pdf_url": "https://mathpreprints.org/SQZKW.LNNWG/v1.pdf",
+      "versions": [
+        {
+          "orig_version": "v1",
+          "version": "MV1",
+          "earliest_utc": "2026-12-29 10:51 UTC",
+          "earliest_utc_iso": "2026-12-29T10:51:47Z",
+          "earliest_source": "GitHub",
+          "date": "2026-12-29",
+          "pdf_url": "https://mathpreprints.org/SQZKW.LNNWG/v1.pdf",
+          "lean4": false,
+          "lean4_status": "none",
+          "lean4_url": "",
+          "note": "",
+          "zenodo_record_id": "25748402",
+          "zenodo_url": "https://zenodo.org/records/25748402",
+          "github_tag": "v1",
+          "github_tag_url": "https://github.com/david44hello/paper_singleton_sections_digit_sets/tree/v1",
+          "hexagon_status": "NONE",
+          "palomar_id": "",
+          "platforms": {
+            "mathfolio": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://mathpreprints.org/SQZKW.LNNWG/mv1/",
+              "utc": "2026-12-29 10:56 UTC",
+              "has_pdf": true
+            },
+            "github": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://github.com/david44hello/paper_singleton_sections_digit_sets/tree/v1",
+              "tag": "v1",
+              "utc": "2026-12-29 10:51 UTC"
+            },
+            "zenodo": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://zenodo.org/records/25748402",
+              "record_id": "25748402",
+              "doi": "10.5281/zenodo.25748402",
+              "version": "v1",
+              "utc": "2026-12-29 10:55 UTC"
+            },
+            "hexagon": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "version": "",
+              "utc": ""
+            },
+            "palomar": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "utc": ""
+            }
+          },
+          "version_slug": "mv1",
+          "authors": [
+            {
+              "name": "Dave Goel",
+              "orcid": "0009-0008-7568-1943",
+              "handle": "davegoel"
+            }
+          ],
+          "pdf_sha256": "7fe3abfa2824575002be0a55534fdf12cb762be5b126edcb2375235827059b1d",
+          "pdf_bytes": 448407,
+          "proofs": {
+            "has_proofs": true,
+            "sha256sums_url": "https://mathpreprints.org/SQZKW.LNNWG/proofs/v1/SHA256SUMS.txt",
+            "tsr_url": "https://mathpreprints.org/SQZKW.LNNWG/proofs/v1/singleton_sections_digit_sets_v1.pdf.tsr",
+            "tsr_sums_url": "https://mathpreprints.org/SQZKW.LNNWG/proofs/v1/SHA256SUMS.txt.tsr",
+            "ots_url": "https://mathpreprints.org/SQZKW.LNNWG/proofs/v1/singleton_sections_digit_sets_v1.pdf.ots",
+            "ots_sums_url": "https://mathpreprints.org/SQZKW.LNNWG/proofs/v1/SHA256SUMS.txt.ots",
+            "proof_doc_url": "https://mathpreprints.org/SQZKW.LNNWG/proofs/v1/TIMESTAMP_PROOF.md",
+            "github_timestamps_url": "https://github.com/david44hello/paper_singleton_sections_digit_sets/tree/main/timestamps/v1",
+            "files": [
+              "SHA256SUMS.txt",
+              "SHA256SUMS.txt.ots",
+              "SHA256SUMS.txt.tsr",
+              "TIMESTAMP_PROOF.md",
+              "TIMESTAMP_PROOF.txt",
+              "singleton_sections_digit_sets_v1.pdf.ots",
+              "singleton_sections_digit_sets_v1.pdf.tsr"
+            ]
+          }
+        }
+      ],
+      "mirrors": {
+        "master": {
+          "version": "MV1",
+          "url": "https://mathfolio.org/SQZKW.LNNWG",
+          "status": "Master",
+          "pdf_url": "https://mathpreprints.org/SQZKW.LNNWG/v1.pdf"
+        },
+        "zenodo": {
+          "version": "MV1",
+          "doi": "10.5281/zenodo.25748401",
+          "record_id": "25748402",
+          "url": "https://doi.org/10.5281/zenodo.25748401",
+          "status": "Live (MV1)"
+        },
+        "github": {
+          "repo": "david44hello/paper_singleton_sections_digit_sets",
+          "version": "MV1",
+          "tag": "v1",
+          "url": "https://github.com/david44hello/paper_singleton_sections_digit_sets",
+          "status": "Live (MV1)"
+        },
+        "hexagon": {
+          "id": "",
+          "version": "",
+          "url": "",
+          "status": "Not on Hexagon"
+        },
+        "palomar": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "arxiv": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "lean4": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "summary": "",
+          "url": ""
+        },
+        "lean": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "url": ""
+        }
+      }
+    },
     {
       "master_id": "JJDPC.LTSSN",
       "user": "davegoel",
