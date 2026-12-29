@@ -11,7 +11,7 @@ Timestamp Status at a Glance
 - Proof Package Generated: 2026-12-29 04:32:06 UTC
 - Manifest (SHA256SUMS.txt) SHA-256: 2381cc568de5c83ddf5055f4543035655956e919bb7197a105ecf1bb889f91ad
 - RFC 3161 Trusted Timestamp (Instant UTC): VERIFIED — 2026-12-29 04:32:00 UTC (signed by DigiCert, serial 0x9B21B5FD911E84AA56F89BB8E76026C5; verified locally with OpenSSL against system CA root bundle)
-- OpenTimestamps (Bitcoin Blockchain): Pending Bitcoin confirmation — submitted 2026-12-29 04:32 UTC (4 public Bitcoin calendar(s) committed; Bitcoin block inclusion typically completes in 1–2 hours; not yet Bitcoin-confirmed)
+- OpenTimestamps (Bitcoin Blockchain): Confirmed in Bitcoin block #982109 at 2026-12-29 05:23:07 UTC (block hash 00000000000000000000492579af565fa003b799da62434f11faf974bb44aa0c; cryptographically verified merkle root)
 
 Certified Files & Exact SHA-256 Fingerprints
 --------------------------------------------
@@ -24,8 +24,8 @@ Cryptographic Proof Files in This Folder
 ----------------------------------------
 - RFC 3161 (.tsr): SHA256SUMS.txt.tsr certifies SHA256SUMS.txt (SHA-256 2381cc568de5c83ddf5055f4543035655956e919bb7197a105ecf1bb889f91ad) at 2026-12-29 04:32:00 UTC via DigiCert (http://timestamp.digicert.com), status: VERIFIED.
 - RFC 3161 (.tsr): magnon_three_dimensional_laws_v1.pdf.tsr certifies magnon_three_dimensional_laws_v1.pdf (SHA-256 3f13d8bb90de31b6448996c1eadb3ead47fa2e2d886f9d4723f78b2a375cdf41) at 2026-12-29 04:32:00 UTC via DigiCert (http://timestamp.digicert.com), status: VERIFIED.
-- OpenTimestamps (.ots): SHA256SUMS.txt.ots certifies SHA256SUMS.txt (SHA-256 2381cc568de5c83ddf5055f4543035655956e919bb7197a105ecf1bb889f91ad) — Pending Bitcoin confirmation — submitted 2026-12-29 04:32 UTC (calendars: https://alice.btc.calendar.opentimestamps.org, https://bob.btc.calendar.opentimestamps.org, https://btc.calendar.catallaxy.com, https://finney.calendar.eternitywall.com).
-- OpenTimestamps (.ots): magnon_three_dimensional_laws_v1.pdf.ots certifies magnon_three_dimensional_laws_v1.pdf (SHA-256 3f13d8bb90de31b6448996c1eadb3ead47fa2e2d886f9d4723f78b2a375cdf41) — Pending Bitcoin confirmation — submitted 2026-12-29 04:32 UTC (calendars: https://alice.btc.calendar.opentimestamps.org, https://bob.btc.calendar.opentimestamps.org, https://btc.calendar.catallaxy.com, https://finney.calendar.eternitywall.com).
+- OpenTimestamps (.ots): SHA256SUMS.txt.ots certifies SHA256SUMS.txt (SHA-256 2381cc568de5c83ddf5055f4543035655956e919bb7197a105ecf1bb889f91ad) — Confirmed in Bitcoin block #982109 at 2026-12-29 05:23:07 UTC (block 00000000000000000000492579af565fa003b799da62434f11faf974bb44aa0c).
+- OpenTimestamps (.ots): magnon_three_dimensional_laws_v1.pdf.ots certifies magnon_three_dimensional_laws_v1.pdf (SHA-256 3f13d8bb90de31b6448996c1eadb3ead47fa2e2d886f9d4723f78b2a375cdf41) — Confirmed in Bitcoin block #982109 at 2026-12-29 05:23:07 UTC (block 00000000000000000000492579af565fa003b799da62434f11faf974bb44aa0c).
 
 Public Links & Third-Party Web Archives
 ---------------------------------------
