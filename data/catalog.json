@@ -1,7 +1,7 @@
 {
   "site_name": "MathPreprints",
   "domain": "mathpreprints.org",
-  "generated_utc": "2026-12-29T00:45:23Z",
+  "generated_utc": "2026-12-29T01:00:55Z",
   "users": [
     {
       "username": "davegoel",
@@ -731,15 +731,15 @@
           "earliest_source": "GitHub",
           "date": "2026-12-28",
           "pdf_url": "https://mathpreprints.org/JJKJG.TWZJV/v1.pdf",
-          "lean4": false,
-          "lean4_status": "none",
-          "lean4_url": "",
+          "lean4": true,
+          "lean4_status": "verified",
+          "lean4_url": "https://github.com/david44hello/paper_hadwiger_three_antipodal_classes/tree/v1",
           "note": "",
           "zenodo_record_id": "25725073",
           "zenodo_url": "https://zenodo.org/records/25725073",
           "github_tag": "v1",
           "github_tag_url": "https://github.com/david44hello/paper_hadwiger_three_antipodal_classes/tree/v1",
-          "hexagon_status": "NONE",
+          "hexagon_status": "QUEUED",
           "palomar_id": "",
           "platforms": {
             "mathfolio": {
@@ -767,7 +767,7 @@
             },
             "hexagon": {
               "present": false,
-              "status": "NONE",
+              "status": "QUEUED",
               "url": "",
               "id": "",
               "version": "",
@@ -850,17 +850,17 @@
           "status": ""
         },
         "lean4": {
-          "status": "NONE",
-          "verified": false,
-          "label": "",
-          "summary": "",
-          "url": ""
+          "status": "VERIFIED",
+          "verified": true,
+          "label": "Lean 4",
+          "summary": "Lean 4 verified (15 checked statements)",
+          "url": "https://github.com/david44hello/paper_hadwiger_three_antipodal_classes/tree/main/lean"
         },
         "lean": {
-          "status": "NONE",
-          "verified": false,
-          "label": "",
-          "url": ""
+          "status": "VERIFIED",
+          "verified": true,
+          "label": "Lean 4 verified (15 checked statements)",
+          "url": "https://github.com/david44hello/paper_hadwiger_three_antipodal_classes/tree/main/lean"
         }
       }
     },
@@ -1043,16 +1043,104 @@
       ],
       "orcid": "0009-0008-7568-1943",
       "title": "Every d-Dimensional Polytope with at Most d+2 Facet Directions Satisfies Hadwiger's (1957) Illumination Conjecture",
-      "abstract": "Hadwiger's illumination conjecture asks whether the boundary of every $d$-dimensional convex body can be illuminated by at most $2^d$ directions, with equality precisely for parallelotopes. We prove this conjecture, including its equality statement, for every real $d$-polytope with at most $d+2$ facet directions, counting parallel facet hyperplanes once (allowing up to $2d+4$ individual facets, with no symmetry, level, or simplicity assumptions). In suitable coordinates, every nonparallelotope in this class is illuminated by one vector in each of $2^d-1$ open orthants, omitting any cube corner with greatest excess beyond the remaining slabs. Assuming every coordinate attains both endpoints on the section, we also establish the conjecture for cube sections equating positively weighted sums with offsets on disjoint blocks, determine the exact illumination number of a single positively weighted hyperplane section of a cube from its binary vertices and a maximum matching of crossing edges, and show that three-level polytopes in which every facet has a parallel opposite facet split affinely into products of segments and such hyperplane sections under a local simplicity condition. We further prove Hadwiger's bound, with equality precisely when the constraint is the entire block-sum image, for compact convex constraints on positively weighted disjoint block sums (normalized to unit maximum weight per block) inside the block-sum image of the cube whenever the constraint contains a translate of a unit cube. Finally, we study cube sections $K = C \\cap A^{-1}(Y)$ cut out by a surjective linear measurement map $A \\colon \\mathbb{R}^d \\to \\mathbb{R}^r$ and a compact convex body $Y \\subset \\mathbb{R}^r$. Whenever $Y$ contains a common translate $c + Z_B$ of every column-basis box $Z_B$ with $c$ in the image of the open cube, we prove $I(K) \\le 2^d$, with equality precisely for axis-parallel boxes, and obtain face-omission savings for one or several missing cube faces under additional image or shifted-box hypotheses. Under doubled basis boxes, $I(K)$ equals the minimum number $\\tau(K)$ of cube corners hitting every cube face meeting $K$, yielding an exact matching formula...",
+      "abstract": "Hadwiger's illumination conjecture asks whether the boundary of every d-dimensional convex body can be illuminated by at most 2ᵈ directions, with equality precisely for parallelotopes. We prove this conjecture, including its equality statement, for every real d-polytope (d ≥ 1) with at most d + 2 facet directions (counting parallel facets once; allowing up to 2d + 4 facets), using one vector in each of 2ᵈ − 1 open orthants for every nonparallelotope. Under full coordinate range (each coordinate attaining 0 and 1), we settle the conjecture for common-value positively weighted disjoint block-sum cube sections, determine the exact illumination number b + ν of a single positively weighted hyperplane section, split locally simple three-level polytopes with parallel facet mates into products of segments and such sections, and prove the conjecture for compact convex constraints on positively weighted disjoint block sums (normalized to maximum weight 1 per block) inside the block-sum image whenever the constraint contains a translated unit cube. For a surjective linear map A : ℝᵈ → ℝʳ and a compact convex body Y ⊂ ℝʳ containing a common translate c + Z_B of every column-basis box (c ∈ A(int C)), K = C ∩ A⁻¹(Y) satisfies I(K) ≤ 2ᵈ with equality precisely for axis-parallel boxes, face-omission savings under additional image or shifted-box hypotheses, exact equality I(K) = τ(K) under doubled basis boxes (versus exponential separation below factor two), and sharp rank-one bounds I(K) ≤ (d + 1)τ(K) in general and I(K) ≤ (1 + d/(d + 2))τ(K) when c = 0 or Y ⊆ A(C). Beyond d + 2 facet directions, for full-range d-polytopes cut from a unit cube by three normalized slabs we prove the full conjecture when all |a_ij| ≤ 2/3 + η (for an absolute η > 0) or |a_ij| < 1 with any two moduli in the same row summing to at most 1, and prove I(K) ≤ 2ᵈ when all |a_ij| ≤ 8/11 or when in each column the two largest moduli sum to at most 32/25. For full-range, nonempty-interior polytopes over a (d − 1)-cube cut by four moving intervals of constant lengths, the full conjecture holds whenever every coordinate spread is at most the shortest length (with separate weighted spread-sum tests for m ≥...",
       "category": "Mathematics",
       "discipline": "Mathematics",
-      "latest_version": "MV1",
-      "version_count": 1,
+      "latest_version": "MV2",
+      "version_count": 2,
       "first_date": "2026-12-28T17:54:06Z",
-      "latest_date": "2026-12-28T17:54:06Z",
+      "latest_date": "2026-12-29T00:53:15Z",
       "published_date": "2026-12-28",
-      "pdf_url": "https://mathpreprints.org/WGNQP.XFDPW/v1.pdf",
+      "pdf_url": "https://mathpreprints.org/WGNQP.XFDPW/v2.pdf",
       "versions": [
+        {
+          "orig_version": "v2",
+          "version": "MV2",
+          "earliest_utc": "2026-12-29 00:53 UTC",
+          "earliest_utc_iso": "2026-12-29T00:53:15Z",
+          "earliest_source": "GitHub",
+          "date": "2026-12-29",
+          "pdf_url": "https://mathpreprints.org/WGNQP.XFDPW/v2.pdf",
+          "lean4": true,
+          "lean4_status": "partial",
+          "lean4_url": "https://github.com/david44hello/paper_hadwiger_illumination_facet_directions/tree/main/lean",
+          "note": "",
+          "zenodo_record_id": "25733973",
+          "zenodo_url": "https://zenodo.org/records/25733973",
+          "github_tag": "v2",
+          "github_tag_url": "https://github.com/david44hello/paper_hadwiger_illumination_facet_directions/tree/v2",
+          "hexagon_status": "QUEUED",
+          "palomar_id": "",
+          "platforms": {
+            "mathfolio": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://mathpreprints.org/WGNQP.XFDPW/mv2/",
+              "utc": "2026-12-29 00:58 UTC",
+              "has_pdf": true
+            },
+            "github": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://github.com/david44hello/paper_hadwiger_illumination_facet_directions/tree/v2",
+              "tag": "v2",
+              "utc": "2026-12-29 00:53 UTC"
+            },
+            "zenodo": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://zenodo.org/records/25733973",
+              "record_id": "25733973",
+              "doi": "10.5281/zenodo.25733973",
+              "version": "v2",
+              "utc": "2026-12-29 00:58 UTC"
+            },
+            "hexagon": {
+              "present": false,
+              "status": "QUEUED",
+              "url": "",
+              "id": "",
+              "version": "",
+              "utc": ""
+            },
+            "palomar": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "utc": ""
+            }
+          },
+          "version_slug": "mv2",
+          "authors": [
+            {
+              "name": "Dave Goel",
+              "orcid": "0009-0008-7568-1943",
+              "handle": "davegoel"
+            }
+          ],
+          "pdf_sha256": "4a57013191024a2d084d6faef2a88b511af87309f3646cdb8de31bb98c3eb22b",
+          "pdf_bytes": 892827,
+          "proofs": {
+            "has_proofs": true,
+            "sha256sums_url": "https://mathpreprints.org/WGNQP.XFDPW/proofs/v2/SHA256SUMS.txt",
+            "tsr_url": "https://mathpreprints.org/WGNQP.XFDPW/proofs/v2/hadwiger_illumination_facet_directions_v2.pdf.tsr",
+            "tsr_sums_url": "https://mathpreprints.org/WGNQP.XFDPW/proofs/v2/SHA256SUMS.txt.tsr",
+            "ots_url": "https://mathpreprints.org/WGNQP.XFDPW/proofs/v2/hadwiger_illumination_facet_directions_v2.pdf.ots",
+            "ots_sums_url": "https://mathpreprints.org/WGNQP.XFDPW/proofs/v2/SHA256SUMS.txt.ots",
+            "proof_doc_url": "https://mathpreprints.org/WGNQP.XFDPW/proofs/v2/TIMESTAMP_PROOF.md",
+            "github_timestamps_url": "https://github.com/david44hello/paper_hadwiger_illumination_facet_directions/tree/main/timestamps/v2",
+            "files": [
+              "SHA256SUMS.txt",
+              "SHA256SUMS.txt.ots",
+              "SHA256SUMS.txt.tsr",
+              "TIMESTAMP_PROOF.md",
+              "TIMESTAMP_PROOF.txt",
+              "hadwiger_illumination_facet_directions_v2.pdf.ots",
+              "hadwiger_illumination_facet_directions_v2.pdf.tsr"
+            ]
+          }
+        },
         {
           "orig_version": "v1",
           "version": "MV1",
@@ -1069,7 +1157,7 @@
           "zenodo_url": "https://zenodo.org/records/25724870",
           "github_tag": "v1",
           "github_tag_url": "https://github.com/david44hello/paper_hadwiger_illumination_facet_directions/tree/v1",
-          "hexagon_status": "QUEUED",
+          "hexagon_status": "NONE",
           "palomar_id": "",
           "platforms": {
             "mathfolio": {
@@ -1097,7 +1185,7 @@
             },
             "hexagon": {
               "present": false,
-              "status": "QUEUED",
+              "status": "NONE",
               "url": "",
               "id": "",
               "version": "",
@@ -1144,24 +1232,24 @@
       ],
       "mirrors": {
         "master": {
-          "version": "MV1",
+          "version": "MV2",
           "url": "https://mathfolio.org/WGNQP.XFDPW",
           "status": "Master",
-          "pdf_url": "https://mathpreprints.org/WGNQP.XFDPW/v1.pdf"
+          "pdf_url": "https://mathpreprints.org/WGNQP.XFDPW/v2.pdf"
         },
         "zenodo": {
-          "version": "MV1",
+          "version": "MV2",
           "doi": "10.5281/zenodo.25724869",
-          "record_id": "25724870",
+          "record_id": "25733973",
           "url": "https://doi.org/10.5281/zenodo.25724869",
-          "status": "Live (MV1)"
+          "status": "Live (MV2)"
         },
         "github": {
           "repo": "david44hello/paper_hadwiger_illumination_facet_directions",
-          "version": "MV1",
-          "tag": "v1",
+          "version": "MV2",
+          "tag": "v2",
           "url": "https://github.com/david44hello/paper_hadwiger_illumination_facet_directions",
-          "status": "Live (MV1)"
+          "status": "Live (MV2)"
         },
         "hexagon": {
           "id": "",
@@ -2977,13 +3065,13 @@
           "pdf_url": "https://mathpreprints.org/XLTPZ.CMCLQ/v1.pdf",
           "lean4": true,
           "lean4_status": "partial",
-          "lean4_url": "https://github.com/david44hello/paper_capillary_wetting_laws/tree/v1",
+          "lean4_url": "https://github.com/david44hello/paper_capillary_wetting_laws/tree/main/lean",
           "note": "",
           "zenodo_record_id": "25700491",
           "zenodo_url": "https://zenodo.org/records/25700491",
           "github_tag": "v1",
           "github_tag_url": "https://github.com/david44hello/paper_capillary_wetting_laws/tree/v1",
-          "hexagon_status": "NONE",
+          "hexagon_status": "QUEUED",
           "palomar_id": "",
           "platforms": {
             "mathfolio": {
@@ -3011,7 +3099,7 @@
             },
             "hexagon": {
               "present": false,
-              "status": "NONE",
+              "status": "QUEUED",
               "url": "",
               "id": "",
               "version": "",
@@ -3098,13 +3186,13 @@
           "verified": false,
           "label": "Lean 4 (partial)",
           "summary": "Partial Lean 4 companion (selected steps; see paper footnote)",
-          "url": "https://github.com/david44hello/paper_capillary_wetting_laws"
+          "url": "https://github.com/david44hello/paper_capillary_wetting_laws/tree/main/lean"
         },
         "lean": {
           "status": "PARTIAL",
           "verified": false,
           "label": "Partial Lean 4 companion (selected steps; see paper footnote)",
-          "url": "https://github.com/david44hello/paper_capillary_wetting_laws"
+          "url": "https://github.com/david44hello/paper_capillary_wetting_laws/tree/main/lean"
         }
       }
     },
@@ -35678,16 +35766,88 @@
       ],
       "orcid": "0009-0008-7568-1943",
       "title": "Quantum Mechanics Caps How Stiff Matter Made of Electrons and Nuclei Can Be",
-      "abstract": "How strongly can matter resist compression? We know of no general law that sets a limit, and prove one. For nonrelativistic electrons and nuclei with Coulomb forces, in any phase and at any temperature and density, the adiabatic bulk modulus in equilibrium, wherever it is defined, never exceeds $2P-\\tfrac29E/V$, where $P$ is the pressure and $E/V$ the energy density counted from separated charges at rest. In other words, only Coulomb attraction can make such matter stiffer than a monatomic ideal gas at the same pressure, and by at most one ninth of the density of Coulomb energy. Averaged over directions, the shear stiffness and the stiffness that sets the speed of sound obey limits of the same kind, a rigorous counterpart, valid under pressure, to a much discussed estimate of the greatest possible speed of sound. The proof takes a few lines and rests on quantum mechanics and Coulomb's law alone: at fixed entropy, $EV^{1/3}$ is a concave function of $V^{-1/3}$. The limit of the bulk modulus also holds with thermal radiation, with Newtonian gravity and, where the energy is bounded from below and large systems have a thermodynamic limit, with relativistic kinetic energy. A nonrelativistic monatomic ideal gas, thermal radiation and a classical Coulomb crystal reach it, so no limit of this form that covers these three systems has better constants. The Sun comes close to the limit: in a standard model, with the usual estimate of the Coulomb energy, 97 percent of the mass has more than 99 percent of the stiffness that the law allows. In shocked deuterium the measured speed of sound is 75 to 87 percent of what the law allows at the same pressure and density, with errors of about ten percent. The law makes predictions where experiments do not reach. Two known states of equal entropy bound the pressure at this entropy at all densities between them, without a model of the matter. For hydrogen at the entropy of Jupiter, two states at 200 GPa and 32 TPa leave near 4 g/cm$^3$ a range of about 7 percent if they are known exactly, and of about 19 percent if we allow for errors of about one percent and a small mismatch of entropy (for at least 95 percent of the random draws...",
+      "abstract": "How strongly can matter resist compression? We prove a general upper limit, and we know of no earlier law of this kind. It holds for nonrelativistic electrons and nuclei with Coulomb forces, in equilibrium, in any phase and at any temperature and density. The adiabatic bulk modulus of such matter can exceed that of a monatomic ideal gas at the same positive pressure only through Coulomb attraction, and by at most one ninth of the magnitude of the Coulomb energy density. The proof takes a few lines. The interior of the Sun, in the standard solar model, comes close to the limit, and ordinary solids stay far below it. Two known states on one isentrope confine the pressure at every density between them. For hydrogen at the entropy of Jupiter, two states at 200 GPa and 32 TPa, if known exactly, leave a range of about 7 percent near 4 g/cm$^3$, where older laws leave a factor of three. Limits also hold for the shear modulus, averaged over directions, and in Newtonian gravity for the lowest radial frequency of a stable, spherical, nonrotating star that is made of such matter and has no pressure at its surface.",
       "category": "Statistical Physics / Dense Matter / Planets and Stars",
       "discipline": "Physics & Science",
-      "latest_version": "MV2",
-      "version_count": 2,
+      "latest_version": "MV3",
+      "version_count": 3,
       "first_date": "2026-12-24T08:13:12Z",
-      "latest_date": "2026-12-24T12:45:33Z",
+      "latest_date": "2026-12-29T00:52:38Z",
       "published_date": "2026-12-24",
-      "pdf_url": "https://mathpreprints.org/PNHQZ.FNWLQ/v2.pdf",
+      "pdf_url": "https://mathpreprints.org/PNHQZ.FNWLQ/v3.pdf",
       "versions": [
+        {
+          "orig_version": "v3",
+          "version": "MV3",
+          "earliest_utc": "2026-12-29 00:52 UTC",
+          "earliest_utc_iso": "2026-12-29T00:52:38Z",
+          "earliest_source": "GitHub",
+          "date": "2026-12-29",
+          "pdf_url": "https://mathpreprints.org/PNHQZ.FNWLQ/v3.pdf",
+          "lean4": true,
+          "lean4_status": "verified",
+          "lean4_url": "https://github.com/david44hello/paper_stiffness_limit_of_matter/tree/v3",
+          "note": "",
+          "zenodo_record_id": "25734223",
+          "zenodo_url": "https://zenodo.org/records/25734223",
+          "github_tag": "v3",
+          "github_tag_url": "https://github.com/david44hello/paper_stiffness_limit_of_matter/tree/v3",
+          "hexagon_status": "QUEUED",
+          "palomar_id": "PALOMAR-2026-12-25-000212",
+          "platforms": {
+            "mathfolio": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://mathpreprints.org/PNHQZ.FNWLQ/mv3/",
+              "utc": "2026-12-29 00:58 UTC",
+              "has_pdf": true
+            },
+            "github": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://github.com/david44hello/paper_stiffness_limit_of_matter/tree/v3",
+              "tag": "v3",
+              "utc": "2026-12-29 00:52 UTC"
+            },
+            "zenodo": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://zenodo.org/records/25734223",
+              "record_id": "25734223",
+              "doi": "10.5281/zenodo.25734223",
+              "version": "v3",
+              "utc": "2026-12-29 00:58 UTC"
+            },
+            "hexagon": {
+              "present": false,
+              "status": "QUEUED",
+              "url": "https://hexagonmath.org/2612.07196",
+              "id": "2612.07196",
+              "version": "",
+              "utc": ""
+            },
+            "palomar": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://palomar-registry.org/entry?id=PALOMAR-2026-12-25-000212",
+              "id": "PALOMAR-2026-12-25-000212",
+              "utc": ""
+            }
+          },
+          "version_slug": "mv3",
+          "authors": [
+            {
+              "name": "Dave Goel",
+              "orcid": "0009-0008-7568-1943",
+              "handle": "davegoel"
+            }
+          ],
+          "pdf_sha256": "a48e0b4d47bb863aa1e2cd280d9696c083b269edffb40f740f084763ca495a47",
+          "pdf_bytes": 648189,
+          "proofs": {
+            "has_proofs": false
+          }
+        },
         {
           "orig_version": "v2",
           "version": "MV2",
@@ -35695,7 +35855,7 @@
           "earliest_utc_iso": "2026-12-24T12:45:33Z",
           "earliest_source": "GitHub",
           "date": "2026-12-24",
-          "pdf_url": "https://mathpreprints.org/PNHQZ.FNWLQ/v2.pdf",
+          "pdf_url": "https://zenodo.org/records/25601211/files/stiffness_limit_of_matter_v2.pdf",
           "lean4": true,
           "lean4_status": "verified",
           "lean4_url": "https://github.com/david44hello/paper_stiffness_limit_of_matter/tree/v2",
@@ -35705,7 +35865,7 @@
           "github_tag": "v2",
           "github_tag_url": "https://github.com/david44hello/paper_stiffness_limit_of_matter/tree/v2",
           "hexagon_status": "LIVE",
-          "palomar_id": "PALOMAR-2026-12-25-000212",
+          "palomar_id": "",
           "platforms": {
             "mathfolio": {
               "present": true,
@@ -35739,10 +35899,10 @@
               "utc": "2026-12-24 13:29 UTC"
             },
             "palomar": {
-              "present": true,
-              "status": "LIVE",
-              "url": "https://palomar-registry.org/entry?id=PALOMAR-2026-12-25-000212",
-              "id": "PALOMAR-2026-12-25-000212",
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
               "utc": ""
             }
           },
@@ -35783,7 +35943,7 @@
           "earliest_utc_iso": "2026-12-24T08:13:12Z",
           "earliest_source": "GitHub",
           "date": "2026-12-24",
-          "pdf_url": "https://zenodo.org/records/25592989/files/stiffness_limit_of_matter_v1.pdf",
+          "pdf_url": "https://mathpreprints.org/PNHQZ.FNWLQ/v1.pdf",
           "lean4": false,
           "lean4_status": "none",
           "lean4_url": "",
@@ -35867,24 +36027,24 @@
       ],
       "mirrors": {
         "master": {
-          "version": "MV2",
+          "version": "MV3",
           "url": "https://mathfolio.org/PNHQZ.FNWLQ",
           "status": "Master",
-          "pdf_url": "https://mathpreprints.org/PNHQZ.FNWLQ/v2.pdf"
+          "pdf_url": "https://mathpreprints.org/PNHQZ.FNWLQ/v3.pdf"
         },
         "zenodo": {
-          "version": "MV2",
+          "version": "MV3",
           "doi": "10.5281/zenodo.25592988",
-          "record_id": "25601211",
+          "record_id": "25734223",
           "url": "https://doi.org/10.5281/zenodo.25592988",
-          "status": "Live (MV2)"
+          "status": "Live (MV3)"
         },
         "github": {
           "repo": "david44hello/paper_stiffness_limit_of_matter",
-          "version": "MV2",
-          "tag": "v2",
+          "version": "MV3",
+          "tag": "v3",
           "url": "https://github.com/david44hello/paper_stiffness_limit_of_matter",
-          "status": "Live (MV2)"
+          "status": "Live (MV3)"
         },
         "hexagon": {
           "id": "2612.07196",
@@ -40977,13 +41137,13 @@
           "status": "VERIFIED",
           "verified": true,
           "label": "Lean 4",
-          "summary": "Lean 4 verified",
+          "summary": "Lean 4 verified (29 checked statements)",
           "url": "https://github.com/david44hello/paper_energy_principle_magnetized_plasmas"
         },
         "lean": {
           "status": "VERIFIED",
           "verified": true,
-          "label": "Lean 4 verified",
+          "label": "Lean 4 verified (29 checked statements)",
           "url": "https://github.com/david44hello/paper_energy_principle_magnetized_plasmas"
         }
       }
