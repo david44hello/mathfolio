@@ -1,7 +1,7 @@
 {
   "site_name": "MathPreprints",
   "domain": "mathpreprints.org",
-  "generated_utc": "2026-12-29T22:24:15Z",
+  "generated_utc": "2026-12-29T22:26:56Z",
   "users": [
     {
       "username": "davegoel",
@@ -43790,16 +43790,88 @@
       ],
       "orcid": "0009-0008-7568-1943",
       "title": "Light Doping Splits the Hubbard Model into Two Phases at Small Positive Temperature at Every Fixed Strong Repulsion U",
-      "abstract": "We consider the Hubbard model with hopping between nearest neighbors on the square and on the simple cubic lattice, close to half filling. In companion papers it was proved that at every fixed large repulsion U the ground states separate into an undoped phase and a phase that is rich in holes. Here we prove that this separation persists at small positive temperature. For every fixed large U and all temperatures 0 < T ≤ T_U, where T_U is small depending on U and is not estimated, the free energy per site is an affine function of the density of the holes on an interval that is as long as at temperature zero, up to a part that is as small as we like if U is large. So the density jumps as a function of the chemical potential, a phase transition of first order. In two dimensions there is no magnetic order at positive temperature, by the form of the theorem of Mermin and Wagner for the Hubbard model, but the density jumps there too. The proof does not use a cluster expansion, because neither phase is known explicitly. It uses the variational principle. Two restricted free energies are defined, one for states that are rich in holes in most places and one for states with few holes in most places, and they are equal at one chemical potential. The free energy of a region of any shape is compared with these two numbers by a quantum version of Shearer's inequality, which follows from the strong subadditivity of the entropy. The result holds in the same form for the t-J model with a small fixed exchange J. This work was done with the assistance of AI tools under the author's supervision and steer; the author takes full responsibility for all contents.",
+      "abstract": "We consider the Hubbard model with hopping between nearest neighbors on the square and on the simple cubic lattice, close to half filling. In companion papers it was proved that at every fixed large repulsion U the ground states separate into an undoped phase and a phase that is rich in holes. Here we prove that this separation persists at small positive temperature. For every fixed large U and all temperatures 0 < T ≤ T_U, where T_U is small depending on U and is not estimated, the free energy per site is an affine function of the density of the holes on an interval that is as long as at temperature zero, up to a part that is as small as we like if U is large. So the density jumps as a function of the chemical potential, a phase transition of first order. In two dimensions there is no magnetic order at positive temperature, by the form of the theorem of Mermin and Wagner for the Hubbard model, but the density jumps there too. The proof does not use a cluster expansion, because neither phase is known explicitly. It uses the variational principle. Two restricted free energies are defined, one for states that are rich in holes in most places and one for states with few holes in most places, and they are equal at one chemical potential. The free energy of a region of any shape is compared with these two numbers by a quantum version of Shearer's inequality, which follows from the strong subadditivity of the entropy. The result holds in the same form for the t-J model with a small fixed exchange J. Lean source link (when available): https://github.com/david44hello/paper_hubbard-model-phase-separation-at-small-positive-temperature/tree/main/lean This work was done with the assistance of AI tools under the author's supervision and steer; the author takes full responsibility for all contents.",
       "category": "Mathematics",
       "discipline": "Mathematics",
-      "latest_version": "MV1",
-      "version_count": 1,
+      "latest_version": "MV2",
+      "version_count": 2,
       "first_date": "2026-12-24T14:08:01Z",
-      "latest_date": "2026-12-24T14:08:01Z",
+      "latest_date": "2026-12-29T22:23:35Z",
       "published_date": "2026-12-24",
-      "pdf_url": "https://mathpreprints.org/XVJFQ.HJSBS/v1.pdf",
+      "pdf_url": "https://mathpreprints.org/XVJFQ.HJSBS/v2.pdf",
       "versions": [
+        {
+          "orig_version": "v2",
+          "version": "MV2",
+          "earliest_utc": "2026-12-29 22:23 UTC",
+          "earliest_utc_iso": "2026-12-29T22:23:35Z",
+          "earliest_source": "GitHub",
+          "date": "2026-12-29",
+          "pdf_url": "https://mathpreprints.org/XVJFQ.HJSBS/v2.pdf",
+          "lean4": true,
+          "lean4_status": "partial",
+          "lean4_url": "https://github.com/david44hello/paper_hubbard-model-phase-separation-at-small-positive-temperature",
+          "note": "",
+          "zenodo_record_id": "25770884",
+          "zenodo_url": "https://zenodo.org/records/25770884",
+          "github_tag": "v2",
+          "github_tag_url": "https://github.com/david44hello/paper_hubbard-model-phase-separation-at-small-positive-temperature/tree/v2",
+          "hexagon_status": "QUEUED",
+          "palomar_id": "",
+          "platforms": {
+            "mathfolio": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://mathpreprints.org/XVJFQ.HJSBS/mv2/",
+              "utc": "2026-12-29 22:25 UTC",
+              "has_pdf": true
+            },
+            "github": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://github.com/david44hello/paper_hubbard-model-phase-separation-at-small-positive-temperature/tree/v2",
+              "tag": "v2",
+              "utc": "2026-12-29 22:23 UTC"
+            },
+            "zenodo": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://zenodo.org/records/25770884",
+              "record_id": "25770884",
+              "doi": "10.5281/zenodo.25770884",
+              "version": "v2",
+              "utc": "2026-12-29 22:25 UTC"
+            },
+            "hexagon": {
+              "present": false,
+              "status": "QUEUED",
+              "url": "",
+              "id": "",
+              "version": "",
+              "utc": ""
+            },
+            "palomar": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "utc": ""
+            }
+          },
+          "version_slug": "mv2",
+          "authors": [
+            {
+              "name": "Dave Goel",
+              "orcid": "0009-0008-7568-1943",
+              "handle": "davegoel"
+            }
+          ],
+          "pdf_sha256": "9134b14af776ee5a092909df98bb792e9e0af84b0125736c400bb0ce10663a20",
+          "pdf_bytes": 498014,
+          "proofs": {
+            "has_proofs": false
+          }
+        },
         {
           "orig_version": "v1",
           "version": "MV1",
@@ -43808,9 +43880,9 @@
           "earliest_source": "GitHub",
           "date": "2026-12-24",
           "pdf_url": "https://mathpreprints.org/XVJFQ.HJSBS/v1.pdf",
-          "lean4": true,
-          "lean4_status": "partial",
-          "lean4_url": "https://github.com/david44hello/paper_hubbard-model-phase-separation-at-small-positive-temperature",
+          "lean4": false,
+          "lean4_status": "none",
+          "lean4_url": "",
           "note": "",
           "zenodo_record_id": "25603589",
           "zenodo_url": "https://zenodo.org/records/25603589",
@@ -43891,24 +43963,24 @@
       ],
       "mirrors": {
         "master": {
-          "version": "MV1",
+          "version": "MV2",
           "url": "https://mathfolio.org/XVJFQ.HJSBS",
           "status": "Master",
-          "pdf_url": "https://mathpreprints.org/XVJFQ.HJSBS/v1.pdf"
+          "pdf_url": "https://mathpreprints.org/XVJFQ.HJSBS/v2.pdf"
         },
         "zenodo": {
-          "version": "MV1",
+          "version": "MV2",
           "doi": "10.5281/zenodo.25603588",
-          "record_id": "25603589",
+          "record_id": "25770884",
           "url": "https://doi.org/10.5281/zenodo.25603588",
-          "status": "Live (MV1)"
+          "status": "Live (MV2)"
         },
         "github": {
           "repo": "david44hello/paper_hubbard-model-phase-separation-at-small-positive-temperature",
-          "version": "MV1",
-          "tag": "v1",
+          "version": "MV2",
+          "tag": "v2",
           "url": "https://github.com/david44hello/paper_hubbard-model-phase-separation-at-small-positive-temperature",
-          "status": "Live (MV1)"
+          "status": "Live (MV2)"
         },
         "hexagon": {
           "id": "",
@@ -79573,13 +79645,101 @@
       "abstract": "Bombieri, Masser, and Zannier proved that if a curve in a power of the multiplicative group over Q̄ is not contained in any translate of a proper subtorus, then its points lying in proper algebraic subgroups have bounded height. In positive characteristic, Brownawell and Masser proved the analogue for curves in powers of the Carlitz module. We prove it for curves in arbitrary finite products Φ = (φ_1, …, φ_g) of Drinfeld A-modules of generic characteristic over K̄, for a global function field K, with the base ring A, the ranks, the endomorphism rings (including complex multiplication), and the isogeny classes of the factors all arbitrary. If an irreducible curve C ⊂ G_a^g is not contained in any translate of a proper connected Φ-algebraic submodule, then the points of C lying in proper Φ-algebraic subgroups (algebraic subgroups stable under Φ(A)) have effectively bounded canonical and Weil heights. We prove the stronger ε-tube form: there are effective ε_0 > 0 and B_0 such that every P = P_H + Q on C with P_H in such a subgroup and ĥ_Φ(Q) ≤ ε_0 max(1, ĥ_Φ(P)) has ĥ_Φ(P) ≤ B_0. The proof replaces the archimedean geometry of numbers by a non-archimedean Auerbach-type basis for the canonical-height norm ĥ_φ^(1/r) of each rank-r factor φ over its completed endomorphism field, combined with simultaneous Dirichlet approximation and an effective Riemann–Roch height lower bound on C. Because the boundedness argument does not rely on Northcott finiteness, the bounded height and ε-tube statements extend, with constants not claimed to be effective, to function fields of generic A-characteristic of normal projective varieties over arbitrary constant fields, with divisorial Weil heights. The method also covers, for curves not contained in any translate of a proper connected subgroup stable under an equal-degree polarization S of an unequal-rank product, all proper S-stable subgroups, which may be Frobenius-twisted and need not be Φ(A)-submodules. For A = F_q[t], the same ε-tube bound holds for points in proper factor-linear subgroups of products of polarizable abelian t-modules, including all products of Carlitz tensor powers, on curves not contained in any translate of a...",
       "category": "math.NT — Number Theory",
       "discipline": "Mathematics",
-      "latest_version": "MV3",
-      "version_count": 3,
+      "latest_version": "MV4",
+      "version_count": 4,
       "first_date": "2026-12-18T05:05:03Z",
-      "latest_date": "2026-12-23T16:01:18Z",
+      "latest_date": "2026-12-29T22:22:44Z",
       "published_date": "2026-12-18",
-      "pdf_url": "https://mathpreprints.org/FBOEQ.ZKDFY/v3.pdf",
+      "pdf_url": "https://mathpreprints.org/FBOEQ.ZKDFY/v4.pdf",
       "versions": [
+        {
+          "orig_version": "v4",
+          "version": "MV4",
+          "earliest_utc": "2026-12-29 22:22 UTC",
+          "earliest_utc_iso": "2026-12-29T22:22:44Z",
+          "earliest_source": "GitHub",
+          "date": "2026-12-29",
+          "pdf_url": "https://mathpreprints.org/FBOEQ.ZKDFY/v4.pdf",
+          "lean4": true,
+          "lean4_status": "partial",
+          "lean4_url": "https://github.com/david44hello/paper_bounded-height-products-drinfeld-modules/tree/v4",
+          "note": "",
+          "zenodo_record_id": "25770290",
+          "zenodo_url": "https://zenodo.org/records/25770290",
+          "github_tag": "v4",
+          "github_tag_url": "https://github.com/david44hello/paper_bounded-height-products-drinfeld-modules/tree/v4",
+          "hexagon_status": "QUEUED",
+          "palomar_id": "",
+          "platforms": {
+            "mathfolio": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://mathpreprints.org/FBOEQ.ZKDFY/mv4/",
+              "utc": "2026-12-29 22:25 UTC",
+              "has_pdf": true
+            },
+            "github": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://github.com/david44hello/paper_bounded-height-products-drinfeld-modules/tree/v4",
+              "tag": "v4",
+              "utc": "2026-12-29 22:22 UTC"
+            },
+            "zenodo": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://zenodo.org/records/25770290",
+              "record_id": "25770290",
+              "doi": "10.5281/zenodo.25770290",
+              "version": "v4",
+              "utc": "2026-12-29 22:25 UTC"
+            },
+            "hexagon": {
+              "present": false,
+              "status": "QUEUED",
+              "url": "https://hexagonmath.org/2612.04567",
+              "id": "2612.04567",
+              "version": "",
+              "utc": ""
+            },
+            "palomar": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "utc": ""
+            }
+          },
+          "version_slug": "mv4",
+          "authors": [
+            {
+              "name": "Dave Goel",
+              "orcid": "0009-0008-7568-1943",
+              "handle": "davegoel"
+            }
+          ],
+          "pdf_sha256": "1410754ca060410d3b015ae93309d9c76a4342b3090c112238e92236e27a4942",
+          "pdf_bytes": 746569,
+          "proofs": {
+            "has_proofs": true,
+            "sha256sums_url": "https://mathpreprints.org/FBOEQ.ZKDFY/proofs/v4/SHA256SUMS.txt",
+            "tsr_url": "https://mathpreprints.org/FBOEQ.ZKDFY/proofs/v4/bounded_height_products_drinfeld_modules_v4.pdf.tsr",
+            "tsr_sums_url": "https://mathpreprints.org/FBOEQ.ZKDFY/proofs/v4/SHA256SUMS.txt.tsr",
+            "ots_url": "https://mathpreprints.org/FBOEQ.ZKDFY/proofs/v4/bounded_height_products_drinfeld_modules_v4.pdf.ots",
+            "ots_sums_url": "https://mathpreprints.org/FBOEQ.ZKDFY/proofs/v4/SHA256SUMS.txt.ots",
+            "proof_doc_url": "https://mathpreprints.org/FBOEQ.ZKDFY/proofs/v4/TIMESTAMP_PROOF.md",
+            "github_timestamps_url": "https://github.com/david44hello/paper_bounded-height-products-drinfeld-modules/tree/main/timestamps/v4",
+            "files": [
+              "SHA256SUMS.txt",
+              "SHA256SUMS.txt.ots",
+              "SHA256SUMS.txt.tsr",
+              "TIMESTAMP_PROOF.md",
+              "TIMESTAMP_PROOF.txt",
+              "bounded_height_products_drinfeld_modules_v4.pdf.ots",
+              "bounded_height_products_drinfeld_modules_v4.pdf.tsr"
+            ]
+          }
+        },
         {
           "orig_version": "v3",
           "version": "MV3",
@@ -79587,7 +79747,7 @@
           "earliest_utc_iso": "2026-12-23T16:01:18Z",
           "earliest_source": "GitHub",
           "date": "2026-12-23",
-          "pdf_url": "https://mathpreprints.org/FBOEQ.ZKDFY/v3.pdf",
+          "pdf_url": "https://zenodo.org/records/25572667/files/bounded_height_products_drinfeld_modules_v3.pdf",
           "lean4": true,
           "lean4_status": "partial",
           "lean4_url": "https://github.com/david44hello/paper_bounded-height-products-drinfeld-modules/tree/v3",
@@ -79757,7 +79917,7 @@
           "earliest_utc_iso": "2026-12-18T05:05:03Z",
           "earliest_source": "Zenodo",
           "date": "2026-12-18",
-          "pdf_url": "https://zenodo.org/records/25367994/files/paper_102-3W_v1.pdf",
+          "pdf_url": "https://mathpreprints.org/FBOEQ.ZKDFY/v1.pdf",
           "lean4": false,
           "lean4_status": "none",
           "lean4_url": "",
@@ -79825,24 +79985,24 @@
       ],
       "mirrors": {
         "master": {
-          "version": "MV3",
+          "version": "MV4",
           "url": "https://mathfolio.org/FBOEQ.ZKDFY",
           "status": "Master",
-          "pdf_url": "https://mathpreprints.org/FBOEQ.ZKDFY/v3.pdf"
+          "pdf_url": "https://mathpreprints.org/FBOEQ.ZKDFY/v4.pdf"
         },
         "zenodo": {
-          "version": "MV3",
+          "version": "MV4",
           "doi": "10.5281/zenodo.25367993",
-          "record_id": "25572667",
+          "record_id": "25770290",
           "url": "https://doi.org/10.5281/zenodo.25367993",
-          "status": "Live (MV3)"
+          "status": "Live (MV4)"
         },
         "github": {
           "repo": "david44hello/paper_bounded-height-products-drinfeld-modules",
-          "version": "MV3",
-          "tag": "v3",
+          "version": "MV4",
+          "tag": "v4",
           "url": "https://github.com/david44hello/paper_bounded-height-products-drinfeld-modules",
-          "status": "Live (MV3)"
+          "status": "Live (MV4)"
         },
         "hexagon": {
           "id": "2612.04567",
