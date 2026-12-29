@@ -1,7 +1,7 @@
 {
   "site_name": "MathPreprints",
   "domain": "mathpreprints.org",
-  "generated_utc": "2026-12-29T02:38:21Z",
+  "generated_utc": "2026-12-29T02:46:25Z",
   "users": [
     {
       "username": "davegoel",
@@ -1404,13 +1404,13 @@
           "pdf_url": "https://mathpreprints.org/NKDXF.VJFBR/v1.pdf",
           "lean4": true,
           "lean4_status": "partial",
-          "lean4_url": "https://github.com/david44hello/paper_ferroelectric_and_flexoelectric_limits/tree/v1",
+          "lean4_url": "https://github.com/david44hello/paper_ferroelectric_and_flexoelectric_limits/tree/main/lean",
           "note": "",
           "zenodo_record_id": "25721537",
           "zenodo_url": "https://zenodo.org/records/25721537",
           "github_tag": "v1",
           "github_tag_url": "https://github.com/david44hello/paper_ferroelectric_and_flexoelectric_limits/tree/v1",
-          "hexagon_status": "NONE",
+          "hexagon_status": "QUEUED",
           "palomar_id": "",
           "platforms": {
             "mathfolio": {
@@ -1438,7 +1438,7 @@
             },
             "hexagon": {
               "present": false,
-              "status": "NONE",
+              "status": "QUEUED",
               "url": "",
               "id": "",
               "version": "",
@@ -1525,13 +1525,13 @@
           "verified": false,
           "label": "Lean 4 (partial)",
           "summary": "Partial Lean 4 companion (selected steps; see paper footnote)",
-          "url": "https://github.com/david44hello/paper_ferroelectric_and_flexoelectric_limits"
+          "url": "https://github.com/david44hello/paper_ferroelectric_and_flexoelectric_limits/tree/main/lean"
         },
         "lean": {
           "status": "PARTIAL",
           "verified": false,
           "label": "Partial Lean 4 companion (selected steps; see paper footnote)",
-          "url": "https://github.com/david44hello/paper_ferroelectric_and_flexoelectric_limits"
+          "url": "https://github.com/david44hello/paper_ferroelectric_and_flexoelectric_limits/tree/main/lean"
         }
       }
     },
@@ -2576,7 +2576,7 @@
           "zenodo_url": "https://zenodo.org/records/25714198",
           "github_tag": "v2",
           "github_tag_url": "https://github.com/david44hello/paper_singleton_sections_affine_planes/tree/v2",
-          "hexagon_status": "QUEUED",
+          "hexagon_status": "MODERATION",
           "palomar_id": "",
           "platforms": {
             "mathfolio": {
@@ -2604,7 +2604,7 @@
             },
             "hexagon": {
               "present": false,
-              "status": "QUEUED",
+              "status": "MODERATION",
               "url": "",
               "id": "",
               "version": "",
@@ -14854,7 +14854,23 @@
           "pdf_sha256": "f55a9a0136f1f4cbf39200139ca07c5865c7248f1c1a1e7d3a5bb39793d57f93",
           "pdf_bytes": 1142216,
           "proofs": {
-            "has_proofs": false
+            "has_proofs": true,
+            "sha256sums_url": "https://mathpreprints.org/HFJCG.WCVTH/proofs/v2/SHA256SUMS.txt",
+            "tsr_url": "https://mathpreprints.org/HFJCG.WCVTH/proofs/v2/radiative_cooling_caps_atmospheric_outflow_v2.pdf.tsr",
+            "tsr_sums_url": "https://mathpreprints.org/HFJCG.WCVTH/proofs/v2/SHA256SUMS.txt.tsr",
+            "ots_url": "https://mathpreprints.org/HFJCG.WCVTH/proofs/v2/radiative_cooling_caps_atmospheric_outflow_v2.pdf.ots",
+            "ots_sums_url": "https://mathpreprints.org/HFJCG.WCVTH/proofs/v2/SHA256SUMS.txt.ots",
+            "proof_doc_url": "https://mathpreprints.org/HFJCG.WCVTH/proofs/v2/TIMESTAMP_PROOF.md",
+            "github_timestamps_url": "https://github.com/david44hello/paper_atmospheric_escape_bounds/tree/main/timestamps/v2",
+            "files": [
+              "SHA256SUMS.txt",
+              "SHA256SUMS.txt.ots",
+              "SHA256SUMS.txt.tsr",
+              "TIMESTAMP_PROOF.md",
+              "TIMESTAMP_PROOF.txt",
+              "radiative_cooling_caps_atmospheric_outflow_v2.pdf.ots",
+              "radiative_cooling_caps_atmospheric_outflow_v2.pdf.tsr"
+            ]
           }
         },
         {
@@ -19485,7 +19501,23 @@
           "pdf_sha256": "12bde6318739f98271e1471fc7226480729f8db9fb93ba6883e466210a751935",
           "pdf_bytes": 634076,
           "proofs": {
-            "has_proofs": false
+            "has_proofs": true,
+            "sha256sums_url": "https://mathpreprints.org/TCJXW.DVLGB/proofs/v3/SHA256SUMS.txt",
+            "tsr_url": "https://mathpreprints.org/TCJXW.DVLGB/proofs/v3/elastic_minimizers_euler_lagrange_v3.pdf.tsr",
+            "tsr_sums_url": "https://mathpreprints.org/TCJXW.DVLGB/proofs/v3/SHA256SUMS.txt.tsr",
+            "ots_url": "https://mathpreprints.org/TCJXW.DVLGB/proofs/v3/elastic_minimizers_euler_lagrange_v3.pdf.ots",
+            "ots_sums_url": "https://mathpreprints.org/TCJXW.DVLGB/proofs/v3/SHA256SUMS.txt.ots",
+            "proof_doc_url": "https://mathpreprints.org/TCJXW.DVLGB/proofs/v3/TIMESTAMP_PROOF.md",
+            "github_timestamps_url": "https://github.com/david44hello/paper_elastic_minimizers_euler_lagrange/tree/main/timestamps/v3",
+            "files": [
+              "SHA256SUMS.txt",
+              "SHA256SUMS.txt.ots",
+              "SHA256SUMS.txt.tsr",
+              "TIMESTAMP_PROOF.md",
+              "TIMESTAMP_PROOF.txt",
+              "elastic_minimizers_euler_lagrange_v3.pdf.ots",
+              "elastic_minimizers_euler_lagrange_v3.pdf.tsr"
+            ]
           }
         },
         {
@@ -19583,7 +19615,7 @@
           "earliest_utc_iso": "2026-12-26T04:10:54Z",
           "earliest_source": "GitHub",
           "date": "2026-12-26",
-          "pdf_url": "https://mathpreprints.org/TCJXW.DVLGB/v1.pdf",
+          "pdf_url": "https://zenodo.org/records/25646632/files/elastic_minimizers_euler_lagrange_v1.pdf",
           "lean4": false,
           "lean4_status": "none",
           "lean4_url": "",
@@ -22289,7 +22321,7 @@
           "earliest_utc_iso": "2026-12-26T01:19:23Z",
           "earliest_source": "GitHub",
           "date": "2026-12-26",
-          "pdf_url": "https://mathpreprints.org/VMGFP.XKFXJ/v1.pdf",
+          "pdf_url": "https://zenodo.org/records/25644381/files/finite_stefan_boltzmann_law.pdf",
           "lean4": false,
           "lean4_status": "none",
           "lean4_url": "",
