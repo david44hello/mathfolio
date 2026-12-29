@@ -1,7 +1,7 @@
 {
   "site_name": "MathPreprints",
   "domain": "mathpreprints.org",
-  "generated_utc": "2026-12-29T16:44:42Z",
+  "generated_utc": "2026-12-29T16:55:33Z",
   "users": [
     {
       "username": "davegoel",
@@ -16527,9 +16527,9 @@
           "earliest_source": "GitHub",
           "date": "2026-12-27",
           "pdf_url": "https://mathpreprints.org/WGDCS.SSWPH/v1.pdf",
-          "lean4": false,
-          "lean4_status": "none",
-          "lean4_url": "",
+          "lean4": true,
+          "lean4_status": "partial",
+          "lean4_url": "https://github.com/david44hello/paper_pipe_flow_radial_growth",
           "note": "",
           "zenodo_record_id": "25672146",
           "zenodo_url": "https://zenodo.org/records/25672146",
@@ -16646,17 +16646,17 @@
           "status": ""
         },
         "lean4": {
-          "status": "NONE",
+          "status": "PARTIAL",
           "verified": false,
-          "label": "",
-          "summary": "",
-          "url": ""
+          "label": "Lean 4 (partial)",
+          "summary": "Partial Lean 4 companion (selected steps; see paper footnote)",
+          "url": "https://github.com/david44hello/paper_pipe_flow_radial_growth"
         },
         "lean": {
-          "status": "NONE",
+          "status": "PARTIAL",
           "verified": false,
-          "label": "",
-          "url": ""
+          "label": "Partial Lean 4 companion (selected steps; see paper footnote)",
+          "url": "https://github.com/david44hello/paper_pipe_flow_radial_growth"
         }
       }
     },
