@@ -1,7 +1,7 @@
 {
   "site_name": "MathPreprints",
   "domain": "mathpreprints.org",
-  "generated_utc": "2026-12-29T18:19:37Z",
+  "generated_utc": "2026-12-29T18:44:18Z",
   "users": [
     {
       "username": "davegoel",
@@ -9,7 +9,7 @@
       "orcid": "0009-0008-7568-1943",
       "affiliation": "Independent",
       "hosting_mode": "hosted",
-      "paper_count": 624,
+      "paper_count": 625,
       "profile_path": "/u/davegoel/",
       "scholar_url": "https://scholar.google.com/citations?user=9O2t-MoAAAAJ",
       "arxiv_url": "https://arxiv.org/a/goel_d_2.html",
@@ -37,8 +37,173 @@
       "external_works": []
     }
   ],
-  "paper_count": 624,
+  "paper_count": 625,
   "papers": [
+    {
+      "master_id": "VLDHJ.MZNNM",
+      "user": "davegoel",
+      "lifecycle_state": "ACTIVE",
+      "author": "Dave Goel",
+      "authors": [
+        {
+          "name": "Dave Goel",
+          "orcid": "0009-0008-7568-1943",
+          "handle": "davegoel"
+        }
+      ],
+      "orcid": "0009-0008-7568-1943",
+      "title": "Near Equilibrium, Conduction and Radiation Together Carry at Least Their Sum and at Most Rosseland's Limit, in 3D at Every Optical Depth",
+      "abstract": "In foams, aerogels, ceramic tiles and multilayer insulation, heat travels by conduction and by thermal radiation at the same time, and the two exchange energy at every interior point. How much heat flows when both act together? We prove five laws for steady heat flow between a hot and a cold wall, mainly in three dimensions. For continuous media we assume a weak solution with finite dissipation and natural integrability and comparison bounds. (1) For small temperature differences the coupled conductance is at least the sum of the conductances of conduction alone and of radiation alone, and at most that of Rosseland's diffusion model. This holds at every optical depth, for media that vary in space and with frequency, and for diffuse walls of any emissivity. (2) In the same regime, enclosed transparent voids, where Rosseland's conductivity is infinite, raise the conductance only up to a finite ceiling. In an opaque solid this ceiling does not depend on the temperature. (3) Again for small differences, at fixed extinction and with isotropic or Rayleigh scattering, a medium that only scatters has the smallest conductance in every geometry. In the diffusion model of a gray slab with constant conductivity, extinction proportional to $T^{3/2}$ is the best use of a given optical depth, and it lowers the heat flow by up to $10\\%$. (4) In multilayer insulation, modeled as a network of shields and spacers, the excess over the sum is given by the parallel sum of two matrices for small differences. In chains of layers with proportional conductances there is no excess, also with the full $T^4$ law. (5) At any temperature difference, a gray medium whose conductivity and optical coefficients do not depend on the temperature carries at least $16/25$ of the heat flow of conduction alone plus all of the heat flow of radiation alone. If instead the conductivity grows like $T^3$, the bounds of the first law hold without change. The proofs rest on a minimum principle and a matching maximum principle for the coupled linearized equations. Numerical solutions in one and three dimensions agree with the bounds for gray media. This work was done with the assistance of AI tools under the...",
+      "category": "Radiative-Conductive Thermal Physics / Kinetic Transport / Continuum Heat Transfer / Mathematical Physics",
+      "discipline": "Physics & Science",
+      "latest_version": "MV1",
+      "version_count": 1,
+      "first_date": "2026-12-29T18:33:28Z",
+      "latest_date": "2026-12-29T18:33:28Z",
+      "published_date": "2026-12-29",
+      "pdf_url": "https://mathpreprints.org/VLDHJ.MZNNM/v1.pdf",
+      "versions": [
+        {
+          "orig_version": "v1",
+          "version": "MV1",
+          "earliest_utc": "2026-12-29 18:33 UTC",
+          "earliest_utc_iso": "2026-12-29T18:33:28Z",
+          "earliest_source": "GitHub",
+          "date": "2026-12-29",
+          "pdf_url": "https://mathpreprints.org/VLDHJ.MZNNM/v1.pdf",
+          "lean4": false,
+          "lean4_status": "none",
+          "lean4_url": "",
+          "note": "",
+          "zenodo_record_id": "25765025",
+          "zenodo_url": "https://zenodo.org/records/25765025",
+          "github_tag": "v1",
+          "github_tag_url": "https://github.com/david44hello/paper_radiative_conductive_five_laws/tree/v1",
+          "hexagon_status": "NONE",
+          "palomar_id": "",
+          "platforms": {
+            "mathfolio": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://mathpreprints.org/VLDHJ.MZNNM/mv1/",
+              "utc": "2026-12-29 18:42 UTC",
+              "has_pdf": true
+            },
+            "github": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://github.com/david44hello/paper_radiative_conductive_five_laws/tree/v1",
+              "tag": "v1",
+              "utc": "2026-12-29 18:33 UTC"
+            },
+            "zenodo": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://zenodo.org/records/25765025",
+              "record_id": "25765025",
+              "doi": "10.5281/zenodo.25765025",
+              "version": "v1",
+              "utc": "2026-12-29 18:41 UTC"
+            },
+            "hexagon": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "version": "",
+              "utc": ""
+            },
+            "palomar": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "utc": ""
+            }
+          },
+          "version_slug": "mv1",
+          "authors": [
+            {
+              "name": "Dave Goel",
+              "orcid": "0009-0008-7568-1943",
+              "handle": "davegoel"
+            }
+          ],
+          "pdf_sha256": "56765aaea0b44043c063d81a847312d152c96f07ef7e94b3a1ea3abf6c3c643f",
+          "pdf_bytes": 892133,
+          "proofs": {
+            "has_proofs": true,
+            "sha256sums_url": "https://mathpreprints.org/VLDHJ.MZNNM/proofs/v1/SHA256SUMS.txt",
+            "tsr_url": "https://mathpreprints.org/VLDHJ.MZNNM/proofs/v1/radiative_conductive_five_laws_v1.pdf.tsr",
+            "tsr_sums_url": "https://mathpreprints.org/VLDHJ.MZNNM/proofs/v1/SHA256SUMS.txt.tsr",
+            "ots_url": "https://mathpreprints.org/VLDHJ.MZNNM/proofs/v1/radiative_conductive_five_laws_v1.pdf.ots",
+            "ots_sums_url": "https://mathpreprints.org/VLDHJ.MZNNM/proofs/v1/SHA256SUMS.txt.ots",
+            "proof_doc_url": "https://mathpreprints.org/VLDHJ.MZNNM/proofs/v1/TIMESTAMP_PROOF.md",
+            "github_timestamps_url": "https://github.com/david44hello/paper_radiative_conductive_five_laws/tree/main/timestamps/v1",
+            "files": [
+              "SHA256SUMS.txt",
+              "SHA256SUMS.txt.ots",
+              "SHA256SUMS.txt.tsr",
+              "TIMESTAMP_PROOF.md",
+              "TIMESTAMP_PROOF.txt",
+              "radiative_conductive_five_laws_v1.pdf.ots",
+              "radiative_conductive_five_laws_v1.pdf.tsr"
+            ]
+          }
+        }
+      ],
+      "mirrors": {
+        "master": {
+          "version": "MV1",
+          "url": "https://mathfolio.org/VLDHJ.MZNNM",
+          "status": "Master",
+          "pdf_url": "https://mathpreprints.org/VLDHJ.MZNNM/v1.pdf"
+        },
+        "zenodo": {
+          "version": "MV1",
+          "doi": "10.5281/zenodo.25765024",
+          "record_id": "25765025",
+          "url": "https://doi.org/10.5281/zenodo.25765024",
+          "status": "Live (MV1)"
+        },
+        "github": {
+          "repo": "david44hello/paper_radiative_conductive_five_laws",
+          "version": "MV1",
+          "tag": "v1",
+          "url": "https://github.com/david44hello/paper_radiative_conductive_five_laws",
+          "status": "Live (MV1)"
+        },
+        "hexagon": {
+          "id": "",
+          "version": "",
+          "url": "",
+          "status": "Not on Hexagon"
+        },
+        "palomar": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "arxiv": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "lean4": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "summary": "",
+          "url": ""
+        },
+        "lean": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "url": ""
+        }
+      }
+    },
     {
       "master_id": "BXKDX.WVRMC",
       "user": "davegoel",
@@ -896,15 +1061,15 @@
           "earliest_source": "Zenodo",
           "date": "2026-12-29",
           "pdf_url": "https://mathpreprints.org/XJBCH.PHFXR/v1.pdf",
-          "lean4": false,
-          "lean4_status": "none",
-          "lean4_url": "",
+          "lean4": true,
+          "lean4_status": "partial",
+          "lean4_url": "https://github.com/david44hello/paper_thermoelastic_damping_five_laws/tree/main/lean",
           "note": "",
           "zenodo_record_id": "25757606",
           "zenodo_url": "https://zenodo.org/records/25757606",
           "github_tag": "",
           "github_tag_url": "https://github.com/david44hello/paper_thermoelastic_damping_five_laws",
-          "hexagon_status": "NONE",
+          "hexagon_status": "QUEUED",
           "palomar_id": "",
           "platforms": {
             "mathfolio": {
@@ -932,7 +1097,7 @@
             },
             "hexagon": {
               "present": false,
-              "status": "NONE",
+              "status": "QUEUED",
               "url": "",
               "id": "",
               "version": "",
@@ -1015,17 +1180,17 @@
           "status": ""
         },
         "lean4": {
-          "status": "NONE",
+          "status": "PARTIAL",
           "verified": false,
-          "label": "",
-          "summary": "",
-          "url": ""
+          "label": "Lean 4 (partial)",
+          "summary": "Partial Lean 4 companion (selected steps; see paper footnote)",
+          "url": "https://github.com/david44hello/paper_thermoelastic_damping_five_laws/tree/main/lean"
         },
         "lean": {
-          "status": "NONE",
+          "status": "PARTIAL",
           "verified": false,
-          "label": "",
-          "url": ""
+          "label": "Partial Lean 4 companion (selected steps; see paper footnote)",
+          "url": "https://github.com/david44hello/paper_thermoelastic_damping_five_laws/tree/main/lean"
         }
       }
     },
@@ -5351,15 +5516,15 @@
           "earliest_source": "GitHub",
           "date": "2026-12-29",
           "pdf_url": "https://mathpreprints.org/GGDCJ.JMFXV/v1.pdf",
-          "lean4": false,
-          "lean4_status": "none",
-          "lean4_url": "",
+          "lean4": true,
+          "lean4_status": "partial",
+          "lean4_url": "https://github.com/david44hello/paper_griffith_crack_regularity/tree/main/lean",
           "note": "",
           "zenodo_record_id": "25738413",
           "zenodo_url": "https://zenodo.org/records/25738413",
           "github_tag": "v1",
           "github_tag_url": "https://github.com/david44hello/paper_griffith_crack_regularity/tree/v1",
-          "hexagon_status": "NONE",
+          "hexagon_status": "QUEUED",
           "palomar_id": "",
           "platforms": {
             "mathfolio": {
@@ -5387,7 +5552,7 @@
             },
             "hexagon": {
               "present": false,
-              "status": "NONE",
+              "status": "QUEUED",
               "url": "",
               "id": "",
               "version": "",
@@ -5470,17 +5635,17 @@
           "status": ""
         },
         "lean4": {
-          "status": "NONE",
+          "status": "PARTIAL",
           "verified": false,
-          "label": "",
-          "summary": "",
-          "url": ""
+          "label": "Lean 4 (partial)",
+          "summary": "Partial Lean 4 companion (selected steps; see paper footnote)",
+          "url": "https://github.com/david44hello/paper_griffith_crack_regularity/tree/main/lean"
         },
         "lean": {
-          "status": "NONE",
+          "status": "PARTIAL",
           "verified": false,
-          "label": "",
-          "url": ""
+          "label": "Partial Lean 4 companion (selected steps; see paper footnote)",
+          "url": "https://github.com/david44hello/paper_griffith_crack_regularity/tree/main/lean"
         }
       }
     },
@@ -11335,15 +11500,15 @@
           "earliest_source": "GitHub",
           "date": "2026-12-29",
           "pdf_url": "https://mathpreprints.org/RHHTF.MVNTG/v2.pdf",
-          "lean4": false,
-          "lean4_status": "none",
-          "lean4_url": "",
+          "lean4": true,
+          "lean4_status": "verified",
+          "lean4_url": "https://github.com/david44hello/paper_schur-van-der-waerden-13-14/tree/v2",
           "note": "",
           "zenodo_record_id": "25746341",
           "zenodo_url": "https://zenodo.org/records/25746341",
           "github_tag": "v2",
           "github_tag_url": "https://github.com/david44hello/paper_schur-van-der-waerden-13-14/tree/v2",
-          "hexagon_status": "NONE",
+          "hexagon_status": "QUEUED",
           "palomar_id": "",
           "platforms": {
             "mathfolio": {
@@ -11371,7 +11536,7 @@
             },
             "hexagon": {
               "present": false,
-              "status": "NONE",
+              "status": "QUEUED",
               "url": "",
               "id": "",
               "version": "",
@@ -11542,17 +11707,17 @@
           "status": ""
         },
         "lean4": {
-          "status": "NONE",
-          "verified": false,
-          "label": "",
-          "summary": "",
-          "url": ""
+          "status": "VERIFIED",
+          "verified": true,
+          "label": "Lean 4",
+          "summary": "Lean 4 verified (10 checked statements)",
+          "url": "https://github.com/david44hello/paper_schur-van-der-waerden-13-14/tree/main/lean"
         },
         "lean": {
-          "status": "NONE",
-          "verified": false,
-          "label": "",
-          "url": ""
+          "status": "VERIFIED",
+          "verified": true,
+          "label": "Lean 4 verified (10 checked statements)",
+          "url": "https://github.com/david44hello/paper_schur-van-der-waerden-13-14/tree/main/lean"
         }
       }
     },
