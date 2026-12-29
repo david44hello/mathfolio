@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Lean 4 Proof, Given Cited Elasticity and Potential Theory Inputs: Dave Goel&#x27;s (2026) Six Exact 3D Elastic Adhesion Laws · Lean Blog · MathPreprints</title>
+  <meta name="description" content="Given named background inputs from elasticity, Sobolev trace, Fourier, and potential theory for 48 conditional declarations (with 23 declarations using no cited inputs), we proved 71 declarations treating all 14 main result groups of Dave Goel&#x27;s (2026) 3D elastic adhesion paper in Lean 4 using only Lean&#x27;s three standard axioms.">
+  <link rel="canonical" href="https://mathpreprints.org/u/davegoel/lean/six-exact-3d-laws-break-jkr-1971-elastic-adhesion-barrier/">
+  <link rel="alternate" type="application/rss+xml" title="Dave Goel — Lean Blog RSS" href="https://mathpreprints.org/u/davegoel/lean/feed.xml">
+  <meta property="og:site_name" content="MathPreprints">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Lean 4 Proof, Given Cited Elasticity and Potential Theory Inputs: Dave Goel&#x27;s (2026) Six Exact 3D Elastic Adhesion Laws · Lean Blog · MathPreprints">
+  <meta property="og:description" content="Given named background inputs from elasticity, Sobolev trace, Fourier, and potential theory for 48 conditional declarations (with 23 declarations using no cited inputs), we proved 71 declarations treating all 14 main result groups of Dave Goel&#x27;s (2026) 3D elastic adhesion paper in Lean 4 using only Lean&#x27;s three standard axioms.">
+  <meta property="og:url" content="https://mathpreprints.org/u/davegoel/lean/six-exact-3d-laws-break-jkr-1971-elastic-adhesion-barrier/">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Lean 4 Proof, Given Cited Elasticity and Potential Theory Inputs: Dave Goel&#x27;s (2026) Six Exact 3D Elastic Adhesion Laws · Lean Blog · MathPreprints">
+  <meta name="twitter:description" content="Given named background inputs from elasticity, Sobolev trace, Fourier, and potential theory for 48 conditional declarations (with 23 declarations using no cited inputs), we proved 71 declarations treating all 14 main result groups of Dave Goel&#x27;s (2026) 3D elastic adhesion paper in Lean 4 using only Lean&#x27;s three standard axioms.">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","headline":"Lean 4 Proof, Given Cited Elasticity and Potential Theory Inputs: Dave Goel's (2026) Six Exact 3D Elastic Adhesion Laws","description":"Given named background inputs from elasticity, Sobolev trace, Fourier, and potential theory for 48 conditional declarations (with 23 declarations using no cited inputs), we proved 71 declarations treating all 14 main result groups of Dave Goel's (2026) 3D elastic adhesion paper in Lean 4 using only Lean's three standard axioms.","datePublished":"2026-12-29","dateModified":"2026-12-29","url":"https://mathpreprints.org/u/davegoel/lean/six-exact-3d-laws-break-jkr-1971-elastic-adhesion-barrier/","mainEntityOfPage":{"@type":"WebPage","@id":"https://mathpreprints.org/u/davegoel/lean/six-exact-3d-laws-break-jkr-1971-elastic-adhesion-barrier/"},"author":{"@type":"Person","name":"Dave Goel","url":"https://mathpreprints.org/u/davegoel/"},"publisher":{"@type":"Organization","name":"MathPreprints","url":"https://mathpreprints.org/"},"keywords":"Lean 4, Continuum Mechanics, Elasticity, Adhesion, Dave Goel","about":{"@type":"ScholarlyArticle","name":"Six Exact 3D Laws Break the JKR (1971) Smooth-Shape Barrier in Elastic Adhesion","url":"https://mathpreprints.org/BVXGV.XDGGZ/"}}</script>
+  <link rel="icon" href="../../../../assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../../../../assets/style.css?v=97e7b35f">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="shell site-header-inner">
+      <a class="wordmark" href="../../../../" aria-label="MathPreprints home">
+        <span>MATHPREPRINTS</span><span class="wordmark-accent">.org</span>
+      </a>
+      <nav class="site-nav" aria-label="Primary navigation">
+        <a href="../../../../">Researchers</a>
+        <a href="../../../../u/davegoel/">Dave Goel</a>
+        <a href="../../../../u/davegoel/lean/" aria-current="page">Lean Blog</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="record-page" id="main-content" tabindex="-1">
+    <div class="shell">
+      <div class="up-nav-row">
+        <a class="btn-up" href="../../../../u/davegoel/lean/">↑ Back to Lean Blog</a>
+        <nav class="breadcrumbs" aria-label="Breadcrumb">
+          <a href="../../../../">MathPreprints</a>
+          <span class="sep">/</span>
+          <a href="../../../../u/davegoel/">Dave Goel</a>
+          <span class="sep">/</span>
+          <a href="../../../../u/davegoel/lean/">Lean Blog</a>
+          <span class="sep">/</span>
+          <span>six-exact-3d-laws-break-jkr-1971-elastic-adhesion-barrier</span>
+        </nav>
+      </div>
+
+      <article class="lean-article-shell">
+        <header class="record-header-card">
+          <div class="master-id-bar">
+            <div class="lean-post-badges">
+              <span class="pill pill-live"><span class="pill-dot" aria-hidden="true"></span>Verified Proof</span><span class="pill pill-lean">Lean 4 Verified (Given Cited Results)</span>
+            </div>
+            <div class="master-id-actions">
+              <button class="btn btn-sm" type="button" data-copy-text="https://mathpreprints.org/u/davegoel/lean/six-exact-3d-laws-break-jkr-1971-elastic-adhesion-barrier/">Copy Post URL</button>
+              <a class="btn btn-sm" href="../../../../u/davegoel/lean/feed.xml">RSS</a>
+            </div>
+          </div>
+
+          <h1>Lean 4 Proof, Given Cited Elasticity and Potential Theory Inputs: Dave Goel&#x27;s (2026) Six Exact 3D Elastic Adhesion Laws</h1>
+
+          <div class="tag-row">
+            <span class="tag">Lean 4</span><span class="tag">Continuum Mechanics</span><span class="tag">Elasticity</span><span class="tag">Adhesion</span><span class="tag">Dave Goel</span>
+          </div>
+
+          <p class="record-meta-line">Published <strong>Dec 29, 2026</strong> <span aria-hidden="true">·</span> Paper by Dave Goel <span aria-hidden="true">·</span> Lean 4 (71 decls) · lean4lean · nanoda 0.4.32 · con-leche · con-ron · lake comparator (2 results) · Lean&#x27;s 3 standard axioms</p>
+        </header>
+
+        <div class="record-layout">
+          <div class="record-primary">
+            <section class="paper-card lean-article-card">
+              <nav class="action-bar" aria-label="Proof and paper links">
+                <a class="btn btn-primary" href="../../../../BVXGV.XDGGZ/">MathPreprints Paper (BVXGV.XDGGZ)</a>
+<a class="btn" href="https://github.com/david44hello/paper_3d_elastic_adhesion_laws/tree/main/lean" target="_blank" rel="noopener noreferrer">Lean 4 Repository ↗</a>
+              </nav>
+
+              <div class="lean-article-body">
+                <p>Given named background inputs from elasticity, Sobolev trace, Fourier, and potential theory (including a strip-transform assumption for isotropic layers in Theorem 6(b)) for 48 conditional declarations—with 23 declarations using no cited inputs and no own proof steps assumed—we proved 71 declarations treating all 14 main result groups of Dave Goel&#x27;s (2026) paper <em>Six Exact 3D Laws Break the JKR (1971) Smooth-Shape Barrier in Elastic Adhesion</em> in Lean 4, using only Lean&#x27;s three standard axioms. Numerical studies remain outside Lean. Lean 4, <code>lean4lean</code>, <code>nanoda 0.4.32</code>, <code>con-leche</code>, and <code>con-ron</code> checked the proofs, with two selected results from Theorems 2(c) and 3(b) compared by <code>lake comparator</code>. See the Lean README for exact scope.</p>
+<h2>Links</h2>
+<ul><li><a href="https://mathpreprints.org/BVXGV.XDGGZ/" target="_blank" rel="noopener noreferrer">Paper (MathPreprints)</a></li><li><a href="https://hexagonmath.org/2612.09973" target="_blank" rel="noopener noreferrer">HexagonMath</a></li><li><a href="https://zenodo.org/records/25704030" target="_blank" rel="noopener noreferrer">Zenodo</a></li><li><a href="https://github.com/david44hello/paper_3d_elastic_adhesion_laws/tree/main/lean" target="_blank" rel="noopener noreferrer">Lean 4 Code (GitHub)</a></li></ul>
+              </div>
+            </section>
+          </div>
+
+          <aside class="record-sidebar">
+            <section class="side-card">
+              <h2>Verification Details</h2>
+              <dl class="identifier-list">
+                <div class="identifier-row"><dt>Published</dt><dd>Dec 29, 2026 (2026-12-29)</dd></div>
+<div class="identifier-row"><dt>Scope</dt><dd><strong>Lean 4 Verified (Given Cited Results)</strong></dd></div>
+<div class="identifier-row"><dt>Paper</dt><dd><a href="../../../../BVXGV.XDGGZ/">Six Exact 3D Laws Break the JKR (1971) Smooth-Shape Barrier in Elastic Adhesion</a></dd></div>
+<div class="identifier-row"><dt>Master ID</dt><dd><a href="../../../../BVXGV.XDGGZ/">BVXGV.XDGGZ</a></dd></div>
+<div class="identifier-row"><dt>Paper Authors</dt><dd>Dave Goel</dd></div>
+<div class="identifier-row"><dt>Lean 4 Code</dt><dd><a href="https://github.com/david44hello/paper_3d_elastic_adhesion_laws/tree/main/lean" target="_blank" rel="noopener noreferrer">david44hello/paper_3d_elastic_adhesion_laws ↗</a></dd></div>
+<div class="identifier-row"><dt>Verification</dt><dd>Lean 4 (71 decls) · lean4lean · nanoda 0.4.32 · con-leche · con-ron · lake comparator (2 results) · Lean&#x27;s 3 standard axioms</dd></div>
+              </dl>
+              <div class="citation-actions">
+                <button class="btn btn-primary btn-sm" type="button" data-copy-text="https://mathpreprints.org/u/davegoel/lean/six-exact-3d-laws-break-jkr-1971-elastic-adhesion-barrier/">Copy Post URL</button>
+                <a class="btn btn-sm" href="../../../../u/davegoel/lean/">All Lean Posts</a>
+              </div>
+            </section>
+          </aside>
+        </div>
+      </article>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="shell site-footer-inner">
+      <span>Permanent URL: <a href="https://mathpreprints.org/u/davegoel/lean/six-exact-3d-laws-break-jkr-1971-elastic-adhesion-barrier/">https://mathpreprints.org/u/davegoel/lean/six-exact-3d-laws-break-jkr-1971-elastic-adhesion-barrier/</a></span>
+      <span><a href="../../../../u/davegoel/lean/feed.xml">RSS Feed</a> · Updated Dec 29, 2026</span>
+    </div>
+  </footer>
+
+  <script src="../../../../assets/app.js?v=56f8e504" defer></script>
+</body>
+</html>
