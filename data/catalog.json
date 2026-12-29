@@ -1,7 +1,7 @@
 {
   "site_name": "MathPreprints",
   "domain": "mathpreprints.org",
-  "generated_utc": "2026-12-29T20:30:18Z",
+  "generated_utc": "2026-12-29T20:45:44Z",
   "users": [
     {
       "username": "davegoel",
@@ -9,7 +9,7 @@
       "orcid": "0009-0008-7568-1943",
       "affiliation": "Independent",
       "hosting_mode": "hosted",
-      "paper_count": 629,
+      "paper_count": 630,
       "profile_path": "/u/davegoel/",
       "scholar_url": "https://scholar.google.com/citations?user=9O2t-MoAAAAJ",
       "arxiv_url": "https://arxiv.org/a/goel_d_2.html",
@@ -37,8 +37,173 @@
       "external_works": []
     }
   ],
-  "paper_count": 629,
+  "paper_count": 630,
   "papers": [
+    {
+      "master_id": "ZFVCH.ZNZDB",
+      "user": "davegoel",
+      "lifecycle_state": "ACTIVE",
+      "author": "Dave Goel",
+      "authors": [
+        {
+          "name": "Dave Goel",
+          "orcid": "0009-0008-7568-1943",
+          "handle": "davegoel"
+        }
+      ],
+      "orcid": "0009-0008-7568-1943",
+      "title": "Hard-Sphere Boltzmann Gases Varying in One Direction Relax Exponentially Fast, However Far From Equilibrium They Start",
+      "abstract": "We prove that solutions of the hard-sphere Boltzmann equation on the torus converge exponentially fast to equilibrium, however far from equilibrium they start, if the data are planar, that is, if they depend on one space variable and on all three velocity variables. The data are nonnegative and bounded, with positive mass and with velocity decay of order greater than six. They may be arbitrarily large and discontinuous, and may contain vacuum. The convergence to the Maxwellian holds in the weighted supremum norm of the data, and this norm stays bounded uniformly in time. To our knowledge, for inhomogeneous data convergence with a rate far from equilibrium was known before only for data close to spatially homogeneous states, for data whose deviation from equilibrium is small in some integral sense, or under bounds assumed for all time along the solution. Each planar datum as above also has a neighborhood of nonnegative, fully three-dimensional data whose solutions are global and converge exponentially. If the planar datum has Gaussian velocity decay, we prove a Gaussian bound uniform in time. If its spatial derivative has Gaussian velocity decay as well, the theorem of Deng, Hani and Ma then gives relaxation for a gas of Newtonian hard spheres started from this profile, normalized to unit mass. In the Boltzmann–Grad limit its correlation functions of each fixed order approach the tensor powers of the Maxwellian along times that tend slowly to infinity. The key step is the bound uniform in time. The total entropy dissipation is finite. So if time is divided into windows of a fixed length, collisions nearly balance on all but finitely many of them. There a one-dimensional flux identity and a comparison of gain and loss make the norm contract up to an additive constant. This work was done with the assistance of AI tools under the author's supervision and steer; the author takes full responsibility for all contents.",
+      "category": "Mathematics",
+      "discipline": "Mathematics",
+      "latest_version": "MV1",
+      "version_count": 1,
+      "first_date": "2026-12-29T20:38:09Z",
+      "latest_date": "2026-12-29T20:38:09Z",
+      "published_date": "2026-12-29",
+      "pdf_url": "https://mathpreprints.org/ZFVCH.ZNZDB/v1.pdf",
+      "versions": [
+        {
+          "orig_version": "v1",
+          "version": "MV1",
+          "earliest_utc": "2026-12-29 20:38 UTC",
+          "earliest_utc_iso": "2026-12-29T20:38:09Z",
+          "earliest_source": "GitHub",
+          "date": "2026-12-29",
+          "pdf_url": "https://mathpreprints.org/ZFVCH.ZNZDB/v1.pdf",
+          "lean4": false,
+          "lean4_status": "none",
+          "lean4_url": "",
+          "note": "",
+          "zenodo_record_id": "25767900",
+          "zenodo_url": "https://zenodo.org/records/25767900",
+          "github_tag": "v1",
+          "github_tag_url": "https://github.com/david44hello/paper_hard_sphere_boltzmann_relaxation/tree/v1",
+          "hexagon_status": "NONE",
+          "palomar_id": "",
+          "platforms": {
+            "mathfolio": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://mathpreprints.org/ZFVCH.ZNZDB/mv1/",
+              "utc": "2026-12-29 20:44 UTC",
+              "has_pdf": true
+            },
+            "github": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://github.com/david44hello/paper_hard_sphere_boltzmann_relaxation/tree/v1",
+              "tag": "v1",
+              "utc": "2026-12-29 20:38 UTC"
+            },
+            "zenodo": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://zenodo.org/records/25767900",
+              "record_id": "25767900",
+              "doi": "10.5281/zenodo.25767900",
+              "version": "v1",
+              "utc": "2026-12-29 20:40 UTC"
+            },
+            "hexagon": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "version": "",
+              "utc": ""
+            },
+            "palomar": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "utc": ""
+            }
+          },
+          "version_slug": "mv1",
+          "authors": [
+            {
+              "name": "Dave Goel",
+              "orcid": "0009-0008-7568-1943",
+              "handle": "davegoel"
+            }
+          ],
+          "pdf_sha256": "0e467410838a25187b43c74ce9f09f35184d069701456dbe2802521f93b27348",
+          "pdf_bytes": 569663,
+          "proofs": {
+            "has_proofs": true,
+            "sha256sums_url": "https://mathpreprints.org/ZFVCH.ZNZDB/proofs/v1/SHA256SUMS.txt",
+            "tsr_url": "https://mathpreprints.org/ZFVCH.ZNZDB/proofs/v1/hard_sphere_boltzmann_relaxation_v1.pdf.tsr",
+            "tsr_sums_url": "https://mathpreprints.org/ZFVCH.ZNZDB/proofs/v1/SHA256SUMS.txt.tsr",
+            "ots_url": "https://mathpreprints.org/ZFVCH.ZNZDB/proofs/v1/hard_sphere_boltzmann_relaxation_v1.pdf.ots",
+            "ots_sums_url": "https://mathpreprints.org/ZFVCH.ZNZDB/proofs/v1/SHA256SUMS.txt.ots",
+            "proof_doc_url": "https://mathpreprints.org/ZFVCH.ZNZDB/proofs/v1/TIMESTAMP_PROOF.md",
+            "github_timestamps_url": "https://github.com/david44hello/paper_hard_sphere_boltzmann_relaxation/tree/main/timestamps/v1",
+            "files": [
+              "SHA256SUMS.txt",
+              "SHA256SUMS.txt.ots",
+              "SHA256SUMS.txt.tsr",
+              "TIMESTAMP_PROOF.md",
+              "TIMESTAMP_PROOF.txt",
+              "hard_sphere_boltzmann_relaxation_v1.pdf.ots",
+              "hard_sphere_boltzmann_relaxation_v1.pdf.tsr"
+            ]
+          }
+        }
+      ],
+      "mirrors": {
+        "master": {
+          "version": "MV1",
+          "url": "https://mathfolio.org/ZFVCH.ZNZDB",
+          "status": "Master",
+          "pdf_url": "https://mathpreprints.org/ZFVCH.ZNZDB/v1.pdf"
+        },
+        "zenodo": {
+          "version": "MV1",
+          "doi": "10.5281/zenodo.25767899",
+          "record_id": "25767900",
+          "url": "https://doi.org/10.5281/zenodo.25767899",
+          "status": "Live (MV1)"
+        },
+        "github": {
+          "repo": "david44hello/paper_hard_sphere_boltzmann_relaxation",
+          "version": "MV1",
+          "tag": "v1",
+          "url": "https://github.com/david44hello/paper_hard_sphere_boltzmann_relaxation",
+          "status": "Live (MV1)"
+        },
+        "hexagon": {
+          "id": "",
+          "version": "",
+          "url": "",
+          "status": "Not on Hexagon"
+        },
+        "palomar": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "arxiv": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "lean4": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "summary": "",
+          "url": ""
+        },
+        "lean": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "url": ""
+        }
+      }
+    },
     {
       "master_id": "PZMDR.XGXHG",
       "user": "davegoel",
@@ -566,15 +731,15 @@
           "earliest_source": "GitHub",
           "date": "2026-12-29",
           "pdf_url": "https://mathpreprints.org/STJXW.GXHGD/v1.pdf",
-          "lean4": false,
-          "lean4_status": "none",
-          "lean4_url": "",
+          "lean4": true,
+          "lean4_status": "verified",
+          "lean4_url": "https://github.com/david44hello/paper_hadwiger_illumination_anti_blocking/tree/v1",
           "note": "",
           "zenodo_record_id": "25766531",
           "zenodo_url": "https://zenodo.org/records/25766531",
           "github_tag": "v1",
           "github_tag_url": "https://github.com/david44hello/paper_hadwiger_illumination_anti_blocking/tree/v1",
-          "hexagon_status": "NONE",
+          "hexagon_status": "QUEUED",
           "palomar_id": "",
           "platforms": {
             "mathfolio": {
@@ -602,7 +767,7 @@
             },
             "hexagon": {
               "present": false,
-              "status": "NONE",
+              "status": "QUEUED",
               "url": "",
               "id": "",
               "version": "",
@@ -685,17 +850,17 @@
           "status": ""
         },
         "lean4": {
-          "status": "NONE",
-          "verified": false,
-          "label": "",
-          "summary": "",
-          "url": ""
+          "status": "VERIFIED",
+          "verified": true,
+          "label": "Lean 4",
+          "summary": "Lean 4 verified (16 checked statements)",
+          "url": "https://github.com/david44hello/paper_hadwiger_illumination_anti_blocking/tree/main/lean"
         },
         "lean": {
-          "status": "NONE",
-          "verified": false,
-          "label": "",
-          "url": ""
+          "status": "VERIFIED",
+          "verified": true,
+          "label": "Lean 4 verified (16 checked statements)",
+          "url": "https://github.com/david44hello/paper_hadwiger_illumination_anti_blocking/tree/main/lean"
         }
       }
     },
