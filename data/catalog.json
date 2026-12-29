@@ -1,7 +1,7 @@
 {
   "site_name": "MathPreprints",
   "domain": "mathpreprints.org",
-  "generated_utc": "2026-12-29T07:19:52Z",
+  "generated_utc": "2026-12-29T07:39:23Z",
   "users": [
     {
       "username": "davegoel",
@@ -6459,7 +6459,7 @@
           "zenodo_url": "https://zenodo.org/records/25694195",
           "github_tag": "v1",
           "github_tag_url": "https://github.com/david44hello/paper_graphical_zonotopes_returns_multipartite/tree/v1",
-          "hexagon_status": "MODERATION",
+          "hexagon_status": "LIVE",
           "palomar_id": "",
           "platforms": {
             "mathfolio": {
@@ -6486,12 +6486,12 @@
               "utc": "2026-12-27 18:25 UTC"
             },
             "hexagon": {
-              "present": false,
-              "status": "MODERATION",
-              "url": "",
-              "id": "",
+              "present": true,
+              "status": "LIVE",
+              "url": "https://hexagonmath.org/2612.10983",
+              "id": "2612.10983",
               "version": "",
-              "utc": ""
+              "utc": "2026-12-29 07:17 UTC"
             },
             "palomar": {
               "present": false,
@@ -6554,10 +6554,10 @@
           "status": "Live (MV1)"
         },
         "hexagon": {
-          "id": "",
-          "version": "",
-          "url": "",
-          "status": "Not on Hexagon"
+          "id": "2612.10983",
+          "version": "MV1",
+          "url": "https://hexagonmath.org/2612.10983",
+          "status": "Live (MV1)"
         },
         "palomar": {
           "id": "",
@@ -13451,16 +13451,104 @@
       ],
       "orcid": "0009-0008-7568-1943",
       "title": "Even Isotropic Log-Concave Laws Near the Cube Have Nearly the Cube's Entropy per Dimension, with Sharp Exponents",
-      "abstract": "Let X be a random vector in ℝⁿ with an even log-concave law μ and covariance matrix I, and let U_n be the uniform law on the cube [−√3, √3]ⁿ, which has covariance matrix I as well. The entropy form of the sharp slicing conjecture for symmetric convex bodies states that the differential entropy h(μ) is never below h(U_n) = (n/2) log 12. We do not prove this conjecture. We prove that laws close to the cube have entropy close to that of the cube, with sharp exponents and with an absolute constant C in every dimension: |h(μ)/n − (1/2) log 12| ≤ C min{ (W₂²(μ, U_n)/n)^(1/3), ((1/n) ∑_{i=1}^n E[X_i⁴] − 9/5)^(1/2) }. Here W₂ is the quadratic Wasserstein distance, and 9/5 is the fourth moment of each coordinate of the cube. Both exponents are optimal already in dimension one, where our examples have larger entropy than the uniform law. A possible entropy shortfall h(μ) < h(U_n) obeys a stronger bound, in which the transport exponent 1/3 improves to 2/3 up to a logarithmic factor. In the fourth moment bound, the lower estimate for h(μ) rests on a second theorem, which does not need evenness. If k coordinates of an isotropic log-concave random vector have nearly uniform marginal densities p_i, then its law is close to the product of the law of the other coordinates and k uniform laws on [−√3, √3]. The squared transport cost is at most an absolute constant times the sum of the deficits 1 − 1/(12 ‖p_i‖_∞²). A third theorem holds for all laws with finite second moments on a product of Euclidean spaces. The squared Wasserstein distance to a product law is at most 289 times the sum of the squared distances to the laws obtained by replacing one block at a time by an independent draw from its target marginal. This work was done with the assistance of AI tools under the author's supervision and steer; the author takes full responsibility for all contents.",
+      "abstract": "Let X be a random vector in ℝⁿ with an even log-concave law μ and covariance matrix I, and let U_n be the uniform law on the cube [−√3, √3]ⁿ, which has covariance matrix I as well. The entropy form of the sharp slicing conjecture for symmetric convex bodies states that the differential entropy h(μ) is never below h(U_n) = (n/2) log 12. We do not prove this conjecture. We prove that laws close to the cube have entropy close to that of the cube, with sharp exponents and with an absolute constant C in every dimension: |h(μ)/n − (1/2) log 12| ≤ C min{ (W₂²(μ, U_n)/n)^(1/3), ((1/n) ∑_{i=1}^n E[X_i⁴] − 9/5)^(1/2) }. Here W₂ is the quadratic Wasserstein distance, and 9/5 is the fourth moment of each coordinate of the cube. Both exponents are optimal already in dimension one, where our examples have larger entropy than the uniform law. A possible entropy shortfall h(μ) < h(U_n) obeys a stronger bound, in which the transport exponent 1/3 improves to 2/3 up to a logarithmic factor. In the fourth moment bound, the lower estimate for h(μ) rests on a second theorem, which does not need evenness. If k coordinates of an isotropic log-concave random vector have nearly uniform marginal densities p_i, then its law is close to the product of the law of the other coordinates and k uniform laws on [−√3, √3]. The squared transport cost is at most an absolute constant times the sum of the deficits 1 − 1/(12 ‖p_i‖_∞²). A third theorem holds for all laws with finite second moments on a product of Euclidean spaces. The squared Wasserstein distance to a product law is at most 289 times the sum of the squared distances to the laws obtained by replacing one block at a time by an independent draw from its target marginal. Lean source link (when available): https://github.com/david44hello/paper_entropy_near_the_cube/tree/main/lean This work was done with the assistance of AI tools under the author's supervision and steer; the author takes full responsibility for all contents (with machine-checked Lean 4 proofs linked where applicable).",
       "category": "Mathematics",
       "discipline": "Mathematics",
-      "latest_version": "MV1",
-      "version_count": 1,
+      "latest_version": "MV2",
+      "version_count": 2,
       "first_date": "2026-12-26T22:49:21Z",
-      "latest_date": "2026-12-26T22:49:21Z",
+      "latest_date": "2026-12-29T07:31:41Z",
       "published_date": "2026-12-26",
-      "pdf_url": "https://mathpreprints.org/MRLLQ.PVPNL/v1.pdf",
+      "pdf_url": "https://mathpreprints.org/MRLLQ.PVPNL/v2.pdf",
       "versions": [
+        {
+          "orig_version": "v2",
+          "version": "MV2",
+          "earliest_utc": "2026-12-29 07:31 UTC",
+          "earliest_utc_iso": "2026-12-29T07:31:41Z",
+          "earliest_source": "GitHub",
+          "date": "2026-12-29",
+          "pdf_url": "https://mathpreprints.org/MRLLQ.PVPNL/v2.pdf",
+          "lean4": true,
+          "lean4_status": "verified",
+          "lean4_url": "https://github.com/david44hello/paper_entropy_near_the_cube/tree/v2",
+          "note": "",
+          "zenodo_record_id": "25744081",
+          "zenodo_url": "https://zenodo.org/records/25744081",
+          "github_tag": "v2",
+          "github_tag_url": "https://github.com/david44hello/paper_entropy_near_the_cube/tree/v2",
+          "hexagon_status": "QUEUED",
+          "palomar_id": "",
+          "platforms": {
+            "mathfolio": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://mathpreprints.org/MRLLQ.PVPNL/mv2/",
+              "utc": "2026-12-29 07:35 UTC",
+              "has_pdf": true
+            },
+            "github": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://github.com/david44hello/paper_entropy_near_the_cube/tree/v2",
+              "tag": "v2",
+              "utc": "2026-12-29 07:31 UTC"
+            },
+            "zenodo": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://zenodo.org/records/25744081",
+              "record_id": "25744081",
+              "doi": "10.5281/zenodo.25744081",
+              "version": "v2",
+              "utc": "2026-12-29 07:35 UTC"
+            },
+            "hexagon": {
+              "present": false,
+              "status": "QUEUED",
+              "url": "",
+              "id": "",
+              "version": "",
+              "utc": ""
+            },
+            "palomar": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "utc": ""
+            }
+          },
+          "version_slug": "mv2",
+          "authors": [
+            {
+              "name": "Dave Goel",
+              "orcid": "0009-0008-7568-1943",
+              "handle": "davegoel"
+            }
+          ],
+          "pdf_sha256": "9a0c10bbb360713f8c029199b192bd865d53c0c75faaef470e06e96f4067d2f9",
+          "pdf_bytes": 490660,
+          "proofs": {
+            "has_proofs": true,
+            "sha256sums_url": "https://mathpreprints.org/MRLLQ.PVPNL/proofs/v2/SHA256SUMS.txt",
+            "tsr_url": "https://mathpreprints.org/MRLLQ.PVPNL/proofs/v2/entropy_near_the_cube_v2.pdf.tsr",
+            "tsr_sums_url": "https://mathpreprints.org/MRLLQ.PVPNL/proofs/v2/SHA256SUMS.txt.tsr",
+            "ots_url": "https://mathpreprints.org/MRLLQ.PVPNL/proofs/v2/entropy_near_the_cube_v2.pdf.ots",
+            "ots_sums_url": "https://mathpreprints.org/MRLLQ.PVPNL/proofs/v2/SHA256SUMS.txt.ots",
+            "proof_doc_url": "https://mathpreprints.org/MRLLQ.PVPNL/proofs/v2/TIMESTAMP_PROOF.md",
+            "github_timestamps_url": "https://github.com/david44hello/paper_entropy_near_the_cube/tree/main/timestamps/v2",
+            "files": [
+              "SHA256SUMS.txt",
+              "SHA256SUMS.txt.ots",
+              "SHA256SUMS.txt.tsr",
+              "TIMESTAMP_PROOF.md",
+              "TIMESTAMP_PROOF.txt",
+              "entropy_near_the_cube_v2.pdf.ots",
+              "entropy_near_the_cube_v2.pdf.tsr"
+            ]
+          }
+        },
         {
           "orig_version": "v1",
           "version": "MV1",
@@ -13552,24 +13640,24 @@
       ],
       "mirrors": {
         "master": {
-          "version": "MV1",
+          "version": "MV2",
           "url": "https://mathfolio.org/MRLLQ.PVPNL",
           "status": "Master",
-          "pdf_url": "https://mathpreprints.org/MRLLQ.PVPNL/v1.pdf"
+          "pdf_url": "https://mathpreprints.org/MRLLQ.PVPNL/v2.pdf"
         },
         "zenodo": {
-          "version": "MV1",
+          "version": "MV2",
           "doi": "10.5281/zenodo.25670096",
-          "record_id": "25670097",
+          "record_id": "25744081",
           "url": "https://doi.org/10.5281/zenodo.25670096",
-          "status": "Live (MV1)"
+          "status": "Live (MV2)"
         },
         "github": {
           "repo": "david44hello/paper_entropy_near_the_cube",
-          "version": "MV1",
-          "tag": "v1",
+          "version": "MV2",
+          "tag": "v2",
           "url": "https://github.com/david44hello/paper_entropy_near_the_cube",
-          "status": "Live (MV1)"
+          "status": "Live (MV2)"
         },
         "hexagon": {
           "id": "",
@@ -13588,17 +13676,17 @@
           "status": ""
         },
         "lean4": {
-          "status": "NONE",
-          "verified": false,
-          "label": "",
-          "summary": "",
-          "url": ""
+          "status": "VERIFIED",
+          "verified": true,
+          "label": "Lean 4",
+          "summary": "Lean 4 verified (6 checked statements)",
+          "url": "https://github.com/david44hello/paper_entropy_near_the_cube"
         },
         "lean": {
-          "status": "NONE",
-          "verified": false,
-          "label": "",
-          "url": ""
+          "status": "VERIFIED",
+          "verified": true,
+          "label": "Lean 4 verified (6 checked statements)",
+          "url": "https://github.com/david44hello/paper_entropy_near_the_cube"
         }
       }
     },
