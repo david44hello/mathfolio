@@ -1,7 +1,7 @@
 {
   "site_name": "MathPreprints",
   "domain": "mathpreprints.org",
-  "generated_utc": "2026-12-29T14:23:25Z",
+  "generated_utc": "2026-12-29T14:43:27Z",
   "users": [
     {
       "username": "davegoel",
@@ -9,7 +9,7 @@
       "orcid": "0009-0008-7568-1943",
       "affiliation": "Independent",
       "hosting_mode": "hosted",
-      "paper_count": 618,
+      "paper_count": 619,
       "profile_path": "/u/davegoel/",
       "scholar_url": "https://scholar.google.com/citations?user=9O2t-MoAAAAJ",
       "arxiv_url": "https://arxiv.org/a/goel_d_2.html",
@@ -37,8 +37,173 @@
       "external_works": []
     }
   ],
-  "paper_count": 618,
+  "paper_count": 619,
   "papers": [
+    {
+      "master_id": "XJBCH.PHFXR",
+      "user": "davegoel",
+      "lifecycle_state": "ACTIVE",
+      "author": "Dave Goel",
+      "authors": [
+        {
+          "name": "Dave Goel",
+          "orcid": "0009-0008-7568-1943",
+          "handle": "davegoel"
+        }
+      ],
+      "orcid": "0009-0008-7568-1943",
+      "title": "Five Exact 3D Laws Break Zener's (1937) Thin-Body Barrier in Thermoelastic Damping",
+      "abstract": "A vibrating solid loses energy because heat flows between its compressed and stretched parts. This thermoelastic damping limits small mechanical resonators and adds noise to gravitational-wave detectors. Since Zener (1937) and Biot (1956), exact results mostly needed weak coupling or thin bodies. We prove five laws for the full linear equations in three dimensions, at any coupling strength, for bounded Lipschitz bodies made of several anisotropic materials with thermal contact resistance; some parts need further assumptions. (1) At prescribed displacement, the loss tangent has a closed-form ceiling, and a logarithmic integral of the loss over all frequencies does not change with the conductivity or with contact resistances that stay finite. In a connected homogeneous isotropic body that is free and has no inner insulating barriers, the relaxation strength can reach $3/(1-2\\nu)$ times Zener's one-dimensional value, with Poisson ratio $\\nu$ ($5.36$ times for polycrystalline silicon). With the whole surface clamped and nonzero thermal expansion, the limit is strictly smaller. (2) The dissipated power and the quasistatic thermoelastic noise of a mirror have variational upper and lower bounds without a gap. (3) Every oscillating mode lies in an explicit region of the complex plane. If the ratio of the heat capacities at constant stress and strain has its maximum below nine, scaling the conductivity cannot make such a mode overdamped, and nine is sharp. (4) At a real prescribed displacement, we determine exactly when the power stays bounded at high frequency, and its leading coefficient if perfect contacts or an isothermal surface make it grow like the square root of frequency. (5) Several modes obey matrix sum rules. With uniform coefficients and perfect contacts, the diameter of a convex insulated body, or the volume of a body with isothermal surface, limits the damping at low frequency. This work was done with the assistance of AI tools under the author's supervision and steer; the author takes full responsibility for all contents.",
+      "category": "Coupled Linear Thermoelasticity / Resonator Physics / Gravitational-Wave Mirror Thermal Noise / Mathematical Physics",
+      "discipline": "Physics & Science",
+      "latest_version": "MV1",
+      "version_count": 1,
+      "first_date": "2026-12-29T14:41:47Z",
+      "latest_date": "2026-12-29T14:41:47Z",
+      "published_date": "2026-12-29",
+      "pdf_url": "https://mathpreprints.org/XJBCH.PHFXR/v1.pdf",
+      "versions": [
+        {
+          "orig_version": "v1",
+          "version": "MV1",
+          "earliest_utc": "2026-12-29 14:41 UTC",
+          "earliest_utc_iso": "2026-12-29T14:41:47Z",
+          "earliest_source": "Zenodo",
+          "date": "2026-12-29",
+          "pdf_url": "https://mathpreprints.org/XJBCH.PHFXR/v1.pdf",
+          "lean4": false,
+          "lean4_status": "none",
+          "lean4_url": "",
+          "note": "",
+          "zenodo_record_id": "25757606",
+          "zenodo_url": "https://zenodo.org/records/25757606",
+          "github_tag": "",
+          "github_tag_url": "https://github.com/david44hello/paper_thermoelastic_damping_five_laws",
+          "hexagon_status": "NONE",
+          "palomar_id": "",
+          "platforms": {
+            "mathfolio": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://mathpreprints.org/XJBCH.PHFXR/mv1/",
+              "utc": "2026-12-29 14:42 UTC",
+              "has_pdf": true
+            },
+            "github": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://github.com/david44hello/paper_thermoelastic_damping_five_laws",
+              "tag": "",
+              "utc": ""
+            },
+            "zenodo": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://zenodo.org/records/25757606",
+              "record_id": "25757606",
+              "doi": "10.5281/zenodo.25757606",
+              "version": "v1",
+              "utc": "2026-12-29 14:41 UTC"
+            },
+            "hexagon": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "version": "",
+              "utc": ""
+            },
+            "palomar": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "utc": ""
+            }
+          },
+          "version_slug": "mv1",
+          "authors": [
+            {
+              "name": "Dave Goel",
+              "orcid": "0009-0008-7568-1943",
+              "handle": "davegoel"
+            }
+          ],
+          "pdf_sha256": "954572de483138444162f417b95e6d5c8fee2625550709a4f3bdc96a26a06aba",
+          "pdf_bytes": 886632,
+          "proofs": {
+            "has_proofs": true,
+            "sha256sums_url": "https://mathpreprints.org/XJBCH.PHFXR/proofs/v1/SHA256SUMS.txt",
+            "tsr_url": "https://mathpreprints.org/XJBCH.PHFXR/proofs/v1/thermoelastic_damping_five_laws_v1.pdf.tsr",
+            "tsr_sums_url": "https://mathpreprints.org/XJBCH.PHFXR/proofs/v1/SHA256SUMS.txt.tsr",
+            "ots_url": "https://mathpreprints.org/XJBCH.PHFXR/proofs/v1/thermoelastic_damping_five_laws_v1.pdf.ots",
+            "ots_sums_url": "https://mathpreprints.org/XJBCH.PHFXR/proofs/v1/SHA256SUMS.txt.ots",
+            "proof_doc_url": "https://mathpreprints.org/XJBCH.PHFXR/proofs/v1/TIMESTAMP_PROOF.md",
+            "github_timestamps_url": "https://github.com/david44hello/paper_thermoelastic_damping_five_laws/tree/main/timestamps/v1",
+            "files": [
+              "SHA256SUMS.txt",
+              "SHA256SUMS.txt.ots",
+              "SHA256SUMS.txt.tsr",
+              "TIMESTAMP_PROOF.md",
+              "TIMESTAMP_PROOF.txt",
+              "thermoelastic_damping_five_laws_v1.pdf.ots",
+              "thermoelastic_damping_five_laws_v1.pdf.tsr"
+            ]
+          }
+        }
+      ],
+      "mirrors": {
+        "master": {
+          "version": "MV1",
+          "url": "https://mathfolio.org/XJBCH.PHFXR",
+          "status": "Master",
+          "pdf_url": "https://mathpreprints.org/XJBCH.PHFXR/v1.pdf"
+        },
+        "zenodo": {
+          "version": "MV1",
+          "doi": "10.5281/zenodo.25757605",
+          "record_id": "25757606",
+          "url": "https://doi.org/10.5281/zenodo.25757605",
+          "status": "Live (MV1)"
+        },
+        "github": {
+          "repo": "david44hello/paper_thermoelastic_damping_five_laws",
+          "version": "MV1",
+          "tag": "MV1",
+          "url": "https://github.com/david44hello/paper_thermoelastic_damping_five_laws",
+          "status": "Live (MV1)"
+        },
+        "hexagon": {
+          "id": "",
+          "version": "",
+          "url": "",
+          "status": "Not on Hexagon"
+        },
+        "palomar": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "arxiv": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "lean4": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "summary": "",
+          "url": ""
+        },
+        "lean": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "url": ""
+        }
+      }
+    },
     {
       "master_id": "DXMWV.GVJQD",
       "user": "davegoel",
@@ -566,15 +731,15 @@
           "earliest_source": "GitHub",
           "date": "2026-12-29",
           "pdf_url": "https://mathpreprints.org/RNKZV.QSJHD/v1.pdf",
-          "lean4": false,
-          "lean4_status": "none",
-          "lean4_url": "",
+          "lean4": true,
+          "lean4_status": "partial",
+          "lean4_url": "https://github.com/david44hello/paper_glen_law_ice_flow_five_laws/tree/main/lean",
           "note": "",
           "zenodo_record_id": "25749360",
           "zenodo_url": "https://zenodo.org/records/25749360",
           "github_tag": "v1",
           "github_tag_url": "https://github.com/david44hello/paper_glen_law_ice_flow_five_laws/tree/v1",
-          "hexagon_status": "NONE",
+          "hexagon_status": "QUEUED",
           "palomar_id": "",
           "platforms": {
             "mathfolio": {
@@ -602,7 +767,7 @@
             },
             "hexagon": {
               "present": false,
-              "status": "NONE",
+              "status": "QUEUED",
               "url": "",
               "id": "",
               "version": "",
@@ -685,17 +850,17 @@
           "status": ""
         },
         "lean4": {
-          "status": "NONE",
+          "status": "PARTIAL",
           "verified": false,
-          "label": "",
-          "summary": "",
-          "url": ""
+          "label": "Lean 4 (partial)",
+          "summary": "Partial Lean 4 companion (selected steps; see paper footnote)",
+          "url": "https://github.com/david44hello/paper_glen_law_ice_flow_five_laws/tree/main/lean"
         },
         "lean": {
-          "status": "NONE",
+          "status": "PARTIAL",
           "verified": false,
-          "label": "",
-          "url": ""
+          "label": "Partial Lean 4 companion (selected steps; see paper footnote)",
+          "url": "https://github.com/david44hello/paper_glen_law_ice_flow_five_laws/tree/main/lean"
         }
       }
     },
