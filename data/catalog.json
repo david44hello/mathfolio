@@ -1,7 +1,7 @@
 {
   "site_name": "MathPreprints",
   "domain": "mathpreprints.org",
-  "generated_utc": "2026-12-29T20:45:44Z",
+  "generated_utc": "2026-12-29T20:58:21Z",
   "users": [
     {
       "username": "davegoel",
@@ -4856,15 +4856,15 @@
           "earliest_source": "GitHub",
           "date": "2026-12-29",
           "pdf_url": "https://mathpreprints.org/FJGGR.DNVSW/v1.pdf",
-          "lean4": false,
-          "lean4_status": "none",
-          "lean4_url": "",
+          "lean4": true,
+          "lean4_status": "verified",
+          "lean4_url": "https://github.com/david44hello/paper_palindromic-van-der-waerden-3-30-threshold/tree/v1",
           "note": "",
           "zenodo_record_id": "25735301",
           "zenodo_url": "https://zenodo.org/records/25735301",
           "github_tag": "v1",
           "github_tag_url": "https://github.com/david44hello/paper_palindromic-van-der-waerden-3-30-threshold/tree/v1",
-          "hexagon_status": "NONE",
+          "hexagon_status": "QUEUED",
           "palomar_id": "",
           "platforms": {
             "mathfolio": {
@@ -4892,7 +4892,7 @@
             },
             "hexagon": {
               "present": false,
-              "status": "NONE",
+              "status": "QUEUED",
               "url": "",
               "id": "",
               "version": "",
@@ -4975,17 +4975,17 @@
           "status": ""
         },
         "lean4": {
-          "status": "NONE",
-          "verified": false,
-          "label": "",
-          "summary": "",
-          "url": ""
+          "status": "VERIFIED",
+          "verified": true,
+          "label": "Lean 4",
+          "summary": "Lean 4 verified (6 checked statements)",
+          "url": "https://github.com/david44hello/paper_palindromic-van-der-waerden-3-30-threshold/tree/main/lean"
         },
         "lean": {
-          "status": "NONE",
-          "verified": false,
-          "label": "",
-          "url": ""
+          "status": "VERIFIED",
+          "verified": true,
+          "label": "Lean 4 verified (6 checked statements)",
+          "url": "https://github.com/david44hello/paper_palindromic-van-der-waerden-3-30-threshold/tree/main/lean"
         }
       }
     },

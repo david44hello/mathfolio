@@ -11,7 +11,7 @@ Timestamp Status at a Glance
 - Proof Package Generated: 2026-12-29 17:30:57 UTC
 - Manifest (SHA256SUMS.txt) SHA-256: 3e72daf24eff5b4a6f09185dc80c15c99d00fb1a0ca0dd2443eff5b04621016d
 - RFC 3161 Trusted Timestamp (Instant UTC): VERIFIED — 2026-12-29 17:30:51 UTC (signed by DigiCert, serial 0x6B4EEF4E32E7B72223F8F3403D78168E; verified locally with OpenSSL against system CA root bundle)
-- OpenTimestamps (Bitcoin Blockchain): Pending Bitcoin confirmation — submitted 2026-12-29 17:30 UTC (4 public Bitcoin calendar(s) committed; Bitcoin block inclusion typically completes in 1–2 hours; not yet Bitcoin-confirmed)
+- OpenTimestamps (Bitcoin Blockchain): Confirmed in Bitcoin block #982205 at 2026-12-29 19:19:59 UTC (block hash 0000000000000000000172ce087e62486c9f9dba05666801503a8cb84e394587; cryptographically verified merkle root)
 
 Certified Files & Exact SHA-256 Fingerprints
 --------------------------------------------
@@ -24,8 +24,8 @@ Cryptographic Proof Files in This Folder
 ----------------------------------------
 - RFC 3161 (.tsr): SHA256SUMS.txt.tsr certifies SHA256SUMS.txt (SHA-256 3e72daf24eff5b4a6f09185dc80c15c99d00fb1a0ca0dd2443eff5b04621016d) at 2026-12-29 17:30:51 UTC via DigiCert (http://timestamp.digicert.com), status: VERIFIED.
 - RFC 3161 (.tsr): reduced_baum_connes_rank2_wall_5manifolds_v1.pdf.tsr certifies reduced_baum_connes_rank2_wall_5manifolds_v1.pdf (SHA-256 9cf67762204b01795dd68e95797b97635eab5a2185660c30f38679f25bdb29aa) at 2026-12-29 17:30:51 UTC via DigiCert (http://timestamp.digicert.com), status: VERIFIED.
-- OpenTimestamps (.ots): SHA256SUMS.txt.ots certifies SHA256SUMS.txt (SHA-256 3e72daf24eff5b4a6f09185dc80c15c99d00fb1a0ca0dd2443eff5b04621016d) — Pending Bitcoin confirmation — submitted 2026-12-29 17:30 UTC (calendars: https://alice.btc.calendar.opentimestamps.org, https://bob.btc.calendar.opentimestamps.org, https://btc.calendar.catallaxy.com, https://finney.calendar.eternitywall.com).
-- OpenTimestamps (.ots): reduced_baum_connes_rank2_wall_5manifolds_v1.pdf.ots certifies reduced_baum_connes_rank2_wall_5manifolds_v1.pdf (SHA-256 9cf67762204b01795dd68e95797b97635eab5a2185660c30f38679f25bdb29aa) — Pending Bitcoin confirmation — submitted 2026-12-29 17:30 UTC (calendars: https://alice.btc.calendar.opentimestamps.org, https://bob.btc.calendar.opentimestamps.org, https://btc.calendar.catallaxy.com, https://finney.calendar.eternitywall.com).
+- OpenTimestamps (.ots): SHA256SUMS.txt.ots certifies SHA256SUMS.txt (SHA-256 3e72daf24eff5b4a6f09185dc80c15c99d00fb1a0ca0dd2443eff5b04621016d) — Confirmed in Bitcoin block #982205 at 2026-12-29 19:19:59 UTC (block 0000000000000000000172ce087e62486c9f9dba05666801503a8cb84e394587).
+- OpenTimestamps (.ots): reduced_baum_connes_rank2_wall_5manifolds_v1.pdf.ots certifies reduced_baum_connes_rank2_wall_5manifolds_v1.pdf (SHA-256 9cf67762204b01795dd68e95797b97635eab5a2185660c30f38679f25bdb29aa) — Confirmed in Bitcoin block #982205 at 2026-12-29 19:19:59 UTC (block 0000000000000000000172ce087e62486c9f9dba05666801503a8cb84e394587).
 
 Public Links & Third-Party Web Archives
 ---------------------------------------

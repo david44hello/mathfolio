@@ -9,7 +9,7 @@ Only 32-byte SHA-256 hashes left the author's workstation to obtain these proofs
 - **Proof Package Generated:** `2026-12-29 17:47:02 UTC`
 - **Manifest (`SHA256SUMS.txt`) SHA-256:** `c209e26940e4cd0e31439780fdc95d499d8c892234011369577abaec464572cb`
 - **RFC 3161 Trusted Timestamp (Instant UTC):** **VERIFIED — 2026-12-29 17:46:56 UTC** (signed by DigiCert, serial `0x633E96100D8795766370BC247BDFE5E8`; verified locally with OpenSSL against system CA root bundle)
-- **OpenTimestamps (Bitcoin Blockchain):** **Pending Bitcoin confirmation — submitted 2026-12-29 17:46 UTC** (4 public Bitcoin calendar(s) committed; Bitcoin block inclusion typically completes in 1–2 hours; not yet Bitcoin-confirmed)
+- **OpenTimestamps (Bitcoin Blockchain):** **Confirmed in Bitcoin block #982205 at 2026-12-29 19:19:59 UTC** (block hash `0000000000000000000172ce087e62486c9f9dba05666801503a8cb84e394587`; cryptographically verified merkle root)
 
 ## Certified Files & Exact SHA-256 Fingerprints
 | File | Size (bytes) | SHA-256 |
@@ -21,8 +21,8 @@ Only 32-byte SHA-256 hashes left the author's workstation to obtain these proofs
 ## Cryptographic Proof Files in This Folder
 - **RFC 3161 (`.tsr`):** `SHA256SUMS.txt.tsr` certifies `SHA256SUMS.txt` (SHA-256 `c209e26940e4cd0e31439780fdc95d499d8c892234011369577abaec464572cb`) at **`2026-12-29 17:46:56 UTC`** via DigiCert (`http://timestamp.digicert.com`), status: **VERIFIED**.
 - **RFC 3161 (`.tsr`):** `dipolar_quantum_fluid_laws_v1.pdf.tsr` certifies `dipolar_quantum_fluid_laws_v1.pdf` (SHA-256 `7b26adf35cd4e53caa1cf2ceb759345f66d301dfdfa9b3bc90fb04314d0c1027`) at **`2026-12-29 17:46:56 UTC`** via DigiCert (`http://timestamp.digicert.com`), status: **VERIFIED**.
-- **OpenTimestamps (`.ots`):** `SHA256SUMS.txt.ots` certifies `SHA256SUMS.txt` (SHA-256 `c209e26940e4cd0e31439780fdc95d499d8c892234011369577abaec464572cb`) — **Pending Bitcoin confirmation — submitted 2026-12-29 17:46 UTC** (calendars: `https://alice.btc.calendar.opentimestamps.org`, `https://bob.btc.calendar.opentimestamps.org`, `https://btc.calendar.catallaxy.com`, `https://finney.calendar.eternitywall.com`).
-- **OpenTimestamps (`.ots`):** `dipolar_quantum_fluid_laws_v1.pdf.ots` certifies `dipolar_quantum_fluid_laws_v1.pdf` (SHA-256 `7b26adf35cd4e53caa1cf2ceb759345f66d301dfdfa9b3bc90fb04314d0c1027`) — **Pending Bitcoin confirmation — submitted 2026-12-29 17:46 UTC** (calendars: `https://alice.btc.calendar.opentimestamps.org`, `https://bob.btc.calendar.opentimestamps.org`, `https://btc.calendar.catallaxy.com`, `https://finney.calendar.eternitywall.com`).
+- **OpenTimestamps (`.ots`):** `SHA256SUMS.txt.ots` certifies `SHA256SUMS.txt` (SHA-256 `c209e26940e4cd0e31439780fdc95d499d8c892234011369577abaec464572cb`) — **Confirmed in Bitcoin block #982205 at `2026-12-29 19:19:59 UTC`** (block `0000000000000000000172ce087e62486c9f9dba05666801503a8cb84e394587`).
+- **OpenTimestamps (`.ots`):** `dipolar_quantum_fluid_laws_v1.pdf.ots` certifies `dipolar_quantum_fluid_laws_v1.pdf` (SHA-256 `7b26adf35cd4e53caa1cf2ceb759345f66d301dfdfa9b3bc90fb04314d0c1027`) — **Confirmed in Bitcoin block #982205 at `2026-12-29 19:19:59 UTC`** (block `0000000000000000000172ce087e62486c9f9dba05666801503a8cb84e394587`).
 
 ## Public Links & Third-Party Web Archives
 - **Zenodo:** https://doi.org/10.5281/zenodo.25763138
