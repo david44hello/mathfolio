@@ -9,7 +9,7 @@ Only 32-byte SHA-256 hashes left the author's workstation to obtain these proofs
 - **Proof Package Generated:** `2026-12-29 13:36:29 UTC`
 - **Manifest (`SHA256SUMS.txt`) SHA-256:** `91d9c1e23d5839f12c8e0b78f24979ece989eb0eb1728b6098747ca036314e77`
 - **RFC 3161 Trusted Timestamp (Instant UTC):** **VERIFIED — 2026-12-29 13:36:23 UTC** (signed by DigiCert, serial `0xDB7CFD87DB129A028042A0BA1699AA29`; verified locally with OpenSSL against system CA root bundle)
-- **OpenTimestamps (Bitcoin Blockchain):** **Pending Bitcoin confirmation — submitted 2026-12-29 13:36 UTC** (4 public Bitcoin calendar(s) committed; Bitcoin block inclusion typically completes in 1–2 hours; not yet Bitcoin-confirmed)
+- **OpenTimestamps (Bitcoin Blockchain):** **Confirmed in Bitcoin block #982177 at 2026-12-29 13:44:29 UTC** (block hash `000000000000000000007dae385568540b093d273284ba7d056d0b94c84e5beb`; cryptographically verified merkle root)
 
 ## Certified Files & Exact SHA-256 Fingerprints
 | File | Size (bytes) | SHA-256 |
@@ -21,8 +21,8 @@ Only 32-byte SHA-256 hashes left the author's workstation to obtain these proofs
 ## Cryptographic Proof Files in This Folder
 - **RFC 3161 (`.tsr`):** `SHA256SUMS.txt.tsr` certifies `SHA256SUMS.txt` (SHA-256 `91d9c1e23d5839f12c8e0b78f24979ece989eb0eb1728b6098747ca036314e77`) at **`2026-12-29 13:36:23 UTC`** via DigiCert (`http://timestamp.digicert.com`), status: **VERIFIED**.
 - **RFC 3161 (`.tsr`):** `heat_kernel_decay_quasi_isometry_v1.pdf.tsr` certifies `heat_kernel_decay_quasi_isometry_v1.pdf` (SHA-256 `b14f0e68f171c28b937e2f43c84bcd3217d795a3d633d9c0aab267674885f2ba`) at **`2026-12-29 13:36:23 UTC`** via DigiCert (`http://timestamp.digicert.com`), status: **VERIFIED**.
-- **OpenTimestamps (`.ots`):** `SHA256SUMS.txt.ots` certifies `SHA256SUMS.txt` (SHA-256 `91d9c1e23d5839f12c8e0b78f24979ece989eb0eb1728b6098747ca036314e77`) — **Pending Bitcoin confirmation — submitted 2026-12-29 13:36 UTC** (calendars: `https://alice.btc.calendar.opentimestamps.org`, `https://bob.btc.calendar.opentimestamps.org`, `https://btc.calendar.catallaxy.com`, `https://finney.calendar.eternitywall.com`).
-- **OpenTimestamps (`.ots`):** `heat_kernel_decay_quasi_isometry_v1.pdf.ots` certifies `heat_kernel_decay_quasi_isometry_v1.pdf` (SHA-256 `b14f0e68f171c28b937e2f43c84bcd3217d795a3d633d9c0aab267674885f2ba`) — **Pending Bitcoin confirmation — submitted 2026-12-29 13:36 UTC** (calendars: `https://alice.btc.calendar.opentimestamps.org`, `https://bob.btc.calendar.opentimestamps.org`, `https://btc.calendar.catallaxy.com`, `https://finney.calendar.eternitywall.com`).
+- **OpenTimestamps (`.ots`):** `SHA256SUMS.txt.ots` certifies `SHA256SUMS.txt` (SHA-256 `91d9c1e23d5839f12c8e0b78f24979ece989eb0eb1728b6098747ca036314e77`) — **Confirmed in Bitcoin block #982177 at `2026-12-29 13:44:29 UTC`** (block `000000000000000000007dae385568540b093d273284ba7d056d0b94c84e5beb`).
+- **OpenTimestamps (`.ots`):** `heat_kernel_decay_quasi_isometry_v1.pdf.ots` certifies `heat_kernel_decay_quasi_isometry_v1.pdf` (SHA-256 `b14f0e68f171c28b937e2f43c84bcd3217d795a3d633d9c0aab267674885f2ba`) — **Confirmed in Bitcoin block #982177 at `2026-12-29 13:44:29 UTC`** (block `000000000000000000007dae385568540b093d273284ba7d056d0b94c84e5beb`).
 
 ## Public Links & Third-Party Web Archives
 - **Zenodo:** https://doi.org/10.5281/zenodo.25755727

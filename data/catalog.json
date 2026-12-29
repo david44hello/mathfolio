@@ -1,7 +1,7 @@
 {
   "site_name": "MathPreprints",
   "domain": "mathpreprints.org",
-  "generated_utc": "2026-12-29T14:43:27Z",
+  "generated_utc": "2026-12-29T15:24:23Z",
   "users": [
     {
       "username": "davegoel",
@@ -2546,15 +2546,15 @@
           "earliest_source": "GitHub",
           "date": "2026-12-29",
           "pdf_url": "https://mathpreprints.org/RVHCR.VLWKS/v1.pdf",
-          "lean4": false,
-          "lean4_status": "none",
-          "lean4_url": "",
+          "lean4": true,
+          "lean4_status": "verified",
+          "lean4_url": "https://github.com/david44hello/paper_radiation_reaction_five_laws/tree/v1",
           "note": "",
           "zenodo_record_id": "25747070",
           "zenodo_url": "https://zenodo.org/records/25747070",
           "github_tag": "v1",
           "github_tag_url": "https://github.com/david44hello/paper_radiation_reaction_five_laws/tree/v1",
-          "hexagon_status": "NONE",
+          "hexagon_status": "QUEUED",
           "palomar_id": "",
           "platforms": {
             "mathfolio": {
@@ -2582,7 +2582,7 @@
             },
             "hexagon": {
               "present": false,
-              "status": "NONE",
+              "status": "QUEUED",
               "url": "",
               "id": "",
               "version": "",
@@ -2665,17 +2665,17 @@
           "status": ""
         },
         "lean4": {
-          "status": "NONE",
-          "verified": false,
-          "label": "",
-          "summary": "",
-          "url": ""
+          "status": "VERIFIED",
+          "verified": true,
+          "label": "Lean 4",
+          "summary": "Lean 4 verified (20 checked statements)",
+          "url": "https://github.com/david44hello/paper_radiation_reaction_five_laws/tree/main/lean"
         },
         "lean": {
-          "status": "NONE",
-          "verified": false,
-          "label": "",
-          "url": ""
+          "status": "VERIFIED",
+          "verified": true,
+          "label": "Lean 4 verified (20 checked statements)",
+          "url": "https://github.com/david44hello/paper_radiation_reaction_five_laws/tree/main/lean"
         }
       }
     },
@@ -7108,7 +7108,7 @@
           "zenodo_url": "https://zenodo.org/records/25733973",
           "github_tag": "v2",
           "github_tag_url": "https://github.com/david44hello/paper_hadwiger_illumination_facet_directions/tree/v2",
-          "hexagon_status": "NONE",
+          "hexagon_status": "QUEUED",
           "palomar_id": "",
           "platforms": {
             "mathfolio": {
@@ -7136,7 +7136,7 @@
             },
             "hexagon": {
               "present": false,
-              "status": "NONE",
+              "status": "QUEUED",
               "url": "",
               "id": "",
               "version": "",
@@ -40191,9 +40191,9 @@
           "earliest_source": "GitHub",
           "date": "2026-12-24",
           "pdf_url": "https://mathpreprints.org/XVJFQ.HJSBS/v1.pdf",
-          "lean4": false,
-          "lean4_status": "none",
-          "lean4_url": "",
+          "lean4": true,
+          "lean4_status": "partial",
+          "lean4_url": "https://github.com/david44hello/paper_hubbard-model-phase-separation-at-small-positive-temperature/tree/v1",
           "note": "",
           "zenodo_record_id": "25603589",
           "zenodo_url": "https://zenodo.org/records/25603589",
@@ -40310,17 +40310,17 @@
           "status": ""
         },
         "lean4": {
-          "status": "NONE",
+          "status": "PARTIAL",
           "verified": false,
-          "label": "",
-          "summary": "",
-          "url": ""
+          "label": "Lean 4 (partial)",
+          "summary": "Partial Lean 4 companion (selected steps; see paper footnote)",
+          "url": "https://github.com/david44hello/paper_hubbard-model-phase-separation-at-small-positive-temperature"
         },
         "lean": {
-          "status": "NONE",
+          "status": "PARTIAL",
           "verified": false,
-          "label": "",
-          "url": ""
+          "label": "Partial Lean 4 companion (selected steps; see paper footnote)",
+          "url": "https://github.com/david44hello/paper_hubbard-model-phase-separation-at-small-positive-temperature"
         }
       }
     },

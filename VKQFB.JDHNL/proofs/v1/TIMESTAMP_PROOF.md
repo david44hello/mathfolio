@@ -9,7 +9,7 @@ Only 32-byte SHA-256 hashes left the author's workstation to obtain these proofs
 - **Proof Package Generated:** `2026-12-29 13:16:01 UTC`
 - **Manifest (`SHA256SUMS.txt`) SHA-256:** `46e73c134acdfd79cbeafc0f8221bb3f84d0bffad1859b69cebcdb5dc40cd33b`
 - **RFC 3161 Trusted Timestamp (Instant UTC):** **VERIFIED — 2026-12-29 13:15:55 UTC** (signed by DigiCert, serial `0xC935BB57E21FBB52DB277797E1636E5A`; verified locally with OpenSSL against system CA root bundle)
-- **OpenTimestamps (Bitcoin Blockchain):** **Pending Bitcoin confirmation — submitted 2026-12-29 13:15 UTC** (4 public Bitcoin calendar(s) committed; Bitcoin block inclusion typically completes in 1–2 hours; not yet Bitcoin-confirmed)
+- **OpenTimestamps (Bitcoin Blockchain):** **Confirmed in Bitcoin block #982176 at 2026-12-29 13:42:09 UTC** (block hash `000000000000000000007c60bb7547cc184af0f143d3849d3aa18e15625e5041`; cryptographically verified merkle root)
 
 ## Certified Files & Exact SHA-256 Fingerprints
 | File | Size (bytes) | SHA-256 |
@@ -21,8 +21,8 @@ Only 32-byte SHA-256 hashes left the author's workstation to obtain these proofs
 ## Cryptographic Proof Files in This Folder
 - **RFC 3161 (`.tsr`):** `SHA256SUMS.txt.tsr` certifies `SHA256SUMS.txt` (SHA-256 `46e73c134acdfd79cbeafc0f8221bb3f84d0bffad1859b69cebcdb5dc40cd33b`) at **`2026-12-29 13:15:55 UTC`** via DigiCert (`http://timestamp.digicert.com`), status: **VERIFIED**.
 - **RFC 3161 (`.tsr`):** `liouville_property_regular_covers_v1.pdf.tsr` certifies `liouville_property_regular_covers_v1.pdf` (SHA-256 `90d75709f7fc1a040b06f6ac0326295a7b537750adf95820d93588c67577cee8`) at **`2026-12-29 13:15:55 UTC`** via DigiCert (`http://timestamp.digicert.com`), status: **VERIFIED**.
-- **OpenTimestamps (`.ots`):** `SHA256SUMS.txt.ots` certifies `SHA256SUMS.txt` (SHA-256 `46e73c134acdfd79cbeafc0f8221bb3f84d0bffad1859b69cebcdb5dc40cd33b`) — **Pending Bitcoin confirmation — submitted 2026-12-29 13:15 UTC** (calendars: `https://alice.btc.calendar.opentimestamps.org`, `https://bob.btc.calendar.opentimestamps.org`, `https://btc.calendar.catallaxy.com`, `https://finney.calendar.eternitywall.com`).
-- **OpenTimestamps (`.ots`):** `liouville_property_regular_covers_v1.pdf.ots` certifies `liouville_property_regular_covers_v1.pdf` (SHA-256 `90d75709f7fc1a040b06f6ac0326295a7b537750adf95820d93588c67577cee8`) — **Pending Bitcoin confirmation — submitted 2026-12-29 13:15 UTC** (calendars: `https://alice.btc.calendar.opentimestamps.org`, `https://bob.btc.calendar.opentimestamps.org`, `https://btc.calendar.catallaxy.com`, `https://finney.calendar.eternitywall.com`).
+- **OpenTimestamps (`.ots`):** `SHA256SUMS.txt.ots` certifies `SHA256SUMS.txt` (SHA-256 `46e73c134acdfd79cbeafc0f8221bb3f84d0bffad1859b69cebcdb5dc40cd33b`) — **Confirmed in Bitcoin block #982176 at `2026-12-29 13:42:09 UTC`** (block `000000000000000000007c60bb7547cc184af0f143d3849d3aa18e15625e5041`).
+- **OpenTimestamps (`.ots`):** `liouville_property_regular_covers_v1.pdf.ots` certifies `liouville_property_regular_covers_v1.pdf` (SHA-256 `90d75709f7fc1a040b06f6ac0326295a7b537750adf95820d93588c67577cee8`) — **Confirmed in Bitcoin block #982176 at `2026-12-29 13:42:09 UTC`** (block `000000000000000000007c60bb7547cc184af0f143d3849d3aa18e15625e5041`).
 
 ## Public Links & Third-Party Web Archives
 - **Zenodo:** https://doi.org/10.5281/zenodo.25754603
