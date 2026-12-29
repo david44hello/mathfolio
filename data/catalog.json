@@ -1,7 +1,7 @@
 {
   "site_name": "MathPreprints",
   "domain": "mathpreprints.org",
-  "generated_utc": "2026-12-29T09:17:34Z",
+  "generated_utc": "2026-12-29T09:27:47Z",
   "users": [
     {
       "username": "davegoel",
@@ -9,7 +9,7 @@
       "orcid": "0009-0008-7568-1943",
       "affiliation": "Independent",
       "hosting_mode": "hosted",
-      "paper_count": 603,
+      "paper_count": 605,
       "profile_path": "/u/davegoel/",
       "scholar_url": "https://scholar.google.com/citations?user=9O2t-MoAAAAJ",
       "arxiv_url": "https://arxiv.org/a/goel_d_2.html",
@@ -37,8 +37,306 @@
       "external_works": []
     }
   ],
-  "paper_count": 603,
+  "paper_count": 605,
   "papers": [
+    {
+      "master_id": "MXFTB.NDLSF",
+      "user": "davegoel",
+      "lifecycle_state": "ACTIVE",
+      "author": "Dave Goel",
+      "authors": [
+        {
+          "name": "Dave Goel",
+          "orcid": "0009-0008-7568-1943",
+          "handle": "davegoel"
+        }
+      ],
+      "orcid": "0009-0008-7568-1943",
+      "title": "Only Two Closed Surfaces Cap Limit Cycles in Every Compact Analytic Family: the Sphere and the Projective Plane",
+      "abstract": "We determine the closed connected surfaces on which every compact real analytic family of vector fields has a uniform bound on the number of limit cycles of its members. They are exactly the sphere and the real projective plane. The bound on the sphere is a recent result of others, which we transfer to the projective plane. On every other closed surface we construct one real analytic family, with two parameters on a torus, for which the number of hyperbolic limit cycles of a member is unbounded. On the Klein bottle, for every $n\\ge1$ some member without equilibria has exactly $n+1$ periodic orbits, all hyperbolic, and exactly $n-1$ of them separate the surface. On orientable closed surfaces this cannot happen: the limit cycles that separate the surface are uniformly bounded in number in every compact real analytic family, even when they are counted with multiplicity. For smooth one-parameter families on the torus we prove, for each prescribed growth sequence, that every family in a residual subset of a nonempty open set has members with at least the prescribed numbers of attracting and of repelling cycles, at arbitrarily large return periods. We also give superpolynomial lower bounds in the plane and on the cylinder, which extend results of Gerko and Lu. For every sign-changing trigonometric polynomial $g$ and every sufficiently large $d$, depending on $g$, there are trigonometric Abel equations of degree at most $d$, with either one of the two coefficients equal to $g$, that have more than $d^{c\\sqrt{\\log\\log d}}$ hyperbolic periodic solutions, where $c>0$ is an absolute constant. The same growth holds for nested limit cycles of planar polynomial systems with constant angular speed, and for nondegenerate critical orbits of the period function of a polynomial global center. This work was done with the assistance of AI tools under the author's supervision and steer; the author takes full responsibility for all contents.",
+      "category": "Mathematics",
+      "discipline": "Mathematics",
+      "latest_version": "MV1",
+      "version_count": 1,
+      "first_date": "2026-12-29T09:22:37Z",
+      "latest_date": "2026-12-29T09:22:37Z",
+      "published_date": "2026-12-29",
+      "pdf_url": "https://mathpreprints.org/MXFTB.NDLSF/v1.pdf",
+      "versions": [
+        {
+          "orig_version": "v1",
+          "version": "MV1",
+          "earliest_utc": "2026-12-29 09:22 UTC",
+          "earliest_utc_iso": "2026-12-29T09:22:37Z",
+          "earliest_source": "GitHub",
+          "date": "2026-12-29",
+          "pdf_url": "https://mathpreprints.org/MXFTB.NDLSF/v1.pdf",
+          "lean4": false,
+          "lean4_status": "none",
+          "lean4_url": "",
+          "note": "",
+          "zenodo_record_id": "25747250",
+          "zenodo_url": "https://zenodo.org/records/25747250",
+          "github_tag": "v1",
+          "github_tag_url": "https://github.com/david44hello/paper_limit_cycles_closed_surfaces/tree/v1",
+          "hexagon_status": "NONE",
+          "palomar_id": "",
+          "platforms": {
+            "mathfolio": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://mathpreprints.org/MXFTB.NDLSF/mv1/",
+              "utc": "2026-12-29 09:26 UTC",
+              "has_pdf": true
+            },
+            "github": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://github.com/david44hello/paper_limit_cycles_closed_surfaces/tree/v1",
+              "tag": "v1",
+              "utc": "2026-12-29 09:22 UTC"
+            },
+            "zenodo": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://zenodo.org/records/25747250",
+              "record_id": "25747250",
+              "doi": "10.5281/zenodo.25747250",
+              "version": "v1",
+              "utc": "2026-12-29 09:25 UTC"
+            },
+            "hexagon": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "version": "",
+              "utc": ""
+            },
+            "palomar": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "utc": ""
+            }
+          },
+          "version_slug": "mv1",
+          "authors": [
+            {
+              "name": "Dave Goel",
+              "orcid": "0009-0008-7568-1943",
+              "handle": "davegoel"
+            }
+          ],
+          "pdf_sha256": "891542c5b7178e2ea4efe841a27224c03f96b1cf0bd5215e7a6a2a03600c54ab",
+          "pdf_bytes": 457239,
+          "proofs": {
+            "has_proofs": false
+          }
+        }
+      ],
+      "mirrors": {
+        "master": {
+          "version": "MV1",
+          "url": "https://mathfolio.org/MXFTB.NDLSF",
+          "status": "Master",
+          "pdf_url": "https://mathpreprints.org/MXFTB.NDLSF/v1.pdf"
+        },
+        "zenodo": {
+          "version": "MV1",
+          "doi": "10.5281/zenodo.25747249",
+          "record_id": "25747250",
+          "url": "https://doi.org/10.5281/zenodo.25747249",
+          "status": "Live (MV1)"
+        },
+        "github": {
+          "repo": "david44hello/paper_limit_cycles_closed_surfaces",
+          "version": "MV1",
+          "tag": "v1",
+          "url": "https://github.com/david44hello/paper_limit_cycles_closed_surfaces",
+          "status": "Live (MV1)"
+        },
+        "hexagon": {
+          "id": "",
+          "version": "",
+          "url": "",
+          "status": "Not on Hexagon"
+        },
+        "palomar": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "arxiv": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "lean4": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "summary": "",
+          "url": ""
+        },
+        "lean": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "url": ""
+        }
+      }
+    },
+    {
+      "master_id": "RVHCR.VLWKS",
+      "user": "davegoel",
+      "lifecycle_state": "ACTIVE",
+      "author": "Dave Goel",
+      "authors": [
+        {
+          "name": "Dave Goel",
+          "orcid": "0009-0008-7568-1943",
+          "handle": "davegoel"
+        }
+      ],
+      "orcid": "0009-0008-7568-1943",
+      "title": "No Magnetic Field, However Strong, Can Lift the Energy Ceiling That Radiation Drag Sets for a Confined Charge",
+      "abstract": "An accelerated charge radiates, and the radiation slows it down. How much energy can a charged particle reach in a bounded region, and what does the radiation do to its motion? We prove five laws for three-dimensional motion in prescribed electromagnetic fields. They concern three models: the Lorentz force with the dominant radiation drag, the full Landau–Lifshitz equation, and the drag reduced by the mean quantum factor of Ritus and Erber. (1) With the dominant drag, a particle in a ball in which the electric field is bounded has an explicit energy ceiling that no magnetic field can lift, however strong it is. In the classical limit, some orbits come within a factor of 1.668 of this ceiling. (2) With the same drag, an ultrarelativistic electron that is not losing energy in an ideal magnetohydrodynamic flow of speed at most $\\beta c$ has a critical synchrotron photon energy of at most $158\\,\\Gamma\\beta$ MeV, where $\\Gamma=(1-\\beta^2)^{-1/2}$. (3) In every static magnetic field, the full Landau–Lifshitz equation cools a particle by an exact hyperbolic-cotangent law, which bounds its energy by the field met along the orbit, whatever the initial energy. (4) The full Landau–Lifshitz flow strictly contracts six-dimensional phase-space volume wherever a vacuum field does not vanish. Di Piazza's solution for plane waves extends to an exact identity along the orbits in three-dimensional forward waves. (5) The quantum factor $g(\\chi)$ strictly decreases, while $\\chi^{4/3}g(\\chi)$ strictly increases to an explicit constant. Hence the equilibrium energy on a circle of fixed radius grows with the electric field $E_0$ as $E_0^{3/4}$ in strong fields, and not as $E_0^{1/4}$, and the ceiling (1) has quantum versions if the magnetic field or the curvature of the orbit is bounded. In 57,808 numerically integrated orbits, no law that applies is violated, and data from colliders, flares of the Crab Nebula, laser experiments and cosmic accelerators show the scales. This work was done with the assistance of AI tools under the author's supervision and steer; the author takes full responsibility for all contents.",
+      "category": "Relativistic Electrodynamics / Strong-Field QED / High-Energy Astrophysics / Mathematical Physics",
+      "discipline": "Physics & Science",
+      "latest_version": "MV1",
+      "version_count": 1,
+      "first_date": "2026-12-29T09:16:52Z",
+      "latest_date": "2026-12-29T09:16:52Z",
+      "published_date": "2026-12-29",
+      "pdf_url": "https://mathpreprints.org/RVHCR.VLWKS/v1.pdf",
+      "versions": [
+        {
+          "orig_version": "v1",
+          "version": "MV1",
+          "earliest_utc": "2026-12-29 09:16 UTC",
+          "earliest_utc_iso": "2026-12-29T09:16:52Z",
+          "earliest_source": "GitHub",
+          "date": "2026-12-29",
+          "pdf_url": "https://mathpreprints.org/RVHCR.VLWKS/v1.pdf",
+          "lean4": false,
+          "lean4_status": "none",
+          "lean4_url": "",
+          "note": "",
+          "zenodo_record_id": "25747070",
+          "zenodo_url": "https://zenodo.org/records/25747070",
+          "github_tag": "v1",
+          "github_tag_url": "https://github.com/david44hello/paper_radiation_reaction_five_laws/tree/v1",
+          "hexagon_status": "NONE",
+          "palomar_id": "",
+          "platforms": {
+            "mathfolio": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://mathpreprints.org/RVHCR.VLWKS/mv1/",
+              "utc": "2026-12-29 09:26 UTC",
+              "has_pdf": true
+            },
+            "github": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://github.com/david44hello/paper_radiation_reaction_five_laws/tree/v1",
+              "tag": "v1",
+              "utc": "2026-12-29 09:16 UTC"
+            },
+            "zenodo": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://zenodo.org/records/25747070",
+              "record_id": "25747070",
+              "doi": "10.5281/zenodo.25747070",
+              "version": "v1",
+              "utc": "2026-12-29 09:20 UTC"
+            },
+            "hexagon": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "version": "",
+              "utc": ""
+            },
+            "palomar": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "utc": ""
+            }
+          },
+          "version_slug": "mv1",
+          "authors": [
+            {
+              "name": "Dave Goel",
+              "orcid": "0009-0008-7568-1943",
+              "handle": "davegoel"
+            }
+          ],
+          "pdf_sha256": "d4151d9e8661b81fc28b0ae39b9584094a10869a9920686f75cae0f94b7f053c",
+          "pdf_bytes": 835701,
+          "proofs": {
+            "has_proofs": false
+          }
+        }
+      ],
+      "mirrors": {
+        "master": {
+          "version": "MV1",
+          "url": "https://mathfolio.org/RVHCR.VLWKS",
+          "status": "Master",
+          "pdf_url": "https://mathpreprints.org/RVHCR.VLWKS/v1.pdf"
+        },
+        "zenodo": {
+          "version": "MV1",
+          "doi": "10.5281/zenodo.25747069",
+          "record_id": "25747070",
+          "url": "https://doi.org/10.5281/zenodo.25747069",
+          "status": "Live (MV1)"
+        },
+        "github": {
+          "repo": "david44hello/paper_radiation_reaction_five_laws",
+          "version": "MV1",
+          "tag": "v1",
+          "url": "https://github.com/david44hello/paper_radiation_reaction_five_laws",
+          "status": "Live (MV1)"
+        },
+        "hexagon": {
+          "id": "",
+          "version": "",
+          "url": "",
+          "status": "Not on Hexagon"
+        },
+        "palomar": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "arxiv": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "lean4": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "summary": "",
+          "url": ""
+        },
+        "lean": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "url": ""
+        }
+      }
+    },
     {
       "master_id": "BZWVV.KLGGM",
       "user": "davegoel",
@@ -2051,9 +2349,9 @@
           "earliest_source": "GitHub",
           "date": "2026-12-29",
           "pdf_url": "https://mathpreprints.org/PBHQF.TCMLH/v1.pdf",
-          "lean4": false,
-          "lean4_status": "none",
-          "lean4_url": "",
+          "lean4": true,
+          "lean4_status": "partial",
+          "lean4_url": "https://github.com/david44hello/paper_magnon_three_dimensional_laws/tree/v1",
           "note": "",
           "zenodo_record_id": "25738091",
           "zenodo_url": "https://zenodo.org/records/25738091",
@@ -2170,17 +2468,17 @@
           "status": ""
         },
         "lean4": {
-          "status": "NONE",
+          "status": "PARTIAL",
           "verified": false,
-          "label": "",
-          "summary": "",
-          "url": ""
+          "label": "Lean 4 (partial)",
+          "summary": "Partial Lean 4 companion (selected steps; see paper footnote)",
+          "url": "https://github.com/david44hello/paper_magnon_three_dimensional_laws"
         },
         "lean": {
-          "status": "NONE",
+          "status": "PARTIAL",
           "verified": false,
-          "label": "",
-          "url": ""
+          "label": "Partial Lean 4 companion (selected steps; see paper footnote)",
+          "url": "https://github.com/david44hello/paper_magnon_three_dimensional_laws"
         }
       }
     },
@@ -38977,7 +39275,7 @@
           "zenodo_url": "https://zenodo.org/records/25746974",
           "github_tag": "v2",
           "github_tag_url": "https://github.com/david44hello/paper_hubbard-model-exact-phase-separation/tree/v2",
-          "hexagon_status": "QUEUED",
+          "hexagon_status": "MODERATION",
           "palomar_id": "",
           "platforms": {
             "mathfolio": {
@@ -39005,7 +39303,7 @@
             },
             "hexagon": {
               "present": false,
-              "status": "QUEUED",
+              "status": "MODERATION",
               "url": "",
               "id": "",
               "version": "",
@@ -39440,17 +39738,105 @@
         }
       ],
       "orcid": "0009-0008-7568-1943",
-      "title": "Light Doping Splits the Square-Lattice t-J Model into Hole-Free and Hole-Rich Phases at Every Fixed Weak Exchange",
-      "abstract": "We consider the t-J model on the square lattice in the thermodynamic limit, for a fixed small ratio J/t. We prove that there is J₀ > 0 such that for every fixed 0 0. So a lightly doped antiferromagnet separates into a phase without holes and a phase that is rich in holes, as Emery, Kivelson and Lin proposed in 1990. As J/t → 0, the number δ_J (J/t)^(-1/2) converges to (a/2π)^(1/2), where a is the largest possible mean number of singlets of neighboring spins per site. The two phases are seen in space. Let ν > 0, let J/t be fixed and small depending on ν, and let the density of holes be at most (1-ν) (a/2π)^(1/2) (J/t)^(1/2). Then in every ground state, for a suitable translation of a grid of large squares, the expected fraction of squares with an intermediate density of holes is as small as we like. So nearly every square has either almost no holes, or at least nearly the density (a/2π)^(1/2) (J/t)^(1/2). In three dimensions the same was proved in a companion paper by a contour argument for strongly correlated states. In two dimensions the direction of the spins in a region of the lattice is more uncertain, and the main step of that proof fails. We replace it by two new results: a sharp reduction of the energy to that of one hole for regions of nearly every size, and a bound for the singlets next to a hole by the part of the kinetic energy that this reduction does not use. Lean source link (when available): https://github.com/david44hello/paper_weak-exchange-phase-separation-t-j-model-square-lattice/tree/main/lean This work was done with the assistance of AI tools under the author's supervision and steer; the author takes full responsibility for all contents.",
+      "title": "Emery–Kivelson–Lin (1990) Phase Separation Holds in the Lightly Doped Square-Lattice t-J Model at Fixed Weak Exchange",
+      "abstract": "We prove that the two-dimensional square-lattice t-J model at zero temperature exhibits thermodynamic phase separation at light doping for every fixed sufficiently weak exchange 0 < J/t ≤ J_0, as Emery, Kivelson and Lin proposed in 1990. In the thermodynamic limit, the ground-state energy per site is exactly affine in the hole density on an interval [0, δ_J] with δ_J > 0, and δ_J (J/t)^(-1/2) → (a/2π)^(1/2) as J/t → 0, where a is the undoped nearest-neighbor singlet density per site. The two phases appear in space: for any 0 < ν < 1, fixed 0 < J/t ≤ J_ν and hole density at most (1-ν)(a/2π)^(1/2)(J/t)^(1/2), in every ground state on sufficiently large even tori a suitably translated grid of arbitrarily large squares has arbitrarily small expected fraction of squares with intermediate hole density, separating nearly hole-free squares from squares of density at least (1-ν)(a/2π)^(1/2)(J/t)^(1/2). In two dimensions, higher spin-direction uncertainty breaks the single-scale surface-joining step of our three-dimensional contour proof. We overcome this with a wider spin-direction window, a one-hole reduction across mesoscopic cell scales up to nearly the inter-hole spacing, and an averaged singlet bound controlled by the kinetic energy left over by that reduction. Lean source link (when available): https://github.com/david44hello/paper_weak-exchange-phase-separation-t-j-model-square-lattice/tree/main/lean This work was done with the assistance of AI tools under the author's supervision and steer; the author takes full responsibility for all contents (with machine-checked Lean 4 proofs linked where applicable).",
       "category": "Mathematics",
       "discipline": "Mathematics",
-      "latest_version": "MV2",
-      "version_count": 2,
+      "latest_version": "MV3",
+      "version_count": 3,
       "first_date": "2026-12-24T09:21:05Z",
-      "latest_date": "2026-12-28T03:27:09Z",
+      "latest_date": "2026-12-29T09:22:02Z",
       "published_date": "2026-12-24",
-      "pdf_url": "https://mathpreprints.org/JVJNJ.JWJFB/v2.pdf",
+      "pdf_url": "https://mathpreprints.org/JVJNJ.JWJFB/v3.pdf",
       "versions": [
+        {
+          "orig_version": "v3",
+          "version": "MV3",
+          "earliest_utc": "2026-12-29 09:22 UTC",
+          "earliest_utc_iso": "2026-12-29T09:22:02Z",
+          "earliest_source": "GitHub",
+          "date": "2026-12-29",
+          "pdf_url": "https://mathpreprints.org/JVJNJ.JWJFB/v3.pdf",
+          "lean4": true,
+          "lean4_status": "verified",
+          "lean4_url": "https://github.com/david44hello/paper_weak-exchange-phase-separation-t-j-model-square-lattice/tree/v3",
+          "note": "",
+          "zenodo_record_id": "25747102",
+          "zenodo_url": "https://zenodo.org/records/25747102",
+          "github_tag": "v3",
+          "github_tag_url": "https://github.com/david44hello/paper_weak-exchange-phase-separation-t-j-model-square-lattice/tree/v3",
+          "hexagon_status": "QUEUED",
+          "palomar_id": "",
+          "platforms": {
+            "mathfolio": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://mathpreprints.org/JVJNJ.JWJFB/mv3/",
+              "utc": "2026-12-29 09:25 UTC",
+              "has_pdf": true
+            },
+            "github": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://github.com/david44hello/paper_weak-exchange-phase-separation-t-j-model-square-lattice/tree/v3",
+              "tag": "v3",
+              "utc": "2026-12-29 09:22 UTC"
+            },
+            "zenodo": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://zenodo.org/records/25747102",
+              "record_id": "25747102",
+              "doi": "10.5281/zenodo.25747102",
+              "version": "v3",
+              "utc": "2026-12-29 09:25 UTC"
+            },
+            "hexagon": {
+              "present": false,
+              "status": "QUEUED",
+              "url": "https://hexagonmath.org/2612.10693",
+              "id": "2612.10693",
+              "version": "",
+              "utc": ""
+            },
+            "palomar": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "utc": ""
+            }
+          },
+          "version_slug": "mv3",
+          "authors": [
+            {
+              "name": "Dave Goel",
+              "orcid": "0009-0008-7568-1943",
+              "handle": "davegoel"
+            }
+          ],
+          "pdf_sha256": "4138fddd6679e8c28b6a4d811e5abade31cacff22e84cd04bf93c698e3855ec5",
+          "pdf_bytes": 800213,
+          "proofs": {
+            "has_proofs": true,
+            "sha256sums_url": "https://mathpreprints.org/JVJNJ.JWJFB/proofs/v3/SHA256SUMS.txt",
+            "tsr_url": "https://mathpreprints.org/JVJNJ.JWJFB/proofs/v3/weak_exchange_t_j_model_square_lattice_v3.pdf.tsr",
+            "tsr_sums_url": "https://mathpreprints.org/JVJNJ.JWJFB/proofs/v3/SHA256SUMS.txt.tsr",
+            "ots_url": "https://mathpreprints.org/JVJNJ.JWJFB/proofs/v3/weak_exchange_t_j_model_square_lattice_v3.pdf.ots",
+            "ots_sums_url": "https://mathpreprints.org/JVJNJ.JWJFB/proofs/v3/SHA256SUMS.txt.ots",
+            "proof_doc_url": "https://mathpreprints.org/JVJNJ.JWJFB/proofs/v3/TIMESTAMP_PROOF.md",
+            "github_timestamps_url": "https://github.com/david44hello/paper_weak-exchange-phase-separation-t-j-model-square-lattice/tree/main/timestamps/v3",
+            "files": [
+              "SHA256SUMS.txt",
+              "SHA256SUMS.txt.ots",
+              "SHA256SUMS.txt.tsr",
+              "TIMESTAMP_PROOF.md",
+              "TIMESTAMP_PROOF.txt",
+              "weak_exchange_t_j_model_square_lattice_v3.pdf.ots",
+              "weak_exchange_t_j_model_square_lattice_v3.pdf.tsr"
+            ]
+          }
+        },
         {
           "orig_version": "v2",
           "version": "MV2",
@@ -39458,7 +39844,7 @@
           "earliest_utc_iso": "2026-12-28T03:27:09Z",
           "earliest_source": "GitHub",
           "date": "2026-12-28",
-          "pdf_url": "https://mathpreprints.org/JVJNJ.JWJFB/v2.pdf",
+          "pdf_url": "https://zenodo.org/records/25703934/files/weak_exchange_t_j_model_square_lattice_v2.pdf",
           "lean4": true,
           "lean4_status": "verified",
           "lean4_url": "https://github.com/david44hello/paper_weak-exchange-phase-separation-t-j-model-square-lattice/tree/v2",
@@ -39546,7 +39932,7 @@
           "earliest_utc_iso": "2026-12-24T09:21:05Z",
           "earliest_source": "GitHub",
           "date": "2026-12-24",
-          "pdf_url": "https://zenodo.org/records/25595404/files/weak_exchange_t_j_model_square_lattice_v1.pdf",
+          "pdf_url": "https://mathpreprints.org/JVJNJ.JWJFB/v1.pdf",
           "lean4": false,
           "lean4_status": "none",
           "lean4_url": "",
@@ -39630,24 +40016,24 @@
       ],
       "mirrors": {
         "master": {
-          "version": "MV2",
+          "version": "MV3",
           "url": "https://mathfolio.org/JVJNJ.JWJFB",
           "status": "Master",
-          "pdf_url": "https://mathpreprints.org/JVJNJ.JWJFB/v2.pdf"
+          "pdf_url": "https://mathpreprints.org/JVJNJ.JWJFB/v3.pdf"
         },
         "zenodo": {
-          "version": "MV2",
+          "version": "MV3",
           "doi": "10.5281/zenodo.25595403",
-          "record_id": "25703934",
+          "record_id": "25747102",
           "url": "https://doi.org/10.5281/zenodo.25595403",
-          "status": "Live (MV2)"
+          "status": "Live (MV3)"
         },
         "github": {
           "repo": "david44hello/paper_weak-exchange-phase-separation-t-j-model-square-lattice",
-          "version": "MV2",
-          "tag": "v2",
+          "version": "MV3",
+          "tag": "v3",
           "url": "https://github.com/david44hello/paper_weak-exchange-phase-separation-t-j-model-square-lattice",
-          "status": "Live (MV2)"
+          "status": "Live (MV3)"
         },
         "hexagon": {
           "id": "2612.10693",
