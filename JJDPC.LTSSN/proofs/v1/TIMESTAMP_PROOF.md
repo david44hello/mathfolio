@@ -9,7 +9,7 @@ Only 32-byte SHA-256 hashes left the author's workstation to obtain these proofs
 - **Proof Package Generated:** `2026-12-29 10:36:05 UTC`
 - **Manifest (`SHA256SUMS.txt`) SHA-256:** `d5db22ea5622b5d3715cfbe64960c540da2105a53658e677b9a01ad376680118`
 - **RFC 3161 Trusted Timestamp (Instant UTC):** **VERIFIED — 2026-12-29 10:35:59 UTC** (signed by DigiCert, serial `0x8DCBD226F694A38A7886196559AF88DA`; verified locally with OpenSSL against system CA root bundle)
-- **OpenTimestamps (Bitcoin Blockchain):** **Pending Bitcoin confirmation — submitted 2026-12-29 10:36 UTC** (4 public Bitcoin calendar(s) committed; Bitcoin block inclusion typically completes in 1–2 hours; not yet Bitcoin-confirmed)
+- **OpenTimestamps (Bitcoin Blockchain):** **Confirmed in Bitcoin block #982154 at 2026-12-29 11:02:16 UTC** (block hash `0000000000000000000235951fb6c25c8cd867dfd7568e1a1b82b93b0070e0da`; cryptographically verified merkle root)
 
 ## Certified Files & Exact SHA-256 Fingerprints
 | File | Size (bytes) | SHA-256 |
@@ -21,8 +21,8 @@ Only 32-byte SHA-256 hashes left the author's workstation to obtain these proofs
 ## Cryptographic Proof Files in This Folder
 - **RFC 3161 (`.tsr`):** `SHA256SUMS.txt.tsr` certifies `SHA256SUMS.txt` (SHA-256 `d5db22ea5622b5d3715cfbe64960c540da2105a53658e677b9a01ad376680118`) at **`2026-12-29 10:35:59 UTC`** via DigiCert (`http://timestamp.digicert.com`), status: **VERIFIED**.
 - **RFC 3161 (`.tsr`):** `polynomial_hamiltonian_instability_v1.pdf.tsr` certifies `polynomial_hamiltonian_instability_v1.pdf` (SHA-256 `2666cebdf6565108c2000184799fc279b167ddc7efcf7537fea944d64cf91e70`) at **`2026-12-29 10:35:59 UTC`** via DigiCert (`http://timestamp.digicert.com`), status: **VERIFIED**.
-- **OpenTimestamps (`.ots`):** `SHA256SUMS.txt.ots` certifies `SHA256SUMS.txt` (SHA-256 `d5db22ea5622b5d3715cfbe64960c540da2105a53658e677b9a01ad376680118`) — **Pending Bitcoin confirmation — submitted 2026-12-29 10:36 UTC** (calendars: `https://alice.btc.calendar.opentimestamps.org`, `https://bob.btc.calendar.opentimestamps.org`, `https://btc.calendar.catallaxy.com`, `https://finney.calendar.eternitywall.com`).
-- **OpenTimestamps (`.ots`):** `polynomial_hamiltonian_instability_v1.pdf.ots` certifies `polynomial_hamiltonian_instability_v1.pdf` (SHA-256 `2666cebdf6565108c2000184799fc279b167ddc7efcf7537fea944d64cf91e70`) — **Pending Bitcoin confirmation — submitted 2026-12-29 10:36 UTC** (calendars: `https://alice.btc.calendar.opentimestamps.org`, `https://bob.btc.calendar.opentimestamps.org`, `https://btc.calendar.catallaxy.com`, `https://finney.calendar.eternitywall.com`).
+- **OpenTimestamps (`.ots`):** `SHA256SUMS.txt.ots` certifies `SHA256SUMS.txt` (SHA-256 `d5db22ea5622b5d3715cfbe64960c540da2105a53658e677b9a01ad376680118`) — **Confirmed in Bitcoin block #982154 at `2026-12-29 11:02:16 UTC`** (block `0000000000000000000235951fb6c25c8cd867dfd7568e1a1b82b93b0070e0da`).
+- **OpenTimestamps (`.ots`):** `polynomial_hamiltonian_instability_v1.pdf.ots` certifies `polynomial_hamiltonian_instability_v1.pdf` (SHA-256 `2666cebdf6565108c2000184799fc279b167ddc7efcf7537fea944d64cf91e70`) — **Confirmed in Bitcoin block #982154 at `2026-12-29 11:02:16 UTC`** (block `0000000000000000000235951fb6c25c8cd867dfd7568e1a1b82b93b0070e0da`).
 
 ## Public Links & Third-Party Web Archives
 - **Zenodo:** https://doi.org/10.5281/zenodo.25748217
