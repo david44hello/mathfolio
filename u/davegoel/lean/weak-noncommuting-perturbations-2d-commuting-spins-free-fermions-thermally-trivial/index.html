@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Lean 4 Proof, Given Cited Spin and Fermion Results: Dave Goel&#x27;s (2026) 2D Thermal Triviality under Weak Noncommuting Perturbations · Lean Blog · MathPreprints</title>
+  <meta name="description" content="Given Bravyi–Vyalyi (2005) for Theorem B1 and Abdesselam–Rivasseau (1995) for Theorem B2 (with Theorem C.1 needing no cited theorem parameter), we proved Theorems B1, B2, and C.1 of Dave Goel&#x27;s (2026) 2D perturbed thermal triviality paper in Lean 4 using only Lean&#x27;s three standard axioms.">
+  <link rel="canonical" href="https://mathpreprints.org/u/davegoel/lean/weak-noncommuting-perturbations-2d-commuting-spins-free-fermions-thermally-trivial/">
+  <link rel="alternate" type="application/rss+xml" title="Dave Goel — Lean Blog RSS" href="https://mathpreprints.org/u/davegoel/lean/feed.xml">
+  <meta property="og:site_name" content="MathPreprints">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Lean 4 Proof, Given Cited Spin and Fermion Results: Dave Goel&#x27;s (2026) 2D Thermal Triviality under Weak Noncommuting Perturbations · Lean Blog · MathPreprints">
+  <meta property="og:description" content="Given Bravyi–Vyalyi (2005) for Theorem B1 and Abdesselam–Rivasseau (1995) for Theorem B2 (with Theorem C.1 needing no cited theorem parameter), we proved Theorems B1, B2, and C.1 of Dave Goel&#x27;s (2026) 2D perturbed thermal triviality paper in Lean 4 using only Lean&#x27;s three standard axioms.">
+  <meta property="og:url" content="https://mathpreprints.org/u/davegoel/lean/weak-noncommuting-perturbations-2d-commuting-spins-free-fermions-thermally-trivial/">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Lean 4 Proof, Given Cited Spin and Fermion Results: Dave Goel&#x27;s (2026) 2D Thermal Triviality under Weak Noncommuting Perturbations · Lean Blog · MathPreprints">
+  <meta name="twitter:description" content="Given Bravyi–Vyalyi (2005) for Theorem B1 and Abdesselam–Rivasseau (1995) for Theorem B2 (with Theorem C.1 needing no cited theorem parameter), we proved Theorems B1, B2, and C.1 of Dave Goel&#x27;s (2026) 2D perturbed thermal triviality paper in Lean 4 using only Lean&#x27;s three standard axioms.">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","headline":"Lean 4 Proof, Given Cited Spin and Fermion Results: Dave Goel's (2026) 2D Thermal Triviality under Weak Noncommuting Perturbations","description":"Given Bravyi–Vyalyi (2005) for Theorem B1 and Abdesselam–Rivasseau (1995) for Theorem B2 (with Theorem C.1 needing no cited theorem parameter), we proved Theorems B1, B2, and C.1 of Dave Goel's (2026) 2D perturbed thermal triviality paper in Lean 4 using only Lean's three standard axioms.","datePublished":"2026-12-29","dateModified":"2026-12-29","url":"https://mathpreprints.org/u/davegoel/lean/weak-noncommuting-perturbations-2d-commuting-spins-free-fermions-thermally-trivial/","mainEntityOfPage":{"@type":"WebPage","@id":"https://mathpreprints.org/u/davegoel/lean/weak-noncommuting-perturbations-2d-commuting-spins-free-fermions-thermally-trivial/"},"author":{"@type":"Person","name":"Dave Goel","url":"https://mathpreprints.org/u/davegoel/"},"publisher":{"@type":"Organization","name":"MathPreprints","url":"https://mathpreprints.org/"},"keywords":"Lean 4, Quantum Information, Statistical Mechanics, Thermal Triviality, Dave Goel","about":{"@type":"ScholarlyArticle","name":"Weak Noncommuting Perturbations Keep 2D Commuting Spins and Free Fermions Thermally Trivial at Every Positive Temperature","url":"https://mathpreprints.org/HZLFS.CCWYS/"}}</script>
+  <link rel="icon" href="../../../../assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../../../../assets/style.css?v=97e7b35f">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="shell site-header-inner">
+      <a class="wordmark" href="../../../../" aria-label="MathPreprints home">
+        <span>MATHPREPRINTS</span><span class="wordmark-accent">.org</span>
+      </a>
+      <nav class="site-nav" aria-label="Primary navigation">
+        <a href="../../../../">Researchers</a>
+        <a href="../../../../u/davegoel/">Dave Goel</a>
+        <a href="../../../../u/davegoel/lean/" aria-current="page">Lean Blog</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="record-page" id="main-content" tabindex="-1">
+    <div class="shell">
+      <div class="up-nav-row">
+        <a class="btn-up" href="../../../../u/davegoel/lean/">↑ Back to Lean Blog</a>
+        <nav class="breadcrumbs" aria-label="Breadcrumb">
+          <a href="../../../../">MathPreprints</a>
+          <span class="sep">/</span>
+          <a href="../../../../u/davegoel/">Dave Goel</a>
+          <span class="sep">/</span>
+          <a href="../../../../u/davegoel/lean/">Lean Blog</a>
+          <span class="sep">/</span>
+          <span>weak-noncommuting-perturbations-2d-commuting-spins-free-fermions-thermally-trivial</span>
+        </nav>
+      </div>
+
+      <article class="lean-article-shell">
+        <header class="record-header-card">
+          <div class="master-id-bar">
+            <div class="lean-post-badges">
+              <span class="pill pill-live"><span class="pill-dot" aria-hidden="true"></span>Verified Proof</span><span class="pill pill-lean">Lean 4 Verified (Given Cited Results)</span>
+            </div>
+            <div class="master-id-actions">
+              <button class="btn btn-sm" type="button" data-copy-text="https://mathpreprints.org/u/davegoel/lean/weak-noncommuting-perturbations-2d-commuting-spins-free-fermions-thermally-trivial/">Copy Post URL</button>
+              <a class="btn btn-sm" href="../../../../u/davegoel/lean/feed.xml">RSS</a>
+            </div>
+          </div>
+
+          <h1>Lean 4 Proof, Given Cited Spin and Fermion Results: Dave Goel&#x27;s (2026) 2D Thermal Triviality under Weak Noncommuting Perturbations</h1>
+
+          <div class="tag-row">
+            <span class="tag">Lean 4</span><span class="tag">Quantum Information</span><span class="tag">Statistical Mechanics</span><span class="tag">Thermal Triviality</span><span class="tag">Dave Goel</span>
+          </div>
+
+          <p class="record-meta-line">Published <strong>Dec 29, 2026</strong> <span aria-hidden="true">·</span> Paper by Dave Goel <span aria-hidden="true">·</span> Lean 4 · lean4lean · nanoda · con-ron · con-leche · lake comparator (3 theorems) · Lean&#x27;s 3 standard axioms</p>
+        </header>
+
+        <div class="record-layout">
+          <div class="record-primary">
+            <section class="paper-card lean-article-card">
+              <nav class="action-bar" aria-label="Proof and paper links">
+                <a class="btn btn-primary" href="../../../../HZLFS.CCWYS/">MathPreprints Paper (HZLFS.CCWYS)</a>
+<a class="btn" href="https://github.com/david44hello/paper_2d-thermal-triviality-perturbed-spins-fermions/tree/main/lean" target="_blank" rel="noopener noreferrer">Lean 4 Repository ↗</a>
+              </nav>
+
+              <div class="lean-article-body">
+                <p>Given Bravyi–Vyalyi (2005) for Theorem B1 (with a common site dimension; the varying-dimension reduction remains outside Lean) and Abdesselam–Rivasseau (1995) for Theorem B2—with Theorem C.1 proved under its contact hypothesis and no cited theorem parameter—we proved Theorems B1, B2, and C.1 (14 assembled declarations: 8 without outside results and 6 with cited inputs, across 227 mapped declarations) of Dave Goel&#x27;s (2026) 2D perturbed thermal triviality paper in Lean 4, using only Lean&#x27;s three standard axioms. Independent checks of the exported proofs passed with <code>nanoda</code>, <code>lean4lean</code>, <code>con-ron</code>, and <code>con-leche</code>, with B1, B2, and C.1 compared by <code>lake comparator</code>. See the Lean README for exact scope.</p>
+<h2>Links</h2>
+<ul><li><a href="https://mathpreprints.org/HZLFS.CCWYS/" target="_blank" rel="noopener noreferrer">Paper (MathPreprints)</a></li><li><a href="https://hexagonmath.org/2612.04110" target="_blank" rel="noopener noreferrer">HexagonMath</a></li><li><a href="https://zenodo.org/records/25662941" target="_blank" rel="noopener noreferrer">Zenodo</a></li><li><a href="https://github.com/david44hello/paper_2d-thermal-triviality-perturbed-spins-fermions/tree/main/lean" target="_blank" rel="noopener noreferrer">Lean 4 Code (GitHub)</a></li></ul>
+              </div>
+            </section>
+          </div>
+
+          <aside class="record-sidebar">
+            <section class="side-card">
+              <h2>Verification Details</h2>
+              <dl class="identifier-list">
+                <div class="identifier-row"><dt>Published</dt><dd>Dec 29, 2026 (2026-12-29)</dd></div>
+<div class="identifier-row"><dt>Scope</dt><dd><strong>Lean 4 Verified (Given Cited Results)</strong></dd></div>
+<div class="identifier-row"><dt>Paper</dt><dd><a href="../../../../HZLFS.CCWYS/">Weak Noncommuting Perturbations Keep 2D Commuting Spins and Free Fermions Thermally Trivial at Every Positive Temperature</a></dd></div>
+<div class="identifier-row"><dt>Master ID</dt><dd><a href="../../../../HZLFS.CCWYS/">HZLFS.CCWYS</a></dd></div>
+<div class="identifier-row"><dt>Paper Authors</dt><dd>Dave Goel</dd></div>
+<div class="identifier-row"><dt>Lean 4 Code</dt><dd><a href="https://github.com/david44hello/paper_2d-thermal-triviality-perturbed-spins-fermions/tree/main/lean" target="_blank" rel="noopener noreferrer">david44hello/paper_2d-thermal-triviality-perturbed-spins-fermions ↗</a></dd></div>
+<div class="identifier-row"><dt>Verification</dt><dd>Lean 4 · lean4lean · nanoda · con-ron · con-leche · lake comparator (3 theorems) · Lean&#x27;s 3 standard axioms</dd></div>
+              </dl>
+              <div class="citation-actions">
+                <button class="btn btn-primary btn-sm" type="button" data-copy-text="https://mathpreprints.org/u/davegoel/lean/weak-noncommuting-perturbations-2d-commuting-spins-free-fermions-thermally-trivial/">Copy Post URL</button>
+                <a class="btn btn-sm" href="../../../../u/davegoel/lean/">All Lean Posts</a>
+              </div>
+            </section>
+          </aside>
+        </div>
+      </article>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="shell site-footer-inner">
+      <span>Permanent URL: <a href="https://mathpreprints.org/u/davegoel/lean/weak-noncommuting-perturbations-2d-commuting-spins-free-fermions-thermally-trivial/">https://mathpreprints.org/u/davegoel/lean/weak-noncommuting-perturbations-2d-commuting-spins-free-fermions-thermally-trivial/</a></span>
+      <span><a href="../../../../u/davegoel/lean/feed.xml">RSS Feed</a> · Updated Dec 29, 2026</span>
+    </div>
+  </footer>
+
+  <script src="../../../../assets/app.js?v=56f8e504" defer></script>
+</body>
+</html>

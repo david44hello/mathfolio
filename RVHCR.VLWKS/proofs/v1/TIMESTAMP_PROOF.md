@@ -9,7 +9,7 @@ Only 32-byte SHA-256 hashes left the author's workstation to obtain these proofs
 - **Proof Package Generated:** `2026-12-29 09:20:35 UTC`
 - **Manifest (`SHA256SUMS.txt`) SHA-256:** `81e65de552b508fe3a6f7ba5fc01eee683e5a9bdc8281739f7d2e5d03555828c`
 - **RFC 3161 Trusted Timestamp (Instant UTC):** **VERIFIED — 2026-12-29 09:20:29 UTC** (signed by DigiCert, serial `0x8B2C172E4D41747926CF049514EEB202`; verified locally with OpenSSL against system CA root bundle)
-- **OpenTimestamps (Bitcoin Blockchain):** **Pending Bitcoin confirmation — submitted 2026-12-29 09:20 UTC** (4 public Bitcoin calendar(s) committed; Bitcoin block inclusion typically completes in 1–2 hours; not yet Bitcoin-confirmed)
+- **OpenTimestamps (Bitcoin Blockchain):** **Confirmed in Bitcoin block #982142 at 2026-12-29 09:42:40 UTC** (block hash `0000000000000000000014756be6d2a6d96e0e8f148834100431514e3cf72738`; cryptographically verified merkle root)
 
 ## Certified Files & Exact SHA-256 Fingerprints
 | File | Size (bytes) | SHA-256 |
@@ -21,8 +21,8 @@ Only 32-byte SHA-256 hashes left the author's workstation to obtain these proofs
 ## Cryptographic Proof Files in This Folder
 - **RFC 3161 (`.tsr`):** `SHA256SUMS.txt.tsr` certifies `SHA256SUMS.txt` (SHA-256 `81e65de552b508fe3a6f7ba5fc01eee683e5a9bdc8281739f7d2e5d03555828c`) at **`2026-12-29 09:20:29 UTC`** via DigiCert (`http://timestamp.digicert.com`), status: **VERIFIED**.
 - **RFC 3161 (`.tsr`):** `radiation_reaction_five_laws_v1.pdf.tsr` certifies `radiation_reaction_five_laws_v1.pdf` (SHA-256 `d4151d9e8661b81fc28b0ae39b9584094a10869a9920686f75cae0f94b7f053c`) at **`2026-12-29 09:20:29 UTC`** via DigiCert (`http://timestamp.digicert.com`), status: **VERIFIED**.
-- **OpenTimestamps (`.ots`):** `SHA256SUMS.txt.ots` certifies `SHA256SUMS.txt` (SHA-256 `81e65de552b508fe3a6f7ba5fc01eee683e5a9bdc8281739f7d2e5d03555828c`) — **Pending Bitcoin confirmation — submitted 2026-12-29 09:20 UTC** (calendars: `https://alice.btc.calendar.opentimestamps.org`, `https://bob.btc.calendar.opentimestamps.org`, `https://btc.calendar.catallaxy.com`, `https://finney.calendar.eternitywall.com`).
-- **OpenTimestamps (`.ots`):** `radiation_reaction_five_laws_v1.pdf.ots` certifies `radiation_reaction_five_laws_v1.pdf` (SHA-256 `d4151d9e8661b81fc28b0ae39b9584094a10869a9920686f75cae0f94b7f053c`) — **Pending Bitcoin confirmation — submitted 2026-12-29 09:20 UTC** (calendars: `https://alice.btc.calendar.opentimestamps.org`, `https://bob.btc.calendar.opentimestamps.org`, `https://btc.calendar.catallaxy.com`, `https://finney.calendar.eternitywall.com`).
+- **OpenTimestamps (`.ots`):** `SHA256SUMS.txt.ots` certifies `SHA256SUMS.txt` (SHA-256 `81e65de552b508fe3a6f7ba5fc01eee683e5a9bdc8281739f7d2e5d03555828c`) — **Confirmed in Bitcoin block #982142 at `2026-12-29 09:42:40 UTC`** (block `0000000000000000000014756be6d2a6d96e0e8f148834100431514e3cf72738`).
+- **OpenTimestamps (`.ots`):** `radiation_reaction_five_laws_v1.pdf.ots` certifies `radiation_reaction_five_laws_v1.pdf` (SHA-256 `d4151d9e8661b81fc28b0ae39b9584094a10869a9920686f75cae0f94b7f053c`) — **Confirmed in Bitcoin block #982142 at `2026-12-29 09:42:40 UTC`** (block `0000000000000000000014756be6d2a6d96e0e8f148834100431514e3cf72738`).
 
 ## Public Links & Third-Party Web Archives
 - **Zenodo:** https://doi.org/10.5281/zenodo.25747070
