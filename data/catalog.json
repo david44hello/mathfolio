@@ -1,7 +1,7 @@
 {
   "site_name": "MathPreprints",
   "domain": "mathpreprints.org",
-  "generated_utc": "2026-12-29T23:23:13Z",
+  "generated_utc": "2026-12-29T23:29:40Z",
   "users": [
     {
       "username": "davegoel",
@@ -2799,9 +2799,9 @@
           "earliest_source": "GitHub",
           "date": "2026-12-29",
           "pdf_url": "https://mathpreprints.org/VLDHJ.MZNNM/v1.pdf",
-          "lean4": false,
-          "lean4_status": "none",
-          "lean4_url": "",
+          "lean4": true,
+          "lean4_status": "partial",
+          "lean4_url": "https://github.com/david44hello/paper_radiative_conductive_five_laws/tree/v1",
           "note": "",
           "zenodo_record_id": "25765025",
           "zenodo_url": "https://zenodo.org/records/25765025",
@@ -2918,17 +2918,17 @@
           "status": ""
         },
         "lean4": {
-          "status": "NONE",
+          "status": "PARTIAL",
           "verified": false,
-          "label": "",
-          "summary": "",
-          "url": ""
+          "label": "Lean 4 (partial)",
+          "summary": "Partial Lean 4 companion (selected steps; see paper footnote)",
+          "url": "https://github.com/david44hello/paper_radiative_conductive_five_laws"
         },
         "lean": {
-          "status": "NONE",
+          "status": "PARTIAL",
           "verified": false,
-          "label": "",
-          "url": ""
+          "label": "Partial Lean 4 companion (selected steps; see paper footnote)",
+          "url": "https://github.com/david44hello/paper_radiative_conductive_five_laws"
         }
       }
     },
@@ -59191,7 +59191,7 @@
           "earliest_utc_iso": "2026-12-20T23:12:09Z",
           "earliest_source": "Zenodo",
           "date": "2026-12-20",
-          "pdf_url": "https://mathpreprints.org/DNNXO.LOMKB/v1.pdf",
+          "pdf_url": "https://zenodo.org/records/25465773/files/nonequilibrium_mermin_wagner_dissipation_floor_v1.pdf",
           "lean4": false,
           "lean4_status": "none",
           "lean4_url": "",
