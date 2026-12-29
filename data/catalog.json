@@ -1,7 +1,7 @@
 {
   "site_name": "MathPreprints",
   "domain": "mathpreprints.org",
-  "generated_utc": "2026-12-29T23:04:47Z",
+  "generated_utc": "2026-12-29T23:11:37Z",
   "users": [
     {
       "username": "davegoel",
@@ -9495,7 +9495,7 @@
           "zenodo_url": "https://zenodo.org/records/25747536",
           "github_tag": "v2",
           "github_tag_url": "https://github.com/david44hello/paper_hard_spheres_euler_shocks/tree/v2",
-          "hexagon_status": "NONE",
+          "hexagon_status": "QUEUED",
           "palomar_id": "",
           "platforms": {
             "mathfolio": {
@@ -9523,7 +9523,7 @@
             },
             "hexagon": {
               "present": false,
-              "status": "NONE",
+              "status": "QUEUED",
               "url": "",
               "id": "",
               "version": "",
@@ -94534,17 +94534,105 @@
         }
       ],
       "orcid": "0009-0008-7568-1943",
-      "title": "Four-Dimensional Crystallization Holds for Steep Forces, Settling Torquato–Stillinger's (2008) 4D Gaussian-Core Conjecture at Low Density",
-      "abstract": "Torquato and Stillinger conjectured in 2008 that the root lattice D4 is a ground state of the Gaussian core model in R^4 at every density, and Cohn, Kumar, and Schürmann supported this with simulations in 2009; we prove it at low density. More generally, we prove that scaled D4 minimizes pair energy globally among all locally finite configurations in R^4 of fixed (or greater) lower density for every sufficiently steep convex decreasing potential, including hypersingular Riesz potentials r^(-s) for large finite s ≥ s_0. Every minimizing periodic set at that density is isometric to scaled D4, and every minimizing simple stationary point process of that intensity is supported almost surely on its rigid motions. Because the four-dimensional Cohn–Elkies linear programming bound has a strict gap even for hard spheres, we instead prove a finite-window coercive pressure inequality combining localized defect-interface bounds from the four-dimensional sphere packing theorem (hexagon:2612.02146) with equivariant W(F4) root-path averaging; our proofs add no new computer assistance while inheriting the stated verification contracts of that theorem. Consequences include C_{s,4} = 2^{s/4} ζ_{D4}(s) with unit-cube deficit −Θ_s(N^(-1/4)), strict finite-rearrangement stability, and, for four-dimensional Lennard–Jones potentials with large exponents, crystallization among periodic sets and the energy of free clusters up to a surface term of order N^(3/4).",
+      "title": "Torquato and Stillinger's (2008) Gaussian-Core Conjecture Holds in Four Dimensions at Low Density",
+      "abstract": "In the Gaussian core model, particles repel each other with a Gaussian potential. Torquato and Stillinger conjectured in 2008 that in R^4 the root lattice D4 has the least energy per particle at every density. Until now, D4 was known to be the best lattice, but it was not known to be the best configuration. We prove the conjecture at all sufficiently low densities, and we show that a scaled copy of D4 is the only periodic ground state up to rigid motions. The proof covers a class of steep repulsive potentials, among them the power laws r^(-s) for all large s. For these s we also prove the conjecture of Brauchart, Hardin, and Saff on the leading constant in the asymptotic Riesz energy of N points on a four-dimensional set. For the Lennard–Jones potentials r^(-2s) - 2r^(-s) with large s, a scaled D4 is again the only periodic ground state. The proof combines K. Li's solution of the four-dimensional sphere packing problem with an average over paths in the lattice.",
       "category": "math-ph — Mathematical Physics",
       "discipline": "Mathematics",
-      "latest_version": "MV3",
-      "version_count": 3,
+      "latest_version": "MV4",
+      "version_count": 4,
       "first_date": "2026-12-17T21:50:42Z",
-      "latest_date": "2026-12-24T03:23:29Z",
+      "latest_date": "2026-12-29T23:01:39Z",
       "published_date": "2026-12-17",
-      "pdf_url": "https://mathpreprints.org/LDQTD.SLWJO/v3.pdf",
+      "pdf_url": "https://mathpreprints.org/LDQTD.SLWJO/v4.pdf",
       "versions": [
+        {
+          "orig_version": "v4",
+          "version": "MV4",
+          "earliest_utc": "2026-12-29 23:01 UTC",
+          "earliest_utc_iso": "2026-12-29T23:01:39Z",
+          "earliest_source": "GitHub",
+          "date": "2026-12-29",
+          "pdf_url": "https://mathpreprints.org/LDQTD.SLWJO/v4.pdf",
+          "lean4": true,
+          "lean4_status": "verified",
+          "lean4_url": "https://github.com/david44hello/paper_d4-crystallization-steep-forces/tree/v4",
+          "note": "",
+          "zenodo_record_id": "25770532",
+          "zenodo_url": "https://zenodo.org/records/25770532",
+          "github_tag": "v4",
+          "github_tag_url": "https://github.com/david44hello/paper_d4-crystallization-steep-forces/tree/v4",
+          "hexagon_status": "QUEUED",
+          "palomar_id": "PALOMAR-2026-12-24-000142",
+          "platforms": {
+            "mathfolio": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://mathpreprints.org/LDQTD.SLWJO/mv4/",
+              "utc": "2026-12-29 23:09 UTC",
+              "has_pdf": true
+            },
+            "github": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://github.com/david44hello/paper_d4-crystallization-steep-forces/tree/v4",
+              "tag": "v4",
+              "utc": "2026-12-29 23:01 UTC"
+            },
+            "zenodo": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://zenodo.org/records/25770532",
+              "record_id": "25770532",
+              "doi": "10.5281/zenodo.25770532",
+              "version": "v4",
+              "utc": "2026-12-29 23:09 UTC"
+            },
+            "hexagon": {
+              "present": false,
+              "status": "QUEUED",
+              "url": "https://hexagonmath.org/2612.04528",
+              "id": "2612.04528",
+              "version": "",
+              "utc": ""
+            },
+            "palomar": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://palomar-registry.org/entry?id=PALOMAR-2026-12-24-000142",
+              "id": "PALOMAR-2026-12-24-000142",
+              "utc": ""
+            }
+          },
+          "version_slug": "mv4",
+          "authors": [
+            {
+              "name": "Dave Goel",
+              "orcid": "0009-0008-7568-1943",
+              "handle": "davegoel"
+            }
+          ],
+          "pdf_sha256": "c4ea717338886574b19cb45a6fc2bd164cf6aad6516f0feb55291546740bac0a",
+          "pdf_bytes": 803270,
+          "proofs": {
+            "has_proofs": true,
+            "sha256sums_url": "https://mathpreprints.org/LDQTD.SLWJO/proofs/v4/SHA256SUMS.txt",
+            "tsr_url": "https://mathpreprints.org/LDQTD.SLWJO/proofs/v4/d4_crystallization_steep_forces_v4.pdf.tsr",
+            "tsr_sums_url": "https://mathpreprints.org/LDQTD.SLWJO/proofs/v4/SHA256SUMS.txt.tsr",
+            "ots_url": "https://mathpreprints.org/LDQTD.SLWJO/proofs/v4/d4_crystallization_steep_forces_v4.pdf.ots",
+            "ots_sums_url": "https://mathpreprints.org/LDQTD.SLWJO/proofs/v4/SHA256SUMS.txt.ots",
+            "proof_doc_url": "https://mathpreprints.org/LDQTD.SLWJO/proofs/v4/TIMESTAMP_PROOF.md",
+            "github_timestamps_url": "https://github.com/david44hello/paper_d4-crystallization-steep-forces/tree/main/timestamps/v4",
+            "files": [
+              "SHA256SUMS.txt",
+              "SHA256SUMS.txt.ots",
+              "SHA256SUMS.txt.tsr",
+              "TIMESTAMP_PROOF.md",
+              "TIMESTAMP_PROOF.txt",
+              "d4_crystallization_steep_forces_v4.pdf.ots",
+              "d4_crystallization_steep_forces_v4.pdf.tsr"
+            ]
+          }
+        },
         {
           "orig_version": "v3",
           "version": "MV3",
@@ -94552,7 +94640,7 @@
           "earliest_utc_iso": "2026-12-24T03:23:29Z",
           "earliest_source": "GitHub",
           "date": "2026-12-24",
-          "pdf_url": "https://mathpreprints.org/LDQTD.SLWJO/v3.pdf",
+          "pdf_url": "https://zenodo.org/records/25582075/files/d4_crystallization_steep_forces_v3.pdf",
           "lean4": true,
           "lean4_status": "verified",
           "lean4_url": "https://github.com/david44hello/paper_d4-crystallization-steep-forces/tree/v3",
@@ -94562,7 +94650,7 @@
           "github_tag": "v3",
           "github_tag_url": "https://github.com/david44hello/paper_d4-crystallization-steep-forces/tree/v3",
           "hexagon_status": "LIVE",
-          "palomar_id": "PALOMAR-2026-12-24-000142",
+          "palomar_id": "",
           "platforms": {
             "mathfolio": {
               "present": true,
@@ -94596,10 +94684,10 @@
               "utc": "2026-12-25 09:21 UTC"
             },
             "palomar": {
-              "present": true,
-              "status": "LIVE",
-              "url": "https://palomar-registry.org/entry?id=PALOMAR-2026-12-24-000142",
-              "id": "PALOMAR-2026-12-24-000142",
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
               "utc": ""
             }
           },
@@ -94728,7 +94816,7 @@
           "earliest_utc_iso": "2026-12-17T21:50:42Z",
           "earliest_source": "Zenodo",
           "date": "2026-12-17",
-          "pdf_url": "https://zenodo.org/records/25323817/files/paper_163_v1_63e572d8.pdf",
+          "pdf_url": "https://mathpreprints.org/LDQTD.SLWJO/v1.pdf",
           "lean4": false,
           "lean4_status": "none",
           "lean4_url": "",
@@ -94806,24 +94894,24 @@
       ],
       "mirrors": {
         "master": {
-          "version": "MV3",
+          "version": "MV4",
           "url": "https://mathfolio.org/LDQTD.SLWJO",
           "status": "Master",
-          "pdf_url": "https://mathpreprints.org/LDQTD.SLWJO/v3.pdf"
+          "pdf_url": "https://mathpreprints.org/LDQTD.SLWJO/v4.pdf"
         },
         "zenodo": {
-          "version": "MV3",
+          "version": "MV4",
           "doi": "10.5281/zenodo.25323816",
-          "record_id": "25582075",
+          "record_id": "25770532",
           "url": "https://doi.org/10.5281/zenodo.25323816",
-          "status": "Live (MV3)"
+          "status": "Live (MV4)"
         },
         "github": {
           "repo": "david44hello/paper_d4-crystallization-steep-forces",
-          "version": "MV3",
-          "tag": "v3",
+          "version": "MV4",
+          "tag": "v4",
           "url": "https://github.com/david44hello/paper_d4-crystallization-steep-forces",
-          "status": "Live (MV3)"
+          "status": "Live (MV4)"
         },
         "hexagon": {
           "id": "2612.04528",
