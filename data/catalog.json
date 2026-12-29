@@ -1,7 +1,7 @@
 {
   "site_name": "MathPreprints",
   "domain": "mathpreprints.org",
-  "generated_utc": "2026-12-29T06:38:04Z",
+  "generated_utc": "2026-12-29T06:48:14Z",
   "users": [
     {
       "username": "davegoel",
@@ -9,7 +9,7 @@
       "orcid": "0009-0008-7568-1943",
       "affiliation": "Independent",
       "hosting_mode": "hosted",
-      "paper_count": 597,
+      "paper_count": 598,
       "profile_path": "/u/davegoel/",
       "scholar_url": "https://scholar.google.com/citations?user=9O2t-MoAAAAJ",
       "arxiv_url": "https://arxiv.org/a/goel_d_2.html",
@@ -37,8 +37,173 @@
       "external_works": []
     }
   ],
-  "paper_count": 597,
+  "paper_count": 598,
   "papers": [
+    {
+      "master_id": "MJPKJ.MJKNW",
+      "user": "davegoel",
+      "lifecycle_state": "ACTIVE",
+      "author": "Dave Goel",
+      "authors": [
+        {
+          "name": "Dave Goel",
+          "orcid": "0009-0008-7568-1943",
+          "handle": "davegoel"
+        }
+      ],
+      "orcid": "0009-0008-7568-1943",
+      "title": "Morales-Ruiz and Simon's (2009) Second N-Body Conjecture Holds for Global Meromorphic Integrals in 2D and 3D",
+      "abstract": "Newton's $N$-body problem conserves energy, momentum, angular momentum and the uniform motion of the center of mass. Bruns (1887) proved for three bodies that every algebraic first integral is an algebraic function of these classical ones. Morales-Ruiz and Simon (2009) conjectured that, except for an identifiable set of masses of measure zero, every meromorphic first integral that commutes with the classical ones depends on them. We prove this in the plane and in space for integrals that are single-valued and meromorphic on the whole complex phase space with nonzero mutual distances. No commutation is assumed, and every such integral is a meromorphic function of the classical ones, even if it depends explicitly on time and is given only for times in a small complex disc. For three, four or five bodies this holds for all positive masses. For every larger number of bodies it holds outside a proper real algebraic set of masses, and for given masses it suffices that one collinear central configuration has simple nontrivial spectrum. Holomorphic integrals are entire functions of the classical ones, and rational integrals are rational functions of them. The proof continues the linearized motion around collinear Kepler ellipses along loops in complex time. The variation of a period multiplier with the eccentricity rules out a residual dependence on the direction of periapsis. This work was done with the assistance of AI tools under the author's supervision and steer; the author takes full responsibility for all contents.",
+      "category": "Mathematics",
+      "discipline": "Mathematics",
+      "latest_version": "MV1",
+      "version_count": 1,
+      "first_date": "2026-12-29T06:37:36Z",
+      "latest_date": "2026-12-29T06:37:36Z",
+      "published_date": "2026-12-29",
+      "pdf_url": "https://mathpreprints.org/MJPKJ.MJKNW/v1.pdf",
+      "versions": [
+        {
+          "orig_version": "v1",
+          "version": "MV1",
+          "earliest_utc": "2026-12-29 06:37 UTC",
+          "earliest_utc_iso": "2026-12-29T06:37:36Z",
+          "earliest_source": "GitHub",
+          "date": "2026-12-29",
+          "pdf_url": "https://mathpreprints.org/MJPKJ.MJKNW/v1.pdf",
+          "lean4": false,
+          "lean4_status": "none",
+          "lean4_url": "",
+          "note": "",
+          "zenodo_record_id": "25741582",
+          "zenodo_url": "https://zenodo.org/records/25741582",
+          "github_tag": "v1",
+          "github_tag_url": "https://github.com/david44hello/paper_n_body_meromorphic_first_integrals/tree/v1",
+          "hexagon_status": "NONE",
+          "palomar_id": "",
+          "platforms": {
+            "mathfolio": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://mathpreprints.org/MJPKJ.MJKNW/mv1/",
+              "utc": "2026-12-29 06:45 UTC",
+              "has_pdf": true
+            },
+            "github": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://github.com/david44hello/paper_n_body_meromorphic_first_integrals/tree/v1",
+              "tag": "v1",
+              "utc": "2026-12-29 06:37 UTC"
+            },
+            "zenodo": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://zenodo.org/records/25741582",
+              "record_id": "25741582",
+              "doi": "10.5281/zenodo.25741582",
+              "version": "v1",
+              "utc": "2026-12-29 06:40 UTC"
+            },
+            "hexagon": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "version": "",
+              "utc": ""
+            },
+            "palomar": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "utc": ""
+            }
+          },
+          "version_slug": "mv1",
+          "authors": [
+            {
+              "name": "Dave Goel",
+              "orcid": "0009-0008-7568-1943",
+              "handle": "davegoel"
+            }
+          ],
+          "pdf_sha256": "1bf8a5360da2977926f5facdeb95b61880e63d8298386faf909b75d11e2b3a01",
+          "pdf_bytes": 445948,
+          "proofs": {
+            "has_proofs": true,
+            "sha256sums_url": "https://mathpreprints.org/MJPKJ.MJKNW/proofs/v1/SHA256SUMS.txt",
+            "tsr_url": "https://mathpreprints.org/MJPKJ.MJKNW/proofs/v1/n_body_meromorphic_first_integrals_v1.pdf.tsr",
+            "tsr_sums_url": "https://mathpreprints.org/MJPKJ.MJKNW/proofs/v1/SHA256SUMS.txt.tsr",
+            "ots_url": "https://mathpreprints.org/MJPKJ.MJKNW/proofs/v1/n_body_meromorphic_first_integrals_v1.pdf.ots",
+            "ots_sums_url": "https://mathpreprints.org/MJPKJ.MJKNW/proofs/v1/SHA256SUMS.txt.ots",
+            "proof_doc_url": "https://mathpreprints.org/MJPKJ.MJKNW/proofs/v1/TIMESTAMP_PROOF.md",
+            "github_timestamps_url": "https://github.com/david44hello/paper_n_body_meromorphic_first_integrals/tree/main/timestamps/v1",
+            "files": [
+              "SHA256SUMS.txt",
+              "SHA256SUMS.txt.ots",
+              "SHA256SUMS.txt.tsr",
+              "TIMESTAMP_PROOF.md",
+              "TIMESTAMP_PROOF.txt",
+              "n_body_meromorphic_first_integrals_v1.pdf.ots",
+              "n_body_meromorphic_first_integrals_v1.pdf.tsr"
+            ]
+          }
+        }
+      ],
+      "mirrors": {
+        "master": {
+          "version": "MV1",
+          "url": "https://mathfolio.org/MJPKJ.MJKNW",
+          "status": "Master",
+          "pdf_url": "https://mathpreprints.org/MJPKJ.MJKNW/v1.pdf"
+        },
+        "zenodo": {
+          "version": "MV1",
+          "doi": "10.5281/zenodo.25741581",
+          "record_id": "25741582",
+          "url": "https://doi.org/10.5281/zenodo.25741581",
+          "status": "Live (MV1)"
+        },
+        "github": {
+          "repo": "david44hello/paper_n_body_meromorphic_first_integrals",
+          "version": "MV1",
+          "tag": "v1",
+          "url": "https://github.com/david44hello/paper_n_body_meromorphic_first_integrals",
+          "status": "Live (MV1)"
+        },
+        "hexagon": {
+          "id": "",
+          "version": "",
+          "url": "",
+          "status": "Not on Hexagon"
+        },
+        "palomar": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "arxiv": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "lean4": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "summary": "",
+          "url": ""
+        },
+        "lean": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "url": ""
+        }
+      }
+    },
     {
       "master_id": "QFZSD.FFNHV",
       "user": "davegoel",
@@ -9435,7 +9600,7 @@
           "zenodo_url": "https://zenodo.org/records/25678900",
           "github_tag": "v1",
           "github_tag_url": "https://github.com/david44hello/paper_covariance_matching_near_cube/tree/v1",
-          "hexagon_status": "MODERATION",
+          "hexagon_status": "LIVE",
           "palomar_id": "",
           "platforms": {
             "mathfolio": {
@@ -9462,12 +9627,12 @@
               "utc": "2026-12-27 07:50 UTC"
             },
             "hexagon": {
-              "present": false,
-              "status": "MODERATION",
-              "url": "",
-              "id": "",
+              "present": true,
+              "status": "LIVE",
+              "url": "https://hexagonmath.org/2612.10973",
+              "id": "2612.10973",
               "version": "",
-              "utc": ""
+              "utc": "2026-12-29 06:27 UTC"
             },
             "palomar": {
               "present": false,
@@ -9530,10 +9695,10 @@
           "status": "Live (MV1)"
         },
         "hexagon": {
-          "id": "",
-          "version": "",
-          "url": "",
-          "status": "Not on Hexagon"
+          "id": "2612.10973",
+          "version": "MV1",
+          "url": "https://hexagonmath.org/2612.10973",
+          "status": "Live (MV1)"
         },
         "palomar": {
           "id": "",
