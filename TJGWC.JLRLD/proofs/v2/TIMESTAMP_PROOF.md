@@ -9,7 +9,7 @@ Only 32-byte SHA-256 hashes left the author's workstation to obtain these proofs
 - **Proof Package Generated:** `2026-12-29 03:06:47 UTC`
 - **Manifest (`SHA256SUMS.txt`) SHA-256:** `72e100971f5051e547f2f19bf8ea4382aedb601389b36da45dda324586612355`
 - **RFC 3161 Trusted Timestamp (Instant UTC):** **VERIFIED — 2026-12-29 03:06:41 UTC** (signed by DigiCert, serial `0x4BF1A4766368511DE6888BF4D5CA8763`; verified locally with OpenSSL against system CA root bundle)
-- **OpenTimestamps (Bitcoin Blockchain):** **Pending Bitcoin confirmation — submitted 2026-12-29 03:06 UTC** (4 public Bitcoin calendar(s) committed; Bitcoin block inclusion typically completes in 1–2 hours; not yet Bitcoin-confirmed)
+- **OpenTimestamps (Bitcoin Blockchain):** **Confirmed in Bitcoin block #982101 at 2026-12-29 03:21:24 UTC** (block hash `00000000000000000000b440fde5505a9458c53fd3f045f883f5394f96bc7caf`; cryptographically verified merkle root)
 
 ## Certified Files & Exact SHA-256 Fingerprints
 | File | Size (bytes) | SHA-256 |
@@ -21,8 +21,8 @@ Only 32-byte SHA-256 hashes left the author's workstation to obtain these proofs
 ## Cryptographic Proof Files in This Folder
 - **RFC 3161 (`.tsr`):** `SHA256SUMS.txt.tsr` certifies `SHA256SUMS.txt` (SHA-256 `72e100971f5051e547f2f19bf8ea4382aedb601389b36da45dda324586612355`) at **`2026-12-29 03:06:41 UTC`** via DigiCert (`http://timestamp.digicert.com`), status: **VERIFIED**.
 - **RFC 3161 (`.tsr`):** `ultrathin_charged_wires_v2.pdf.tsr` certifies `ultrathin_charged_wires_v2.pdf` (SHA-256 `980eefe5d8c39427f4648a05b44a419810fa5c871536420e4095c7804ef779ae`) at **`2026-12-29 03:06:41 UTC`** via DigiCert (`http://timestamp.digicert.com`), status: **VERIFIED**.
-- **OpenTimestamps (`.ots`):** `SHA256SUMS.txt.ots` certifies `SHA256SUMS.txt` (SHA-256 `72e100971f5051e547f2f19bf8ea4382aedb601389b36da45dda324586612355`) — **Pending Bitcoin confirmation — submitted 2026-12-29 03:06 UTC** (calendars: `https://alice.btc.calendar.opentimestamps.org`, `https://bob.btc.calendar.opentimestamps.org`, `https://btc.calendar.catallaxy.com`, `https://finney.calendar.eternitywall.com`).
-- **OpenTimestamps (`.ots`):** `ultrathin_charged_wires_v2.pdf.ots` certifies `ultrathin_charged_wires_v2.pdf` (SHA-256 `980eefe5d8c39427f4648a05b44a419810fa5c871536420e4095c7804ef779ae`) — **Pending Bitcoin confirmation — submitted 2026-12-29 03:06 UTC** (calendars: `https://alice.btc.calendar.opentimestamps.org`, `https://bob.btc.calendar.opentimestamps.org`, `https://btc.calendar.catallaxy.com`, `https://finney.calendar.eternitywall.com`).
+- **OpenTimestamps (`.ots`):** `SHA256SUMS.txt.ots` certifies `SHA256SUMS.txt` (SHA-256 `72e100971f5051e547f2f19bf8ea4382aedb601389b36da45dda324586612355`) — **Confirmed in Bitcoin block #982101 at `2026-12-29 03:21:24 UTC`** (block `00000000000000000000b440fde5505a9458c53fd3f045f883f5394f96bc7caf`).
+- **OpenTimestamps (`.ots`):** `ultrathin_charged_wires_v2.pdf.ots` certifies `ultrathin_charged_wires_v2.pdf` (SHA-256 `980eefe5d8c39427f4648a05b44a419810fa5c871536420e4095c7804ef779ae`) — **Confirmed in Bitcoin block #982101 at `2026-12-29 03:21:24 UTC`** (block `00000000000000000000b440fde5505a9458c53fd3f045f883f5394f96bc7caf`).
 
 ## Public Links & Third-Party Web Archives
 - **Zenodo:** https://doi.org/10.5281/zenodo.25736332
