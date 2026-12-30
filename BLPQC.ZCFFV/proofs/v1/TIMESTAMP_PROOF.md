@@ -9,7 +9,7 @@ Only 32-byte SHA-256 hashes left the author's workstation to obtain these proofs
 - **Proof Package Generated:** `2026-12-30 09:05:23 UTC`
 - **Manifest (`SHA256SUMS.txt`) SHA-256:** `8c0fe21b7374888775388c30e28cd38949653b1eb87c9fdedf35cc2653a6f6f7`
 - **RFC 3161 Trusted Timestamp (Instant UTC):** **VERIFIED — 2026-12-30 09:05:17 UTC** (signed by DigiCert, serial `0xFBC9E717940701FB50749F87316AC814`; verified locally with OpenSSL against system CA root bundle)
-- **OpenTimestamps (Bitcoin Blockchain):** **Pending Bitcoin confirmation — submitted 2026-12-30 09:05 UTC** (4 public Bitcoin calendar(s) committed; Bitcoin block inclusion typically completes in 1–2 hours; not yet Bitcoin-confirmed)
+- **OpenTimestamps (Bitcoin Blockchain):** **Confirmed in Bitcoin block #982286 at 2026-12-30 09:33:41 UTC** (block hash `00000000000000000000bbb4c2d2ce785a33fb065381749bd07daaebeee595f4`; cryptographically verified merkle root)
 
 ## Certified Files & Exact SHA-256 Fingerprints
 | File | Size (bytes) | SHA-256 |
@@ -21,8 +21,8 @@ Only 32-byte SHA-256 hashes left the author's workstation to obtain these proofs
 ## Cryptographic Proof Files in This Folder
 - **RFC 3161 (`.tsr`):** `SHA256SUMS.txt.tsr` certifies `SHA256SUMS.txt` (SHA-256 `8c0fe21b7374888775388c30e28cd38949653b1eb87c9fdedf35cc2653a6f6f7`) at **`2026-12-30 09:05:17 UTC`** via DigiCert (`http://timestamp.digicert.com`), status: **VERIFIED**.
 - **RFC 3161 (`.tsr`):** `lensing_hubble_constant_v1.pdf.tsr` certifies `lensing_hubble_constant_v1.pdf` (SHA-256 `4b5e60b33b17faa91568a134aabeebe565588d362f1d20d5552e55145c447e7b`) at **`2026-12-30 09:05:17 UTC`** via DigiCert (`http://timestamp.digicert.com`), status: **VERIFIED**.
-- **OpenTimestamps (`.ots`):** `SHA256SUMS.txt.ots` certifies `SHA256SUMS.txt` (SHA-256 `8c0fe21b7374888775388c30e28cd38949653b1eb87c9fdedf35cc2653a6f6f7`) — **Pending Bitcoin confirmation — submitted 2026-12-30 09:05 UTC** (calendars: `https://alice.btc.calendar.opentimestamps.org`, `https://bob.btc.calendar.opentimestamps.org`, `https://btc.calendar.catallaxy.com`, `https://finney.calendar.eternitywall.com`).
-- **OpenTimestamps (`.ots`):** `lensing_hubble_constant_v1.pdf.ots` certifies `lensing_hubble_constant_v1.pdf` (SHA-256 `4b5e60b33b17faa91568a134aabeebe565588d362f1d20d5552e55145c447e7b`) — **Pending Bitcoin confirmation — submitted 2026-12-30 09:05 UTC** (calendars: `https://alice.btc.calendar.opentimestamps.org`, `https://bob.btc.calendar.opentimestamps.org`, `https://btc.calendar.catallaxy.com`, `https://finney.calendar.eternitywall.com`).
+- **OpenTimestamps (`.ots`):** `SHA256SUMS.txt.ots` certifies `SHA256SUMS.txt` (SHA-256 `8c0fe21b7374888775388c30e28cd38949653b1eb87c9fdedf35cc2653a6f6f7`) — **Confirmed in Bitcoin block #982286 at `2026-12-30 09:33:41 UTC`** (block `00000000000000000000bbb4c2d2ce785a33fb065381749bd07daaebeee595f4`).
+- **OpenTimestamps (`.ots`):** `lensing_hubble_constant_v1.pdf.ots` certifies `lensing_hubble_constant_v1.pdf` (SHA-256 `4b5e60b33b17faa91568a134aabeebe565588d362f1d20d5552e55145c447e7b`) — **Confirmed in Bitcoin block #982286 at `2026-12-30 09:33:41 UTC`** (block `00000000000000000000bbb4c2d2ce785a33fb065381749bd07daaebeee595f4`).
 
 ## Public Links & Third-Party Web Archives
 - **Zenodo:** https://doi.org/10.5281/zenodo.25783076
