@@ -1,7 +1,7 @@
 {
   "site_name": "MathPreprints",
   "domain": "mathpreprints.org",
-  "generated_utc": "2026-12-30T17:41:30Z",
+  "generated_utc": "2026-12-30T17:56:24Z",
   "users": [
     {
       "username": "davegoel",
@@ -217,17 +217,105 @@
         }
       ],
       "orcid": "0009-0008-7568-1943",
-      "title": "The Gismondi–Golding–Novack (2026) Nonuniqueness Conjecture Holds for Planar Hard-Sphere Boltzmann Gases: Many Futures, One Equilibrium",
-      "abstract": "Does the initial state of a gas determine its future? Gismondi, Golding and Novack conjectured in 2026 that renormalized solutions of the Boltzmann equation are not unique for a dense class of initial data. We prove this for hard spheres in a periodic box and states that depend on one space variable and on three velocity components: there is a dense set of initial states with finite mass, energy and entropy such that each of them has a continuum of different renormalized solutions with the usual inequalities for the energy and the entropy. The conservation of the total mass, momentum and energy and the theorem of Boltzmann on the entropy, which holds for all these solutions even with equality, do not select one of them. But all of them have the same end. In 1994 Lions called it a major open question to show that the limits of such solutions for large times are unique, and he expected that the initial energy determines the temperature. We prove this for hard spheres and one space variable: every renormalized solution with the usual inequalities for the energy and the entropy has integrable collision terms, it conserves the energy, and it converges to the Maxwellian with the mass, the momentum and the energy of the initial state. Nothing is small. The same is true between two perfect mirrors, where the limit is at rest in the direction perpendicular to them. For initial states that are bounded with a weight in the velocity the convergence was known. On the other hand, in this class of solutions an initial state has only one future if it lies below a state F(x) e^(−c|v|²) with finite mass and entropy, where F may be infinite at a point. So a high density in the space does no harm if the velocities are spread. Bounded states that decay fast enough for large velocities have only one future too, and so has every state in a set that is large in the sense of Baire. The reason for the nonuniqueness is a cascade in a row of smaller and smaller cold drops of gas: a particle that crosses a drop slowly enough collides with a probability near one, however small the mass of the drop is, and two particles come out and cross the next larger drop. So a seed whose mass tends to...",
+      "title": "The Gismondi–Golding–Novack (2026) Nonuniqueness Conjecture Holds for Hard Spheres: A Boltzmann Gas Can Have Many Futures",
+      "abstract": "Does the initial state of a gas determine its future? Gismondi, Golding and Novack conjectured in 2026 that renormalized solutions of the Boltzmann equation are not unique for a dense class of initial data. We prove this for hard spheres, in the whole space and in a periodic box with one, two or three space variables: there is a dense set of initial states with finite mass, energy and entropy (and in the whole space with a finite second moment in the position) such that each of them has a continuum of different renormalized solutions with the usual inequalities for the energy and the entropy. These solutions separate in a short time, and during this time all of them satisfy the equation itself, with integrable collision terms, and they conserve the mass, the momentum and the energy, also locally. In a periodic box with one space variable all these futures have the same end. In 1994 Lions called it a major open question to show that the limits of such solutions for large times are unique, and he expected that the initial energy determines the temperature. We prove this for hard spheres in a periodic box with one space variable: every renormalized solution with the usual inequalities for the energy and the entropy has integrable collision terms, it conserves the energy, it satisfies the theorem of Boltzmann on the entropy with equality, and if its mass is positive, it converges to the Maxwellian with the mass, the momentum and the energy of the initial state. So there neither the conservation laws nor the theorem on the entropy select one of the futures. Nothing is small. With one space variable the convergence holds also between two perfect mirrors, where the limit is at rest in the direction perpendicular to them. For initial states that are bounded with a weight in the velocity the convergence was known. On the other hand, in a periodic box with one space variable an initial state has only one future if it lies below a state F(x) exp(−c|v|²) with finite mass and entropy, where F may be infinite at a point, and so has every state in a set that is large in the sense of Baire. The same three authors also conjectured that there are steady renormalized solutions...",
       "category": "Mathematics",
       "discipline": "Mathematics",
-      "latest_version": "MV1",
-      "version_count": 1,
+      "latest_version": "MV2",
+      "version_count": 2,
       "first_date": "2026-12-30T15:31:20Z",
-      "latest_date": "2026-12-30T15:31:20Z",
+      "latest_date": "2026-12-30T17:46:19Z",
       "published_date": "2026-12-30",
-      "pdf_url": "https://mathpreprints.org/ZSPNB.NMXKW/v1.pdf",
+      "pdf_url": "https://mathpreprints.org/ZSPNB.NMXKW/v2.pdf",
       "versions": [
+        {
+          "orig_version": "v2",
+          "version": "MV2",
+          "earliest_utc": "2026-12-30 17:46 UTC",
+          "earliest_utc_iso": "2026-12-30T17:46:19Z",
+          "earliest_source": "GitHub",
+          "date": "2026-12-30",
+          "pdf_url": "https://mathpreprints.org/ZSPNB.NMXKW/v2.pdf",
+          "lean4": false,
+          "lean4_status": "none",
+          "lean4_url": "",
+          "note": "",
+          "zenodo_record_id": "25801987",
+          "zenodo_url": "https://zenodo.org/records/25801987",
+          "github_tag": "v2",
+          "github_tag_url": "https://github.com/david44hello/paper_boltzmann_many_futures_one_end/tree/v2",
+          "hexagon_status": "NONE",
+          "palomar_id": "",
+          "platforms": {
+            "mathfolio": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://mathpreprints.org/ZSPNB.NMXKW/mv2/",
+              "utc": "2026-12-30 17:54 UTC",
+              "has_pdf": true
+            },
+            "github": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://github.com/david44hello/paper_boltzmann_many_futures_one_end/tree/v2",
+              "tag": "v2",
+              "utc": "2026-12-30 17:46 UTC"
+            },
+            "zenodo": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://zenodo.org/records/25801987",
+              "record_id": "25801987",
+              "doi": "10.5281/zenodo.25801987",
+              "version": "v2",
+              "utc": "2026-12-30 17:54 UTC"
+            },
+            "hexagon": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "version": "",
+              "utc": ""
+            },
+            "palomar": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "utc": ""
+            }
+          },
+          "version_slug": "mv2",
+          "authors": [
+            {
+              "name": "Dave Goel",
+              "orcid": "0009-0008-7568-1943",
+              "handle": "davegoel"
+            }
+          ],
+          "pdf_sha256": "caee620671b253771f546d0f391cc184f86d765c944605f44b570d5d92b20f5e",
+          "pdf_bytes": 1087457,
+          "proofs": {
+            "has_proofs": true,
+            "sha256sums_url": "https://mathpreprints.org/ZSPNB.NMXKW/proofs/v2/SHA256SUMS.txt",
+            "tsr_url": "https://mathpreprints.org/ZSPNB.NMXKW/proofs/v2/boltzmann_many_futures_one_end_v2.pdf.tsr",
+            "tsr_sums_url": "https://mathpreprints.org/ZSPNB.NMXKW/proofs/v2/SHA256SUMS.txt.tsr",
+            "ots_url": "https://mathpreprints.org/ZSPNB.NMXKW/proofs/v2/boltzmann_many_futures_one_end_v2.pdf.ots",
+            "ots_sums_url": "https://mathpreprints.org/ZSPNB.NMXKW/proofs/v2/SHA256SUMS.txt.ots",
+            "proof_doc_url": "https://mathpreprints.org/ZSPNB.NMXKW/proofs/v2/TIMESTAMP_PROOF.md",
+            "github_timestamps_url": "https://github.com/david44hello/paper_boltzmann_many_futures_one_end/tree/main/timestamps/v2",
+            "files": [
+              "SHA256SUMS.txt",
+              "SHA256SUMS.txt.ots",
+              "SHA256SUMS.txt.tsr",
+              "TIMESTAMP_PROOF.md",
+              "TIMESTAMP_PROOF.txt",
+              "boltzmann_many_futures_one_end_v2.pdf.ots",
+              "boltzmann_many_futures_one_end_v2.pdf.tsr"
+            ]
+          }
+        },
         {
           "orig_version": "v1",
           "version": "MV1",
@@ -319,24 +407,24 @@
       ],
       "mirrors": {
         "master": {
-          "version": "MV1",
+          "version": "MV2",
           "url": "https://mathfolio.org/ZSPNB.NMXKW",
           "status": "Master",
-          "pdf_url": "https://mathpreprints.org/ZSPNB.NMXKW/v1.pdf"
+          "pdf_url": "https://mathpreprints.org/ZSPNB.NMXKW/v2.pdf"
         },
         "zenodo": {
-          "version": "MV1",
+          "version": "MV2",
           "doi": "10.5281/zenodo.25797212",
-          "record_id": "25797213",
+          "record_id": "25801987",
           "url": "https://doi.org/10.5281/zenodo.25797212",
-          "status": "Live (MV1)"
+          "status": "Live (MV2)"
         },
         "github": {
           "repo": "david44hello/paper_boltzmann_many_futures_one_end",
-          "version": "MV1",
-          "tag": "v1",
+          "version": "MV2",
+          "tag": "v2",
           "url": "https://github.com/david44hello/paper_boltzmann_many_futures_one_end",
-          "status": "Live (MV1)"
+          "status": "Live (MV2)"
         },
         "hexagon": {
           "id": "",
