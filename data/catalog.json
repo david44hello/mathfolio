@@ -1,7 +1,7 @@
 {
   "site_name": "MathPreprints",
   "domain": "mathpreprints.org",
-  "generated_utc": "2026-12-30T00:33:55Z",
+  "generated_utc": "2026-12-30T00:47:10Z",
   "users": [
     {
       "username": "davegoel",
@@ -9,7 +9,7 @@
       "orcid": "0009-0008-7568-1943",
       "affiliation": "Independent",
       "hosting_mode": "hosted",
-      "paper_count": 642,
+      "paper_count": 643,
       "profile_path": "/u/davegoel/",
       "scholar_url": "https://scholar.google.com/citations?user=9O2t-MoAAAAJ",
       "arxiv_url": "https://arxiv.org/a/goel_d_2.html",
@@ -37,8 +37,157 @@
       "external_works": []
     }
   ],
-  "paper_count": 642,
+  "paper_count": 643,
   "papers": [
+    {
+      "master_id": "HWJQB.PJHGJ",
+      "user": "davegoel",
+      "lifecycle_state": "ACTIVE",
+      "author": "Dave Goel",
+      "authors": [
+        {
+          "name": "Dave Goel",
+          "orcid": "0009-0008-7568-1943",
+          "handle": "davegoel"
+        }
+      ],
+      "orcid": "0009-0008-7568-1943",
+      "title": "Finn's (1965) Starting Problem Is Fully Solved in Every Dimension: In the Plane, Slow Flow Past a Body Becomes Steady",
+      "abstract": "Finn's starting problem of 1965 asks whether the flow around a body that is brought from rest to a small constant velocity converges to the steady flow past the body. Finn posed it in three dimensions, where Galdi, Heywood and Shibata solved it in 1997. Takahashi solved it in all higher dimensions in 2021. We solve it in the plane, the last open dimension: for small Reynolds numbers the flow converges to the steady flow, uniformly in space. The speed may increase in any continuous and monotone way, if it reaches its final value u_∞ within the time ν/u_∞², where ν is the viscosity. The fluid may also start with any velocity of finite energy, if the final speed is small enough, depending on this energy. In the plane the critical Lebesgue space is L², and the steady flow does not belong to it, so the difference between the flow and its limit never has finite energy. The proof combines kernel estimates for the whole plane, in which the critical nonlinear term causes no logarithm, with two new ingredients for the body. The vorticity transports the information from a neighbourhood of the body to the wake without any use of the pressure or of the force on the body. A compactness argument, in which the small body disappears, gives linear estimates that are uniform in the size of the body and in time. This work was done with the assistance of AI tools under the author's supervision and steer; the author takes full responsibility for all contents.",
+      "category": "Mathematics",
+      "discipline": "Mathematics",
+      "latest_version": "MV1",
+      "version_count": 1,
+      "first_date": "2026-12-30T00:34:38Z",
+      "latest_date": "2026-12-30T00:34:38Z",
+      "published_date": "2026-12-30",
+      "pdf_url": "https://mathpreprints.org/HWJQB.PJHGJ/v1.pdf",
+      "versions": [
+        {
+          "orig_version": "v1",
+          "version": "MV1",
+          "earliest_utc": "2026-12-30 00:34 UTC",
+          "earliest_utc_iso": "2026-12-30T00:34:38Z",
+          "earliest_source": "GitHub",
+          "date": "2026-12-30",
+          "pdf_url": "https://mathpreprints.org/HWJQB.PJHGJ/v1.pdf",
+          "lean4": false,
+          "lean4_status": "none",
+          "lean4_url": "",
+          "note": "",
+          "zenodo_record_id": "25770118",
+          "zenodo_url": "https://zenodo.org/records/25770118",
+          "github_tag": "v1",
+          "github_tag_url": "https://github.com/david44hello/paper_finn_starting_problem_plane/tree/v1",
+          "hexagon_status": "NONE",
+          "palomar_id": "",
+          "platforms": {
+            "mathfolio": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://mathpreprints.org/HWJQB.PJHGJ/mv1/",
+              "utc": "2026-12-30 00:46 UTC",
+              "has_pdf": true
+            },
+            "github": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://github.com/david44hello/paper_finn_starting_problem_plane/tree/v1",
+              "tag": "v1",
+              "utc": "2026-12-30 00:34 UTC"
+            },
+            "zenodo": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://zenodo.org/records/25770118",
+              "record_id": "25770118",
+              "doi": "10.5281/zenodo.25770118",
+              "version": "v1",
+              "utc": "2026-12-30 00:41 UTC"
+            },
+            "hexagon": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "version": "",
+              "utc": ""
+            },
+            "palomar": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "utc": ""
+            }
+          },
+          "version_slug": "mv1",
+          "authors": [
+            {
+              "name": "Dave Goel",
+              "orcid": "0009-0008-7568-1943",
+              "handle": "davegoel"
+            }
+          ],
+          "pdf_sha256": "581329ab49f7aaab90e16b743a5c2da3360ac5c4799d405bdffff5c59f9b1f10",
+          "pdf_bytes": 456922,
+          "proofs": {
+            "has_proofs": false
+          }
+        }
+      ],
+      "mirrors": {
+        "master": {
+          "version": "MV1",
+          "url": "https://mathfolio.org/HWJQB.PJHGJ",
+          "status": "Master",
+          "pdf_url": "https://mathpreprints.org/HWJQB.PJHGJ/v1.pdf"
+        },
+        "zenodo": {
+          "version": "MV1",
+          "doi": "10.5281/zenodo.25770117",
+          "record_id": "25770118",
+          "url": "https://doi.org/10.5281/zenodo.25770117",
+          "status": "Live (MV1)"
+        },
+        "github": {
+          "repo": "david44hello/paper_finn_starting_problem_plane",
+          "version": "MV1",
+          "tag": "v1",
+          "url": "https://github.com/david44hello/paper_finn_starting_problem_plane",
+          "status": "Live (MV1)"
+        },
+        "hexagon": {
+          "id": "",
+          "version": "",
+          "url": "",
+          "status": "Not on Hexagon"
+        },
+        "palomar": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "arxiv": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "lean4": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "summary": "",
+          "url": ""
+        },
+        "lean": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "url": ""
+        }
+      }
+    },
     {
       "master_id": "HHGZT.SPQZB",
       "user": "davegoel",
@@ -3276,16 +3425,104 @@
       ],
       "orcid": "0009-0008-7568-1943",
       "title": "Graph Coloring Proves Hadwiger's (1957) Illumination Conjecture for New Classes of Convex Bodies",
-      "abstract": "Hadwiger's illumination conjecture says that the boundary of every convex body in ℝ^d can be illuminated by at most 2^d directions, and that only parallelotopes need all 2^d. We prove it for classes of convex bodies that have a projection onto an n-polytope B with at most 2^n vertices, where the kernel of the projection has dimension two or three. The conditions concern the fibers over the vertices of B and the outward normals over the rest of B. If the directions at each vertex of B have to do their work alone, then these normals, restricted to the kernel, may fill arcs of length less than 90° in dimension two and, if for example the fibers over the vertices are parallelepipeds, caps of radius less than arcsin(√(3/7)) in dimension three. We let the directions at neighboring vertices work together, and we determine how much is gained. In the worst case, the answer depends on the chromatic number q of the graph of B. For planar kernels there is a gain for all graphs of chromatic number q if all angles of the fibers over the vertices are larger than a critical angle. This angle is 0°, 45° and 54° for q = 2, 3, 5 and 60° for all q ≥ 6. For q = 4 it lies between 45° and 360°/7. For three-dimensional kernels and such parallelepipeds there is always a gain. Its worst case has order q^(-4), and for complete graphs the order is q^(-2). We also construct polytopes for which this method cannot give more, although few directions illuminate them, and we treat kernels of high dimension. The conjecture remains open in general. This work was done with the assistance of AI tools under the author's supervision and steer; the author takes full responsibility for all contents.",
+      "abstract": "Hadwiger's illumination conjecture says that the boundary of every convex body in ℝ^d can be illuminated by at most 2^d directions, and that only parallelotopes need all 2^d. We prove it for classes of convex bodies that have a projection onto an n-polytope B with at most 2^n vertices, where the kernel of the projection has dimension two or three. The conditions concern the fibers over the vertices of B and the outward normals over the rest of B. If the directions at each vertex of B have to do their work alone, then these normals, restricted to the kernel, may fill arcs of length less than 90° in dimension two and, if for example the fibers over the vertices are parallelepipeds, caps of radius less than arcsin(√(3/7)) in dimension three. We let the directions at neighboring vertices work together, and we determine how much is gained. In the worst case, the answer depends on the chromatic number q of the graph of B. For planar kernels there is a gain for all graphs of chromatic number q if all angles of the fibers over the vertices are larger than a critical angle. This angle is 0°, 45°, 360°/7 and 54° for q = 2, 3, 4, 5 and 60° for all q ≥ 6. For q = 4, the proof that there is no gain at the critical angle is computer-assisted. It ends with a finite search, which the paper specifies in full. For three-dimensional kernels and such parallelepipeds there is always a gain. Its worst case has order q^(-4), and for complete graphs the order is q^(-2). We also construct polytopes for which this method cannot give more, although few directions illuminate them, and we treat kernels of high dimension. The conjecture remains open in general. Lean source link (when available): https://github.com/david44hello/paper_hadwiger_illumination_chromatic_number/tree/main/lean This work was done with the assistance of AI tools under the author's supervision and steer; the author takes full responsibility for all contents.",
       "category": "Mathematics",
       "discipline": "Mathematics",
-      "latest_version": "MV1",
-      "version_count": 1,
+      "latest_version": "MV2",
+      "version_count": 2,
       "first_date": "2026-12-29T17:46:44Z",
-      "latest_date": "2026-12-29T17:46:44Z",
+      "latest_date": "2026-12-30T00:40:35Z",
       "published_date": "2026-12-29",
-      "pdf_url": "https://mathpreprints.org/SZVTR.FMLKG/v1.pdf",
+      "pdf_url": "https://mathpreprints.org/SZVTR.FMLKG/v2.pdf",
       "versions": [
+        {
+          "orig_version": "v2",
+          "version": "MV2",
+          "earliest_utc": "2026-12-30 00:40 UTC",
+          "earliest_utc_iso": "2026-12-30T00:40:35Z",
+          "earliest_source": "GitHub",
+          "date": "2026-12-30",
+          "pdf_url": "https://mathpreprints.org/SZVTR.FMLKG/v2.pdf",
+          "lean4": false,
+          "lean4_status": "none",
+          "lean4_url": "",
+          "note": "",
+          "zenodo_record_id": "25773119",
+          "zenodo_url": "https://zenodo.org/records/25773119",
+          "github_tag": "v2",
+          "github_tag_url": "https://github.com/david44hello/paper_hadwiger_illumination_chromatic_number/tree/v2",
+          "hexagon_status": "NONE",
+          "palomar_id": "",
+          "platforms": {
+            "mathfolio": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://mathpreprints.org/SZVTR.FMLKG/mv2/",
+              "utc": "2026-12-30 00:45 UTC",
+              "has_pdf": true
+            },
+            "github": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://github.com/david44hello/paper_hadwiger_illumination_chromatic_number/tree/v2",
+              "tag": "v2",
+              "utc": "2026-12-30 00:40 UTC"
+            },
+            "zenodo": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://zenodo.org/records/25773119",
+              "record_id": "25773119",
+              "doi": "10.5281/zenodo.25773119",
+              "version": "v2",
+              "utc": "2026-12-30 00:45 UTC"
+            },
+            "hexagon": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "version": "",
+              "utc": ""
+            },
+            "palomar": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "utc": ""
+            }
+          },
+          "version_slug": "mv2",
+          "authors": [
+            {
+              "name": "Dave Goel",
+              "orcid": "0009-0008-7568-1943",
+              "handle": "davegoel"
+            }
+          ],
+          "pdf_sha256": "2ac44719fbbe5be54d9b7c81c4d0c615fbd1cb33b583915a0db366682c0be20d",
+          "pdf_bytes": 1275119,
+          "proofs": {
+            "has_proofs": true,
+            "sha256sums_url": "https://mathpreprints.org/SZVTR.FMLKG/proofs/v2/SHA256SUMS.txt",
+            "tsr_url": "https://mathpreprints.org/SZVTR.FMLKG/proofs/v2/hadwiger_illumination_chromatic_number_v2.pdf.tsr",
+            "tsr_sums_url": "https://mathpreprints.org/SZVTR.FMLKG/proofs/v2/SHA256SUMS.txt.tsr",
+            "ots_url": "https://mathpreprints.org/SZVTR.FMLKG/proofs/v2/hadwiger_illumination_chromatic_number_v2.pdf.ots",
+            "ots_sums_url": "https://mathpreprints.org/SZVTR.FMLKG/proofs/v2/SHA256SUMS.txt.ots",
+            "proof_doc_url": "https://mathpreprints.org/SZVTR.FMLKG/proofs/v2/TIMESTAMP_PROOF.md",
+            "github_timestamps_url": "https://github.com/david44hello/paper_hadwiger_illumination_chromatic_number/tree/main/timestamps/v2",
+            "files": [
+              "SHA256SUMS.txt",
+              "SHA256SUMS.txt.ots",
+              "SHA256SUMS.txt.tsr",
+              "TIMESTAMP_PROOF.md",
+              "TIMESTAMP_PROOF.txt",
+              "hadwiger_illumination_chromatic_number_v2.pdf.ots",
+              "hadwiger_illumination_chromatic_number_v2.pdf.tsr"
+            ]
+          }
+        },
         {
           "orig_version": "v1",
           "version": "MV1",
@@ -3377,24 +3614,24 @@
       ],
       "mirrors": {
         "master": {
-          "version": "MV1",
+          "version": "MV2",
           "url": "https://mathfolio.org/SZVTR.FMLKG",
           "status": "Master",
-          "pdf_url": "https://mathpreprints.org/SZVTR.FMLKG/v1.pdf"
+          "pdf_url": "https://mathpreprints.org/SZVTR.FMLKG/v2.pdf"
         },
         "zenodo": {
-          "version": "MV1",
+          "version": "MV2",
           "doi": "10.5281/zenodo.25763963",
-          "record_id": "25763964",
+          "record_id": "25773119",
           "url": "https://doi.org/10.5281/zenodo.25763963",
-          "status": "Live (MV1)"
+          "status": "Live (MV2)"
         },
         "github": {
           "repo": "david44hello/paper_hadwiger_illumination_chromatic_number",
-          "version": "MV1",
-          "tag": "v1",
+          "version": "MV2",
+          "tag": "v2",
           "url": "https://github.com/david44hello/paper_hadwiger_illumination_chromatic_number",
-          "status": "Live (MV1)"
+          "status": "Live (MV2)"
         },
         "hexagon": {
           "id": "",
@@ -3459,15 +3696,15 @@
           "earliest_source": "GitHub",
           "date": "2026-12-29",
           "pdf_url": "https://mathpreprints.org/DBZZM.MMWCZ/v1.pdf",
-          "lean4": false,
-          "lean4_status": "none",
-          "lean4_url": "",
+          "lean4": true,
+          "lean4_status": "partial",
+          "lean4_url": "https://github.com/david44hello/paper_dipolar_quantum_fluid_laws/tree/main/lean",
           "note": "",
           "zenodo_record_id": "25763138",
           "zenodo_url": "https://zenodo.org/records/25763138",
           "github_tag": "v1",
           "github_tag_url": "https://github.com/david44hello/paper_dipolar_quantum_fluid_laws/tree/v1",
-          "hexagon_status": "NONE",
+          "hexagon_status": "QUEUED",
           "palomar_id": "",
           "platforms": {
             "mathfolio": {
@@ -3495,7 +3732,7 @@
             },
             "hexagon": {
               "present": false,
-              "status": "NONE",
+              "status": "QUEUED",
               "url": "",
               "id": "",
               "version": "",
@@ -3578,17 +3815,17 @@
           "status": ""
         },
         "lean4": {
-          "status": "NONE",
+          "status": "PARTIAL",
           "verified": false,
-          "label": "",
-          "summary": "",
-          "url": ""
+          "label": "Lean 4 (partial)",
+          "summary": "Partial Lean 4 companion (selected steps; see paper footnote)",
+          "url": "https://github.com/david44hello/paper_dipolar_quantum_fluid_laws/tree/main/lean"
         },
         "lean": {
-          "status": "NONE",
+          "status": "PARTIAL",
           "verified": false,
-          "label": "",
-          "url": ""
+          "label": "Partial Lean 4 companion (selected steps; see paper footnote)",
+          "url": "https://github.com/david44hello/paper_dipolar_quantum_fluid_laws/tree/main/lean"
         }
       }
     },
@@ -45022,7 +45259,7 @@
           "zenodo_url": "https://zenodo.org/records/25755064",
           "github_tag": "v2",
           "github_tag_url": "https://github.com/david44hello/paper_hubbard-model-one-nearly-round-drop/tree/v2",
-          "hexagon_status": "MODERATION",
+          "hexagon_status": "LIVE",
           "palomar_id": "",
           "platforms": {
             "mathfolio": {
@@ -45049,12 +45286,12 @@
               "utc": "2026-12-29 13:27 UTC"
             },
             "hexagon": {
-              "present": false,
-              "status": "MODERATION",
-              "url": "",
-              "id": "",
+              "present": true,
+              "status": "LIVE",
+              "url": "https://hexagonmath.org/2612.11707",
+              "id": "2612.11707",
               "version": "",
-              "utc": ""
+              "utc": "2026-12-30 00:27 UTC"
             },
             "palomar": {
               "present": false,
@@ -45205,10 +45442,10 @@
           "status": "Live (MV2)"
         },
         "hexagon": {
-          "id": "",
-          "version": "",
-          "url": "",
-          "status": "Not on Hexagon"
+          "id": "2612.11707",
+          "version": "MV2",
+          "url": "https://hexagonmath.org/2612.11707",
+          "status": "Live (MV2)"
         },
         "palomar": {
           "id": "",
