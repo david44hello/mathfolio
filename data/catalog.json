@@ -1,7 +1,7 @@
 {
   "site_name": "MathPreprints",
   "domain": "mathpreprints.org",
-  "generated_utc": "2026-12-30T11:07:01Z",
+  "generated_utc": "2026-12-30T11:24:24Z",
   "users": [
     {
       "username": "davegoel",
@@ -8732,16 +8732,104 @@
       ],
       "orcid": "0009-0008-7568-1943",
       "title": "No Homogenized Rigid Porous Material Can Damp Sound per Wavelength Beyond a Limit Set by the Gas Alone",
-      "abstract": "A sound wave in a narrow pore loses energy to viscosity and to heat conduction. If the pore also carries a temperature gradient, the wave can gain energy, and thermoacoustic engines turn heat into sound in this way. We prove five laws that bound these losses and gains, many of them for pores of general three-dimensional shape, within linear time-harmonic models of a viscous, heat-conducting ideal gas in a rigid solid. The simplest law concerns homogenized rigid porous materials, whose pores are much smaller than the wavelength. No such material can damp sound per wavelength beyond a limit set by the gas alone (law 4 below). (1) Take a closed resonator with a linear background temperature $T_0$, constant viscosity and conductivity, and walls that are isothermal or conduct heat like the gas. An oscillation of constant amplitude and angular frequency $\\omega$ is possible there only if $(c_s/\\omega)|\\nabla\\ln T_0|$ exceeds $2\\sqrt{\\mathrm{Pr}(\\gamma-1)}$ somewhere in the gas, where $c_s$ is the speed of sound, $\\mathrm{Pr}$ the Prandtl number and $\\gamma$ the ratio of specific heats. This condition is necessary, and we know of no unstable resonator of this class. In one-dimensional channel models the same argument gives ceilings for the efficiency of engines and refrigerators. (2) For straight pores without heat conduction along the pore, in the limit of steep gradients and then of narrow pores, the best efficiency of a standing-wave stack tends to a value strictly below the Carnot efficiency. The shape of the cross-section alone fixes this value: $80.4\\%$ of Carnot for parallel plates and $70.3\\%$ for circular tubes. In regenerators with three-dimensional pores, our lower bound for the relative loss at low frequency is larger than for straight pores by the factor $\\sqrt{k_0'/k_0}\\ge 1$, where $k_0$ is the viscous and $k_0'$ the thermal permeability. (3) With heat conduction along the pore, the local efficiency, as a fraction of Carnot, is bounded by a function of one dimensionless number. This number contains the pressure amplitude and the frequency, but not the temperature gradient. (4) In every homogenized rigid periodic porous medium, the wavenumber $k$ of...",
+      "abstract": "A sound wave in a narrow pore loses energy to viscosity and to heat conduction. If the pore also carries a temperature gradient, the wave can gain energy, and thermoacoustic engines turn heat into sound in this way. We prove five laws that bound these losses and gains, many of them for pores of general three-dimensional shape, within linear time-harmonic models of a viscous, heat-conducting ideal gas in a rigid solid. The simplest law concerns homogenized rigid porous materials, whose pores are much smaller than the wavelength. No such material can damp sound per wavelength beyond a limit set by the gas alone (law 4 below). (1) Take a closed resonator with a linear background temperature T₀, constant viscosity and conductivity, and walls that are isothermal or conduct heat like the gas. An oscillation of constant amplitude and angular frequency ω is possible there only if (c_s/ω)|∇ ln T₀| exceeds 2√(Pr(γ − 1)) somewhere in the gas, where c_s is the speed of sound, Pr the Prandtl number and γ the ratio of specific heats. This condition is necessary, and we know of no unstable resonator of this class. In one-dimensional channel models the same argument gives ceilings for the efficiency of engines and refrigerators. (2) For straight pores without heat conduction along the pore, in the limit of steep gradients and then of narrow pores, the best efficiency of a standing-wave stack tends to a value strictly below the Carnot efficiency. The shape of the cross-section alone fixes this value: 80.4% of Carnot for parallel plates and 70.3% for circular tubes. In regenerators with three-dimensional pores, our lower bound for the relative loss at low frequency is larger than for straight pores by the factor √(k₀′/k₀) ≥ 1, where k₀ is the viscous and k₀′ the thermal permeability. (3) With heat conduction along the pore, the local efficiency, as a fraction of Carnot, is bounded by a function of one dimensionless number. This number contains the pressure amplitude and the frequency, but not the temperature gradient. (4) In every homogenized rigid periodic porous medium, the wavenumber k of sound satisfies |Im k|/Re k < √γ at every frequency. For straight pores, this ratio...",
       "category": "Fluid Mechanics / Acoustics / Nonequilibrium Thermodynamics / Mathematical Physics",
       "discipline": "Physics & Science",
-      "latest_version": "MV1",
-      "version_count": 1,
+      "latest_version": "MV2",
+      "version_count": 2,
       "first_date": "2026-12-29T20:07:44Z",
-      "latest_date": "2026-12-29T20:07:44Z",
+      "latest_date": "2026-12-30T11:20:05Z",
       "published_date": "2026-12-29",
-      "pdf_url": "https://mathpreprints.org/FLNPK.CZDMC/v1.pdf",
+      "pdf_url": "https://mathpreprints.org/FLNPK.CZDMC/v2.pdf",
       "versions": [
+        {
+          "orig_version": "v2",
+          "version": "MV2",
+          "earliest_utc": "2026-12-30 11:20 UTC",
+          "earliest_utc_iso": "2026-12-30T11:20:05Z",
+          "earliest_source": "Zenodo",
+          "date": "2026-12-30",
+          "pdf_url": "https://mathpreprints.org/FLNPK.CZDMC/v2.pdf",
+          "lean4": true,
+          "lean4_status": "partial",
+          "lean4_url": "https://github.com/david44hello/paper_thermoviscous_sound_five_laws/tree/main/lean",
+          "note": "",
+          "zenodo_record_id": "25789254",
+          "zenodo_url": "https://zenodo.org/records/25789254",
+          "github_tag": "v2",
+          "github_tag_url": "https://github.com/david44hello/paper_thermoviscous_sound_five_laws/tree/v2",
+          "hexagon_status": "NONE",
+          "palomar_id": "",
+          "platforms": {
+            "mathfolio": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://mathpreprints.org/FLNPK.CZDMC/mv2/",
+              "utc": "2026-12-30 11:20 UTC",
+              "has_pdf": true
+            },
+            "github": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://github.com/david44hello/paper_thermoviscous_sound_five_laws/tree/v2",
+              "tag": "v2",
+              "utc": ""
+            },
+            "zenodo": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://zenodo.org/records/25789254",
+              "record_id": "25789254",
+              "doi": "10.5281/zenodo.25789254",
+              "version": "v2",
+              "utc": "2026-12-30 11:20 UTC"
+            },
+            "hexagon": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "version": "",
+              "utc": ""
+            },
+            "palomar": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "utc": ""
+            }
+          },
+          "version_slug": "mv2",
+          "authors": [
+            {
+              "name": "Dave Goel",
+              "orcid": "0009-0008-7568-1943",
+              "handle": "davegoel"
+            }
+          ],
+          "pdf_sha256": "873a15584611f12bef36eae1785a42881b6e136b455d70dcbfcb1b2a0c24d21e",
+          "pdf_bytes": 1035158,
+          "proofs": {
+            "has_proofs": true,
+            "sha256sums_url": "https://mathpreprints.org/FLNPK.CZDMC/proofs/v2/SHA256SUMS.txt",
+            "tsr_url": "https://mathpreprints.org/FLNPK.CZDMC/proofs/v2/thermoviscous_sound_five_laws_v2.pdf.tsr",
+            "tsr_sums_url": "https://mathpreprints.org/FLNPK.CZDMC/proofs/v2/SHA256SUMS.txt.tsr",
+            "ots_url": "https://mathpreprints.org/FLNPK.CZDMC/proofs/v2/thermoviscous_sound_five_laws_v2.pdf.ots",
+            "ots_sums_url": "https://mathpreprints.org/FLNPK.CZDMC/proofs/v2/SHA256SUMS.txt.ots",
+            "proof_doc_url": "https://mathpreprints.org/FLNPK.CZDMC/proofs/v2/TIMESTAMP_PROOF.md",
+            "github_timestamps_url": "https://github.com/david44hello/paper_thermoviscous_sound_five_laws/tree/main/timestamps/v2",
+            "files": [
+              "SHA256SUMS.txt",
+              "SHA256SUMS.txt.ots",
+              "SHA256SUMS.txt.tsr",
+              "TIMESTAMP_PROOF.md",
+              "TIMESTAMP_PROOF.txt",
+              "thermoviscous_sound_five_laws_v2.pdf.ots",
+              "thermoviscous_sound_five_laws_v2.pdf.tsr"
+            ]
+          }
+        },
         {
           "orig_version": "v1",
           "version": "MV1",
@@ -8833,24 +8921,24 @@
       ],
       "mirrors": {
         "master": {
-          "version": "MV1",
+          "version": "MV2",
           "url": "https://mathfolio.org/FLNPK.CZDMC",
           "status": "Master",
-          "pdf_url": "https://mathpreprints.org/FLNPK.CZDMC/v1.pdf"
+          "pdf_url": "https://mathpreprints.org/FLNPK.CZDMC/v2.pdf"
         },
         "zenodo": {
-          "version": "MV1",
+          "version": "MV2",
           "doi": "10.5281/zenodo.25766930",
-          "record_id": "25766931",
+          "record_id": "25789254",
           "url": "https://doi.org/10.5281/zenodo.25766930",
-          "status": "Live (MV1)"
+          "status": "Live (MV2)"
         },
         "github": {
           "repo": "david44hello/paper_thermoviscous_sound_five_laws",
-          "version": "MV1",
-          "tag": "v1",
+          "version": "MV2",
+          "tag": "v2",
           "url": "https://github.com/david44hello/paper_thermoviscous_sound_five_laws",
-          "status": "Live (MV1)"
+          "status": "Live (MV2)"
         },
         "hexagon": {
           "id": "",
