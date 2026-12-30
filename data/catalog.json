@@ -1,7 +1,7 @@
 {
   "site_name": "MathPreprints",
   "domain": "mathpreprints.org",
-  "generated_utc": "2026-12-30T20:56:22Z",
+  "generated_utc": "2026-12-30T22:16:12Z",
   "users": [
     {
       "username": "davegoel",
@@ -297,7 +297,23 @@
           "pdf_sha256": "11ac8d3a23dca8a8a450e050840c5867622e8b57200069b210ecae7f8e959cdd",
           "pdf_bytes": 673723,
           "proofs": {
-            "has_proofs": false
+            "has_proofs": true,
+            "sha256sums_url": "https://mathpreprints.org/WJCQJ.DZDFB/proofs/v1/SHA256SUMS.txt",
+            "tsr_url": "https://mathpreprints.org/WJCQJ.DZDFB/proofs/v1/boltzmann_renormalized_mass_entropy_v1.pdf.tsr",
+            "tsr_sums_url": "https://mathpreprints.org/WJCQJ.DZDFB/proofs/v1/SHA256SUMS.txt.tsr",
+            "ots_url": "https://mathpreprints.org/WJCQJ.DZDFB/proofs/v1/boltzmann_renormalized_mass_entropy_v1.pdf.ots",
+            "ots_sums_url": "https://mathpreprints.org/WJCQJ.DZDFB/proofs/v1/SHA256SUMS.txt.ots",
+            "proof_doc_url": "https://mathpreprints.org/WJCQJ.DZDFB/proofs/v1/TIMESTAMP_PROOF.md",
+            "github_timestamps_url": "https://github.com/david44hello/paper_boltzmann_renormalized_mass_entropy/tree/main/timestamps/v1",
+            "files": [
+              "SHA256SUMS.txt",
+              "SHA256SUMS.txt.ots",
+              "SHA256SUMS.txt.tsr",
+              "TIMESTAMP_PROOF.md",
+              "TIMESTAMP_PROOF.txt",
+              "boltzmann_renormalized_mass_entropy_v1.pdf.ots",
+              "boltzmann_renormalized_mass_entropy_v1.pdf.tsr"
+            ]
           }
         }
       ],
@@ -2057,15 +2073,15 @@
           "earliest_source": "GitHub",
           "date": "2026-12-30",
           "pdf_url": "https://mathpreprints.org/SFBGG.BQCLP/v1.pdf",
-          "lean4": false,
-          "lean4_status": "none",
-          "lean4_url": "",
+          "lean4": true,
+          "lean4_status": "partial",
+          "lean4_url": "https://github.com/david44hello/paper_hard_sphere_gas_diffusion_waves/tree/main/lean",
           "note": "",
           "zenodo_record_id": "25783681",
           "zenodo_url": "https://zenodo.org/records/25783681",
           "github_tag": "v1",
           "github_tag_url": "https://github.com/david44hello/paper_hard_sphere_gas_diffusion_waves/tree/v1",
-          "hexagon_status": "NONE",
+          "hexagon_status": "QUEUED",
           "palomar_id": "",
           "platforms": {
             "mathfolio": {
@@ -2093,7 +2109,7 @@
             },
             "hexagon": {
               "present": false,
-              "status": "NONE",
+              "status": "QUEUED",
               "url": "",
               "id": "",
               "version": "",
@@ -2176,17 +2192,17 @@
           "status": ""
         },
         "lean4": {
-          "status": "NONE",
+          "status": "PARTIAL",
           "verified": false,
-          "label": "",
-          "summary": "",
-          "url": ""
+          "label": "Lean 4 (partial)",
+          "summary": "Partial Lean 4 companion (selected steps; see paper footnote)",
+          "url": "https://github.com/david44hello/paper_hard_sphere_gas_diffusion_waves/tree/main/lean"
         },
         "lean": {
-          "status": "NONE",
+          "status": "PARTIAL",
           "verified": false,
-          "label": "",
-          "url": ""
+          "label": "Partial Lean 4 companion (selected steps; see paper footnote)",
+          "url": "https://github.com/david44hello/paper_hard_sphere_gas_diffusion_waves/tree/main/lean"
         }
       }
     },
@@ -149459,16 +149475,104 @@
       ],
       "orcid": "0009-0008-7568-1943",
       "title": "Kusner's (1983) Conjecture Holds in Seven-Dimensional Manhattan Space: Exact Maximum 14",
-      "abstract": "In 1983, Robert Kusner asked whether the maximum number of pairwise equidistant points in d-dimensional Manhattan space l_1^d equals 2d, attained by the signed standard basis vectors. Exact answers were established for d <= 4 by 2000 and extended to d = 5 and d = 6 in 2026, while recent work has announced superlinear counterexamples in high dimensions, highlighting the question of where the exact low-dimensional threshold lies. We give a computer-assisted proof that the maximum cardinality of an equilateral set in seven-dimensional Manhattan space is 14. Building on coordinate clipping and weighted cut energies, our analytical framework minimizes a gap-weighted finite payment sum over binary direction words to control cross-axis cancellation without a fixed point or pointwise inequalities, and certifies all fifteen-point configurations—grouped by how many points lose length under clipping (0 through 14)—via exact volume partitions and strict upper bounds below 14. The lower bound and several analytical steps of the upper-bound argument are verified in Lean.",
+      "abstract": "In 1983, Robert Kusner asked whether the maximum number of pairwise equidistant points in d-dimensional Manhattan space ℓ₁^d equals 2d, attained by the signed standard basis vectors. Exact answers were established for d ≤ 4 by 2000 and extended to d = 5 and d = 6 in 2026, while recent work has announced superlinear counterexamples in high dimensions, highlighting the question of where the exact low-dimensional threshold lies. We give a computer-assisted proof that the maximum cardinality of an equilateral set in seven-dimensional Manhattan space is 14. Building on coordinate clipping and weighted cut energies, our analytical framework minimizes a gap-weighted finite payment sum over binary direction words to control cross-axis cancellation without a fixed point or pointwise inequalities, and certifies all fifteen-point configurations—grouped by how many points lose length under clipping (0 through 14)—via exact volume partitions and strict upper bounds below 14. Lean source link (when available): https://github.com/david44hello/paper_kusner-7d-manhattan-14/tree/main/lean This work was done with the assistance of AI tools under the author's supervision and steer; the author takes full responsibility for all contents.",
       "category": "math.MG — Metric Geometry",
       "discipline": "Mathematics",
-      "latest_version": "MV2",
-      "version_count": 2,
+      "latest_version": "MV3",
+      "version_count": 3,
       "first_date": "2026-12-13T08:21:03Z",
-      "latest_date": "2026-12-17T23:16:41Z",
+      "latest_date": "2026-12-30T22:03:47Z",
       "published_date": "2026-12-13",
-      "pdf_url": "https://mathpreprints.org/JHEZL.DCRYU/v2.pdf",
+      "pdf_url": "https://mathpreprints.org/JHEZL.DCRYU/v3.pdf",
       "versions": [
+        {
+          "orig_version": "v3",
+          "version": "MV3",
+          "earliest_utc": "2026-12-30 22:03 UTC",
+          "earliest_utc_iso": "2026-12-30T22:03:47Z",
+          "earliest_source": "GitHub",
+          "date": "2026-12-30",
+          "pdf_url": "https://mathpreprints.org/JHEZL.DCRYU/v3.pdf",
+          "lean4": true,
+          "lean4_status": "partial",
+          "lean4_url": "https://github.com/david44hello/paper_kusner-7d-manhattan-14/tree/v3",
+          "note": "",
+          "zenodo_record_id": "25811304",
+          "zenodo_url": "https://zenodo.org/records/25811304",
+          "github_tag": "v3",
+          "github_tag_url": "https://github.com/david44hello/paper_kusner-7d-manhattan-14/tree/v3",
+          "hexagon_status": "QUEUED",
+          "palomar_id": "PALOMAR-2026-12-20-000164",
+          "platforms": {
+            "mathfolio": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://mathpreprints.org/JHEZL.DCRYU/mv3/",
+              "utc": "2026-12-30 22:10 UTC",
+              "has_pdf": true
+            },
+            "github": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://github.com/david44hello/paper_kusner-7d-manhattan-14/tree/v3",
+              "tag": "v3",
+              "utc": "2026-12-30 22:03 UTC"
+            },
+            "zenodo": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://zenodo.org/records/25811304",
+              "record_id": "25811304",
+              "doi": "10.5281/zenodo.25811304",
+              "version": "v3",
+              "utc": "2026-12-30 22:10 UTC"
+            },
+            "hexagon": {
+              "present": false,
+              "status": "QUEUED",
+              "url": "https://hexagonmath.org/2612.01629",
+              "id": "2612.01629",
+              "version": "",
+              "utc": ""
+            },
+            "palomar": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://palomar-registry.org/entry?id=PALOMAR-2026-12-20-000164",
+              "id": "PALOMAR-2026-12-20-000164",
+              "utc": ""
+            }
+          },
+          "version_slug": "mv3",
+          "authors": [
+            {
+              "name": "Dave Goel",
+              "orcid": "0009-0008-7568-1943",
+              "handle": "davegoel"
+            }
+          ],
+          "pdf_sha256": "fd77e97f57183cfe0d9d40fb2ad3ef0b3bd04751ccb1b987570fb42464004393",
+          "pdf_bytes": 721495,
+          "proofs": {
+            "has_proofs": true,
+            "sha256sums_url": "https://mathpreprints.org/JHEZL.DCRYU/proofs/v3/SHA256SUMS.txt",
+            "tsr_url": "https://mathpreprints.org/JHEZL.DCRYU/proofs/v3/goel_kusner_7d_v3.pdf.tsr",
+            "tsr_sums_url": "https://mathpreprints.org/JHEZL.DCRYU/proofs/v3/SHA256SUMS.txt.tsr",
+            "ots_url": "https://mathpreprints.org/JHEZL.DCRYU/proofs/v3/goel_kusner_7d_v3.pdf.ots",
+            "ots_sums_url": "https://mathpreprints.org/JHEZL.DCRYU/proofs/v3/SHA256SUMS.txt.ots",
+            "proof_doc_url": "https://mathpreprints.org/JHEZL.DCRYU/proofs/v3/TIMESTAMP_PROOF.md",
+            "github_timestamps_url": "https://github.com/david44hello/paper_kusner-7d-manhattan-14/tree/main/timestamps/v3",
+            "files": [
+              "SHA256SUMS.txt",
+              "SHA256SUMS.txt.ots",
+              "SHA256SUMS.txt.tsr",
+              "TIMESTAMP_PROOF.md",
+              "TIMESTAMP_PROOF.txt",
+              "goel_kusner_7d_v3.pdf.ots",
+              "goel_kusner_7d_v3.pdf.tsr"
+            ]
+          }
+        },
         {
           "orig_version": "v2",
           "version": "MV2",
@@ -149476,17 +149580,17 @@
           "earliest_utc_iso": "2026-12-17T23:16:41Z",
           "earliest_source": "Zenodo",
           "date": "2026-12-17",
-          "pdf_url": "https://mathpreprints.org/JHEZL.DCRYU/v2.pdf",
-          "lean4": true,
-          "lean4_status": "partial",
-          "lean4_url": "https://github.com/david44hello/paper_kusner-7d-manhattan-14/tree/v2",
+          "pdf_url": "https://zenodo.org/records/25361793/files/Goel_kusner_conjecture_7d_manhattan_exact_max_14_v2.pdf",
+          "lean4": false,
+          "lean4_status": "none",
+          "lean4_url": "",
           "note": "",
           "zenodo_record_id": "25361793",
           "zenodo_url": "https://zenodo.org/records/25361793",
           "github_tag": "v2",
           "github_tag_url": "https://github.com/david44hello/paper_kusner-7d-manhattan-14/tree/v2",
           "hexagon_status": "NONE",
-          "palomar_id": "PALOMAR-2026-12-20-000164",
+          "palomar_id": "",
           "platforms": {
             "mathfolio": {
               "present": true,
@@ -149520,10 +149624,10 @@
               "utc": ""
             },
             "palomar": {
-              "present": true,
-              "status": "LIVE",
-              "url": "https://palomar-registry.org/entry?id=PALOMAR-2026-12-20-000164",
-              "id": "PALOMAR-2026-12-20-000164",
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
               "utc": ""
             }
           },
@@ -149626,24 +149730,24 @@
       ],
       "mirrors": {
         "master": {
-          "version": "MV2",
+          "version": "MV3",
           "url": "https://mathfolio.org/JHEZL.DCRYU",
           "status": "Master",
-          "pdf_url": "https://mathpreprints.org/JHEZL.DCRYU/v2.pdf"
+          "pdf_url": "https://mathpreprints.org/JHEZL.DCRYU/v3.pdf"
         },
         "zenodo": {
-          "version": "MV2",
+          "version": "MV3",
           "doi": "10.5281/zenodo.25148247",
-          "record_id": "25361793",
+          "record_id": "25811304",
           "url": "https://doi.org/10.5281/zenodo.25148247",
-          "status": "Live (MV2)"
+          "status": "Live (MV3)"
         },
         "github": {
           "repo": "david44hello/paper_kusner-7d-manhattan-14",
-          "version": "MV2",
-          "tag": "v2",
+          "version": "MV3",
+          "tag": "v3",
           "url": "https://github.com/david44hello/paper_kusner-7d-manhattan-14",
-          "status": "Live (MV2)"
+          "status": "Live (MV3)"
         },
         "hexagon": {
           "id": "2612.01629",
