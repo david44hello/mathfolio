@@ -1,7 +1,7 @@
 {
   "site_name": "MathPreprints",
   "domain": "mathpreprints.org",
-  "generated_utc": "2026-12-30T00:47:10Z",
+  "generated_utc": "2026-12-30T01:00:40Z",
   "users": [
     {
       "username": "davegoel",
@@ -9,7 +9,7 @@
       "orcid": "0009-0008-7568-1943",
       "affiliation": "Independent",
       "hosting_mode": "hosted",
-      "paper_count": 643,
+      "paper_count": 645,
       "profile_path": "/u/davegoel/",
       "scholar_url": "https://scholar.google.com/citations?user=9O2t-MoAAAAJ",
       "arxiv_url": "https://arxiv.org/a/goel_d_2.html",
@@ -37,8 +37,338 @@
       "external_works": []
     }
   ],
-  "paper_count": 643,
+  "paper_count": 645,
   "papers": [
+    {
+      "master_id": "RPSGS.TBJSX",
+      "user": "davegoel",
+      "lifecycle_state": "ACTIVE",
+      "author": "Dave Goel",
+      "authors": [
+        {
+          "name": "Dave Goel",
+          "orcid": "0009-0008-7568-1943",
+          "handle": "davegoel"
+        }
+      ],
+      "orcid": "0009-0008-7568-1943",
+      "title": "McCullough's (2021) Conjecture on the Last Maximal Graded Shift Holds, Even Without Depth Assumptions",
+      "abstract": "We prove McCullough's (2021) conjecture on the last maximal graded shift of a finitely generated nonzero graded module with a prescribed annihilating ideal over a standard graded polynomial ring, and remove its depth comparison hypothesis as well. Let S = k[x₁, …, x_n] be a standard graded polynomial ring over a field, let M be a nonzero finitely generated graded S-module of projective dimension p, and let T_i denote the largest graded shift in homological position i of a minimal graded free resolution. For every homogeneous ideal J ⊆ Ann_S(M) and every integer 0 ≤ q ≤ ht J, we prove that T_p(M) ≤ T_{p−q}(M) + T_q(S/J). The proof compares a minimal graded free resolution of S/J with the reversed dual of a minimal graded free resolution of M and detects nonvanishing on a linear section via Hochster's canonical element theorem, yielding also a degreewise bound on the last Betti numbers β_{p,d}(M) and proving McCullough's regular-sequence shift conjecture. For a proper homogeneous ideal I of height c and quotient projective dimension p = pd_S(S/I), this establishes weak convexity T_p(S/I) ≤ T_i(S/I) + T_{p−i}(S/I) for every split with min(i, p − i) ≤ c, hence for all splits whenever p ≤ 2c + 1, and by a greatest common divisor reduction also for all splits whenever p ≤ 5 (including the case p = 4, i = 2 singled out as open in McCullough's survey). This work was done with the assistance of AI tools under the author's supervision and steer; the author takes full responsibility for all contents.",
+      "category": "Mathematics",
+      "discipline": "Mathematics",
+      "latest_version": "MV1",
+      "version_count": 1,
+      "first_date": "2026-12-30T00:54:34Z",
+      "latest_date": "2026-12-30T00:54:34Z",
+      "published_date": "2026-12-30",
+      "pdf_url": "https://mathpreprints.org/RPSGS.TBJSX/v1.pdf",
+      "versions": [
+        {
+          "orig_version": "v1",
+          "version": "MV1",
+          "earliest_utc": "2026-12-30 00:54 UTC",
+          "earliest_utc_iso": "2026-12-30T00:54:34Z",
+          "earliest_source": "GitHub",
+          "date": "2026-12-30",
+          "pdf_url": "https://mathpreprints.org/RPSGS.TBJSX/v1.pdf",
+          "lean4": false,
+          "lean4_status": "none",
+          "lean4_url": "",
+          "note": "",
+          "zenodo_record_id": "25771572",
+          "zenodo_url": "https://zenodo.org/records/25771572",
+          "github_tag": "v1",
+          "github_tag_url": "https://github.com/david44hello/paper_mccullough_last_graded_shift/tree/v1",
+          "hexagon_status": "NONE",
+          "palomar_id": "",
+          "platforms": {
+            "mathfolio": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://mathpreprints.org/RPSGS.TBJSX/mv1/",
+              "utc": "2026-12-30 00:59 UTC",
+              "has_pdf": true
+            },
+            "github": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://github.com/david44hello/paper_mccullough_last_graded_shift/tree/v1",
+              "tag": "v1",
+              "utc": "2026-12-30 00:54 UTC"
+            },
+            "zenodo": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://zenodo.org/records/25771572",
+              "record_id": "25771572",
+              "doi": "10.5281/zenodo.25771572",
+              "version": "v1",
+              "utc": "2026-12-30 00:58 UTC"
+            },
+            "hexagon": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "version": "",
+              "utc": ""
+            },
+            "palomar": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "utc": ""
+            }
+          },
+          "version_slug": "mv1",
+          "authors": [
+            {
+              "name": "Dave Goel",
+              "orcid": "0009-0008-7568-1943",
+              "handle": "davegoel"
+            }
+          ],
+          "pdf_sha256": "7d397f67481b39e9626b9db60b9477c027cf32b4e70fe9e3699123c8a5b0587c",
+          "pdf_bytes": 358807,
+          "proofs": {
+            "has_proofs": true,
+            "sha256sums_url": "https://mathpreprints.org/RPSGS.TBJSX/proofs/v1/SHA256SUMS.txt",
+            "tsr_url": "https://mathpreprints.org/RPSGS.TBJSX/proofs/v1/mccullough_last_graded_shift_v1.pdf.tsr",
+            "tsr_sums_url": "https://mathpreprints.org/RPSGS.TBJSX/proofs/v1/SHA256SUMS.txt.tsr",
+            "ots_url": "https://mathpreprints.org/RPSGS.TBJSX/proofs/v1/mccullough_last_graded_shift_v1.pdf.ots",
+            "ots_sums_url": "https://mathpreprints.org/RPSGS.TBJSX/proofs/v1/SHA256SUMS.txt.ots",
+            "proof_doc_url": "https://mathpreprints.org/RPSGS.TBJSX/proofs/v1/TIMESTAMP_PROOF.md",
+            "github_timestamps_url": "https://github.com/david44hello/paper_mccullough_last_graded_shift/tree/main/timestamps/v1",
+            "files": [
+              "SHA256SUMS.txt",
+              "SHA256SUMS.txt.ots",
+              "SHA256SUMS.txt.tsr",
+              "TIMESTAMP_PROOF.md",
+              "TIMESTAMP_PROOF.txt",
+              "mccullough_last_graded_shift_v1.pdf.ots",
+              "mccullough_last_graded_shift_v1.pdf.tsr"
+            ]
+          }
+        }
+      ],
+      "mirrors": {
+        "master": {
+          "version": "MV1",
+          "url": "https://mathfolio.org/RPSGS.TBJSX",
+          "status": "Master",
+          "pdf_url": "https://mathpreprints.org/RPSGS.TBJSX/v1.pdf"
+        },
+        "zenodo": {
+          "version": "MV1",
+          "doi": "10.5281/zenodo.25771571",
+          "record_id": "25771572",
+          "url": "https://doi.org/10.5281/zenodo.25771571",
+          "status": "Live (MV1)"
+        },
+        "github": {
+          "repo": "david44hello/paper_mccullough_last_graded_shift",
+          "version": "MV1",
+          "tag": "v1",
+          "url": "https://github.com/david44hello/paper_mccullough_last_graded_shift",
+          "status": "Live (MV1)"
+        },
+        "hexagon": {
+          "id": "",
+          "version": "",
+          "url": "",
+          "status": "Not on Hexagon"
+        },
+        "palomar": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "arxiv": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "lean4": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "summary": "",
+          "url": ""
+        },
+        "lean": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "url": ""
+        }
+      }
+    },
+    {
+      "master_id": "XKXKH.DPWPQ",
+      "user": "davegoel",
+      "lifecycle_state": "ACTIVE",
+      "author": "Dave Goel",
+      "authors": [
+        {
+          "name": "Dave Goel",
+          "orcid": "0009-0008-7568-1943",
+          "handle": "davegoel"
+        }
+      ],
+      "orcid": "0009-0008-7568-1943",
+      "title": "The Torquato–Stillinger (2008) 4D Gaussian Crystallization Conjecture Holds at High Density for Structured Non-Lattice Classes",
+      "abstract": "Torquato and Stillinger (2008) conjectured that the four-dimensional checkerboard root lattice D₄ minimizes the Gaussian core energy at every density, a prediction supported numerically by Cohn, Kumar, and Schürmann (2009) and recently established among full-rank lattices at all densities by Luo and Wei (2026) and among arbitrary locally finite configurations at low density in prior work (2026). We develop a unified Fourier-gap framework for the high-density regime (equivalently, small Gaussian rate a > 0 at centered density 1/2). First, we prove a general reduction: high-density Gaussian optimality of D₄ and periodic uniqueness follow for any family of density-1/2 configurations whose translation-bounded local limits satisfying the exact unit Fourier gap μ̂ = (1/2)δ₀ on {|ξ| < 1} are isometric to D₄. We verify this classification and high-density comparison (with small arbitrary site displacements) for stacks of arbitrary parallel three-dimensional Bravais layers of common covolume at most 2U < 4 (with thresholds depending on U) and for configurations with three independent periods of covolume up to 2√6 + σ for an absolute constant σ > 0. Second, we prove one-ball global rigidity: at the exact unit gap, a translation-bounded configuration is globally isometric to D₄ if, in just one sufficiently large ball, the first and twenty-fourth neighbor distances of all sites inside the ball (measured in the full configuration) are sufficiently close to √2, or satisfy a lower separation bound √2 − b for a small absolute b > 0. When the gap radius shrinks to 1 − δ under a uniform local regularity bound, the supremum squared neighbor-distance error obeys the sharp bound (12 + o(1))δ; at high density (T = π²/a), Gaussian optimality holds whenever such regular balls recur within distance exp(κT) (for an absolute κ > 0) or in any periodic configuration with at most exp(κT) sites per period containing one regular ball. Third, using Viazovska's eight-dimensional magic function, we prove exact-gap rigidity (on 1 ≤ |ξ| < √2) and high-density Gaussian optimality (on β < |ξ| < √2 for any fixed 0 < β < 1) for translation-bounded configurations whose annular shift graph admits a...",
+      "category": "Mathematics",
+      "discipline": "Mathematics",
+      "latest_version": "MV1",
+      "version_count": 1,
+      "first_date": "2026-12-30T00:44:23Z",
+      "latest_date": "2026-12-30T00:44:23Z",
+      "published_date": "2026-12-30",
+      "pdf_url": "https://mathpreprints.org/XKXKH.DPWPQ/v1.pdf",
+      "versions": [
+        {
+          "orig_version": "v1",
+          "version": "MV1",
+          "earliest_utc": "2026-12-30 00:44 UTC",
+          "earliest_utc_iso": "2026-12-30T00:44:23Z",
+          "earliest_source": "GitHub",
+          "date": "2026-12-30",
+          "pdf_url": "https://mathpreprints.org/XKXKH.DPWPQ/v1.pdf",
+          "lean4": false,
+          "lean4_status": "none",
+          "lean4_url": "",
+          "note": "",
+          "zenodo_record_id": "25771324",
+          "zenodo_url": "https://zenodo.org/records/25771324",
+          "github_tag": "v1",
+          "github_tag_url": "https://github.com/david44hello/paper_d4_high_density_fourier_gaps/tree/v1",
+          "hexagon_status": "NONE",
+          "palomar_id": "",
+          "platforms": {
+            "mathfolio": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://mathpreprints.org/XKXKH.DPWPQ/mv1/",
+              "utc": "2026-12-30 00:59 UTC",
+              "has_pdf": true
+            },
+            "github": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://github.com/david44hello/paper_d4_high_density_fourier_gaps/tree/v1",
+              "tag": "v1",
+              "utc": "2026-12-30 00:44 UTC"
+            },
+            "zenodo": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://zenodo.org/records/25771324",
+              "record_id": "25771324",
+              "doi": "10.5281/zenodo.25771324",
+              "version": "v1",
+              "utc": "2026-12-30 00:48 UTC"
+            },
+            "hexagon": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "version": "",
+              "utc": ""
+            },
+            "palomar": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "utc": ""
+            }
+          },
+          "version_slug": "mv1",
+          "authors": [
+            {
+              "name": "Dave Goel",
+              "orcid": "0009-0008-7568-1943",
+              "handle": "davegoel"
+            }
+          ],
+          "pdf_sha256": "a53493cc5aed9499b463997922d4752da46794fcf94bb8ec5db1d87210100eb6",
+          "pdf_bytes": 905956,
+          "proofs": {
+            "has_proofs": true,
+            "sha256sums_url": "https://mathpreprints.org/XKXKH.DPWPQ/proofs/v1/SHA256SUMS.txt",
+            "tsr_url": "https://mathpreprints.org/XKXKH.DPWPQ/proofs/v1/d4_high_density_fourier_gaps_v1.pdf.tsr",
+            "tsr_sums_url": "https://mathpreprints.org/XKXKH.DPWPQ/proofs/v1/SHA256SUMS.txt.tsr",
+            "ots_url": "https://mathpreprints.org/XKXKH.DPWPQ/proofs/v1/d4_high_density_fourier_gaps_v1.pdf.ots",
+            "ots_sums_url": "https://mathpreprints.org/XKXKH.DPWPQ/proofs/v1/SHA256SUMS.txt.ots",
+            "proof_doc_url": "https://mathpreprints.org/XKXKH.DPWPQ/proofs/v1/TIMESTAMP_PROOF.md",
+            "github_timestamps_url": "https://github.com/david44hello/paper_d4_high_density_fourier_gaps/tree/main/timestamps/v1",
+            "files": [
+              "SHA256SUMS.txt",
+              "SHA256SUMS.txt.ots",
+              "SHA256SUMS.txt.tsr",
+              "TIMESTAMP_PROOF.md",
+              "TIMESTAMP_PROOF.txt",
+              "d4_high_density_fourier_gaps_v1.pdf.ots",
+              "d4_high_density_fourier_gaps_v1.pdf.tsr"
+            ]
+          }
+        }
+      ],
+      "mirrors": {
+        "master": {
+          "version": "MV1",
+          "url": "https://mathfolio.org/XKXKH.DPWPQ",
+          "status": "Master",
+          "pdf_url": "https://mathpreprints.org/XKXKH.DPWPQ/v1.pdf"
+        },
+        "zenodo": {
+          "version": "MV1",
+          "doi": "10.5281/zenodo.25771323",
+          "record_id": "25771324",
+          "url": "https://doi.org/10.5281/zenodo.25771323",
+          "status": "Live (MV1)"
+        },
+        "github": {
+          "repo": "david44hello/paper_d4_high_density_fourier_gaps",
+          "version": "MV1",
+          "tag": "v1",
+          "url": "https://github.com/david44hello/paper_d4_high_density_fourier_gaps",
+          "status": "Live (MV1)"
+        },
+        "hexagon": {
+          "id": "",
+          "version": "",
+          "url": "",
+          "status": "Not on Hexagon"
+        },
+        "palomar": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "arxiv": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "lean4": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "summary": "",
+          "url": ""
+        },
+        "lean": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "url": ""
+        }
+      }
+    },
     {
       "master_id": "HWJQB.PJHGJ",
       "user": "davegoel",
@@ -132,7 +462,23 @@
           "pdf_sha256": "581329ab49f7aaab90e16b743a5c2da3360ac5c4799d405bdffff5c59f9b1f10",
           "pdf_bytes": 456922,
           "proofs": {
-            "has_proofs": false
+            "has_proofs": true,
+            "sha256sums_url": "https://mathpreprints.org/HWJQB.PJHGJ/proofs/v1/SHA256SUMS.txt",
+            "tsr_url": "https://mathpreprints.org/HWJQB.PJHGJ/proofs/v1/finn_starting_problem_plane_v1.pdf.tsr",
+            "tsr_sums_url": "https://mathpreprints.org/HWJQB.PJHGJ/proofs/v1/SHA256SUMS.txt.tsr",
+            "ots_url": "https://mathpreprints.org/HWJQB.PJHGJ/proofs/v1/finn_starting_problem_plane_v1.pdf.ots",
+            "ots_sums_url": "https://mathpreprints.org/HWJQB.PJHGJ/proofs/v1/SHA256SUMS.txt.ots",
+            "proof_doc_url": "https://mathpreprints.org/HWJQB.PJHGJ/proofs/v1/TIMESTAMP_PROOF.md",
+            "github_timestamps_url": "https://github.com/david44hello/paper_finn_starting_problem_plane/tree/main/timestamps/v1",
+            "files": [
+              "SHA256SUMS.txt",
+              "SHA256SUMS.txt.ots",
+              "SHA256SUMS.txt.tsr",
+              "TIMESTAMP_PROOF.md",
+              "TIMESTAMP_PROOF.txt",
+              "finn_starting_problem_plane_v1.pdf.ots",
+              "finn_starting_problem_plane_v1.pdf.tsr"
+            ]
           }
         }
       ],
@@ -3530,7 +3876,7 @@
           "earliest_utc_iso": "2026-12-29T17:46:44Z",
           "earliest_source": "GitHub",
           "date": "2026-12-29",
-          "pdf_url": "https://mathpreprints.org/SZVTR.FMLKG/v1.pdf",
+          "pdf_url": "https://zenodo.org/records/25763964/files/hadwiger_illumination_chromatic_number_v1.pdf",
           "lean4": false,
           "lean4_status": "none",
           "lean4_url": "",
@@ -6674,7 +7020,7 @@
           "zenodo_url": "https://zenodo.org/records/25747070",
           "github_tag": "v1",
           "github_tag_url": "https://github.com/david44hello/paper_radiation_reaction_five_laws/tree/v1",
-          "hexagon_status": "QUEUED",
+          "hexagon_status": "MODERATION",
           "palomar_id": "",
           "platforms": {
             "mathfolio": {
@@ -6702,7 +7048,7 @@
             },
             "hexagon": {
               "present": false,
-              "status": "QUEUED",
+              "status": "MODERATION",
               "url": "",
               "id": "",
               "version": "",

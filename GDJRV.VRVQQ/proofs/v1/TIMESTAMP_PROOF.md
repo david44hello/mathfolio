@@ -9,7 +9,7 @@ Only 32-byte SHA-256 hashes left the author's workstation to obtain these proofs
 - **Proof Package Generated:** `2026-12-29 21:50:12 UTC`
 - **Manifest (`SHA256SUMS.txt`) SHA-256:** `1bdad8f39a2b34ac490c54b8daa006e40c16b3eb895df15e3c120014640ce412`
 - **RFC 3161 Trusted Timestamp (Instant UTC):** **VERIFIED — 2026-12-29 21:50:10 UTC** (signed by DigiCert, serial `0x82AAA30A1284ED0C3247F730C992E026`; verified locally with OpenSSL against system CA root bundle)
-- **OpenTimestamps (Bitcoin Blockchain):** **Pending Bitcoin confirmation — submitted 2026-12-29 21:50 UTC** (4 public Bitcoin calendar(s) committed; Bitcoin block inclusion typically completes in 1–2 hours; not yet Bitcoin-confirmed)
+- **OpenTimestamps (Bitcoin Blockchain):** **Confirmed in Bitcoin block #982218 at 2026-12-29 22:41:59 UTC** (block hash `000000000000000000022c3dc3720a786f26b31bbbc224f9ec16025e3938e17e`; cryptographically verified merkle root)
 
 ## Certified Files & Exact SHA-256 Fingerprints
 | File | Size (bytes) | SHA-256 |
@@ -21,8 +21,8 @@ Only 32-byte SHA-256 hashes left the author's workstation to obtain these proofs
 ## Cryptographic Proof Files in This Folder
 - **RFC 3161 (`.tsr`):** `SHA256SUMS.txt.tsr` certifies `SHA256SUMS.txt` (SHA-256 `1bdad8f39a2b34ac490c54b8daa006e40c16b3eb895df15e3c120014640ce412`) at **`2026-12-29 21:50:10 UTC`** via DigiCert (`http://timestamp.digicert.com`), status: **VERIFIED**.
 - **RFC 3161 (`.tsr`):** `sloshing_laws_v1.pdf.tsr` certifies `sloshing_laws_v1.pdf` (SHA-256 `5fbe470607ce9860d19ff72d1d3a56b23ec4de00292ccee059d996101ca1da22`) at **`2026-12-29 21:50:11 UTC`** via DigiCert (`http://timestamp.digicert.com`), status: **VERIFIED**.
-- **OpenTimestamps (`.ots`):** `SHA256SUMS.txt.ots` certifies `SHA256SUMS.txt` (SHA-256 `1bdad8f39a2b34ac490c54b8daa006e40c16b3eb895df15e3c120014640ce412`) — **Pending Bitcoin confirmation — submitted 2026-12-29 21:50 UTC** (calendars: `https://alice.btc.calendar.opentimestamps.org`, `https://bob.btc.calendar.opentimestamps.org`, `https://btc.calendar.catallaxy.com`, `https://finney.calendar.eternitywall.com`).
-- **OpenTimestamps (`.ots`):** `sloshing_laws_v1.pdf.ots` certifies `sloshing_laws_v1.pdf` (SHA-256 `5fbe470607ce9860d19ff72d1d3a56b23ec4de00292ccee059d996101ca1da22`) — **Pending Bitcoin confirmation — submitted 2026-12-29 21:50 UTC** (calendars: `https://alice.btc.calendar.opentimestamps.org`, `https://bob.btc.calendar.opentimestamps.org`, `https://btc.calendar.catallaxy.com`, `https://finney.calendar.eternitywall.com`).
+- **OpenTimestamps (`.ots`):** `SHA256SUMS.txt.ots` certifies `SHA256SUMS.txt` (SHA-256 `1bdad8f39a2b34ac490c54b8daa006e40c16b3eb895df15e3c120014640ce412`) — **Confirmed in Bitcoin block #982218 at `2026-12-29 22:41:59 UTC`** (block `000000000000000000022c3dc3720a786f26b31bbbc224f9ec16025e3938e17e`).
+- **OpenTimestamps (`.ots`):** `sloshing_laws_v1.pdf.ots` certifies `sloshing_laws_v1.pdf` (SHA-256 `5fbe470607ce9860d19ff72d1d3a56b23ec4de00292ccee059d996101ca1da22`) — **Confirmed in Bitcoin block #982218 at `2026-12-29 22:41:59 UTC`** (block `000000000000000000022c3dc3720a786f26b31bbbc224f9ec16025e3938e17e`).
 
 ## Public Links & Third-Party Web Archives
 - **Zenodo:** https://doi.org/10.5281/zenodo.25769720

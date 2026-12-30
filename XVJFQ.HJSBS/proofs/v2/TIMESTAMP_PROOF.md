@@ -9,7 +9,7 @@ Only 32-byte SHA-256 hashes left the author's workstation to obtain these proofs
 - **Proof Package Generated:** `2026-12-29 22:25:09 UTC`
 - **Manifest (`SHA256SUMS.txt`) SHA-256:** `be020ee44dd6154f754fb6c5d5f92bf0c48f62adbd4c612d583109585f543c89`
 - **RFC 3161 Trusted Timestamp (Instant UTC):** **VERIFIED — 2026-12-29 22:25:08 UTC** (signed by DigiCert, serial `0x6294B36C7EEB696F16A3E71CD9826541`; verified locally with OpenSSL against system CA root bundle)
-- **OpenTimestamps (Bitcoin Blockchain):** **Pending Bitcoin confirmation — submitted 2026-12-29 22:25 UTC** (4 public Bitcoin calendar(s) committed; Bitcoin block inclusion typically completes in 1–2 hours; not yet Bitcoin-confirmed)
+- **OpenTimestamps (Bitcoin Blockchain):** **Confirmed in Bitcoin block #982222 at 2026-12-29 23:27:59 UTC** (block hash `00000000000000000001118ef9a6c9a6c2b6cda9a7125e07ea601d37e42b5c83`; cryptographically verified merkle root)
 
 ## Certified Files & Exact SHA-256 Fingerprints
 | File | Size (bytes) | SHA-256 |
@@ -21,8 +21,8 @@ Only 32-byte SHA-256 hashes left the author's workstation to obtain these proofs
 ## Cryptographic Proof Files in This Folder
 - **RFC 3161 (`.tsr`):** `SHA256SUMS.txt.tsr` certifies `SHA256SUMS.txt` (SHA-256 `be020ee44dd6154f754fb6c5d5f92bf0c48f62adbd4c612d583109585f543c89`) at **`2026-12-29 22:25:08 UTC`** via DigiCert (`http://timestamp.digicert.com`), status: **VERIFIED**.
 - **RFC 3161 (`.tsr`):** `hubbard_model_two_phases_small_positive_temperature_v2.pdf.tsr` certifies `hubbard_model_two_phases_small_positive_temperature_v2.pdf` (SHA-256 `9134b14af776ee5a092909df98bb792e9e0af84b0125736c400bb0ce10663a20`) at **`2026-12-29 22:25:08 UTC`** via DigiCert (`http://timestamp.digicert.com`), status: **VERIFIED**.
-- **OpenTimestamps (`.ots`):** `SHA256SUMS.txt.ots` certifies `SHA256SUMS.txt` (SHA-256 `be020ee44dd6154f754fb6c5d5f92bf0c48f62adbd4c612d583109585f543c89`) — **Pending Bitcoin confirmation — submitted 2026-12-29 22:25 UTC** (calendars: `https://alice.btc.calendar.opentimestamps.org`, `https://bob.btc.calendar.opentimestamps.org`, `https://btc.calendar.catallaxy.com`, `https://finney.calendar.eternitywall.com`).
-- **OpenTimestamps (`.ots`):** `hubbard_model_two_phases_small_positive_temperature_v2.pdf.ots` certifies `hubbard_model_two_phases_small_positive_temperature_v2.pdf` (SHA-256 `9134b14af776ee5a092909df98bb792e9e0af84b0125736c400bb0ce10663a20`) — **Pending Bitcoin confirmation — submitted 2026-12-29 22:25 UTC** (calendars: `https://alice.btc.calendar.opentimestamps.org`, `https://bob.btc.calendar.opentimestamps.org`, `https://btc.calendar.catallaxy.com`, `https://finney.calendar.eternitywall.com`).
+- **OpenTimestamps (`.ots`):** `SHA256SUMS.txt.ots` certifies `SHA256SUMS.txt` (SHA-256 `be020ee44dd6154f754fb6c5d5f92bf0c48f62adbd4c612d583109585f543c89`) — **Confirmed in Bitcoin block #982222 at `2026-12-29 23:27:59 UTC`** (block `00000000000000000001118ef9a6c9a6c2b6cda9a7125e07ea601d37e42b5c83`).
+- **OpenTimestamps (`.ots`):** `hubbard_model_two_phases_small_positive_temperature_v2.pdf.ots` certifies `hubbard_model_two_phases_small_positive_temperature_v2.pdf` (SHA-256 `9134b14af776ee5a092909df98bb792e9e0af84b0125736c400bb0ce10663a20`) — **Confirmed in Bitcoin block #982222 at `2026-12-29 23:27:59 UTC`** (block `00000000000000000001118ef9a6c9a6c2b6cda9a7125e07ea601d37e42b5c83`).
 
 ## Public Links & Third-Party Web Archives
 - **Zenodo:** https://doi.org/10.5281/zenodo.25770884

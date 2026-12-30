@@ -9,7 +9,7 @@ Only 32-byte SHA-256 hashes left the author's workstation to obtain these proofs
 - **Proof Package Generated:** `2026-12-29 22:35:11 UTC`
 - **Manifest (`SHA256SUMS.txt`) SHA-256:** `6e31899cc0b50bb90bbbd23f7e70f272af2aea2e3bdc0a8f984ffe2ea1e56691`
 - **RFC 3161 Trusted Timestamp (Instant UTC):** **VERIFIED — 2026-12-29 22:35:09 UTC** (signed by DigiCert, serial `0x99DF879CBE57B060A72CF65E52D826C3`; verified locally with OpenSSL against system CA root bundle)
-- **OpenTimestamps (Bitcoin Blockchain):** **Pending Bitcoin confirmation — submitted 2026-12-29 22:35 UTC** (4 public Bitcoin calendar(s) committed; Bitcoin block inclusion typically completes in 1–2 hours; not yet Bitcoin-confirmed)
+- **OpenTimestamps (Bitcoin Blockchain):** **Confirmed in Bitcoin block #982219 at 2026-12-29 22:50:13 UTC** (block hash `000000000000000000003ba2fb1f7a691915e594d39140a7558ebfc5c316eff8`; cryptographically verified merkle root)
 
 ## Certified Files & Exact SHA-256 Fingerprints
 | File | Size (bytes) | SHA-256 |
@@ -21,8 +21,8 @@ Only 32-byte SHA-256 hashes left the author's workstation to obtain these proofs
 ## Cryptographic Proof Files in This Folder
 - **RFC 3161 (`.tsr`):** `SHA256SUMS.txt.tsr` certifies `SHA256SUMS.txt` (SHA-256 `6e31899cc0b50bb90bbbd23f7e70f272af2aea2e3bdc0a8f984ffe2ea1e56691`) at **`2026-12-29 22:35:09 UTC`** via DigiCert (`http://timestamp.digicert.com`), status: **VERIFIED**.
 - **RFC 3161 (`.tsr`):** `nested_vortices_unbounded_speed_v1.pdf.tsr` certifies `nested_vortices_unbounded_speed_v1.pdf` (SHA-256 `3d9c636d52f29286aa2180a82f76c1295caa999dd5ba4c44771cc35e9355bf04`) at **`2026-12-29 22:35:09 UTC`** via DigiCert (`http://timestamp.digicert.com`), status: **VERIFIED**.
-- **OpenTimestamps (`.ots`):** `SHA256SUMS.txt.ots` certifies `SHA256SUMS.txt` (SHA-256 `6e31899cc0b50bb90bbbd23f7e70f272af2aea2e3bdc0a8f984ffe2ea1e56691`) — **Pending Bitcoin confirmation — submitted 2026-12-29 22:35 UTC** (calendars: `https://alice.btc.calendar.opentimestamps.org`, `https://bob.btc.calendar.opentimestamps.org`, `https://btc.calendar.catallaxy.com`, `https://finney.calendar.eternitywall.com`).
-- **OpenTimestamps (`.ots`):** `nested_vortices_unbounded_speed_v1.pdf.ots` certifies `nested_vortices_unbounded_speed_v1.pdf` (SHA-256 `3d9c636d52f29286aa2180a82f76c1295caa999dd5ba4c44771cc35e9355bf04`) — **Pending Bitcoin confirmation — submitted 2026-12-29 22:35 UTC** (calendars: `https://alice.btc.calendar.opentimestamps.org`, `https://bob.btc.calendar.opentimestamps.org`, `https://btc.calendar.catallaxy.com`, `https://finney.calendar.eternitywall.com`).
+- **OpenTimestamps (`.ots`):** `SHA256SUMS.txt.ots` certifies `SHA256SUMS.txt` (SHA-256 `6e31899cc0b50bb90bbbd23f7e70f272af2aea2e3bdc0a8f984ffe2ea1e56691`) — **Confirmed in Bitcoin block #982219 at `2026-12-29 22:50:13 UTC`** (block `000000000000000000003ba2fb1f7a691915e594d39140a7558ebfc5c316eff8`).
+- **OpenTimestamps (`.ots`):** `nested_vortices_unbounded_speed_v1.pdf.ots` certifies `nested_vortices_unbounded_speed_v1.pdf` (SHA-256 `3d9c636d52f29286aa2180a82f76c1295caa999dd5ba4c44771cc35e9355bf04`) — **Confirmed in Bitcoin block #982219 at `2026-12-29 22:50:13 UTC`** (block `000000000000000000003ba2fb1f7a691915e594d39140a7558ebfc5c316eff8`).
 
 ## Public Links & Third-Party Web Archives
 - **Zenodo:** https://doi.org/10.5281/zenodo.25770134
