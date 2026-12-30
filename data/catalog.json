@@ -1,7 +1,7 @@
 {
   "site_name": "MathPreprints",
   "domain": "mathpreprints.org",
-  "generated_utc": "2026-12-30T01:28:01Z",
+  "generated_utc": "2026-12-30T01:32:00Z",
   "users": [
     {
       "username": "davegoel",
@@ -9,7 +9,7 @@
       "orcid": "0009-0008-7568-1943",
       "affiliation": "Independent",
       "hosting_mode": "hosted",
-      "paper_count": 649,
+      "paper_count": 650,
       "profile_path": "/u/davegoel/",
       "scholar_url": "https://scholar.google.com/citations?user=9O2t-MoAAAAJ",
       "arxiv_url": "https://arxiv.org/a/goel_d_2.html",
@@ -37,8 +37,173 @@
       "external_works": []
     }
   ],
-  "paper_count": 649,
+  "paper_count": 650,
   "papers": [
+    {
+      "master_id": "VVVPF.WPZMF",
+      "user": "davegoel",
+      "lifecycle_state": "ACTIVE",
+      "author": "Dave Goel",
+      "authors": [
+        {
+          "name": "Dave Goel",
+          "orcid": "0009-0008-7568-1943",
+          "handle": "davegoel"
+        }
+      ],
+      "orcid": "0009-0008-7568-1943",
+      "title": "Thomson's (1904) Problem: Positive and Negative Coordination Defects Each Scale as √N in Every Fixed Patch",
+      "abstract": "Let X = {x₁, …, x_N} minimize the Coulomb energy ∑_{1 ≤ i ≠ j ≤ N} |x_i − x_j|⁻¹ (with Euclidean chord distance |·| in ℝ³) over N distinct points on the unit two-sphere S². For sufficiently large N, triangulate every polygonal face of the convex hull of X by arbitrary non-crossing diagonals. We prove that in every fixed nonempty open subset U ⊂ S², the number of vertices of graph degree strictly below six and the number of vertices of graph degree strictly above six are each between c√N and C√N for all sufficiently large N, where C > 0 is an absolute constant, c > 0 and the threshold depend only on U, and all bounds hold uniformly over all global Coulomb minimizers and all choices of face diagonals. This work was done with the assistance of AI tools under the author's supervision and steer; the author takes full responsibility for all contents.",
+      "category": "Mathematics",
+      "discipline": "Mathematics",
+      "latest_version": "MV1",
+      "version_count": 1,
+      "first_date": "2026-12-30T01:24:31Z",
+      "latest_date": "2026-12-30T01:24:31Z",
+      "published_date": "2026-12-30",
+      "pdf_url": "https://mathpreprints.org/VVVPF.WPZMF/v1.pdf",
+      "versions": [
+        {
+          "orig_version": "v1",
+          "version": "MV1",
+          "earliest_utc": "2026-12-30 01:24 UTC",
+          "earliest_utc_iso": "2026-12-30T01:24:31Z",
+          "earliest_source": "GitHub",
+          "date": "2026-12-30",
+          "pdf_url": "https://mathpreprints.org/VVVPF.WPZMF/v1.pdf",
+          "lean4": false,
+          "lean4_status": "none",
+          "lean4_url": "",
+          "note": "",
+          "zenodo_record_id": "25771743",
+          "zenodo_url": "https://zenodo.org/records/25771743",
+          "github_tag": "v1",
+          "github_tag_url": "https://github.com/david44hello/paper_thomson_coordination_defects/tree/v1",
+          "hexagon_status": "NONE",
+          "palomar_id": "",
+          "platforms": {
+            "mathfolio": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://mathpreprints.org/VVVPF.WPZMF/mv1/",
+              "utc": "2026-12-30 01:31 UTC",
+              "has_pdf": true
+            },
+            "github": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://github.com/david44hello/paper_thomson_coordination_defects/tree/v1",
+              "tag": "v1",
+              "utc": "2026-12-30 01:24 UTC"
+            },
+            "zenodo": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://zenodo.org/records/25771743",
+              "record_id": "25771743",
+              "doi": "10.5281/zenodo.25771743",
+              "version": "v1",
+              "utc": "2026-12-30 01:28 UTC"
+            },
+            "hexagon": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "version": "",
+              "utc": ""
+            },
+            "palomar": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "utc": ""
+            }
+          },
+          "version_slug": "mv1",
+          "authors": [
+            {
+              "name": "Dave Goel",
+              "orcid": "0009-0008-7568-1943",
+              "handle": "davegoel"
+            }
+          ],
+          "pdf_sha256": "9587777fefc2721ba38e474d4840507e575795aebe044ce0033f560c6cf51fdd",
+          "pdf_bytes": 481891,
+          "proofs": {
+            "has_proofs": true,
+            "sha256sums_url": "https://mathpreprints.org/VVVPF.WPZMF/proofs/v1/SHA256SUMS.txt",
+            "tsr_url": "https://mathpreprints.org/VVVPF.WPZMF/proofs/v1/thomson_coordination_defects_v1.pdf.tsr",
+            "tsr_sums_url": "https://mathpreprints.org/VVVPF.WPZMF/proofs/v1/SHA256SUMS.txt.tsr",
+            "ots_url": "https://mathpreprints.org/VVVPF.WPZMF/proofs/v1/thomson_coordination_defects_v1.pdf.ots",
+            "ots_sums_url": "https://mathpreprints.org/VVVPF.WPZMF/proofs/v1/SHA256SUMS.txt.ots",
+            "proof_doc_url": "https://mathpreprints.org/VVVPF.WPZMF/proofs/v1/TIMESTAMP_PROOF.md",
+            "github_timestamps_url": "https://github.com/david44hello/paper_thomson_coordination_defects/tree/main/timestamps/v1",
+            "files": [
+              "SHA256SUMS.txt",
+              "SHA256SUMS.txt.ots",
+              "SHA256SUMS.txt.tsr",
+              "TIMESTAMP_PROOF.md",
+              "TIMESTAMP_PROOF.txt",
+              "thomson_coordination_defects_v1.pdf.ots",
+              "thomson_coordination_defects_v1.pdf.tsr"
+            ]
+          }
+        }
+      ],
+      "mirrors": {
+        "master": {
+          "version": "MV1",
+          "url": "https://mathfolio.org/VVVPF.WPZMF",
+          "status": "Master",
+          "pdf_url": "https://mathpreprints.org/VVVPF.WPZMF/v1.pdf"
+        },
+        "zenodo": {
+          "version": "MV1",
+          "doi": "10.5281/zenodo.25771742",
+          "record_id": "25771743",
+          "url": "https://doi.org/10.5281/zenodo.25771742",
+          "status": "Live (MV1)"
+        },
+        "github": {
+          "repo": "david44hello/paper_thomson_coordination_defects",
+          "version": "MV1",
+          "tag": "v1",
+          "url": "https://github.com/david44hello/paper_thomson_coordination_defects",
+          "status": "Live (MV1)"
+        },
+        "hexagon": {
+          "id": "",
+          "version": "",
+          "url": "",
+          "status": "Not on Hexagon"
+        },
+        "palomar": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "arxiv": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "lean4": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "summary": "",
+          "url": ""
+        },
+        "lean": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "url": ""
+        }
+      }
+    },
     {
       "master_id": "PNHLK.BZFJM",
       "user": "davegoel",
@@ -4417,9 +4582,9 @@
           "earliest_source": "GitHub",
           "date": "2026-12-30",
           "pdf_url": "https://mathpreprints.org/SZVTR.FMLKG/v2.pdf",
-          "lean4": false,
-          "lean4_status": "none",
-          "lean4_url": "",
+          "lean4": true,
+          "lean4_status": "partial",
+          "lean4_url": "https://github.com/david44hello/paper_hadwiger_illumination_chromatic_number/tree/v2",
           "note": "",
           "zenodo_record_id": "25773119",
           "zenodo_url": "https://zenodo.org/records/25773119",
@@ -4624,17 +4789,17 @@
           "status": ""
         },
         "lean4": {
-          "status": "NONE",
+          "status": "PARTIAL",
           "verified": false,
-          "label": "",
-          "summary": "",
-          "url": ""
+          "label": "Lean 4 (partial)",
+          "summary": "Partial Lean 4 companion (selected steps; see paper footnote)",
+          "url": "https://github.com/david44hello/paper_hadwiger_illumination_chromatic_number"
         },
         "lean": {
-          "status": "NONE",
+          "status": "PARTIAL",
           "verified": false,
-          "label": "",
-          "url": ""
+          "label": "Partial Lean 4 companion (selected steps; see paper footnote)",
+          "url": "https://github.com/david44hello/paper_hadwiger_illumination_chromatic_number"
         }
       }
     },
