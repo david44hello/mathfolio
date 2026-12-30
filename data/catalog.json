@@ -1,7 +1,7 @@
 {
   "site_name": "MathPreprints",
   "domain": "mathpreprints.org",
-  "generated_utc": "2026-12-30T00:29:45Z",
+  "generated_utc": "2026-12-30T00:33:55Z",
   "users": [
     {
       "username": "davegoel",
@@ -9,7 +9,7 @@
       "orcid": "0009-0008-7568-1943",
       "affiliation": "Independent",
       "hosting_mode": "hosted",
-      "paper_count": 641,
+      "paper_count": 642,
       "profile_path": "/u/davegoel/",
       "scholar_url": "https://scholar.google.com/citations?user=9O2t-MoAAAAJ",
       "arxiv_url": "https://arxiv.org/a/goel_d_2.html",
@@ -37,8 +37,173 @@
       "external_works": []
     }
   ],
-  "paper_count": 641,
+  "paper_count": 642,
   "papers": [
+    {
+      "master_id": "HHGZT.SPQZB",
+      "user": "davegoel",
+      "lifecycle_state": "ACTIVE",
+      "author": "Dave Goel",
+      "authors": [
+        {
+          "name": "Dave Goel",
+          "orcid": "0009-0008-7568-1943",
+          "handle": "davegoel"
+        }
+      ],
+      "orcid": "0009-0008-7568-1943",
+      "title": "Every Hard-Sphere Boltzmann Gas Near Equilibrium in a Periodic Box Follows an Exact Closed Fluid System, up to an Exponentially Decaying Error",
+      "abstract": "We prove that near every Maxwellian the hard-sphere Boltzmann equation on the torus contains an exact fluid dynamics, at a fixed mean free path. There is a finite-dimensional locally invariant manifold of nonnegative states on which finitely many Fourier modes of density, momentum and energy determine the full velocity distribution, and suitable combinations of them obey a closed system of ordinary differential equations. For a given Maxwellian and a given cutoff between slow and fast modes there is a fixed exponential rate, larger than every decay rate of the linearized motion on the manifold, at which every nearby solution approaches exactly one solution on the manifold. When the mean free path is small compared with the box and the cutoff is chosen suitably, the manifold contains solutions out of equilibrium. One of them depends on one space variable and decays at exactly the slowest rate of the linearized equation. For a large mean free path the manifold may consist of Maxwellians only. Together with our earlier relaxation theorem this covers nonnegative data of positive mass and arbitrary size that depend on one space variable and are bounded with velocity decay of order greater than six: for a suitable cutoff every such gas eventually follows one solution of the closed system near its Maxwellian, possibly the Maxwellian itself, with an error that decays at the fixed faster rate. McKean (1969) described fluid mechanics as the motion on an invariant manifold, and Truesdell and Muncaster (1980) conjectured that the solutions of an appropriate class approach solutions that are determined by their fluid fields. To our knowledge, for the nonlinear Boltzmann equation attraction to such solutions out of equilibrium was not known before. Our manifold is a finite-dimensional version of their picture. In the whole space and in periodic boxes of any size, the distribution is a functional of the past fluid fields that is exponentially less sensitive to earlier times, up to an exponentially decaying influence of the initial data, as long as the solution stays close to a Maxwellian. For wave lengths below a fixed multiple of the mean free path the linearized equation...",
+      "category": "Mathematics",
+      "discipline": "Mathematics",
+      "latest_version": "MV1",
+      "version_count": 1,
+      "first_date": "2026-12-30T00:25:36Z",
+      "latest_date": "2026-12-30T00:25:36Z",
+      "published_date": "2026-12-30",
+      "pdf_url": "https://mathpreprints.org/HHGZT.SPQZB/v1.pdf",
+      "versions": [
+        {
+          "orig_version": "v1",
+          "version": "MV1",
+          "earliest_utc": "2026-12-30 00:25 UTC",
+          "earliest_utc_iso": "2026-12-30T00:25:36Z",
+          "earliest_source": "GitHub",
+          "date": "2026-12-30",
+          "pdf_url": "https://mathpreprints.org/HHGZT.SPQZB/v1.pdf",
+          "lean4": false,
+          "lean4_status": "none",
+          "lean4_url": "",
+          "note": "",
+          "zenodo_record_id": "25771159",
+          "zenodo_url": "https://zenodo.org/records/25771159",
+          "github_tag": "v1",
+          "github_tag_url": "https://github.com/david44hello/paper_exact_fluid_dynamics_boltzmann/tree/v1",
+          "hexagon_status": "NONE",
+          "palomar_id": "",
+          "platforms": {
+            "mathfolio": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://mathpreprints.org/HHGZT.SPQZB/mv1/",
+              "utc": "2026-12-30 00:33 UTC",
+              "has_pdf": true
+            },
+            "github": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://github.com/david44hello/paper_exact_fluid_dynamics_boltzmann/tree/v1",
+              "tag": "v1",
+              "utc": "2026-12-30 00:25 UTC"
+            },
+            "zenodo": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://zenodo.org/records/25771159",
+              "record_id": "25771159",
+              "doi": "10.5281/zenodo.25771159",
+              "version": "v1",
+              "utc": "2026-12-30 00:30 UTC"
+            },
+            "hexagon": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "version": "",
+              "utc": ""
+            },
+            "palomar": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "utc": ""
+            }
+          },
+          "version_slug": "mv1",
+          "authors": [
+            {
+              "name": "Dave Goel",
+              "orcid": "0009-0008-7568-1943",
+              "handle": "davegoel"
+            }
+          ],
+          "pdf_sha256": "052b8691fc92d4e3397d96470341da346432f1b990d45d2990c0770d9f8d7eee",
+          "pdf_bytes": 567918,
+          "proofs": {
+            "has_proofs": true,
+            "sha256sums_url": "https://mathpreprints.org/HHGZT.SPQZB/proofs/v1/SHA256SUMS.txt",
+            "tsr_url": "https://mathpreprints.org/HHGZT.SPQZB/proofs/v1/exact_fluid_dynamics_boltzmann_v1.pdf.tsr",
+            "tsr_sums_url": "https://mathpreprints.org/HHGZT.SPQZB/proofs/v1/SHA256SUMS.txt.tsr",
+            "ots_url": "https://mathpreprints.org/HHGZT.SPQZB/proofs/v1/exact_fluid_dynamics_boltzmann_v1.pdf.ots",
+            "ots_sums_url": "https://mathpreprints.org/HHGZT.SPQZB/proofs/v1/SHA256SUMS.txt.ots",
+            "proof_doc_url": "https://mathpreprints.org/HHGZT.SPQZB/proofs/v1/TIMESTAMP_PROOF.md",
+            "github_timestamps_url": "https://github.com/david44hello/paper_exact_fluid_dynamics_boltzmann/tree/main/timestamps/v1",
+            "files": [
+              "SHA256SUMS.txt",
+              "SHA256SUMS.txt.ots",
+              "SHA256SUMS.txt.tsr",
+              "TIMESTAMP_PROOF.md",
+              "TIMESTAMP_PROOF.txt",
+              "exact_fluid_dynamics_boltzmann_v1.pdf.ots",
+              "exact_fluid_dynamics_boltzmann_v1.pdf.tsr"
+            ]
+          }
+        }
+      ],
+      "mirrors": {
+        "master": {
+          "version": "MV1",
+          "url": "https://mathfolio.org/HHGZT.SPQZB",
+          "status": "Master",
+          "pdf_url": "https://mathpreprints.org/HHGZT.SPQZB/v1.pdf"
+        },
+        "zenodo": {
+          "version": "MV1",
+          "doi": "10.5281/zenodo.25771158",
+          "record_id": "25771159",
+          "url": "https://doi.org/10.5281/zenodo.25771158",
+          "status": "Live (MV1)"
+        },
+        "github": {
+          "repo": "david44hello/paper_exact_fluid_dynamics_boltzmann",
+          "version": "MV1",
+          "tag": "v1",
+          "url": "https://github.com/david44hello/paper_exact_fluid_dynamics_boltzmann",
+          "status": "Live (MV1)"
+        },
+        "hexagon": {
+          "id": "",
+          "version": "",
+          "url": "",
+          "status": "Not on Hexagon"
+        },
+        "palomar": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "arxiv": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "lean4": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "summary": "",
+          "url": ""
+        },
+        "lean": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "url": ""
+        }
+      }
+    },
     {
       "master_id": "PLFNB.BPMGS",
       "user": "davegoel",
@@ -9165,7 +9330,7 @@
           "zenodo_url": "https://zenodo.org/records/25737079",
           "github_tag": "v1",
           "github_tag_url": "https://github.com/david44hello/paper_uniformly_convex_flow_blowup/tree/v1",
-          "hexagon_status": "MODERATION",
+          "hexagon_status": "LIVE",
           "palomar_id": "",
           "platforms": {
             "mathfolio": {
@@ -9192,12 +9357,12 @@
               "utc": "2026-12-29 03:35 UTC"
             },
             "hexagon": {
-              "present": false,
-              "status": "MODERATION",
-              "url": "",
-              "id": "",
+              "present": true,
+              "status": "LIVE",
+              "url": "https://hexagonmath.org/2612.11690",
+              "id": "2612.11690",
               "version": "",
-              "utc": ""
+              "utc": "2026-12-30 00:02 UTC"
             },
             "palomar": {
               "present": false,
@@ -9260,10 +9425,10 @@
           "status": "Live (MV1)"
         },
         "hexagon": {
-          "id": "",
-          "version": "",
-          "url": "",
-          "status": "Not on Hexagon"
+          "id": "2612.11690",
+          "version": "MV1",
+          "url": "https://hexagonmath.org/2612.11690",
+          "status": "Live (MV1)"
         },
         "palomar": {
           "id": "",
