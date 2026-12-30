@@ -1,7 +1,7 @@
 {
   "site_name": "MathPreprints",
   "domain": "mathpreprints.org",
-  "generated_utc": "2026-12-30T00:14:52Z",
+  "generated_utc": "2026-12-30T00:17:50Z",
   "users": [
     {
       "username": "davegoel",
@@ -8739,15 +8739,15 @@
           "earliest_source": "GitHub",
           "date": "2026-12-29",
           "pdf_url": "https://mathpreprints.org/XVTTN.VMQVP/v2.pdf",
-          "lean4": false,
-          "lean4_status": "none",
-          "lean4_url": "",
+          "lean4": true,
+          "lean4_status": "partial",
+          "lean4_url": "https://github.com/david44hello/paper_critical_heat_changing_shapes/tree/v2",
           "note": "",
           "zenodo_record_id": "25770141",
           "zenodo_url": "https://zenodo.org/records/25770141",
           "github_tag": "v2",
           "github_tag_url": "https://github.com/david44hello/paper_critical_heat_changing_shapes/tree/v2",
-          "hexagon_status": "NONE",
+          "hexagon_status": "QUEUED",
           "palomar_id": "",
           "platforms": {
             "mathfolio": {
@@ -8775,9 +8775,9 @@
             },
             "hexagon": {
               "present": false,
-              "status": "NONE",
-              "url": "",
-              "id": "",
+              "status": "QUEUED",
+              "url": "https://hexagonmath.org/2612.11031",
+              "id": "2612.11031",
               "version": "",
               "utc": ""
             },
@@ -8828,7 +8828,7 @@
           "date": "2026-12-29",
           "pdf_url": "https://zenodo.org/records/25737133/files/critical_heat_changing_shapes_v1.pdf",
           "lean4": true,
-          "lean4_status": "verified",
+          "lean4_status": "partial",
           "lean4_url": "https://github.com/david44hello/paper_critical_heat_changing_shapes/tree/v1",
           "note": "",
           "zenodo_record_id": "25737133",
@@ -8946,16 +8946,16 @@
           "status": ""
         },
         "lean4": {
-          "status": "VERIFIED",
-          "verified": true,
-          "label": "Lean 4",
-          "summary": "Lean 4 verified (1 checked statements)",
+          "status": "PARTIAL",
+          "verified": false,
+          "label": "Lean 4 (partial)",
+          "summary": "Partial Lean 4 companion (selected steps; see paper footnote)",
           "url": "https://github.com/david44hello/paper_critical_heat_changing_shapes/tree/main/lean"
         },
         "lean": {
-          "status": "VERIFIED",
-          "verified": true,
-          "label": "Lean 4 verified (1 checked statements)",
+          "status": "PARTIAL",
+          "verified": false,
+          "label": "Partial Lean 4 companion (selected steps; see paper footnote)",
           "url": "https://github.com/david44hello/paper_critical_heat_changing_shapes/tree/main/lean"
         }
       }
