@@ -1,7 +1,7 @@
 {
   "site_name": "MathPreprints",
   "domain": "mathpreprints.org",
-  "generated_utc": "2026-12-30T12:06:47Z",
+  "generated_utc": "2026-12-30T12:17:16Z",
   "users": [
     {
       "username": "davegoel",
@@ -6683,7 +6683,7 @@
           "date": "2026-12-30",
           "pdf_url": "https://mathpreprints.org/PLFNB.BPMGS/v2.pdf",
           "lean4": true,
-          "lean4_status": "verified",
+          "lean4_status": "partial",
           "lean4_url": "https://github.com/david44hello/paper_nested_vortices_unbounded_speed/tree/v2",
           "note": "",
           "zenodo_record_id": "25790352",
@@ -6769,9 +6769,9 @@
           "earliest_utc_iso": "2026-12-29T22:32:41Z",
           "earliest_source": "GitHub",
           "date": "2026-12-29",
-          "pdf_url": "https://mathpreprints.org/PLFNB.BPMGS/v1.pdf",
+          "pdf_url": "https://zenodo.org/records/25770134/files/nested_vortices_unbounded_speed_v1.pdf",
           "lean4": true,
-          "lean4_status": "verified",
+          "lean4_status": "partial",
           "lean4_url": "https://github.com/david44hello/paper_nested_vortices_unbounded_speed/tree/v1",
           "note": "",
           "zenodo_record_id": "25770134",
@@ -6889,16 +6889,16 @@
           "status": ""
         },
         "lean4": {
-          "status": "VERIFIED",
-          "verified": true,
-          "label": "Lean 4",
-          "summary": "Lean 4 verified (8 checked statements)",
+          "status": "PARTIAL",
+          "verified": false,
+          "label": "Lean 4 (partial)",
+          "summary": "Partial Lean 4 companion (selected steps; see paper footnote)",
           "url": "https://github.com/david44hello/paper_nested_vortices_unbounded_speed/tree/main/lean"
         },
         "lean": {
-          "status": "VERIFIED",
-          "verified": true,
-          "label": "Lean 4 verified (8 checked statements)",
+          "status": "PARTIAL",
+          "verified": false,
+          "label": "Partial Lean 4 companion (selected steps; see paper footnote)",
           "url": "https://github.com/david44hello/paper_nested_vortices_unbounded_speed/tree/main/lean"
         }
       }
@@ -57633,17 +57633,105 @@
         }
       ],
       "orcid": "0009-0008-7568-1943",
-      "title": "Below a sharp mass-to-flux threshold, magnetic fields prevent gravitational collapse to a point",
-      "abstract": "Stars form where gravity overcomes the magnetic field in interstellar gas. For sixty years this contest has been judged by a critical ratio of mass to magnetic flux, known only for thin disks, small disturbances and computed equilibria. We prove that $1/(2\\pi\\sqrt G)$ is the exact energy threshold in three dimensions, for clouds of every shape and disturbances of every size. The most heavily loaded field lines decide, not the mean. As long as they stay below the threshold by a fixed margin, however small, and no energy is supplied, a cloud of finite mass and energy may break up, but no part of it can collapse to a point, whatever its rotation, turbulence, shocks and cooling. This holds for every pressure law with nonnegative internal energy, and for isothermal gas under an outer pressure. In a perfect conductor the loads of the lines do not change as long as the motion is regular. Real gas slips through its field. Then the same inequality bounds from below the share of a star's gas that must have come from other field lines. For a model of the first young star, far more strongly bound than its cloud core, this bound is about one half if the core began with at most half the threshold on its lines, under further conditions stated in the text. Above the threshold an ideal thin disk at rest collapses to a point in finite time. For isothermal filaments across the field, uniform along their length and held by an outer pressure, we find the exact critical mass per length; twelve published equilibria reach 91 to 97 percent of it. The proof of the main inequality is short: the mass per flux, counted along each field line, turns the field into a rival of gravity in Thomson's variational principle.",
+      "title": "The Nakano–Nakamura (1978) Magnetic Threshold Against Gravitational Collapse to a Point Holds for Every Cloud Shape",
+      "abstract": "Stars form only where gravity overcomes the magnetic field that threads interstellar gas. For seventy years this contest has been judged by the ratio of mass to magnetic flux, but a critical value was proved only for thin disks with the same ratio on every field line and for small disturbances of flat layers. We prove that $1/(2\\pi\\sqrt G)$, with Newton's constant $G$ and in Gaussian units, is the threshold for three-dimensional clouds of every shape and disturbances of every size, if it is applied to each field line and not to the average over the cloud. Below it, as long as mass and flux move together and no energy is supplied, a cloud may break up, but no part of it can collapse to a point. This holds for every gas with nonnegative internal energy, and for isothermal gas under an external pressure. Above it, a cold disk of zero thickness does collapse. For isothermal filaments across the field we find the exact critical mass per length. The proof of the main inequality is short and rests on Thomson's principle of electrostatics. This work was done with the assistance of AI tools under the author's supervision and steer; the author takes full responsibility for all contents (with machine-checked Lean 4 proofs linked where applicable).",
       "category": "Astrophysics / Ideal MHD / General Relativity",
       "discipline": "Physics & Science",
-      "latest_version": "MV2",
-      "version_count": 2,
+      "latest_version": "MV3",
+      "version_count": 3,
       "first_date": "2026-12-23T17:40:27Z",
-      "latest_date": "2026-12-24T03:35:56Z",
+      "latest_date": "2026-12-30T12:11:40Z",
       "published_date": "2026-12-23",
-      "pdf_url": "https://mathpreprints.org/LKDSZ.BPWJV/v2.pdf",
+      "pdf_url": "https://mathpreprints.org/LKDSZ.BPWJV/v3.pdf",
       "versions": [
+        {
+          "orig_version": "v3",
+          "version": "MV3",
+          "earliest_utc": "2026-12-30 12:11 UTC",
+          "earliest_utc_iso": "2026-12-30T12:11:40Z",
+          "earliest_source": "GitHub",
+          "date": "2026-12-30",
+          "pdf_url": "https://mathpreprints.org/LKDSZ.BPWJV/v3.pdf",
+          "lean4": true,
+          "lean4_status": "verified",
+          "lean4_url": "https://github.com/david44hello/paper_magnetic-fields-prevent-gravitational-collapse/tree/v3",
+          "note": "",
+          "zenodo_record_id": "25790367",
+          "zenodo_url": "https://zenodo.org/records/25790367",
+          "github_tag": "v3",
+          "github_tag_url": "https://github.com/david44hello/paper_magnetic-fields-prevent-gravitational-collapse/tree/v3",
+          "hexagon_status": "QUEUED",
+          "palomar_id": "PALOMAR-2026-12-24-000202",
+          "platforms": {
+            "mathfolio": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://mathpreprints.org/LKDSZ.BPWJV/mv3/",
+              "utc": "2026-12-30 12:15 UTC",
+              "has_pdf": true
+            },
+            "github": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://github.com/david44hello/paper_magnetic-fields-prevent-gravitational-collapse/tree/v3",
+              "tag": "v3",
+              "utc": "2026-12-30 12:11 UTC"
+            },
+            "zenodo": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://zenodo.org/records/25790367",
+              "record_id": "25790367",
+              "doi": "10.5281/zenodo.25790367",
+              "version": "v3",
+              "utc": "2026-12-30 12:15 UTC"
+            },
+            "hexagon": {
+              "present": false,
+              "status": "QUEUED",
+              "url": "https://hexagonmath.org/2612.07016",
+              "id": "2612.07016",
+              "version": "",
+              "utc": ""
+            },
+            "palomar": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://palomar-registry.org/entry?id=PALOMAR-2026-12-24-000202",
+              "id": "PALOMAR-2026-12-24-000202",
+              "utc": ""
+            }
+          },
+          "version_slug": "mv3",
+          "authors": [
+            {
+              "name": "Dave Goel",
+              "orcid": "0009-0008-7568-1943",
+              "handle": "davegoel"
+            }
+          ],
+          "pdf_sha256": "b719d5c2311575669f1280b0c1d8f02c55cc255a1eb42bf123fce30a54603f20",
+          "pdf_bytes": 1709392,
+          "proofs": {
+            "has_proofs": true,
+            "sha256sums_url": "https://mathpreprints.org/LKDSZ.BPWJV/proofs/v3/SHA256SUMS.txt",
+            "tsr_url": "https://mathpreprints.org/LKDSZ.BPWJV/proofs/v3/magnetic_fields_prevent_gravitational_collapse_v3.pdf.tsr",
+            "tsr_sums_url": "https://mathpreprints.org/LKDSZ.BPWJV/proofs/v3/SHA256SUMS.txt.tsr",
+            "ots_url": "https://mathpreprints.org/LKDSZ.BPWJV/proofs/v3/magnetic_fields_prevent_gravitational_collapse_v3.pdf.ots",
+            "ots_sums_url": "https://mathpreprints.org/LKDSZ.BPWJV/proofs/v3/SHA256SUMS.txt.ots",
+            "proof_doc_url": "https://mathpreprints.org/LKDSZ.BPWJV/proofs/v3/TIMESTAMP_PROOF.md",
+            "github_timestamps_url": "https://github.com/david44hello/paper_magnetic-fields-prevent-gravitational-collapse/tree/main/timestamps/v3",
+            "files": [
+              "SHA256SUMS.txt",
+              "SHA256SUMS.txt.ots",
+              "SHA256SUMS.txt.tsr",
+              "TIMESTAMP_PROOF.md",
+              "TIMESTAMP_PROOF.txt",
+              "magnetic_fields_prevent_gravitational_collapse_v3.pdf.ots",
+              "magnetic_fields_prevent_gravitational_collapse_v3.pdf.tsr"
+            ]
+          }
+        },
         {
           "orig_version": "v2",
           "version": "MV2",
@@ -57651,7 +57739,7 @@
           "earliest_utc_iso": "2026-12-24T03:35:56Z",
           "earliest_source": "GitHub",
           "date": "2026-12-24",
-          "pdf_url": "https://mathpreprints.org/LKDSZ.BPWJV/v2.pdf",
+          "pdf_url": "https://zenodo.org/records/25587373/files/magnetic_fields_prevent_gravitational_collapse_v2.pdf",
           "lean4": true,
           "lean4_status": "verified",
           "lean4_url": "https://github.com/david44hello/paper_magnetic-fields-prevent-gravitational-collapse/tree/v2",
@@ -57661,7 +57749,7 @@
           "github_tag": "v2",
           "github_tag_url": "https://github.com/david44hello/paper_magnetic-fields-prevent-gravitational-collapse/tree/v2",
           "hexagon_status": "LIVE",
-          "palomar_id": "PALOMAR-2026-12-24-000202",
+          "palomar_id": "",
           "platforms": {
             "mathfolio": {
               "present": true,
@@ -57695,10 +57783,10 @@
               "utc": "2026-12-24 05:50 UTC"
             },
             "palomar": {
-              "present": true,
-              "status": "LIVE",
-              "url": "https://palomar-registry.org/entry?id=PALOMAR-2026-12-24-000202",
-              "id": "PALOMAR-2026-12-24-000202",
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
               "utc": ""
             }
           },
@@ -57739,7 +57827,7 @@
           "earliest_utc_iso": "2026-12-23T17:40:27Z",
           "earliest_source": "GitHub",
           "date": "2026-12-23",
-          "pdf_url": "https://zenodo.org/records/25576642/files/magnetic_fields_prevent_gravitational_collapse_v1.pdf",
+          "pdf_url": "https://mathpreprints.org/LKDSZ.BPWJV/v1.pdf",
           "lean4": false,
           "lean4_status": "none",
           "lean4_url": "",
@@ -57823,24 +57911,24 @@
       ],
       "mirrors": {
         "master": {
-          "version": "MV2",
+          "version": "MV3",
           "url": "https://mathfolio.org/LKDSZ.BPWJV",
           "status": "Master",
-          "pdf_url": "https://mathpreprints.org/LKDSZ.BPWJV/v2.pdf"
+          "pdf_url": "https://mathpreprints.org/LKDSZ.BPWJV/v3.pdf"
         },
         "zenodo": {
-          "version": "MV2",
+          "version": "MV3",
           "doi": "10.5281/zenodo.25576641",
-          "record_id": "25587373",
+          "record_id": "25790367",
           "url": "https://doi.org/10.5281/zenodo.25576641",
-          "status": "Live (MV2)"
+          "status": "Live (MV3)"
         },
         "github": {
           "repo": "david44hello/paper_magnetic-fields-prevent-gravitational-collapse",
-          "version": "MV2",
-          "tag": "v2",
+          "version": "MV3",
+          "tag": "v3",
           "url": "https://github.com/david44hello/paper_magnetic-fields-prevent-gravitational-collapse",
-          "status": "Live (MV2)"
+          "status": "Live (MV3)"
         },
         "hexagon": {
           "id": "2612.07016",
@@ -65026,16 +65114,88 @@
       ],
       "orcid": "0009-0008-7568-1943",
       "title": "Only Negative Spatial Curvature Unlocks Cosmic Acceleration Without Dark Energy",
-      "abstract": "Whether nonlinear cosmic structure formation can drive macroscopic spatial-volume acceleration without dark energy remains a central open question in general relativity because existing weak-limit no-go theorems assume a fixed smooth background metric and small metric perturbations. Starting directly from the exact 3+1 Einstein constraint equations on an arbitrary closed, connected comoving spatial 3-manifold without any background metric or perturbative expansion, we combine the momentum constraint, York transverse-traceless (TT) decomposition, and the curved-space Bochner identity to derive, for non-constant expansion theta, an exact remainder identity and sharp upper bound for Buchert's kinematic backreaction scalar Q_Sigma in terms of the dimensionless Ricci-gradient alignment ratio K_phi. This resolves key questions on both sides of the backreaction debate: (i) on every closed comoving dust slice with non-negative spatial Ricci curvature (R_ij >= 0), non-negative mean density and Lambda = 0, Q_Sigma <= -⟨|sigma^TT|^2⟩_Sigma <= 0 and 3 a_ddot/a <= -4 pi G ⟨rho⟩_Sigma - ⟨|sigma^TT|^2⟩_Sigma <= 0 at arbitrary density contrast, ruling out backreaction-driven spatial-volume acceleration; (ii) adding orthogonal TT shear strictly lowers Q_Sigma by ⟨|sigma^TT|^2⟩_Sigma; (iii) every conformally flat 3-torus satisfies non-negative mean scalar curvature ⟨R⟩ >= 0 while single-scale weak-potential slices obey |K_phi| = O(|Phi|), isolating locally aligned negative Ricci curvature (K_phi < 0) as the sole non-perturbative channel for positive Q_Sigma; (iv) the bound is attained with exact equality on round 3-spheres S^3 (l >= 2, with an exact l = 1 compatibility obstruction) and compact hyperbolic 3-manifolds H^3/Gamma, while bounded sub-domains acquire an exact Reilly-Bochner boundary term explaining positive regional backreaction on flat slices; (v) we prove an exact, algebraically certified smooth zero-Lambda accelerating initial-data solution on a Sol-type 3-torus with strictly positive continuum energy density everywhere (q_Sigma = -1921/5476 approx -0.351, |Omega_R| = 6/1369 approx 0.0044), and prove, for positive density, the sharp conformally flat 3-torus...",
+      "abstract": "Can an uneven distribution of matter speed up the expansion of the universe without dark energy? Green and Wald showed that short-wavelength perturbations of a smooth background cannot imitate dark energy if matter satisfies the weak energy condition. We use the exact Einstein constraint equations for a closed universe filled with irrotational dust of positive density, and assume no background and no symmetry. We prove a formula for the backreaction, the term by which uneven expansion and shear change the acceleration, and deduce a sharp upper bound whose sign is opposite to that of a weighted mean of the Ricci curvature. Without a cosmological constant the scale factor, which is the cube root of the volume, can accelerate only if the Ricci curvature is negative somewhere. We construct an explicit three-torus on which it does accelerate, with deceleration parameter -1921/5476, about -0.351. On conformally flat tori the mean scalar curvature is never negative, and yet the backreaction can be almost four times as large as acceleration requires. The factor 4 is the supremum, and it is not attained. When we evolve the explicit torus numerically, the acceleration ends after the volume has grown by 45%.",
       "category": "General Relativity / Relativistic Cosmology / Geometric Analysis / NR",
       "discipline": "Physics & Science",
-      "latest_version": "MV2",
-      "version_count": 2,
+      "latest_version": "MV3",
+      "version_count": 3,
       "first_date": "2026-12-21T09:53:04Z",
-      "latest_date": "2026-12-23T10:53:31Z",
+      "latest_date": "2026-12-30T12:12:26Z",
       "published_date": "2026-12-21",
-      "pdf_url": "https://mathpreprints.org/ANNCS.LHRXY/v2.pdf",
+      "pdf_url": "https://mathpreprints.org/ANNCS.LHRXY/v3.pdf",
       "versions": [
+        {
+          "orig_version": "v3",
+          "version": "MV3",
+          "earliest_utc": "2026-12-30 12:12 UTC",
+          "earliest_utc_iso": "2026-12-30T12:12:26Z",
+          "earliest_source": "GitHub",
+          "date": "2026-12-30",
+          "pdf_url": "https://mathpreprints.org/ANNCS.LHRXY/v3.pdf",
+          "lean4": true,
+          "lean4_status": "verified",
+          "lean4_url": "https://github.com/david44hello/paper_negative-spatial-curvature-cosmic-acceleration/tree/v3",
+          "note": "",
+          "zenodo_record_id": "25790379",
+          "zenodo_url": "https://zenodo.org/records/25790379",
+          "github_tag": "v3",
+          "github_tag_url": "https://github.com/david44hello/paper_negative-spatial-curvature-cosmic-acceleration/tree/v3",
+          "hexagon_status": "QUEUED",
+          "palomar_id": "",
+          "platforms": {
+            "mathfolio": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://mathpreprints.org/ANNCS.LHRXY/mv3/",
+              "utc": "2026-12-30 12:15 UTC",
+              "has_pdf": true
+            },
+            "github": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://github.com/david44hello/paper_negative-spatial-curvature-cosmic-acceleration/tree/v3",
+              "tag": "v3",
+              "utc": "2026-12-30 12:12 UTC"
+            },
+            "zenodo": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://zenodo.org/records/25790379",
+              "record_id": "25790379",
+              "doi": "10.5281/zenodo.25790379",
+              "version": "v3",
+              "utc": "2026-12-30 12:15 UTC"
+            },
+            "hexagon": {
+              "present": false,
+              "status": "QUEUED",
+              "url": "https://hexagonmath.org/2612.06695",
+              "id": "2612.06695",
+              "version": "",
+              "utc": ""
+            },
+            "palomar": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "utc": ""
+            }
+          },
+          "version_slug": "mv3",
+          "authors": [
+            {
+              "name": "Dave Goel",
+              "orcid": "0009-0008-7568-1943",
+              "handle": "davegoel"
+            }
+          ],
+          "pdf_sha256": "b6b876cba0050a6c2e647063e6469d6d2edd3a2cf0d3abae17c60ecec146c93f",
+          "pdf_bytes": 774087,
+          "proofs": {
+            "has_proofs": false
+          }
+        },
         {
           "orig_version": "v2",
           "version": "MV2",
@@ -65043,7 +65203,7 @@
           "earliest_utc_iso": "2026-12-23T10:53:31Z",
           "earliest_source": "GitHub",
           "date": "2026-12-23",
-          "pdf_url": "https://mathpreprints.org/ANNCS.LHRXY/v2.pdf",
+          "pdf_url": "https://zenodo.org/records/25558081/files/negative_spatial_curvature_cosmic_acceleration_v2.pdf",
           "lean4": true,
           "lean4_status": "verified",
           "lean4_url": "https://github.com/david44hello/paper_negative-spatial-curvature-cosmic-acceleration/tree/v2",
@@ -65131,7 +65291,7 @@
           "earliest_utc_iso": "2026-12-21T09:53:04Z",
           "earliest_source": "Zenodo",
           "date": "2026-12-21",
-          "pdf_url": "https://zenodo.org/records/25482473/files/negative_spatial_curvature_cosmic_acceleration_v1.pdf",
+          "pdf_url": "https://mathpreprints.org/ANNCS.LHRXY/v1.pdf",
           "lean4": false,
           "lean4_status": "none",
           "lean4_url": "",
@@ -65215,24 +65375,24 @@
       ],
       "mirrors": {
         "master": {
-          "version": "MV2",
+          "version": "MV3",
           "url": "https://mathfolio.org/ANNCS.LHRXY",
           "status": "Master",
-          "pdf_url": "https://mathpreprints.org/ANNCS.LHRXY/v2.pdf"
+          "pdf_url": "https://mathpreprints.org/ANNCS.LHRXY/v3.pdf"
         },
         "zenodo": {
-          "version": "MV2",
+          "version": "MV3",
           "doi": "10.5281/zenodo.25482472",
-          "record_id": "25558081",
+          "record_id": "25790379",
           "url": "https://doi.org/10.5281/zenodo.25482472",
-          "status": "Live (MV2)"
+          "status": "Live (MV3)"
         },
         "github": {
           "repo": "david44hello/paper_negative-spatial-curvature-cosmic-acceleration",
-          "version": "MV2",
-          "tag": "v2",
+          "version": "MV3",
+          "tag": "v3",
           "url": "https://github.com/david44hello/paper_negative-spatial-curvature-cosmic-acceleration",
-          "status": "Live (MV2)"
+          "status": "Live (MV3)"
         },
         "hexagon": {
           "id": "2612.06695",
