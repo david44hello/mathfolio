@@ -1,7 +1,7 @@
 {
   "site_name": "MathPreprints",
   "domain": "mathpreprints.org",
-  "generated_utc": "2026-12-30T09:09:45Z",
+  "generated_utc": "2026-12-30T09:29:59Z",
   "users": [
     {
       "username": "davegoel",
@@ -9,7 +9,7 @@
       "orcid": "0009-0008-7568-1943",
       "affiliation": "Independent",
       "hosting_mode": "hosted",
-      "paper_count": 676,
+      "paper_count": 678,
       "profile_path": "/u/davegoel/",
       "scholar_url": "https://scholar.google.com/citations?user=9O2t-MoAAAAJ",
       "arxiv_url": "https://arxiv.org/a/goel_d_2.html",
@@ -37,8 +37,322 @@
       "external_works": []
     }
   ],
-  "paper_count": 676,
+  "paper_count": 678,
   "papers": [
+    {
+      "master_id": "ZCDNX.RMSDN",
+      "user": "davegoel",
+      "lifecycle_state": "ACTIVE",
+      "author": "Dave Goel",
+      "authors": [
+        {
+          "name": "Dave Goel",
+          "orcid": "0009-0008-7568-1943",
+          "handle": "davegoel"
+        }
+      ],
+      "orcid": "0009-0008-7568-1943",
+      "title": "A Planar Hard-Sphere Boltzmann Gas Follows Euler's Equations Until the First Shock, However Far From Local Equilibrium It Starts",
+      "abstract": "If the mean free path ε of a gas is small, the equations of Euler should describe it. For the Boltzmann equation and smooth flows this is known for data that are close to a local Maxwellian. What if the gas starts far from local equilibrium? We consider hard spheres, with one space and three velocity variables, and flows of any size, without vacuum and before their first shock. Let the datum be smooth in space, but possibly far from every Maxwellian at each point of a bounded interval outside of which the gas is in equilibrium. We prove that after a time of the order ε|log ε| the gas follows the flow that starts with the density, velocity and temperature of the datum, uniformly in space and in a weighted supremum norm in the velocity. Nothing has to be small except ε. Data that are rough in space are allowed too, if they are close to the flow in the following sense: if the entropy of the datum relative to the flow is at most hε, where h need not be small, for example if on a length ε there is no gas or a very dense one, then for small ε the solution stays bounded up to any given time before the first shock, and its relative entropy is at most Cε. For isentropic flows that expand, these two bounds hold for all times. And a rarefaction wave of any strength without vacuum survives every disturbance of a given size if the wave is old enough: the solution converges to the wave, uniformly in space. To our knowledge these are the first results of this kind for the Boltzmann equation and large disturbances. The data need velocity decay of an order larger than six. The proof uses an exact identity for the entropy relative to the flow, with the temperature of the flow as a weight and in the mass coordinate of the gas. For expanding flows its macroscopic part has a sign for all states of the gas. The first correction of Chapman and Enskog cancels the entropy that the flow itself produces. The distance to equilibrium is bounded by the entropy production without a pointwise lower bound. This work was done with the assistance of AI tools under the author's supervision and steer; the author takes full responsibility for all contents.",
+      "category": "Mathematics",
+      "discipline": "Mathematics",
+      "latest_version": "MV1",
+      "version_count": 1,
+      "first_date": "2026-12-30T09:22:05Z",
+      "latest_date": "2026-12-30T09:22:05Z",
+      "published_date": "2026-12-30",
+      "pdf_url": "https://mathpreprints.org/ZCDNX.RMSDN/v1.pdf",
+      "versions": [
+        {
+          "orig_version": "v1",
+          "version": "MV1",
+          "earliest_utc": "2026-12-30 09:22 UTC",
+          "earliest_utc_iso": "2026-12-30T09:22:05Z",
+          "earliest_source": "GitHub",
+          "date": "2026-12-30",
+          "pdf_url": "https://mathpreprints.org/ZCDNX.RMSDN/v1.pdf",
+          "lean4": false,
+          "lean4_status": "none",
+          "lean4_url": "",
+          "note": "",
+          "zenodo_record_id": "25783827",
+          "zenodo_url": "https://zenodo.org/records/25783827",
+          "github_tag": "v1",
+          "github_tag_url": "https://github.com/david44hello/paper_hard_sphere_gas_follows_euler/tree/v1",
+          "hexagon_status": "NONE",
+          "palomar_id": "",
+          "platforms": {
+            "mathfolio": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://mathpreprints.org/ZCDNX.RMSDN/mv1/",
+              "utc": "2026-12-30 09:27 UTC",
+              "has_pdf": true
+            },
+            "github": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://github.com/david44hello/paper_hard_sphere_gas_follows_euler/tree/v1",
+              "tag": "v1",
+              "utc": "2026-12-30 09:22 UTC"
+            },
+            "zenodo": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://zenodo.org/records/25783827",
+              "record_id": "25783827",
+              "doi": "10.5281/zenodo.25783827",
+              "version": "v1",
+              "utc": "2026-12-30 09:25 UTC"
+            },
+            "hexagon": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "version": "",
+              "utc": ""
+            },
+            "palomar": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "utc": ""
+            }
+          },
+          "version_slug": "mv1",
+          "authors": [
+            {
+              "name": "Dave Goel",
+              "orcid": "0009-0008-7568-1943",
+              "handle": "davegoel"
+            }
+          ],
+          "pdf_sha256": "2737fac52fd968a6b3b10208d0ea94a458933afaee0c914d6d0f8858663ffdb1",
+          "pdf_bytes": 739373,
+          "proofs": {
+            "has_proofs": true,
+            "sha256sums_url": "https://mathpreprints.org/ZCDNX.RMSDN/proofs/v1/SHA256SUMS.txt",
+            "tsr_url": "https://mathpreprints.org/ZCDNX.RMSDN/proofs/v1/hard_sphere_gas_follows_euler_v1.pdf.tsr",
+            "tsr_sums_url": "https://mathpreprints.org/ZCDNX.RMSDN/proofs/v1/SHA256SUMS.txt.tsr",
+            "ots_url": "https://mathpreprints.org/ZCDNX.RMSDN/proofs/v1/hard_sphere_gas_follows_euler_v1.pdf.ots",
+            "ots_sums_url": "https://mathpreprints.org/ZCDNX.RMSDN/proofs/v1/SHA256SUMS.txt.ots",
+            "proof_doc_url": "https://mathpreprints.org/ZCDNX.RMSDN/proofs/v1/TIMESTAMP_PROOF.md",
+            "github_timestamps_url": "https://github.com/david44hello/paper_hard_sphere_gas_follows_euler/tree/main/timestamps/v1",
+            "files": [
+              "SHA256SUMS.txt",
+              "SHA256SUMS.txt.ots",
+              "SHA256SUMS.txt.tsr",
+              "TIMESTAMP_PROOF.md",
+              "TIMESTAMP_PROOF.txt",
+              "hard_sphere_gas_follows_euler_v1.pdf.ots",
+              "hard_sphere_gas_follows_euler_v1.pdf.tsr"
+            ]
+          }
+        }
+      ],
+      "mirrors": {
+        "master": {
+          "version": "MV1",
+          "url": "https://mathfolio.org/ZCDNX.RMSDN",
+          "status": "Master",
+          "pdf_url": "https://mathpreprints.org/ZCDNX.RMSDN/v1.pdf"
+        },
+        "zenodo": {
+          "version": "MV1",
+          "doi": "10.5281/zenodo.25783826",
+          "record_id": "25783827",
+          "url": "https://doi.org/10.5281/zenodo.25783826",
+          "status": "Live (MV1)"
+        },
+        "github": {
+          "repo": "david44hello/paper_hard_sphere_gas_follows_euler",
+          "version": "MV1",
+          "tag": "v1",
+          "url": "https://github.com/david44hello/paper_hard_sphere_gas_follows_euler",
+          "status": "Live (MV1)"
+        },
+        "hexagon": {
+          "id": "",
+          "version": "",
+          "url": "",
+          "status": "Not on Hexagon"
+        },
+        "palomar": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "arxiv": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "lean4": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "summary": "",
+          "url": ""
+        },
+        "lean": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "url": ""
+        }
+      }
+    },
+    {
+      "master_id": "SFBGG.BQCLP",
+      "user": "davegoel",
+      "lifecycle_state": "ACTIVE",
+      "author": "Dave Goel",
+      "authors": [
+        {
+          "name": "Dave Goel",
+          "orcid": "0009-0008-7568-1943",
+          "handle": "davegoel"
+        }
+      ],
+      "orcid": "0009-0008-7568-1943",
+      "title": "Localized Planar Disturbances of a Hard-Sphere Boltzmann Gas, However Large, End as Five Diffusion Waves, and Above a Wall as One Sound Wave",
+      "abstract": "A gas of hard spheres is in equilibrium far from a plane layer, in which it may be very dense, very hot or absent. What remains of the layer after a long time? For the Boltzmann equation we prove that the disturbance, however large, becomes a sum of five explicit diffusion waves: two sound waves that solve the equation of Burgers, a heat wave and two shear waves. For a given equilibrium M they depend only on five numbers, which are linear in the total excess of mass, momentum and energy. For the Boltzmann equation such results are known for small disturbances, and to our knowledge this is the first for large ones. Above a wall that has the temperature and the velocity of M and is not a perfect mirror, at most one wave is left: a sound wave that runs away from the wall and depends only on the total excess of mass. The waves are of the order t⁻¹/², and the error is o(t⁻¹/²) in a supremum norm with a weight in the velocity. The state depends on one space and three velocity variables. The datum is nonnegative and bounded, with velocity decay of order greater than six, and its difference from M is integrable with the weight 1 + |v|². It may have jumps and vacuum. We also prove optimal bounds with one constant for a class of data of any size, on the line and above a given wall: the distance to M is at most C t⁻¹/⁴ for all t ≥ 1 if the norm of the datum and its entropy relative to M are bounded, and at most C t⁻¹/² if also the excess of mass, momentum and energy in every interval is bounded. To our knowledge no rate of convergence for all large times was known for large disturbances above a wall that is not a mirror. The same bounds hold for the compressible Navier–Stokes equations of an ideal gas in one space dimension, for disturbances of any size in H² on the line and in H¹ above a wall that has the temperature of the fluid far away, with specific volume and temperature bounded from below. If they are integrable, three waves are left on the line and at most one above the wall. This work was done with the assistance of AI tools under the author's supervision and steer; the author takes full responsibility for all contents.",
+      "category": "Mathematics",
+      "discipline": "Mathematics",
+      "latest_version": "MV1",
+      "version_count": 1,
+      "first_date": "2026-12-30T09:06:58Z",
+      "latest_date": "2026-12-30T09:06:58Z",
+      "published_date": "2026-12-30",
+      "pdf_url": "https://mathpreprints.org/SFBGG.BQCLP/v1.pdf",
+      "versions": [
+        {
+          "orig_version": "v1",
+          "version": "MV1",
+          "earliest_utc": "2026-12-30 09:06 UTC",
+          "earliest_utc_iso": "2026-12-30T09:06:58Z",
+          "earliest_source": "GitHub",
+          "date": "2026-12-30",
+          "pdf_url": "https://mathpreprints.org/SFBGG.BQCLP/v1.pdf",
+          "lean4": false,
+          "lean4_status": "none",
+          "lean4_url": "",
+          "note": "",
+          "zenodo_record_id": "25783681",
+          "zenodo_url": "https://zenodo.org/records/25783681",
+          "github_tag": "v1",
+          "github_tag_url": "https://github.com/david44hello/paper_hard_sphere_gas_diffusion_waves/tree/v1",
+          "hexagon_status": "NONE",
+          "palomar_id": "",
+          "platforms": {
+            "mathfolio": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://mathpreprints.org/SFBGG.BQCLP/mv1/",
+              "utc": "2026-12-30 09:27 UTC",
+              "has_pdf": true
+            },
+            "github": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://github.com/david44hello/paper_hard_sphere_gas_diffusion_waves/tree/v1",
+              "tag": "v1",
+              "utc": "2026-12-30 09:06 UTC"
+            },
+            "zenodo": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://zenodo.org/records/25783681",
+              "record_id": "25783681",
+              "doi": "10.5281/zenodo.25783681",
+              "version": "v1",
+              "utc": "2026-12-30 09:10 UTC"
+            },
+            "hexagon": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "version": "",
+              "utc": ""
+            },
+            "palomar": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "utc": ""
+            }
+          },
+          "version_slug": "mv1",
+          "authors": [
+            {
+              "name": "Dave Goel",
+              "orcid": "0009-0008-7568-1943",
+              "handle": "davegoel"
+            }
+          ],
+          "pdf_sha256": "8081fe52991afb466ad0416d6ef9db869f725d84e30c5cf4357cbc695929e88d",
+          "pdf_bytes": 1707200,
+          "proofs": {
+            "has_proofs": false
+          }
+        }
+      ],
+      "mirrors": {
+        "master": {
+          "version": "MV1",
+          "url": "https://mathfolio.org/SFBGG.BQCLP",
+          "status": "Master",
+          "pdf_url": "https://mathpreprints.org/SFBGG.BQCLP/v1.pdf"
+        },
+        "zenodo": {
+          "version": "MV1",
+          "doi": "10.5281/zenodo.25783680",
+          "record_id": "25783681",
+          "url": "https://doi.org/10.5281/zenodo.25783680",
+          "status": "Live (MV1)"
+        },
+        "github": {
+          "repo": "david44hello/paper_hard_sphere_gas_diffusion_waves",
+          "version": "MV1",
+          "tag": "v1",
+          "url": "https://github.com/david44hello/paper_hard_sphere_gas_diffusion_waves",
+          "status": "Live (MV1)"
+        },
+        "hexagon": {
+          "id": "",
+          "version": "",
+          "url": "",
+          "status": "Not on Hexagon"
+        },
+        "palomar": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "arxiv": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "lean4": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "summary": "",
+          "url": ""
+        },
+        "lean": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "url": ""
+        }
+      }
+    },
     {
       "master_id": "BLPQC.ZCFFV",
       "user": "davegoel",
@@ -1207,17 +1521,89 @@
         }
       ],
       "orcid": "0009-0008-7568-1943",
-      "title": "Single Dense Periodic Sections (Through 11 Sites or Squared Area 48) with Recurrence and Covering-Threshold Parallel Lines Satisfy the Torquato–Stillinger (2008) 4D Gaussian Conjecture at High Density",
-      "abstract": "Torquato and Stillinger (2008) conjectured that the four-dimensional checkerboard lattice D4 minimizes the Gaussian core energy at every density (cf. Cohn and Kumar 2008; Cohn, Kumar, and Schürmann 2009). Building on the high-density Fourier-gap reduction, one-ball rigidity, and determinant methods of our companion work, we prove global D4 congruence at the unit Fourier gap (translation-bounded counting measures X whose Fourier transform equals (1/2) delta_0 on the open unit ball) and high-density Gaussian optimality of D4 across three structural regimes requiring no ambient periodicity outside a single section. First, a single affine three-plane suffices: a unit-gap configuration X is congruent to D4 whenever one three-plane contains (a) one to three translated rank-three lattices of independent shapes, covolumes, and orientations of total density at least 1/2 (forcing D3 on the list), (b) a periodic list of 1 to 11 translates of one rank-three lattice of covolume at most 2n (also forcing D3), or an arbitrary-n list of covolume at most 2n for which two reciprocal basis phases enumerate an order-n subgroup of the two-torus whose constant-phase sublattice has squared fundamental area at most 3/2, or (c) a reference section of density at least 1/2 - o(1) along expanding three-disks with at least two independent periods spanning squared area at most 48 + o(1) (area at most 4 sqrt(3) + o(1)), with unbounded cell populations; for n translates of a common three-lattice of covolume at most 2n and shortest nonzero reciprocal length l, n^2 l^2 at most 12 forces both D3 and D4. For (a), (b) with n at most 11, and (c), each criterion upgrades to one large approximate three-disk allowing small omissions and unrestricted extra points, gives the sharp uniform (12 + o(1)) delta bound on deviations of the first and twenty-fourth squared neighbor distances from 2 at gap 1 - delta, and yields high-density Gaussian optimality (periodic equality forcing congruence) under exponential patch recurrence or one patch with the periodic population bound. Second, for arbitrary points on parallel lines in R^4 over a three-lattice, we prove exact-gap congruence up to the covering...",
+      "title": "Single Dense Periodic Sections (Through 19 Sites or Squared Area 48) with Recurrence and Covering-Threshold Parallel Lines Satisfy the Torquato–Stillinger (2008) 4D Gaussian Conjecture at High Density",
+      "abstract": "Torquato and Stillinger (2008) conjectured that the four-dimensional checkerboard lattice D4 minimizes the Gaussian core energy at every density (cf. Cohn and Kumar 2008; Cohn, Kumar, and Schürmann 2009). Building on our companion high-density Fourier-gap, one-ball rigidity, determinant, and lattice-fraction work, we prove global D4 congruence at the unit Fourier gap (translation-bounded counting measures X whose Fourier transform equals (1/2) delta_0 on the open unit ball) and high-density Gaussian optimality of D4 across three structural regimes requiring no ambient periodicity outside a single section. First, one affine three-plane suffices whenever it contains (a) one to three translated rank-three lattices of independent shapes, covolumes, and orientations of total density at least 1/2 (forcing D3), (b) a periodic list of 1 to 19 translates of one rank-three lattice of covolume at most 2n (forcing D3), or an arbitrary-n list of covolume at most 2n satisfying either our incomplete-block orthogonal phase-column condition (n = qr + s, 1 <= s < q, g = gcd(n, r) <= 3, distinct axial phases for g in {2, 3}) or the order-n two-torus subgroup squared area bound at most 9/2 (raised from 3/2 in Part 29, automatic through 19 only under the subgroup hypothesis), or (c) a reference section of density at least 1/2 - o(1) along expanding three-disks with two independent periods of squared area at most 48 + o(1) (and n^2 l^2 <= 12 for shortest reciprocal length l). On odd polygons of order 2m + 1 >= 13, three unit-valued functions with constant product and Fourier supports in intervals of at most m + 2 residues include a scalar character; the thirteen-site calculation uses the stronger pair identity independently. For (a), (b) with n <= 19, and (c), each criterion upgrades to one approximate three-disk with small omissions, gives the sharp uniform (12 + o(1)) delta bound on first and twenty-fourth squared neighbor deviations from 2 at gap 1 - delta, and yields high-density Gaussian optimality (periodic equality forcing congruence) under exponential patch recurrence or one patch with a periodic population bound. Second, on parallel lines in R^4 over a three-lattice, we...",
       "category": "Mathematics",
       "discipline": "Mathematics",
-      "latest_version": "MV1",
-      "version_count": 1,
+      "latest_version": "MV2",
+      "version_count": 2,
       "first_date": "2026-12-30T04:11:44Z",
-      "latest_date": "2026-12-30T04:11:44Z",
+      "latest_date": "2026-12-30T09:11:55Z",
       "published_date": "2026-12-30",
-      "pdf_url": "https://mathpreprints.org/WDRQW.CPVFH/v1.pdf",
+      "pdf_url": "https://mathpreprints.org/WDRQW.CPVFH/v2.pdf",
       "versions": [
+        {
+          "orig_version": "v2",
+          "version": "MV2",
+          "earliest_utc": "2026-12-30 09:11 UTC",
+          "earliest_utc_iso": "2026-12-30T09:11:55Z",
+          "earliest_source": "GitHub",
+          "date": "2026-12-30",
+          "pdf_url": "https://mathpreprints.org/WDRQW.CPVFH/v2.pdf",
+          "lean4": false,
+          "lean4_status": "none",
+          "lean4_url": "",
+          "note": "",
+          "zenodo_record_id": "25780894",
+          "zenodo_url": "https://zenodo.org/records/25780894",
+          "github_tag": "v2",
+          "github_tag_url": "https://github.com/david44hello/paper_d4_dense_sections_parallel_lines/tree/v2",
+          "hexagon_status": "NONE",
+          "palomar_id": "",
+          "platforms": {
+            "mathfolio": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://mathpreprints.org/WDRQW.CPVFH/mv2/",
+              "utc": "2026-12-30 09:15 UTC",
+              "has_pdf": true
+            },
+            "github": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://github.com/david44hello/paper_d4_dense_sections_parallel_lines/tree/v2",
+              "tag": "v2",
+              "utc": "2026-12-30 09:11 UTC"
+            },
+            "zenodo": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://zenodo.org/records/25780894",
+              "record_id": "25780894",
+              "doi": "10.5281/zenodo.25780894",
+              "version": "v2",
+              "utc": "2026-12-30 09:15 UTC"
+            },
+            "hexagon": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "version": "",
+              "utc": ""
+            },
+            "palomar": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "utc": ""
+            }
+          },
+          "version_slug": "mv2",
+          "authors": [
+            {
+              "name": "Dave Goel",
+              "orcid": "0009-0008-7568-1943",
+              "handle": "davegoel"
+            }
+          ],
+          "pdf_sha256": "ea36d69edb6544fb421e70c0b2ce280cba5c6196edf353b5263896716ae99f3b",
+          "pdf_bytes": 2452893,
+          "proofs": {
+            "has_proofs": false
+          }
+        },
         {
           "orig_version": "v1",
           "version": "MV1",
@@ -1309,24 +1695,24 @@
       ],
       "mirrors": {
         "master": {
-          "version": "MV1",
+          "version": "MV2",
           "url": "https://mathfolio.org/WDRQW.CPVFH",
           "status": "Master",
-          "pdf_url": "https://mathpreprints.org/WDRQW.CPVFH/v1.pdf"
+          "pdf_url": "https://mathpreprints.org/WDRQW.CPVFH/v2.pdf"
         },
         "zenodo": {
-          "version": "MV1",
+          "version": "MV2",
           "doi": "10.5281/zenodo.25775816",
-          "record_id": "25775817",
+          "record_id": "25780894",
           "url": "https://doi.org/10.5281/zenodo.25775816",
-          "status": "Live (MV1)"
+          "status": "Live (MV2)"
         },
         "github": {
           "repo": "david44hello/paper_d4_dense_sections_parallel_lines",
-          "version": "MV1",
-          "tag": "v1",
+          "version": "MV2",
+          "tag": "v2",
           "url": "https://github.com/david44hello/paper_d4_dense_sections_parallel_lines",
-          "status": "Live (MV1)"
+          "status": "Live (MV2)"
         },
         "hexagon": {
           "id": "",
@@ -3683,16 +4069,88 @@
       ],
       "orcid": "0009-0008-7568-1943",
       "title": "One 24-Cell Overlap Linearly Stabilizes 4D Checkerboard Fourier Pairs, While Sub-Unit Gaps Allow Aperiodicity",
-      "abstract": "Building on the Fourier-gap reduction and one-ball rigidity established for the four-dimensional checkerboard root lattice D₄ in our companion work, we develop a unified quantitative theory of first-shell diffraction, regular 24-cell stability, local Fourier determination, and phase-embedding deformations at the unit Fourier gap μ̂ = (1/2)δ₀ on {|ξ| < 1}. First, for stationary unit-gap laws, we bound the normalized first-shell diffraction mass by 26.434, establish rigidity from at most eighteen antipodal pairs of mass at least 24, from short-annulus frequency clusters, and from finite physical sample counts and close-pair bounds at every Gaussian rate, and prove the sharp upper bound 24 with exact checkerboard rigidity under prescribed sets of squared diffraction radii |ξ|² ∈ [1, 4] (forcing site reflection symmetry of the associated monochromatic field at equality). Without restricting diffraction radii, we establish a uniform positive third-correlation excess for every jointly stationary real Helmholtz field (Δ + 4π²)F = 0 with E[F(0)²] = 1 and squared site mean at least 24 − ε_h (and for symmetric Borel first-shell selections of mass at least 24 − ε_h) in laws giving probability zero to checkerboards, together with thin-shell, doubled-frequency, positive-kernel, and local heat-scale comparison tests. Second, for general positive translation-bounded Fourier pairs (γ, ν) in ℝ⁴ with γ̂ = (1/2)ν and both origin masses at least one (γ, ν ≥ δ₀), without any initial gap or discreteness hypothesis, we prove sharp linear stability of the regular 24-cell: a single normalized overlap integral controls the excess origin masses and the integrals of squared distances from both lattices on bounded sets (with optimal order on balls of radius D ≥ √2 even for rotations), yielding a uniform positive oriented diffraction test for unit-gap noncheckerboards. Third, among unit-gap measures, we characterize isometric copies of D₄ by commutation of sampling projections on a single sub-half-radius ball, prove that for stationary unit-gap laws local Fourier data on a radius-1.89 ball (or translated annulus) control global diffraction outside any countable subgroup, establish...",
+      "abstract": "Building on our companion Fourier-gap reduction and one-ball rigidity for D₄ in ℝ⁴, we study first-shell diffraction, 24-cell stability, local Fourier determination, phase embeddings, and metric restrictions at the unit gap μ̂ = (1/2)δ₀ on {|ξ| < 1}. First, for stationary unit-gap laws, we bound first-shell mass by 26.434, prove rigidity from at most 18 antipodal pairs of mass at least 24, short-annulus clusters, finite-sample and close-pair bounds at all rates, and the sharp bound 24 with rigidity for prescribed |ξ|² ∈ [1, 4]. Without radius restrictions, laws giving probability zero to checkerboards have uniform positive third-correlation excess for every jointly stationary real Helmholtz field (Δ + 4π²)F = 0 with E[F(0)²] = 1 and squared site mean at least 24 − ε_h (and symmetric Borel shell selections of mass at least 24 − ε_h), plus thin-shell, doubled-frequency, positive-kernel, and heat-scale tests. Second, for positive translation-bounded Fourier pairs (γ, ν) with γ̂ = (1/2)ν and γ, ν ≥ δ₀ (no gap or discreteness assumed), one 24-cell overlap integral linearly controls excess origin masses and squared-distance integrals from both lattices on bounded sets (optimal on B_D, D ≥ √2, under rotations), giving a uniform oriented diffraction test for unit-gap noncheckerboards. Third, for unit-gap measures, sampling-projection commutation on a sub-half-radius ball characterizes isometric copies of D₄; data on B_{1.89} (or translated annuli) control diffraction outside any countable subgroup; deterministic hole-filling holds for annular gaps and finite unions; and we derive toral equations, slice dichotomies, moving-window generation, heights, axial periodicity, and exponential-polynomial slices. Fourth, in phase tori, we analyze deformations, volume densities, covolume-1/6 tests, shears, a real-analytic F₂-homology homeomorphism criterion, period cells, singular projections, and forest algebraic closure, and build aperiodic density-1/2 sets with locally finite spectrum and gap in (0, 1) (not every sub-unit radius) realizing phase differential rank min(c, r_d) and almost-sure graph-distance transcendence degree r_d (1 ≤ d ≤ min(c, 4)) on every finite simple...",
       "category": "Mathematics",
       "discipline": "Mathematics",
-      "latest_version": "MV1",
-      "version_count": 1,
+      "latest_version": "MV2",
+      "version_count": 2,
       "first_date": "2026-12-30T01:54:50Z",
-      "latest_date": "2026-12-30T01:54:50Z",
+      "latest_date": "2026-12-30T09:17:36Z",
       "published_date": "2026-12-30",
-      "pdf_url": "https://mathpreprints.org/RBZNB.MBGWH/v1.pdf",
+      "pdf_url": "https://mathpreprints.org/RBZNB.MBGWH/v2.pdf",
       "versions": [
+        {
+          "orig_version": "v2",
+          "version": "MV2",
+          "earliest_utc": "2026-12-30 09:17 UTC",
+          "earliest_utc_iso": "2026-12-30T09:17:36Z",
+          "earliest_source": "GitHub",
+          "date": "2026-12-30",
+          "pdf_url": "https://mathpreprints.org/RBZNB.MBGWH/v2.pdf",
+          "lean4": true,
+          "lean4_status": "partial",
+          "lean4_url": "https://github.com/david44hello/paper_d4_first_shell_fourier_rigidity/tree/main/lean",
+          "note": "",
+          "zenodo_record_id": "25780929",
+          "zenodo_url": "https://zenodo.org/records/25780929",
+          "github_tag": "v2",
+          "github_tag_url": "https://github.com/david44hello/paper_d4_first_shell_fourier_rigidity/tree/v2",
+          "hexagon_status": "QUEUED",
+          "palomar_id": "",
+          "platforms": {
+            "mathfolio": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://mathpreprints.org/RBZNB.MBGWH/mv2/",
+              "utc": "2026-12-30 09:25 UTC",
+              "has_pdf": true
+            },
+            "github": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://github.com/david44hello/paper_d4_first_shell_fourier_rigidity/tree/v2",
+              "tag": "v2",
+              "utc": "2026-12-30 09:17 UTC"
+            },
+            "zenodo": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://zenodo.org/records/25780929",
+              "record_id": "25780929",
+              "doi": "10.5281/zenodo.25780929",
+              "version": "v2",
+              "utc": "2026-12-30 09:25 UTC"
+            },
+            "hexagon": {
+              "present": false,
+              "status": "QUEUED",
+              "url": "",
+              "id": "",
+              "version": "",
+              "utc": ""
+            },
+            "palomar": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "utc": ""
+            }
+          },
+          "version_slug": "mv2",
+          "authors": [
+            {
+              "name": "Dave Goel",
+              "orcid": "0009-0008-7568-1943",
+              "handle": "davegoel"
+            }
+          ],
+          "pdf_sha256": "c01c77d8038c187d4d0366a4744358cdc1160839b7b4e14cfad5d5f295b54dce",
+          "pdf_bytes": 2339016,
+          "proofs": {
+            "has_proofs": false
+          }
+        },
         {
           "orig_version": "v1",
           "version": "MV1",
@@ -3709,7 +4167,7 @@
           "zenodo_url": "https://zenodo.org/records/25771960",
           "github_tag": "v1",
           "github_tag_url": "https://github.com/david44hello/paper_d4_first_shell_fourier_rigidity/tree/v1",
-          "hexagon_status": "QUEUED",
+          "hexagon_status": "NONE",
           "palomar_id": "",
           "platforms": {
             "mathfolio": {
@@ -3737,7 +4195,7 @@
             },
             "hexagon": {
               "present": false,
-              "status": "QUEUED",
+              "status": "NONE",
               "url": "",
               "id": "",
               "version": "",
@@ -3784,24 +4242,24 @@
       ],
       "mirrors": {
         "master": {
-          "version": "MV1",
+          "version": "MV2",
           "url": "https://mathfolio.org/RBZNB.MBGWH",
           "status": "Master",
-          "pdf_url": "https://mathpreprints.org/RBZNB.MBGWH/v1.pdf"
+          "pdf_url": "https://mathpreprints.org/RBZNB.MBGWH/v2.pdf"
         },
         "zenodo": {
-          "version": "MV1",
+          "version": "MV2",
           "doi": "10.5281/zenodo.25771959",
-          "record_id": "25771960",
+          "record_id": "25780929",
           "url": "https://doi.org/10.5281/zenodo.25771959",
-          "status": "Live (MV1)"
+          "status": "Live (MV2)"
         },
         "github": {
           "repo": "david44hello/paper_d4_first_shell_fourier_rigidity",
-          "version": "MV1",
-          "tag": "v1",
+          "version": "MV2",
+          "tag": "v2",
           "url": "https://github.com/david44hello/paper_d4_first_shell_fourier_rigidity",
-          "status": "Live (MV1)"
+          "status": "Live (MV2)"
         },
         "hexagon": {
           "id": "",
@@ -5689,7 +6147,7 @@
           "zenodo_url": "https://zenodo.org/records/25771159",
           "github_tag": "v1",
           "github_tag_url": "https://github.com/david44hello/paper_exact_fluid_dynamics_boltzmann/tree/v1",
-          "hexagon_status": "QUEUED",
+          "hexagon_status": "MODERATION",
           "palomar_id": "",
           "platforms": {
             "mathfolio": {
@@ -5717,7 +6175,7 @@
             },
             "hexagon": {
               "present": false,
-              "status": "QUEUED",
+              "status": "MODERATION",
               "url": "",
               "id": "",
               "version": "",
@@ -24180,7 +24638,7 @@
           "zenodo_url": "https://zenodo.org/records/25707035",
           "github_tag": "v2",
           "github_tag_url": "https://github.com/david44hello/paper_parallel_box_ellipsoid_sections_slicing/tree/v2",
-          "hexagon_status": "MODERATION",
+          "hexagon_status": "LIVE",
           "palomar_id": "",
           "platforms": {
             "mathfolio": {
@@ -24207,12 +24665,12 @@
               "utc": "2026-12-28 06:35 UTC"
             },
             "hexagon": {
-              "present": false,
-              "status": "MODERATION",
-              "url": "",
-              "id": "",
+              "present": true,
+              "status": "LIVE",
+              "url": "https://hexagonmath.org/2612.12121",
+              "id": "2612.12121",
               "version": "",
-              "utc": ""
+              "utc": "2026-12-30 08:47 UTC"
             },
             "palomar": {
               "present": false,
@@ -24363,10 +24821,10 @@
           "status": "Live (MV2)"
         },
         "hexagon": {
-          "id": "",
-          "version": "",
-          "url": "",
-          "status": "Not on Hexagon"
+          "id": "2612.12121",
+          "version": "MV2",
+          "url": "https://hexagonmath.org/2612.12121",
+          "status": "Live (MV2)"
         },
         "palomar": {
           "id": "",
