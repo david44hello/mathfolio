@@ -11,7 +11,7 @@ Timestamp Status at a Glance
 - Proof Package Generated: 2026-12-30 20:50:13 UTC
 - Manifest (SHA256SUMS.txt) SHA-256: 227c603ecec965f57f5dd09fb3b73e2aded26b4a5ad2745acf61c9da59980c61
 - RFC 3161 Trusted Timestamp (Instant UTC): VERIFIED — 2026-12-30 20:50:06 UTC (signed by DigiCert, serial 0xD62FBF2D1DA6867585D15250C0D63527; verified locally with OpenSSL against system CA root bundle)
-- OpenTimestamps (Bitcoin Blockchain): Pending Bitcoin confirmation — submitted 2026-12-30 20:50 UTC (4 public Bitcoin calendar(s) committed; Bitcoin block inclusion typically completes in 1–2 hours; not yet Bitcoin-confirmed)
+- OpenTimestamps (Bitcoin Blockchain): Confirmed in Bitcoin block #982357 at 2026-12-30 21:09:58 UTC (block hash 00000000000000000002185366e8e2e7dd9bafea47e55eeaffd921e536b51da6; cryptographically verified merkle root)
 
 Certified Files & Exact SHA-256 Fingerprints
 --------------------------------------------
@@ -24,8 +24,8 @@ Cryptographic Proof Files in This Folder
 ----------------------------------------
 - RFC 3161 (.tsr): SHA256SUMS.txt.tsr certifies SHA256SUMS.txt (SHA-256 227c603ecec965f57f5dd09fb3b73e2aded26b4a5ad2745acf61c9da59980c61) at 2026-12-30 20:50:06 UTC via DigiCert (http://timestamp.digicert.com), status: VERIFIED.
 - RFC 3161 (.tsr): boltzmann_renormalized_mass_entropy_v1.pdf.tsr certifies boltzmann_renormalized_mass_entropy_v1.pdf (SHA-256 11ac8d3a23dca8a8a450e050840c5867622e8b57200069b210ecae7f8e959cdd) at 2026-12-30 20:50:07 UTC via DigiCert (http://timestamp.digicert.com), status: VERIFIED.
-- OpenTimestamps (.ots): SHA256SUMS.txt.ots certifies SHA256SUMS.txt (SHA-256 227c603ecec965f57f5dd09fb3b73e2aded26b4a5ad2745acf61c9da59980c61) — Pending Bitcoin confirmation — submitted 2026-12-30 20:50 UTC (calendars: https://alice.btc.calendar.opentimestamps.org, https://bob.btc.calendar.opentimestamps.org, https://btc.calendar.catallaxy.com, https://finney.calendar.eternitywall.com).
-- OpenTimestamps (.ots): boltzmann_renormalized_mass_entropy_v1.pdf.ots certifies boltzmann_renormalized_mass_entropy_v1.pdf (SHA-256 11ac8d3a23dca8a8a450e050840c5867622e8b57200069b210ecae7f8e959cdd) — Pending Bitcoin confirmation — submitted 2026-12-30 20:50 UTC (calendars: https://alice.btc.calendar.opentimestamps.org, https://bob.btc.calendar.opentimestamps.org, https://btc.calendar.catallaxy.com, https://finney.calendar.eternitywall.com).
+- OpenTimestamps (.ots): SHA256SUMS.txt.ots certifies SHA256SUMS.txt (SHA-256 227c603ecec965f57f5dd09fb3b73e2aded26b4a5ad2745acf61c9da59980c61) — Confirmed in Bitcoin block #982357 at 2026-12-30 21:09:58 UTC (block 00000000000000000002185366e8e2e7dd9bafea47e55eeaffd921e536b51da6).
+- OpenTimestamps (.ots): boltzmann_renormalized_mass_entropy_v1.pdf.ots certifies boltzmann_renormalized_mass_entropy_v1.pdf (SHA-256 11ac8d3a23dca8a8a450e050840c5867622e8b57200069b210ecae7f8e959cdd) — Confirmed in Bitcoin block #982357 at 2026-12-30 21:09:58 UTC (block 00000000000000000002185366e8e2e7dd9bafea47e55eeaffd921e536b51da6).
 
 Public Links & Third-Party Web Archives
 ---------------------------------------

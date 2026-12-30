@@ -1,7 +1,7 @@
 {
   "site_name": "MathPreprints",
   "domain": "mathpreprints.org",
-  "generated_utc": "2026-12-30T22:39:30Z",
+  "generated_utc": "2026-12-30T22:46:33Z",
   "users": [
     {
       "username": "davegoel",
@@ -9,7 +9,7 @@
       "orcid": "0009-0008-7568-1943",
       "affiliation": "Independent",
       "hosting_mode": "hosted",
-      "paper_count": 689,
+      "paper_count": 691,
       "profile_path": "/u/davegoel/",
       "scholar_url": "https://scholar.google.com/citations?user=9O2t-MoAAAAJ",
       "arxiv_url": "https://arxiv.org/a/goel_d_2.html",
@@ -37,8 +37,338 @@
       "external_works": []
     }
   ],
-  "paper_count": 689,
+  "paper_count": 691,
   "papers": [
+    {
+      "master_id": "LXJDB.BLGKF",
+      "user": "davegoel",
+      "lifecycle_state": "ACTIVE",
+      "author": "Dave Goel",
+      "authors": [
+        {
+          "name": "Dave Goel",
+          "orcid": "0009-0008-7568-1943",
+          "handle": "davegoel"
+        }
+      ],
+      "orcid": "0009-0008-7568-1943",
+      "title": "Bourgain's (1988) Return Times Theorem Holds for Products Along Any Two Commuting Transformations",
+      "abstract": "Bourgain's return times theorem says that the values of a bounded function along almost every orbit of one measure preserving transformation are good weights for the pointwise ergodic theorem in every other system. We prove this for products along two commuting transformations. If S₁,S₂ are commuting invertible measure preserving maps of a probability space and g₁,g₂ are bounded, then for almost every y the sequence g₁(S₁ⁿy)g₂(S₂ⁿy) is a good weight for every probability preserving system, invertible or not, and every integrable function on it. For bounded functions the averages still converge when this sequence is followed by any finite chain of further systems, each contributing finitely many integer powers of one transformation, and they converge simultaneously against all nilsequences. Each point is chosen before any later system. We then characterize the individual orbits with such a property. Averages of continuous functions along a given orbit converge against all products of r bounded functions along integer powers of any one transformation, simultaneously with all d-step nilsequences, if and only if the orbit gives good weights for single transformations and its averages against all (r+d)-step nilsequences converge. This needs no ergodicity or spectral assumption, and any one tuple of distinct nonzero powers suffices as a test. If the orbit has a distal empirical law, the same criterion holds for two commuting transformations. Examples with ergodic distal laws separate every two consecutive positive orders. Finally, for any distinct integers a₀,…,aᵣ, for example consecutive ones, every r-step nilsequence is a uniform limit of multiple correlations ∫ f₀(S^(a₀n)y) ⋯ fᵣ(S^(aᵣn)y) dν(y) with S an ergodic nilrotation and fᵢ smooth, and a basic nilsequence with a smooth function is exactly one such correlation. This work was done with the assistance of AI tools under the author's supervision and steer; the author takes full responsibility for all contents.",
+      "category": "Mathematics",
+      "discipline": "Mathematics",
+      "latest_version": "MV1",
+      "version_count": 1,
+      "first_date": "2026-12-30T22:41:52Z",
+      "latest_date": "2026-12-30T22:41:52Z",
+      "published_date": "2026-12-30",
+      "pdf_url": "https://mathpreprints.org/LXJDB.BLGKF/v1.pdf",
+      "versions": [
+        {
+          "orig_version": "v1",
+          "version": "MV1",
+          "earliest_utc": "2026-12-30 22:41 UTC",
+          "earliest_utc_iso": "2026-12-30T22:41:52Z",
+          "earliest_source": "GitHub",
+          "date": "2026-12-30",
+          "pdf_url": "https://mathpreprints.org/LXJDB.BLGKF/v1.pdf",
+          "lean4": false,
+          "lean4_status": "none",
+          "lean4_url": "",
+          "note": "",
+          "zenodo_record_id": "25811032",
+          "zenodo_url": "https://zenodo.org/records/25811032",
+          "github_tag": "v1",
+          "github_tag_url": "https://github.com/david44hello/paper_commuting_return_times/tree/v1",
+          "hexagon_status": "NONE",
+          "palomar_id": "",
+          "platforms": {
+            "mathfolio": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://mathpreprints.org/LXJDB.BLGKF/mv1/",
+              "utc": "2026-12-30 22:46 UTC",
+              "has_pdf": true
+            },
+            "github": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://github.com/david44hello/paper_commuting_return_times/tree/v1",
+              "tag": "v1",
+              "utc": "2026-12-30 22:41 UTC"
+            },
+            "zenodo": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://zenodo.org/records/25811032",
+              "record_id": "25811032",
+              "doi": "10.5281/zenodo.25811032",
+              "version": "v1",
+              "utc": "2026-12-30 22:45 UTC"
+            },
+            "hexagon": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "version": "",
+              "utc": ""
+            },
+            "palomar": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "utc": ""
+            }
+          },
+          "version_slug": "mv1",
+          "authors": [
+            {
+              "name": "Dave Goel",
+              "orcid": "0009-0008-7568-1943",
+              "handle": "davegoel"
+            }
+          ],
+          "pdf_sha256": "aa188fa239b643c4f0110b5c106813f784e88aa75e01ff111131ead1448348d6",
+          "pdf_bytes": 738132,
+          "proofs": {
+            "has_proofs": true,
+            "sha256sums_url": "https://mathpreprints.org/LXJDB.BLGKF/proofs/v1/SHA256SUMS.txt",
+            "tsr_url": "https://mathpreprints.org/LXJDB.BLGKF/proofs/v1/commuting_return_times_v1.pdf.tsr",
+            "tsr_sums_url": "https://mathpreprints.org/LXJDB.BLGKF/proofs/v1/SHA256SUMS.txt.tsr",
+            "ots_url": "https://mathpreprints.org/LXJDB.BLGKF/proofs/v1/commuting_return_times_v1.pdf.ots",
+            "ots_sums_url": "https://mathpreprints.org/LXJDB.BLGKF/proofs/v1/SHA256SUMS.txt.ots",
+            "proof_doc_url": "https://mathpreprints.org/LXJDB.BLGKF/proofs/v1/TIMESTAMP_PROOF.md",
+            "github_timestamps_url": "https://github.com/david44hello/paper_commuting_return_times/tree/main/timestamps/v1",
+            "files": [
+              "SHA256SUMS.txt",
+              "SHA256SUMS.txt.ots",
+              "SHA256SUMS.txt.tsr",
+              "TIMESTAMP_PROOF.md",
+              "TIMESTAMP_PROOF.txt",
+              "commuting_return_times_v1.pdf.ots",
+              "commuting_return_times_v1.pdf.tsr"
+            ]
+          }
+        }
+      ],
+      "mirrors": {
+        "master": {
+          "version": "MV1",
+          "url": "https://mathfolio.org/LXJDB.BLGKF",
+          "status": "Master",
+          "pdf_url": "https://mathpreprints.org/LXJDB.BLGKF/v1.pdf"
+        },
+        "zenodo": {
+          "version": "MV1",
+          "doi": "10.5281/zenodo.25811031",
+          "record_id": "25811032",
+          "url": "https://doi.org/10.5281/zenodo.25811031",
+          "status": "Live (MV1)"
+        },
+        "github": {
+          "repo": "david44hello/paper_commuting_return_times",
+          "version": "MV1",
+          "tag": "v1",
+          "url": "https://github.com/david44hello/paper_commuting_return_times",
+          "status": "Live (MV1)"
+        },
+        "hexagon": {
+          "id": "",
+          "version": "",
+          "url": "",
+          "status": "Not on Hexagon"
+        },
+        "palomar": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "arxiv": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "lean4": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "summary": "",
+          "url": ""
+        },
+        "lean": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "url": ""
+        }
+      }
+    },
+    {
+      "master_id": "QJGLN.FJZMC",
+      "user": "davegoel",
+      "lifecycle_state": "ACTIVE",
+      "author": "Dave Goel",
+      "authors": [
+        {
+          "name": "Dave Goel",
+          "orcid": "0009-0008-7568-1943",
+          "handle": "davegoel"
+        }
+      ],
+      "orcid": "0009-0008-7568-1943",
+      "title": "If Multiple Ergodic Averages of Commuting Maps Ever Diverge, They Diverge for Exactly Predictable Signs",
+      "abstract": "Let k commuting invertible transformations preserve a probability measure. For k ≥ 3 it is open whether the averages of f₁(S₁ⁿx) ⋯ fₖ(Sₖⁿx) over 1 ≤ n ≤ N converge at almost every point x for all bounded functions f₁,…,fₖ. We show that if convergence ever fails, then it fails for functions with values ±1 that can be predicted exactly. In every slot at once, the present sign is determined by a noisy record of its own strict past and by half-lines of noisy readings of the product of the other signs at a sparse random set of times. Passing to these signs loses no integrated oscillation and adds no eigenfunctions in any nonzero integer direction, so ergodicity and weak mixing are kept wherever they were present. By a separate construction, for k ≥ 3 convergence holds in general as soon as the following is known: whenever the signs in each slot are independent and fair along a common infinite set of finite sums, at least one finite sign pattern in the product sequence has a limiting frequency on a set of positive measure. For a given system we then study the smallest factors that matter for convergence. They can be recovered from the answers to random binary questions, one noisy answer per site, on a deterministic subset of ℤᵏ with at most O((log R)ᵏ⁻¹(log log R)^(k+ε)) sites in every box of large side R, and they have zero entropy per site along sparse sets of digit sums. When all the maps and their pairwise ratios are weakly mixing, the same statement without a bound on the growth of the digit weights is equivalent to convergence for all bounded functions on that system. For stationary signs that are independent and fair on digit sums we give an explicit bound for the averages with any fixed real weight bounded by one, and a suitable process and weight attain it. For a single transformation we identify the relatively distal extension of a factor as exactly what can be recovered from noisy observations on the positive differences of every infinite set of integers. We do not decide convergence for k ≥ 3. This work was done with the assistance of AI tools under the author's supervision and steer; the author takes full responsibility for all contents.",
+      "category": "Mathematics",
+      "discipline": "Mathematics",
+      "latest_version": "MV1",
+      "version_count": 1,
+      "first_date": "2026-12-30T22:40:40Z",
+      "latest_date": "2026-12-30T22:40:40Z",
+      "published_date": "2026-12-30",
+      "pdf_url": "https://mathpreprints.org/QJGLN.FJZMC/v1.pdf",
+      "versions": [
+        {
+          "orig_version": "v1",
+          "version": "MV1",
+          "earliest_utc": "2026-12-30 22:40 UTC",
+          "earliest_utc_iso": "2026-12-30T22:40:40Z",
+          "earliest_source": "GitHub",
+          "date": "2026-12-30",
+          "pdf_url": "https://mathpreprints.org/QJGLN.FJZMC/v1.pdf",
+          "lean4": false,
+          "lean4_status": "none",
+          "lean4_url": "",
+          "note": "",
+          "zenodo_record_id": "25810892",
+          "zenodo_url": "https://zenodo.org/records/25810892",
+          "github_tag": "v1",
+          "github_tag_url": "https://github.com/david44hello/paper_predictable_signs_ergodic_averages/tree/v1",
+          "hexagon_status": "NONE",
+          "palomar_id": "",
+          "platforms": {
+            "mathfolio": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://mathpreprints.org/QJGLN.FJZMC/mv1/",
+              "utc": "2026-12-30 22:46 UTC",
+              "has_pdf": true
+            },
+            "github": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://github.com/david44hello/paper_predictable_signs_ergodic_averages/tree/v1",
+              "tag": "v1",
+              "utc": "2026-12-30 22:40 UTC"
+            },
+            "zenodo": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://zenodo.org/records/25810892",
+              "record_id": "25810892",
+              "doi": "10.5281/zenodo.25810892",
+              "version": "v1",
+              "utc": "2026-12-30 22:45 UTC"
+            },
+            "hexagon": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "version": "",
+              "utc": ""
+            },
+            "palomar": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "utc": ""
+            }
+          },
+          "version_slug": "mv1",
+          "authors": [
+            {
+              "name": "Dave Goel",
+              "orcid": "0009-0008-7568-1943",
+              "handle": "davegoel"
+            }
+          ],
+          "pdf_sha256": "523d85ebd3604d3c7650a3aa78f059809bc218a1918e73f8fc04d4e793f05c8c",
+          "pdf_bytes": 1240632,
+          "proofs": {
+            "has_proofs": true,
+            "sha256sums_url": "https://mathpreprints.org/QJGLN.FJZMC/proofs/v1/SHA256SUMS.txt",
+            "tsr_url": "https://mathpreprints.org/QJGLN.FJZMC/proofs/v1/predictable_signs_ergodic_averages_v1.pdf.tsr",
+            "tsr_sums_url": "https://mathpreprints.org/QJGLN.FJZMC/proofs/v1/SHA256SUMS.txt.tsr",
+            "ots_url": "https://mathpreprints.org/QJGLN.FJZMC/proofs/v1/predictable_signs_ergodic_averages_v1.pdf.ots",
+            "ots_sums_url": "https://mathpreprints.org/QJGLN.FJZMC/proofs/v1/SHA256SUMS.txt.ots",
+            "proof_doc_url": "https://mathpreprints.org/QJGLN.FJZMC/proofs/v1/TIMESTAMP_PROOF.md",
+            "github_timestamps_url": "https://github.com/david44hello/paper_predictable_signs_ergodic_averages/tree/main/timestamps/v1",
+            "files": [
+              "SHA256SUMS.txt",
+              "SHA256SUMS.txt.ots",
+              "SHA256SUMS.txt.tsr",
+              "TIMESTAMP_PROOF.md",
+              "TIMESTAMP_PROOF.txt",
+              "predictable_signs_ergodic_averages_v1.pdf.ots",
+              "predictable_signs_ergodic_averages_v1.pdf.tsr"
+            ]
+          }
+        }
+      ],
+      "mirrors": {
+        "master": {
+          "version": "MV1",
+          "url": "https://mathfolio.org/QJGLN.FJZMC",
+          "status": "Master",
+          "pdf_url": "https://mathpreprints.org/QJGLN.FJZMC/v1.pdf"
+        },
+        "zenodo": {
+          "version": "MV1",
+          "doi": "10.5281/zenodo.25810891",
+          "record_id": "25810892",
+          "url": "https://doi.org/10.5281/zenodo.25810891",
+          "status": "Live (MV1)"
+        },
+        "github": {
+          "repo": "david44hello/paper_predictable_signs_ergodic_averages",
+          "version": "MV1",
+          "tag": "v1",
+          "url": "https://github.com/david44hello/paper_predictable_signs_ergodic_averages",
+          "status": "Live (MV1)"
+        },
+        "hexagon": {
+          "id": "",
+          "version": "",
+          "url": "",
+          "status": "Not on Hexagon"
+        },
+        "palomar": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "arxiv": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "lean4": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "summary": "",
+          "url": ""
+        },
+        "lean": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "url": ""
+        }
+      }
+    },
     {
       "master_id": "XCKTW.MNSKG",
       "user": "davegoel",
@@ -132,7 +462,23 @@
           "pdf_sha256": "49983e9551688570b53e667ffef96a720d75da2482b6f661f97c74f3086e4273",
           "pdf_bytes": 418663,
           "proofs": {
-            "has_proofs": false
+            "has_proofs": true,
+            "sha256sums_url": "https://mathpreprints.org/XCKTW.MNSKG/proofs/v1/SHA256SUMS.txt",
+            "tsr_url": "https://mathpreprints.org/XCKTW.MNSKG/proofs/v1/neumann_perimeter_bound_v1.pdf.tsr",
+            "tsr_sums_url": "https://mathpreprints.org/XCKTW.MNSKG/proofs/v1/SHA256SUMS.txt.tsr",
+            "ots_url": "https://mathpreprints.org/XCKTW.MNSKG/proofs/v1/neumann_perimeter_bound_v1.pdf.ots",
+            "ots_sums_url": "https://mathpreprints.org/XCKTW.MNSKG/proofs/v1/SHA256SUMS.txt.ots",
+            "proof_doc_url": "https://mathpreprints.org/XCKTW.MNSKG/proofs/v1/TIMESTAMP_PROOF.md",
+            "github_timestamps_url": "https://github.com/david44hello/paper_neumann_perimeter_bound/tree/main/timestamps/v1",
+            "files": [
+              "SHA256SUMS.txt",
+              "SHA256SUMS.txt.ots",
+              "SHA256SUMS.txt.tsr",
+              "TIMESTAMP_PROOF.md",
+              "TIMESTAMP_PROOF.txt",
+              "neumann_perimeter_bound_v1.pdf.ots",
+              "neumann_perimeter_bound_v1.pdf.tsr"
+            ]
           }
         }
       ],
@@ -281,7 +627,23 @@
           "pdf_sha256": "e02a11f259e8fd95a40392d94fb8cca77ea95f2eba92b0b40828d9d7c6d74f56",
           "pdf_bytes": 775535,
           "proofs": {
-            "has_proofs": false
+            "has_proofs": true,
+            "sha256sums_url": "https://mathpreprints.org/VRCHH.LDBNV/proofs/v1/SHA256SUMS.txt",
+            "tsr_url": "https://mathpreprints.org/VRCHH.LDBNV/proofs/v1/marked_length_spectrum_finiteness_v1.pdf.tsr",
+            "tsr_sums_url": "https://mathpreprints.org/VRCHH.LDBNV/proofs/v1/SHA256SUMS.txt.tsr",
+            "ots_url": "https://mathpreprints.org/VRCHH.LDBNV/proofs/v1/marked_length_spectrum_finiteness_v1.pdf.ots",
+            "ots_sums_url": "https://mathpreprints.org/VRCHH.LDBNV/proofs/v1/SHA256SUMS.txt.ots",
+            "proof_doc_url": "https://mathpreprints.org/VRCHH.LDBNV/proofs/v1/TIMESTAMP_PROOF.md",
+            "github_timestamps_url": "https://github.com/david44hello/paper_marked_length_spectrum_finiteness/tree/main/timestamps/v1",
+            "files": [
+              "SHA256SUMS.txt",
+              "SHA256SUMS.txt.ots",
+              "SHA256SUMS.txt.tsr",
+              "TIMESTAMP_PROOF.md",
+              "TIMESTAMP_PROOF.txt",
+              "marked_length_spectrum_finiteness_v1.pdf.ots",
+              "marked_length_spectrum_finiteness_v1.pdf.tsr"
+            ]
           }
         }
       ],
@@ -48834,7 +49196,7 @@
           "date": "2026-12-30",
           "pdf_url": "https://mathpreprints.org/LGNTM.BGFFC/v3.pdf",
           "lean4": true,
-          "lean4_status": "verified",
+          "lean4_status": "partial",
           "lean4_url": "https://github.com/david44hello/paper_free-fermion-entanglement-two-balls/tree/v3",
           "note": "",
           "zenodo_record_id": "25811118",
@@ -48922,7 +49284,7 @@
           "date": "2026-12-25",
           "pdf_url": "https://zenodo.org/records/25634064/files/free_fermion_entanglement_v2.pdf",
           "lean4": true,
-          "lean4_status": "verified",
+          "lean4_status": "partial",
           "lean4_url": "https://github.com/david44hello/paper_free-fermion-entanglement-two-balls/tree/v2",
           "note": "",
           "zenodo_record_id": "25634064",
@@ -49128,16 +49490,16 @@
           "status": ""
         },
         "lean4": {
-          "status": "VERIFIED",
-          "verified": true,
-          "label": "Lean 4",
-          "summary": "Lean 4 verified (14 checked statements)",
+          "status": "PARTIAL",
+          "verified": false,
+          "label": "Lean 4 (partial)",
+          "summary": "Partial Lean 4 companion (selected steps; see paper footnote)",
           "url": "https://github.com/david44hello/paper_free-fermion-entanglement-two-balls"
         },
         "lean": {
-          "status": "VERIFIED",
-          "verified": true,
-          "label": "Lean 4 verified (14 checked statements)",
+          "status": "PARTIAL",
+          "verified": false,
+          "label": "Partial Lean 4 companion (selected steps; see paper footnote)",
           "url": "https://github.com/david44hello/paper_free-fermion-entanglement-two-balls"
         }
       }
@@ -57428,7 +57790,23 @@
           "pdf_sha256": "6fd27ff4e17d9e4bfca67a3e300866d3f5f5103f9db6ce23b7e5e84d3bcb74d7",
           "pdf_bytes": 499819,
           "proofs": {
-            "has_proofs": false
+            "has_proofs": true,
+            "sha256sums_url": "https://mathpreprints.org/MZVVV.PCZDB/proofs/v3/SHA256SUMS.txt",
+            "tsr_url": "https://mathpreprints.org/MZVVV.PCZDB/proofs/v3/strong_exchange_t_j_model_v3.pdf.tsr",
+            "tsr_sums_url": "https://mathpreprints.org/MZVVV.PCZDB/proofs/v3/SHA256SUMS.txt.tsr",
+            "ots_url": "https://mathpreprints.org/MZVVV.PCZDB/proofs/v3/strong_exchange_t_j_model_v3.pdf.ots",
+            "ots_sums_url": "https://mathpreprints.org/MZVVV.PCZDB/proofs/v3/SHA256SUMS.txt.ots",
+            "proof_doc_url": "https://mathpreprints.org/MZVVV.PCZDB/proofs/v3/TIMESTAMP_PROOF.md",
+            "github_timestamps_url": "https://github.com/david44hello/paper_strong-exchange-phase-separation-t-j-model/tree/main/timestamps/v3",
+            "files": [
+              "SHA256SUMS.txt",
+              "SHA256SUMS.txt.ots",
+              "SHA256SUMS.txt.tsr",
+              "TIMESTAMP_PROOF.md",
+              "TIMESTAMP_PROOF.txt",
+              "strong_exchange_t_j_model_v3.pdf.ots",
+              "strong_exchange_t_j_model_v3.pdf.tsr"
+            ]
           }
         },
         {
@@ -134211,7 +134589,23 @@
           "pdf_sha256": "76b68fd63cd042d726286821b8185a899ced240423456a890b62024c55fa5951",
           "pdf_bytes": 877286,
           "proofs": {
-            "has_proofs": false
+            "has_proofs": true,
+            "sha256sums_url": "https://mathpreprints.org/TUOBS.PIMAK/proofs/v3/SHA256SUMS.txt",
+            "tsr_url": "https://mathpreprints.org/TUOBS.PIMAK/proofs/v3/solvable_base_change_normality_barrier_v3.pdf.tsr",
+            "tsr_sums_url": "https://mathpreprints.org/TUOBS.PIMAK/proofs/v3/SHA256SUMS.txt.tsr",
+            "ots_url": "https://mathpreprints.org/TUOBS.PIMAK/proofs/v3/solvable_base_change_normality_barrier_v3.pdf.ots",
+            "ots_sums_url": "https://mathpreprints.org/TUOBS.PIMAK/proofs/v3/SHA256SUMS.txt.ots",
+            "proof_doc_url": "https://mathpreprints.org/TUOBS.PIMAK/proofs/v3/TIMESTAMP_PROOF.md",
+            "github_timestamps_url": "https://github.com/david44hello/paper_solvable-base-change-normality-barrier/tree/main/timestamps/v3",
+            "files": [
+              "SHA256SUMS.txt",
+              "SHA256SUMS.txt.ots",
+              "SHA256SUMS.txt.tsr",
+              "TIMESTAMP_PROOF.md",
+              "TIMESTAMP_PROOF.txt",
+              "solvable_base_change_normality_barrier_v3.pdf.ots",
+              "solvable_base_change_normality_barrier_v3.pdf.tsr"
+            ]
           }
         },
         {
@@ -134823,7 +135217,23 @@
           "pdf_sha256": "2c48dbaee34fb9ba3d21d9c770877494bb4cb90f4b72d8fd87355ee1514f7480",
           "pdf_bytes": 1003082,
           "proofs": {
-            "has_proofs": false
+            "has_proofs": true,
+            "sha256sums_url": "https://mathpreprints.org/DYBRE.FICML/proofs/v3/SHA256SUMS.txt",
+            "tsr_url": "https://mathpreprints.org/DYBRE.FICML/proofs/v3/solvable_artin_holomorphy_v3.pdf.tsr",
+            "tsr_sums_url": "https://mathpreprints.org/DYBRE.FICML/proofs/v3/SHA256SUMS.txt.tsr",
+            "ots_url": "https://mathpreprints.org/DYBRE.FICML/proofs/v3/solvable_artin_holomorphy_v3.pdf.ots",
+            "ots_sums_url": "https://mathpreprints.org/DYBRE.FICML/proofs/v3/SHA256SUMS.txt.ots",
+            "proof_doc_url": "https://mathpreprints.org/DYBRE.FICML/proofs/v3/TIMESTAMP_PROOF.md",
+            "github_timestamps_url": "https://github.com/david44hello/paper_finite-group-artin-holomorphy/tree/main/timestamps/v3",
+            "files": [
+              "SHA256SUMS.txt",
+              "SHA256SUMS.txt.ots",
+              "SHA256SUMS.txt.tsr",
+              "TIMESTAMP_PROOF.md",
+              "TIMESTAMP_PROOF.txt",
+              "solvable_artin_holomorphy_v3.pdf.ots",
+              "solvable_artin_holomorphy_v3.pdf.tsr"
+            ]
           }
         },
         {
@@ -149694,7 +150104,23 @@
           "pdf_sha256": "9238219beebb77ef73a0a9062ddc91641bee9025a7910b100fdd501ad2a2dcf6",
           "pdf_bytes": 1078637,
           "proofs": {
-            "has_proofs": false
+            "has_proofs": true,
+            "sha256sums_url": "https://mathpreprints.org/IYIMF.ADGMX/proofs/v3/SHA256SUMS.txt",
+            "tsr_url": "https://mathpreprints.org/IYIMF.ADGMX/proofs/v3/subexponential_unit_equations_v3.pdf.tsr",
+            "tsr_sums_url": "https://mathpreprints.org/IYIMF.ADGMX/proofs/v3/SHA256SUMS.txt.tsr",
+            "ots_url": "https://mathpreprints.org/IYIMF.ADGMX/proofs/v3/subexponential_unit_equations_v3.pdf.ots",
+            "ots_sums_url": "https://mathpreprints.org/IYIMF.ADGMX/proofs/v3/SHA256SUMS.txt.ots",
+            "proof_doc_url": "https://mathpreprints.org/IYIMF.ADGMX/proofs/v3/TIMESTAMP_PROOF.md",
+            "github_timestamps_url": "https://github.com/david44hello/paper_subexponential-unit-equations-toric-mordell-lang/tree/main/timestamps/v3",
+            "files": [
+              "SHA256SUMS.txt",
+              "SHA256SUMS.txt.ots",
+              "SHA256SUMS.txt.tsr",
+              "TIMESTAMP_PROOF.md",
+              "TIMESTAMP_PROOF.txt",
+              "subexponential_unit_equations_v3.pdf.ots",
+              "subexponential_unit_equations_v3.pdf.tsr"
+            ]
           }
         },
         {
@@ -151911,7 +152337,23 @@
           "pdf_sha256": "6cc2a30b5763176c35127d2473c7e0685711a04261a5c5fb0f623f0ac08daf13",
           "pdf_bytes": 789014,
           "proofs": {
-            "has_proofs": false
+            "has_proofs": true,
+            "sha256sums_url": "https://mathpreprints.org/DCTIH.OSUZL/proofs/v3/SHA256SUMS.txt",
+            "tsr_url": "https://mathpreprints.org/DCTIH.OSUZL/proofs/v3/rohrlich_density_question_v3.pdf.tsr",
+            "tsr_sums_url": "https://mathpreprints.org/DCTIH.OSUZL/proofs/v3/SHA256SUMS.txt.tsr",
+            "ots_url": "https://mathpreprints.org/DCTIH.OSUZL/proofs/v3/rohrlich_density_question_v3.pdf.ots",
+            "ots_sums_url": "https://mathpreprints.org/DCTIH.OSUZL/proofs/v3/SHA256SUMS.txt.ots",
+            "proof_doc_url": "https://mathpreprints.org/DCTIH.OSUZL/proofs/v3/TIMESTAMP_PROOF.md",
+            "github_timestamps_url": "https://github.com/david44hello/paper_rohrlich-2013-density-question/tree/main/timestamps/v3",
+            "files": [
+              "SHA256SUMS.txt",
+              "SHA256SUMS.txt.ots",
+              "SHA256SUMS.txt.tsr",
+              "TIMESTAMP_PROOF.md",
+              "TIMESTAMP_PROOF.txt",
+              "rohrlich_density_question_v3.pdf.ots",
+              "rohrlich_density_question_v3.pdf.tsr"
+            ]
           }
         },
         {
