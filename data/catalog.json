@@ -1,7 +1,7 @@
 {
   "site_name": "MathPreprints",
   "domain": "mathpreprints.org",
-  "generated_utc": "2026-12-30T12:43:05Z",
+  "generated_utc": "2026-12-30T12:47:23Z",
   "users": [
     {
       "username": "davegoel",
@@ -55620,17 +55620,105 @@
         }
       ],
       "orcid": "0009-0008-7568-1943",
-      "title": "Fixed-Volume Shapes Minimizing the Sum of the First N Dirichlet Eigenvalues Converge to a Ball as N Grows",
-      "abstract": "Let d ≥ 2 and γ ≥ 1. We prove that open sets Ω ⊂ ℝ^d of volume one that maximize the Riesz mean Tr(-Δ_Ω - λ)_-^γ = Σ_i (λ - λ_i(Ω))_+^γ of the eigenvalues λ_i(Ω) of the Dirichlet Laplacian converge to a ball as λ → ∞, in measure and up to translations. The same is true for sets that are maximizing up to an error o(λ^(γ+(d-1)/2)). This was known for convex sets and for disjoint unions of convex sets, and it was an open question for general open sets. The sets of volume one that minimize the sum of the first j eigenvalues converge to a ball in the same sense, as j → ∞. For all open sets of finite measure and λ ≥ |Ω|^(-2/d) we prove the inequality of Berezin, Li and Yau with a remainder of the optimal order λ^(γ+(d-1)/2) |Ω|^(1-1/d). This was known for γ ≥ 3/2, and it was an open question for 1 ≤ γ < 3/2. We also find two terms of the asymptotics of the supremum. The second one is a constant times the surface of the ball. For γ ≥ 3/2 the constant is the one in Weyl's law, and for 1 ≤ γ < 3/2 it is given by a cell problem. The remainder is proved also for the sum of the first j eigenvalues, and the two terms for its infimum. For the proof we write the difference to the first term of Weyl's law as the integral of a nonnegative function. For sequences with bounded surface-scaled excess, the corresponding rescaled measures have subsequential vague limits. Each such limit is at least a constant times the perimeter measure of the limiting set.",
+      "title": "Frank and Larson's (2025) Conjecture Holds for Dirichlet Eigenvalue Sums: Optimal Shapes Converge to a Ball",
+      "abstract": "Which open sets of volume one in ℝ^d, d ≥ 2, minimize the sum of the first j eigenvalues of the Dirichlet Laplacian? For j = 1 it is the ball, but for infinitely many j the ball loses. We prove that the best shapes become round again: as j → ∞, minimizing open sets converge to a ball, in measure and up to translations, and so do open sets that are minimizing up to an error smaller than the second term. The same holds at high energy for the sets that maximize a Riesz mean of the eigenvalues, for every order γ ≥ 1. This proves, for these orders, a conjecture of Frank and Larson, previously known only among convex sets and among disjoint unions of convex sets. The second term of the optimal value contains the surface area of the ball, with a constant that we identify for γ ≥ 3/2. For 1 ≤ γ < 3/2, and hence also for the sums, its value remains open. For all open sets of finite measure we also prove the inequality of Berezin, Li and Yau with a remainder of the optimal order in terms of the volume, which was an open question for 1 ≤ γ < 3/2.",
       "category": "Mathematics",
       "discipline": "Mathematics",
-      "latest_version": "MV2",
-      "version_count": 2,
+      "latest_version": "MV3",
+      "version_count": 3,
       "first_date": "2026-12-24T04:36:45Z",
-      "latest_date": "2026-12-24T10:46:43Z",
+      "latest_date": "2026-12-30T12:41:24Z",
       "published_date": "2026-12-24",
-      "pdf_url": "https://mathpreprints.org/ZJPLC.FHQNB/v2.pdf",
+      "pdf_url": "https://mathpreprints.org/ZJPLC.FHQNB/v3.pdf",
       "versions": [
+        {
+          "orig_version": "v3",
+          "version": "MV3",
+          "earliest_utc": "2026-12-30 12:41 UTC",
+          "earliest_utc_iso": "2026-12-30T12:41:24Z",
+          "earliest_source": "GitHub",
+          "date": "2026-12-30",
+          "pdf_url": "https://mathpreprints.org/ZJPLC.FHQNB/v3.pdf",
+          "lean4": true,
+          "lean4_status": "verified",
+          "lean4_url": "https://github.com/david44hello/paper_dirichlet-optimal-shapes-converge-to-ball/tree/v3",
+          "note": "",
+          "zenodo_record_id": "25791094",
+          "zenodo_url": "https://zenodo.org/records/25791094",
+          "github_tag": "v3",
+          "github_tag_url": "https://github.com/david44hello/paper_dirichlet-optimal-shapes-converge-to-ball/tree/v3",
+          "hexagon_status": "QUEUED",
+          "palomar_id": "PALOMAR-2026-12-24-000295",
+          "platforms": {
+            "mathfolio": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://mathpreprints.org/ZJPLC.FHQNB/mv3/",
+              "utc": "2026-12-30 12:45 UTC",
+              "has_pdf": true
+            },
+            "github": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://github.com/david44hello/paper_dirichlet-optimal-shapes-converge-to-ball/tree/v3",
+              "tag": "v3",
+              "utc": "2026-12-30 12:41 UTC"
+            },
+            "zenodo": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://zenodo.org/records/25791094",
+              "record_id": "25791094",
+              "doi": "10.5281/zenodo.25791094",
+              "version": "v3",
+              "utc": "2026-12-30 12:45 UTC"
+            },
+            "hexagon": {
+              "present": false,
+              "status": "QUEUED",
+              "url": "https://hexagonmath.org/2612.07153",
+              "id": "2612.07153",
+              "version": "",
+              "utc": ""
+            },
+            "palomar": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://palomar-registry.org/entry?id=PALOMAR-2026-12-24-000295",
+              "id": "PALOMAR-2026-12-24-000295",
+              "utc": ""
+            }
+          },
+          "version_slug": "mv3",
+          "authors": [
+            {
+              "name": "Dave Goel",
+              "orcid": "0009-0008-7568-1943",
+              "handle": "davegoel"
+            }
+          ],
+          "pdf_sha256": "0c270fb5b7b4fd1c3ff3121bdf39eb985c52739e59fdb3fcb569c46a70458630",
+          "pdf_bytes": 1367408,
+          "proofs": {
+            "has_proofs": true,
+            "sha256sums_url": "https://mathpreprints.org/ZJPLC.FHQNB/proofs/v3/SHA256SUMS.txt",
+            "tsr_url": "https://mathpreprints.org/ZJPLC.FHQNB/proofs/v3/dirichlet_optimal_shapes_converge_to_ball_v3.pdf.tsr",
+            "tsr_sums_url": "https://mathpreprints.org/ZJPLC.FHQNB/proofs/v3/SHA256SUMS.txt.tsr",
+            "ots_url": "https://mathpreprints.org/ZJPLC.FHQNB/proofs/v3/dirichlet_optimal_shapes_converge_to_ball_v3.pdf.ots",
+            "ots_sums_url": "https://mathpreprints.org/ZJPLC.FHQNB/proofs/v3/SHA256SUMS.txt.ots",
+            "proof_doc_url": "https://mathpreprints.org/ZJPLC.FHQNB/proofs/v3/TIMESTAMP_PROOF.md",
+            "github_timestamps_url": "https://github.com/david44hello/paper_dirichlet-optimal-shapes-converge-to-ball/tree/main/timestamps/v3",
+            "files": [
+              "SHA256SUMS.txt",
+              "SHA256SUMS.txt.ots",
+              "SHA256SUMS.txt.tsr",
+              "TIMESTAMP_PROOF.md",
+              "TIMESTAMP_PROOF.txt",
+              "dirichlet_optimal_shapes_converge_to_ball_v3.pdf.ots",
+              "dirichlet_optimal_shapes_converge_to_ball_v3.pdf.tsr"
+            ]
+          }
+        },
         {
           "orig_version": "v2",
           "version": "MV2",
@@ -55638,7 +55726,7 @@
           "earliest_utc_iso": "2026-12-24T10:46:43Z",
           "earliest_source": "GitHub",
           "date": "2026-12-24",
-          "pdf_url": "https://mathpreprints.org/ZJPLC.FHQNB/v2.pdf",
+          "pdf_url": "https://zenodo.org/records/25597461/files/dirichlet_optimal_shapes_converge_to_ball_v2.pdf",
           "lean4": true,
           "lean4_status": "verified",
           "lean4_url": "https://github.com/david44hello/paper_dirichlet-optimal-shapes-converge-to-ball/tree/v2",
@@ -55648,7 +55736,7 @@
           "github_tag": "v2",
           "github_tag_url": "https://github.com/david44hello/paper_dirichlet-optimal-shapes-converge-to-ball/tree/v2",
           "hexagon_status": "LIVE",
-          "palomar_id": "PALOMAR-2026-12-24-000295",
+          "palomar_id": "",
           "platforms": {
             "mathfolio": {
               "present": true,
@@ -55682,10 +55770,10 @@
               "utc": "2026-12-24 11:29 UTC"
             },
             "palomar": {
-              "present": true,
-              "status": "LIVE",
-              "url": "https://palomar-registry.org/entry?id=PALOMAR-2026-12-24-000295",
-              "id": "PALOMAR-2026-12-24-000295",
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
               "utc": ""
             }
           },
@@ -55726,7 +55814,7 @@
           "earliest_utc_iso": "2026-12-24T04:36:45Z",
           "earliest_source": "GitHub",
           "date": "2026-12-24",
-          "pdf_url": "https://zenodo.org/records/25588727/files/dirichlet_optimal_shapes_converge_to_ball_v1.pdf",
+          "pdf_url": "https://mathpreprints.org/ZJPLC.FHQNB/v1.pdf",
           "lean4": false,
           "lean4_status": "none",
           "lean4_url": "",
@@ -55810,24 +55898,24 @@
       ],
       "mirrors": {
         "master": {
-          "version": "MV2",
+          "version": "MV3",
           "url": "https://mathfolio.org/ZJPLC.FHQNB",
           "status": "Master",
-          "pdf_url": "https://mathpreprints.org/ZJPLC.FHQNB/v2.pdf"
+          "pdf_url": "https://mathpreprints.org/ZJPLC.FHQNB/v3.pdf"
         },
         "zenodo": {
-          "version": "MV2",
+          "version": "MV3",
           "doi": "10.5281/zenodo.25588726",
-          "record_id": "25597461",
+          "record_id": "25791094",
           "url": "https://doi.org/10.5281/zenodo.25588726",
-          "status": "Live (MV2)"
+          "status": "Live (MV3)"
         },
         "github": {
           "repo": "david44hello/paper_dirichlet-optimal-shapes-converge-to-ball",
-          "version": "MV2",
-          "tag": "v2",
+          "version": "MV3",
+          "tag": "v3",
           "url": "https://github.com/david44hello/paper_dirichlet-optimal-shapes-converge-to-ball",
-          "status": "Live (MV2)"
+          "status": "Live (MV3)"
         },
         "hexagon": {
           "id": "2612.07153",
@@ -159638,16 +159726,88 @@
       ],
       "orcid": "0009-0008-7568-1943",
       "title": "The Boyle–Handelman (1991) Spectral Conjecture Is True, and Its Trace Scaling Exponent Equals 1",
-      "abstract": "We prove the Boyle–Handelman (1991) spectral conjecture. Over every dense unital subring of the real numbers, a finite tuple of nonzero complex numbers is the nonzero spectrum of a primitive nonnegative matrix if and only if it satisfies the Perron, coefficients, and trace conditions; together with the Kim–Ormes–Roush theorem for the integers, this completes the conjecture for all unital subrings of the real numbers. Our proof is short, elementary, and division-free, yielding a direct new proof of Boyle and Handelman's real theorem alongside complete characterizations for irreducible periodic, nonnegative, and all-dimension realizations. Upgrading the construction gives an explicit polynomial dimension bound across all dense unital subrings and vanishing-trace patterns, exponentially improving Laffey's bound and matching the Johnson–Loewy–London lower bound to pin the universal trace scaling exponent to 1.",
+      "abstract": "We prove the Boyle–Handelman (1991) spectral conjecture. Over every dense unital subring of the real numbers, a nonempty finite tuple of k nonzero complex numbers is the nonzero spectrum of a primitive nonnegative matrix if and only if it satisfies the Perron, coefficients, and trace conditions; together with the Kim–Ormes–Roush theorem for the integers, this completes the conjecture for all unital subrings of the real numbers. Our proof is short, elementary, and division-free, yielding a direct new proof of Boyle and Handelman's real theorem alongside complete characterizations for irreducible periodic and nonnegative realizations, and realization in every dimension above any realizing dimension. For k ≥ 2, upgrading the construction gives an explicit polynomial dimension bound across all dense unital subrings and admissible vanishing-trace patterns, exponentially improving Laffey's bound and matching the Johnson–Loewy–London lower bound to pin the universal trace scaling exponent to 1 (for k ≥ 3).",
       "category": "math.DS — Dynamical Systems",
       "discipline": "Mathematics",
-      "latest_version": "MV4",
-      "version_count": 4,
+      "latest_version": "MV5",
+      "version_count": 5,
       "first_date": "2026-12-08T10:13:45Z",
-      "latest_date": "2026-12-23T13:46:59Z",
+      "latest_date": "2026-12-30T12:41:53Z",
       "published_date": "2026-12-08",
-      "pdf_url": "https://mathpreprints.org/BNENZ.SPMQX/v4.pdf",
+      "pdf_url": "https://mathpreprints.org/BNENZ.SPMQX/v5.pdf",
       "versions": [
+        {
+          "orig_version": "v5",
+          "version": "MV5",
+          "earliest_utc": "2026-12-30 12:41 UTC",
+          "earliest_utc_iso": "2026-12-30T12:41:53Z",
+          "earliest_source": "GitHub",
+          "date": "2026-12-30",
+          "pdf_url": "https://mathpreprints.org/BNENZ.SPMQX/v5.pdf",
+          "lean4": true,
+          "lean4_status": "verified",
+          "lean4_url": "https://github.com/david44hello/paper_boyle-handelman-spectral-conjecture/tree/v5",
+          "note": "",
+          "zenodo_record_id": "25791044",
+          "zenodo_url": "https://zenodo.org/records/25791044",
+          "github_tag": "v5",
+          "github_tag_url": "https://github.com/david44hello/paper_boyle-handelman-spectral-conjecture/tree/v5",
+          "hexagon_status": "QUEUED",
+          "palomar_id": "",
+          "platforms": {
+            "mathfolio": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://mathpreprints.org/BNENZ.SPMQX/mv5/",
+              "utc": "2026-12-30 12:45 UTC",
+              "has_pdf": true
+            },
+            "github": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://github.com/david44hello/paper_boyle-handelman-spectral-conjecture/tree/v5",
+              "tag": "v5",
+              "utc": "2026-12-30 12:41 UTC"
+            },
+            "zenodo": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://zenodo.org/records/25791044",
+              "record_id": "25791044",
+              "doi": "10.5281/zenodo.25791044",
+              "version": "v5",
+              "utc": "2026-12-30 12:45 UTC"
+            },
+            "hexagon": {
+              "present": false,
+              "status": "QUEUED",
+              "url": "https://hexagonmath.org/2612.00795",
+              "id": "2612.00795",
+              "version": "",
+              "utc": ""
+            },
+            "palomar": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "utc": ""
+            }
+          },
+          "version_slug": "mv5",
+          "authors": [
+            {
+              "name": "Dave Goel",
+              "orcid": "0009-0008-7568-1943",
+              "handle": "davegoel"
+            }
+          ],
+          "pdf_sha256": "16caedaa899e482c0cc4b77ef0a58b7c8e3d33ad50537a068099fe1972330f44",
+          "pdf_bytes": 704402,
+          "proofs": {
+            "has_proofs": false
+          }
+        },
         {
           "orig_version": "v4",
           "version": "MV4",
@@ -159655,7 +159815,7 @@
           "earliest_utc_iso": "2026-12-23T13:46:59Z",
           "earliest_source": "GitHub",
           "date": "2026-12-23",
-          "pdf_url": "https://mathpreprints.org/BNENZ.SPMQX/v4.pdf",
+          "pdf_url": "https://zenodo.org/records/25568341/files/Goel_boyle_handelman_spectral_conjecture_v4.pdf",
           "lean4": true,
           "lean4_status": "verified",
           "lean4_url": "https://github.com/david44hello/paper_boyle-handelman-spectral-conjecture/tree/v4",
@@ -159903,7 +160063,7 @@
           "earliest_utc_iso": "2026-12-08T10:13:45Z",
           "earliest_source": "Zenodo",
           "date": "2026-12-08",
-          "pdf_url": "https://zenodo.org/records/24970197/files/Goel_boyle_handelman_spectral_conjecture.pdf",
+          "pdf_url": "https://mathpreprints.org/BNENZ.SPMQX/v1.15.pdf",
           "lean4": false,
           "lean4_status": "none",
           "lean4_url": "",
@@ -159971,24 +160131,24 @@
       ],
       "mirrors": {
         "master": {
-          "version": "MV4",
+          "version": "MV5",
           "url": "https://mathfolio.org/BNENZ.SPMQX",
           "status": "Master",
-          "pdf_url": "https://mathpreprints.org/BNENZ.SPMQX/v4.pdf"
+          "pdf_url": "https://mathpreprints.org/BNENZ.SPMQX/v5.pdf"
         },
         "zenodo": {
-          "version": "MV4",
+          "version": "MV5",
           "doi": "10.5281/zenodo.24970196",
-          "record_id": "25568341",
+          "record_id": "25791044",
           "url": "https://doi.org/10.5281/zenodo.24970196",
-          "status": "Live (MV4)"
+          "status": "Live (MV5)"
         },
         "github": {
           "repo": "david44hello/paper_boyle-handelman-spectral-conjecture",
-          "version": "MV4",
-          "tag": "v4",
+          "version": "MV5",
+          "tag": "v5",
           "url": "https://github.com/david44hello/paper_boyle-handelman-spectral-conjecture",
-          "status": "Live (MV4)"
+          "status": "Live (MV5)"
         },
         "hexagon": {
           "id": "2612.00795",
