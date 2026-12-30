@@ -11,7 +11,7 @@ Timestamp Status at a Glance
 - Proof Package Generated: 2026-12-30 04:45:13 UTC
 - Manifest (SHA256SUMS.txt) SHA-256: ca15205667ae361269d7d608fd4276154453f8fd9774a07064e071c5e04bfbf8
 - RFC 3161 Trusted Timestamp (Instant UTC): VERIFIED — 2026-12-30 04:45:07 UTC (signed by DigiCert, serial 0xE4117CA9FF0E68440C771FD3575C8A7D; verified locally with OpenSSL against system CA root bundle)
-- OpenTimestamps (Bitcoin Blockchain): Pending Bitcoin confirmation — submitted 2026-12-30 04:45 UTC (4 public Bitcoin calendar(s) committed; Bitcoin block inclusion typically completes in 1–2 hours; not yet Bitcoin-confirmed)
+- OpenTimestamps (Bitcoin Blockchain): Confirmed in Bitcoin block #982263 at 2026-12-30 05:11:30 UTC (block hash 000000000000000000016bf52d510fe011a5e615a5f2f36e427dbcb82baafeea; cryptographically verified merkle root)
 
 Certified Files & Exact SHA-256 Fingerprints
 --------------------------------------------
@@ -24,8 +24,8 @@ Cryptographic Proof Files in This Folder
 ----------------------------------------
 - RFC 3161 (.tsr): SHA256SUMS.txt.tsr certifies SHA256SUMS.txt (SHA-256 ca15205667ae361269d7d608fd4276154453f8fd9774a07064e071c5e04bfbf8) at 2026-12-30 04:45:07 UTC via DigiCert (http://timestamp.digicert.com), status: VERIFIED.
 - RFC 3161 (.tsr): carlsson_rank_bound_transgressive_generators_v1.pdf.tsr certifies carlsson_rank_bound_transgressive_generators_v1.pdf (SHA-256 d462ef1c20a1ebddd2a1d767dc134b901c0c891e4a880dbd736069e0ed33df49) at 2026-12-30 04:45:07 UTC via DigiCert (http://timestamp.digicert.com), status: VERIFIED.
-- OpenTimestamps (.ots): SHA256SUMS.txt.ots certifies SHA256SUMS.txt (SHA-256 ca15205667ae361269d7d608fd4276154453f8fd9774a07064e071c5e04bfbf8) — Pending Bitcoin confirmation — submitted 2026-12-30 04:45 UTC (calendars: https://alice.btc.calendar.opentimestamps.org, https://bob.btc.calendar.opentimestamps.org, https://btc.calendar.catallaxy.com, https://finney.calendar.eternitywall.com).
-- OpenTimestamps (.ots): carlsson_rank_bound_transgressive_generators_v1.pdf.ots certifies carlsson_rank_bound_transgressive_generators_v1.pdf (SHA-256 d462ef1c20a1ebddd2a1d767dc134b901c0c891e4a880dbd736069e0ed33df49) — Pending Bitcoin confirmation — submitted 2026-12-30 04:45 UTC (calendars: https://alice.btc.calendar.opentimestamps.org, https://bob.btc.calendar.opentimestamps.org, https://btc.calendar.catallaxy.com, https://finney.calendar.eternitywall.com).
+- OpenTimestamps (.ots): SHA256SUMS.txt.ots certifies SHA256SUMS.txt (SHA-256 ca15205667ae361269d7d608fd4276154453f8fd9774a07064e071c5e04bfbf8) — Confirmed in Bitcoin block #982263 at 2026-12-30 05:11:30 UTC (block 000000000000000000016bf52d510fe011a5e615a5f2f36e427dbcb82baafeea).
+- OpenTimestamps (.ots): carlsson_rank_bound_transgressive_generators_v1.pdf.ots certifies carlsson_rank_bound_transgressive_generators_v1.pdf (SHA-256 d462ef1c20a1ebddd2a1d767dc134b901c0c891e4a880dbd736069e0ed33df49) — Confirmed in Bitcoin block #982263 at 2026-12-30 05:11:30 UTC (block 000000000000000000016bf52d510fe011a5e615a5f2f36e427dbcb82baafeea).
 
 Public Links & Third-Party Web Archives
 ---------------------------------------
