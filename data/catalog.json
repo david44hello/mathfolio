@@ -1,7 +1,7 @@
 {
   "site_name": "MathPreprints",
   "domain": "mathpreprints.org",
-  "generated_utc": "2026-12-30T03:12:00Z",
+  "generated_utc": "2026-12-30T03:28:36Z",
   "users": [
     {
       "username": "davegoel",
@@ -9,7 +9,7 @@
       "orcid": "0009-0008-7568-1943",
       "affiliation": "Independent",
       "hosting_mode": "hosted",
-      "paper_count": 662,
+      "paper_count": 664,
       "profile_path": "/u/davegoel/",
       "scholar_url": "https://scholar.google.com/citations?user=9O2t-MoAAAAJ",
       "arxiv_url": "https://arxiv.org/a/goel_d_2.html",
@@ -37,8 +37,322 @@
       "external_works": []
     }
   ],
-  "paper_count": 662,
+  "paper_count": 664,
   "papers": [
+    {
+      "master_id": "LFWCG.ZVZKK",
+      "user": "davegoel",
+      "lifecycle_state": "ACTIVE",
+      "author": "Dave Goel",
+      "authors": [
+        {
+          "name": "Dave Goel",
+          "orcid": "0009-0008-7568-1943",
+          "handle": "davegoel"
+        }
+      ],
+      "orcid": "0009-0008-7568-1943",
+      "title": "A Planet's Gravity Field Sets an Exact Floor for the Stress Inside It, Whatever Its Material Law",
+      "abstract": "Spacecraft measure the gravity field of a planet from outside, but infinitely many interiors fit the same field, and the material law of rock or ice at depth is not known. We prove exact three-dimensional inequalities for the interior that hold for every material law. The first group concerns static equilibrium linearized around a given layered spherical reference planet, with density anomalies of any form. Every gravity harmonic of degree at least two that differs from the first-order response of a fluid planet to rotation and tides forces a definite amount of deviatoric stress, on solid regions of any shape. On spherical shells the bound for finitely many harmonics is the exact infimum, if the reference density is twice continuously differentiable in each layer and no limit is set on the density anomaly or the topography. Surface topography needs stress in a spherical shell even when it leaves no trace in the gravity field, if no external force acts in the same harmonic, the interfaces of the reference planet are not deflected, and the density anomaly is bounded in $L^s$ for some $s>1$; for $s=1$ this fails. A strength limit bounds how deep the top of the stressed region can lie. The second group needs no linearization. We split the gravitational self-energy of any bounded density exactly and bound it sharply from below by mass, radius and moment of inertia. For a body in static equilibrium that rotates about a principal axis, this bounds the mean pressure from below without an equation of state. We apply the bounds to spacecraft data for eight bodies, with gravity coefficients reduced in magnitude by three standard deviations and fixed reference models. If no deviatoric stress is carried below the outer solid shell, the linearized bounds require a root-mean-square von Mises stress of at least 7.73 MPa in the shell of Mars, 2.83 MPa in Earth, 2.49 MPa in Venus, 1.10 MPa in the Moon, and 4.58 kPa in a 30 km thick ice shell of Enceladus. For the seismic reference model of Earth without its ocean, the pressure bound gives 75.93 GPa; the mean pressure of that model is 76.63 GPa. This work was done with the assistance of AI tools under the author's supervision...",
+      "category": "Planetary Geophysics / Continuum Mechanics / Newtonian Potential Theory / Mathematical Physics",
+      "discipline": "Physics & Science",
+      "latest_version": "MV1",
+      "version_count": 1,
+      "first_date": "2026-12-30T03:20:22Z",
+      "latest_date": "2026-12-30T03:20:22Z",
+      "published_date": "2026-12-30",
+      "pdf_url": "https://mathpreprints.org/LFWCG.ZVZKK/v1.pdf",
+      "versions": [
+        {
+          "orig_version": "v1",
+          "version": "MV1",
+          "earliest_utc": "2026-12-30 03:20 UTC",
+          "earliest_utc_iso": "2026-12-30T03:20:22Z",
+          "earliest_source": "GitHub",
+          "date": "2026-12-30",
+          "pdf_url": "https://mathpreprints.org/LFWCG.ZVZKK/v1.pdf",
+          "lean4": false,
+          "lean4_status": "none",
+          "lean4_url": "",
+          "note": "",
+          "zenodo_record_id": "25774421",
+          "zenodo_url": "https://zenodo.org/records/25774421",
+          "github_tag": "v1",
+          "github_tag_url": "https://github.com/david44hello/paper_planetary_stress_laws/tree/v1",
+          "hexagon_status": "NONE",
+          "palomar_id": "",
+          "platforms": {
+            "mathfolio": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://mathpreprints.org/LFWCG.ZVZKK/mv1/",
+              "utc": "2026-12-30 03:28 UTC",
+              "has_pdf": true
+            },
+            "github": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://github.com/david44hello/paper_planetary_stress_laws/tree/v1",
+              "tag": "v1",
+              "utc": "2026-12-30 03:20 UTC"
+            },
+            "zenodo": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://zenodo.org/records/25774421",
+              "record_id": "25774421",
+              "doi": "10.5281/zenodo.25774421",
+              "version": "v1",
+              "utc": "2026-12-30 03:25 UTC"
+            },
+            "hexagon": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "version": "",
+              "utc": ""
+            },
+            "palomar": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "utc": ""
+            }
+          },
+          "version_slug": "mv1",
+          "authors": [
+            {
+              "name": "Dave Goel",
+              "orcid": "0009-0008-7568-1943",
+              "handle": "davegoel"
+            }
+          ],
+          "pdf_sha256": "3efde2721cb66d4e94133ea76601f0a77d7b82a20c6b2a5bc6be389a99bd930d",
+          "pdf_bytes": 896177,
+          "proofs": {
+            "has_proofs": true,
+            "sha256sums_url": "https://mathpreprints.org/LFWCG.ZVZKK/proofs/v1/SHA256SUMS.txt",
+            "tsr_url": "https://mathpreprints.org/LFWCG.ZVZKK/proofs/v1/planetary_stress_laws_v1.pdf.tsr",
+            "tsr_sums_url": "https://mathpreprints.org/LFWCG.ZVZKK/proofs/v1/SHA256SUMS.txt.tsr",
+            "ots_url": "https://mathpreprints.org/LFWCG.ZVZKK/proofs/v1/planetary_stress_laws_v1.pdf.ots",
+            "ots_sums_url": "https://mathpreprints.org/LFWCG.ZVZKK/proofs/v1/SHA256SUMS.txt.ots",
+            "proof_doc_url": "https://mathpreprints.org/LFWCG.ZVZKK/proofs/v1/TIMESTAMP_PROOF.md",
+            "github_timestamps_url": "https://github.com/david44hello/paper_planetary_stress_laws/tree/main/timestamps/v1",
+            "files": [
+              "SHA256SUMS.txt",
+              "SHA256SUMS.txt.ots",
+              "SHA256SUMS.txt.tsr",
+              "TIMESTAMP_PROOF.md",
+              "TIMESTAMP_PROOF.txt",
+              "planetary_stress_laws_v1.pdf.ots",
+              "planetary_stress_laws_v1.pdf.tsr"
+            ]
+          }
+        }
+      ],
+      "mirrors": {
+        "master": {
+          "version": "MV1",
+          "url": "https://mathfolio.org/LFWCG.ZVZKK",
+          "status": "Master",
+          "pdf_url": "https://mathpreprints.org/LFWCG.ZVZKK/v1.pdf"
+        },
+        "zenodo": {
+          "version": "MV1",
+          "doi": "10.5281/zenodo.25774420",
+          "record_id": "25774421",
+          "url": "https://doi.org/10.5281/zenodo.25774420",
+          "status": "Live (MV1)"
+        },
+        "github": {
+          "repo": "david44hello/paper_planetary_stress_laws",
+          "version": "MV1",
+          "tag": "v1",
+          "url": "https://github.com/david44hello/paper_planetary_stress_laws",
+          "status": "Live (MV1)"
+        },
+        "hexagon": {
+          "id": "",
+          "version": "",
+          "url": "",
+          "status": "Not on Hexagon"
+        },
+        "palomar": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "arxiv": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "lean4": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "summary": "",
+          "url": ""
+        },
+        "lean": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "url": ""
+        }
+      }
+    },
+    {
+      "master_id": "TPHMK.HCLNJ",
+      "user": "davegoel",
+      "lifecycle_state": "ACTIVE",
+      "author": "Dave Goel",
+      "authors": [
+        {
+          "name": "Dave Goel",
+          "orcid": "0009-0008-7568-1943",
+          "handle": "davegoel"
+        }
+      ],
+      "orcid": "0009-0008-7568-1943",
+      "title": "At High Density, the Torquato–Stillinger (2008) 4D Gaussian Crystallization Conjecture Holds Across Selected Multi-Period, Planar, and Varying Bravais-Layer Classes",
+      "abstract": "Torquato and Stillinger (2008) conjectured that the four-dimensional checkerboard root lattice D4 minimizes the Gaussian core energy at every density among all locally finite point configurations, a conjecture established for full-rank lattices by Luo and Wei (2026) and at low density in earlier work (2026). Building on the Fourier-gap reduction and one-ball rigidity framework of our companion paper (2026), we prove high-density Gaussian optimality of D4 (equivalently, small positive Gaussian rate a at centered density 1/2, with periodic uniqueness and small arbitrary nonperiodic site displacements) and exact unit-Fourier-gap rigidity across three broad non-lattice regimes. First, we establish rigidity and high-density optimality for small periodic motifs of up to seven translates of any full-rank lattice, for configurations with three independent periods spanning covolume up to 6 (with a positive margin for the Gaussian comparison), for configurations with two independent periods of area at most 2, for parallel planar Bravais layers of area at most 2 under independent rotations, reflections, and structured mixtures or common-reciprocal variations, and for parallel arithmetic progressions (giving both a spacing lower bound above 1.3765 at the unit gap and a strict all-rate Gaussian comparison at or below spacing 1.2). Second, for general unit-gap configurations we prove half-space determination outside a countable union of great circles, and under finite local complexity we establish an O(1 + R^2) quadratic bound on the logarithm of the radius-R patch count and (when the Fourier transform is a locally finite complex measure on a translate of the open annulus of radii between 0.62 and 1.68) prove that the existence of such a nonperiodic configuration is equivalent to the possibility of a finite coset replacement on one layer of a fully periodic configuration; we further prove uniqueness of up to three cosets in a layer of ambient rank-three periods and up to six planar cosets from short character sums, algebraic-curve and positive tempered recovery on planes, and checkerboard rigidity from a single saturated layer of m in {4, 5, 6} sites modulo three periods...",
+      "category": "Mathematics",
+      "discipline": "Mathematics",
+      "latest_version": "MV1",
+      "version_count": 1,
+      "first_date": "2026-12-30T03:12:02Z",
+      "latest_date": "2026-12-30T03:12:02Z",
+      "published_date": "2026-12-30",
+      "pdf_url": "https://mathpreprints.org/TPHMK.HCLNJ/v1.pdf",
+      "versions": [
+        {
+          "orig_version": "v1",
+          "version": "MV1",
+          "earliest_utc": "2026-12-30 03:12 UTC",
+          "earliest_utc_iso": "2026-12-30T03:12:02Z",
+          "earliest_source": "GitHub",
+          "date": "2026-12-30",
+          "pdf_url": "https://mathpreprints.org/TPHMK.HCLNJ/v1.pdf",
+          "lean4": false,
+          "lean4_status": "none",
+          "lean4_url": "",
+          "note": "",
+          "zenodo_record_id": "25772093",
+          "zenodo_url": "https://zenodo.org/records/25772093",
+          "github_tag": "v1",
+          "github_tag_url": "https://github.com/david44hello/paper_d4_high_density_periods_layers/tree/v1",
+          "hexagon_status": "NONE",
+          "palomar_id": "",
+          "platforms": {
+            "mathfolio": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://mathpreprints.org/TPHMK.HCLNJ/mv1/",
+              "utc": "2026-12-30 03:28 UTC",
+              "has_pdf": true
+            },
+            "github": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://github.com/david44hello/paper_d4_high_density_periods_layers/tree/v1",
+              "tag": "v1",
+              "utc": "2026-12-30 03:12 UTC"
+            },
+            "zenodo": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://zenodo.org/records/25772093",
+              "record_id": "25772093",
+              "doi": "10.5281/zenodo.25772093",
+              "version": "v1",
+              "utc": "2026-12-30 03:15 UTC"
+            },
+            "hexagon": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "version": "",
+              "utc": ""
+            },
+            "palomar": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "utc": ""
+            }
+          },
+          "version_slug": "mv1",
+          "authors": [
+            {
+              "name": "Dave Goel",
+              "orcid": "0009-0008-7568-1943",
+              "handle": "davegoel"
+            }
+          ],
+          "pdf_sha256": "73b595dd38ba0acddd2d7faefd7e9c4768274020deb57d839b13b9a3785933a7",
+          "pdf_bytes": 2263593,
+          "proofs": {
+            "has_proofs": false
+          }
+        }
+      ],
+      "mirrors": {
+        "master": {
+          "version": "MV1",
+          "url": "https://mathfolio.org/TPHMK.HCLNJ",
+          "status": "Master",
+          "pdf_url": "https://mathpreprints.org/TPHMK.HCLNJ/v1.pdf"
+        },
+        "zenodo": {
+          "version": "MV1",
+          "doi": "10.5281/zenodo.25772092",
+          "record_id": "25772093",
+          "url": "https://doi.org/10.5281/zenodo.25772092",
+          "status": "Live (MV1)"
+        },
+        "github": {
+          "repo": "david44hello/paper_d4_high_density_periods_layers",
+          "version": "MV1",
+          "tag": "v1",
+          "url": "https://github.com/david44hello/paper_d4_high_density_periods_layers",
+          "status": "Live (MV1)"
+        },
+        "hexagon": {
+          "id": "",
+          "version": "",
+          "url": "",
+          "status": "Not on Hexagon"
+        },
+        "palomar": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "arxiv": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "lean4": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "summary": "",
+          "url": ""
+        },
+        "lean": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "url": ""
+        }
+      }
+    },
     {
       "master_id": "QMHGK.MBNCR",
       "user": "davegoel",
@@ -7680,7 +7994,7 @@
           "zenodo_url": "https://zenodo.org/records/25754638",
           "github_tag": "v1",
           "github_tag_url": "https://github.com/david44hello/paper_hadwiger_illumination_lattice_polytopes/tree/v1",
-          "hexagon_status": "QUEUED",
+          "hexagon_status": "MODERATION",
           "palomar_id": "",
           "platforms": {
             "mathfolio": {
@@ -7708,7 +8022,7 @@
             },
             "hexagon": {
               "present": false,
-              "status": "QUEUED",
+              "status": "MODERATION",
               "url": "",
               "id": "",
               "version": "",
