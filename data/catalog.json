@@ -1,7 +1,7 @@
 {
   "site_name": "MathPreprints",
   "domain": "mathpreprints.org",
-  "generated_utc": "2026-12-30T02:06:41Z",
+  "generated_utc": "2026-12-30T02:28:38Z",
   "users": [
     {
       "username": "davegoel",
@@ -9,7 +9,7 @@
       "orcid": "0009-0008-7568-1943",
       "affiliation": "Independent",
       "hosting_mode": "hosted",
-      "paper_count": 655,
+      "paper_count": 657,
       "profile_path": "/u/davegoel/",
       "scholar_url": "https://scholar.google.com/citations?user=9O2t-MoAAAAJ",
       "arxiv_url": "https://arxiv.org/a/goel_d_2.html",
@@ -37,8 +37,338 @@
       "external_works": []
     }
   ],
-  "paper_count": 655,
+  "paper_count": 657,
   "papers": [
+    {
+      "master_id": "DTKNT.TKLQM",
+      "user": "davegoel",
+      "lifecycle_state": "ACTIVE",
+      "author": "Dave Goel",
+      "authors": [
+        {
+          "name": "Dave Goel",
+          "orcid": "0009-0008-7568-1943",
+          "handle": "davegoel"
+        }
+      ],
+      "orcid": "0009-0008-7568-1943",
+      "title": "Through Cohomological Degree Four, Carlsson's Rank Conjecture Holds at Every Odd Prime and Rank",
+      "abstract": "Let p be an odd prime, G = (ℤ/p)ʳ, and X a nonempty finite free G-CW complex. We prove Carlsson's lower bound 2ʳ on the total ordinary mod-p Betti number of X whenever its ordinary mod-p cohomology vanishes above degree four, for every rank r ≥ 0, with no connectedness, Poincaré duality, liftability, or cohomology-action assumption. When cohomology vanishes above degree five we obtain the same unconditional bound 2ʳ for all r ≥ 13, and also for r = 12 at p = 5; the finite rank checks in degrees four and five are computer-assisted in exact rational arithmetic, with all inputs, formulas, and verification procedures specified in full in Sections 2–5. In arbitrary dimension and every positive rank r ≥ 1, we prove the bound 2ʳ whenever X is connected and transfer to X/G is nonzero in the first positive degree j of nonzero cohomology (forcing a cyclic 𝔽_p[G]-submodule of dimension at least pʳ − (p − 1)^min(j,r)), or whenever pullback from X/G is nonzero one degree below the highest nonzero cohomology (without connectedness). For cohomology vanishing above an arbitrary degree D ≥ 4 (with D ≥ 5 or D ≥ 6 in specific regimes), leaving any five consecutive degrees unrestricted yields exponential lower bounds 2.07ʳ, 2.07ʳ/(2r + 1), or 2ʳ at sufficiently large rank under pullback–transfer density bounds, polynomial Betti or radical-length bounds, unrelated annihilators on individual summands, or low-degree generators of initial relation modules, including a prime-independent criterion via Tor transitions. Conversely, sharp radical-layer bounds for generic linear quotients and a full-rank simultaneous subgroup theorem—producing a common actual subgroup of rank d for two modules (and d − 1 for four modules when d ≥ 2) at every order—force any hypothetical high-rank counterexample of bounded cohomological degree to carry large prime-field cohomology families with compatible transfer and pullback subquotients. This work was done with the assistance of AI tools under the author's supervision and steer; the author takes full responsibility for all contents.",
+      "category": "Mathematics",
+      "discipline": "Mathematics",
+      "latest_version": "MV1",
+      "version_count": 1,
+      "first_date": "2026-12-30T02:14:34Z",
+      "latest_date": "2026-12-30T02:14:34Z",
+      "published_date": "2026-12-30",
+      "pdf_url": "https://mathpreprints.org/DTKNT.TKLQM/v1.pdf",
+      "versions": [
+        {
+          "orig_version": "v1",
+          "version": "MV1",
+          "earliest_utc": "2026-12-30 02:14 UTC",
+          "earliest_utc_iso": "2026-12-30T02:14:34Z",
+          "earliest_source": "GitHub",
+          "date": "2026-12-30",
+          "pdf_url": "https://mathpreprints.org/DTKNT.TKLQM/v1.pdf",
+          "lean4": false,
+          "lean4_status": "none",
+          "lean4_url": "",
+          "note": "",
+          "zenodo_record_id": "25771782",
+          "zenodo_url": "https://zenodo.org/records/25771782",
+          "github_tag": "v1",
+          "github_tag_url": "https://github.com/david44hello/paper_carlsson_rank_bound_degree_four_odd_primes/tree/v1",
+          "hexagon_status": "NONE",
+          "palomar_id": "",
+          "platforms": {
+            "mathfolio": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://mathpreprints.org/DTKNT.TKLQM/mv1/",
+              "utc": "2026-12-30 02:27 UTC",
+              "has_pdf": true
+            },
+            "github": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://github.com/david44hello/paper_carlsson_rank_bound_degree_four_odd_primes/tree/v1",
+              "tag": "v1",
+              "utc": "2026-12-30 02:14 UTC"
+            },
+            "zenodo": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://zenodo.org/records/25771782",
+              "record_id": "25771782",
+              "doi": "10.5281/zenodo.25771782",
+              "version": "v1",
+              "utc": "2026-12-30 02:18 UTC"
+            },
+            "hexagon": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "version": "",
+              "utc": ""
+            },
+            "palomar": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "utc": ""
+            }
+          },
+          "version_slug": "mv1",
+          "authors": [
+            {
+              "name": "Dave Goel",
+              "orcid": "0009-0008-7568-1943",
+              "handle": "davegoel"
+            }
+          ],
+          "pdf_sha256": "12e0b60524e16307a7a604734fa500a8bcb60c644baae3f68c666d4a97817f48",
+          "pdf_bytes": 1355457,
+          "proofs": {
+            "has_proofs": true,
+            "sha256sums_url": "https://mathpreprints.org/DTKNT.TKLQM/proofs/v1/SHA256SUMS.txt",
+            "tsr_url": "https://mathpreprints.org/DTKNT.TKLQM/proofs/v1/carlsson_rank_bound_degree_four_odd_primes_v1.pdf.tsr",
+            "tsr_sums_url": "https://mathpreprints.org/DTKNT.TKLQM/proofs/v1/SHA256SUMS.txt.tsr",
+            "ots_url": "https://mathpreprints.org/DTKNT.TKLQM/proofs/v1/carlsson_rank_bound_degree_four_odd_primes_v1.pdf.ots",
+            "ots_sums_url": "https://mathpreprints.org/DTKNT.TKLQM/proofs/v1/SHA256SUMS.txt.ots",
+            "proof_doc_url": "https://mathpreprints.org/DTKNT.TKLQM/proofs/v1/TIMESTAMP_PROOF.md",
+            "github_timestamps_url": "https://github.com/david44hello/paper_carlsson_rank_bound_degree_four_odd_primes/tree/main/timestamps/v1",
+            "files": [
+              "SHA256SUMS.txt",
+              "SHA256SUMS.txt.ots",
+              "SHA256SUMS.txt.tsr",
+              "TIMESTAMP_PROOF.md",
+              "TIMESTAMP_PROOF.txt",
+              "carlsson_rank_bound_degree_four_odd_primes_v1.pdf.ots",
+              "carlsson_rank_bound_degree_four_odd_primes_v1.pdf.tsr"
+            ]
+          }
+        }
+      ],
+      "mirrors": {
+        "master": {
+          "version": "MV1",
+          "url": "https://mathfolio.org/DTKNT.TKLQM",
+          "status": "Master",
+          "pdf_url": "https://mathpreprints.org/DTKNT.TKLQM/v1.pdf"
+        },
+        "zenodo": {
+          "version": "MV1",
+          "doi": "10.5281/zenodo.25771781",
+          "record_id": "25771782",
+          "url": "https://doi.org/10.5281/zenodo.25771781",
+          "status": "Live (MV1)"
+        },
+        "github": {
+          "repo": "david44hello/paper_carlsson_rank_bound_degree_four_odd_primes",
+          "version": "MV1",
+          "tag": "v1",
+          "url": "https://github.com/david44hello/paper_carlsson_rank_bound_degree_four_odd_primes",
+          "status": "Live (MV1)"
+        },
+        "hexagon": {
+          "id": "",
+          "version": "",
+          "url": "",
+          "status": "Not on Hexagon"
+        },
+        "palomar": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "arxiv": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "lean4": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "summary": "",
+          "url": ""
+        },
+        "lean": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "url": ""
+        }
+      }
+    },
+    {
+      "master_id": "JBKKS.ZVBBC",
+      "user": "davegoel",
+      "lifecycle_state": "ACTIVE",
+      "author": "Dave Goel",
+      "authors": [
+        {
+          "name": "Dave Goel",
+          "orcid": "0009-0008-7568-1943",
+          "handle": "davegoel"
+        }
+      ],
+      "orcid": "0009-0008-7568-1943",
+      "title": "Weak Mixing Forces Mild Mixing in Every Relatively Independent Product of Mildly Mixing Systems",
+      "abstract": "A square-integrable function on an invertible probability-preserving system is called rigid if it returns to itself in mean square along some sequence of positive integer times tending to infinity. The system is mildly mixing if only the constants are rigid. We prove that in a relatively independent product of a nonempty finite or countable family of mildly mixing systems over a common factor, every rigid function lies in the closed span of the eigenfunctions. Thus such a product is mildly mixing if and only if it is weakly mixing, although weak mixing does not imply mild mixing in general. The spectral conclusion holds more generally along any fixed sequence of positive integer times tending to infinity along which each individual system has only constant rigid functions. We also prove that a mildly mixing system is relatively weakly mixing over a factor if and only if its relatively independent product with an arbitrary extension of that factor has, along every sequence of positive integer times tending to infinity, exactly the rigid functions pulled back from that extension. The proof bounds the dimension of a space of returning Hilbert–Schmidt kernels by the rank of their common domain projection. This work was done with the assistance of AI tools under the author's supervision and steer; the author takes full responsibility for all contents.",
+      "category": "Mathematics",
+      "discipline": "Mathematics",
+      "latest_version": "MV1",
+      "version_count": 1,
+      "first_date": "2026-12-30T02:04:31Z",
+      "latest_date": "2026-12-30T02:04:31Z",
+      "published_date": "2026-12-30",
+      "pdf_url": "https://mathpreprints.org/JBKKS.ZVBBC/v1.pdf",
+      "versions": [
+        {
+          "orig_version": "v1",
+          "version": "MV1",
+          "earliest_utc": "2026-12-30 02:04 UTC",
+          "earliest_utc_iso": "2026-12-30T02:04:31Z",
+          "earliest_source": "GitHub",
+          "date": "2026-12-30",
+          "pdf_url": "https://mathpreprints.org/JBKKS.ZVBBC/v1.pdf",
+          "lean4": false,
+          "lean4_status": "none",
+          "lean4_url": "",
+          "note": "",
+          "zenodo_record_id": "25774309",
+          "zenodo_url": "https://zenodo.org/records/25774309",
+          "github_tag": "v1",
+          "github_tag_url": "https://github.com/david44hello/paper_mild_mixing_relative_products/tree/v1",
+          "hexagon_status": "NONE",
+          "palomar_id": "",
+          "platforms": {
+            "mathfolio": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://mathpreprints.org/JBKKS.ZVBBC/mv1/",
+              "utc": "2026-12-30 02:27 UTC",
+              "has_pdf": true
+            },
+            "github": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://github.com/david44hello/paper_mild_mixing_relative_products/tree/v1",
+              "tag": "v1",
+              "utc": "2026-12-30 02:04 UTC"
+            },
+            "zenodo": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://zenodo.org/records/25774309",
+              "record_id": "25774309",
+              "doi": "10.5281/zenodo.25774309",
+              "version": "v1",
+              "utc": "2026-12-30 02:08 UTC"
+            },
+            "hexagon": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "version": "",
+              "utc": ""
+            },
+            "palomar": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "utc": ""
+            }
+          },
+          "version_slug": "mv1",
+          "authors": [
+            {
+              "name": "Dave Goel",
+              "orcid": "0009-0008-7568-1943",
+              "handle": "davegoel"
+            }
+          ],
+          "pdf_sha256": "e44d83415cd32da0f2b24d3ba50432f0499a7df76bcf80ff21af957af926376c",
+          "pdf_bytes": 353467,
+          "proofs": {
+            "has_proofs": true,
+            "sha256sums_url": "https://mathpreprints.org/JBKKS.ZVBBC/proofs/v1/SHA256SUMS.txt",
+            "tsr_url": "https://mathpreprints.org/JBKKS.ZVBBC/proofs/v1/mild_mixing_relative_products_v1.pdf.tsr",
+            "tsr_sums_url": "https://mathpreprints.org/JBKKS.ZVBBC/proofs/v1/SHA256SUMS.txt.tsr",
+            "ots_url": "https://mathpreprints.org/JBKKS.ZVBBC/proofs/v1/mild_mixing_relative_products_v1.pdf.ots",
+            "ots_sums_url": "https://mathpreprints.org/JBKKS.ZVBBC/proofs/v1/SHA256SUMS.txt.ots",
+            "proof_doc_url": "https://mathpreprints.org/JBKKS.ZVBBC/proofs/v1/TIMESTAMP_PROOF.md",
+            "github_timestamps_url": "https://github.com/david44hello/paper_mild_mixing_relative_products/tree/main/timestamps/v1",
+            "files": [
+              "SHA256SUMS.txt",
+              "SHA256SUMS.txt.ots",
+              "SHA256SUMS.txt.tsr",
+              "TIMESTAMP_PROOF.md",
+              "TIMESTAMP_PROOF.txt",
+              "mild_mixing_relative_products_v1.pdf.ots",
+              "mild_mixing_relative_products_v1.pdf.tsr"
+            ]
+          }
+        }
+      ],
+      "mirrors": {
+        "master": {
+          "version": "MV1",
+          "url": "https://mathfolio.org/JBKKS.ZVBBC",
+          "status": "Master",
+          "pdf_url": "https://mathpreprints.org/JBKKS.ZVBBC/v1.pdf"
+        },
+        "zenodo": {
+          "version": "MV1",
+          "doi": "10.5281/zenodo.25774308",
+          "record_id": "25774309",
+          "url": "https://doi.org/10.5281/zenodo.25774308",
+          "status": "Live (MV1)"
+        },
+        "github": {
+          "repo": "david44hello/paper_mild_mixing_relative_products",
+          "version": "MV1",
+          "tag": "v1",
+          "url": "https://github.com/david44hello/paper_mild_mixing_relative_products",
+          "status": "Live (MV1)"
+        },
+        "hexagon": {
+          "id": "",
+          "version": "",
+          "url": "",
+          "status": "Not on Hexagon"
+        },
+        "palomar": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "arxiv": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "lean4": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "summary": "",
+          "url": ""
+        },
+        "lean": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "url": ""
+        }
+      }
+    },
     {
       "master_id": "NZBHZ.NXSZG",
       "user": "davegoel",
@@ -236,15 +566,15 @@
           "earliest_source": "GitHub",
           "date": "2026-12-30",
           "pdf_url": "https://mathpreprints.org/RBZNB.MBGWH/v1.pdf",
-          "lean4": false,
-          "lean4_status": "none",
-          "lean4_url": "",
+          "lean4": true,
+          "lean4_status": "partial",
+          "lean4_url": "https://github.com/david44hello/paper_d4_first_shell_fourier_rigidity/tree/main/lean",
           "note": "",
           "zenodo_record_id": "25771960",
           "zenodo_url": "https://zenodo.org/records/25771960",
           "github_tag": "v1",
           "github_tag_url": "https://github.com/david44hello/paper_d4_first_shell_fourier_rigidity/tree/v1",
-          "hexagon_status": "NONE",
+          "hexagon_status": "QUEUED",
           "palomar_id": "",
           "platforms": {
             "mathfolio": {
@@ -272,7 +602,7 @@
             },
             "hexagon": {
               "present": false,
-              "status": "NONE",
+              "status": "QUEUED",
               "url": "",
               "id": "",
               "version": "",
@@ -355,17 +685,17 @@
           "status": ""
         },
         "lean4": {
-          "status": "NONE",
+          "status": "PARTIAL",
           "verified": false,
-          "label": "",
-          "summary": "",
-          "url": ""
+          "label": "Lean 4 (partial)",
+          "summary": "Partial Lean 4 companion (selected steps; see paper footnote)",
+          "url": "https://github.com/david44hello/paper_d4_first_shell_fourier_rigidity/tree/main/lean"
         },
         "lean": {
-          "status": "NONE",
+          "status": "PARTIAL",
           "verified": false,
-          "label": "",
-          "url": ""
+          "label": "Partial Lean 4 companion (selected steps; see paper footnote)",
+          "url": "https://github.com/david44hello/paper_d4_first_shell_fourier_rigidity/tree/main/lean"
         }
       }
     },
@@ -1234,7 +1564,7 @@
           "zenodo_url": "https://zenodo.org/records/25771707",
           "github_tag": "v1",
           "github_tag_url": "https://github.com/david44hello/paper_abi_rank_local_rings/tree/v1",
-          "hexagon_status": "QUEUED",
+          "hexagon_status": "MODERATION",
           "palomar_id": "",
           "platforms": {
             "mathfolio": {
@@ -1262,7 +1592,7 @@
             },
             "hexagon": {
               "present": false,
-              "status": "QUEUED",
+              "status": "MODERATION",
               "url": "",
               "id": "",
               "version": "",

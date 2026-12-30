@@ -9,7 +9,7 @@ Only 32-byte SHA-256 hashes left the author's workstation to obtain these proofs
 - **Proof Package Generated:** `2026-12-30 01:05:13 UTC`
 - **Manifest (`SHA256SUMS.txt`) SHA-256:** `c7782c0d721e7488ef4c92b37f4d4670b754a6e7e68ac19d4a0a47d664cdd5a7`
 - **RFC 3161 Trusted Timestamp (Instant UTC):** **VERIFIED — 2026-12-30 01:05:07 UTC** (signed by DigiCert, serial `0xDAFE53D25ED629B08A663EE83B8AFD3E`; verified locally with OpenSSL against system CA root bundle)
-- **OpenTimestamps (Bitcoin Blockchain):** **Pending Bitcoin confirmation — submitted 2026-12-30 01:05 UTC** (4 public Bitcoin calendar(s) committed; Bitcoin block inclusion typically completes in 1–2 hours; not yet Bitcoin-confirmed)
+- **OpenTimestamps (Bitcoin Blockchain):** **Confirmed in Bitcoin block #982233 at 2026-12-30 01:08:56 UTC** (block hash `00000000000000000001ea849cec201da8707c175560a3f0ef3a8a3f5f7456eb`; cryptographically verified merkle root)
 
 ## Certified Files & Exact SHA-256 Fingerprints
 | File | Size (bytes) | SHA-256 |
@@ -21,8 +21,8 @@ Only 32-byte SHA-256 hashes left the author's workstation to obtain these proofs
 ## Cryptographic Proof Files in This Folder
 - **RFC 3161 (`.tsr`):** `SHA256SUMS.txt.tsr` certifies `SHA256SUMS.txt` (SHA-256 `c7782c0d721e7488ef4c92b37f4d4670b754a6e7e68ac19d4a0a47d664cdd5a7`) at **`2026-12-30 01:05:07 UTC`** via DigiCert (`http://timestamp.digicert.com`), status: **VERIFIED**.
 - **RFC 3161 (`.tsr`):** `rank_conjecture_odd_primes_v1.pdf.tsr` certifies `rank_conjecture_odd_primes_v1.pdf` (SHA-256 `4d901845a3952ce7d7270c753de8a9350f75378b59e3cba3aae5bb537f80e281`) at **`2026-12-30 01:05:07 UTC`** via DigiCert (`http://timestamp.digicert.com`), status: **VERIFIED**.
-- **OpenTimestamps (`.ots`):** `SHA256SUMS.txt.ots` certifies `SHA256SUMS.txt` (SHA-256 `c7782c0d721e7488ef4c92b37f4d4670b754a6e7e68ac19d4a0a47d664cdd5a7`) — **Pending Bitcoin confirmation — submitted 2026-12-30 01:05 UTC** (calendars: `https://alice.btc.calendar.opentimestamps.org`, `https://bob.btc.calendar.opentimestamps.org`, `https://btc.calendar.catallaxy.com`, `https://finney.calendar.eternitywall.com`).
-- **OpenTimestamps (`.ots`):** `rank_conjecture_odd_primes_v1.pdf.ots` certifies `rank_conjecture_odd_primes_v1.pdf` (SHA-256 `4d901845a3952ce7d7270c753de8a9350f75378b59e3cba3aae5bb537f80e281`) — **Pending Bitcoin confirmation — submitted 2026-12-30 01:05 UTC** (calendars: `https://alice.btc.calendar.opentimestamps.org`, `https://bob.btc.calendar.opentimestamps.org`, `https://btc.calendar.catallaxy.com`, `https://finney.calendar.eternitywall.com`).
+- **OpenTimestamps (`.ots`):** `SHA256SUMS.txt.ots` certifies `SHA256SUMS.txt` (SHA-256 `c7782c0d721e7488ef4c92b37f4d4670b754a6e7e68ac19d4a0a47d664cdd5a7`) — **Confirmed in Bitcoin block #982233 at `2026-12-30 01:08:56 UTC`** (block `00000000000000000001ea849cec201da8707c175560a3f0ef3a8a3f5f7456eb`).
+- **OpenTimestamps (`.ots`):** `rank_conjecture_odd_primes_v1.pdf.ots` certifies `rank_conjecture_odd_primes_v1.pdf` (SHA-256 `4d901845a3952ce7d7270c753de8a9350f75378b59e3cba3aae5bb537f80e281`) — **Confirmed in Bitcoin block #982233 at `2026-12-30 01:08:56 UTC`** (block `00000000000000000001ea849cec201da8707c175560a3f0ef3a8a3f5f7456eb`).
 
 ## Public Links & Third-Party Web Archives
 - **Zenodo:** https://doi.org/10.5281/zenodo.25771566
