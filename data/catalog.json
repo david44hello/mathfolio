@@ -1,7 +1,7 @@
 {
   "site_name": "MathPreprints",
   "domain": "mathpreprints.org",
-  "generated_utc": "2026-12-30T01:32:00Z",
+  "generated_utc": "2026-12-30T01:49:26Z",
   "users": [
     {
       "username": "davegoel",
@@ -9,7 +9,7 @@
       "orcid": "0009-0008-7568-1943",
       "affiliation": "Independent",
       "hosting_mode": "hosted",
-      "paper_count": 650,
+      "paper_count": 653,
       "profile_path": "/u/davegoel/",
       "scholar_url": "https://scholar.google.com/citations?user=9O2t-MoAAAAJ",
       "arxiv_url": "https://arxiv.org/a/goel_d_2.html",
@@ -37,8 +37,471 @@
       "external_works": []
     }
   ],
-  "paper_count": 650,
+  "paper_count": 653,
   "papers": [
+    {
+      "master_id": "VSJQZ.RBSDS",
+      "user": "davegoel",
+      "lifecycle_state": "ACTIVE",
+      "author": "Dave Goel",
+      "authors": [
+        {
+          "name": "Dave Goel",
+          "orcid": "0009-0008-7568-1943",
+          "handle": "davegoel"
+        }
+      ],
+      "orcid": "0009-0008-7568-1943",
+      "title": "One Noncommuting Pair Can Make Multiple Ergodic Averages Diverge Almost Everywhere Despite Mixing of All Orders and Norm Convergence",
+      "abstract": "For every k ≥ 2 we construct probability-preserving automorphisms S_1, …, S_k with exactly one noncommuting pair and the following properties. The action of the group they generate is mixing of all orders. For all bounded functions f_1, …, f_k the averages over 1 ≤ n ≤ N of the products f_1(S_1^n x) ⋯ f_k(S_k^n x) converge in L² to the product of the integrals, and the same holds for every sequence of probability weights whose largest atom tends to zero. For every nonempty proper subset of the maps the ordinary averages converge almost everywhere for all bounded functions. Yet for one k-tuple of functions with values ±1 the full ordinary averages have upper limit 1 and lower limit −1 almost everywhere. So neither mixing of all orders nor norm convergence for all bounded functions forces pointwise convergence once a single commutation is missing. More generally, we realize every noncomplete commutation graph by a faithful action of its right-angled Artin group with these properties. For the free group on k generators we construct a second action that is mixing of all orders, with the same convergence in L² and the same convergence and divergence of the ordinary averages. In it every nonidentity element is a Bernoulli transformation, and every nonempty proper subset of the generators generates a Bernoulli action. This work was done with the assistance of AI tools under the author's supervision and steer; the author takes full responsibility for all contents.",
+      "category": "Mathematics",
+      "discipline": "Mathematics",
+      "latest_version": "MV1",
+      "version_count": 1,
+      "first_date": "2026-12-30T01:44:34Z",
+      "latest_date": "2026-12-30T01:44:34Z",
+      "published_date": "2026-12-30",
+      "pdf_url": "https://mathpreprints.org/VSJQZ.RBSDS/v1.pdf",
+      "versions": [
+        {
+          "orig_version": "v1",
+          "version": "MV1",
+          "earliest_utc": "2026-12-30 01:44 UTC",
+          "earliest_utc_iso": "2026-12-30T01:44:34Z",
+          "earliest_source": "GitHub",
+          "date": "2026-12-30",
+          "pdf_url": "https://mathpreprints.org/VSJQZ.RBSDS/v1.pdf",
+          "lean4": false,
+          "lean4_status": "none",
+          "lean4_url": "",
+          "note": "",
+          "zenodo_record_id": "25773886",
+          "zenodo_url": "https://zenodo.org/records/25773886",
+          "github_tag": "v1",
+          "github_tag_url": "https://github.com/david44hello/paper_noncommuting_ergodic_averages/tree/v1",
+          "hexagon_status": "NONE",
+          "palomar_id": "",
+          "platforms": {
+            "mathfolio": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://mathpreprints.org/VSJQZ.RBSDS/mv1/",
+              "utc": "2026-12-30 01:48 UTC",
+              "has_pdf": true
+            },
+            "github": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://github.com/david44hello/paper_noncommuting_ergodic_averages/tree/v1",
+              "tag": "v1",
+              "utc": "2026-12-30 01:44 UTC"
+            },
+            "zenodo": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://zenodo.org/records/25773886",
+              "record_id": "25773886",
+              "doi": "10.5281/zenodo.25773886",
+              "version": "v1",
+              "utc": "2026-12-30 01:48 UTC"
+            },
+            "hexagon": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "version": "",
+              "utc": ""
+            },
+            "palomar": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "utc": ""
+            }
+          },
+          "version_slug": "mv1",
+          "authors": [
+            {
+              "name": "Dave Goel",
+              "orcid": "0009-0008-7568-1943",
+              "handle": "davegoel"
+            }
+          ],
+          "pdf_sha256": "b98452f6ee180029522e08234e6983903039a02f47ab6df46350c8d16a550d59",
+          "pdf_bytes": 452075,
+          "proofs": {
+            "has_proofs": false
+          }
+        }
+      ],
+      "mirrors": {
+        "master": {
+          "version": "MV1",
+          "url": "https://mathfolio.org/VSJQZ.RBSDS",
+          "status": "Master",
+          "pdf_url": "https://mathpreprints.org/VSJQZ.RBSDS/v1.pdf"
+        },
+        "zenodo": {
+          "version": "MV1",
+          "doi": "10.5281/zenodo.25773885",
+          "record_id": "25773886",
+          "url": "https://doi.org/10.5281/zenodo.25773885",
+          "status": "Live (MV1)"
+        },
+        "github": {
+          "repo": "david44hello/paper_noncommuting_ergodic_averages",
+          "version": "MV1",
+          "tag": "v1",
+          "url": "https://github.com/david44hello/paper_noncommuting_ergodic_averages",
+          "status": "Live (MV1)"
+        },
+        "hexagon": {
+          "id": "",
+          "version": "",
+          "url": "",
+          "status": "Not on Hexagon"
+        },
+        "palomar": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "arxiv": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "lean4": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "summary": "",
+          "url": ""
+        },
+        "lean": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "url": ""
+        }
+      }
+    },
+    {
+      "master_id": "GTKWV.XRSDS",
+      "user": "davegoel",
+      "lifecycle_state": "ACTIVE",
+      "author": "Dave Goel",
+      "authors": [
+        {
+          "name": "Dave Goel",
+          "orcid": "0009-0008-7568-1943",
+          "handle": "davegoel"
+        }
+      ],
+      "orcid": "0009-0008-7568-1943",
+      "title": "Martini and Soltan's (1999) Planar Illumination Problem Is Solved, and Hadwiger's (1957) Conjecture Holds for 4D Convex Hulls of Six Parallel Planar Sets",
+      "abstract": "Martini and Soltan (1999) asked for the least number $b(t,d)$ of directions that always suffice to illuminate $t$ convex bodies in $\\mathbb{R}^d$ at the same time, where the bodies do not hide each other. We solve this problem in the plane: $b(t,2)=4,6,7,9$ for $t=1,2,3,4$, and $b(t,2)=2t$ for all $t\\ge 5$. For $t\\ge 5$ this improves the upper bound $2t+1$ of Soltan. We also compare the number of directions that $t$ planar bodies need with the largest number of pairwise disjoint intervals of illuminating directions at their boundary points, and we determine all pairs of values that occur. Then we use planar bodies as the fibers of bodies in higher dimensions. Hadwiger's illumination conjecture says that every convex body in $\\mathbb{R}^d$ can be illuminated by at most $2^d$ directions, and that only parallelotopes need all $2^d$. We prove it, with the case of equality, for all convex bodies in $\\mathbb{R}^4$ whose extreme points lie in at most six parallel two-dimensional planes, that is, for all convex hulls of six parallel planar sets, and for all convex bodies in $\\mathbb{R}^{n+2}$, $n\\ge 2$, whose extreme points lie in at most $2^n+1$ such planes. The sections of the body by these planes can be arbitrary. In $\\mathbb{R}^3$ we prove that a convex body whose extreme points lie in at most three parallel planes needs eight directions only if it is a parallelepiped. The proofs are elementary. The conjecture remains open in general. This work was done with the assistance of AI tools under the author's supervision and steer; the author takes full responsibility for all contents.",
+      "category": "Mathematics",
+      "discipline": "Mathematics",
+      "latest_version": "MV1",
+      "version_count": 1,
+      "first_date": "2026-12-30T01:41:42Z",
+      "latest_date": "2026-12-30T01:41:42Z",
+      "published_date": "2026-12-30",
+      "pdf_url": "https://mathpreprints.org/GTKWV.XRSDS/v1.pdf",
+      "versions": [
+        {
+          "orig_version": "v1",
+          "version": "MV1",
+          "earliest_utc": "2026-12-30 01:41 UTC",
+          "earliest_utc_iso": "2026-12-30T01:41:42Z",
+          "earliest_source": "GitHub",
+          "date": "2026-12-30",
+          "pdf_url": "https://mathpreprints.org/GTKWV.XRSDS/v1.pdf",
+          "lean4": false,
+          "lean4_status": "none",
+          "lean4_url": "",
+          "note": "",
+          "zenodo_record_id": "25773870",
+          "zenodo_url": "https://zenodo.org/records/25773870",
+          "github_tag": "v1",
+          "github_tag_url": "https://github.com/david44hello/paper_simultaneous_illumination_parallel_planes/tree/v1",
+          "hexagon_status": "NONE",
+          "palomar_id": "",
+          "platforms": {
+            "mathfolio": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://mathpreprints.org/GTKWV.XRSDS/mv1/",
+              "utc": "2026-12-30 01:48 UTC",
+              "has_pdf": true
+            },
+            "github": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://github.com/david44hello/paper_simultaneous_illumination_parallel_planes/tree/v1",
+              "tag": "v1",
+              "utc": "2026-12-30 01:41 UTC"
+            },
+            "zenodo": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://zenodo.org/records/25773870",
+              "record_id": "25773870",
+              "doi": "10.5281/zenodo.25773870",
+              "version": "v1",
+              "utc": "2026-12-30 01:45 UTC"
+            },
+            "hexagon": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "version": "",
+              "utc": ""
+            },
+            "palomar": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "utc": ""
+            }
+          },
+          "version_slug": "mv1",
+          "authors": [
+            {
+              "name": "Dave Goel",
+              "orcid": "0009-0008-7568-1943",
+              "handle": "davegoel"
+            }
+          ],
+          "pdf_sha256": "5d383241b2e572615bb5cc1fdc4528b0a94ebf0b3ecde5087ffb779ef26483ee",
+          "pdf_bytes": 777497,
+          "proofs": {
+            "has_proofs": true,
+            "sha256sums_url": "https://mathpreprints.org/GTKWV.XRSDS/proofs/v1/SHA256SUMS.txt",
+            "tsr_url": "https://mathpreprints.org/GTKWV.XRSDS/proofs/v1/simultaneous_illumination_parallel_planes_v1.pdf.tsr",
+            "tsr_sums_url": "https://mathpreprints.org/GTKWV.XRSDS/proofs/v1/SHA256SUMS.txt.tsr",
+            "ots_url": "https://mathpreprints.org/GTKWV.XRSDS/proofs/v1/simultaneous_illumination_parallel_planes_v1.pdf.ots",
+            "ots_sums_url": "https://mathpreprints.org/GTKWV.XRSDS/proofs/v1/SHA256SUMS.txt.ots",
+            "proof_doc_url": "https://mathpreprints.org/GTKWV.XRSDS/proofs/v1/TIMESTAMP_PROOF.md",
+            "github_timestamps_url": "https://github.com/david44hello/paper_simultaneous_illumination_parallel_planes/tree/main/timestamps/v1",
+            "files": [
+              "SHA256SUMS.txt",
+              "SHA256SUMS.txt.ots",
+              "SHA256SUMS.txt.tsr",
+              "TIMESTAMP_PROOF.md",
+              "TIMESTAMP_PROOF.txt",
+              "simultaneous_illumination_parallel_planes_v1.pdf.ots",
+              "simultaneous_illumination_parallel_planes_v1.pdf.tsr"
+            ]
+          }
+        }
+      ],
+      "mirrors": {
+        "master": {
+          "version": "MV1",
+          "url": "https://mathfolio.org/GTKWV.XRSDS",
+          "status": "Master",
+          "pdf_url": "https://mathpreprints.org/GTKWV.XRSDS/v1.pdf"
+        },
+        "zenodo": {
+          "version": "MV1",
+          "doi": "10.5281/zenodo.25773869",
+          "record_id": "25773870",
+          "url": "https://doi.org/10.5281/zenodo.25773869",
+          "status": "Live (MV1)"
+        },
+        "github": {
+          "repo": "david44hello/paper_simultaneous_illumination_parallel_planes",
+          "version": "MV1",
+          "tag": "v1",
+          "url": "https://github.com/david44hello/paper_simultaneous_illumination_parallel_planes",
+          "status": "Live (MV1)"
+        },
+        "hexagon": {
+          "id": "",
+          "version": "",
+          "url": "",
+          "status": "Not on Hexagon"
+        },
+        "palomar": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "arxiv": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "lean4": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "summary": "",
+          "url": ""
+        },
+        "lean": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "url": ""
+        }
+      }
+    },
+    {
+      "master_id": "VJLXH.DQPHP",
+      "user": "davegoel",
+      "lifecycle_state": "ACTIVE",
+      "author": "Dave Goel",
+      "authors": [
+        {
+          "name": "Dave Goel",
+          "orcid": "0009-0008-7568-1943",
+          "handle": "davegoel"
+        }
+      ],
+      "orcid": "0009-0008-7568-1943",
+      "title": "The Linear Commuting Pointwise Ergodic Problem Reduces to One Simplex Parity Test on Zero-Entropy Binary Fields",
+      "abstract": "Fix k ≥ 2. We prove that almost sure convergence of the linear multiple ergodic averages for k commuting probability-preserving automorphisms and bounded measurable observations at a common starting point is equivalent to a single test on stationary binary fields on ℤ^k: averaging the parity signs (−1)^(L_n(w)) of all bits inside successive growing nonnegative lattice simplices. It suffices to test fields supported on a free strictly ergodic binary subshift of zero topological entropy that simultaneously have zero entropy per sampled site on a rich family of sparse digit-sum sets. Moreover, for any prescribed integer R ≥ 1, one may require the same witness law to carry independent fair bits on every union of R arbitrary graphs over coordinate hyperplanes (allowing mixed coordinate directions), and in particular—taking R sufficiently large depending on the number of simplices—on the complete boundaries of any fixed number of lattice simplices. Extending this framework, we establish exact endpoint-degree equivalences for polynomially weighted simplex averages on circle fields, prove pointwise convergence simultaneously against all nilsequences when all coordinate shifts agree after a common positive power on intersections of separating directional pasts, remove character-support hypotheses via partial grid interpolation, and develop the accompanying uniform theory of sparse prediction, uniform maximal tails over arbitrary stationary couplings, conditional entropy budgets, and sharp polynomial-weight cancellation thresholds. The unrestricted pointwise convergence problem for k ≥ 3 commuting maps remains open. This work was done with the assistance of AI tools under the author's supervision and steer; the author takes full responsibility for all contents.",
+      "category": "Mathematics",
+      "discipline": "Mathematics",
+      "latest_version": "MV1",
+      "version_count": 1,
+      "first_date": "2026-12-30T01:34:52Z",
+      "latest_date": "2026-12-30T01:34:52Z",
+      "published_date": "2026-12-30",
+      "pdf_url": "https://mathpreprints.org/VJLXH.DQPHP/v1.pdf",
+      "versions": [
+        {
+          "orig_version": "v1",
+          "version": "MV1",
+          "earliest_utc": "2026-12-30 01:34 UTC",
+          "earliest_utc_iso": "2026-12-30T01:34:52Z",
+          "earliest_source": "GitHub",
+          "date": "2026-12-30",
+          "pdf_url": "https://mathpreprints.org/VJLXH.DQPHP/v1.pdf",
+          "lean4": false,
+          "lean4_status": "none",
+          "lean4_url": "",
+          "note": "",
+          "zenodo_record_id": "25773613",
+          "zenodo_url": "https://zenodo.org/records/25773613",
+          "github_tag": "v1",
+          "github_tag_url": "https://github.com/david44hello/paper_binary_simplex_criterion_multiple_ergodic_averages/tree/v1",
+          "hexagon_status": "NONE",
+          "palomar_id": "",
+          "platforms": {
+            "mathfolio": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://mathpreprints.org/VJLXH.DQPHP/mv1/",
+              "utc": "2026-12-30 01:48 UTC",
+              "has_pdf": true
+            },
+            "github": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://github.com/david44hello/paper_binary_simplex_criterion_multiple_ergodic_averages/tree/v1",
+              "tag": "v1",
+              "utc": "2026-12-30 01:34 UTC"
+            },
+            "zenodo": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://zenodo.org/records/25773613",
+              "record_id": "25773613",
+              "doi": "10.5281/zenodo.25773613",
+              "version": "v1",
+              "utc": "2026-12-30 01:38 UTC"
+            },
+            "hexagon": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "version": "",
+              "utc": ""
+            },
+            "palomar": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "utc": ""
+            }
+          },
+          "version_slug": "mv1",
+          "authors": [
+            {
+              "name": "Dave Goel",
+              "orcid": "0009-0008-7568-1943",
+              "handle": "davegoel"
+            }
+          ],
+          "pdf_sha256": "c4d03527703348b140ec66230b071c2b4578cf942b2ba824775f7fb03fe0dfdb",
+          "pdf_bytes": 1317716,
+          "proofs": {
+            "has_proofs": false
+          }
+        }
+      ],
+      "mirrors": {
+        "master": {
+          "version": "MV1",
+          "url": "https://mathfolio.org/VJLXH.DQPHP",
+          "status": "Master",
+          "pdf_url": "https://mathpreprints.org/VJLXH.DQPHP/v1.pdf"
+        },
+        "zenodo": {
+          "version": "MV1",
+          "doi": "10.5281/zenodo.25773612",
+          "record_id": "25773613",
+          "url": "https://doi.org/10.5281/zenodo.25773612",
+          "status": "Live (MV1)"
+        },
+        "github": {
+          "repo": "david44hello/paper_binary_simplex_criterion_multiple_ergodic_averages",
+          "version": "MV1",
+          "tag": "v1",
+          "url": "https://github.com/david44hello/paper_binary_simplex_criterion_multiple_ergodic_averages",
+          "status": "Live (MV1)"
+        },
+        "hexagon": {
+          "id": "",
+          "version": "",
+          "url": "",
+          "status": "Not on Hexagon"
+        },
+        "palomar": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "arxiv": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "lean4": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "summary": "",
+          "url": ""
+        },
+        "lean": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "url": ""
+        }
+      }
+    },
     {
       "master_id": "VVVPF.WPZMF",
       "user": "davegoel",
@@ -1029,9 +1492,9 @@
           "earliest_source": "GitHub",
           "date": "2026-12-30",
           "pdf_url": "https://mathpreprints.org/XKXKH.DPWPQ/v1.pdf",
-          "lean4": false,
-          "lean4_status": "none",
-          "lean4_url": "",
+          "lean4": true,
+          "lean4_status": "partial",
+          "lean4_url": "https://github.com/david44hello/paper_d4_high_density_fourier_gaps/tree/v1",
           "note": "",
           "zenodo_record_id": "25771324",
           "zenodo_url": "https://zenodo.org/records/25771324",
@@ -1148,17 +1611,17 @@
           "status": ""
         },
         "lean4": {
-          "status": "NONE",
+          "status": "PARTIAL",
           "verified": false,
-          "label": "",
-          "summary": "",
-          "url": ""
+          "label": "Lean 4 (partial)",
+          "summary": "Partial Lean 4 companion (selected steps; see paper footnote)",
+          "url": "https://github.com/david44hello/paper_d4_high_density_fourier_gaps"
         },
         "lean": {
-          "status": "NONE",
+          "status": "PARTIAL",
           "verified": false,
-          "label": "",
-          "url": ""
+          "label": "Partial Lean 4 companion (selected steps; see paper footnote)",
+          "url": "https://github.com/david44hello/paper_d4_high_density_fourier_gaps"
         }
       }
     },
@@ -4095,7 +4558,7 @@
           "zenodo_url": "https://zenodo.org/records/25766531",
           "github_tag": "v1",
           "github_tag_url": "https://github.com/david44hello/paper_hadwiger_illumination_anti_blocking/tree/v1",
-          "hexagon_status": "QUEUED",
+          "hexagon_status": "MODERATION",
           "palomar_id": "",
           "platforms": {
             "mathfolio": {
@@ -4123,7 +4586,7 @@
             },
             "hexagon": {
               "present": false,
-              "status": "QUEUED",
+              "status": "MODERATION",
               "url": "",
               "id": "",
               "version": "",
@@ -4584,13 +5047,13 @@
           "pdf_url": "https://mathpreprints.org/SZVTR.FMLKG/v2.pdf",
           "lean4": true,
           "lean4_status": "partial",
-          "lean4_url": "https://github.com/david44hello/paper_hadwiger_illumination_chromatic_number/tree/v2",
+          "lean4_url": "https://github.com/david44hello/paper_hadwiger_illumination_chromatic_number/tree/main/lean",
           "note": "",
           "zenodo_record_id": "25773119",
           "zenodo_url": "https://zenodo.org/records/25773119",
           "github_tag": "v2",
           "github_tag_url": "https://github.com/david44hello/paper_hadwiger_illumination_chromatic_number/tree/v2",
-          "hexagon_status": "NONE",
+          "hexagon_status": "QUEUED",
           "palomar_id": "",
           "platforms": {
             "mathfolio": {
@@ -4618,7 +5081,7 @@
             },
             "hexagon": {
               "present": false,
-              "status": "NONE",
+              "status": "QUEUED",
               "url": "",
               "id": "",
               "version": "",
@@ -4793,13 +5256,13 @@
           "verified": false,
           "label": "Lean 4 (partial)",
           "summary": "Partial Lean 4 companion (selected steps; see paper footnote)",
-          "url": "https://github.com/david44hello/paper_hadwiger_illumination_chromatic_number"
+          "url": "https://github.com/david44hello/paper_hadwiger_illumination_chromatic_number/tree/main/lean"
         },
         "lean": {
           "status": "PARTIAL",
           "verified": false,
           "label": "Partial Lean 4 companion (selected steps; see paper footnote)",
-          "url": "https://github.com/david44hello/paper_hadwiger_illumination_chromatic_number"
+          "url": "https://github.com/david44hello/paper_hadwiger_illumination_chromatic_number/tree/main/lean"
         }
       }
     },
@@ -6328,7 +6791,7 @@
           "zenodo_url": "https://zenodo.org/records/25748613",
           "github_tag": "v1",
           "github_tag_url": "https://github.com/david44hello/paper_almost_periodic_lipschitz_failure/tree/v1",
-          "hexagon_status": "MODERATION",
+          "hexagon_status": "LIVE",
           "palomar_id": "",
           "platforms": {
             "mathfolio": {
@@ -6355,12 +6818,12 @@
               "utc": "2026-12-29 11:05 UTC"
             },
             "hexagon": {
-              "present": false,
-              "status": "MODERATION",
-              "url": "",
-              "id": "",
+              "present": true,
+              "status": "LIVE",
+              "url": "https://hexagonmath.org/2612.11808",
+              "id": "2612.11808",
               "version": "",
-              "utc": ""
+              "utc": "2026-12-30 01:17 UTC"
             },
             "palomar": {
               "present": false,
@@ -6423,10 +6886,10 @@
           "status": "Live (MV1)"
         },
         "hexagon": {
-          "id": "",
-          "version": "",
-          "url": "",
-          "status": "Not on Hexagon"
+          "id": "2612.11808",
+          "version": "MV1",
+          "url": "https://hexagonmath.org/2612.11808",
+          "status": "Live (MV1)"
         },
         "palomar": {
           "id": "",
@@ -7813,7 +8276,7 @@
           "zenodo_url": "https://zenodo.org/records/25747070",
           "github_tag": "v1",
           "github_tag_url": "https://github.com/david44hello/paper_radiation_reaction_five_laws/tree/v1",
-          "hexagon_status": "MODERATION",
+          "hexagon_status": "LIVE",
           "palomar_id": "",
           "platforms": {
             "mathfolio": {
@@ -7840,12 +8303,12 @@
               "utc": "2026-12-29 09:20 UTC"
             },
             "hexagon": {
-              "present": false,
-              "status": "MODERATION",
-              "url": "",
-              "id": "",
+              "present": true,
+              "status": "LIVE",
+              "url": "https://hexagonmath.org/2612.11770",
+              "id": "2612.11770",
               "version": "",
-              "utc": ""
+              "utc": "2026-12-30 00:52 UTC"
             },
             "palomar": {
               "present": false,
@@ -7908,10 +8371,10 @@
           "status": "Live (MV1)"
         },
         "hexagon": {
-          "id": "",
-          "version": "",
-          "url": "",
-          "status": "Not on Hexagon"
+          "id": "2612.11770",
+          "version": "MV1",
+          "url": "https://hexagonmath.org/2612.11770",
+          "status": "Live (MV1)"
         },
         "palomar": {
           "id": "",
@@ -57051,17 +57514,89 @@
         }
       ],
       "orcid": "0009-0008-7568-1943",
-      "title": "The Quantum Monte Carlo Sign Problem Survives Every Single-Site Rotation in Frustrated Magnets",
-      "abstract": "The quantum Monte Carlo (QMC) sign problem is a central barrier to unbiased simulation of frustrated quantum magnets, chiral spin materials, and doped correlated fermions. Existing results establish worst-case NP-hardness for arbitrary spin glasses, binary decision complexity for exact stoquasticity, or topological and symmetry-protected obstructions, leaving open whether continuous single-site unitary rotations can drive the entrywise-comparison free-energy cost density Delta f(beta, U) = f_beta(H) - f_beta(H_abs^(U)) to zero as N -> infinity on canonical frustrated lattices. Here we prove uniform N -> infinity thermodynamic lower bounds under single-site SU(2)^N rotations together with local matrix-norm and tensor-weight identities across fixed-size cluster and fermionic orbital unitary hierarchies. First, for arbitrary bilinear spin-1/2 coupling tensors J_e on any simple graph (isotropic Heisenberg, anisotropic XXZ/XYZ, and chiral Dzyaloshinskii-Moriya) and any U in SU(2)^N, we prove a two-spin-flip singular-value interlacing floor |(h_e^(U))_{00,11}| + |(h_e^(U))_{01,10}| >= (1/2) sigma_min(J_e). Combining this with finite-cluster Anderson superadditivity and Peierls-Bogoliubov duality proves strictly positive N -> infinity zero-temperature floors c > 0 and finite-temperature guarantees c - (ln 2)/beta > 0 for beta > (ln 2)/c (including, for Heisenberg couplings, c >= 0.1158 J on 2D triangular, c >= 0.1849 J on 3D pyrochlore, c >= 0.0271 J on 2D kagome, and c >= 0.2627 J_1 on 2D J_1-J_2 square at J_2 = 0.65 J_1; all 20 reported Anderson bounds certified via exact integer congruence), while explaining individual-bond two-flip cancellation on rank-deficient XY and Kitaev bonds. Second, for arbitrary fixed-size r-site clusters with Heisenberg bonds between them, under prod_c U(2^{r_c}), we prove an exact multi-bond Bloch-Gram two-cluster-flip Frobenius identity separating vertex-disjoint matchings (with a single-bond Schatten-1/l_1 floor >= (1/8)|J_ab| and a Z_3-DFT witness (2 sqrt(5) + sqrt(2))/24 = (1/16) J^2 by singlet nullification). Third, for repulsive Hubbard models under U(M) x U(M), we prove exact interaction-tensor inverse-participation-ratio (IPR)...",
+      "title": "The Quantum Sign Problem Stays Exponential in Four Cold Frustrated Magnets, However You Rotate Each Spin",
+      "abstract": "World-line quantum Monte Carlo simulations of frustrated magnets suffer from the sign problem: in the usual bases some configuration weights are negative, and the average sign decays exponentially with the number of spins. Although a suitable rotation of each single spin removes the signs completely in some models, it was open whether such rotations can stop the exponential decay on large frustrated lattices. We prove that they cannot, at low temperature and without a magnetic field, for the nearest-neighbor spin-1/2 Heisenberg antiferromagnet on large periodic triangular, kagome and pyrochlore lattices, and also on the square lattice with a next-nearest-neighbor coupling between 0.27 and 1.81 times the nearest-neighbor one. On the triangular lattice at zero temperature, the free-energy cost per spin that drives this decay is at least 0.1158 times the exchange coupling, and similar bounds hold for some anisotropic couplings and with some added Dzyaloshinskii-Moriya terms. By contrast, rotations of larger clusters of spins, or of the orbitals in the Hubbard model, can remove the signs in some cases.",
       "category": "Quantum Many-Body / Computational Physics / Quantum Statistical Mechanics",
       "discipline": "Physics & Science",
-      "latest_version": "MV2",
-      "version_count": 2,
+      "latest_version": "MV3",
+      "version_count": 3,
       "first_date": "2026-12-21T20:38:40Z",
-      "latest_date": "2026-12-23T12:14:48Z",
+      "latest_date": "2026-12-30T01:36:30Z",
       "published_date": "2026-12-21",
-      "pdf_url": "https://mathpreprints.org/GGJCF.BYJZP/v2.pdf",
+      "pdf_url": "https://mathpreprints.org/GGJCF.BYJZP/v3.pdf",
       "versions": [
+        {
+          "orig_version": "v3",
+          "version": "MV3",
+          "earliest_utc": "2026-12-30 01:36 UTC",
+          "earliest_utc_iso": "2026-12-30T01:36:30Z",
+          "earliest_source": "GitHub",
+          "date": "2026-12-30",
+          "pdf_url": "https://mathpreprints.org/GGJCF.BYJZP/v3.pdf",
+          "lean4": true,
+          "lean4_status": "verified",
+          "lean4_url": "https://github.com/david44hello/paper_qmc_sign_problem_lower_bounds/tree/v3",
+          "note": "",
+          "zenodo_record_id": "25774407",
+          "zenodo_url": "https://zenodo.org/records/25774407",
+          "github_tag": "v3",
+          "github_tag_url": "https://github.com/david44hello/paper_qmc_sign_problem_lower_bounds/tree/v3",
+          "hexagon_status": "QUEUED",
+          "palomar_id": "",
+          "platforms": {
+            "mathfolio": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://mathpreprints.org/GGJCF.BYJZP/mv3/",
+              "utc": "2026-12-30 01:45 UTC",
+              "has_pdf": true
+            },
+            "github": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://github.com/david44hello/paper_qmc_sign_problem_lower_bounds/tree/v3",
+              "tag": "v3",
+              "utc": "2026-12-30 01:36 UTC"
+            },
+            "zenodo": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://zenodo.org/records/25774407",
+              "record_id": "25774407",
+              "doi": "10.5281/zenodo.25774407",
+              "version": "v3",
+              "utc": "2026-12-30 01:45 UTC"
+            },
+            "hexagon": {
+              "present": false,
+              "status": "QUEUED",
+              "url": "https://hexagonmath.org/2612.06697",
+              "id": "2612.06697",
+              "version": "",
+              "utc": ""
+            },
+            "palomar": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "utc": ""
+            }
+          },
+          "version_slug": "mv3",
+          "authors": [
+            {
+              "name": "Dave Goel",
+              "orcid": "0009-0008-7568-1943",
+              "handle": "davegoel"
+            }
+          ],
+          "pdf_sha256": "7b9cdbefc49a46ad33d567580cbd69b43acbea899b43bfa97b3f3259f790e45d",
+          "pdf_bytes": 2134913,
+          "proofs": {
+            "has_proofs": false
+          }
+        },
         {
           "orig_version": "v2",
           "version": "MV2",
@@ -57069,7 +57604,7 @@
           "earliest_utc_iso": "2026-12-23T12:14:48Z",
           "earliest_source": "GitHub",
           "date": "2026-12-23",
-          "pdf_url": "https://mathpreprints.org/GGJCF.BYJZP/v2.pdf",
+          "pdf_url": "https://zenodo.org/records/25563872/files/qmc_sign_problem_lower_bounds_v2.pdf",
           "lean4": true,
           "lean4_status": "verified",
           "lean4_url": "https://github.com/david44hello/paper_qmc_sign_problem_lower_bounds/tree/v2",
@@ -57157,7 +57692,7 @@
           "earliest_utc_iso": "2026-12-21T20:38:40Z",
           "earliest_source": "Zenodo",
           "date": "2026-12-21",
-          "pdf_url": "https://zenodo.org/records/25504226/files/qmc_sign_problem_lower_bounds_v1.pdf",
+          "pdf_url": "https://mathpreprints.org/GGJCF.BYJZP/v1.pdf",
           "lean4": false,
           "lean4_status": "none",
           "lean4_url": "",
@@ -57241,24 +57776,24 @@
       ],
       "mirrors": {
         "master": {
-          "version": "MV2",
+          "version": "MV3",
           "url": "https://mathfolio.org/GGJCF.BYJZP",
           "status": "Master",
-          "pdf_url": "https://mathpreprints.org/GGJCF.BYJZP/v2.pdf"
+          "pdf_url": "https://mathpreprints.org/GGJCF.BYJZP/v3.pdf"
         },
         "zenodo": {
-          "version": "MV2",
+          "version": "MV3",
           "doi": "10.5281/zenodo.25504225",
-          "record_id": "25563872",
+          "record_id": "25774407",
           "url": "https://doi.org/10.5281/zenodo.25504225",
-          "status": "Live (MV2)"
+          "status": "Live (MV3)"
         },
         "github": {
           "repo": "david44hello/paper_qmc_sign_problem_lower_bounds",
-          "version": "MV2",
-          "tag": "v2",
+          "version": "MV3",
+          "tag": "v3",
           "url": "https://github.com/david44hello/paper_qmc_sign_problem_lower_bounds",
-          "status": "Live (MV2)"
+          "status": "Live (MV3)"
         },
         "hexagon": {
           "id": "2612.06697",
