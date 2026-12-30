@@ -1,7 +1,7 @@
 {
   "site_name": "MathPreprints",
   "domain": "mathpreprints.org",
-  "generated_utc": "2026-12-30T20:31:22Z",
+  "generated_utc": "2026-12-30T20:56:22Z",
   "users": [
     {
       "username": "davegoel",
@@ -9,7 +9,7 @@
       "orcid": "0009-0008-7568-1943",
       "affiliation": "Independent",
       "hosting_mode": "hosted",
-      "paper_count": 685,
+      "paper_count": 687,
       "profile_path": "/u/davegoel/",
       "scholar_url": "https://scholar.google.com/citations?user=9O2t-MoAAAAJ",
       "arxiv_url": "https://arxiv.org/a/goel_d_2.html",
@@ -37,8 +37,322 @@
       "external_works": []
     }
   ],
-  "paper_count": 685,
+  "paper_count": 687,
   "papers": [
+    {
+      "master_id": "JBLTL.KBJPF",
+      "user": "davegoel",
+      "lifecycle_state": "ACTIVE",
+      "author": "Dave Goel",
+      "authors": [
+        {
+          "name": "Dave Goel",
+          "orcid": "0009-0008-7568-1943",
+          "handle": "davegoel"
+        }
+      ],
+      "orcid": "0009-0008-7568-1943",
+      "title": "In Every Dimension, Hadwiger's (1957) Illumination Conjecture Holds Within Banach–Mazur Distance 3/2 of the Cube",
+      "abstract": "Hadwiger's illumination conjecture says that the boundary of every convex body in ℝⁿ can be illuminated by at most 2ⁿ directions, and that only parallelotopes need all 2ⁿ. We prove it, in every dimension, for all convex bodies whose Banach–Mazur distance from the cube is at most 3/2. No symmetry or smoothness is needed. Livshyts and Tikhomirov proved this in a neighborhood of the cube that depends on the dimension. The conjecture also holds if the body lies in Q=[−1,1]ⁿ and contains the 2n cubes of half the size centered at the points ±0.29eⱼ. Such bodies can have distances from the cube that tend to 2. We then study how many directions can be saved. If a body contains Q/√2, lies in Q, and needs 2ⁿ−k directions, where n is large and k ≤ 2^(0.605n), then it has a unique enclosing parallelotope of least volume, and at least k and at most 8k of the vertices of this parallelotope lie outside the body. For large n the inner cube can be replaced by a truncated cube: the conjecture holds for every body that lies in Q and contains the points of Q with ∑ᵢ |xᵢ| ≤ n/4, or a slightly smaller copy of this set. Finally, we treat bodies that only touch a cube in prescribed places. If a body lies in B × [0,1]ᵐ, projects onto an arbitrary convex body B, and its fibers over the extreme points of B meet all j-dimensional faces of the cube, then 2ᵐ times as many directions as for B are enough for m ≥ 3j, and for large j already for m ≥ 2.6j. For bodies in a cube that meet all open edges but contain no vertex, the largest illumination number is 5 in dimension 3 and 72 in dimension 7. The conjecture remains open in general. This work was done with the assistance of AI tools under the author's supervision and steer; the author takes full responsibility for all contents.",
+      "category": "Mathematics",
+      "discipline": "Mathematics",
+      "latest_version": "MV1",
+      "version_count": 1,
+      "first_date": "2026-12-30T20:51:22Z",
+      "latest_date": "2026-12-30T20:51:22Z",
+      "published_date": "2026-12-30",
+      "pdf_url": "https://mathpreprints.org/JBLTL.KBJPF/v1.pdf",
+      "versions": [
+        {
+          "orig_version": "v1",
+          "version": "MV1",
+          "earliest_utc": "2026-12-30 20:51 UTC",
+          "earliest_utc_iso": "2026-12-30T20:51:22Z",
+          "earliest_source": "GitHub",
+          "date": "2026-12-30",
+          "pdf_url": "https://mathpreprints.org/JBLTL.KBJPF/v1.pdf",
+          "lean4": false,
+          "lean4_status": "none",
+          "lean4_url": "",
+          "note": "",
+          "zenodo_record_id": "25807623",
+          "zenodo_url": "https://zenodo.org/records/25807623",
+          "github_tag": "v1",
+          "github_tag_url": "https://github.com/david44hello/paper_hadwiger_illumination_near_cube/tree/v1",
+          "hexagon_status": "NONE",
+          "palomar_id": "",
+          "platforms": {
+            "mathfolio": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://mathpreprints.org/JBLTL.KBJPF/mv1/",
+              "utc": "2026-12-30 20:55 UTC",
+              "has_pdf": true
+            },
+            "github": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://github.com/david44hello/paper_hadwiger_illumination_near_cube/tree/v1",
+              "tag": "v1",
+              "utc": "2026-12-30 20:51 UTC"
+            },
+            "zenodo": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://zenodo.org/records/25807623",
+              "record_id": "25807623",
+              "doi": "10.5281/zenodo.25807623",
+              "version": "v1",
+              "utc": "2026-12-30 20:55 UTC"
+            },
+            "hexagon": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "version": "",
+              "utc": ""
+            },
+            "palomar": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "utc": ""
+            }
+          },
+          "version_slug": "mv1",
+          "authors": [
+            {
+              "name": "Dave Goel",
+              "orcid": "0009-0008-7568-1943",
+              "handle": "davegoel"
+            }
+          ],
+          "pdf_sha256": "a582955e6d59e468b651e6aaa3458ecd5e33a91c3688128c111f3e79b8547b05",
+          "pdf_bytes": 1156094,
+          "proofs": {
+            "has_proofs": true,
+            "sha256sums_url": "https://mathpreprints.org/JBLTL.KBJPF/proofs/v1/SHA256SUMS.txt",
+            "tsr_url": "https://mathpreprints.org/JBLTL.KBJPF/proofs/v1/hadwiger_illumination_near_cube_v1.pdf.tsr",
+            "tsr_sums_url": "https://mathpreprints.org/JBLTL.KBJPF/proofs/v1/SHA256SUMS.txt.tsr",
+            "ots_url": "https://mathpreprints.org/JBLTL.KBJPF/proofs/v1/hadwiger_illumination_near_cube_v1.pdf.ots",
+            "ots_sums_url": "https://mathpreprints.org/JBLTL.KBJPF/proofs/v1/SHA256SUMS.txt.ots",
+            "proof_doc_url": "https://mathpreprints.org/JBLTL.KBJPF/proofs/v1/TIMESTAMP_PROOF.md",
+            "github_timestamps_url": "https://github.com/david44hello/paper_hadwiger_illumination_near_cube/tree/main/timestamps/v1",
+            "files": [
+              "SHA256SUMS.txt",
+              "SHA256SUMS.txt.ots",
+              "SHA256SUMS.txt.tsr",
+              "TIMESTAMP_PROOF.md",
+              "TIMESTAMP_PROOF.txt",
+              "hadwiger_illumination_near_cube_v1.pdf.ots",
+              "hadwiger_illumination_near_cube_v1.pdf.tsr"
+            ]
+          }
+        }
+      ],
+      "mirrors": {
+        "master": {
+          "version": "MV1",
+          "url": "https://mathfolio.org/JBLTL.KBJPF",
+          "status": "Master",
+          "pdf_url": "https://mathpreprints.org/JBLTL.KBJPF/v1.pdf"
+        },
+        "zenodo": {
+          "version": "MV1",
+          "doi": "10.5281/zenodo.25807622",
+          "record_id": "25807623",
+          "url": "https://doi.org/10.5281/zenodo.25807622",
+          "status": "Live (MV1)"
+        },
+        "github": {
+          "repo": "david44hello/paper_hadwiger_illumination_near_cube",
+          "version": "MV1",
+          "tag": "v1",
+          "url": "https://github.com/david44hello/paper_hadwiger_illumination_near_cube",
+          "status": "Live (MV1)"
+        },
+        "hexagon": {
+          "id": "",
+          "version": "",
+          "url": "",
+          "status": "Not on Hexagon"
+        },
+        "palomar": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "arxiv": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "lean4": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "summary": "",
+          "url": ""
+        },
+        "lean": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "url": ""
+        }
+      }
+    },
+    {
+      "master_id": "WJCQJ.DZDFB",
+      "user": "davegoel",
+      "lifecycle_state": "ACTIVE",
+      "author": "Dave Goel",
+      "authors": [
+        {
+          "name": "Dave Goel",
+          "orcid": "0009-0008-7568-1943",
+          "handle": "davegoel"
+        }
+      ],
+      "orcid": "0009-0008-7568-1943",
+      "title": "Renormalized Solutions of the Boltzmann Equation Can Create Matter, but Never with Finitely Many Collisions",
+      "abstract": "DiPerna and Lions proved in 1989 that the Boltzmann equation has global renormalized solutions for initial data of any size. The solutions that they construct conserve the mass. Does this follow from the renormalized equation itself? We show that it does not. For the soft potentials |v−w|^γ, −2<γ<0, with Grad's cut-off and the angles of hard spheres, every radial initial state that does not depend on the position and has finite mass, energy and entropy, except zero, has infinitely many renormalized solutions, continuous in time with values in L¹, whose mass increases, while their energy is constant and their entropy is bounded. The matter comes in at a single velocity, and the renormalized equation, which is an equation for almost every velocity, does not see it. So this equation alone does not give uniqueness, not even for a Maxwellian as the initial state, and for some Maxwellians the additional solutions violate Boltzmann's H-theorem. A finite number of collisions excludes the creation of matter and the failure of the H-theorem. For hard spheres and for all power laws with Grad's cut-off we show that every renormalized solution with a bounded energy and finitely many collisions in a bounded time conserves the mass and satisfies the H-theorem with equality, in a periodic box and in the whole space (there the initial state needs a finite second moment in the position). We do not suppose any inequality for the entropy. For solutions that do not depend on the position, with finite entropy at the beginning, this equality is due to Lu (1999), for hard spheres and other kernels that are not soft. Gismondi, Golding and Novack conjectured in 2026 that there are steady renormalized solutions with finite mass, energy and entropy that are not Maxwellians. By our theorems an example for hard spheres in a periodic box, other than zero, needs at least two space variables and infinitely many collisions in a unit of time. Between the two results lies the finite entropy production that Lions demanded in 1994. For radial solutions without a position we show that it gives a constant mass for one explicit kernel, and for soft potentials if the density near v = 0 is at all...",
+      "category": "Mathematics",
+      "discipline": "Mathematics",
+      "latest_version": "MV1",
+      "version_count": 1,
+      "first_date": "2026-12-30T20:46:30Z",
+      "latest_date": "2026-12-30T20:46:30Z",
+      "published_date": "2026-12-30",
+      "pdf_url": "https://mathpreprints.org/WJCQJ.DZDFB/v1.pdf",
+      "versions": [
+        {
+          "orig_version": "v1",
+          "version": "MV1",
+          "earliest_utc": "2026-12-30 20:46 UTC",
+          "earliest_utc_iso": "2026-12-30T20:46:30Z",
+          "earliest_source": "GitHub",
+          "date": "2026-12-30",
+          "pdf_url": "https://mathpreprints.org/WJCQJ.DZDFB/v1.pdf",
+          "lean4": false,
+          "lean4_status": "none",
+          "lean4_url": "",
+          "note": "",
+          "zenodo_record_id": "25808124",
+          "zenodo_url": "https://zenodo.org/records/25808124",
+          "github_tag": "v1",
+          "github_tag_url": "https://github.com/david44hello/paper_boltzmann_renormalized_mass_entropy/tree/v1",
+          "hexagon_status": "NONE",
+          "palomar_id": "",
+          "platforms": {
+            "mathfolio": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://mathpreprints.org/WJCQJ.DZDFB/mv1/",
+              "utc": "2026-12-30 20:55 UTC",
+              "has_pdf": true
+            },
+            "github": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://github.com/david44hello/paper_boltzmann_renormalized_mass_entropy/tree/v1",
+              "tag": "v1",
+              "utc": "2026-12-30 20:46 UTC"
+            },
+            "zenodo": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://zenodo.org/records/25808124",
+              "record_id": "25808124",
+              "doi": "10.5281/zenodo.25808124",
+              "version": "v1",
+              "utc": "2026-12-30 20:50 UTC"
+            },
+            "hexagon": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "version": "",
+              "utc": ""
+            },
+            "palomar": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "utc": ""
+            }
+          },
+          "version_slug": "mv1",
+          "authors": [
+            {
+              "name": "Dave Goel",
+              "orcid": "0009-0008-7568-1943",
+              "handle": "davegoel"
+            }
+          ],
+          "pdf_sha256": "11ac8d3a23dca8a8a450e050840c5867622e8b57200069b210ecae7f8e959cdd",
+          "pdf_bytes": 673723,
+          "proofs": {
+            "has_proofs": false
+          }
+        }
+      ],
+      "mirrors": {
+        "master": {
+          "version": "MV1",
+          "url": "https://mathfolio.org/WJCQJ.DZDFB",
+          "status": "Master",
+          "pdf_url": "https://mathpreprints.org/WJCQJ.DZDFB/v1.pdf"
+        },
+        "zenodo": {
+          "version": "MV1",
+          "doi": "10.5281/zenodo.25808123",
+          "record_id": "25808124",
+          "url": "https://doi.org/10.5281/zenodo.25808123",
+          "status": "Live (MV1)"
+        },
+        "github": {
+          "repo": "david44hello/paper_boltzmann_renormalized_mass_entropy",
+          "version": "MV1",
+          "tag": "v1",
+          "url": "https://github.com/david44hello/paper_boltzmann_renormalized_mass_entropy",
+          "status": "Live (MV1)"
+        },
+        "hexagon": {
+          "id": "",
+          "version": "",
+          "url": "",
+          "status": "Not on Hexagon"
+        },
+        "palomar": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "arxiv": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "lean4": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "summary": "",
+          "url": ""
+        },
+        "lean": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "url": ""
+        }
+      }
+    },
     {
       "master_id": "BFHJB.WGQBG",
       "user": "davegoel",
