@@ -1,7 +1,7 @@
 {
   "site_name": "MathPreprints",
   "domain": "mathpreprints.org",
-  "generated_utc": "2026-12-30T01:09:01Z",
+  "generated_utc": "2026-12-30T01:28:01Z",
   "users": [
     {
       "username": "davegoel",
@@ -9,7 +9,7 @@
       "orcid": "0009-0008-7568-1943",
       "affiliation": "Independent",
       "hosting_mode": "hosted",
-      "paper_count": 647,
+      "paper_count": 649,
       "profile_path": "/u/davegoel/",
       "scholar_url": "https://scholar.google.com/citations?user=9O2t-MoAAAAJ",
       "arxiv_url": "https://arxiv.org/a/goel_d_2.html",
@@ -37,8 +37,322 @@
       "external_works": []
     }
   ],
-  "paper_count": 647,
+  "paper_count": 649,
   "papers": [
+    {
+      "master_id": "PNHLK.BZFJM",
+      "user": "davegoel",
+      "lifecycle_state": "ACTIVE",
+      "author": "Dave Goel",
+      "authors": [
+        {
+          "name": "Dave Goel",
+          "orcid": "0009-0008-7568-1943",
+          "handle": "davegoel"
+        }
+      ],
+      "orcid": "0009-0008-7568-1943",
+      "title": "The Full 1D Euler Equations Have Global Entropy Solutions for Small Periodic Data, Solving a Problem Stated as Open by Qu and Xin (2016)",
+      "abstract": "We prove that the full Euler equations of gas dynamics in one space dimension, which conserve mass, momentum and energy, have entropy solutions for all time when the initial data are periodic, close to a constant state, and of small total variation per period. The total variation per period stays bounded, uniformly in time, by a constant times the size of the data. For isentropic gases global existence is a theorem of Glimm and Lax (1970). For the full system Qu and Xin (2016) identified it as an open problem. There sound can be reflected at entropy variations and need not decay, and to our knowledge general existence results for such data and gas laws previously covered only long finite times. Near the constant state the gas law is smooth and general, with positive temperature, a strictly convex internal energy and a pressure that, at fixed entropy, has a negative first and a positive second derivative in the specific volume. The main point is a bound, uniform in time, for the spatial variation of the entropy that shocks create. We show that it is controlled by the physical entropy production, up to terms of third order in the size of the data, through a functional that measures only waves in dense clusters. As time tends to infinity the entropy, as a function of the mass coordinate, converges in total variation to a limit, and the strength of the largest shock tends to zero. At every time $t>0$ the variation of the sound per period is at most a constant times the sum of $1/t$ and the variation of the limiting entropy, where the unit of mass is the mass in one period. So the sound decays at least at the rate of Glimm and Lax if the limiting entropy is constant. This work was done with the assistance of AI tools under the author's supervision and steer; the author takes full responsibility for all contents.",
+      "category": "Mathematics",
+      "discipline": "Mathematics",
+      "latest_version": "MV1",
+      "version_count": 1,
+      "first_date": "2026-12-30T01:21:35Z",
+      "latest_date": "2026-12-30T01:21:35Z",
+      "published_date": "2026-12-30",
+      "pdf_url": "https://mathpreprints.org/PNHLK.BZFJM/v1.pdf",
+      "versions": [
+        {
+          "orig_version": "v1",
+          "version": "MV1",
+          "earliest_utc": "2026-12-30 01:21 UTC",
+          "earliest_utc_iso": "2026-12-30T01:21:35Z",
+          "earliest_source": "GitHub",
+          "date": "2026-12-30",
+          "pdf_url": "https://mathpreprints.org/PNHLK.BZFJM/v1.pdf",
+          "lean4": false,
+          "lean4_status": "none",
+          "lean4_url": "",
+          "note": "",
+          "zenodo_record_id": "25773814",
+          "zenodo_url": "https://zenodo.org/records/25773814",
+          "github_tag": "v1",
+          "github_tag_url": "https://github.com/david44hello/paper_full_euler_small_periodic_data/tree/v1",
+          "hexagon_status": "NONE",
+          "palomar_id": "",
+          "platforms": {
+            "mathfolio": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://mathpreprints.org/PNHLK.BZFJM/mv1/",
+              "utc": "2026-12-30 01:26 UTC",
+              "has_pdf": true
+            },
+            "github": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://github.com/david44hello/paper_full_euler_small_periodic_data/tree/v1",
+              "tag": "v1",
+              "utc": "2026-12-30 01:21 UTC"
+            },
+            "zenodo": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://zenodo.org/records/25773814",
+              "record_id": "25773814",
+              "doi": "10.5281/zenodo.25773814",
+              "version": "v1",
+              "utc": "2026-12-30 01:25 UTC"
+            },
+            "hexagon": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "version": "",
+              "utc": ""
+            },
+            "palomar": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "utc": ""
+            }
+          },
+          "version_slug": "mv1",
+          "authors": [
+            {
+              "name": "Dave Goel",
+              "orcid": "0009-0008-7568-1943",
+              "handle": "davegoel"
+            }
+          ],
+          "pdf_sha256": "86e4ce12da022765222fefa5b17393d9c59883d1303d50d8e2179b9c98f103be",
+          "pdf_bytes": 597581,
+          "proofs": {
+            "has_proofs": true,
+            "sha256sums_url": "https://mathpreprints.org/PNHLK.BZFJM/proofs/v1/SHA256SUMS.txt",
+            "tsr_url": "https://mathpreprints.org/PNHLK.BZFJM/proofs/v1/full_euler_small_periodic_data_v1.pdf.tsr",
+            "tsr_sums_url": "https://mathpreprints.org/PNHLK.BZFJM/proofs/v1/SHA256SUMS.txt.tsr",
+            "ots_url": "https://mathpreprints.org/PNHLK.BZFJM/proofs/v1/full_euler_small_periodic_data_v1.pdf.ots",
+            "ots_sums_url": "https://mathpreprints.org/PNHLK.BZFJM/proofs/v1/SHA256SUMS.txt.ots",
+            "proof_doc_url": "https://mathpreprints.org/PNHLK.BZFJM/proofs/v1/TIMESTAMP_PROOF.md",
+            "github_timestamps_url": "https://github.com/david44hello/paper_full_euler_small_periodic_data/tree/main/timestamps/v1",
+            "files": [
+              "SHA256SUMS.txt",
+              "SHA256SUMS.txt.ots",
+              "SHA256SUMS.txt.tsr",
+              "TIMESTAMP_PROOF.md",
+              "TIMESTAMP_PROOF.txt",
+              "full_euler_small_periodic_data_v1.pdf.ots",
+              "full_euler_small_periodic_data_v1.pdf.tsr"
+            ]
+          }
+        }
+      ],
+      "mirrors": {
+        "master": {
+          "version": "MV1",
+          "url": "https://mathfolio.org/PNHLK.BZFJM",
+          "status": "Master",
+          "pdf_url": "https://mathpreprints.org/PNHLK.BZFJM/v1.pdf"
+        },
+        "zenodo": {
+          "version": "MV1",
+          "doi": "10.5281/zenodo.25773813",
+          "record_id": "25773814",
+          "url": "https://doi.org/10.5281/zenodo.25773813",
+          "status": "Live (MV1)"
+        },
+        "github": {
+          "repo": "david44hello/paper_full_euler_small_periodic_data",
+          "version": "MV1",
+          "tag": "v1",
+          "url": "https://github.com/david44hello/paper_full_euler_small_periodic_data",
+          "status": "Live (MV1)"
+        },
+        "hexagon": {
+          "id": "",
+          "version": "",
+          "url": "",
+          "status": "Not on Hexagon"
+        },
+        "palomar": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "arxiv": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "lean4": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "summary": "",
+          "url": ""
+        },
+        "lean": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "url": ""
+        }
+      }
+    },
+    {
+      "master_id": "DCZDQ.NBDBR",
+      "user": "davegoel",
+      "lifecycle_state": "ACTIVE",
+      "author": "Dave Goel",
+      "authors": [
+        {
+          "name": "Dave Goel",
+          "orcid": "0009-0008-7568-1943",
+          "handle": "davegoel"
+        }
+      ],
+      "orcid": "0009-0008-7568-1943",
+      "title": "The Avramov–Buchweitz–Iyengar (2007) Rank Conjecture Holds in Characteristic 2, Even over Singular Local Rings",
+      "abstract": "Over every commutative Noetherian local ring of characteristic two and dimension d, a differential module admitting a finite free flag with nonzero finite-length homology has rank at least 2ᵈ. This proves the Avramov–Buchweitz–Iyengar (2007) rank conjecture (Conjecture 5.3) in characteristic two without a regularity assumption, including over singular local rings. At an odd prime p, we prove the exponential lower bound p^(d/(p−1)) for two-periodic complexes with a finite free flag and nonzero finite-length homology over every d-dimensional commutative Noetherian local ring of characteristic p. Both bounds apply to bounded complexes of finite free modules of arbitrary length, with d replaced by the least height of a prime in the homology support. We build on VandeBogert's one-parameter deformation of the Tate differential and on normalized Frobenius-pullback length estimates, comparing the cyclic Tate construction on iterated Frobenius pullbacks with free modules of generic Frobenius rank via an exact spectral functor and two-scale Koszul complexes. This work was done with the assistance of AI tools under the author's supervision and steer; the author takes full responsibility for all contents.",
+      "category": "Mathematics",
+      "discipline": "Mathematics",
+      "latest_version": "MV1",
+      "version_count": 1,
+      "first_date": "2026-12-30T01:14:33Z",
+      "latest_date": "2026-12-30T01:14:33Z",
+      "published_date": "2026-12-30",
+      "pdf_url": "https://mathpreprints.org/DCZDQ.NBDBR/v1.pdf",
+      "versions": [
+        {
+          "orig_version": "v1",
+          "version": "MV1",
+          "earliest_utc": "2026-12-30 01:14 UTC",
+          "earliest_utc_iso": "2026-12-30T01:14:33Z",
+          "earliest_source": "GitHub",
+          "date": "2026-12-30",
+          "pdf_url": "https://mathpreprints.org/DCZDQ.NBDBR/v1.pdf",
+          "lean4": false,
+          "lean4_status": "none",
+          "lean4_url": "",
+          "note": "",
+          "zenodo_record_id": "25771707",
+          "zenodo_url": "https://zenodo.org/records/25771707",
+          "github_tag": "v1",
+          "github_tag_url": "https://github.com/david44hello/paper_abi_rank_local_rings/tree/v1",
+          "hexagon_status": "NONE",
+          "palomar_id": "",
+          "platforms": {
+            "mathfolio": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://mathpreprints.org/DCZDQ.NBDBR/mv1/",
+              "utc": "2026-12-30 01:26 UTC",
+              "has_pdf": true
+            },
+            "github": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://github.com/david44hello/paper_abi_rank_local_rings/tree/v1",
+              "tag": "v1",
+              "utc": "2026-12-30 01:14 UTC"
+            },
+            "zenodo": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://zenodo.org/records/25771707",
+              "record_id": "25771707",
+              "doi": "10.5281/zenodo.25771707",
+              "version": "v1",
+              "utc": "2026-12-30 01:18 UTC"
+            },
+            "hexagon": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "version": "",
+              "utc": ""
+            },
+            "palomar": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "utc": ""
+            }
+          },
+          "version_slug": "mv1",
+          "authors": [
+            {
+              "name": "Dave Goel",
+              "orcid": "0009-0008-7568-1943",
+              "handle": "davegoel"
+            }
+          ],
+          "pdf_sha256": "5c397254139885235917622f86347f5ec29f66ca90f58e3a961c1e822b56329b",
+          "pdf_bytes": 409322,
+          "proofs": {
+            "has_proofs": false
+          }
+        }
+      ],
+      "mirrors": {
+        "master": {
+          "version": "MV1",
+          "url": "https://mathfolio.org/DCZDQ.NBDBR",
+          "status": "Master",
+          "pdf_url": "https://mathpreprints.org/DCZDQ.NBDBR/v1.pdf"
+        },
+        "zenodo": {
+          "version": "MV1",
+          "doi": "10.5281/zenodo.25771706",
+          "record_id": "25771707",
+          "url": "https://doi.org/10.5281/zenodo.25771706",
+          "status": "Live (MV1)"
+        },
+        "github": {
+          "repo": "david44hello/paper_abi_rank_local_rings",
+          "version": "MV1",
+          "tag": "v1",
+          "url": "https://github.com/david44hello/paper_abi_rank_local_rings",
+          "status": "Live (MV1)"
+        },
+        "hexagon": {
+          "id": "",
+          "version": "",
+          "url": "",
+          "status": "Not on Hexagon"
+        },
+        "palomar": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "arxiv": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "lean4": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "summary": "",
+          "url": ""
+        },
+        "lean": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "url": ""
+        }
+      }
+    },
     {
       "master_id": "WKRNZ.VWGKJ",
       "user": "davegoel",
@@ -5849,7 +6163,7 @@
           "zenodo_url": "https://zenodo.org/records/25748613",
           "github_tag": "v1",
           "github_tag_url": "https://github.com/david44hello/paper_almost_periodic_lipschitz_failure/tree/v1",
-          "hexagon_status": "QUEUED",
+          "hexagon_status": "MODERATION",
           "palomar_id": "",
           "platforms": {
             "mathfolio": {
@@ -5877,7 +6191,7 @@
             },
             "hexagon": {
               "present": false,
-              "status": "QUEUED",
+              "status": "MODERATION",
               "url": "",
               "id": "",
               "version": "",
