@@ -1,7 +1,7 @@
 {
   "site_name": "MathPreprints",
   "domain": "mathpreprints.org",
-  "generated_utc": "2026-12-30T02:32:32Z",
+  "generated_utc": "2026-12-30T02:37:50Z",
   "users": [
     {
       "username": "davegoel",
@@ -9,7 +9,7 @@
       "orcid": "0009-0008-7568-1943",
       "affiliation": "Independent",
       "hosting_mode": "hosted",
-      "paper_count": 657,
+      "paper_count": 658,
       "profile_path": "/u/davegoel/",
       "scholar_url": "https://scholar.google.com/citations?user=9O2t-MoAAAAJ",
       "arxiv_url": "https://arxiv.org/a/goel_d_2.html",
@@ -37,8 +37,173 @@
       "external_works": []
     }
   ],
-  "paper_count": 657,
+  "paper_count": 658,
   "papers": [
+    {
+      "master_id": "FMVBL.QDQMV",
+      "user": "davegoel",
+      "lifecycle_state": "ACTIVE",
+      "author": "Dave Goel",
+      "authors": [
+        {
+          "name": "Dave Goel",
+          "orcid": "0009-0008-7568-1943",
+          "handle": "davegoel"
+        }
+      ],
+      "orcid": "0009-0008-7568-1943",
+      "title": "Commuting Multiple Ergodic Averages Converge Almost Everywhere for Compact Affine and Gaussian Cocycles over a Common Invertible Base and for Separate Distal Towers over Such Systems",
+      "abstract": "We establish pointwise almost everywhere convergence of linear multiple ergodic averages for broad, interlocking families of commuting measure-preserving transformations of arbitrary finite length on standard probability spaces. First, for every finite commuting family of measurable affine cocycles on an arbitrary compact metrizable group (abelian or nonabelian, connected or disconnected) with Haar probability over a common invertible probability base, together with an independent Gaussian cocycle coordinate given the base and any fixed moving polynomial phase of bounded degree whose measurable coefficients are evaluated at each moving base point, the multiple ergodic averages of fixed bounded measurable functions converge almost surely; we also obtain a quantitative jump bound for scalar moving polynomial phases on general probability spaces, localized variation and pure-point partner criteria for nonabelian fibers, and convergence for commuting Poisson suspensions under a triple-index invariant-set condition. Second, we prove conditional lifting and transfer theorems from a simultaneous factor satisfying unweighted convergence on its recursive canonical diagonal laws: one arbitrary observation may be combined with separate relatively distal towers for the remaining maps, holding simultaneously for all nilsequence weights on one conull set; we extend this framework to conditionally independent samples, shared Gaussian fibers over distinct base maps, a universal single-entry equivalence, matrix cocycles along one ratio under periodic pair-ratio action and exterior entropy, and common random displacements in countable abelian actions. Third, we allow two completely unrestricted bounded observations while each remaining observation may combine a shared compact metrizable affine Haar factor with its own directional box factors before taking its own relatively distal tower, together with joint distal transfer, an unconditional product identity, and a first-failure obstruction. Fourth, we prove a path-joining spectral criterion: at length three (and higher lengths k ≥ 3 assuming shorter convergence), if the common action on the intersection factor is periodic...",
+      "category": "Mathematics",
+      "discipline": "Mathematics",
+      "latest_version": "MV1",
+      "version_count": 1,
+      "first_date": "2026-12-30T02:31:48Z",
+      "latest_date": "2026-12-30T02:31:48Z",
+      "published_date": "2026-12-30",
+      "pdf_url": "https://mathpreprints.org/FMVBL.QDQMV/v1.pdf",
+      "versions": [
+        {
+          "orig_version": "v1",
+          "version": "MV1",
+          "earliest_utc": "2026-12-30 02:31 UTC",
+          "earliest_utc_iso": "2026-12-30T02:31:48Z",
+          "earliest_source": "GitHub",
+          "date": "2026-12-30",
+          "pdf_url": "https://mathpreprints.org/FMVBL.QDQMV/v1.pdf",
+          "lean4": false,
+          "lean4_status": "none",
+          "lean4_url": "",
+          "note": "",
+          "zenodo_record_id": "25774883",
+          "zenodo_url": "https://zenodo.org/records/25774883",
+          "github_tag": "v1",
+          "github_tag_url": "https://github.com/david44hello/paper_commuting_ergodic_averages/tree/v1",
+          "hexagon_status": "NONE",
+          "palomar_id": "",
+          "platforms": {
+            "mathfolio": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://mathpreprints.org/FMVBL.QDQMV/mv1/",
+              "utc": "2026-12-30 02:37 UTC",
+              "has_pdf": true
+            },
+            "github": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://github.com/david44hello/paper_commuting_ergodic_averages/tree/v1",
+              "tag": "v1",
+              "utc": "2026-12-30 02:31 UTC"
+            },
+            "zenodo": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://zenodo.org/records/25774883",
+              "record_id": "25774883",
+              "doi": "10.5281/zenodo.25774883",
+              "version": "v1",
+              "utc": "2026-12-30 02:35 UTC"
+            },
+            "hexagon": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "version": "",
+              "utc": ""
+            },
+            "palomar": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "utc": ""
+            }
+          },
+          "version_slug": "mv1",
+          "authors": [
+            {
+              "name": "Dave Goel",
+              "orcid": "0009-0008-7568-1943",
+              "handle": "davegoel"
+            }
+          ],
+          "pdf_sha256": "2a7ec31154ceb768382b02f09f2d9761f3e7bef3ba1e5cbd6a1f03e2134e4d2b",
+          "pdf_bytes": 1500074,
+          "proofs": {
+            "has_proofs": true,
+            "sha256sums_url": "https://mathpreprints.org/FMVBL.QDQMV/proofs/v1/SHA256SUMS.txt",
+            "tsr_url": "https://mathpreprints.org/FMVBL.QDQMV/proofs/v1/commuting_ergodic_averages_v1.pdf.tsr",
+            "tsr_sums_url": "https://mathpreprints.org/FMVBL.QDQMV/proofs/v1/SHA256SUMS.txt.tsr",
+            "ots_url": "https://mathpreprints.org/FMVBL.QDQMV/proofs/v1/commuting_ergodic_averages_v1.pdf.ots",
+            "ots_sums_url": "https://mathpreprints.org/FMVBL.QDQMV/proofs/v1/SHA256SUMS.txt.ots",
+            "proof_doc_url": "https://mathpreprints.org/FMVBL.QDQMV/proofs/v1/TIMESTAMP_PROOF.md",
+            "github_timestamps_url": "https://github.com/david44hello/paper_commuting_ergodic_averages/tree/main/timestamps/v1",
+            "files": [
+              "SHA256SUMS.txt",
+              "SHA256SUMS.txt.ots",
+              "SHA256SUMS.txt.tsr",
+              "TIMESTAMP_PROOF.md",
+              "TIMESTAMP_PROOF.txt",
+              "commuting_ergodic_averages_v1.pdf.ots",
+              "commuting_ergodic_averages_v1.pdf.tsr"
+            ]
+          }
+        }
+      ],
+      "mirrors": {
+        "master": {
+          "version": "MV1",
+          "url": "https://mathfolio.org/FMVBL.QDQMV",
+          "status": "Master",
+          "pdf_url": "https://mathpreprints.org/FMVBL.QDQMV/v1.pdf"
+        },
+        "zenodo": {
+          "version": "MV1",
+          "doi": "10.5281/zenodo.25774882",
+          "record_id": "25774883",
+          "url": "https://doi.org/10.5281/zenodo.25774882",
+          "status": "Live (MV1)"
+        },
+        "github": {
+          "repo": "david44hello/paper_commuting_ergodic_averages",
+          "version": "MV1",
+          "tag": "v1",
+          "url": "https://github.com/david44hello/paper_commuting_ergodic_averages",
+          "status": "Live (MV1)"
+        },
+        "hexagon": {
+          "id": "",
+          "version": "",
+          "url": "",
+          "status": "Not on Hexagon"
+        },
+        "palomar": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "arxiv": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "lean4": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "summary": "",
+          "url": ""
+        },
+        "lean": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "url": ""
+        }
+      }
+    },
     {
       "master_id": "DTKNT.TKLQM",
       "user": "davegoel",
@@ -13642,7 +13807,7 @@
           "zenodo_url": "https://zenodo.org/records/25733973",
           "github_tag": "v2",
           "github_tag_url": "https://github.com/david44hello/paper_hadwiger_illumination_facet_directions/tree/v2",
-          "hexagon_status": "QUEUED",
+          "hexagon_status": "MODERATION",
           "palomar_id": "",
           "platforms": {
             "mathfolio": {
@@ -13670,7 +13835,7 @@
             },
             "hexagon": {
               "present": false,
-              "status": "QUEUED",
+              "status": "MODERATION",
               "url": "",
               "id": "",
               "version": "",
