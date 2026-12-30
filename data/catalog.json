@@ -1,7 +1,7 @@
 {
   "site_name": "MathPreprints",
   "domain": "mathpreprints.org",
-  "generated_utc": "2026-12-30T03:01:44Z",
+  "generated_utc": "2026-12-30T03:12:00Z",
   "users": [
     {
       "username": "davegoel",
@@ -9,7 +9,7 @@
       "orcid": "0009-0008-7568-1943",
       "affiliation": "Independent",
       "hosting_mode": "hosted",
-      "paper_count": 661,
+      "paper_count": 662,
       "profile_path": "/u/davegoel/",
       "scholar_url": "https://scholar.google.com/citations?user=9O2t-MoAAAAJ",
       "arxiv_url": "https://arxiv.org/a/goel_d_2.html",
@@ -37,8 +37,173 @@
       "external_works": []
     }
   ],
-  "paper_count": 661,
+  "paper_count": 662,
   "papers": [
+    {
+      "master_id": "QMHGK.MBNCR",
+      "user": "davegoel",
+      "lifecycle_state": "ACTIVE",
+      "author": "Dave Goel",
+      "authors": [
+        {
+          "name": "Dave Goel",
+          "orcid": "0009-0008-7568-1943",
+          "handle": "davegoel"
+        }
+      ],
+      "orcid": "0009-0008-7568-1943",
+      "title": "The Aaronson–Bromberg–Nakada (2017) Discrepancy Walk Problem Is Solved: Bounded Rational Ergodicity Holds for Every Irrational Angle",
+      "abstract": "Rotate the circle by an irrational angle. Let a walk on the integers step up by one when the orbit is in a fixed half of the circle and down by one when it is not. Aaronson, Bromberg and Nakada (2017) proved for badly approximable angles that the largest number of returns to zero up to a given time, over all starting points, is at most a constant times the average number. This property makes the associated infinite measure preserving map boundedly rationally ergodic. They asked whether such a comparison holds, at least along some subsequence of times, for a set of angles of full or even of positive measure. We prove that it holds for every irrational angle and at all times. The half circle can be replaced by an interval of any rational length $a/M$ in lowest terms, with the centered number of visits multiplied by $M$. We determine, up to constants that depend only on $M$, the average number of returns and the largest number of visits to a single site, the latter uniformly in the starting point. If $q_0,q_1,\\dots$ are the denominators of the continued fraction convergents of the angle, then at time $q_j$ both are of the order of $q_j$ divided by the square root of one plus the sum of $(q_{i+1}/q_i)^2$ over all $i<j$ for which $M$ does not divide $q_i$. We also give the order at the times between the $q_j$. The result extends to step functions that are constant on $M$ equal intervals, with integer values of sum zero and greatest common divisor one that are all congruent modulo $M$ to one number coprime to $M$. The proof uses random time shifts and a variance estimate on rational grids. This work was done with the assistance of AI tools under the author's supervision and steer; the author takes full responsibility for all contents.",
+      "category": "Mathematics",
+      "discipline": "Mathematics",
+      "latest_version": "MV1",
+      "version_count": 1,
+      "first_date": "2026-12-30T03:10:03Z",
+      "latest_date": "2026-12-30T03:10:03Z",
+      "published_date": "2026-12-30",
+      "pdf_url": "https://mathpreprints.org/QMHGK.MBNCR/v1.pdf",
+      "versions": [
+        {
+          "orig_version": "v1",
+          "version": "MV1",
+          "earliest_utc": "2026-12-30 03:10 UTC",
+          "earliest_utc_iso": "2026-12-30T03:10:03Z",
+          "earliest_source": "GitHub",
+          "date": "2026-12-30",
+          "pdf_url": "https://mathpreprints.org/QMHGK.MBNCR/v1.pdf",
+          "lean4": false,
+          "lean4_status": "none",
+          "lean4_url": "",
+          "note": "",
+          "zenodo_record_id": "25774295",
+          "zenodo_url": "https://zenodo.org/records/25774295",
+          "github_tag": "v1",
+          "github_tag_url": "https://github.com/david44hello/paper_discrepancy_walks_irrational_rotations/tree/v1",
+          "hexagon_status": "NONE",
+          "palomar_id": "",
+          "platforms": {
+            "mathfolio": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://mathpreprints.org/QMHGK.MBNCR/mv1/",
+              "utc": "2026-12-30 03:11 UTC",
+              "has_pdf": true
+            },
+            "github": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://github.com/david44hello/paper_discrepancy_walks_irrational_rotations/tree/v1",
+              "tag": "v1",
+              "utc": "2026-12-30 03:10 UTC"
+            },
+            "zenodo": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://zenodo.org/records/25774295",
+              "record_id": "25774295",
+              "doi": "10.5281/zenodo.25774295",
+              "version": "v1",
+              "utc": "2026-12-30 03:10 UTC"
+            },
+            "hexagon": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "version": "",
+              "utc": ""
+            },
+            "palomar": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "utc": ""
+            }
+          },
+          "version_slug": "mv1",
+          "authors": [
+            {
+              "name": "Dave Goel",
+              "orcid": "0009-0008-7568-1943",
+              "handle": "davegoel"
+            }
+          ],
+          "pdf_sha256": "e46a90a2ded3cae36b14c72a3a8abf16e98d2676938021b152c5d3e19aee913b",
+          "pdf_bytes": 432274,
+          "proofs": {
+            "has_proofs": true,
+            "sha256sums_url": "https://mathpreprints.org/QMHGK.MBNCR/proofs/v1/SHA256SUMS.txt",
+            "tsr_url": "https://mathpreprints.org/QMHGK.MBNCR/proofs/v1/discrepancy_walks_irrational_rotations_v1.pdf.tsr",
+            "tsr_sums_url": "https://mathpreprints.org/QMHGK.MBNCR/proofs/v1/SHA256SUMS.txt.tsr",
+            "ots_url": "https://mathpreprints.org/QMHGK.MBNCR/proofs/v1/discrepancy_walks_irrational_rotations_v1.pdf.ots",
+            "ots_sums_url": "https://mathpreprints.org/QMHGK.MBNCR/proofs/v1/SHA256SUMS.txt.ots",
+            "proof_doc_url": "https://mathpreprints.org/QMHGK.MBNCR/proofs/v1/TIMESTAMP_PROOF.md",
+            "github_timestamps_url": "https://github.com/david44hello/paper_discrepancy_walks_irrational_rotations/tree/main/timestamps/v1",
+            "files": [
+              "SHA256SUMS.txt",
+              "SHA256SUMS.txt.ots",
+              "SHA256SUMS.txt.tsr",
+              "TIMESTAMP_PROOF.md",
+              "TIMESTAMP_PROOF.txt",
+              "discrepancy_walks_irrational_rotations_v1.pdf.ots",
+              "discrepancy_walks_irrational_rotations_v1.pdf.tsr"
+            ]
+          }
+        }
+      ],
+      "mirrors": {
+        "master": {
+          "version": "MV1",
+          "url": "https://mathfolio.org/QMHGK.MBNCR",
+          "status": "Master",
+          "pdf_url": "https://mathpreprints.org/QMHGK.MBNCR/v1.pdf"
+        },
+        "zenodo": {
+          "version": "MV1",
+          "doi": "10.5281/zenodo.25774294",
+          "record_id": "25774295",
+          "url": "https://doi.org/10.5281/zenodo.25774294",
+          "status": "Live (MV1)"
+        },
+        "github": {
+          "repo": "david44hello/paper_discrepancy_walks_irrational_rotations",
+          "version": "MV1",
+          "tag": "v1",
+          "url": "https://github.com/david44hello/paper_discrepancy_walks_irrational_rotations",
+          "status": "Live (MV1)"
+        },
+        "hexagon": {
+          "id": "",
+          "version": "",
+          "url": "",
+          "status": "Not on Hexagon"
+        },
+        "palomar": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "arxiv": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "lean4": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "summary": "",
+          "url": ""
+        },
+        "lean": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "url": ""
+        }
+      }
+    },
     {
       "master_id": "PBDNZ.KJWPJ",
       "user": "davegoel",
