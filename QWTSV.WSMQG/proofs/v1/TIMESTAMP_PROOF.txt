@@ -11,7 +11,7 @@ Timestamp Status at a Glance
 - Proof Package Generated: 2026-12-30 03:52:38 UTC
 - Manifest (SHA256SUMS.txt) SHA-256: cd334b7cd437c7dd1238921fde41ace153c8f266dfc56846ed0f83e3535e6fb3
 - RFC 3161 Trusted Timestamp (Instant UTC): VERIFIED — 2026-12-30 03:52:31 UTC (signed by DigiCert, serial 0x864AC1AC1B07B02963E61227A9DE0AA0; verified locally with OpenSSL against system CA root bundle)
-- OpenTimestamps (Bitcoin Blockchain): Pending Bitcoin confirmation — submitted 2026-12-30 03:52 UTC (4 public Bitcoin calendar(s) committed; Bitcoin block inclusion typically completes in 1–2 hours; not yet Bitcoin-confirmed)
+- OpenTimestamps (Bitcoin Blockchain): Confirmed in Bitcoin block #982254 at 2026-12-30 04:01:31 UTC (block hash 00000000000000000001785b9238224c3ffcc48c3fff068f983982a65a162aef; cryptographically verified merkle root)
 
 Certified Files & Exact SHA-256 Fingerprints
 --------------------------------------------
@@ -24,8 +24,8 @@ Cryptographic Proof Files in This Folder
 ----------------------------------------
 - RFC 3161 (.tsr): SHA256SUMS.txt.tsr certifies SHA256SUMS.txt (SHA-256 cd334b7cd437c7dd1238921fde41ace153c8f266dfc56846ed0f83e3535e6fb3) at 2026-12-30 03:52:31 UTC via DigiCert (http://timestamp.digicert.com), status: VERIFIED.
 - RFC 3161 (.tsr): d4_universal_gaussian_optimality_v1.pdf.tsr certifies d4_universal_gaussian_optimality_v1.pdf (SHA-256 bca7c05cbbef211a945300ee61631796779d84a8852d75681e15416ce41f5e24) at 2026-12-30 03:52:31 UTC via DigiCert (http://timestamp.digicert.com), status: VERIFIED.
-- OpenTimestamps (.ots): SHA256SUMS.txt.ots certifies SHA256SUMS.txt (SHA-256 cd334b7cd437c7dd1238921fde41ace153c8f266dfc56846ed0f83e3535e6fb3) — Pending Bitcoin confirmation — submitted 2026-12-30 03:52 UTC (calendars: https://alice.btc.calendar.opentimestamps.org, https://bob.btc.calendar.opentimestamps.org, https://btc.calendar.catallaxy.com, https://finney.calendar.eternitywall.com).
-- OpenTimestamps (.ots): d4_universal_gaussian_optimality_v1.pdf.ots certifies d4_universal_gaussian_optimality_v1.pdf (SHA-256 bca7c05cbbef211a945300ee61631796779d84a8852d75681e15416ce41f5e24) — Pending Bitcoin confirmation — submitted 2026-12-30 03:52 UTC (calendars: https://alice.btc.calendar.opentimestamps.org, https://bob.btc.calendar.opentimestamps.org, https://btc.calendar.catallaxy.com, https://finney.calendar.eternitywall.com).
+- OpenTimestamps (.ots): SHA256SUMS.txt.ots certifies SHA256SUMS.txt (SHA-256 cd334b7cd437c7dd1238921fde41ace153c8f266dfc56846ed0f83e3535e6fb3) — Confirmed in Bitcoin block #982254 at 2026-12-30 04:01:31 UTC (block 00000000000000000001785b9238224c3ffcc48c3fff068f983982a65a162aef).
+- OpenTimestamps (.ots): d4_universal_gaussian_optimality_v1.pdf.ots certifies d4_universal_gaussian_optimality_v1.pdf (SHA-256 bca7c05cbbef211a945300ee61631796779d84a8852d75681e15416ce41f5e24) — Confirmed in Bitcoin block #982254 at 2026-12-30 04:01:31 UTC (block 00000000000000000001785b9238224c3ffcc48c3fff068f983982a65a162aef).
 
 Public Links & Third-Party Web Archives
 ---------------------------------------

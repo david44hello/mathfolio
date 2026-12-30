@@ -1,7 +1,7 @@
 {
   "site_name": "MathPreprints",
   "domain": "mathpreprints.org",
-  "generated_utc": "2026-12-30T04:49:13Z",
+  "generated_utc": "2026-12-30T05:02:53Z",
   "users": [
     {
       "username": "davegoel",
@@ -236,9 +236,9 @@
           "earliest_source": "GitHub",
           "date": "2026-12-30",
           "pdf_url": "https://mathpreprints.org/KWQSF.XMTHP/v1.pdf",
-          "lean4": false,
-          "lean4_status": "none",
-          "lean4_url": "",
+          "lean4": true,
+          "lean4_status": "partial",
+          "lean4_url": "https://github.com/david44hello/paper_d4_checkerboard_grids_projected_gram/tree/v1",
           "note": "",
           "zenodo_record_id": "25775952",
           "zenodo_url": "https://zenodo.org/records/25775952",
@@ -297,7 +297,23 @@
           "pdf_sha256": "4a73ff8ecca8bd1684c7b5df12b71cf5e47c44ab52669669aba5bb966c4f6c27",
           "pdf_bytes": 1903807,
           "proofs": {
-            "has_proofs": false
+            "has_proofs": true,
+            "sha256sums_url": "https://mathpreprints.org/KWQSF.XMTHP/proofs/v1/SHA256SUMS.txt",
+            "tsr_url": "https://mathpreprints.org/KWQSF.XMTHP/proofs/v1/d4_checkerboard_grids_projected_gram_v1.pdf.tsr",
+            "tsr_sums_url": "https://mathpreprints.org/KWQSF.XMTHP/proofs/v1/SHA256SUMS.txt.tsr",
+            "ots_url": "https://mathpreprints.org/KWQSF.XMTHP/proofs/v1/d4_checkerboard_grids_projected_gram_v1.pdf.ots",
+            "ots_sums_url": "https://mathpreprints.org/KWQSF.XMTHP/proofs/v1/SHA256SUMS.txt.ots",
+            "proof_doc_url": "https://mathpreprints.org/KWQSF.XMTHP/proofs/v1/TIMESTAMP_PROOF.md",
+            "github_timestamps_url": "https://github.com/david44hello/paper_d4_checkerboard_grids_projected_gram/tree/main/timestamps/v1",
+            "files": [
+              "SHA256SUMS.txt",
+              "SHA256SUMS.txt.ots",
+              "SHA256SUMS.txt.tsr",
+              "TIMESTAMP_PROOF.md",
+              "TIMESTAMP_PROOF.txt",
+              "d4_checkerboard_grids_projected_gram_v1.pdf.ots",
+              "d4_checkerboard_grids_projected_gram_v1.pdf.tsr"
+            ]
           }
         }
       ],
@@ -339,17 +355,17 @@
           "status": ""
         },
         "lean4": {
-          "status": "NONE",
+          "status": "PARTIAL",
           "verified": false,
-          "label": "",
-          "summary": "",
-          "url": ""
+          "label": "Lean 4 (partial)",
+          "summary": "Partial Lean 4 companion (selected steps; see paper footnote)",
+          "url": "https://github.com/david44hello/paper_d4_checkerboard_grids_projected_gram"
         },
         "lean": {
-          "status": "NONE",
+          "status": "PARTIAL",
           "verified": false,
-          "label": "",
-          "url": ""
+          "label": "Partial Lean 4 companion (selected steps; see paper footnote)",
+          "url": "https://github.com/david44hello/paper_d4_checkerboard_grids_projected_gram"
         }
       }
     },
@@ -5830,15 +5846,15 @@
           "earliest_source": "GitHub",
           "date": "2026-12-29",
           "pdf_url": "https://mathpreprints.org/TPFLC.KSDZL/v1.pdf",
-          "lean4": false,
-          "lean4_status": "none",
-          "lean4_url": "",
+          "lean4": true,
+          "lean4_status": "verified",
+          "lean4_url": "https://github.com/david44hello/paper_heat_kernels_compact_perturbations/tree/v1",
           "note": "",
           "zenodo_record_id": "25770132",
           "zenodo_url": "https://zenodo.org/records/25770132",
           "github_tag": "v1",
           "github_tag_url": "https://github.com/david44hello/paper_heat_kernels_compact_perturbations/tree/v1",
-          "hexagon_status": "NONE",
+          "hexagon_status": "QUEUED",
           "palomar_id": "",
           "platforms": {
             "mathfolio": {
@@ -5866,7 +5882,7 @@
             },
             "hexagon": {
               "present": false,
-              "status": "NONE",
+              "status": "QUEUED",
               "url": "",
               "id": "",
               "version": "",
@@ -5949,17 +5965,17 @@
           "status": ""
         },
         "lean4": {
-          "status": "NONE",
-          "verified": false,
-          "label": "",
-          "summary": "",
-          "url": ""
+          "status": "VERIFIED",
+          "verified": true,
+          "label": "Lean 4",
+          "summary": "Lean 4 verified (5 checked statements)",
+          "url": "https://github.com/david44hello/paper_heat_kernels_compact_perturbations/tree/main/lean"
         },
         "lean": {
-          "status": "NONE",
-          "verified": false,
-          "label": "",
-          "url": ""
+          "status": "VERIFIED",
+          "verified": true,
+          "label": "Lean 4 verified (5 checked statements)",
+          "url": "https://github.com/david44hello/paper_heat_kernels_compact_perturbations/tree/main/lean"
         }
       }
     },
@@ -6490,15 +6506,15 @@
           "earliest_source": "GitHub",
           "date": "2026-12-29",
           "pdf_url": "https://mathpreprints.org/GDJRV.VRVQQ/v1.pdf",
-          "lean4": false,
-          "lean4_status": "none",
-          "lean4_url": "",
+          "lean4": true,
+          "lean4_status": "verified",
+          "lean4_url": "https://github.com/david44hello/paper_sloshing_laws/tree/v1",
           "note": "",
           "zenodo_record_id": "25769720",
           "zenodo_url": "https://zenodo.org/records/25769720",
           "github_tag": "v1",
           "github_tag_url": "https://github.com/david44hello/paper_sloshing_laws/tree/v1",
-          "hexagon_status": "NONE",
+          "hexagon_status": "MODERATION",
           "palomar_id": "",
           "platforms": {
             "mathfolio": {
@@ -6526,7 +6542,7 @@
             },
             "hexagon": {
               "present": false,
-              "status": "NONE",
+              "status": "MODERATION",
               "url": "",
               "id": "",
               "version": "",
@@ -6609,17 +6625,17 @@
           "status": ""
         },
         "lean4": {
-          "status": "NONE",
-          "verified": false,
-          "label": "",
-          "summary": "",
-          "url": ""
+          "status": "VERIFIED",
+          "verified": true,
+          "label": "Lean 4",
+          "summary": "Lean 4 verified (233 checked statements)",
+          "url": "https://github.com/david44hello/paper_sloshing_laws/tree/main/lean"
         },
         "lean": {
-          "status": "NONE",
-          "verified": false,
-          "label": "",
-          "url": ""
+          "status": "VERIFIED",
+          "verified": true,
+          "label": "Lean 4 verified (233 checked statements)",
+          "url": "https://github.com/david44hello/paper_sloshing_laws/tree/main/lean"
         }
       }
     },
