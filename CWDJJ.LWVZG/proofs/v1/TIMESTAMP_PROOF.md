@@ -9,7 +9,7 @@ Only 32-byte SHA-256 hashes left the author's workstation to obtain these proofs
 - **Proof Package Generated:** `2026-12-30 02:55:13 UTC`
 - **Manifest (`SHA256SUMS.txt`) SHA-256:** `25e0a720484f935c6499c5e1889c645871ef1e169f3a8232b182007e14eee191`
 - **RFC 3161 Trusted Timestamp (Instant UTC):** **VERIFIED — 2026-12-30 02:55:07 UTC** (signed by DigiCert, serial `0x8273409B53A49F6F0DE7383B49444C86`; verified locally with OpenSSL against system CA root bundle)
-- **OpenTimestamps (Bitcoin Blockchain):** **Pending Bitcoin confirmation — submitted 2026-12-30 02:55 UTC** (4 public Bitcoin calendar(s) committed; Bitcoin block inclusion typically completes in 1–2 hours; not yet Bitcoin-confirmed)
+- **OpenTimestamps (Bitcoin Blockchain):** **Confirmed in Bitcoin block #982245 at 2026-12-30 03:07:13 UTC** (block hash `000000000000000000001578ceef7bfebd18dd6b27a2e4fd2c10093f7968c2f3`; cryptographically verified merkle root)
 
 ## Certified Files & Exact SHA-256 Fingerprints
 | File | Size (bytes) | SHA-256 |
@@ -21,8 +21,8 @@ Only 32-byte SHA-256 hashes left the author's workstation to obtain these proofs
 ## Cryptographic Proof Files in This Folder
 - **RFC 3161 (`.tsr`):** `SHA256SUMS.txt.tsr` certifies `SHA256SUMS.txt` (SHA-256 `25e0a720484f935c6499c5e1889c645871ef1e169f3a8232b182007e14eee191`) at **`2026-12-30 02:55:07 UTC`** via DigiCert (`http://timestamp.digicert.com`), status: **VERIFIED**.
 - **RFC 3161 (`.tsr`):** `planetary_induction_bounds_v1.pdf.tsr` certifies `planetary_induction_bounds_v1.pdf` (SHA-256 `492048f23f716a0b9b83590d3f9850d6ae3eb8cfae640e88d9e7155807424f7c`) at **`2026-12-30 02:55:07 UTC`** via DigiCert (`http://timestamp.digicert.com`), status: **VERIFIED**.
-- **OpenTimestamps (`.ots`):** `SHA256SUMS.txt.ots` certifies `SHA256SUMS.txt` (SHA-256 `25e0a720484f935c6499c5e1889c645871ef1e169f3a8232b182007e14eee191`) — **Pending Bitcoin confirmation — submitted 2026-12-30 02:55 UTC** (calendars: `https://alice.btc.calendar.opentimestamps.org`, `https://bob.btc.calendar.opentimestamps.org`, `https://btc.calendar.catallaxy.com`, `https://finney.calendar.eternitywall.com`).
-- **OpenTimestamps (`.ots`):** `planetary_induction_bounds_v1.pdf.ots` certifies `planetary_induction_bounds_v1.pdf` (SHA-256 `492048f23f716a0b9b83590d3f9850d6ae3eb8cfae640e88d9e7155807424f7c`) — **Pending Bitcoin confirmation — submitted 2026-12-30 02:55 UTC** (calendars: `https://alice.btc.calendar.opentimestamps.org`, `https://bob.btc.calendar.opentimestamps.org`, `https://btc.calendar.catallaxy.com`, `https://finney.calendar.eternitywall.com`).
+- **OpenTimestamps (`.ots`):** `SHA256SUMS.txt.ots` certifies `SHA256SUMS.txt` (SHA-256 `25e0a720484f935c6499c5e1889c645871ef1e169f3a8232b182007e14eee191`) — **Confirmed in Bitcoin block #982245 at `2026-12-30 03:07:13 UTC`** (block `000000000000000000001578ceef7bfebd18dd6b27a2e4fd2c10093f7968c2f3`).
+- **OpenTimestamps (`.ots`):** `planetary_induction_bounds_v1.pdf.ots` certifies `planetary_induction_bounds_v1.pdf` (SHA-256 `492048f23f716a0b9b83590d3f9850d6ae3eb8cfae640e88d9e7155807424f7c`) — **Confirmed in Bitcoin block #982245 at `2026-12-30 03:07:13 UTC`** (block `000000000000000000001578ceef7bfebd18dd6b27a2e4fd2c10093f7968c2f3`).
 
 ## Public Links & Third-Party Web Archives
 - **Zenodo:** https://doi.org/10.5281/zenodo.25774885

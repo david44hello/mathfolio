@@ -1,7 +1,7 @@
 {
   "site_name": "MathPreprints",
   "domain": "mathpreprints.org",
-  "generated_utc": "2026-12-30T03:59:04Z",
+  "generated_utc": "2026-12-30T04:28:38Z",
   "users": [
     {
       "username": "davegoel",
@@ -9,7 +9,7 @@
       "orcid": "0009-0008-7568-1943",
       "affiliation": "Independent",
       "hosting_mode": "hosted",
-      "paper_count": 667,
+      "paper_count": 670,
       "profile_path": "/u/davegoel/",
       "scholar_url": "https://scholar.google.com/citations?user=9O2t-MoAAAAJ",
       "arxiv_url": "https://arxiv.org/a/goel_d_2.html",
@@ -37,8 +37,503 @@
       "external_works": []
     }
   ],
-  "paper_count": 667,
+  "paper_count": 670,
   "papers": [
+    {
+      "master_id": "FKTPN.BGPRL",
+      "user": "davegoel",
+      "lifecycle_state": "ACTIVE",
+      "author": "Dave Goel",
+      "authors": [
+        {
+          "name": "Dave Goel",
+          "orcid": "0009-0008-7568-1943",
+          "handle": "davegoel"
+        }
+      ],
+      "orcid": "0009-0008-7568-1943",
+      "title": "Torquato–Stillinger's (2008) 4D Gaussian Crystallization Conjecture Holds at All Rates on Selected Locally Deformed Finer Checkerboard Grids and at High Density for Quarter-Integral Squared Distances",
+      "abstract": "Torquato and Stillinger (2008) conjectured that the four-dimensional checkerboard lattice D4 minimizes the Gaussian core energy at every density among all locally finite configurations of equal density, a prediction supported by Cohn, Kumar, and Schürmann (2009), settled for lattices by Luo and Wei (2026), settled for arbitrary configurations at low density in prior work (2026), and established at high density for structured non-lattice classes and on selected periodic tori in companion papers. We advance this conjecture across four interlocking directions. First, we prove all-rate Gaussian optimality of D4 among arbitrary nonnegative integer occupations (at centered density 1/2 on rigid grids, and with final centered density 1/2 after small independent displacements) of locally deformed finer checkerboard grids of density 2, 8, 9/2, 25/2, and 32 (namely the dual lattice D4*, D4/2, D4/sqrt(3), D4/sqrt(5), and D4/sqrt(8)), with a single uniform deformation and motion tolerance across all positive rates a, removing the prescribed supporting grid density in the 64-class case, and proving a sharp finite-ball lower bound (self-inclusive ordered sums, constants uniform on compact rate intervals, surface error O(R^3) on balls of radius R, exact linear pressure term); in dimensions d at least 3, a companion obstruction shows that convex bodies of diameter above the lattice minimum have counts differing by two with positive probability over shifts and rotations, while sharp piecewise-smooth signed windows reduce to a trivial nonnegative pair count. Second, we prove all-rate Gaussian optimality, periodic uniqueness, quantitative linear energy loss, sharp inverse-radius recovery (exclusion coefficient 3/4), and uniform above-8.3-percent step-test failure bounds at a unit Fourier gap for integral squared-distance tests (including ergodic limits), together with high-density optimality (for relatively dense passing balls at final centered density 1/2 and small rate), finite pressure bounds, and sharp 3/4 recovery for half- and quarter-integral squared distances. Third, we determine the closed Fourier support of finite-valued arrays and stationary fields on integer and...",
+      "category": "Mathematics",
+      "discipline": "Mathematics",
+      "latest_version": "MV1",
+      "version_count": 1,
+      "first_date": "2026-12-30T04:21:56Z",
+      "latest_date": "2026-12-30T04:21:56Z",
+      "published_date": "2026-12-30",
+      "pdf_url": "https://mathpreprints.org/FKTPN.BGPRL/v1.pdf",
+      "versions": [
+        {
+          "orig_version": "v1",
+          "version": "MV1",
+          "earliest_utc": "2026-12-30 04:21 UTC",
+          "earliest_utc_iso": "2026-12-30T04:21:56Z",
+          "earliest_source": "GitHub",
+          "date": "2026-12-30",
+          "pdf_url": "https://mathpreprints.org/FKTPN.BGPRL/v1.pdf",
+          "lean4": false,
+          "lean4_status": "none",
+          "lean4_url": "",
+          "note": "",
+          "zenodo_record_id": "25771904",
+          "zenodo_url": "https://zenodo.org/records/25771904",
+          "github_tag": "v1",
+          "github_tag_url": "https://github.com/david44hello/paper_d4_arithmetic_spectra_and_finer_grids/tree/v1",
+          "hexagon_status": "NONE",
+          "palomar_id": "",
+          "platforms": {
+            "mathfolio": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://mathpreprints.org/FKTPN.BGPRL/mv1/",
+              "utc": "2026-12-30 04:27 UTC",
+              "has_pdf": true
+            },
+            "github": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://github.com/david44hello/paper_d4_arithmetic_spectra_and_finer_grids/tree/v1",
+              "tag": "v1",
+              "utc": "2026-12-30 04:21 UTC"
+            },
+            "zenodo": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://zenodo.org/records/25771904",
+              "record_id": "25771904",
+              "doi": "10.5281/zenodo.25771904",
+              "version": "v1",
+              "utc": "2026-12-30 04:25 UTC"
+            },
+            "hexagon": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "version": "",
+              "utc": ""
+            },
+            "palomar": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "utc": ""
+            }
+          },
+          "version_slug": "mv1",
+          "authors": [
+            {
+              "name": "Dave Goel",
+              "orcid": "0009-0008-7568-1943",
+              "handle": "davegoel"
+            }
+          ],
+          "pdf_sha256": "e4868225f80fd4e2655d5480851b0a7f79a1129efca2c736645b827e02e6c504",
+          "pdf_bytes": 2048306,
+          "proofs": {
+            "has_proofs": true,
+            "sha256sums_url": "https://mathpreprints.org/FKTPN.BGPRL/proofs/v1/SHA256SUMS.txt",
+            "tsr_url": "https://mathpreprints.org/FKTPN.BGPRL/proofs/v1/d4_arithmetic_spectra_and_finer_grids_v1.pdf.tsr",
+            "tsr_sums_url": "https://mathpreprints.org/FKTPN.BGPRL/proofs/v1/SHA256SUMS.txt.tsr",
+            "ots_url": "https://mathpreprints.org/FKTPN.BGPRL/proofs/v1/d4_arithmetic_spectra_and_finer_grids_v1.pdf.ots",
+            "ots_sums_url": "https://mathpreprints.org/FKTPN.BGPRL/proofs/v1/SHA256SUMS.txt.ots",
+            "proof_doc_url": "https://mathpreprints.org/FKTPN.BGPRL/proofs/v1/TIMESTAMP_PROOF.md",
+            "github_timestamps_url": "https://github.com/david44hello/paper_d4_arithmetic_spectra_and_finer_grids/tree/main/timestamps/v1",
+            "files": [
+              "SHA256SUMS.txt",
+              "SHA256SUMS.txt.ots",
+              "SHA256SUMS.txt.tsr",
+              "TIMESTAMP_PROOF.md",
+              "TIMESTAMP_PROOF.txt",
+              "d4_arithmetic_spectra_and_finer_grids_v1.pdf.ots",
+              "d4_arithmetic_spectra_and_finer_grids_v1.pdf.tsr"
+            ]
+          }
+        }
+      ],
+      "mirrors": {
+        "master": {
+          "version": "MV1",
+          "url": "https://mathfolio.org/FKTPN.BGPRL",
+          "status": "Master",
+          "pdf_url": "https://mathpreprints.org/FKTPN.BGPRL/v1.pdf"
+        },
+        "zenodo": {
+          "version": "MV1",
+          "doi": "10.5281/zenodo.25771903",
+          "record_id": "25771904",
+          "url": "https://doi.org/10.5281/zenodo.25771903",
+          "status": "Live (MV1)"
+        },
+        "github": {
+          "repo": "david44hello/paper_d4_arithmetic_spectra_and_finer_grids",
+          "version": "MV1",
+          "tag": "v1",
+          "url": "https://github.com/david44hello/paper_d4_arithmetic_spectra_and_finer_grids",
+          "status": "Live (MV1)"
+        },
+        "hexagon": {
+          "id": "",
+          "version": "",
+          "url": "",
+          "status": "Not on Hexagon"
+        },
+        "palomar": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "arxiv": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "lean4": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "summary": "",
+          "url": ""
+        },
+        "lean": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "url": ""
+        }
+      }
+    },
+    {
+      "master_id": "WDRQW.CPVFH",
+      "user": "davegoel",
+      "lifecycle_state": "ACTIVE",
+      "author": "Dave Goel",
+      "authors": [
+        {
+          "name": "Dave Goel",
+          "orcid": "0009-0008-7568-1943",
+          "handle": "davegoel"
+        }
+      ],
+      "orcid": "0009-0008-7568-1943",
+      "title": "Single Dense Periodic Sections (Through 11 Sites or Squared Area 48) with Recurrence and Covering-Threshold Parallel Lines Satisfy the Torquato–Stillinger (2008) 4D Gaussian Conjecture at High Density",
+      "abstract": "Torquato and Stillinger (2008) conjectured that the four-dimensional checkerboard lattice D4 minimizes the Gaussian core energy at every density (cf. Cohn and Kumar 2008; Cohn, Kumar, and Schürmann 2009). Building on the high-density Fourier-gap reduction, one-ball rigidity, and determinant methods of our companion work, we prove global D4 congruence at the unit Fourier gap (translation-bounded counting measures X whose Fourier transform equals (1/2) delta_0 on the open unit ball) and high-density Gaussian optimality of D4 across three structural regimes requiring no ambient periodicity outside a single section. First, a single affine three-plane suffices: a unit-gap configuration X is congruent to D4 whenever one three-plane contains (a) one to three translated rank-three lattices of independent shapes, covolumes, and orientations of total density at least 1/2 (forcing D3 on the list), (b) a periodic list of 1 to 11 translates of one rank-three lattice of covolume at most 2n (also forcing D3), or an arbitrary-n list of covolume at most 2n for which two reciprocal basis phases enumerate an order-n subgroup of the two-torus whose constant-phase sublattice has squared fundamental area at most 3/2, or (c) a reference section of density at least 1/2 - o(1) along expanding three-disks with at least two independent periods spanning squared area at most 48 + o(1) (area at most 4 sqrt(3) + o(1)), with unbounded cell populations; for n translates of a common three-lattice of covolume at most 2n and shortest nonzero reciprocal length l, n^2 l^2 at most 12 forces both D3 and D4. For (a), (b) with n at most 11, and (c), each criterion upgrades to one large approximate three-disk allowing small omissions and unrestricted extra points, gives the sharp uniform (12 + o(1)) delta bound on deviations of the first and twenty-fourth squared neighbor distances from 2 at gap 1 - delta, and yields high-density Gaussian optimality (periodic equality forcing congruence) under exponential patch recurrence or one patch with the periodic population bound. Second, for arbitrary points on parallel lines in R^4 over a three-lattice, we prove exact-gap congruence up to the covering...",
+      "category": "Mathematics",
+      "discipline": "Mathematics",
+      "latest_version": "MV1",
+      "version_count": 1,
+      "first_date": "2026-12-30T04:11:44Z",
+      "latest_date": "2026-12-30T04:11:44Z",
+      "published_date": "2026-12-30",
+      "pdf_url": "https://mathpreprints.org/WDRQW.CPVFH/v1.pdf",
+      "versions": [
+        {
+          "orig_version": "v1",
+          "version": "MV1",
+          "earliest_utc": "2026-12-30 04:11 UTC",
+          "earliest_utc_iso": "2026-12-30T04:11:44Z",
+          "earliest_source": "GitHub",
+          "date": "2026-12-30",
+          "pdf_url": "https://mathpreprints.org/WDRQW.CPVFH/v1.pdf",
+          "lean4": false,
+          "lean4_status": "none",
+          "lean4_url": "",
+          "note": "",
+          "zenodo_record_id": "25775817",
+          "zenodo_url": "https://zenodo.org/records/25775817",
+          "github_tag": "v1",
+          "github_tag_url": "https://github.com/david44hello/paper_d4_dense_sections_parallel_lines/tree/v1",
+          "hexagon_status": "NONE",
+          "palomar_id": "",
+          "platforms": {
+            "mathfolio": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://mathpreprints.org/WDRQW.CPVFH/mv1/",
+              "utc": "2026-12-30 04:27 UTC",
+              "has_pdf": true
+            },
+            "github": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://github.com/david44hello/paper_d4_dense_sections_parallel_lines/tree/v1",
+              "tag": "v1",
+              "utc": "2026-12-30 04:11 UTC"
+            },
+            "zenodo": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://zenodo.org/records/25775817",
+              "record_id": "25775817",
+              "doi": "10.5281/zenodo.25775817",
+              "version": "v1",
+              "utc": "2026-12-30 04:15 UTC"
+            },
+            "hexagon": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "version": "",
+              "utc": ""
+            },
+            "palomar": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "utc": ""
+            }
+          },
+          "version_slug": "mv1",
+          "authors": [
+            {
+              "name": "Dave Goel",
+              "orcid": "0009-0008-7568-1943",
+              "handle": "davegoel"
+            }
+          ],
+          "pdf_sha256": "913e1338619d14ef0ae9aba20d21d372931fe0252dba17d0159eaacc30124737",
+          "pdf_bytes": 1807797,
+          "proofs": {
+            "has_proofs": true,
+            "sha256sums_url": "https://mathpreprints.org/WDRQW.CPVFH/proofs/v1/SHA256SUMS.txt",
+            "tsr_url": "https://mathpreprints.org/WDRQW.CPVFH/proofs/v1/d4_dense_sections_parallel_lines_v1.pdf.tsr",
+            "tsr_sums_url": "https://mathpreprints.org/WDRQW.CPVFH/proofs/v1/SHA256SUMS.txt.tsr",
+            "ots_url": "https://mathpreprints.org/WDRQW.CPVFH/proofs/v1/d4_dense_sections_parallel_lines_v1.pdf.ots",
+            "ots_sums_url": "https://mathpreprints.org/WDRQW.CPVFH/proofs/v1/SHA256SUMS.txt.ots",
+            "proof_doc_url": "https://mathpreprints.org/WDRQW.CPVFH/proofs/v1/TIMESTAMP_PROOF.md",
+            "github_timestamps_url": "https://github.com/david44hello/paper_d4_dense_sections_parallel_lines/tree/main/timestamps/v1",
+            "files": [
+              "SHA256SUMS.txt",
+              "SHA256SUMS.txt.ots",
+              "SHA256SUMS.txt.tsr",
+              "TIMESTAMP_PROOF.md",
+              "TIMESTAMP_PROOF.txt",
+              "d4_dense_sections_parallel_lines_v1.pdf.ots",
+              "d4_dense_sections_parallel_lines_v1.pdf.tsr"
+            ]
+          }
+        }
+      ],
+      "mirrors": {
+        "master": {
+          "version": "MV1",
+          "url": "https://mathfolio.org/WDRQW.CPVFH",
+          "status": "Master",
+          "pdf_url": "https://mathpreprints.org/WDRQW.CPVFH/v1.pdf"
+        },
+        "zenodo": {
+          "version": "MV1",
+          "doi": "10.5281/zenodo.25775816",
+          "record_id": "25775817",
+          "url": "https://doi.org/10.5281/zenodo.25775816",
+          "status": "Live (MV1)"
+        },
+        "github": {
+          "repo": "david44hello/paper_d4_dense_sections_parallel_lines",
+          "version": "MV1",
+          "tag": "v1",
+          "url": "https://github.com/david44hello/paper_d4_dense_sections_parallel_lines",
+          "status": "Live (MV1)"
+        },
+        "hexagon": {
+          "id": "",
+          "version": "",
+          "url": "",
+          "status": "Not on Hexagon"
+        },
+        "palomar": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "arxiv": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "lean4": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "summary": "",
+          "url": ""
+        },
+        "lean": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "url": ""
+        }
+      }
+    },
+    {
+      "master_id": "NDCRC.FQQTP",
+      "user": "davegoel",
+      "lifecycle_state": "ACTIVE",
+      "author": "Dave Goel",
+      "authors": [
+        {
+          "name": "Dave Goel",
+          "orcid": "0009-0008-7568-1943",
+          "handle": "davegoel"
+        }
+      ],
+      "orcid": "0009-0008-7568-1943",
+      "title": "Pointwise Convergence for Bilinear Averages with Analytic Profiles along Irrational Ratio Rotations, Structured Triples with Two Exterior Lifts, and a Host–Kra Decomposition on One Extension",
+      "abstract": "We establish pointwise convergence, uniform cancellation, exceptional-parameter, and box-factor theorems for bilinear and triple ergodic averages along commuting probability automorphisms with moving polynomial phases and arbitrary exterior lifts, holding simultaneously against all nilsequences. First, sharpening the two-energy triangular matrix maximal exponent from 1/512 to 1/16 up to a logarithm, we prove simultaneous almost sure convergence for triple averages with two arbitrary bounded observations on arbitrary commuting exterior lifts and one observation on moving independent labels, Gaussian orthogonal cocycles under a O((log H)^(-p)) (p above 1) ratio correlation bound, or compact abelian affine cocycles over a common factor (with bounded fiberwise dual periods, including all tori, or mixed-kernel log-index growth O(m^ξ) for some ξ below 1/16), as well as bilinear moving polynomial phases on a common factor, at separate endpoints, or with Diophantine trigonometric frequencies. Second, we characterize uniform mean-square cancellation and maximal power decay over all commuting extensions via directional cubes, finite-orbit-box coordinate-line tests at all degrees, and nilsequence tests for each fixed complexity bound; construct (under infinite ratio orbits) a universal continuous—or smooth/real analytic—perturbation with a coefficient-dependent dimension-zero exceptional set; prove parameter-first and point-first simultaneous convergence for ℓ scaled degree-D real phases outside Hausdorff dimension ℓ − 1/D (unconditional for pairs; assuming universal ordinary convergence in general) via unipotent common cubes; and build one extension realizing every directional box factor as a reduced Host–Kra join preserving a trivial subaction (with direct-sum deletion in the quotient). Third, we show one choice of arbitrary time-dependent factor weights has the full closed unit disk as pointwise cluster set almost surely, contrast this with convergence through single-transformation distal towers, quasi-discrete and ergodic pro-nil factors (spectral-free for stated difference classes, and under spectral or compact-operator initial-law criteria allowing singular laws...",
+      "category": "Mathematics",
+      "discipline": "Mathematics",
+      "latest_version": "MV1",
+      "version_count": 1,
+      "first_date": "2026-12-30T04:01:56Z",
+      "latest_date": "2026-12-30T04:01:56Z",
+      "published_date": "2026-12-30",
+      "pdf_url": "https://mathpreprints.org/NDCRC.FQQTP/v1.pdf",
+      "versions": [
+        {
+          "orig_version": "v1",
+          "version": "MV1",
+          "earliest_utc": "2026-12-30 04:01 UTC",
+          "earliest_utc_iso": "2026-12-30T04:01:56Z",
+          "earliest_source": "GitHub",
+          "date": "2026-12-30",
+          "pdf_url": "https://mathpreprints.org/NDCRC.FQQTP/v1.pdf",
+          "lean4": false,
+          "lean4_status": "none",
+          "lean4_url": "",
+          "note": "",
+          "zenodo_record_id": "25775735",
+          "zenodo_url": "https://zenodo.org/records/25775735",
+          "github_tag": "v1",
+          "github_tag_url": "https://github.com/david44hello/paper_moving_polynomial_phases_ergodic_averages/tree/v1",
+          "hexagon_status": "NONE",
+          "palomar_id": "",
+          "platforms": {
+            "mathfolio": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://mathpreprints.org/NDCRC.FQQTP/mv1/",
+              "utc": "2026-12-30 04:27 UTC",
+              "has_pdf": true
+            },
+            "github": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://github.com/david44hello/paper_moving_polynomial_phases_ergodic_averages/tree/v1",
+              "tag": "v1",
+              "utc": "2026-12-30 04:01 UTC"
+            },
+            "zenodo": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://zenodo.org/records/25775735",
+              "record_id": "25775735",
+              "doi": "10.5281/zenodo.25775735",
+              "version": "v1",
+              "utc": "2026-12-30 04:05 UTC"
+            },
+            "hexagon": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "version": "",
+              "utc": ""
+            },
+            "palomar": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "utc": ""
+            }
+          },
+          "version_slug": "mv1",
+          "authors": [
+            {
+              "name": "Dave Goel",
+              "orcid": "0009-0008-7568-1943",
+              "handle": "davegoel"
+            }
+          ],
+          "pdf_sha256": "f7f3c044924b34b4eef739e06a12417bdcb006321e74a23469c0697afd4b6a54",
+          "pdf_bytes": 1955051,
+          "proofs": {
+            "has_proofs": true,
+            "sha256sums_url": "https://mathpreprints.org/NDCRC.FQQTP/proofs/v1/SHA256SUMS.txt",
+            "tsr_url": "https://mathpreprints.org/NDCRC.FQQTP/proofs/v1/moving_polynomial_phases_ergodic_averages_v1.pdf.tsr",
+            "tsr_sums_url": "https://mathpreprints.org/NDCRC.FQQTP/proofs/v1/SHA256SUMS.txt.tsr",
+            "ots_url": "https://mathpreprints.org/NDCRC.FQQTP/proofs/v1/moving_polynomial_phases_ergodic_averages_v1.pdf.ots",
+            "ots_sums_url": "https://mathpreprints.org/NDCRC.FQQTP/proofs/v1/SHA256SUMS.txt.ots",
+            "proof_doc_url": "https://mathpreprints.org/NDCRC.FQQTP/proofs/v1/TIMESTAMP_PROOF.md",
+            "github_timestamps_url": "https://github.com/david44hello/paper_moving_polynomial_phases_ergodic_averages/tree/main/timestamps/v1",
+            "files": [
+              "SHA256SUMS.txt",
+              "SHA256SUMS.txt.ots",
+              "SHA256SUMS.txt.tsr",
+              "TIMESTAMP_PROOF.md",
+              "TIMESTAMP_PROOF.txt",
+              "moving_polynomial_phases_ergodic_averages_v1.pdf.ots",
+              "moving_polynomial_phases_ergodic_averages_v1.pdf.tsr"
+            ]
+          }
+        }
+      ],
+      "mirrors": {
+        "master": {
+          "version": "MV1",
+          "url": "https://mathfolio.org/NDCRC.FQQTP",
+          "status": "Master",
+          "pdf_url": "https://mathpreprints.org/NDCRC.FQQTP/v1.pdf"
+        },
+        "zenodo": {
+          "version": "MV1",
+          "doi": "10.5281/zenodo.25775734",
+          "record_id": "25775735",
+          "url": "https://doi.org/10.5281/zenodo.25775734",
+          "status": "Live (MV1)"
+        },
+        "github": {
+          "repo": "david44hello/paper_moving_polynomial_phases_ergodic_averages",
+          "version": "MV1",
+          "tag": "v1",
+          "url": "https://github.com/david44hello/paper_moving_polynomial_phases_ergodic_averages",
+          "status": "Live (MV1)"
+        },
+        "hexagon": {
+          "id": "",
+          "version": "",
+          "url": "",
+          "status": "Not on Hexagon"
+        },
+        "palomar": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "arxiv": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "lean4": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "summary": "",
+          "url": ""
+        },
+        "lean": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "url": ""
+        }
+      }
+    },
     {
       "master_id": "CJZWQ.JDGPV",
       "user": "davegoel",
@@ -236,15 +731,15 @@
           "earliest_source": "GitHub",
           "date": "2026-12-30",
           "pdf_url": "https://mathpreprints.org/GHFTB.HHGTC/v1.pdf",
-          "lean4": false,
-          "lean4_status": "none",
-          "lean4_url": "",
+          "lean4": true,
+          "lean4_status": "partial",
+          "lean4_url": "https://github.com/david44hello/paper_null_affine_sections_dimension_bounds/tree/main/lean",
           "note": "",
           "zenodo_record_id": "25775478",
           "zenodo_url": "https://zenodo.org/records/25775478",
           "github_tag": "v1",
           "github_tag_url": "https://github.com/david44hello/paper_null_affine_sections_dimension_bounds/tree/v1",
-          "hexagon_status": "NONE",
+          "hexagon_status": "QUEUED",
           "palomar_id": "",
           "platforms": {
             "mathfolio": {
@@ -272,7 +767,7 @@
             },
             "hexagon": {
               "present": false,
-              "status": "NONE",
+              "status": "QUEUED",
               "url": "",
               "id": "",
               "version": "",
@@ -297,7 +792,23 @@
           "pdf_sha256": "0f3c153fef790448c5ff284f1f25ed5de3ef899175500057e6382d4beed591cc",
           "pdf_bytes": 2481054,
           "proofs": {
-            "has_proofs": false
+            "has_proofs": true,
+            "sha256sums_url": "https://mathpreprints.org/GHFTB.HHGTC/proofs/v1/SHA256SUMS.txt",
+            "tsr_url": "https://mathpreprints.org/GHFTB.HHGTC/proofs/v1/null_affine_sections_dimension_bounds_v1.pdf.tsr",
+            "tsr_sums_url": "https://mathpreprints.org/GHFTB.HHGTC/proofs/v1/SHA256SUMS.txt.tsr",
+            "ots_url": "https://mathpreprints.org/GHFTB.HHGTC/proofs/v1/null_affine_sections_dimension_bounds_v1.pdf.ots",
+            "ots_sums_url": "https://mathpreprints.org/GHFTB.HHGTC/proofs/v1/SHA256SUMS.txt.ots",
+            "proof_doc_url": "https://mathpreprints.org/GHFTB.HHGTC/proofs/v1/TIMESTAMP_PROOF.md",
+            "github_timestamps_url": "https://github.com/david44hello/paper_null_affine_sections_dimension_bounds/tree/main/timestamps/v1",
+            "files": [
+              "SHA256SUMS.txt",
+              "SHA256SUMS.txt.ots",
+              "SHA256SUMS.txt.tsr",
+              "TIMESTAMP_PROOF.md",
+              "TIMESTAMP_PROOF.txt",
+              "null_affine_sections_dimension_bounds_v1.pdf.ots",
+              "null_affine_sections_dimension_bounds_v1.pdf.tsr"
+            ]
           }
         }
       ],
@@ -339,17 +850,17 @@
           "status": ""
         },
         "lean4": {
-          "status": "NONE",
+          "status": "PARTIAL",
           "verified": false,
-          "label": "",
-          "summary": "",
-          "url": ""
+          "label": "Lean 4 (partial)",
+          "summary": "Partial Lean 4 companion (selected steps; see paper footnote)",
+          "url": "https://github.com/david44hello/paper_null_affine_sections_dimension_bounds/tree/main/lean"
         },
         "lean": {
-          "status": "NONE",
+          "status": "PARTIAL",
           "verified": false,
-          "label": "",
-          "url": ""
+          "label": "Partial Lean 4 companion (selected steps; see paper footnote)",
+          "url": "https://github.com/david44hello/paper_null_affine_sections_dimension_bounds/tree/main/lean"
         }
       }
     },
@@ -385,15 +896,15 @@
           "earliest_source": "GitHub",
           "date": "2026-12-30",
           "pdf_url": "https://mathpreprints.org/QWTSV.WSMQG/v1.pdf",
-          "lean4": false,
-          "lean4_status": "none",
-          "lean4_url": "",
+          "lean4": true,
+          "lean4_status": "partial",
+          "lean4_url": "https://github.com/david44hello/paper_d4_universal_gaussian_optimality/tree/main/lean",
           "note": "",
           "zenodo_record_id": "25771574",
           "zenodo_url": "https://zenodo.org/records/25771574",
           "github_tag": "v1",
           "github_tag_url": "https://github.com/david44hello/paper_d4_universal_gaussian_optimality/tree/v1",
-          "hexagon_status": "NONE",
+          "hexagon_status": "QUEUED",
           "palomar_id": "",
           "platforms": {
             "mathfolio": {
@@ -421,7 +932,7 @@
             },
             "hexagon": {
               "present": false,
-              "status": "NONE",
+              "status": "QUEUED",
               "url": "",
               "id": "",
               "version": "",
@@ -446,7 +957,23 @@
           "pdf_sha256": "bca7c05cbbef211a945300ee61631796779d84a8852d75681e15416ce41f5e24",
           "pdf_bytes": 1296305,
           "proofs": {
-            "has_proofs": false
+            "has_proofs": true,
+            "sha256sums_url": "https://mathpreprints.org/QWTSV.WSMQG/proofs/v1/SHA256SUMS.txt",
+            "tsr_url": "https://mathpreprints.org/QWTSV.WSMQG/proofs/v1/d4_universal_gaussian_optimality_v1.pdf.tsr",
+            "tsr_sums_url": "https://mathpreprints.org/QWTSV.WSMQG/proofs/v1/SHA256SUMS.txt.tsr",
+            "ots_url": "https://mathpreprints.org/QWTSV.WSMQG/proofs/v1/d4_universal_gaussian_optimality_v1.pdf.ots",
+            "ots_sums_url": "https://mathpreprints.org/QWTSV.WSMQG/proofs/v1/SHA256SUMS.txt.ots",
+            "proof_doc_url": "https://mathpreprints.org/QWTSV.WSMQG/proofs/v1/TIMESTAMP_PROOF.md",
+            "github_timestamps_url": "https://github.com/david44hello/paper_d4_universal_gaussian_optimality/tree/main/timestamps/v1",
+            "files": [
+              "SHA256SUMS.txt",
+              "SHA256SUMS.txt.ots",
+              "SHA256SUMS.txt.tsr",
+              "TIMESTAMP_PROOF.md",
+              "TIMESTAMP_PROOF.txt",
+              "d4_universal_gaussian_optimality_v1.pdf.ots",
+              "d4_universal_gaussian_optimality_v1.pdf.tsr"
+            ]
           }
         }
       ],
@@ -488,17 +1015,17 @@
           "status": ""
         },
         "lean4": {
-          "status": "NONE",
+          "status": "PARTIAL",
           "verified": false,
-          "label": "",
-          "summary": "",
-          "url": ""
+          "label": "Lean 4 (partial)",
+          "summary": "Partial Lean 4 companion (selected steps; see paper footnote)",
+          "url": "https://github.com/david44hello/paper_d4_universal_gaussian_optimality/tree/main/lean"
         },
         "lean": {
-          "status": "NONE",
+          "status": "PARTIAL",
           "verified": false,
-          "label": "",
-          "url": ""
+          "label": "Partial Lean 4 companion (selected steps; see paper footnote)",
+          "url": "https://github.com/david44hello/paper_d4_universal_gaussian_optimality/tree/main/lean"
         }
       }
     },
@@ -760,7 +1287,23 @@
           "pdf_sha256": "73b595dd38ba0acddd2d7faefd7e9c4768274020deb57d839b13b9a3785933a7",
           "pdf_bytes": 2263593,
           "proofs": {
-            "has_proofs": false
+            "has_proofs": true,
+            "sha256sums_url": "https://mathpreprints.org/TPHMK.HCLNJ/proofs/v1/SHA256SUMS.txt",
+            "tsr_url": "https://mathpreprints.org/TPHMK.HCLNJ/proofs/v1/d4_high_density_periods_layers_v1.pdf.tsr",
+            "tsr_sums_url": "https://mathpreprints.org/TPHMK.HCLNJ/proofs/v1/SHA256SUMS.txt.tsr",
+            "ots_url": "https://mathpreprints.org/TPHMK.HCLNJ/proofs/v1/d4_high_density_periods_layers_v1.pdf.ots",
+            "ots_sums_url": "https://mathpreprints.org/TPHMK.HCLNJ/proofs/v1/SHA256SUMS.txt.ots",
+            "proof_doc_url": "https://mathpreprints.org/TPHMK.HCLNJ/proofs/v1/TIMESTAMP_PROOF.md",
+            "github_timestamps_url": "https://github.com/david44hello/paper_d4_high_density_periods_layers/tree/main/timestamps/v1",
+            "files": [
+              "SHA256SUMS.txt",
+              "SHA256SUMS.txt.ots",
+              "SHA256SUMS.txt.tsr",
+              "TIMESTAMP_PROOF.md",
+              "TIMESTAMP_PROOF.txt",
+              "d4_high_density_periods_layers_v1.pdf.ots",
+              "d4_high_density_periods_layers_v1.pdf.tsr"
+            ]
           }
         }
       ],
@@ -4321,7 +4864,7 @@
           "zenodo_url": "https://zenodo.org/records/25770134",
           "github_tag": "v1",
           "github_tag_url": "https://github.com/david44hello/paper_nested_vortices_unbounded_speed/tree/v1",
-          "hexagon_status": "QUEUED",
+          "hexagon_status": "MODERATION",
           "palomar_id": "",
           "platforms": {
             "mathfolio": {
@@ -4349,7 +4892,7 @@
             },
             "hexagon": {
               "present": false,
-              "status": "QUEUED",
+              "status": "MODERATION",
               "url": "",
               "id": "",
               "version": "",
@@ -11757,7 +12300,7 @@
           "zenodo_url": "https://zenodo.org/records/25741558",
           "github_tag": "v1",
           "github_tag_url": "https://github.com/david44hello/paper_lagrange_neck_horseshoes/tree/v1",
-          "hexagon_status": "MODERATION",
+          "hexagon_status": "LIVE",
           "palomar_id": "",
           "platforms": {
             "mathfolio": {
@@ -11784,12 +12327,12 @@
               "utc": "2026-12-29 06:35 UTC"
             },
             "hexagon": {
-              "present": false,
-              "status": "MODERATION",
-              "url": "",
-              "id": "",
+              "present": true,
+              "status": "LIVE",
+              "url": "https://hexagonmath.org/2612.11960",
+              "id": "2612.11960",
               "version": "",
-              "utc": ""
+              "utc": "2026-12-30 03:47 UTC"
             },
             "palomar": {
               "present": false,
@@ -11852,10 +12395,10 @@
           "status": "Live (MV1)"
         },
         "hexagon": {
-          "id": "",
-          "version": "",
-          "url": "",
-          "status": "Not on Hexagon"
+          "id": "2612.11960",
+          "version": "MV1",
+          "url": "https://hexagonmath.org/2612.11960",
+          "status": "Live (MV1)"
         },
         "palomar": {
           "id": "",
