@@ -1,7 +1,7 @@
 {
   "site_name": "MathPreprints",
   "domain": "mathpreprints.org",
-  "generated_utc": "2026-12-30T01:49:26Z",
+  "generated_utc": "2026-12-30T02:00:48Z",
   "users": [
     {
       "username": "davegoel",
@@ -9,7 +9,7 @@
       "orcid": "0009-0008-7568-1943",
       "affiliation": "Independent",
       "hosting_mode": "hosted",
-      "paper_count": 653,
+      "paper_count": 654,
       "profile_path": "/u/davegoel/",
       "scholar_url": "https://scholar.google.com/citations?user=9O2t-MoAAAAJ",
       "arxiv_url": "https://arxiv.org/a/goel_d_2.html",
@@ -37,8 +37,173 @@
       "external_works": []
     }
   ],
-  "paper_count": 653,
+  "paper_count": 654,
   "papers": [
+    {
+      "master_id": "RBZNB.MBGWH",
+      "user": "davegoel",
+      "lifecycle_state": "ACTIVE",
+      "author": "Dave Goel",
+      "authors": [
+        {
+          "name": "Dave Goel",
+          "orcid": "0009-0008-7568-1943",
+          "handle": "davegoel"
+        }
+      ],
+      "orcid": "0009-0008-7568-1943",
+      "title": "One 24-Cell Overlap Linearly Stabilizes 4D Checkerboard Fourier Pairs, While Sub-Unit Gaps Allow Aperiodicity",
+      "abstract": "Building on the Fourier-gap reduction and one-ball rigidity established for the four-dimensional checkerboard root lattice D₄ in our companion work, we develop a unified quantitative theory of first-shell diffraction, regular 24-cell stability, local Fourier determination, and phase-embedding deformations at the unit Fourier gap μ̂ = (1/2)δ₀ on {|ξ| < 1}. First, for stationary unit-gap laws, we bound the normalized first-shell diffraction mass by 26.434, establish rigidity from at most eighteen antipodal pairs of mass at least 24, from short-annulus frequency clusters, and from finite physical sample counts and close-pair bounds at every Gaussian rate, and prove the sharp upper bound 24 with exact checkerboard rigidity under prescribed sets of squared diffraction radii |ξ|² ∈ [1, 4] (forcing site reflection symmetry of the associated monochromatic field at equality). Without restricting diffraction radii, we establish a uniform positive third-correlation excess for every jointly stationary real Helmholtz field (Δ + 4π²)F = 0 with E[F(0)²] = 1 and squared site mean at least 24 − ε_h (and for symmetric Borel first-shell selections of mass at least 24 − ε_h) in laws giving probability zero to checkerboards, together with thin-shell, doubled-frequency, positive-kernel, and local heat-scale comparison tests. Second, for general positive translation-bounded Fourier pairs (γ, ν) in ℝ⁴ with γ̂ = (1/2)ν and both origin masses at least one (γ, ν ≥ δ₀), without any initial gap or discreteness hypothesis, we prove sharp linear stability of the regular 24-cell: a single normalized overlap integral controls the excess origin masses and the integrals of squared distances from both lattices on bounded sets (with optimal order on balls of radius D ≥ √2 even for rotations), yielding a uniform positive oriented diffraction test for unit-gap noncheckerboards. Third, among unit-gap measures, we characterize isometric copies of D₄ by commutation of sampling projections on a single sub-half-radius ball, prove that for stationary unit-gap laws local Fourier data on a radius-1.89 ball (or translated annulus) control global diffraction outside any countable subgroup, establish...",
+      "category": "Mathematics",
+      "discipline": "Mathematics",
+      "latest_version": "MV1",
+      "version_count": 1,
+      "first_date": "2026-12-30T01:54:50Z",
+      "latest_date": "2026-12-30T01:54:50Z",
+      "published_date": "2026-12-30",
+      "pdf_url": "https://mathpreprints.org/RBZNB.MBGWH/v1.pdf",
+      "versions": [
+        {
+          "orig_version": "v1",
+          "version": "MV1",
+          "earliest_utc": "2026-12-30 01:54 UTC",
+          "earliest_utc_iso": "2026-12-30T01:54:50Z",
+          "earliest_source": "GitHub",
+          "date": "2026-12-30",
+          "pdf_url": "https://mathpreprints.org/RBZNB.MBGWH/v1.pdf",
+          "lean4": false,
+          "lean4_status": "none",
+          "lean4_url": "",
+          "note": "",
+          "zenodo_record_id": "25771960",
+          "zenodo_url": "https://zenodo.org/records/25771960",
+          "github_tag": "v1",
+          "github_tag_url": "https://github.com/david44hello/paper_d4_first_shell_fourier_rigidity/tree/v1",
+          "hexagon_status": "NONE",
+          "palomar_id": "",
+          "platforms": {
+            "mathfolio": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://mathpreprints.org/RBZNB.MBGWH/mv1/",
+              "utc": "2026-12-30 02:00 UTC",
+              "has_pdf": true
+            },
+            "github": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://github.com/david44hello/paper_d4_first_shell_fourier_rigidity/tree/v1",
+              "tag": "v1",
+              "utc": "2026-12-30 01:54 UTC"
+            },
+            "zenodo": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://zenodo.org/records/25771960",
+              "record_id": "25771960",
+              "doi": "10.5281/zenodo.25771960",
+              "version": "v1",
+              "utc": "2026-12-30 01:58 UTC"
+            },
+            "hexagon": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "version": "",
+              "utc": ""
+            },
+            "palomar": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "utc": ""
+            }
+          },
+          "version_slug": "mv1",
+          "authors": [
+            {
+              "name": "Dave Goel",
+              "orcid": "0009-0008-7568-1943",
+              "handle": "davegoel"
+            }
+          ],
+          "pdf_sha256": "dfa23fc270dd92ae0d104889dde20e72e7e9ed4afcb3b7b596707adbb5ca88fa",
+          "pdf_bytes": 2239436,
+          "proofs": {
+            "has_proofs": true,
+            "sha256sums_url": "https://mathpreprints.org/RBZNB.MBGWH/proofs/v1/SHA256SUMS.txt",
+            "tsr_url": "https://mathpreprints.org/RBZNB.MBGWH/proofs/v1/d4_first_shell_fourier_rigidity_v1.pdf.tsr",
+            "tsr_sums_url": "https://mathpreprints.org/RBZNB.MBGWH/proofs/v1/SHA256SUMS.txt.tsr",
+            "ots_url": "https://mathpreprints.org/RBZNB.MBGWH/proofs/v1/d4_first_shell_fourier_rigidity_v1.pdf.ots",
+            "ots_sums_url": "https://mathpreprints.org/RBZNB.MBGWH/proofs/v1/SHA256SUMS.txt.ots",
+            "proof_doc_url": "https://mathpreprints.org/RBZNB.MBGWH/proofs/v1/TIMESTAMP_PROOF.md",
+            "github_timestamps_url": "https://github.com/david44hello/paper_d4_first_shell_fourier_rigidity/tree/main/timestamps/v1",
+            "files": [
+              "SHA256SUMS.txt",
+              "SHA256SUMS.txt.ots",
+              "SHA256SUMS.txt.tsr",
+              "TIMESTAMP_PROOF.md",
+              "TIMESTAMP_PROOF.txt",
+              "d4_first_shell_fourier_rigidity_v1.pdf.ots",
+              "d4_first_shell_fourier_rigidity_v1.pdf.tsr"
+            ]
+          }
+        }
+      ],
+      "mirrors": {
+        "master": {
+          "version": "MV1",
+          "url": "https://mathfolio.org/RBZNB.MBGWH",
+          "status": "Master",
+          "pdf_url": "https://mathpreprints.org/RBZNB.MBGWH/v1.pdf"
+        },
+        "zenodo": {
+          "version": "MV1",
+          "doi": "10.5281/zenodo.25771959",
+          "record_id": "25771960",
+          "url": "https://doi.org/10.5281/zenodo.25771959",
+          "status": "Live (MV1)"
+        },
+        "github": {
+          "repo": "david44hello/paper_d4_first_shell_fourier_rigidity",
+          "version": "MV1",
+          "tag": "v1",
+          "url": "https://github.com/david44hello/paper_d4_first_shell_fourier_rigidity",
+          "status": "Live (MV1)"
+        },
+        "hexagon": {
+          "id": "",
+          "version": "",
+          "url": "",
+          "status": "Not on Hexagon"
+        },
+        "palomar": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "arxiv": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "lean4": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "summary": "",
+          "url": ""
+        },
+        "lean": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "url": ""
+        }
+      }
+    },
     {
       "master_id": "VSJQZ.RBSDS",
       "user": "davegoel",
@@ -71,9 +236,9 @@
           "earliest_source": "GitHub",
           "date": "2026-12-30",
           "pdf_url": "https://mathpreprints.org/VSJQZ.RBSDS/v1.pdf",
-          "lean4": false,
-          "lean4_status": "none",
-          "lean4_url": "",
+          "lean4": true,
+          "lean4_status": "partial",
+          "lean4_url": "https://github.com/david44hello/paper_noncommuting_ergodic_averages/tree/v1",
           "note": "",
           "zenodo_record_id": "25773886",
           "zenodo_url": "https://zenodo.org/records/25773886",
@@ -132,7 +297,23 @@
           "pdf_sha256": "b98452f6ee180029522e08234e6983903039a02f47ab6df46350c8d16a550d59",
           "pdf_bytes": 452075,
           "proofs": {
-            "has_proofs": false
+            "has_proofs": true,
+            "sha256sums_url": "https://mathpreprints.org/VSJQZ.RBSDS/proofs/v1/SHA256SUMS.txt",
+            "tsr_url": "https://mathpreprints.org/VSJQZ.RBSDS/proofs/v1/noncommuting_ergodic_averages_v1.pdf.tsr",
+            "tsr_sums_url": "https://mathpreprints.org/VSJQZ.RBSDS/proofs/v1/SHA256SUMS.txt.tsr",
+            "ots_url": "https://mathpreprints.org/VSJQZ.RBSDS/proofs/v1/noncommuting_ergodic_averages_v1.pdf.ots",
+            "ots_sums_url": "https://mathpreprints.org/VSJQZ.RBSDS/proofs/v1/SHA256SUMS.txt.ots",
+            "proof_doc_url": "https://mathpreprints.org/VSJQZ.RBSDS/proofs/v1/TIMESTAMP_PROOF.md",
+            "github_timestamps_url": "https://github.com/david44hello/paper_noncommuting_ergodic_averages/tree/main/timestamps/v1",
+            "files": [
+              "SHA256SUMS.txt",
+              "SHA256SUMS.txt.ots",
+              "SHA256SUMS.txt.tsr",
+              "TIMESTAMP_PROOF.md",
+              "TIMESTAMP_PROOF.txt",
+              "noncommuting_ergodic_averages_v1.pdf.ots",
+              "noncommuting_ergodic_averages_v1.pdf.tsr"
+            ]
           }
         }
       ],
@@ -174,17 +355,17 @@
           "status": ""
         },
         "lean4": {
-          "status": "NONE",
+          "status": "PARTIAL",
           "verified": false,
-          "label": "",
-          "summary": "",
-          "url": ""
+          "label": "Lean 4 (partial)",
+          "summary": "Partial Lean 4 companion (selected steps; see paper footnote)",
+          "url": "https://github.com/david44hello/paper_noncommuting_ergodic_averages"
         },
         "lean": {
-          "status": "NONE",
+          "status": "PARTIAL",
           "verified": false,
-          "label": "",
-          "url": ""
+          "label": "Partial Lean 4 companion (selected steps; see paper footnote)",
+          "url": "https://github.com/david44hello/paper_noncommuting_ergodic_averages"
         }
       }
     },
@@ -446,7 +627,23 @@
           "pdf_sha256": "c4d03527703348b140ec66230b071c2b4578cf942b2ba824775f7fb03fe0dfdb",
           "pdf_bytes": 1317716,
           "proofs": {
-            "has_proofs": false
+            "has_proofs": true,
+            "sha256sums_url": "https://mathpreprints.org/VJLXH.DQPHP/proofs/v1/SHA256SUMS.txt",
+            "tsr_url": "https://mathpreprints.org/VJLXH.DQPHP/proofs/v1/binary_simplex_criterion_multiple_ergodic_averages_v1.pdf.tsr",
+            "tsr_sums_url": "https://mathpreprints.org/VJLXH.DQPHP/proofs/v1/SHA256SUMS.txt.tsr",
+            "ots_url": "https://mathpreprints.org/VJLXH.DQPHP/proofs/v1/binary_simplex_criterion_multiple_ergodic_averages_v1.pdf.ots",
+            "ots_sums_url": "https://mathpreprints.org/VJLXH.DQPHP/proofs/v1/SHA256SUMS.txt.ots",
+            "proof_doc_url": "https://mathpreprints.org/VJLXH.DQPHP/proofs/v1/TIMESTAMP_PROOF.md",
+            "github_timestamps_url": "https://github.com/david44hello/paper_binary_simplex_criterion_multiple_ergodic_averages/tree/main/timestamps/v1",
+            "files": [
+              "SHA256SUMS.txt",
+              "SHA256SUMS.txt.ots",
+              "SHA256SUMS.txt.tsr",
+              "TIMESTAMP_PROOF.md",
+              "TIMESTAMP_PROOF.txt",
+              "binary_simplex_criterion_multiple_ergodic_averages_v1.pdf.ots",
+              "binary_simplex_criterion_multiple_ergodic_averages_v1.pdf.tsr"
+            ]
           }
         }
       ],
@@ -534,15 +731,15 @@
           "earliest_source": "GitHub",
           "date": "2026-12-30",
           "pdf_url": "https://mathpreprints.org/VVVPF.WPZMF/v1.pdf",
-          "lean4": false,
-          "lean4_status": "none",
-          "lean4_url": "",
+          "lean4": true,
+          "lean4_status": "verified",
+          "lean4_url": "https://github.com/david44hello/paper_thomson_coordination_defects/tree/v1",
           "note": "",
           "zenodo_record_id": "25771743",
           "zenodo_url": "https://zenodo.org/records/25771743",
           "github_tag": "v1",
           "github_tag_url": "https://github.com/david44hello/paper_thomson_coordination_defects/tree/v1",
-          "hexagon_status": "NONE",
+          "hexagon_status": "QUEUED",
           "palomar_id": "",
           "platforms": {
             "mathfolio": {
@@ -570,7 +767,7 @@
             },
             "hexagon": {
               "present": false,
-              "status": "NONE",
+              "status": "QUEUED",
               "url": "",
               "id": "",
               "version": "",
@@ -653,17 +850,17 @@
           "status": ""
         },
         "lean4": {
-          "status": "NONE",
-          "verified": false,
-          "label": "",
-          "summary": "",
-          "url": ""
+          "status": "VERIFIED",
+          "verified": true,
+          "label": "Lean 4",
+          "summary": "Lean 4 verified (1 checked statements)",
+          "url": "https://github.com/david44hello/paper_thomson_coordination_defects/tree/main/lean"
         },
         "lean": {
-          "status": "NONE",
-          "verified": false,
-          "label": "",
-          "url": ""
+          "status": "VERIFIED",
+          "verified": true,
+          "label": "Lean 4 verified (1 checked statements)",
+          "url": "https://github.com/david44hello/paper_thomson_coordination_defects/tree/main/lean"
         }
       }
     },
@@ -864,15 +1061,15 @@
           "earliest_source": "GitHub",
           "date": "2026-12-30",
           "pdf_url": "https://mathpreprints.org/DCZDQ.NBDBR/v1.pdf",
-          "lean4": false,
-          "lean4_status": "none",
-          "lean4_url": "",
+          "lean4": true,
+          "lean4_status": "verified",
+          "lean4_url": "https://github.com/david44hello/paper_abi_rank_local_rings/tree/v1",
           "note": "",
           "zenodo_record_id": "25771707",
           "zenodo_url": "https://zenodo.org/records/25771707",
           "github_tag": "v1",
           "github_tag_url": "https://github.com/david44hello/paper_abi_rank_local_rings/tree/v1",
-          "hexagon_status": "NONE",
+          "hexagon_status": "QUEUED",
           "palomar_id": "",
           "platforms": {
             "mathfolio": {
@@ -900,7 +1097,7 @@
             },
             "hexagon": {
               "present": false,
-              "status": "NONE",
+              "status": "QUEUED",
               "url": "",
               "id": "",
               "version": "",
@@ -925,7 +1122,23 @@
           "pdf_sha256": "5c397254139885235917622f86347f5ec29f66ca90f58e3a961c1e822b56329b",
           "pdf_bytes": 409322,
           "proofs": {
-            "has_proofs": false
+            "has_proofs": true,
+            "sha256sums_url": "https://mathpreprints.org/DCZDQ.NBDBR/proofs/v1/SHA256SUMS.txt",
+            "tsr_url": "https://mathpreprints.org/DCZDQ.NBDBR/proofs/v1/abi_rank_local_rings_v1.pdf.tsr",
+            "tsr_sums_url": "https://mathpreprints.org/DCZDQ.NBDBR/proofs/v1/SHA256SUMS.txt.tsr",
+            "ots_url": "https://mathpreprints.org/DCZDQ.NBDBR/proofs/v1/abi_rank_local_rings_v1.pdf.ots",
+            "ots_sums_url": "https://mathpreprints.org/DCZDQ.NBDBR/proofs/v1/SHA256SUMS.txt.ots",
+            "proof_doc_url": "https://mathpreprints.org/DCZDQ.NBDBR/proofs/v1/TIMESTAMP_PROOF.md",
+            "github_timestamps_url": "https://github.com/david44hello/paper_abi_rank_local_rings/tree/main/timestamps/v1",
+            "files": [
+              "SHA256SUMS.txt",
+              "SHA256SUMS.txt.ots",
+              "SHA256SUMS.txt.tsr",
+              "TIMESTAMP_PROOF.md",
+              "TIMESTAMP_PROOF.txt",
+              "abi_rank_local_rings_v1.pdf.ots",
+              "abi_rank_local_rings_v1.pdf.tsr"
+            ]
           }
         }
       ],
@@ -967,17 +1180,17 @@
           "status": ""
         },
         "lean4": {
-          "status": "NONE",
-          "verified": false,
-          "label": "",
-          "summary": "",
-          "url": ""
+          "status": "VERIFIED",
+          "verified": true,
+          "label": "Lean 4",
+          "summary": "Lean 4 verified (2 checked statements)",
+          "url": "https://github.com/david44hello/paper_abi_rank_local_rings/tree/main/lean"
         },
         "lean": {
-          "status": "NONE",
-          "verified": false,
-          "label": "",
-          "url": ""
+          "status": "VERIFIED",
+          "verified": true,
+          "label": "Lean 4 verified (2 checked statements)",
+          "url": "https://github.com/david44hello/paper_abi_rank_local_rings/tree/main/lean"
         }
       }
     },
@@ -1074,7 +1287,23 @@
           "pdf_sha256": "7e7de4609defaf0b21e672b3fec8db54ad5045fa0b8fe0903d718a16ff79a1ff",
           "pdf_bytes": 856602,
           "proofs": {
-            "has_proofs": false
+            "has_proofs": true,
+            "sha256sums_url": "https://mathpreprints.org/WKRNZ.VWGKJ/proofs/v1/SHA256SUMS.txt",
+            "tsr_url": "https://mathpreprints.org/WKRNZ.VWGKJ/proofs/v1/melting_freezing_laws_v1.pdf.tsr",
+            "tsr_sums_url": "https://mathpreprints.org/WKRNZ.VWGKJ/proofs/v1/SHA256SUMS.txt.tsr",
+            "ots_url": "https://mathpreprints.org/WKRNZ.VWGKJ/proofs/v1/melting_freezing_laws_v1.pdf.ots",
+            "ots_sums_url": "https://mathpreprints.org/WKRNZ.VWGKJ/proofs/v1/SHA256SUMS.txt.ots",
+            "proof_doc_url": "https://mathpreprints.org/WKRNZ.VWGKJ/proofs/v1/TIMESTAMP_PROOF.md",
+            "github_timestamps_url": "https://github.com/david44hello/paper_melting_freezing_laws/tree/main/timestamps/v1",
+            "files": [
+              "SHA256SUMS.txt",
+              "SHA256SUMS.txt.ots",
+              "SHA256SUMS.txt.tsr",
+              "TIMESTAMP_PROOF.md",
+              "TIMESTAMP_PROOF.txt",
+              "melting_freezing_laws_v1.pdf.ots",
+              "melting_freezing_laws_v1.pdf.tsr"
+            ]
           }
         }
       ],
@@ -1164,13 +1393,13 @@
           "pdf_url": "https://mathpreprints.org/ZJQMD.GZDDB/v1.pdf",
           "lean4": true,
           "lean4_status": "partial",
-          "lean4_url": "https://github.com/david44hello/paper_rank_conjecture_odd_primes/tree/v1",
+          "lean4_url": "https://github.com/david44hello/paper_rank_conjecture_odd_primes/tree/main/lean",
           "note": "",
           "zenodo_record_id": "25771566",
           "zenodo_url": "https://zenodo.org/records/25771566",
           "github_tag": "v1",
           "github_tag_url": "https://github.com/david44hello/paper_rank_conjecture_odd_primes/tree/v1",
-          "hexagon_status": "NONE",
+          "hexagon_status": "QUEUED",
           "palomar_id": "",
           "platforms": {
             "mathfolio": {
@@ -1198,7 +1427,7 @@
             },
             "hexagon": {
               "present": false,
-              "status": "NONE",
+              "status": "QUEUED",
               "url": "",
               "id": "",
               "version": "",
@@ -1285,13 +1514,13 @@
           "verified": false,
           "label": "Lean 4 (partial)",
           "summary": "Partial Lean 4 companion (selected steps; see paper footnote)",
-          "url": "https://github.com/david44hello/paper_rank_conjecture_odd_primes"
+          "url": "https://github.com/david44hello/paper_rank_conjecture_odd_primes/tree/main/lean"
         },
         "lean": {
           "status": "PARTIAL",
           "verified": false,
           "label": "Partial Lean 4 companion (selected steps; see paper footnote)",
-          "url": "https://github.com/david44hello/paper_rank_conjecture_odd_primes"
+          "url": "https://github.com/david44hello/paper_rank_conjecture_odd_primes/tree/main/lean"
         }
       }
     },
@@ -1494,13 +1723,13 @@
           "pdf_url": "https://mathpreprints.org/XKXKH.DPWPQ/v1.pdf",
           "lean4": true,
           "lean4_status": "partial",
-          "lean4_url": "https://github.com/david44hello/paper_d4_high_density_fourier_gaps/tree/v1",
+          "lean4_url": "https://github.com/david44hello/paper_d4_high_density_fourier_gaps/tree/main/lean",
           "note": "",
           "zenodo_record_id": "25771324",
           "zenodo_url": "https://zenodo.org/records/25771324",
           "github_tag": "v1",
           "github_tag_url": "https://github.com/david44hello/paper_d4_high_density_fourier_gaps/tree/v1",
-          "hexagon_status": "NONE",
+          "hexagon_status": "QUEUED",
           "palomar_id": "",
           "platforms": {
             "mathfolio": {
@@ -1528,7 +1757,7 @@
             },
             "hexagon": {
               "present": false,
-              "status": "NONE",
+              "status": "QUEUED",
               "url": "",
               "id": "",
               "version": "",
@@ -1615,13 +1844,13 @@
           "verified": false,
           "label": "Lean 4 (partial)",
           "summary": "Partial Lean 4 companion (selected steps; see paper footnote)",
-          "url": "https://github.com/david44hello/paper_d4_high_density_fourier_gaps"
+          "url": "https://github.com/david44hello/paper_d4_high_density_fourier_gaps/tree/main/lean"
         },
         "lean": {
           "status": "PARTIAL",
           "verified": false,
           "label": "Partial Lean 4 companion (selected steps; see paper footnote)",
-          "url": "https://github.com/david44hello/paper_d4_high_density_fourier_gaps"
+          "url": "https://github.com/david44hello/paper_d4_high_density_fourier_gaps/tree/main/lean"
         }
       }
     },
@@ -2484,13 +2713,13 @@
           "pdf_url": "https://mathpreprints.org/VDXWS.CTBBX/v1.pdf",
           "lean4": true,
           "lean4_status": "partial",
-          "lean4_url": "https://github.com/david44hello/paper_ellipsoid_caustics_liouville_cut_loci/tree/v1",
+          "lean4_url": "https://github.com/david44hello/paper_ellipsoid_caustics_liouville_cut_loci/tree/main/lean",
           "note": "",
           "zenodo_record_id": "25770156",
           "zenodo_url": "https://zenodo.org/records/25770156",
           "github_tag": "v1",
           "github_tag_url": "https://github.com/david44hello/paper_ellipsoid_caustics_liouville_cut_loci/tree/v1",
-          "hexagon_status": "NONE",
+          "hexagon_status": "QUEUED",
           "palomar_id": "",
           "platforms": {
             "mathfolio": {
@@ -2518,7 +2747,7 @@
             },
             "hexagon": {
               "present": false,
-              "status": "NONE",
+              "status": "QUEUED",
               "url": "",
               "id": "",
               "version": "",
@@ -2605,13 +2834,13 @@
           "verified": false,
           "label": "Lean 4 (partial)",
           "summary": "Partial Lean 4 companion (selected steps; see paper footnote)",
-          "url": "https://github.com/david44hello/paper_ellipsoid_caustics_liouville_cut_loci"
+          "url": "https://github.com/david44hello/paper_ellipsoid_caustics_liouville_cut_loci/tree/main/lean"
         },
         "lean": {
           "status": "PARTIAL",
           "verified": false,
           "label": "Partial Lean 4 companion (selected steps; see paper footnote)",
-          "url": "https://github.com/david44hello/paper_ellipsoid_caustics_liouville_cut_loci"
+          "url": "https://github.com/david44hello/paper_ellipsoid_caustics_liouville_cut_loci/tree/main/lean"
         }
       }
     },
@@ -57594,7 +57823,23 @@
           "pdf_sha256": "7b9cdbefc49a46ad33d567580cbd69b43acbea899b43bfa97b3f3259f790e45d",
           "pdf_bytes": 2134913,
           "proofs": {
-            "has_proofs": false
+            "has_proofs": true,
+            "sha256sums_url": "https://mathpreprints.org/GGJCF.BYJZP/proofs/v3/SHA256SUMS.txt",
+            "tsr_url": "https://mathpreprints.org/GGJCF.BYJZP/proofs/v3/qmc_sign_problem_lower_bounds_v3.pdf.tsr",
+            "tsr_sums_url": "https://mathpreprints.org/GGJCF.BYJZP/proofs/v3/SHA256SUMS.txt.tsr",
+            "ots_url": "https://mathpreprints.org/GGJCF.BYJZP/proofs/v3/qmc_sign_problem_lower_bounds_v3.pdf.ots",
+            "ots_sums_url": "https://mathpreprints.org/GGJCF.BYJZP/proofs/v3/SHA256SUMS.txt.ots",
+            "proof_doc_url": "https://mathpreprints.org/GGJCF.BYJZP/proofs/v3/TIMESTAMP_PROOF.md",
+            "github_timestamps_url": "https://github.com/david44hello/paper_qmc_sign_problem_lower_bounds/tree/main/timestamps/v3",
+            "files": [
+              "SHA256SUMS.txt",
+              "SHA256SUMS.txt.ots",
+              "SHA256SUMS.txt.tsr",
+              "TIMESTAMP_PROOF.md",
+              "TIMESTAMP_PROOF.txt",
+              "qmc_sign_problem_lower_bounds_v3.pdf.ots",
+              "qmc_sign_problem_lower_bounds_v3.pdf.tsr"
+            ]
           }
         },
         {
@@ -57692,7 +57937,7 @@
           "earliest_utc_iso": "2026-12-21T20:38:40Z",
           "earliest_source": "Zenodo",
           "date": "2026-12-21",
-          "pdf_url": "https://mathpreprints.org/GGJCF.BYJZP/v1.pdf",
+          "pdf_url": "https://zenodo.org/records/25504226/files/qmc_sign_problem_lower_bounds_v1.pdf",
           "lean4": false,
           "lean4_status": "none",
           "lean4_url": "",

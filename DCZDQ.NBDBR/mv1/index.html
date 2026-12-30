@@ -71,6 +71,7 @@
         <div class="tag-row">
           <span class="tag tag-gold">MV1 (Latest)</span>
 <a class="tag" href="../../u/davegoel/?subject=Mathematics">Mathematics</a>
+<span class="pill pill-lean"><span class="pill-dot" aria-hidden="true"></span>Lean 4</span>
         </div>
 
         <p class="record-authors-line">Author: <a href="../../u/davegoel/">Dave Goel</a> <a href="https://orcid.org/0009-0008-7568-1943" target="_blank" rel="noopener noreferrer" aria-label="Dave Goel ORCID">↗</a></p>
@@ -98,9 +99,17 @@
               <span class="card-heading-note">Self-contained verification artifacts for MV1</span>
             </div>
             <div class="sha256-panel"><div><div class="proof-strip-label">PDF SHA-256 (v1.pdf · 409,322 bytes (400 KB))</div><div class="sha256-code">5c397254139885235917622f86347f5ec29f66ca90f58e3a961c1e822b56329b</div></div><button class="btn btn-sm" type="button" data-copy-text="5c397254139885235917622f86347f5ec29f66ca90f58e3a961c1e822b56329b">Copy SHA-256</button></div>
+<div class="proof-downloads-grid"><a class="btn btn-sm" href="../proofs/v1/abi_rank_local_rings_v1.pdf.tsr" download>Download RFC 3161 (.tsr)</a><a class="btn btn-sm" href="../proofs/v1/SHA256SUMS.txt.tsr" download>Download SHA256SUMS.tsr</a><a class="btn btn-sm" href="../proofs/v1/abi_rank_local_rings_v1.pdf.ots" download>Download Bitcoin OTS (.ots)</a><a class="btn btn-sm" href="../proofs/v1/SHA256SUMS.txt.ots" download>Download SHA256SUMS.ots</a><a class="btn btn-sm" href="../proofs/v1/SHA256SUMS.txt" target="_blank" rel="noopener noreferrer">View SHA256SUMS.txt</a><a class="btn btn-sm" href="../proofs/v1/TIMESTAMP_PROOF.md" target="_blank" rel="noopener noreferrer">Read TIMESTAMP_PROOF.txt</a><a class="btn btn-sm" href="https://github.com/david44hello/paper_abi_rank_local_rings/tree/main/timestamps/v1" target="_blank" rel="noopener noreferrer">GitHub timestamps/ ↗</a></div>
 <p class="verify-heading">Offline Verification Commands</p>
 <pre class="citation-box" id="verify-cmds"># 1. Verify PDF SHA-256 digest (v1.pdf)
-echo &quot;5c397254139885235917622f86347f5ec29f66ca90f58e3a961c1e822b56329b  v1.pdf&quot; | sha256sum -c -</pre>
+echo &quot;5c397254139885235917622f86347f5ec29f66ca90f58e3a961c1e822b56329b  v1.pdf&quot; | sha256sum -c -
+# (If you also downloaded the TeX and source ZIP from the release: sha256sum -c SHA256SUMS.txt)
+
+# 2. Verify RFC 3161 trusted timestamp token (DigiCert / FreeTSA CA bundle)
+openssl ts -verify -in abi_rank_local_rings_v1.pdf.tsr -data v1.pdf -CAfile /etc/ssl/certs/ca-certificates.crt
+
+# 3. Verify Bitcoin OpenTimestamps anchor (requires opentimestamps-client)
+ots verify -f v1.pdf abi_rank_local_rings_v1.pdf.ots</pre>
 <button class="btn btn-sm" type="button" data-copy-target="verify-cmds">Copy verification commands</button>
           </section>
 
@@ -110,7 +119,7 @@ echo &quot;5c397254139885235917622f86347f5ec29f66ca90f58e3a961c1e822b56329b  v1.
               <span class="card-heading-note">Exact version-specific locations &amp; timestamps</span>
             </div>
             <div class="table-scroll">
-              <table class="data-table"><thead><tr><th>Platform</th><th>Status</th><th>Timestamp (UTC)</th><th>Immutable Link</th></tr></thead><tbody><tr><td class="mirror-name">MathPreprints</td><td><span class="pill pill-master"><span class="pill-dot" aria-hidden="true"></span>LIVE</span></td><td class="mono" style="white-space:nowrap">2026-12-30 01:26 UTC</td><td class="mono"><a href="https://mathpreprints.org/DCZDQ.NBDBR/mv1/">mathpreprints.org/DCZDQ.NBDBR/mv1/</a></td></tr><tr><td class="mirror-name">GitHub</td><td><span class="pill pill-live"><span class="pill-dot" aria-hidden="true"></span>LIVE</span></td><td class="mono" style="white-space:nowrap">2026-12-30 01:14 UTC</td><td class="mono"><a href="https://github.com/david44hello/paper_abi_rank_local_rings/tree/v1" target="_blank" rel="noopener noreferrer">v1 ↗</a></td></tr><tr><td class="mirror-name">Zenodo</td><td><span class="pill pill-live"><span class="pill-dot" aria-hidden="true"></span>LIVE</span></td><td class="mono" style="white-space:nowrap">2026-12-30 01:18 UTC</td><td class="mono"><a href="https://zenodo.org/records/25771707" target="_blank" rel="noopener noreferrer">10.5281/zenodo.25771707 ↗</a></td></tr><tr><td class="mirror-name">HexagonMath</td><td><span class="pill pill-absent">Not posted</span></td><td class="mono" style="white-space:nowrap">—</td><td class="mono">—</td></tr><tr><td class="mirror-name">Palomar</td><td><span class="pill pill-absent">Not posted</span></td><td class="mono" style="white-space:nowrap">—</td><td class="mono">—</td></tr></tbody></table>
+              <table class="data-table"><thead><tr><th>Platform</th><th>Status</th><th>Timestamp (UTC)</th><th>Immutable Link</th></tr></thead><tbody><tr><td class="mirror-name">MathPreprints</td><td><span class="pill pill-master"><span class="pill-dot" aria-hidden="true"></span>LIVE</span></td><td class="mono" style="white-space:nowrap">2026-12-30 01:26 UTC</td><td class="mono"><a href="https://mathpreprints.org/DCZDQ.NBDBR/mv1/">mathpreprints.org/DCZDQ.NBDBR/mv1/</a></td></tr><tr><td class="mirror-name">GitHub</td><td><span class="pill pill-live"><span class="pill-dot" aria-hidden="true"></span>LIVE</span></td><td class="mono" style="white-space:nowrap">2026-12-30 01:14 UTC</td><td class="mono"><a href="https://github.com/david44hello/paper_abi_rank_local_rings/tree/v1" target="_blank" rel="noopener noreferrer">v1 ↗</a></td></tr><tr><td class="mirror-name">Zenodo</td><td><span class="pill pill-live"><span class="pill-dot" aria-hidden="true"></span>LIVE</span></td><td class="mono" style="white-space:nowrap">2026-12-30 01:18 UTC</td><td class="mono"><a href="https://zenodo.org/records/25771707" target="_blank" rel="noopener noreferrer">10.5281/zenodo.25771707 ↗</a></td></tr><tr><td class="mirror-name">HexagonMath</td><td><span class="pill pill-pending"><span class="pill-dot" aria-hidden="true"></span>Queued</span></td><td class="mono" style="white-space:nowrap">—</td><td class="mono">—</td></tr><tr><td class="mirror-name">Palomar</td><td><span class="pill pill-absent">Not posted</span></td><td class="mono" style="white-space:nowrap">—</td><td class="mono">—</td></tr><tr><td class="mirror-name">Lean 4</td><td><span class="pill pill-lean"><span class="pill-dot" aria-hidden="true"></span>Verified</span></td><td class="mono">—</td><td class="mono"><a href="https://github.com/david44hello/paper_abi_rank_local_rings/tree/v1" target="_blank" rel="noopener noreferrer">Lean 4 source ↗</a></td></tr></tbody></table>
             </div>
           </section>
         </div>
