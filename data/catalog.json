@@ -1,7 +1,7 @@
 {
   "site_name": "MathPreprints",
   "domain": "mathpreprints.org",
-  "generated_utc": "2026-12-30T10:31:43Z",
+  "generated_utc": "2026-12-30T11:07:01Z",
   "users": [
     {
       "username": "davegoel",
@@ -6187,15 +6187,15 @@
           "earliest_source": "GitHub",
           "date": "2026-12-30",
           "pdf_url": "https://mathpreprints.org/HWJQB.PJHGJ/v1.pdf",
-          "lean4": false,
-          "lean4_status": "none",
-          "lean4_url": "",
+          "lean4": true,
+          "lean4_status": "partial",
+          "lean4_url": "https://github.com/david44hello/paper_finn_starting_problem_plane/tree/main/lean",
           "note": "",
           "zenodo_record_id": "25770118",
           "zenodo_url": "https://zenodo.org/records/25770118",
           "github_tag": "v1",
           "github_tag_url": "https://github.com/david44hello/paper_finn_starting_problem_plane/tree/v1",
-          "hexagon_status": "NONE",
+          "hexagon_status": "QUEUED",
           "palomar_id": "",
           "platforms": {
             "mathfolio": {
@@ -6223,7 +6223,7 @@
             },
             "hexagon": {
               "present": false,
-              "status": "NONE",
+              "status": "QUEUED",
               "url": "",
               "id": "",
               "version": "",
@@ -6306,17 +6306,17 @@
           "status": ""
         },
         "lean4": {
-          "status": "NONE",
+          "status": "PARTIAL",
           "verified": false,
-          "label": "",
-          "summary": "",
-          "url": ""
+          "label": "Lean 4 (partial)",
+          "summary": "Partial Lean 4 companion (selected steps; see paper footnote)",
+          "url": "https://github.com/david44hello/paper_finn_starting_problem_plane/tree/main/lean"
         },
         "lean": {
-          "status": "NONE",
+          "status": "PARTIAL",
           "verified": false,
-          "label": "",
-          "url": ""
+          "label": "Partial Lean 4 companion (selected steps; see paper footnote)",
+          "url": "https://github.com/david44hello/paper_finn_starting_problem_plane/tree/main/lean"
         }
       }
     },
