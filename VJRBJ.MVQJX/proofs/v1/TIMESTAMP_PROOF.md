@@ -9,7 +9,7 @@ Only 32-byte SHA-256 hashes left the author's workstation to obtain these proofs
 - **Proof Package Generated:** `2026-12-29 21:35:12 UTC`
 - **Manifest (`SHA256SUMS.txt`) SHA-256:** `b5955564332decd08bd523c2e271ac08d860868a98e160e01d4720e78d9f61b8`
 - **RFC 3161 Trusted Timestamp (Instant UTC):** **VERIFIED — 2026-12-29 21:35:10 UTC** (signed by DigiCert, serial `0x191104541C640C30D27AFD4F77BD3879`; verified locally with OpenSSL against system CA root bundle)
-- **OpenTimestamps (Bitcoin Blockchain):** **Pending Bitcoin confirmation — submitted 2026-12-29 21:35 UTC** (4 public Bitcoin calendar(s) committed; Bitcoin block inclusion typically completes in 1–2 hours; not yet Bitcoin-confirmed)
+- **OpenTimestamps (Bitcoin Blockchain):** **Confirmed in Bitcoin block #982216 at 2026-12-29 22:15:06 UTC** (block hash `00000000000000000000f34db61e5e30461d3490c93afb7460366d56338355e1`; cryptographically verified merkle root)
 
 ## Certified Files & Exact SHA-256 Fingerprints
 | File | Size (bytes) | SHA-256 |
@@ -21,8 +21,8 @@ Only 32-byte SHA-256 hashes left the author's workstation to obtain these proofs
 ## Cryptographic Proof Files in This Folder
 - **RFC 3161 (`.tsr`):** `SHA256SUMS.txt.tsr` certifies `SHA256SUMS.txt` (SHA-256 `b5955564332decd08bd523c2e271ac08d860868a98e160e01d4720e78d9f61b8`) at **`2026-12-29 21:35:10 UTC`** via DigiCert (`http://timestamp.digicert.com`), status: **VERIFIED**.
 - **RFC 3161 (`.tsr`):** `maxwell_cavity_laws_v1.pdf.tsr` certifies `maxwell_cavity_laws_v1.pdf` (SHA-256 `077c8d6f8fbbfed5ab2863b8eac08378bd438a47502ae06d6b3c1d260591c6eb`) at **`2026-12-29 21:35:10 UTC`** via DigiCert (`http://timestamp.digicert.com`), status: **VERIFIED**.
-- **OpenTimestamps (`.ots`):** `SHA256SUMS.txt.ots` certifies `SHA256SUMS.txt` (SHA-256 `b5955564332decd08bd523c2e271ac08d860868a98e160e01d4720e78d9f61b8`) — **Pending Bitcoin confirmation — submitted 2026-12-29 21:35 UTC** (calendars: `https://alice.btc.calendar.opentimestamps.org`, `https://bob.btc.calendar.opentimestamps.org`, `https://btc.calendar.catallaxy.com`, `https://finney.calendar.eternitywall.com`).
-- **OpenTimestamps (`.ots`):** `maxwell_cavity_laws_v1.pdf.ots` certifies `maxwell_cavity_laws_v1.pdf` (SHA-256 `077c8d6f8fbbfed5ab2863b8eac08378bd438a47502ae06d6b3c1d260591c6eb`) — **Pending Bitcoin confirmation — submitted 2026-12-29 21:35 UTC** (calendars: `https://alice.btc.calendar.opentimestamps.org`, `https://bob.btc.calendar.opentimestamps.org`, `https://btc.calendar.catallaxy.com`, `https://finney.calendar.eternitywall.com`).
+- **OpenTimestamps (`.ots`):** `SHA256SUMS.txt.ots` certifies `SHA256SUMS.txt` (SHA-256 `b5955564332decd08bd523c2e271ac08d860868a98e160e01d4720e78d9f61b8`) — **Confirmed in Bitcoin block #982216 at `2026-12-29 22:15:06 UTC`** (block `00000000000000000000f34db61e5e30461d3490c93afb7460366d56338355e1`).
+- **OpenTimestamps (`.ots`):** `maxwell_cavity_laws_v1.pdf.ots` certifies `maxwell_cavity_laws_v1.pdf` (SHA-256 `077c8d6f8fbbfed5ab2863b8eac08378bd438a47502ae06d6b3c1d260591c6eb`) — **Confirmed in Bitcoin block #982216 at `2026-12-29 22:15:06 UTC`** (block `00000000000000000000f34db61e5e30461d3490c93afb7460366d56338355e1`).
 
 ## Public Links & Third-Party Web Archives
 - **Zenodo:** https://doi.org/10.5281/zenodo.25769414
