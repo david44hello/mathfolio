@@ -1,7 +1,7 @@
 {
   "site_name": "MathPreprints",
   "domain": "mathpreprints.org",
-  "generated_utc": "2026-12-30T23:15:04Z",
+  "generated_utc": "2026-12-30T23:46:22Z",
   "users": [
     {
       "username": "davegoel",
@@ -367,16 +367,104 @@
       ],
       "orcid": "0009-0008-7568-1943",
       "title": "The Burns–Katok (1985) Conjecture Holds for All but Countably Many Metrics in Explicit Families",
-      "abstract": "Burns and Katok conjectured in 1985 that a closed negatively curved manifold is determined up to isometry by the lengths of its closed geodesics, marked by their free homotopy classes. The conjecture is open in dimension n ≥ 4, and we prove three kinds of partial results in these dimensions. First, suppose that a metric is known on one side of a hypersurface. We recover it near a point of the hypersurface, up to an isometry that fixes the known side, from the distances between nearby points of the known side. It suffices that the second fundamental form on the unknown side is positive definite on a tangent two-plane, and we use geodesics near the whole unit circle in that plane. In the other directions the hypersurface may be concave. As a consequence, the distances between the points of an open subset determine a complete simply connected manifold of pinched negative curvature among all complete manifolds of the same dimension, provided that the complement is small at infinity. Second, through every negatively curved metric we construct explicit families with any finite number of parameters in which all but at most countably many metrics are determined by their marked lengths. After a correction by the implicit function theorem they can also preserve the scalar curvature function and all marked lengths up to a given bound. For a compact smooth family of negatively curved metrics, a conformal change by one generic small function supported near finitely many points makes all of them rigid at once. Third, consider a length-preserving marking between two real analytic metrics that is not induced by an isometry. A space of divergence-free variations of one metric, all of frequency at most R and all matched up to a fixed factor by variations of the other metric, has dimension at most CR^(n−ε). Without the matching condition the dimension is of order Rⁿ. This work was done with the assistance of AI tools under the author's supervision and steer; the author takes full responsibility for all contents.",
+      "abstract": "Burns and Katok conjectured in 1985 that a closed negatively curved manifold is determined up to isometry by the lengths of its closed geodesics, marked by their free homotopy classes. The conjecture is open in dimension n ≥ 4, where we prove three kinds of partial results. First, a metric known on one side of a hypersurface is determined near a point of it, up to an isometry that fixes the known side, by the distances between nearby points there, if the second fundamental form on the unknown side is positive definite on a tangent two-plane. So the distances on an open subset with complement small at infinity determine a complete simply connected manifold of pinched negative curvature among all complete ones of the same dimension. Second, through every negatively curved metric we construct explicit families with any finite number of parameters in which all but at most countably many metrics are determined by their marked lengths. They can preserve the scalar curvature and all marked lengths up to a given bound. Third, consider a length-preserving marking between two real analytic metrics that is not induced by an isometry. A space of divergence-free variations of one metric, all of frequency at most R and all matched up to a fixed factor by variations of the other, has dimension at most CR^(n−ε). The transfer of variations from one metric to the other is compact exactly when no nonempty compact system of tangent lines is closed under the crossings of Jacobi fields. For fixed manifolds and marking, the logarithms of the length functions of all real analytic pairs with compact transfer, scaled so that one length is one, lie in countably many Lipschitz images of finite dimensional sets. In stability estimates near such a pair, allowing finitely many further lengths, the supremum of the admissible powers of the length discrepancy is zero, one or a rational number at most 1/2. Lean source link (when available): https://github.com/david44hello/paper_marked_length_local_recovery/tree/main/lean This work was done with the assistance of AI tools under the author's supervision and steer; the author takes full responsibility for all contents.",
       "category": "Mathematics",
       "discipline": "Mathematics",
-      "latest_version": "MV1",
-      "version_count": 1,
+      "latest_version": "MV2",
+      "version_count": 2,
       "first_date": "2026-12-30T23:00:23Z",
-      "latest_date": "2026-12-30T23:00:23Z",
+      "latest_date": "2026-12-30T23:40:20Z",
       "published_date": "2026-12-30",
-      "pdf_url": "https://mathpreprints.org/MVFFW.BNQDQ/v1.pdf",
+      "pdf_url": "https://mathpreprints.org/MVFFW.BNQDQ/v2.pdf",
       "versions": [
+        {
+          "orig_version": "v2",
+          "version": "MV2",
+          "earliest_utc": "2026-12-30 23:40 UTC",
+          "earliest_utc_iso": "2026-12-30T23:40:20Z",
+          "earliest_source": "GitHub",
+          "date": "2026-12-30",
+          "pdf_url": "https://mathpreprints.org/MVFFW.BNQDQ/v2.pdf",
+          "lean4": false,
+          "lean4_status": "none",
+          "lean4_url": "",
+          "note": "",
+          "zenodo_record_id": "25814543",
+          "zenodo_url": "https://zenodo.org/records/25814543",
+          "github_tag": "v2",
+          "github_tag_url": "https://github.com/david44hello/paper_marked_length_local_recovery/tree/v2",
+          "hexagon_status": "NONE",
+          "palomar_id": "",
+          "platforms": {
+            "mathfolio": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://mathpreprints.org/MVFFW.BNQDQ/mv2/",
+              "utc": "2026-12-30 23:45 UTC",
+              "has_pdf": true
+            },
+            "github": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://github.com/david44hello/paper_marked_length_local_recovery/tree/v2",
+              "tag": "v2",
+              "utc": "2026-12-30 23:40 UTC"
+            },
+            "zenodo": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://zenodo.org/records/25814543",
+              "record_id": "25814543",
+              "doi": "10.5281/zenodo.25814543",
+              "version": "v2",
+              "utc": "2026-12-30 23:45 UTC"
+            },
+            "hexagon": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "version": "",
+              "utc": ""
+            },
+            "palomar": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "utc": ""
+            }
+          },
+          "version_slug": "mv2",
+          "authors": [
+            {
+              "name": "Dave Goel",
+              "orcid": "0009-0008-7568-1943",
+              "handle": "davegoel"
+            }
+          ],
+          "pdf_sha256": "0c1271f71f00aef7f9cde460198eec021c6ce277cd21d89bae42ac0a0c82c5c2",
+          "pdf_bytes": 1351204,
+          "proofs": {
+            "has_proofs": true,
+            "sha256sums_url": "https://mathpreprints.org/MVFFW.BNQDQ/proofs/v2/SHA256SUMS.txt",
+            "tsr_url": "https://mathpreprints.org/MVFFW.BNQDQ/proofs/v2/marked_length_local_recovery_v2.pdf.tsr",
+            "tsr_sums_url": "https://mathpreprints.org/MVFFW.BNQDQ/proofs/v2/SHA256SUMS.txt.tsr",
+            "ots_url": "https://mathpreprints.org/MVFFW.BNQDQ/proofs/v2/marked_length_local_recovery_v2.pdf.ots",
+            "ots_sums_url": "https://mathpreprints.org/MVFFW.BNQDQ/proofs/v2/SHA256SUMS.txt.ots",
+            "proof_doc_url": "https://mathpreprints.org/MVFFW.BNQDQ/proofs/v2/TIMESTAMP_PROOF.md",
+            "github_timestamps_url": "https://github.com/david44hello/paper_marked_length_local_recovery/tree/main/timestamps/v2",
+            "files": [
+              "SHA256SUMS.txt",
+              "SHA256SUMS.txt.ots",
+              "SHA256SUMS.txt.tsr",
+              "TIMESTAMP_PROOF.md",
+              "TIMESTAMP_PROOF.txt",
+              "marked_length_local_recovery_v2.pdf.ots",
+              "marked_length_local_recovery_v2.pdf.tsr"
+            ]
+          }
+        },
         {
           "orig_version": "v1",
           "version": "MV1",
@@ -446,30 +534,46 @@
           "pdf_sha256": "02bf98498f1c8761f94ca7e9129f78239d63a788e8e2101ee9f145ca36695a56",
           "pdf_bytes": 927900,
           "proofs": {
-            "has_proofs": false
+            "has_proofs": true,
+            "sha256sums_url": "https://mathpreprints.org/MVFFW.BNQDQ/proofs/v1/SHA256SUMS.txt",
+            "tsr_url": "https://mathpreprints.org/MVFFW.BNQDQ/proofs/v1/marked_length_local_recovery_v1.pdf.tsr",
+            "tsr_sums_url": "https://mathpreprints.org/MVFFW.BNQDQ/proofs/v1/SHA256SUMS.txt.tsr",
+            "ots_url": "https://mathpreprints.org/MVFFW.BNQDQ/proofs/v1/marked_length_local_recovery_v1.pdf.ots",
+            "ots_sums_url": "https://mathpreprints.org/MVFFW.BNQDQ/proofs/v1/SHA256SUMS.txt.ots",
+            "proof_doc_url": "https://mathpreprints.org/MVFFW.BNQDQ/proofs/v1/TIMESTAMP_PROOF.md",
+            "github_timestamps_url": "https://github.com/david44hello/paper_marked_length_local_recovery/tree/main/timestamps/v1",
+            "files": [
+              "SHA256SUMS.txt",
+              "SHA256SUMS.txt.ots",
+              "SHA256SUMS.txt.tsr",
+              "TIMESTAMP_PROOF.md",
+              "TIMESTAMP_PROOF.txt",
+              "marked_length_local_recovery_v1.pdf.ots",
+              "marked_length_local_recovery_v1.pdf.tsr"
+            ]
           }
         }
       ],
       "mirrors": {
         "master": {
-          "version": "MV1",
+          "version": "MV2",
           "url": "https://mathfolio.org/MVFFW.BNQDQ",
           "status": "Master",
-          "pdf_url": "https://mathpreprints.org/MVFFW.BNQDQ/v1.pdf"
+          "pdf_url": "https://mathpreprints.org/MVFFW.BNQDQ/v2.pdf"
         },
         "zenodo": {
-          "version": "MV1",
+          "version": "MV2",
           "doi": "10.5281/zenodo.25811092",
-          "record_id": "25811093",
+          "record_id": "25814543",
           "url": "https://doi.org/10.5281/zenodo.25811092",
-          "status": "Live (MV1)"
+          "status": "Live (MV2)"
         },
         "github": {
           "repo": "david44hello/paper_marked_length_local_recovery",
-          "version": "MV1",
-          "tag": "v1",
+          "version": "MV2",
+          "tag": "v2",
           "url": "https://github.com/david44hello/paper_marked_length_local_recovery",
-          "status": "Live (MV1)"
+          "status": "Live (MV2)"
         },
         "hexagon": {
           "id": "",
@@ -16375,7 +16479,7 @@
           "earliest_utc_iso": "2026-12-29T09:16:52Z",
           "earliest_source": "GitHub",
           "date": "2026-12-29",
-          "pdf_url": "https://mathpreprints.org/RVHCR.VLWKS/v1.pdf",
+          "pdf_url": "https://zenodo.org/records/25747070/files/radiation_reaction_five_laws_v1.pdf",
           "lean4": true,
           "lean4_status": "verified",
           "lean4_url": "https://github.com/david44hello/paper_radiation_reaction_five_laws/tree/v1",
