@@ -1,7 +1,7 @@
 {
   "site_name": "MathPreprints",
   "domain": "mathpreprints.org",
-  "generated_utc": "2026-12-30T05:32:46Z",
+  "generated_utc": "2026-12-30T05:39:14Z",
   "users": [
     {
       "username": "davegoel",
@@ -9,7 +9,7 @@
       "orcid": "0009-0008-7568-1943",
       "affiliation": "Independent",
       "hosting_mode": "hosted",
-      "paper_count": 672,
+      "paper_count": 673,
       "profile_path": "/u/davegoel/",
       "scholar_url": "https://scholar.google.com/citations?user=9O2t-MoAAAAJ",
       "arxiv_url": "https://arxiv.org/a/goel_d_2.html",
@@ -37,8 +37,173 @@
       "external_works": []
     }
   ],
-  "paper_count": 672,
+  "paper_count": 673,
   "papers": [
+    {
+      "master_id": "WVHGW.VGHGF",
+      "user": "davegoel",
+      "lifecycle_state": "ACTIVE",
+      "author": "Dave Goel",
+      "authors": [
+        {
+          "name": "Dave Goel",
+          "orcid": "0009-0008-7568-1943",
+          "handle": "davegoel"
+        }
+      ],
+      "orcid": "0009-0008-7568-1943",
+      "title": "The Free-Boundary Version of Yau's (1982) Conjecture Holds with Optimal Regularity in Every Ambient Dimension at Least Three",
+      "abstract": "We prove that every compact smooth manifold with nonempty boundary, of dimension D ≥ 8 and with an arbitrary smooth Riemannian metric, contains infinitely many distinct connected free-boundary minimal hypersurfaces. Each is smoothly embedded outside a closed singular set of Hausdorff dimension at most D - 8, discrete when D = 8. Its regular interior has zero mean curvature, its regular boundary meets the ambient boundary orthogonally, and its regular part is locally free-boundary stable. This is the optimal regularity bound for the class under consideration. In dimensions three through seven the corresponding theorem, without singular sets, is due to Zhichao Wang. Hence the free-boundary version of Yau's conjecture holds for every smooth metric on a compact manifold with nonempty boundary in every dimension at least three, with singular sets of dimension at most D - 8 allowed from dimension eight on. No curvature, convexity, or genericity assumption is made, and in general a hypersurface may have empty boundary. If the manifold is connected, has nonnegative Ricci curvature and has strictly mean-convex boundary, then each hypersurface meets the ambient boundary exactly in its nonempty free boundary, the closure of its regular boundary. This applies to every smooth strictly mean-convex bounded domain in ℝ^D. The proof is by contradiction. It follows the scheme of our earlier work on closed manifolds of dimension at least nine, which goes back to Song's cylindrical ends and counting argument, and it uses the theory of Bellettini, Li, Parise, and Sarnataro for stable free-boundary minimal hypersurfaces, whose compactness arguments we adapt to the constant-mean-curvature regimes needed here. The new ingredients include a maximum principle for two stable hypersurfaces that may both be singular at a common boundary point, a way to cut a manifold in one step along possibly singular hypersurfaces that touch its boundary, and a detailed proof of regularity and stability up to the boundary for the hypersurfaces that realize the min-max widths. This work was done with the assistance of AI tools under the author's supervision and steer; the author takes full...",
+      "category": "Mathematics",
+      "discipline": "Mathematics",
+      "latest_version": "MV1",
+      "version_count": 1,
+      "first_date": "2026-12-30T05:33:51Z",
+      "latest_date": "2026-12-30T05:33:51Z",
+      "published_date": "2026-12-30",
+      "pdf_url": "https://mathpreprints.org/WVHGW.VGHGF/v1.pdf",
+      "versions": [
+        {
+          "orig_version": "v1",
+          "version": "MV1",
+          "earliest_utc": "2026-12-30 05:33 UTC",
+          "earliest_utc_iso": "2026-12-30T05:33:51Z",
+          "earliest_source": "GitHub",
+          "date": "2026-12-30",
+          "pdf_url": "https://mathpreprints.org/WVHGW.VGHGF/v1.pdf",
+          "lean4": false,
+          "lean4_status": "none",
+          "lean4_url": "",
+          "note": "",
+          "zenodo_record_id": "25779235",
+          "zenodo_url": "https://zenodo.org/records/25779235",
+          "github_tag": "v1",
+          "github_tag_url": "https://github.com/david44hello/paper_free_boundary_minimal_hypersurfaces/tree/v1",
+          "hexagon_status": "NONE",
+          "palomar_id": "",
+          "platforms": {
+            "mathfolio": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://mathpreprints.org/WVHGW.VGHGF/mv1/",
+              "utc": "2026-12-30 05:38 UTC",
+              "has_pdf": true
+            },
+            "github": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://github.com/david44hello/paper_free_boundary_minimal_hypersurfaces/tree/v1",
+              "tag": "v1",
+              "utc": "2026-12-30 05:33 UTC"
+            },
+            "zenodo": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://zenodo.org/records/25779235",
+              "record_id": "25779235",
+              "doi": "10.5281/zenodo.25779235",
+              "version": "v1",
+              "utc": "2026-12-30 05:35 UTC"
+            },
+            "hexagon": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "version": "",
+              "utc": ""
+            },
+            "palomar": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "utc": ""
+            }
+          },
+          "version_slug": "mv1",
+          "authors": [
+            {
+              "name": "Dave Goel",
+              "orcid": "0009-0008-7568-1943",
+              "handle": "davegoel"
+            }
+          ],
+          "pdf_sha256": "2704fc3acbba6b5c216d53faa14e40c4c219927bb870155e953043d78dc0e2e6",
+          "pdf_bytes": 1676916,
+          "proofs": {
+            "has_proofs": true,
+            "sha256sums_url": "https://mathpreprints.org/WVHGW.VGHGF/proofs/v1/SHA256SUMS.txt",
+            "tsr_url": "https://mathpreprints.org/WVHGW.VGHGF/proofs/v1/free_boundary_minimal_hypersurfaces_v1.pdf.tsr",
+            "tsr_sums_url": "https://mathpreprints.org/WVHGW.VGHGF/proofs/v1/SHA256SUMS.txt.tsr",
+            "ots_url": "https://mathpreprints.org/WVHGW.VGHGF/proofs/v1/free_boundary_minimal_hypersurfaces_v1.pdf.ots",
+            "ots_sums_url": "https://mathpreprints.org/WVHGW.VGHGF/proofs/v1/SHA256SUMS.txt.ots",
+            "proof_doc_url": "https://mathpreprints.org/WVHGW.VGHGF/proofs/v1/TIMESTAMP_PROOF.md",
+            "github_timestamps_url": "https://github.com/david44hello/paper_free_boundary_minimal_hypersurfaces/tree/main/timestamps/v1",
+            "files": [
+              "SHA256SUMS.txt",
+              "SHA256SUMS.txt.ots",
+              "SHA256SUMS.txt.tsr",
+              "TIMESTAMP_PROOF.md",
+              "TIMESTAMP_PROOF.txt",
+              "free_boundary_minimal_hypersurfaces_v1.pdf.ots",
+              "free_boundary_minimal_hypersurfaces_v1.pdf.tsr"
+            ]
+          }
+        }
+      ],
+      "mirrors": {
+        "master": {
+          "version": "MV1",
+          "url": "https://mathfolio.org/WVHGW.VGHGF",
+          "status": "Master",
+          "pdf_url": "https://mathpreprints.org/WVHGW.VGHGF/v1.pdf"
+        },
+        "zenodo": {
+          "version": "MV1",
+          "doi": "10.5281/zenodo.25779234",
+          "record_id": "25779235",
+          "url": "https://doi.org/10.5281/zenodo.25779234",
+          "status": "Live (MV1)"
+        },
+        "github": {
+          "repo": "david44hello/paper_free_boundary_minimal_hypersurfaces",
+          "version": "MV1",
+          "tag": "v1",
+          "url": "https://github.com/david44hello/paper_free_boundary_minimal_hypersurfaces",
+          "status": "Live (MV1)"
+        },
+        "hexagon": {
+          "id": "",
+          "version": "",
+          "url": "",
+          "status": "Not on Hexagon"
+        },
+        "palomar": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "arxiv": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "lean4": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "summary": "",
+          "url": ""
+        },
+        "lean": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "url": ""
+        }
+      }
+    },
     {
       "master_id": "HJLWP.SPBDQ",
       "user": "davegoel",
@@ -6671,9 +6836,9 @@
           "earliest_source": "GitHub",
           "date": "2026-12-29",
           "pdf_url": "https://mathpreprints.org/WSTFN.RXFWG/v1.pdf",
-          "lean4": false,
-          "lean4_status": "none",
-          "lean4_url": "",
+          "lean4": true,
+          "lean4_status": "partial",
+          "lean4_url": "https://github.com/david44hello/paper_viscous_flow_obstacles_lamb_oseen_vortex/tree/v1",
           "note": "",
           "zenodo_record_id": "25769930",
           "zenodo_url": "https://zenodo.org/records/25769930",
@@ -6790,17 +6955,17 @@
           "status": ""
         },
         "lean4": {
-          "status": "NONE",
+          "status": "PARTIAL",
           "verified": false,
-          "label": "",
-          "summary": "",
-          "url": ""
+          "label": "Lean 4 (partial)",
+          "summary": "Partial Lean 4 companion (selected steps; see paper footnote)",
+          "url": "https://github.com/david44hello/paper_viscous_flow_obstacles_lamb_oseen_vortex"
         },
         "lean": {
-          "status": "NONE",
+          "status": "PARTIAL",
           "verified": false,
-          "label": "",
-          "url": ""
+          "label": "Partial Lean 4 companion (selected steps; see paper footnote)",
+          "url": "https://github.com/david44hello/paper_viscous_flow_obstacles_lamb_oseen_vortex"
         }
       }
     },
