@@ -1,7 +1,7 @@
 {
   "site_name": "MathPreprints",
   "domain": "mathpreprints.org",
-  "generated_utc": "2026-12-30T09:05:36Z",
+  "generated_utc": "2026-12-30T09:09:45Z",
   "users": [
     {
       "username": "davegoel",
@@ -61,7 +61,7 @@
       "first_date": "2026-12-30T09:01:44Z",
       "latest_date": "2026-12-30T09:01:44Z",
       "published_date": "2026-12-30",
-      "pdf_url": "",
+      "pdf_url": "https://mathpreprints.org/BLPQC.ZCFFV/v1.pdf",
       "versions": [
         {
           "orig_version": "v1",
@@ -70,7 +70,7 @@
           "earliest_utc_iso": "2026-12-30T09:01:44Z",
           "earliest_source": "GitHub",
           "date": "2026-12-30",
-          "pdf_url": "",
+          "pdf_url": "https://mathpreprints.org/BLPQC.ZCFFV/v1.pdf",
           "lean4": false,
           "lean4_status": "none",
           "lean4_url": "",
@@ -87,7 +87,7 @@
               "status": "LIVE",
               "url": "https://mathpreprints.org/BLPQC.ZCFFV/mv1/",
               "utc": "2026-12-30 09:05 UTC",
-              "has_pdf": false
+              "has_pdf": true
             },
             "github": {
               "present": true,
@@ -129,10 +129,26 @@
               "handle": "davegoel"
             }
           ],
-          "pdf_sha256": "",
-          "pdf_bytes": 0,
+          "pdf_sha256": "4b5e60b33b17faa91568a134aabeebe565588d362f1d20d5552e55145c447e7b",
+          "pdf_bytes": 616725,
           "proofs": {
-            "has_proofs": false
+            "has_proofs": true,
+            "sha256sums_url": "https://mathpreprints.org/BLPQC.ZCFFV/proofs/v1/SHA256SUMS.txt",
+            "tsr_url": "https://mathpreprints.org/BLPQC.ZCFFV/proofs/v1/lensing_hubble_constant_v1.pdf.tsr",
+            "tsr_sums_url": "https://mathpreprints.org/BLPQC.ZCFFV/proofs/v1/SHA256SUMS.txt.tsr",
+            "ots_url": "https://mathpreprints.org/BLPQC.ZCFFV/proofs/v1/lensing_hubble_constant_v1.pdf.ots",
+            "ots_sums_url": "https://mathpreprints.org/BLPQC.ZCFFV/proofs/v1/SHA256SUMS.txt.ots",
+            "proof_doc_url": "https://mathpreprints.org/BLPQC.ZCFFV/proofs/v1/TIMESTAMP_PROOF.md",
+            "github_timestamps_url": "https://github.com/david44hello/paper_lensing_hubble_constant/tree/main/timestamps/v1",
+            "files": [
+              "SHA256SUMS.txt",
+              "SHA256SUMS.txt.ots",
+              "SHA256SUMS.txt.tsr",
+              "TIMESTAMP_PROOF.md",
+              "TIMESTAMP_PROOF.txt",
+              "lensing_hubble_constant_v1.pdf.ots",
+              "lensing_hubble_constant_v1.pdf.tsr"
+            ]
           }
         }
       ],
@@ -140,7 +156,8 @@
         "master": {
           "version": "MV1",
           "url": "https://mathfolio.org/BLPQC.ZCFFV",
-          "status": "Master"
+          "status": "Master",
+          "pdf_url": "https://mathpreprints.org/BLPQC.ZCFFV/v1.pdf"
         },
         "zenodo": {
           "version": "MV1",
