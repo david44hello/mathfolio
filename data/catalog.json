@@ -1,7 +1,7 @@
 {
   "site_name": "MathPreprints",
   "domain": "mathpreprints.org",
-  "generated_utc": "2026-12-30T13:59:39Z",
+  "generated_utc": "2026-12-30T14:21:29Z",
   "users": [
     {
       "username": "davegoel",
@@ -5362,15 +5362,15 @@
           "earliest_source": "GitHub",
           "date": "2026-12-30",
           "pdf_url": "https://mathpreprints.org/PNHLK.BZFJM/v1.pdf",
-          "lean4": false,
-          "lean4_status": "none",
-          "lean4_url": "",
+          "lean4": true,
+          "lean4_status": "verified",
+          "lean4_url": "https://github.com/david44hello/paper_full_euler_small_periodic_data/tree/v1",
           "note": "",
           "zenodo_record_id": "25773814",
           "zenodo_url": "https://zenodo.org/records/25773814",
           "github_tag": "v1",
           "github_tag_url": "https://github.com/david44hello/paper_full_euler_small_periodic_data/tree/v1",
-          "hexagon_status": "NONE",
+          "hexagon_status": "QUEUED",
           "palomar_id": "",
           "platforms": {
             "mathfolio": {
@@ -5398,7 +5398,7 @@
             },
             "hexagon": {
               "present": false,
-              "status": "NONE",
+              "status": "QUEUED",
               "url": "",
               "id": "",
               "version": "",
@@ -5481,17 +5481,17 @@
           "status": ""
         },
         "lean4": {
-          "status": "NONE",
-          "verified": false,
-          "label": "",
-          "summary": "",
-          "url": ""
+          "status": "VERIFIED",
+          "verified": true,
+          "label": "Lean 4",
+          "summary": "Lean 4 verified (12 checked statements)",
+          "url": "https://github.com/david44hello/paper_full_euler_small_periodic_data/tree/main/lean"
         },
         "lean": {
-          "status": "NONE",
-          "verified": false,
-          "label": "",
-          "url": ""
+          "status": "VERIFIED",
+          "verified": true,
+          "label": "Lean 4 verified (12 checked statements)",
+          "url": "https://github.com/david44hello/paper_full_euler_small_periodic_data/tree/main/lean"
         }
       }
     },
