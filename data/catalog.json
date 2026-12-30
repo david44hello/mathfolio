@@ -1,7 +1,7 @@
 {
   "site_name": "MathPreprints",
   "domain": "mathpreprints.org",
-  "generated_utc": "2026-12-30T11:42:58Z",
+  "generated_utc": "2026-12-30T12:06:47Z",
   "users": [
     {
       "username": "davegoel",
@@ -1226,15 +1226,15 @@
           "earliest_source": "GitHub",
           "date": "2026-12-30",
           "pdf_url": "https://mathpreprints.org/WVHGW.VGHGF/v1.pdf",
-          "lean4": false,
-          "lean4_status": "none",
-          "lean4_url": "",
+          "lean4": true,
+          "lean4_status": "partial",
+          "lean4_url": "https://github.com/david44hello/paper_free_boundary_minimal_hypersurfaces/tree/main/lean",
           "note": "",
           "zenodo_record_id": "25779235",
           "zenodo_url": "https://zenodo.org/records/25779235",
           "github_tag": "v1",
           "github_tag_url": "https://github.com/david44hello/paper_free_boundary_minimal_hypersurfaces/tree/v1",
-          "hexagon_status": "NONE",
+          "hexagon_status": "QUEUED",
           "palomar_id": "",
           "platforms": {
             "mathfolio": {
@@ -1262,7 +1262,7 @@
             },
             "hexagon": {
               "present": false,
-              "status": "NONE",
+              "status": "QUEUED",
               "url": "",
               "id": "",
               "version": "",
@@ -1345,17 +1345,17 @@
           "status": ""
         },
         "lean4": {
-          "status": "NONE",
+          "status": "PARTIAL",
           "verified": false,
-          "label": "",
-          "summary": "",
-          "url": ""
+          "label": "Lean 4 (partial)",
+          "summary": "Partial Lean 4 companion (selected steps; see paper footnote)",
+          "url": "https://github.com/david44hello/paper_free_boundary_minimal_hypersurfaces/tree/main/lean"
         },
         "lean": {
-          "status": "NONE",
+          "status": "PARTIAL",
           "verified": false,
-          "label": "",
-          "url": ""
+          "label": "Partial Lean 4 companion (selected steps; see paper footnote)",
+          "url": "https://github.com/david44hello/paper_free_boundary_minimal_hypersurfaces/tree/main/lean"
         }
       }
     },
@@ -3294,15 +3294,15 @@
           "earliest_source": "GitHub",
           "date": "2026-12-30",
           "pdf_url": "https://mathpreprints.org/PBDNZ.KJWPJ/v1.pdf",
-          "lean4": false,
-          "lean4_status": "none",
-          "lean4_url": "",
+          "lean4": true,
+          "lean4_status": "partial",
+          "lean4_url": "https://github.com/david44hello/paper_suspension_viscosity_bounds/tree/main/lean",
           "note": "",
           "zenodo_record_id": "25773980",
           "zenodo_url": "https://zenodo.org/records/25773980",
           "github_tag": "v1",
           "github_tag_url": "https://github.com/david44hello/paper_suspension_viscosity_bounds/tree/v1",
-          "hexagon_status": "NONE",
+          "hexagon_status": "QUEUED",
           "palomar_id": "",
           "platforms": {
             "mathfolio": {
@@ -3330,7 +3330,7 @@
             },
             "hexagon": {
               "present": false,
-              "status": "NONE",
+              "status": "QUEUED",
               "url": "",
               "id": "",
               "version": "",
@@ -3413,17 +3413,17 @@
           "status": ""
         },
         "lean4": {
-          "status": "NONE",
+          "status": "PARTIAL",
           "verified": false,
-          "label": "",
-          "summary": "",
-          "url": ""
+          "label": "Lean 4 (partial)",
+          "summary": "Partial Lean 4 companion (selected steps; see paper footnote)",
+          "url": "https://github.com/david44hello/paper_suspension_viscosity_bounds/tree/main/lean"
         },
         "lean": {
-          "status": "NONE",
+          "status": "PARTIAL",
           "verified": false,
-          "label": "",
-          "url": ""
+          "label": "Partial Lean 4 companion (selected steps; see paper footnote)",
+          "url": "https://github.com/david44hello/paper_suspension_viscosity_bounds/tree/main/lean"
         }
       }
     },
@@ -6664,16 +6664,104 @@
       ],
       "orcid": "0009-0008-7568-1943",
       "title": "Unforced 2D Flows Can Start Bounded and Speed Up Without Limit: Navier–Stokes over Time, Euler Instantly",
-      "abstract": "We show that planar incompressible flows with bounded initial velocity can reach unbounded speed, for all viscosities as time goes to infinity, and without viscosity at once. First, for every viscosity $\\nu\\ge0$ we construct a smooth divergence-free velocity field of infinite energy on the plane, bounded together with all its derivatives, for which the solution of the unforced Navier–Stokes equations, or of the Euler equations if $\\nu=0$, satisfies $\\|u(t)\\|_{L^\\infty}\\ge c\\log(2+t)$ for all $t\\ge0$. For the Navier–Stokes equations Gallay proved an upper bound that is linear in time, and knew of no example of unbounded growth. We also show that a bound for the mean energy on discs of radius $R$ at time $T$ by the supremum of the initial speed can hold only if $R$ is at least of order $T$. Second, we construct a compactly supported, continuous initial velocity and a weak solution of the Euler equations with these data and constant energy whose velocity is unbounded at almost every positive time. It is smooth away from one moving point, and it is the limit in energy of smooth exact solutions whose initial velocities converge uniformly. Both results use exact solutions of the Euler equations in which compactly supported vortices are nested, each inside the rigidly rotating core of the next larger one, so that they do not deform each other. At the initial time their velocities nearly cancel, and later they add up. This work was done with the assistance of AI tools under the author's supervision and steer; the author takes full responsibility for all contents.",
+      "abstract": "We show that a planar flow whose initial velocity and vorticity are bounded, left to itself, can speed up without limit. The best known upper bound for the speed is linear in time, and for the Navier–Stokes equations we know of no earlier example of unbounded growth. For any viscosity, and also for the Euler equations, we construct initial velocities of infinite energy, bounded together with all their derivatives, for which the maximal speed is at least $c\\log(2+t)$ at every time $t\\ge0$, with some $c>0$. For each fixed positive viscosity the speed is also unbounded in time for generic continuous initial velocities that vanish at infinity. If the initial vorticity is unbounded, the speed of an Euler flow can become infinite at once, even with finite energy. For generic continuous initial velocities of finite energy that vanish at infinity, there is exactly one weak solution whose energy never exceeds its initial value, and at every positive time its velocity is unbounded in every disc. Our explicit examples are built from nested vortices, each in the rigidly rotating core of the next larger one. Their velocities nearly cancel at the start and add up later. Lean source link (when available): https://github.com/david44hello/paper_nested_vortices_unbounded_speed/tree/main/lean This work was done with the assistance of AI tools under the author's supervision and steer; the author takes full responsibility for all contents (with machine-checked Lean 4 proofs linked where applicable).",
       "category": "Mathematics",
       "discipline": "Mathematics",
-      "latest_version": "MV1",
-      "version_count": 1,
+      "latest_version": "MV2",
+      "version_count": 2,
       "first_date": "2026-12-29T22:32:41Z",
-      "latest_date": "2026-12-29T22:32:41Z",
+      "latest_date": "2026-12-30T12:01:23Z",
       "published_date": "2026-12-29",
-      "pdf_url": "https://mathpreprints.org/PLFNB.BPMGS/v1.pdf",
+      "pdf_url": "https://mathpreprints.org/PLFNB.BPMGS/v2.pdf",
       "versions": [
+        {
+          "orig_version": "v2",
+          "version": "MV2",
+          "earliest_utc": "2026-12-30 12:01 UTC",
+          "earliest_utc_iso": "2026-12-30T12:01:23Z",
+          "earliest_source": "GitHub",
+          "date": "2026-12-30",
+          "pdf_url": "https://mathpreprints.org/PLFNB.BPMGS/v2.pdf",
+          "lean4": true,
+          "lean4_status": "verified",
+          "lean4_url": "https://github.com/david44hello/paper_nested_vortices_unbounded_speed/tree/v2",
+          "note": "",
+          "zenodo_record_id": "25790352",
+          "zenodo_url": "https://zenodo.org/records/25790352",
+          "github_tag": "v2",
+          "github_tag_url": "https://github.com/david44hello/paper_nested_vortices_unbounded_speed/tree/v2",
+          "hexagon_status": "QUEUED",
+          "palomar_id": "",
+          "platforms": {
+            "mathfolio": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://mathpreprints.org/PLFNB.BPMGS/mv2/",
+              "utc": "2026-12-30 12:05 UTC",
+              "has_pdf": true
+            },
+            "github": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://github.com/david44hello/paper_nested_vortices_unbounded_speed/tree/v2",
+              "tag": "v2",
+              "utc": "2026-12-30 12:01 UTC"
+            },
+            "zenodo": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://zenodo.org/records/25790352",
+              "record_id": "25790352",
+              "doi": "10.5281/zenodo.25790352",
+              "version": "v2",
+              "utc": "2026-12-30 12:05 UTC"
+            },
+            "hexagon": {
+              "present": false,
+              "status": "QUEUED",
+              "url": "https://hexagonmath.org/2612.11974",
+              "id": "2612.11974",
+              "version": "",
+              "utc": ""
+            },
+            "palomar": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "utc": ""
+            }
+          },
+          "version_slug": "mv2",
+          "authors": [
+            {
+              "name": "Dave Goel",
+              "orcid": "0009-0008-7568-1943",
+              "handle": "davegoel"
+            }
+          ],
+          "pdf_sha256": "1e8db6c39da3179edb2028202db4ff971cc734c5db154cab721b31a9aeffea09",
+          "pdf_bytes": 1293118,
+          "proofs": {
+            "has_proofs": true,
+            "sha256sums_url": "https://mathpreprints.org/PLFNB.BPMGS/proofs/v2/SHA256SUMS.txt",
+            "tsr_url": "https://mathpreprints.org/PLFNB.BPMGS/proofs/v2/nested_vortices_unbounded_speed_v2.pdf.tsr",
+            "tsr_sums_url": "https://mathpreprints.org/PLFNB.BPMGS/proofs/v2/SHA256SUMS.txt.tsr",
+            "ots_url": "https://mathpreprints.org/PLFNB.BPMGS/proofs/v2/nested_vortices_unbounded_speed_v2.pdf.ots",
+            "ots_sums_url": "https://mathpreprints.org/PLFNB.BPMGS/proofs/v2/SHA256SUMS.txt.ots",
+            "proof_doc_url": "https://mathpreprints.org/PLFNB.BPMGS/proofs/v2/TIMESTAMP_PROOF.md",
+            "github_timestamps_url": "https://github.com/david44hello/paper_nested_vortices_unbounded_speed/tree/main/timestamps/v2",
+            "files": [
+              "SHA256SUMS.txt",
+              "SHA256SUMS.txt.ots",
+              "SHA256SUMS.txt.tsr",
+              "TIMESTAMP_PROOF.md",
+              "TIMESTAMP_PROOF.txt",
+              "nested_vortices_unbounded_speed_v2.pdf.ots",
+              "nested_vortices_unbounded_speed_v2.pdf.tsr"
+            ]
+          }
+        },
         {
           "orig_version": "v1",
           "version": "MV1",
@@ -6765,24 +6853,24 @@
       ],
       "mirrors": {
         "master": {
-          "version": "MV1",
+          "version": "MV2",
           "url": "https://mathfolio.org/PLFNB.BPMGS",
           "status": "Master",
-          "pdf_url": "https://mathpreprints.org/PLFNB.BPMGS/v1.pdf"
+          "pdf_url": "https://mathpreprints.org/PLFNB.BPMGS/v2.pdf"
         },
         "zenodo": {
-          "version": "MV1",
+          "version": "MV2",
           "doi": "10.5281/zenodo.25770133",
-          "record_id": "25770134",
+          "record_id": "25790352",
           "url": "https://doi.org/10.5281/zenodo.25770133",
-          "status": "Live (MV1)"
+          "status": "Live (MV2)"
         },
         "github": {
           "repo": "david44hello/paper_nested_vortices_unbounded_speed",
-          "version": "MV1",
-          "tag": "v1",
+          "version": "MV2",
+          "tag": "v2",
           "url": "https://github.com/david44hello/paper_nested_vortices_unbounded_speed",
-          "status": "Live (MV1)"
+          "status": "Live (MV2)"
         },
         "hexagon": {
           "id": "2612.11974",
