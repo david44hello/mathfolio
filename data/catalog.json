@@ -1,7 +1,7 @@
 {
   "site_name": "MathPreprints",
   "domain": "mathpreprints.org",
-  "generated_utc": "2026-12-30T01:01:32Z",
+  "generated_utc": "2026-12-30T01:09:01Z",
   "users": [
     {
       "username": "davegoel",
@@ -9,7 +9,7 @@
       "orcid": "0009-0008-7568-1943",
       "affiliation": "Independent",
       "hosting_mode": "hosted",
-      "paper_count": 645,
+      "paper_count": 647,
       "profile_path": "/u/davegoel/",
       "scholar_url": "https://scholar.google.com/citations?user=9O2t-MoAAAAJ",
       "arxiv_url": "https://arxiv.org/a/goel_d_2.html",
@@ -37,8 +37,322 @@
       "external_works": []
     }
   ],
-  "paper_count": 645,
+  "paper_count": 647,
   "papers": [
+    {
+      "master_id": "WKRNZ.VWGKJ",
+      "user": "davegoel",
+      "lifecycle_state": "ACTIVE",
+      "author": "Dave Goel",
+      "authors": [
+        {
+          "name": "Dave Goel",
+          "orcid": "0009-0008-7568-1943",
+          "handle": "davegoel"
+        }
+      ],
+      "orcid": "0009-0008-7568-1943",
+      "title": "Metal Fins Minimize a Melting Slab's Latent-Heat Resistance Only If They Conduct Over Twice as Well as the Melting Material",
+      "abstract": "Materials that melt can store much heat, but paraffin and similar materials conduct it badly, so engineers add metal fins and foams. What is the best that the metal can do? Take a slab that is heated from one face and contains a given volume fraction φ of a metal that conducts r times as well as the melting material. The latent-heat resistance of an arrangement bounds its time of complete melting from below and, with a correction for sensible heat, its mean melting time from above. We find, in closed form, the smallest value of this resistance over all three-dimensional arrangements of the metal. For 1 < r ≤ 2 fins are never optimal: the best place for the metal is behind the melting material, where it carries no heat. For r > 2 thin fins with ever finer spacing approach the smallest value, and no arrangement attains it. If φ is below φ_c = (r − 2)/(2(r − 1)), the fins become thinner by an explicit inverse-square formula; for φ ≥ φ_c they have constant thickness, and for φ > φ_c a cap of pure metal closes them. The proof tests the heat balance with functions that are fixed to the heated wall, so the moving boundary between solid and liquid never has to be known. The same method gives three more laws for bounded three-dimensional containers. When a slab melts from below, natural convection in the melt cannot raise the mean melting rate above an explicit ceiling of order Ra^(1/2) in the Rayleigh number, whatever shape the melting front takes. When it melts from above and starts at rest with little heat, the ceiling does not depend on Ra. For melting in metal foams, one ceiling covers conduction, Darcy flow and Brinkman flow. When heat is stored and released periodically by conduction, the dissipation has an explicit floor, and in the reduced one-dimensional problem with a sharp melting front the best possible charging dissipates exactly 4/3 times its share of the floor. A fifth law follows from the balance of free energy: an isotropic crystal that grows in the interior of a melt, with everything at the temperature of the cold wall at the start, gains at most the area 2/R* per unit of new solid volume, where R* is the critical nucleation radius. The laws for...",
+      "category": "Phase-Change Thermodynamics / Continuum Fluid Mechanics / Solidification Physics / Mathematical Physics",
+      "discipline": "Physics & Science",
+      "latest_version": "MV1",
+      "version_count": 1,
+      "first_date": "2026-12-30T01:04:37Z",
+      "latest_date": "2026-12-30T01:04:37Z",
+      "published_date": "2026-12-30",
+      "pdf_url": "https://mathpreprints.org/WKRNZ.VWGKJ/v1.pdf",
+      "versions": [
+        {
+          "orig_version": "v1",
+          "version": "MV1",
+          "earliest_utc": "2026-12-30 01:04 UTC",
+          "earliest_utc_iso": "2026-12-30T01:04:37Z",
+          "earliest_source": "GitHub",
+          "date": "2026-12-30",
+          "pdf_url": "https://mathpreprints.org/WKRNZ.VWGKJ/v1.pdf",
+          "lean4": false,
+          "lean4_status": "none",
+          "lean4_url": "",
+          "note": "",
+          "zenodo_record_id": "25771424",
+          "zenodo_url": "https://zenodo.org/records/25771424",
+          "github_tag": "v1",
+          "github_tag_url": "https://github.com/david44hello/paper_melting_freezing_laws/tree/v1",
+          "hexagon_status": "NONE",
+          "palomar_id": "",
+          "platforms": {
+            "mathfolio": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://mathpreprints.org/WKRNZ.VWGKJ/mv1/",
+              "utc": "2026-12-30 01:08 UTC",
+              "has_pdf": true
+            },
+            "github": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://github.com/david44hello/paper_melting_freezing_laws/tree/v1",
+              "tag": "v1",
+              "utc": "2026-12-30 01:04 UTC"
+            },
+            "zenodo": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://zenodo.org/records/25771424",
+              "record_id": "25771424",
+              "doi": "10.5281/zenodo.25771424",
+              "version": "v1",
+              "utc": "2026-12-30 01:08 UTC"
+            },
+            "hexagon": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "version": "",
+              "utc": ""
+            },
+            "palomar": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "utc": ""
+            }
+          },
+          "version_slug": "mv1",
+          "authors": [
+            {
+              "name": "Dave Goel",
+              "orcid": "0009-0008-7568-1943",
+              "handle": "davegoel"
+            }
+          ],
+          "pdf_sha256": "7e7de4609defaf0b21e672b3fec8db54ad5045fa0b8fe0903d718a16ff79a1ff",
+          "pdf_bytes": 856602,
+          "proofs": {
+            "has_proofs": false
+          }
+        }
+      ],
+      "mirrors": {
+        "master": {
+          "version": "MV1",
+          "url": "https://mathfolio.org/WKRNZ.VWGKJ",
+          "status": "Master",
+          "pdf_url": "https://mathpreprints.org/WKRNZ.VWGKJ/v1.pdf"
+        },
+        "zenodo": {
+          "version": "MV1",
+          "doi": "10.5281/zenodo.25771423",
+          "record_id": "25771424",
+          "url": "https://doi.org/10.5281/zenodo.25771423",
+          "status": "Live (MV1)"
+        },
+        "github": {
+          "repo": "david44hello/paper_melting_freezing_laws",
+          "version": "MV1",
+          "tag": "v1",
+          "url": "https://github.com/david44hello/paper_melting_freezing_laws",
+          "status": "Live (MV1)"
+        },
+        "hexagon": {
+          "id": "",
+          "version": "",
+          "url": "",
+          "status": "Not on Hexagon"
+        },
+        "palomar": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "arxiv": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "lean4": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "summary": "",
+          "url": ""
+        },
+        "lean": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "url": ""
+        }
+      }
+    },
+    {
+      "master_id": "ZJQMD.GZDDB",
+      "user": "davegoel",
+      "lifecycle_state": "ACTIVE",
+      "author": "Dave Goel",
+      "authors": [
+        {
+          "name": "Dave Goel",
+          "orcid": "0009-0008-7568-1943",
+          "handle": "davegoel"
+        }
+      ],
+      "orcid": "0009-0008-7568-1943",
+      "title": "Carlsson's (1986) Rank Conjecture Holds at Every Odd Prime for Coverings with at Most r+2 Characteristic Relations",
+      "abstract": "Let an elementary abelian group $E=(\\mathbb Z/p)^r$, $p$ an odd prime, act freely on a nonempty finite equivariant CW complex $X$. Carlsson's rank conjecture predicts that the mod-$p$ Betti numbers of $X$ add up to at least $2^r$. We prove this bound whenever the kernel of the characteristic map $H^*(BE;\\mathbb F_p)\\to H^*(X/E;\\mathbb F_p)$ can be generated by at most $r+2$ homogeneous elements, or becomes so after one homogeneous class of positive degree is adjoined. The analogous rational statement holds for almost free torus actions. We prove the bound for every odd $p$ and every $r$ when the mod-$p$ cohomology of $X$ vanishes above degree three. We also prove it when the characters of the covering $X\\to X/E$ lift to $\\mathbb Z/p^2$ coefficients, in every rank for all sufficiently large $p$, and explicitly for $r\\le7$ at $p=3$, $r\\le8$ at $p=5$, $r\\le10$ at $p=7$ and $r\\le11$ for all $p\\ge11$. For connected $X$ we obtain similar ranges under weaker conditions on the Bocksteins of these characters, and we prove the bound if some product of $r-1$ transgressive classes of odd degrees is nonzero. For arbitrary bounded complexes of finite free modules over the group algebra with nonzero homology we bound the total homology from below in terms of the homology of any intermediate quotient. The unrestricted conjecture at odd primes remains open. This work was done with the assistance of AI tools under the author's supervision and steer; the author takes full responsibility for all contents.",
+      "category": "Mathematics",
+      "discipline": "Mathematics",
+      "latest_version": "MV1",
+      "version_count": 1,
+      "first_date": "2026-12-30T01:01:50Z",
+      "latest_date": "2026-12-30T01:01:50Z",
+      "published_date": "2026-12-30",
+      "pdf_url": "https://mathpreprints.org/ZJQMD.GZDDB/v1.pdf",
+      "versions": [
+        {
+          "orig_version": "v1",
+          "version": "MV1",
+          "earliest_utc": "2026-12-30 01:01 UTC",
+          "earliest_utc_iso": "2026-12-30T01:01:50Z",
+          "earliest_source": "GitHub",
+          "date": "2026-12-30",
+          "pdf_url": "https://mathpreprints.org/ZJQMD.GZDDB/v1.pdf",
+          "lean4": true,
+          "lean4_status": "partial",
+          "lean4_url": "https://github.com/david44hello/paper_rank_conjecture_odd_primes/tree/v1",
+          "note": "",
+          "zenodo_record_id": "25771566",
+          "zenodo_url": "https://zenodo.org/records/25771566",
+          "github_tag": "v1",
+          "github_tag_url": "https://github.com/david44hello/paper_rank_conjecture_odd_primes/tree/v1",
+          "hexagon_status": "NONE",
+          "palomar_id": "",
+          "platforms": {
+            "mathfolio": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://mathpreprints.org/ZJQMD.GZDDB/mv1/",
+              "utc": "2026-12-30 01:08 UTC",
+              "has_pdf": true
+            },
+            "github": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://github.com/david44hello/paper_rank_conjecture_odd_primes/tree/v1",
+              "tag": "v1",
+              "utc": "2026-12-30 01:01 UTC"
+            },
+            "zenodo": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://zenodo.org/records/25771566",
+              "record_id": "25771566",
+              "doi": "10.5281/zenodo.25771566",
+              "version": "v1",
+              "utc": "2026-12-30 01:05 UTC"
+            },
+            "hexagon": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "version": "",
+              "utc": ""
+            },
+            "palomar": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "utc": ""
+            }
+          },
+          "version_slug": "mv1",
+          "authors": [
+            {
+              "name": "Dave Goel",
+              "orcid": "0009-0008-7568-1943",
+              "handle": "davegoel"
+            }
+          ],
+          "pdf_sha256": "4d901845a3952ce7d7270c753de8a9350f75378b59e3cba3aae5bb537f80e281",
+          "pdf_bytes": 1365933,
+          "proofs": {
+            "has_proofs": true,
+            "sha256sums_url": "https://mathpreprints.org/ZJQMD.GZDDB/proofs/v1/SHA256SUMS.txt",
+            "tsr_url": "https://mathpreprints.org/ZJQMD.GZDDB/proofs/v1/rank_conjecture_odd_primes_v1.pdf.tsr",
+            "tsr_sums_url": "https://mathpreprints.org/ZJQMD.GZDDB/proofs/v1/SHA256SUMS.txt.tsr",
+            "ots_url": "https://mathpreprints.org/ZJQMD.GZDDB/proofs/v1/rank_conjecture_odd_primes_v1.pdf.ots",
+            "ots_sums_url": "https://mathpreprints.org/ZJQMD.GZDDB/proofs/v1/SHA256SUMS.txt.ots",
+            "proof_doc_url": "https://mathpreprints.org/ZJQMD.GZDDB/proofs/v1/TIMESTAMP_PROOF.md",
+            "github_timestamps_url": "https://github.com/david44hello/paper_rank_conjecture_odd_primes/tree/main/timestamps/v1",
+            "files": [
+              "SHA256SUMS.txt",
+              "SHA256SUMS.txt.ots",
+              "SHA256SUMS.txt.tsr",
+              "TIMESTAMP_PROOF.md",
+              "TIMESTAMP_PROOF.txt",
+              "rank_conjecture_odd_primes_v1.pdf.ots",
+              "rank_conjecture_odd_primes_v1.pdf.tsr"
+            ]
+          }
+        }
+      ],
+      "mirrors": {
+        "master": {
+          "version": "MV1",
+          "url": "https://mathfolio.org/ZJQMD.GZDDB",
+          "status": "Master",
+          "pdf_url": "https://mathpreprints.org/ZJQMD.GZDDB/v1.pdf"
+        },
+        "zenodo": {
+          "version": "MV1",
+          "doi": "10.5281/zenodo.25771565",
+          "record_id": "25771566",
+          "url": "https://doi.org/10.5281/zenodo.25771565",
+          "status": "Live (MV1)"
+        },
+        "github": {
+          "repo": "david44hello/paper_rank_conjecture_odd_primes",
+          "version": "MV1",
+          "tag": "v1",
+          "url": "https://github.com/david44hello/paper_rank_conjecture_odd_primes",
+          "status": "Live (MV1)"
+        },
+        "hexagon": {
+          "id": "",
+          "version": "",
+          "url": "",
+          "status": "Not on Hexagon"
+        },
+        "palomar": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "arxiv": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "lean4": {
+          "status": "PARTIAL",
+          "verified": false,
+          "label": "Lean 4 (partial)",
+          "summary": "Partial Lean 4 companion (selected steps; see paper footnote)",
+          "url": "https://github.com/david44hello/paper_rank_conjecture_odd_primes"
+        },
+        "lean": {
+          "status": "PARTIAL",
+          "verified": false,
+          "label": "Partial Lean 4 companion (selected steps; see paper footnote)",
+          "url": "https://github.com/david44hello/paper_rank_conjecture_odd_primes"
+        }
+      }
+    },
     {
       "master_id": "RPSGS.TBJSX",
       "user": "davegoel",
