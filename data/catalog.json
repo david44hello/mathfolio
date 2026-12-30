@@ -1,7 +1,7 @@
 {
   "site_name": "MathPreprints",
   "domain": "mathpreprints.org",
-  "generated_utc": "2026-12-30T02:37:50Z",
+  "generated_utc": "2026-12-30T02:46:42Z",
   "users": [
     {
       "username": "davegoel",
@@ -9,7 +9,7 @@
       "orcid": "0009-0008-7568-1943",
       "affiliation": "Independent",
       "hosting_mode": "hosted",
-      "paper_count": 658,
+      "paper_count": 659,
       "profile_path": "/u/davegoel/",
       "scholar_url": "https://scholar.google.com/citations?user=9O2t-MoAAAAJ",
       "arxiv_url": "https://arxiv.org/a/goel_d_2.html",
@@ -37,8 +37,157 @@
       "external_works": []
     }
   ],
-  "paper_count": 658,
+  "paper_count": 659,
   "papers": [
+    {
+      "master_id": "GVPTT.LXMPH",
+      "user": "davegoel",
+      "lifecycle_state": "ACTIVE",
+      "author": "Dave Goel",
+      "authors": [
+        {
+          "name": "Dave Goel",
+          "orcid": "0009-0008-7568-1943",
+          "handle": "davegoel"
+        }
+      ],
+      "orcid": "0009-0008-7568-1943",
+      "title": "The Galli–Lenci (2023) Atomic-Tail Theorem Fails: Integer Extensions of Exact Maps Can Have Any Ergodic Tail",
+      "abstract": "An integer extension of a map adds an integer to each point and updates it along the orbit by a measurable function of the point. Its tail consists of the events that can be read from the state at every later time. Galli and Lenci (2023, Theorems 2.3 and 2.5) assert that the tail is always atomic when the base is exact, and likewise for the lifted future when the base is a K-automorphism. A construction of Aaronson and Lemańczyk (2005) already yields atomless tails on which time acts trivially. We show that atomicity fails even for conservative extensions all of whose positive powers are ergodic, and that the dynamics on the tail can be prescribed. Any two commuting probability automorphisms, the second of them ergodic, occur together on the tail of a conservative extension, the first as time and the second as vertical translation. By a second construction every ergodic nonsingular automorphism occurs as time on the tail of an integer extension of an exact probability-preserving map; the extension constructed for this is not conservative. For countable abelian fibers over an exact probability-preserving map we characterize atomicity of the tail by the total variation of displacement laws and a cohomology equation. This work was done with the assistance of AI tools under the author's supervision and steer; the author takes full responsibility for all contents.",
+      "category": "Mathematics",
+      "discipline": "Mathematics",
+      "latest_version": "MV1",
+      "version_count": 1,
+      "first_date": "2026-12-30T02:41:39Z",
+      "latest_date": "2026-12-30T02:41:39Z",
+      "published_date": "2026-12-30",
+      "pdf_url": "https://mathpreprints.org/GVPTT.LXMPH/v1.pdf",
+      "versions": [
+        {
+          "orig_version": "v1",
+          "version": "MV1",
+          "earliest_utc": "2026-12-30 02:41 UTC",
+          "earliest_utc_iso": "2026-12-30T02:41:39Z",
+          "earliest_source": "GitHub",
+          "date": "2026-12-30",
+          "pdf_url": "https://mathpreprints.org/GVPTT.LXMPH/v1.pdf",
+          "lean4": false,
+          "lean4_status": "none",
+          "lean4_url": "",
+          "note": "",
+          "zenodo_record_id": "25774256",
+          "zenodo_url": "https://zenodo.org/records/25774256",
+          "github_tag": "v1",
+          "github_tag_url": "https://github.com/david44hello/paper_prescribed_tail_dynamics/tree/v1",
+          "hexagon_status": "NONE",
+          "palomar_id": "",
+          "platforms": {
+            "mathfolio": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://mathpreprints.org/GVPTT.LXMPH/mv1/",
+              "utc": "2026-12-30 02:46 UTC",
+              "has_pdf": true
+            },
+            "github": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://github.com/david44hello/paper_prescribed_tail_dynamics/tree/v1",
+              "tag": "v1",
+              "utc": "2026-12-30 02:41 UTC"
+            },
+            "zenodo": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://zenodo.org/records/25774256",
+              "record_id": "25774256",
+              "doi": "10.5281/zenodo.25774256",
+              "version": "v1",
+              "utc": "2026-12-30 02:45 UTC"
+            },
+            "hexagon": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "version": "",
+              "utc": ""
+            },
+            "palomar": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "utc": ""
+            }
+          },
+          "version_slug": "mv1",
+          "authors": [
+            {
+              "name": "Dave Goel",
+              "orcid": "0009-0008-7568-1943",
+              "handle": "davegoel"
+            }
+          ],
+          "pdf_sha256": "ff3e0d7e68c2d5affff0842c4da6c651a742696954fcaa8617b9c727e9216936",
+          "pdf_bytes": 386609,
+          "proofs": {
+            "has_proofs": false
+          }
+        }
+      ],
+      "mirrors": {
+        "master": {
+          "version": "MV1",
+          "url": "https://mathfolio.org/GVPTT.LXMPH",
+          "status": "Master",
+          "pdf_url": "https://mathpreprints.org/GVPTT.LXMPH/v1.pdf"
+        },
+        "zenodo": {
+          "version": "MV1",
+          "doi": "10.5281/zenodo.25774255",
+          "record_id": "25774256",
+          "url": "https://doi.org/10.5281/zenodo.25774255",
+          "status": "Live (MV1)"
+        },
+        "github": {
+          "repo": "david44hello/paper_prescribed_tail_dynamics",
+          "version": "MV1",
+          "tag": "v1",
+          "url": "https://github.com/david44hello/paper_prescribed_tail_dynamics",
+          "status": "Live (MV1)"
+        },
+        "hexagon": {
+          "id": "",
+          "version": "",
+          "url": "",
+          "status": "Not on Hexagon"
+        },
+        "palomar": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "arxiv": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "lean4": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "summary": "",
+          "url": ""
+        },
+        "lean": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "url": ""
+        }
+      }
+    },
     {
       "master_id": "FMVBL.QDQMV",
       "user": "davegoel",
@@ -71,15 +220,15 @@
           "earliest_source": "GitHub",
           "date": "2026-12-30",
           "pdf_url": "https://mathpreprints.org/FMVBL.QDQMV/v1.pdf",
-          "lean4": false,
-          "lean4_status": "none",
-          "lean4_url": "",
+          "lean4": true,
+          "lean4_status": "partial",
+          "lean4_url": "https://github.com/david44hello/paper_commuting_ergodic_averages/tree/main/lean",
           "note": "",
           "zenodo_record_id": "25774883",
           "zenodo_url": "https://zenodo.org/records/25774883",
           "github_tag": "v1",
           "github_tag_url": "https://github.com/david44hello/paper_commuting_ergodic_averages/tree/v1",
-          "hexagon_status": "NONE",
+          "hexagon_status": "QUEUED",
           "palomar_id": "",
           "platforms": {
             "mathfolio": {
@@ -107,7 +256,7 @@
             },
             "hexagon": {
               "present": false,
-              "status": "NONE",
+              "status": "QUEUED",
               "url": "",
               "id": "",
               "version": "",
@@ -190,17 +339,17 @@
           "status": ""
         },
         "lean4": {
-          "status": "NONE",
+          "status": "PARTIAL",
           "verified": false,
-          "label": "",
-          "summary": "",
-          "url": ""
+          "label": "Lean 4 (partial)",
+          "summary": "Partial Lean 4 companion (selected steps; see paper footnote)",
+          "url": "https://github.com/david44hello/paper_commuting_ergodic_averages/tree/main/lean"
         },
         "lean": {
-          "status": "NONE",
+          "status": "PARTIAL",
           "verified": false,
-          "label": "",
-          "url": ""
+          "label": "Partial Lean 4 companion (selected steps; see paper footnote)",
+          "url": "https://github.com/david44hello/paper_commuting_ergodic_averages/tree/main/lean"
         }
       }
     },
@@ -1729,7 +1878,7 @@
           "zenodo_url": "https://zenodo.org/records/25771707",
           "github_tag": "v1",
           "github_tag_url": "https://github.com/david44hello/paper_abi_rank_local_rings/tree/v1",
-          "hexagon_status": "MODERATION",
+          "hexagon_status": "LIVE",
           "palomar_id": "",
           "platforms": {
             "mathfolio": {
@@ -1756,12 +1905,12 @@
               "utc": "2026-12-30 01:18 UTC"
             },
             "hexagon": {
-              "present": false,
-              "status": "MODERATION",
-              "url": "",
-              "id": "",
+              "present": true,
+              "status": "LIVE",
+              "url": "https://hexagonmath.org/2612.11840",
+              "id": "2612.11840",
               "version": "",
-              "utc": ""
+              "utc": "2026-12-30 02:07 UTC"
             },
             "palomar": {
               "present": false,
@@ -1824,10 +1973,10 @@
           "status": "Live (MV1)"
         },
         "hexagon": {
-          "id": "",
-          "version": "",
-          "url": "",
-          "status": "Not on Hexagon"
+          "id": "2612.11840",
+          "version": "MV1",
+          "url": "https://hexagonmath.org/2612.11840",
+          "status": "Live (MV1)"
         },
         "palomar": {
           "id": "",
@@ -13807,7 +13956,7 @@
           "zenodo_url": "https://zenodo.org/records/25733973",
           "github_tag": "v2",
           "github_tag_url": "https://github.com/david44hello/paper_hadwiger_illumination_facet_directions/tree/v2",
-          "hexagon_status": "MODERATION",
+          "hexagon_status": "LIVE",
           "palomar_id": "",
           "platforms": {
             "mathfolio": {
@@ -13834,12 +13983,12 @@
               "utc": "2026-12-29 00:58 UTC"
             },
             "hexagon": {
-              "present": false,
-              "status": "MODERATION",
-              "url": "",
-              "id": "",
+              "present": true,
+              "status": "LIVE",
+              "url": "https://hexagonmath.org/2612.11872",
+              "id": "2612.11872",
               "version": "",
-              "utc": ""
+              "utc": "2026-12-30 02:32 UTC"
             },
             "palomar": {
               "present": false,
@@ -13990,10 +14139,10 @@
           "status": "Live (MV2)"
         },
         "hexagon": {
-          "id": "",
-          "version": "",
-          "url": "",
-          "status": "Not on Hexagon"
+          "id": "2612.11872",
+          "version": "MV2",
+          "url": "https://hexagonmath.org/2612.11872",
+          "status": "Live (MV2)"
         },
         "palomar": {
           "id": "",
@@ -58150,17 +58299,105 @@
         }
       ],
       "orcid": "0009-0008-7568-1943",
-      "title": "One Exact Law Caps How Differently 3D Turbulence Mixes Heat, Salt, and Elements",
-      "abstract": "Turbulent transport of several diffusing scalars (heat, salt, dissolved gases, helium, and heavy elements in oceans, stars, and giant-planet interiors) is routinely modeled by Reynolds analogy, which assigns every scalar the same eddy diffusivity. We prove an exact, parameter-free compatibility law that limits how far the eddy diffusivities K_i of different scalars can differ. It holds for every statistically stationary three-dimensional incompressible flow with nonzero scalar transport, passive or buoyancy-driven, in triply periodic domains without net through-flow and in fixed-value (Dirichlet) or fixed-flux (Neumann) layers, the latter with uniform H² bounds, at arbitrary Reynolds, Rayleigh, and Prandtl numbers, advecting M ≥ 2 scalars with molecular diffusivities κ_1, ..., κ_M (all positive) and parallel mean gradients. Exact variance and cross-variance balances express the absolute value of each microscale scalar-gradient correlation ρ_ij through K_i, K_j, κ_i, and κ_j alone, and force the matrix with entries (K_i + K_j)/(κ_i + κ_j) to be positive semidefinite. For two scalars with τ = κ_j/κ_i below 1 this gives τ ≤ K_j/K_i ≤ 1/τ, the Nusselt monotonicity Nu_j ≥ Nu_i with 1 ≤ (Nu_j − 1)/(Nu_i − 1) ≤ 1/τ² in all three geometries, and the gradient-alignment floor |ρ_ij| ≥ 2√τ/(1 + τ), attained exactly at Reynolds analogy; an explicit periodic shear family attains the upper diffusivity endpoint and approaches the lower one. For M ≥ 3 scalars with distinct diffusivities the law also excludes diffusivity triples that satisfy every pairwise bound. Combined with the energy budget of stationary dissipating unforced Boussinesq convection, it forbids Reynolds analogy in salt fingering (R_ρ > 1) and in semiconvection (R_0 > 1), keeps the turbulent flux ratio γ there below 1 and at or above τR_ρ and τR_0, respectively, rules out such states for R_ρ ≥ 1/τ or R_0 ≥ 1/τ, forces γ → 1 along every salt-fingering branch that approaches R_ρ = 1/τ, and gives the thermal-flux-to-dissipation floor τR_ρ/(1 − τR_ρ), which exceeds Osborn's 0.20 once τR_ρ exceeds 1/6. We also derive a closed-form buoyancy-gradient norm, an extension to non-parallel mean gradients, and exact...",
+      "title": "An Exact Law: Steady Turbulence Never Mixes Heat, Salt, and Elements More Unequally Than Molecules Do",
+      "abstract": "Heat, salt and heavier elements diffuse at very different molecular rates. How differently can turbulence mix them? In salt fingers, where salt drives the flow and heat holds it back, the energy budget bounds the ratio of the two turbulent diffusivities from one side only. We prove that in statistically stationary incompressible flow with parallel mean gradients, two turbulent diffusivities never differ by a larger factor than the molecular ones. Three or more scalars with distinct molecular diffusivities obey a further joint condition. Both follow from an exact law, which holds between walls that fix the scalars or, under uniform regularity bounds, their fluxes, and in periodic boxes without net vertical flow. In the box the law is complete: every set of turbulent diffusivities that satisfies it strictly is realized by a shear flow. With the energy budget, the law confines stationary salt fingers and semiconvection without mechanical forcing to a bounded region of density ratio and diffusivity ratio. In 57 three-dimensional simulations the agreement with the law improves as the runs come closer to a stationary state.",
       "category": "Fluid Dynamics / Turbulence / Physical Oceanography / Planetary & Stellar Astrophysics",
       "discipline": "Physics & Science",
-      "latest_version": "MV2",
-      "version_count": 2,
+      "latest_version": "MV3",
+      "version_count": 3,
       "first_date": "2026-12-22T02:39:24Z",
-      "latest_date": "2026-12-23T02:36:09Z",
+      "latest_date": "2026-12-30T02:42:35Z",
       "published_date": "2026-12-22",
-      "pdf_url": "https://mathpreprints.org/PKZBQ.VDQTV/v2.pdf",
+      "pdf_url": "https://mathpreprints.org/PKZBQ.VDQTV/v3.pdf",
       "versions": [
+        {
+          "orig_version": "v3",
+          "version": "MV3",
+          "earliest_utc": "2026-12-30 02:42 UTC",
+          "earliest_utc_iso": "2026-12-30T02:42:35Z",
+          "earliest_source": "GitHub",
+          "date": "2026-12-30",
+          "pdf_url": "https://mathpreprints.org/PKZBQ.VDQTV/v3.pdf",
+          "lean4": true,
+          "lean4_status": "verified",
+          "lean4_url": "https://github.com/david44hello/paper_exact_law_turbulent_mixing_heat_salt/tree/v3",
+          "note": "",
+          "zenodo_record_id": "25774854",
+          "zenodo_url": "https://zenodo.org/records/25774854",
+          "github_tag": "v3",
+          "github_tag_url": "https://github.com/david44hello/paper_exact_law_turbulent_mixing_heat_salt/tree/v3",
+          "hexagon_status": "QUEUED",
+          "palomar_id": "",
+          "platforms": {
+            "mathfolio": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://mathpreprints.org/PKZBQ.VDQTV/mv3/",
+              "utc": "2026-12-30 02:45 UTC",
+              "has_pdf": true
+            },
+            "github": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://github.com/david44hello/paper_exact_law_turbulent_mixing_heat_salt/tree/v3",
+              "tag": "v3",
+              "utc": "2026-12-30 02:42 UTC"
+            },
+            "zenodo": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://zenodo.org/records/25774854",
+              "record_id": "25774854",
+              "doi": "10.5281/zenodo.25774854",
+              "version": "v3",
+              "utc": "2026-12-30 02:45 UTC"
+            },
+            "hexagon": {
+              "present": false,
+              "status": "QUEUED",
+              "url": "https://hexagonmath.org/2612.06408",
+              "id": "2612.06408",
+              "version": "",
+              "utc": ""
+            },
+            "palomar": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "utc": ""
+            }
+          },
+          "version_slug": "mv3",
+          "authors": [
+            {
+              "name": "Dave Goel",
+              "orcid": "0009-0008-7568-1943",
+              "handle": "davegoel"
+            }
+          ],
+          "pdf_sha256": "c7432ada84b31206e6f1f2e55d89ab161a8682ccf787b614eb6b51fbecd968ed",
+          "pdf_bytes": 1029752,
+          "proofs": {
+            "has_proofs": true,
+            "sha256sums_url": "https://mathpreprints.org/PKZBQ.VDQTV/proofs/v3/SHA256SUMS.txt",
+            "tsr_url": "https://mathpreprints.org/PKZBQ.VDQTV/proofs/v3/exact_law_turbulent_mixing_heat_salt_v3.pdf.tsr",
+            "tsr_sums_url": "https://mathpreprints.org/PKZBQ.VDQTV/proofs/v3/SHA256SUMS.txt.tsr",
+            "ots_url": "https://mathpreprints.org/PKZBQ.VDQTV/proofs/v3/exact_law_turbulent_mixing_heat_salt_v3.pdf.ots",
+            "ots_sums_url": "https://mathpreprints.org/PKZBQ.VDQTV/proofs/v3/SHA256SUMS.txt.ots",
+            "proof_doc_url": "https://mathpreprints.org/PKZBQ.VDQTV/proofs/v3/TIMESTAMP_PROOF.md",
+            "github_timestamps_url": "https://github.com/david44hello/paper_exact_law_turbulent_mixing_heat_salt/tree/main/timestamps/v3",
+            "files": [
+              "SHA256SUMS.txt",
+              "SHA256SUMS.txt.ots",
+              "SHA256SUMS.txt.tsr",
+              "TIMESTAMP_PROOF.md",
+              "TIMESTAMP_PROOF.txt",
+              "exact_law_turbulent_mixing_heat_salt_v3.pdf.ots",
+              "exact_law_turbulent_mixing_heat_salt_v3.pdf.tsr"
+            ]
+          }
+        },
         {
           "orig_version": "v2",
           "version": "MV2",
@@ -58168,7 +58405,7 @@
           "earliest_utc_iso": "2026-12-23T02:36:09Z",
           "earliest_source": "GitHub",
           "date": "2026-12-23",
-          "pdf_url": "https://mathpreprints.org/PKZBQ.VDQTV/v2.pdf",
+          "pdf_url": "https://zenodo.org/records/25549163/files/exact_law_turbulent_mixing_heat_salt_v2.pdf",
           "lean4": true,
           "lean4_status": "verified",
           "lean4_url": "https://github.com/david44hello/paper_exact_law_turbulent_mixing_heat_salt/tree/v2",
@@ -58256,7 +58493,7 @@
           "earliest_utc_iso": "2026-12-22T02:39:24Z",
           "earliest_source": "Zenodo",
           "date": "2026-12-22",
-          "pdf_url": "https://zenodo.org/records/25510818/files/exact_law_turbulent_mixing_heat_salt_v1.pdf",
+          "pdf_url": "https://mathpreprints.org/PKZBQ.VDQTV/v1.pdf",
           "lean4": false,
           "lean4_status": "none",
           "lean4_url": "",
@@ -58340,24 +58577,24 @@
       ],
       "mirrors": {
         "master": {
-          "version": "MV2",
+          "version": "MV3",
           "url": "https://mathfolio.org/PKZBQ.VDQTV",
           "status": "Master",
-          "pdf_url": "https://mathpreprints.org/PKZBQ.VDQTV/v2.pdf"
+          "pdf_url": "https://mathpreprints.org/PKZBQ.VDQTV/v3.pdf"
         },
         "zenodo": {
-          "version": "MV2",
+          "version": "MV3",
           "doi": "10.5281/zenodo.25510817",
-          "record_id": "25549163",
+          "record_id": "25774854",
           "url": "https://doi.org/10.5281/zenodo.25510817",
-          "status": "Live (MV2)"
+          "status": "Live (MV3)"
         },
         "github": {
           "repo": "david44hello/paper_exact_law_turbulent_mixing_heat_salt",
-          "version": "MV2",
-          "tag": "v2",
+          "version": "MV3",
+          "tag": "v3",
           "url": "https://github.com/david44hello/paper_exact_law_turbulent_mixing_heat_salt",
-          "status": "Live (MV2)"
+          "status": "Live (MV3)"
         },
         "hexagon": {
           "id": "2612.06408",
