@@ -1,7 +1,7 @@
 {
   "site_name": "MathPreprints",
   "domain": "mathpreprints.org",
-  "generated_utc": "2026-12-30T15:31:18Z",
+  "generated_utc": "2026-12-30T15:36:34Z",
   "users": [
     {
       "username": "davegoel",
@@ -9,7 +9,7 @@
       "orcid": "0009-0008-7568-1943",
       "affiliation": "Independent",
       "hosting_mode": "hosted",
-      "paper_count": 682,
+      "paper_count": 683,
       "profile_path": "/u/davegoel/",
       "scholar_url": "https://scholar.google.com/citations?user=9O2t-MoAAAAJ",
       "arxiv_url": "https://arxiv.org/a/goel_d_2.html",
@@ -37,8 +37,173 @@
       "external_works": []
     }
   ],
-  "paper_count": 682,
+  "paper_count": 683,
   "papers": [
+    {
+      "master_id": "ZSPNB.NMXKW",
+      "user": "davegoel",
+      "lifecycle_state": "ACTIVE",
+      "author": "Dave Goel",
+      "authors": [
+        {
+          "name": "Dave Goel",
+          "orcid": "0009-0008-7568-1943",
+          "handle": "davegoel"
+        }
+      ],
+      "orcid": "0009-0008-7568-1943",
+      "title": "The Gismondi–Golding–Novack (2026) Nonuniqueness Conjecture Holds for Planar Hard-Sphere Boltzmann Gases: Many Futures, One Equilibrium",
+      "abstract": "Does the initial state of a gas determine its future? Gismondi, Golding and Novack conjectured in 2026 that renormalized solutions of the Boltzmann equation are not unique for a dense class of initial data. We prove this for hard spheres in a periodic box and states that depend on one space variable and on three velocity components: there is a dense set of initial states with finite mass, energy and entropy such that each of them has a continuum of different renormalized solutions with the usual inequalities for the energy and the entropy. The conservation of the total mass, momentum and energy and the theorem of Boltzmann on the entropy, which holds for all these solutions even with equality, do not select one of them. But all of them have the same end. In 1994 Lions called it a major open question to show that the limits of such solutions for large times are unique, and he expected that the initial energy determines the temperature. We prove this for hard spheres and one space variable: every renormalized solution with the usual inequalities for the energy and the entropy has integrable collision terms, it conserves the energy, and it converges to the Maxwellian with the mass, the momentum and the energy of the initial state. Nothing is small. The same is true between two perfect mirrors, where the limit is at rest in the direction perpendicular to them. For initial states that are bounded with a weight in the velocity the convergence was known. On the other hand, in this class of solutions an initial state has only one future if it lies below a state F(x) e^(−c|v|²) with finite mass and entropy, where F may be infinite at a point. So a high density in the space does no harm if the velocities are spread. Bounded states that decay fast enough for large velocities have only one future too, and so has every state in a set that is large in the sense of Baire. The reason for the nonuniqueness is a cascade in a row of smaller and smaller cold drops of gas: a particle that crosses a drop slowly enough collides with a probability near one, however small the mass of the drop is, and two particles come out and cross the next larger drop. So a seed whose mass tends to...",
+      "category": "Mathematics",
+      "discipline": "Mathematics",
+      "latest_version": "MV1",
+      "version_count": 1,
+      "first_date": "2026-12-30T15:31:20Z",
+      "latest_date": "2026-12-30T15:31:20Z",
+      "published_date": "2026-12-30",
+      "pdf_url": "https://mathpreprints.org/ZSPNB.NMXKW/v1.pdf",
+      "versions": [
+        {
+          "orig_version": "v1",
+          "version": "MV1",
+          "earliest_utc": "2026-12-30 15:31 UTC",
+          "earliest_utc_iso": "2026-12-30T15:31:20Z",
+          "earliest_source": "GitHub",
+          "date": "2026-12-30",
+          "pdf_url": "https://mathpreprints.org/ZSPNB.NMXKW/v1.pdf",
+          "lean4": false,
+          "lean4_status": "none",
+          "lean4_url": "",
+          "note": "",
+          "zenodo_record_id": "25797213",
+          "zenodo_url": "https://zenodo.org/records/25797213",
+          "github_tag": "v1",
+          "github_tag_url": "https://github.com/david44hello/paper_boltzmann_many_futures_one_end/tree/v1",
+          "hexagon_status": "NONE",
+          "palomar_id": "",
+          "platforms": {
+            "mathfolio": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://mathpreprints.org/ZSPNB.NMXKW/mv1/",
+              "utc": "2026-12-30 15:35 UTC",
+              "has_pdf": true
+            },
+            "github": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://github.com/david44hello/paper_boltzmann_many_futures_one_end/tree/v1",
+              "tag": "v1",
+              "utc": "2026-12-30 15:31 UTC"
+            },
+            "zenodo": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://zenodo.org/records/25797213",
+              "record_id": "25797213",
+              "doi": "10.5281/zenodo.25797213",
+              "version": "v1",
+              "utc": "2026-12-30 15:35 UTC"
+            },
+            "hexagon": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "version": "",
+              "utc": ""
+            },
+            "palomar": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "utc": ""
+            }
+          },
+          "version_slug": "mv1",
+          "authors": [
+            {
+              "name": "Dave Goel",
+              "orcid": "0009-0008-7568-1943",
+              "handle": "davegoel"
+            }
+          ],
+          "pdf_sha256": "16b53dde3bb14cb21aaa72b2941a9819acd301cd458d998da23fa56c9f917b3c",
+          "pdf_bytes": 885221,
+          "proofs": {
+            "has_proofs": true,
+            "sha256sums_url": "https://mathpreprints.org/ZSPNB.NMXKW/proofs/v1/SHA256SUMS.txt",
+            "tsr_url": "https://mathpreprints.org/ZSPNB.NMXKW/proofs/v1/boltzmann_many_futures_one_end_v1.pdf.tsr",
+            "tsr_sums_url": "https://mathpreprints.org/ZSPNB.NMXKW/proofs/v1/SHA256SUMS.txt.tsr",
+            "ots_url": "https://mathpreprints.org/ZSPNB.NMXKW/proofs/v1/boltzmann_many_futures_one_end_v1.pdf.ots",
+            "ots_sums_url": "https://mathpreprints.org/ZSPNB.NMXKW/proofs/v1/SHA256SUMS.txt.ots",
+            "proof_doc_url": "https://mathpreprints.org/ZSPNB.NMXKW/proofs/v1/TIMESTAMP_PROOF.md",
+            "github_timestamps_url": "https://github.com/david44hello/paper_boltzmann_many_futures_one_end/tree/main/timestamps/v1",
+            "files": [
+              "SHA256SUMS.txt",
+              "SHA256SUMS.txt.ots",
+              "SHA256SUMS.txt.tsr",
+              "TIMESTAMP_PROOF.md",
+              "TIMESTAMP_PROOF.txt",
+              "boltzmann_many_futures_one_end_v1.pdf.ots",
+              "boltzmann_many_futures_one_end_v1.pdf.tsr"
+            ]
+          }
+        }
+      ],
+      "mirrors": {
+        "master": {
+          "version": "MV1",
+          "url": "https://mathfolio.org/ZSPNB.NMXKW",
+          "status": "Master",
+          "pdf_url": "https://mathpreprints.org/ZSPNB.NMXKW/v1.pdf"
+        },
+        "zenodo": {
+          "version": "MV1",
+          "doi": "10.5281/zenodo.25797212",
+          "record_id": "25797213",
+          "url": "https://doi.org/10.5281/zenodo.25797212",
+          "status": "Live (MV1)"
+        },
+        "github": {
+          "repo": "david44hello/paper_boltzmann_many_futures_one_end",
+          "version": "MV1",
+          "tag": "v1",
+          "url": "https://github.com/david44hello/paper_boltzmann_many_futures_one_end",
+          "status": "Live (MV1)"
+        },
+        "hexagon": {
+          "id": "",
+          "version": "",
+          "url": "",
+          "status": "Not on Hexagon"
+        },
+        "palomar": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "arxiv": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "lean4": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "summary": "",
+          "url": ""
+        },
+        "lean": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "url": ""
+        }
+      }
+    },
     {
       "master_id": "LWZDZ.RSNFP",
       "user": "davegoel",
@@ -131872,16 +132037,88 @@
       ],
       "orcid": "0009-0008-7568-1943",
       "title": "Twelve Added Directions Close a 12-Dimensional Blind Spot in Three-Shape Brain Diffusion MRI",
-      "abstract": "Three-shape tensor-valued brain diffusion MRI (linear, planar, and spherical tensor encodings) is mathematically blind to a twelve-dimensional third-order tissue-geometry space (44/56) and loses scalar sensitivity at fourth order (3/4). Across all dimensions d ≥ 2 on the symmetric positive-definite cone, this paper establishes exact identifiability thresholds, minimal-count designs, and statistical minimax laws for restricted matrix Laplace inverse problems. Finite spectral mixtures obey a sharp double phase transition: powder rank-one probes identify them if and only if d ≤ 3, whereas axisymmetric or fixed-trace probes identify them if and only if d ≤ 5, breaking above with minimal five-spectrum (d = 6,7) and three-spectrum (d ≥ 8) counterexamples. It proves the exact all-dimension repeated-eigenvalue mirror-orbit diameter (ratio (2+√3):1:0 in 3D), lifts the open-access human brain protocol metadata to full 56/56 cubic rank via twelve added angular directions (five intermediate axial plus seven triaxial), and proves sharp bounded-strength Gaussian and known-σ Rician minimax rates plus exact 1/2 threshold-indicator error. Key steps of the proofs are verified in Lean.",
+      "abstract": "Three-shape tensor-valued brain diffusion MRI (linear, planar, and spherical tensor encodings) is mathematically blind to a twelve-dimensional third-order tissue-geometry space (44/56) and loses scalar sensitivity at fourth order (3/4). Across all dimensions d ≥ 2 on the symmetric positive-definite cone, this paper establishes exact identifiability thresholds, minimal-count designs, and statistical minimax laws for restricted matrix Laplace inverse problems. Finite spectral mixtures obey a sharp double phase transition: powder rank-one probes identify them if and only if d ≤ 3, whereas axisymmetric or fixed-trace probes identify them if and only if d ≤ 5, breaking above with minimal five-spectrum (d = 6,7) and three-spectrum (d ≥ 8) counterexamples. It proves the exact all-dimension repeated-eigenvalue mirror-orbit diameter (ratio (2+√3):1:0 in 3D), lifts the open-access human brain protocol metadata to full 56/56 cubic rank via twelve added angular directions (five intermediate axial plus seven triaxial), and proves sharp bounded-strength Gaussian and known-σ Rician minimax rates plus exact 1/2 threshold-indicator error. Lean source link (when available): https://github.com/david44hello/paper_btensor-diffusion-mri/tree/main/lean This work was done with the assistance of AI tools under the author's supervision and steer; the author takes full responsibility for all contents.",
       "category": "math.ST — Statistics Theory",
       "discipline": "Physics & Science",
-      "latest_version": "MV2",
-      "version_count": 2,
+      "latest_version": "MV3",
+      "version_count": 3,
       "first_date": "2026-12-14T09:42:25Z",
-      "latest_date": "2026-12-17T22:14:01Z",
+      "latest_date": "2026-12-30T15:35:04Z",
       "published_date": "2026-12-14",
-      "pdf_url": "https://mathpreprints.org/ALMYW.LYACI/v2.pdf",
+      "pdf_url": "https://mathpreprints.org/ALMYW.LYACI/v3.pdf",
       "versions": [
+        {
+          "orig_version": "v3",
+          "version": "MV3",
+          "earliest_utc": "2026-12-30 15:35 UTC",
+          "earliest_utc_iso": "2026-12-30T15:35:04Z",
+          "earliest_source": "Zenodo",
+          "date": "2026-12-30",
+          "pdf_url": "https://mathpreprints.org/ALMYW.LYACI/v3.pdf",
+          "lean4": true,
+          "lean4_status": "partial",
+          "lean4_url": "https://github.com/david44hello/paper_btensor-diffusion-mri/tree/v3",
+          "note": "",
+          "zenodo_record_id": "25797153",
+          "zenodo_url": "https://zenodo.org/records/25797153",
+          "github_tag": "v3",
+          "github_tag_url": "https://github.com/david44hello/paper_btensor-diffusion-mri/tree/v3",
+          "hexagon_status": "QUEUED",
+          "palomar_id": "",
+          "platforms": {
+            "mathfolio": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://mathpreprints.org/ALMYW.LYACI/mv3/",
+              "utc": "2026-12-30 15:35 UTC",
+              "has_pdf": true
+            },
+            "github": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://github.com/david44hello/paper_btensor-diffusion-mri/tree/v3",
+              "tag": "v3",
+              "utc": ""
+            },
+            "zenodo": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://zenodo.org/records/25797153",
+              "record_id": "25797153",
+              "doi": "10.5281/zenodo.25797153",
+              "version": "v3",
+              "utc": "2026-12-30 15:35 UTC"
+            },
+            "hexagon": {
+              "present": false,
+              "status": "QUEUED",
+              "url": "https://hexagonmath.org/2612.02009",
+              "id": "2612.02009",
+              "version": "",
+              "utc": ""
+            },
+            "palomar": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "utc": ""
+            }
+          },
+          "version_slug": "mv3",
+          "authors": [
+            {
+              "name": "Dave Goel",
+              "orcid": "0009-0008-7568-1943",
+              "handle": "davegoel"
+            }
+          ],
+          "pdf_sha256": "c77b0b8793097a3eeb0a9d2c28601dbc58207132344b6206168dd48d9c1a7f1d",
+          "pdf_bytes": 807159,
+          "proofs": {
+            "has_proofs": false
+          }
+        },
         {
           "orig_version": "v2",
           "version": "MV2",
@@ -131889,10 +132126,10 @@
           "earliest_utc_iso": "2026-12-17T22:14:01Z",
           "earliest_source": "Zenodo",
           "date": "2026-12-17",
-          "pdf_url": "https://mathpreprints.org/ALMYW.LYACI/v2.pdf",
-          "lean4": true,
-          "lean4_status": "partial",
-          "lean4_url": "https://github.com/david44hello/paper_btensor-diffusion-mri/tree/v2",
+          "pdf_url": "https://zenodo.org/records/25349580/files/paper_S026-A_A_v2_c436aba6.pdf",
+          "lean4": false,
+          "lean4_status": "none",
+          "lean4_url": "",
           "note": "",
           "zenodo_record_id": "25349580",
           "zenodo_url": "https://zenodo.org/records/25349580",
@@ -132029,24 +132266,24 @@
       ],
       "mirrors": {
         "master": {
-          "version": "MV2",
+          "version": "MV3",
           "url": "https://mathfolio.org/ALMYW.LYACI",
           "status": "Master",
-          "pdf_url": "https://mathpreprints.org/ALMYW.LYACI/v2.pdf"
+          "pdf_url": "https://mathpreprints.org/ALMYW.LYACI/v3.pdf"
         },
         "zenodo": {
-          "version": "MV2",
+          "version": "MV3",
           "doi": "10.5281/zenodo.25184950",
-          "record_id": "25349580",
+          "record_id": "25797153",
           "url": "https://doi.org/10.5281/zenodo.25184950",
-          "status": "Live (MV2)"
+          "status": "Live (MV3)"
         },
         "github": {
           "repo": "david44hello/paper_btensor-diffusion-mri",
-          "version": "MV2",
-          "tag": "v2",
+          "version": "MV3",
+          "tag": "v3",
           "url": "https://github.com/david44hello/paper_btensor-diffusion-mri",
-          "status": "Live (MV2)"
+          "status": "Live (MV3)"
         },
         "hexagon": {
           "id": "2612.02009",
@@ -165491,16 +165728,88 @@
       ],
       "orcid": "0009-0008-7568-1943",
       "title": "Ding's (1993) 3-Ideal Clutter Conjecture Holds Through Order 11 Without 2-Edges",
-      "abstract": "A clutter is a finite family of pairwise incomparable subsets (edges) of a ground set. For an integer r ≥ 1 and nonnegative integer weights w, write τr(w) for the minimum w-weight of a vertex multiset hitting every edge at least r times, with τ(w) := τ1(w) (omitting w when w = 1). A clutter is r-ideal if τr(w) = rτ(w) for all such w, and ideal if it is r-ideal for every r ≥ 1. In 1993, Ding proved that every minor-minimal clutter with τ2 < 2τ either has a degenerate projective plane Jk (k ≥ 2) as a minor or obeys Lehman's core identity, and conjectured this for all r ≥ 2; in the weighted setting (logically distinct; Section 1.1), where Jk itself fails r-idealness, this asks whether every minor-minimal non-r-ideal clutter is Jk or has a Lehman core. The conjecture has been open for all r ≥ 3 for over three decades. We prove by hand that Ding's weighted conjecture holds at r = 3 for all clutters without 2-edges (width at least 3) on up to 11 vertices; width 2 remains open. First, every nondegenerate minimally non-ideal clutter of minimum edge size r is t-ideal iff t < r, no minor-minimal non-3-ideal clutter has minimum edge size ≥ 4, and every width-3 example is automatically 2-ideal. Second, every minor-minimal non-3-ideal clutter of width 3 on n ≤ 11 vertices is minimally non-ideal—with no examples for n ∈ {3, 4, 6, 9}, unique clutters b(C5) (n = 5) and F7 (n = 7), an (8, 3, 3, 1) core with repeated-pair degree ≤ 2 (n = 8), and the unique Petersen-complement core (n = 10). Third, at n = 11 we give an exact three-rule local characterization of all completions of any 3-regular (cubic) core by edges of sizes 4, 5, 6—including an explicit nonsquare 4-edge example on the cyclic core—alongside the four published cubic cores and their 4-edge-colored multigraph decomposition. Parts of the results are verified in Lean.",
+      "abstract": "A clutter is a finite family of pairwise incomparable subsets (edges) of a ground set. For an integer r ≥ 1 and nonnegative integer weights w, write τ_r^(w) for the minimum w-weight of a vertex multiset hitting every edge at least r times, with τ^(w) := τ_1^(w) (omitting w when w = 1). A clutter is r-ideal if τ_r^(w) = r τ^(w) for all such w, and ideal if it is r-ideal for every r ≥ 1. In 1993, Ding proved that every minor-minimal clutter with τ_2 < 2τ either has a degenerate projective plane J_k (k ≥ 2) as a minor or obeys Lehman's core identity, and conjectured this for all r ≥ 2; in the weighted setting (logically distinct; Section 1.1), where J_k itself fails r-idealness, this asks whether every minor-minimal non-r-ideal clutter is J_k or has a Lehman core. The conjecture has been open for all r ≥ 3 for over three decades. We prove by hand that Ding's weighted conjecture holds at r = 3 for all clutters without 2-edges (width at least 3) on up to 11 vertices; width 2 remains open. First, every nondegenerate minimally non-ideal clutter of minimum edge size r is t-ideal iff t < r, no minor-minimal non-3-ideal clutter has minimum edge size ≥ 4, and every width-3 example is automatically 2-ideal. Second, every minor-minimal non-3-ideal clutter of width 3 on n ≤ 11 vertices is minimally non-ideal—with no examples for n ∈ {3, 4, 6, 9}, unique clutters b(C_5) (n = 5) and F_7 (n = 7), an (8, 3, 3, 1) core with repeated-pair degree ≤ 2 (n = 8), and the unique Petersen-complement core (n = 10). Third, at n = 11 we give an exact three-rule local characterization of all completions of any 3-regular (cubic) core by edges of sizes 4, 5, 6—including an explicit nonsquare 4-edge example on the cyclic core—alongside the four published cubic cores and their 4-edge-colored multigraph decomposition. Lean source link (when available): https://github.com/david44hello/paper_ding-clutter-3ideal-order11/tree/main/lean This work was done with the assistance of AI tools under the author's supervision and steer; the author takes full responsibility for all contents.",
       "category": "math.CO — Combinatorics",
       "discipline": "Mathematics",
-      "latest_version": "MV2",
-      "version_count": 2,
+      "latest_version": "MV3",
+      "version_count": 3,
       "first_date": "2026-12-06T18:08:03Z",
-      "latest_date": "2026-12-20T12:47:29Z",
+      "latest_date": "2026-12-30T15:35:04Z",
       "published_date": "2026-12-06",
-      "pdf_url": "https://mathpreprints.org/URVRH.SIEPR/v2.pdf",
+      "pdf_url": "https://mathpreprints.org/URVRH.SIEPR/v3.pdf",
       "versions": [
+        {
+          "orig_version": "v3",
+          "version": "MV3",
+          "earliest_utc": "2026-12-30 15:35 UTC",
+          "earliest_utc_iso": "2026-12-30T15:35:04Z",
+          "earliest_source": "Zenodo",
+          "date": "2026-12-30",
+          "pdf_url": "https://mathpreprints.org/URVRH.SIEPR/v3.pdf",
+          "lean4": true,
+          "lean4_status": "partial",
+          "lean4_url": "https://github.com/david44hello/paper_ding-clutter-3ideal-order11/tree/v3",
+          "note": "",
+          "zenodo_record_id": "25797160",
+          "zenodo_url": "https://zenodo.org/records/25797160",
+          "github_tag": "v3",
+          "github_tag_url": "https://github.com/david44hello/paper_ding-clutter-3ideal-order11/tree/v3",
+          "hexagon_status": "QUEUED",
+          "palomar_id": "",
+          "platforms": {
+            "mathfolio": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://mathpreprints.org/URVRH.SIEPR/mv3/",
+              "utc": "2026-12-30 15:35 UTC",
+              "has_pdf": true
+            },
+            "github": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://github.com/david44hello/paper_ding-clutter-3ideal-order11/tree/v3",
+              "tag": "v3",
+              "utc": ""
+            },
+            "zenodo": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://zenodo.org/records/25797160",
+              "record_id": "25797160",
+              "doi": "10.5281/zenodo.25797160",
+              "version": "v3",
+              "utc": "2026-12-30 15:35 UTC"
+            },
+            "hexagon": {
+              "present": false,
+              "status": "QUEUED",
+              "url": "https://hexagonmath.org/2612.00674",
+              "id": "2612.00674",
+              "version": "",
+              "utc": ""
+            },
+            "palomar": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "utc": ""
+            }
+          },
+          "version_slug": "mv3",
+          "authors": [
+            {
+              "name": "Dave Goel",
+              "orcid": "0009-0008-7568-1943",
+              "handle": "davegoel"
+            }
+          ],
+          "pdf_sha256": "e26063197bd4b72c113f2223c8b95c842f8a11d0d55e55530d31b4305fac6827",
+          "pdf_bytes": 751894,
+          "proofs": {
+            "has_proofs": false
+          }
+        },
         {
           "orig_version": "v2",
           "version": "MV2",
@@ -165508,10 +165817,10 @@
           "earliest_utc_iso": "2026-12-20T12:47:29Z",
           "earliest_source": "Zenodo",
           "date": "2026-12-20",
-          "pdf_url": "https://mathpreprints.org/URVRH.SIEPR/v2.pdf",
-          "lean4": true,
-          "lean4_status": "partial",
-          "lean4_url": "https://github.com/david44hello/paper_ding-clutter-3ideal-order11/tree/v2",
+          "pdf_url": "https://zenodo.org/records/25450916/files/Goel_Ding_3Ideal_Clutter_Order11_v2.pdf",
+          "lean4": false,
+          "lean4_status": "none",
+          "lean4_url": "",
           "note": "",
           "zenodo_record_id": "25450916",
           "zenodo_url": "https://zenodo.org/records/25450916",
@@ -165596,7 +165905,7 @@
           "earliest_utc_iso": "2026-12-06T18:08:03Z",
           "earliest_source": "Zenodo",
           "date": "2026-12-06",
-          "pdf_url": "https://zenodo.org/records/24900606/files/ding_clutter_3ideal_order11_v1.00_26110e3a.pdf",
+          "pdf_url": "https://mathpreprints.org/URVRH.SIEPR/v1.pdf",
           "lean4": false,
           "lean4_status": "none",
           "lean4_url": "",
@@ -165664,24 +165973,24 @@
       ],
       "mirrors": {
         "master": {
-          "version": "MV2",
+          "version": "MV3",
           "url": "https://mathfolio.org/URVRH.SIEPR",
           "status": "Master",
-          "pdf_url": "https://mathpreprints.org/URVRH.SIEPR/v2.pdf"
+          "pdf_url": "https://mathpreprints.org/URVRH.SIEPR/v3.pdf"
         },
         "zenodo": {
-          "version": "MV2",
+          "version": "MV3",
           "doi": "10.5281/zenodo.24900605",
-          "record_id": "25450916",
+          "record_id": "25797160",
           "url": "https://doi.org/10.5281/zenodo.24900605",
-          "status": "Live (MV2)"
+          "status": "Live (MV3)"
         },
         "github": {
           "repo": "david44hello/paper_ding-clutter-3ideal-order11",
-          "version": "MV2",
-          "tag": "v2",
+          "version": "MV3",
+          "tag": "v3",
           "url": "https://github.com/david44hello/paper_ding-clutter-3ideal-order11",
-          "status": "Live (MV2)"
+          "status": "Live (MV3)"
         },
         "hexagon": {
           "id": "2612.00674",
