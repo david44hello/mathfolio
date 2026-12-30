@@ -1,7 +1,7 @@
 {
   "site_name": "MathPreprints",
   "domain": "mathpreprints.org",
-  "generated_utc": "2026-12-30T08:34:59Z",
+  "generated_utc": "2026-12-30T09:05:36Z",
   "users": [
     {
       "username": "davegoel",
@@ -9,7 +9,7 @@
       "orcid": "0009-0008-7568-1943",
       "affiliation": "Independent",
       "hosting_mode": "hosted",
-      "paper_count": 675,
+      "paper_count": 676,
       "profile_path": "/u/davegoel/",
       "scholar_url": "https://scholar.google.com/citations?user=9O2t-MoAAAAJ",
       "arxiv_url": "https://arxiv.org/a/goel_d_2.html",
@@ -37,8 +37,156 @@
       "external_works": []
     }
   ],
-  "paper_count": 675,
+  "paper_count": 676,
   "papers": [
+    {
+      "master_id": "BLPQC.ZCFFV",
+      "user": "davegoel",
+      "lifecycle_state": "ACTIVE",
+      "author": "Dave Goel",
+      "authors": [
+        {
+          "name": "Dave Goel",
+          "orcid": "0009-0008-7568-1943",
+          "handle": "davegoel"
+        }
+      ],
+      "orcid": "0009-0008-7568-1943",
+      "title": "Even Perfect Lens Images and Velocity Dispersions Cannot Fix the Hubble Constant Without the Stellar Orbits",
+      "abstract": "Time delays between the images of a gravitationally lensed quasar give the Hubble constant H₀ if the mass of the lens galaxy is known. For forty years a degeneracy has stood in the way: different masses give the same images and different values of H₀. The motions of the stars in the lens are used to break it. We ask what is proved without a mass model. Even perfect images and a perfect map of the velocity dispersion leave H₀ open. We construct spherical equilibrium galaxies with positive distribution functions that agree in their stars, in their dispersion at every radius, and in all images, arcs and flux ratios, but not in H₀. In a computed example, with positivity tested numerically, twins of one ordinary galaxy reach 0.92 and 1.06 times its H₀ with orbital anisotropies of only |β| ≤ 0.22, a size found in nearby ellipticals. The two are 15 per cent apart, more than the present disagreement of eight per cent between early-Universe and local measurements. At equal distance they differ only in the dark halo and in the orbits of the stars. For every finite number of velocity moments and finitely many images there are galaxies in which some freedom in H₀ remains. What is missing is the shape of the stellar orbits. For a spherical lens in any external convergence and shear, we give an exact formula for the delay between two images away from the centre: a known multiple of the distance to the lens times the sum of two terms, an integral that contains only the image positions, the starlight and the dispersion map, and a term linear in the pressure anisotropy of the stars. No mass profile enters. If the orbits are known and the delay is not zero, the formula gives H₀ in a flat ΛCDM universe of known matter density. The formula also tells observers which stars to measure: only those outside the inner image count. If the anisotropy is known only up to a limit |β| ≤ b < 1, then, under mild conditions on the light and the map, the extreme delays among all solutions of the Jeans equation are attained, and a duality theorem bounds them to any accuracy. In a typical example with |β| ≤ 0.1 and a density that falls outward, these solutions still allow values of H₀ from about...",
+      "category": "Strong Gravitational Lensing / Observational Cosmology / Astrophysical Optics / Mathematical Physics",
+      "discipline": "Physics & Science",
+      "latest_version": "MV1",
+      "version_count": 1,
+      "first_date": "2026-12-30T09:01:44Z",
+      "latest_date": "2026-12-30T09:01:44Z",
+      "published_date": "2026-12-30",
+      "pdf_url": "",
+      "versions": [
+        {
+          "orig_version": "v1",
+          "version": "MV1",
+          "earliest_utc": "2026-12-30 09:01 UTC",
+          "earliest_utc_iso": "2026-12-30T09:01:44Z",
+          "earliest_source": "GitHub",
+          "date": "2026-12-30",
+          "pdf_url": "",
+          "lean4": false,
+          "lean4_status": "none",
+          "lean4_url": "",
+          "note": "",
+          "zenodo_record_id": "25783076",
+          "zenodo_url": "https://zenodo.org/records/25783076",
+          "github_tag": "v1",
+          "github_tag_url": "https://github.com/david44hello/paper_lensing_hubble_constant/tree/v1",
+          "hexagon_status": "NONE",
+          "palomar_id": "",
+          "platforms": {
+            "mathfolio": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://mathpreprints.org/BLPQC.ZCFFV/mv1/",
+              "utc": "2026-12-30 09:05 UTC",
+              "has_pdf": false
+            },
+            "github": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://github.com/david44hello/paper_lensing_hubble_constant/tree/v1",
+              "tag": "v1",
+              "utc": "2026-12-30 09:01 UTC"
+            },
+            "zenodo": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://zenodo.org/records/25783076",
+              "record_id": "25783076",
+              "doi": "10.5281/zenodo.25783076",
+              "version": "v1",
+              "utc": "2026-12-30 09:05 UTC"
+            },
+            "hexagon": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "version": "",
+              "utc": ""
+            },
+            "palomar": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "utc": ""
+            }
+          },
+          "version_slug": "mv1",
+          "authors": [
+            {
+              "name": "Dave Goel",
+              "orcid": "0009-0008-7568-1943",
+              "handle": "davegoel"
+            }
+          ],
+          "pdf_sha256": "",
+          "pdf_bytes": 0,
+          "proofs": {
+            "has_proofs": false
+          }
+        }
+      ],
+      "mirrors": {
+        "master": {
+          "version": "MV1",
+          "url": "https://mathfolio.org/BLPQC.ZCFFV",
+          "status": "Master"
+        },
+        "zenodo": {
+          "version": "MV1",
+          "doi": "10.5281/zenodo.25783075",
+          "record_id": "25783076",
+          "url": "https://doi.org/10.5281/zenodo.25783075",
+          "status": "Live (MV1)"
+        },
+        "github": {
+          "repo": "david44hello/paper_lensing_hubble_constant",
+          "version": "MV1",
+          "tag": "v1",
+          "url": "https://github.com/david44hello/paper_lensing_hubble_constant",
+          "status": "Live (MV1)"
+        },
+        "hexagon": {
+          "id": "",
+          "version": "",
+          "url": "",
+          "status": "Not on Hexagon"
+        },
+        "palomar": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "arxiv": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "lean4": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "summary": "",
+          "url": ""
+        },
+        "lean": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "url": ""
+        }
+      }
+    },
     {
       "master_id": "MZBKS.SNQLK",
       "user": "davegoel",
@@ -4204,7 +4352,7 @@
           "zenodo_url": "https://zenodo.org/records/25771743",
           "github_tag": "v1",
           "github_tag_url": "https://github.com/david44hello/paper_thomson_coordination_defects/tree/v1",
-          "hexagon_status": "MODERATION",
+          "hexagon_status": "LIVE",
           "palomar_id": "",
           "platforms": {
             "mathfolio": {
@@ -4231,12 +4379,12 @@
               "utc": "2026-12-30 01:28 UTC"
             },
             "hexagon": {
-              "present": false,
-              "status": "MODERATION",
-              "url": "",
-              "id": "",
+              "present": true,
+              "status": "LIVE",
+              "url": "https://hexagonmath.org/2612.12109",
+              "id": "2612.12109",
               "version": "",
-              "utc": ""
+              "utc": "2026-12-30 08:22 UTC"
             },
             "palomar": {
               "present": false,
@@ -4299,10 +4447,10 @@
           "status": "Live (MV1)"
         },
         "hexagon": {
-          "id": "",
-          "version": "",
-          "url": "",
-          "status": "Not on Hexagon"
+          "id": "2612.12109",
+          "version": "MV1",
+          "url": "https://hexagonmath.org/2612.12109",
+          "status": "Live (MV1)"
         },
         "palomar": {
           "id": "",
@@ -5516,15 +5664,15 @@
           "earliest_source": "GitHub",
           "date": "2026-12-30",
           "pdf_url": "https://mathpreprints.org/HHGZT.SPQZB/v1.pdf",
-          "lean4": false,
-          "lean4_status": "none",
-          "lean4_url": "",
+          "lean4": true,
+          "lean4_status": "verified",
+          "lean4_url": "https://github.com/david44hello/paper_exact_fluid_dynamics_boltzmann/tree/v1",
           "note": "",
           "zenodo_record_id": "25771159",
           "zenodo_url": "https://zenodo.org/records/25771159",
           "github_tag": "v1",
           "github_tag_url": "https://github.com/david44hello/paper_exact_fluid_dynamics_boltzmann/tree/v1",
-          "hexagon_status": "NONE",
+          "hexagon_status": "QUEUED",
           "palomar_id": "",
           "platforms": {
             "mathfolio": {
@@ -5552,7 +5700,7 @@
             },
             "hexagon": {
               "present": false,
-              "status": "NONE",
+              "status": "QUEUED",
               "url": "",
               "id": "",
               "version": "",
@@ -5635,17 +5783,17 @@
           "status": ""
         },
         "lean4": {
-          "status": "NONE",
-          "verified": false,
-          "label": "",
-          "summary": "",
-          "url": ""
+          "status": "VERIFIED",
+          "verified": true,
+          "label": "Lean 4",
+          "summary": "Lean 4 verified (6 checked statements)",
+          "url": "https://github.com/david44hello/paper_exact_fluid_dynamics_boltzmann/tree/main/lean"
         },
         "lean": {
-          "status": "NONE",
-          "verified": false,
-          "label": "",
-          "url": ""
+          "status": "VERIFIED",
+          "verified": true,
+          "label": "Lean 4 verified (6 checked statements)",
+          "url": "https://github.com/david44hello/paper_exact_fluid_dynamics_boltzmann/tree/main/lean"
         }
       }
     },
@@ -6013,13 +6161,13 @@
           "pdf_url": "https://mathpreprints.org/VKHDX.FMFFJ/v1.pdf",
           "lean4": true,
           "lean4_status": "partial",
-          "lean4_url": "https://github.com/david44hello/paper_billiard_algebraic_orbits/tree/v1",
+          "lean4_url": "https://github.com/david44hello/paper_billiard_algebraic_orbits/tree/main/lean",
           "note": "",
           "zenodo_record_id": "25769795",
           "zenodo_url": "https://zenodo.org/records/25769795",
           "github_tag": "v1",
           "github_tag_url": "https://github.com/david44hello/paper_billiard_algebraic_orbits/tree/v1",
-          "hexagon_status": "NONE",
+          "hexagon_status": "QUEUED",
           "palomar_id": "",
           "platforms": {
             "mathfolio": {
@@ -6047,7 +6195,7 @@
             },
             "hexagon": {
               "present": false,
-              "status": "NONE",
+              "status": "QUEUED",
               "url": "",
               "id": "",
               "version": "",
@@ -6134,13 +6282,13 @@
           "verified": false,
           "label": "Lean 4 (partial)",
           "summary": "Partial Lean 4 companion (selected steps; see paper footnote)",
-          "url": "https://github.com/david44hello/paper_billiard_algebraic_orbits"
+          "url": "https://github.com/david44hello/paper_billiard_algebraic_orbits/tree/main/lean"
         },
         "lean": {
           "status": "PARTIAL",
           "verified": false,
           "label": "Partial Lean 4 companion (selected steps; see paper footnote)",
-          "url": "https://github.com/david44hello/paper_billiard_algebraic_orbits"
+          "url": "https://github.com/david44hello/paper_billiard_algebraic_orbits/tree/main/lean"
         }
       }
     },
@@ -6836,15 +6984,15 @@
           "earliest_source": "GitHub",
           "date": "2026-12-29",
           "pdf_url": "https://mathpreprints.org/DXPWG.TPNSG/v1.pdf",
-          "lean4": false,
-          "lean4_status": "none",
-          "lean4_url": "",
+          "lean4": true,
+          "lean4_status": "verified",
+          "lean4_url": "https://github.com/david44hello/paper_twist_band_integrability/tree/v1",
           "note": "",
           "zenodo_record_id": "25770070",
           "zenodo_url": "https://zenodo.org/records/25770070",
           "github_tag": "v1",
           "github_tag_url": "https://github.com/david44hello/paper_twist_band_integrability/tree/v1",
-          "hexagon_status": "NONE",
+          "hexagon_status": "QUEUED",
           "palomar_id": "",
           "platforms": {
             "mathfolio": {
@@ -6872,7 +7020,7 @@
             },
             "hexagon": {
               "present": false,
-              "status": "NONE",
+              "status": "QUEUED",
               "url": "",
               "id": "",
               "version": "",
@@ -6955,17 +7103,17 @@
           "status": ""
         },
         "lean4": {
-          "status": "NONE",
-          "verified": false,
-          "label": "",
-          "summary": "",
-          "url": ""
+          "status": "VERIFIED",
+          "verified": true,
+          "label": "Lean 4",
+          "summary": "Lean 4 verified (6 checked statements)",
+          "url": "https://github.com/david44hello/paper_twist_band_integrability/tree/main/lean"
         },
         "lean": {
-          "status": "NONE",
-          "verified": false,
-          "label": "",
-          "url": ""
+          "status": "VERIFIED",
+          "verified": true,
+          "label": "Lean 4 verified (6 checked statements)",
+          "url": "https://github.com/david44hello/paper_twist_band_integrability/tree/main/lean"
         }
       }
     },
@@ -16447,7 +16595,7 @@
           "zenodo_url": "https://zenodo.org/records/25725045",
           "github_tag": "v1",
           "github_tag_url": "https://github.com/david44hello/paper_hadwiger_illumination_few_level_polytopes/tree/v1",
-          "hexagon_status": "MODERATION",
+          "hexagon_status": "LIVE",
           "palomar_id": "",
           "platforms": {
             "mathfolio": {
@@ -16474,12 +16622,12 @@
               "utc": "2026-12-28 18:10 UTC"
             },
             "hexagon": {
-              "present": false,
-              "status": "MODERATION",
-              "url": "",
-              "id": "",
+              "present": true,
+              "status": "LIVE",
+              "url": "https://hexagonmath.org/2612.12096",
+              "id": "2612.12096",
               "version": "",
-              "utc": ""
+              "utc": "2026-12-30 07:57 UTC"
             },
             "palomar": {
               "present": false,
@@ -16542,10 +16690,10 @@
           "status": "Live (MV1)"
         },
         "hexagon": {
-          "id": "",
-          "version": "",
-          "url": "",
-          "status": "Not on Hexagon"
+          "id": "2612.12096",
+          "version": "MV1",
+          "url": "https://hexagonmath.org/2612.12096",
+          "status": "Live (MV1)"
         },
         "palomar": {
           "id": "",
@@ -19109,7 +19257,7 @@
           "zenodo_url": "https://zenodo.org/records/25696097",
           "github_tag": "v1",
           "github_tag_url": "https://github.com/david44hello/paper_block_maxima_cube_slicing/tree/v1",
-          "hexagon_status": "MODERATION",
+          "hexagon_status": "LIVE",
           "palomar_id": "",
           "platforms": {
             "mathfolio": {
@@ -19136,12 +19284,12 @@
               "utc": "2026-12-27 19:50 UTC"
             },
             "hexagon": {
-              "present": false,
-              "status": "MODERATION",
-              "url": "",
-              "id": "",
+              "present": true,
+              "status": "LIVE",
+              "url": "https://hexagonmath.org/2612.12066",
+              "id": "2612.12066",
               "version": "",
-              "utc": ""
+              "utc": "2026-12-30 07:07 UTC"
             },
             "palomar": {
               "present": false,
@@ -19204,10 +19352,10 @@
           "status": "Live (MV1)"
         },
         "hexagon": {
-          "id": "",
-          "version": "",
-          "url": "",
-          "status": "Not on Hexagon"
+          "id": "2612.12066",
+          "version": "MV1",
+          "url": "https://hexagonmath.org/2612.12066",
+          "status": "Live (MV1)"
         },
         "palomar": {
           "id": "",
@@ -19439,7 +19587,7 @@
           "zenodo_url": "https://zenodo.org/records/25694141",
           "github_tag": "v1",
           "github_tag_url": "https://github.com/david44hello/paper_graphical_zonotopes_girth_triangles/tree/v1",
-          "hexagon_status": "MODERATION",
+          "hexagon_status": "LIVE",
           "palomar_id": "",
           "platforms": {
             "mathfolio": {
@@ -19466,12 +19614,12 @@
               "utc": "2026-12-27 18:30 UTC"
             },
             "hexagon": {
-              "present": false,
-              "status": "MODERATION",
-              "url": "",
-              "id": "",
+              "present": true,
+              "status": "LIVE",
+              "url": "https://hexagonmath.org/2612.12057",
+              "id": "2612.12057",
               "version": "",
-              "utc": ""
+              "utc": "2026-12-30 06:42 UTC"
             },
             "palomar": {
               "present": false,
@@ -19534,10 +19682,10 @@
           "status": "Live (MV1)"
         },
         "hexagon": {
-          "id": "",
-          "version": "",
-          "url": "",
-          "status": "Not on Hexagon"
+          "id": "2612.12057",
+          "version": "MV1",
+          "url": "https://hexagonmath.org/2612.12057",
+          "status": "Live (MV1)"
         },
         "palomar": {
           "id": "",
@@ -24015,7 +24163,7 @@
           "zenodo_url": "https://zenodo.org/records/25707035",
           "github_tag": "v2",
           "github_tag_url": "https://github.com/david44hello/paper_parallel_box_ellipsoid_sections_slicing/tree/v2",
-          "hexagon_status": "QUEUED",
+          "hexagon_status": "MODERATION",
           "palomar_id": "",
           "platforms": {
             "mathfolio": {
@@ -24043,7 +24191,7 @@
             },
             "hexagon": {
               "present": false,
-              "status": "QUEUED",
+              "status": "MODERATION",
               "url": "",
               "id": "",
               "version": "",
@@ -25115,7 +25263,7 @@
           "zenodo_url": "https://zenodo.org/records/25702769",
           "github_tag": "v2",
           "github_tag_url": "https://github.com/david44hello/paper_sharp_order_concentration_vertical_projections/tree/v2",
-          "hexagon_status": "MODERATION",
+          "hexagon_status": "LIVE",
           "palomar_id": "",
           "platforms": {
             "mathfolio": {
@@ -25142,12 +25290,12 @@
               "utc": "2026-12-28 02:25 UTC"
             },
             "hexagon": {
-              "present": false,
-              "status": "MODERATION",
-              "url": "",
-              "id": "",
+              "present": true,
+              "status": "LIVE",
+              "url": "https://hexagonmath.org/2612.12079",
+              "id": "2612.12079",
               "version": "",
-              "utc": ""
+              "utc": "2026-12-30 07:32 UTC"
             },
             "palomar": {
               "present": false,
@@ -25298,10 +25446,10 @@
           "status": "Live (MV2)"
         },
         "hexagon": {
-          "id": "",
-          "version": "",
-          "url": "",
-          "status": "Not on Hexagon"
+          "id": "2612.12079",
+          "version": "MV2",
+          "url": "https://hexagonmath.org/2612.12079",
+          "status": "Live (MV2)"
         },
         "palomar": {
           "id": "",
