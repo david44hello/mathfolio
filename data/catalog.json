@@ -1,7 +1,7 @@
 {
   "site_name": "MathPreprints",
   "domain": "mathpreprints.org",
-  "generated_utc": "2026-12-30T22:46:33Z",
+  "generated_utc": "2026-12-30T23:15:04Z",
   "users": [
     {
       "username": "davegoel",
@@ -9,7 +9,7 @@
       "orcid": "0009-0008-7568-1943",
       "affiliation": "Independent",
       "hosting_mode": "hosted",
-      "paper_count": 691,
+      "paper_count": 697,
       "profile_path": "/u/davegoel/",
       "scholar_url": "https://scholar.google.com/citations?user=9O2t-MoAAAAJ",
       "arxiv_url": "https://arxiv.org/a/goel_d_2.html",
@@ -37,8 +37,918 @@
       "external_works": []
     }
   ],
-  "paper_count": 691,
+  "paper_count": 697,
   "papers": [
+    {
+      "master_id": "TBLCL.ZGMQB",
+      "user": "davegoel",
+      "lifecycle_state": "ACTIVE",
+      "author": "Dave Goel",
+      "authors": [
+        {
+          "name": "Dave Goel",
+          "orcid": "0009-0008-7568-1943",
+          "handle": "davegoel"
+        }
+      ],
+      "orcid": "0009-0008-7568-1943",
+      "title": "If the Burns–Katok (1985) Conjecture Fails, the Natural Measures of Its Failure Agree up to Constants",
+      "abstract": "Burns and Katok conjectured in 1985 that the lengths of the closed geodesics, marked by their free homotopy classes, determine a closed negatively curved manifold up to isometry. We study what a counterexample in dimension at least four would have to look like, given only common bounds on the sectional curvatures. We prove that four measures of its failure to be an isometry agree up to constant factors: the infimum of the mean stretch of maps in the given homotopy class minus one, the mean excess of the angular Jacobian of the conjugacy between the geodesic flows, the excess over one of D'Ambrosio's mean product of inverse square roots of the focal speeds, and the fraction of base points with large projected diameter, which means that the conjugacy spreads the unit sphere at this point over a set of large diameter. We prove further that focal speeds would occur that differ from one by a definite amount in both directions, and that a natural operator comparing the two geodesic flows would stay at a definite distance from the compact operators. The constants depend only on the dimension and the curvature bounds. No bound on volume, diameter, injectivity radius or derivatives of curvature is needed. We also prove that each of several one-sided comparisons, added to the equality of lengths, forces an isometry. One of them compares the least total length of four loops with a common base point, taken from a single conjugacy class. Another compares the distances between lifts of closed geodesics and their translates by one fixed element. If both curvatures are at most −1, a small integral of the scalar curvature deficit of one manifold over every unit ball of its universal cover suffices as well. Whether a counterexample exists remains open. This work was done with the assistance of AI tools under the author's supervision and steer; the author takes full responsibility for all contents.",
+      "category": "Mathematics",
+      "discipline": "Mathematics",
+      "latest_version": "MV1",
+      "version_count": 1,
+      "first_date": "2026-12-30T23:05:46Z",
+      "latest_date": "2026-12-30T23:05:46Z",
+      "published_date": "2026-12-30",
+      "pdf_url": "https://mathpreprints.org/TBLCL.ZGMQB/v1.pdf",
+      "versions": [
+        {
+          "orig_version": "v1",
+          "version": "MV1",
+          "earliest_utc": "2026-12-30 23:05 UTC",
+          "earliest_utc_iso": "2026-12-30T23:05:46Z",
+          "earliest_source": "GitHub",
+          "date": "2026-12-30",
+          "pdf_url": "https://mathpreprints.org/TBLCL.ZGMQB/v1.pdf",
+          "lean4": false,
+          "lean4_status": "none",
+          "lean4_url": "",
+          "note": "",
+          "zenodo_record_id": "25811285",
+          "zenodo_url": "https://zenodo.org/records/25811285",
+          "github_tag": "v1",
+          "github_tag_url": "https://github.com/david44hello/paper_marked_length_failure_measures/tree/v1",
+          "hexagon_status": "NONE",
+          "palomar_id": "",
+          "platforms": {
+            "mathfolio": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://mathpreprints.org/TBLCL.ZGMQB/mv1/",
+              "utc": "2026-12-30 23:14 UTC",
+              "has_pdf": true
+            },
+            "github": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://github.com/david44hello/paper_marked_length_failure_measures/tree/v1",
+              "tag": "v1",
+              "utc": "2026-12-30 23:05 UTC"
+            },
+            "zenodo": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://zenodo.org/records/25811285",
+              "record_id": "25811285",
+              "doi": "10.5281/zenodo.25811285",
+              "version": "v1",
+              "utc": "2026-12-30 23:10 UTC"
+            },
+            "hexagon": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "version": "",
+              "utc": ""
+            },
+            "palomar": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "utc": ""
+            }
+          },
+          "version_slug": "mv1",
+          "authors": [
+            {
+              "name": "Dave Goel",
+              "orcid": "0009-0008-7568-1943",
+              "handle": "davegoel"
+            }
+          ],
+          "pdf_sha256": "c8de54ee041330f08c862cdd6ae277e148f82dfee5896e342a4538ddeeabca00",
+          "pdf_bytes": 2611701,
+          "proofs": {
+            "has_proofs": true,
+            "sha256sums_url": "https://mathpreprints.org/TBLCL.ZGMQB/proofs/v1/SHA256SUMS.txt",
+            "tsr_url": "https://mathpreprints.org/TBLCL.ZGMQB/proofs/v1/marked_length_failure_measures_v1.pdf.tsr",
+            "tsr_sums_url": "https://mathpreprints.org/TBLCL.ZGMQB/proofs/v1/SHA256SUMS.txt.tsr",
+            "ots_url": "https://mathpreprints.org/TBLCL.ZGMQB/proofs/v1/marked_length_failure_measures_v1.pdf.ots",
+            "ots_sums_url": "https://mathpreprints.org/TBLCL.ZGMQB/proofs/v1/SHA256SUMS.txt.ots",
+            "proof_doc_url": "https://mathpreprints.org/TBLCL.ZGMQB/proofs/v1/TIMESTAMP_PROOF.md",
+            "github_timestamps_url": "https://github.com/david44hello/paper_marked_length_failure_measures/tree/main/timestamps/v1",
+            "files": [
+              "SHA256SUMS.txt",
+              "SHA256SUMS.txt.ots",
+              "SHA256SUMS.txt.tsr",
+              "TIMESTAMP_PROOF.md",
+              "TIMESTAMP_PROOF.txt",
+              "marked_length_failure_measures_v1.pdf.ots",
+              "marked_length_failure_measures_v1.pdf.tsr"
+            ]
+          }
+        }
+      ],
+      "mirrors": {
+        "master": {
+          "version": "MV1",
+          "url": "https://mathfolio.org/TBLCL.ZGMQB",
+          "status": "Master",
+          "pdf_url": "https://mathpreprints.org/TBLCL.ZGMQB/v1.pdf"
+        },
+        "zenodo": {
+          "version": "MV1",
+          "doi": "10.5281/zenodo.25811283",
+          "record_id": "25811285",
+          "url": "https://doi.org/10.5281/zenodo.25811283",
+          "status": "Live (MV1)"
+        },
+        "github": {
+          "repo": "david44hello/paper_marked_length_failure_measures",
+          "version": "MV1",
+          "tag": "v1",
+          "url": "https://github.com/david44hello/paper_marked_length_failure_measures",
+          "status": "Live (MV1)"
+        },
+        "hexagon": {
+          "id": "",
+          "version": "",
+          "url": "",
+          "status": "Not on Hexagon"
+        },
+        "palomar": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "arxiv": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "lean4": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "summary": "",
+          "url": ""
+        },
+        "lean": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "url": ""
+        }
+      }
+    },
+    {
+      "master_id": "CPTDT.RHKFP",
+      "user": "davegoel",
+      "lifecycle_state": "ACTIVE",
+      "author": "Dave Goel",
+      "authors": [
+        {
+          "name": "Dave Goel",
+          "orcid": "0009-0008-7568-1943",
+          "handle": "davegoel"
+        }
+      ],
+      "orcid": "0009-0008-7568-1943",
+      "title": "Jumps Are Rare in Multiple Ergodic Averages of Commuting Maps: On Average at Most a Power of log log N",
+      "abstract": "Let S₁,…,Sₖ be commuting measure-preserving maps of a probability space, and let f₁,…,fₖ be functions bounded by one. We study how often the averages A_N(x) = N⁻¹∑_(n = 1)^N f₁(S₁ⁿx) ⋯ fₖ(Sₖⁿx) change by more than a fixed ε, when the times of the changes may depend on the starting point x. For every k ≥ 3 we prove that every fixed moment of the number of disjoint changes up to time H is at most a constant times a power of 1+log log(4H), whereas the elementary bound has order log H. For k = 3 the expected number is O(L⁴ log(2L)) with L = 1+log log(4H). For two maps and all times together, the L^q norm of the number of changes is at most Cε⁻² log²(2/ε) q⁴ log(2q) for all 0 < ε ≤ 1 and 1 ≤ q < ∞, with an absolute constant C. For k ≥ 3 and fᵢ ∈ L^(pᵢ) with 1 < pᵢ < ∞ and ∑ᵢ 1/pᵢ = 1/u < 1, we bound the r-variation of N ↦ A_N in the norm of L^u for every r > max(u,2ᵏ⁻¹,2ᵏ⁻²u/(u−1)). For invertible maps we prove almost sure convergence to zero with finite quadratic variation whenever the squares of the products of the finite box norms of two of the functions are summable over dyadic lengths, even if both individual series diverge. For products A₁ ⋯ Aₙ of commuting reversible Markov operators that change from step to step, with spectra uniformly away from −1, we prove almost sure convergence and maximal, variation and jump bounds. Almost sure convergence of A_N for three or more general commuting maps remains open. This work was done with the assistance of AI tools under the author's supervision and steer; the author takes full responsibility for all contents.",
+      "category": "Mathematics",
+      "discipline": "Mathematics",
+      "latest_version": "MV1",
+      "version_count": 1,
+      "first_date": "2026-12-30T23:04:01Z",
+      "latest_date": "2026-12-30T23:04:01Z",
+      "published_date": "2026-12-30",
+      "pdf_url": "https://mathpreprints.org/CPTDT.RHKFP/v1.pdf",
+      "versions": [
+        {
+          "orig_version": "v1",
+          "version": "MV1",
+          "earliest_utc": "2026-12-30 23:04 UTC",
+          "earliest_utc_iso": "2026-12-30T23:04:01Z",
+          "earliest_source": "GitHub",
+          "date": "2026-12-30",
+          "pdf_url": "https://mathpreprints.org/CPTDT.RHKFP/v1.pdf",
+          "lean4": false,
+          "lean4_status": "none",
+          "lean4_url": "",
+          "note": "",
+          "zenodo_record_id": "25811135",
+          "zenodo_url": "https://zenodo.org/records/25811135",
+          "github_tag": "v1",
+          "github_tag_url": "https://github.com/david44hello/paper_jumps_multiple_ergodic_averages/tree/v1",
+          "hexagon_status": "NONE",
+          "palomar_id": "",
+          "platforms": {
+            "mathfolio": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://mathpreprints.org/CPTDT.RHKFP/mv1/",
+              "utc": "2026-12-30 23:14 UTC",
+              "has_pdf": true
+            },
+            "github": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://github.com/david44hello/paper_jumps_multiple_ergodic_averages/tree/v1",
+              "tag": "v1",
+              "utc": "2026-12-30 23:04 UTC"
+            },
+            "zenodo": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://zenodo.org/records/25811135",
+              "record_id": "25811135",
+              "doi": "10.5281/zenodo.25811135",
+              "version": "v1",
+              "utc": "2026-12-30 23:10 UTC"
+            },
+            "hexagon": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "version": "",
+              "utc": ""
+            },
+            "palomar": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "utc": ""
+            }
+          },
+          "version_slug": "mv1",
+          "authors": [
+            {
+              "name": "Dave Goel",
+              "orcid": "0009-0008-7568-1943",
+              "handle": "davegoel"
+            }
+          ],
+          "pdf_sha256": "4b897f5cbe23cc7a0fe7b5073d898175cc857df5785994fafab66317c02e796f",
+          "pdf_bytes": 1044798,
+          "proofs": {
+            "has_proofs": false
+          }
+        }
+      ],
+      "mirrors": {
+        "master": {
+          "version": "MV1",
+          "url": "https://mathfolio.org/CPTDT.RHKFP",
+          "status": "Master",
+          "pdf_url": "https://mathpreprints.org/CPTDT.RHKFP/v1.pdf"
+        },
+        "zenodo": {
+          "version": "MV1",
+          "doi": "10.5281/zenodo.25811134",
+          "record_id": "25811135",
+          "url": "https://doi.org/10.5281/zenodo.25811134",
+          "status": "Live (MV1)"
+        },
+        "github": {
+          "repo": "david44hello/paper_jumps_multiple_ergodic_averages",
+          "version": "MV1",
+          "tag": "v1",
+          "url": "https://github.com/david44hello/paper_jumps_multiple_ergodic_averages",
+          "status": "Live (MV1)"
+        },
+        "hexagon": {
+          "id": "",
+          "version": "",
+          "url": "",
+          "status": "Not on Hexagon"
+        },
+        "palomar": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "arxiv": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "lean4": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "summary": "",
+          "url": ""
+        },
+        "lean": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "url": ""
+        }
+      }
+    },
+    {
+      "master_id": "MVFFW.BNQDQ",
+      "user": "davegoel",
+      "lifecycle_state": "ACTIVE",
+      "author": "Dave Goel",
+      "authors": [
+        {
+          "name": "Dave Goel",
+          "orcid": "0009-0008-7568-1943",
+          "handle": "davegoel"
+        }
+      ],
+      "orcid": "0009-0008-7568-1943",
+      "title": "The Burns–Katok (1985) Conjecture Holds for All but Countably Many Metrics in Explicit Families",
+      "abstract": "Burns and Katok conjectured in 1985 that a closed negatively curved manifold is determined up to isometry by the lengths of its closed geodesics, marked by their free homotopy classes. The conjecture is open in dimension n ≥ 4, and we prove three kinds of partial results in these dimensions. First, suppose that a metric is known on one side of a hypersurface. We recover it near a point of the hypersurface, up to an isometry that fixes the known side, from the distances between nearby points of the known side. It suffices that the second fundamental form on the unknown side is positive definite on a tangent two-plane, and we use geodesics near the whole unit circle in that plane. In the other directions the hypersurface may be concave. As a consequence, the distances between the points of an open subset determine a complete simply connected manifold of pinched negative curvature among all complete manifolds of the same dimension, provided that the complement is small at infinity. Second, through every negatively curved metric we construct explicit families with any finite number of parameters in which all but at most countably many metrics are determined by their marked lengths. After a correction by the implicit function theorem they can also preserve the scalar curvature function and all marked lengths up to a given bound. For a compact smooth family of negatively curved metrics, a conformal change by one generic small function supported near finitely many points makes all of them rigid at once. Third, consider a length-preserving marking between two real analytic metrics that is not induced by an isometry. A space of divergence-free variations of one metric, all of frequency at most R and all matched up to a fixed factor by variations of the other metric, has dimension at most CR^(n−ε). Without the matching condition the dimension is of order Rⁿ. This work was done with the assistance of AI tools under the author's supervision and steer; the author takes full responsibility for all contents.",
+      "category": "Mathematics",
+      "discipline": "Mathematics",
+      "latest_version": "MV1",
+      "version_count": 1,
+      "first_date": "2026-12-30T23:00:23Z",
+      "latest_date": "2026-12-30T23:00:23Z",
+      "published_date": "2026-12-30",
+      "pdf_url": "https://mathpreprints.org/MVFFW.BNQDQ/v1.pdf",
+      "versions": [
+        {
+          "orig_version": "v1",
+          "version": "MV1",
+          "earliest_utc": "2026-12-30 23:00 UTC",
+          "earliest_utc_iso": "2026-12-30T23:00:23Z",
+          "earliest_source": "GitHub",
+          "date": "2026-12-30",
+          "pdf_url": "https://mathpreprints.org/MVFFW.BNQDQ/v1.pdf",
+          "lean4": false,
+          "lean4_status": "none",
+          "lean4_url": "",
+          "note": "",
+          "zenodo_record_id": "25811093",
+          "zenodo_url": "https://zenodo.org/records/25811093",
+          "github_tag": "v1",
+          "github_tag_url": "https://github.com/david44hello/paper_marked_length_local_recovery/tree/v1",
+          "hexagon_status": "NONE",
+          "palomar_id": "",
+          "platforms": {
+            "mathfolio": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://mathpreprints.org/MVFFW.BNQDQ/mv1/",
+              "utc": "2026-12-30 23:14 UTC",
+              "has_pdf": true
+            },
+            "github": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://github.com/david44hello/paper_marked_length_local_recovery/tree/v1",
+              "tag": "v1",
+              "utc": "2026-12-30 23:00 UTC"
+            },
+            "zenodo": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://zenodo.org/records/25811093",
+              "record_id": "25811093",
+              "doi": "10.5281/zenodo.25811093",
+              "version": "v1",
+              "utc": "2026-12-30 23:05 UTC"
+            },
+            "hexagon": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "version": "",
+              "utc": ""
+            },
+            "palomar": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "utc": ""
+            }
+          },
+          "version_slug": "mv1",
+          "authors": [
+            {
+              "name": "Dave Goel",
+              "orcid": "0009-0008-7568-1943",
+              "handle": "davegoel"
+            }
+          ],
+          "pdf_sha256": "02bf98498f1c8761f94ca7e9129f78239d63a788e8e2101ee9f145ca36695a56",
+          "pdf_bytes": 927900,
+          "proofs": {
+            "has_proofs": false
+          }
+        }
+      ],
+      "mirrors": {
+        "master": {
+          "version": "MV1",
+          "url": "https://mathfolio.org/MVFFW.BNQDQ",
+          "status": "Master",
+          "pdf_url": "https://mathpreprints.org/MVFFW.BNQDQ/v1.pdf"
+        },
+        "zenodo": {
+          "version": "MV1",
+          "doi": "10.5281/zenodo.25811092",
+          "record_id": "25811093",
+          "url": "https://doi.org/10.5281/zenodo.25811092",
+          "status": "Live (MV1)"
+        },
+        "github": {
+          "repo": "david44hello/paper_marked_length_local_recovery",
+          "version": "MV1",
+          "tag": "v1",
+          "url": "https://github.com/david44hello/paper_marked_length_local_recovery",
+          "status": "Live (MV1)"
+        },
+        "hexagon": {
+          "id": "",
+          "version": "",
+          "url": "",
+          "status": "Not on Hexagon"
+        },
+        "palomar": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "arxiv": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "lean4": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "summary": "",
+          "url": ""
+        },
+        "lean": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "url": ""
+        }
+      }
+    },
+    {
+      "master_id": "PTBJG.GMJDD",
+      "user": "davegoel",
+      "lifecycle_state": "ACTIVE",
+      "author": "Dave Goel",
+      "authors": [
+        {
+          "name": "Dave Goel",
+          "orcid": "0009-0008-7568-1943",
+          "handle": "davegoel"
+        }
+      ],
+      "orcid": "0009-0008-7568-1943",
+      "title": "A Single Gaussian Observation Can Force Multiple Ergodic Averages to Zero Almost Everywhere, Whatever the Other Functions Are",
+      "abstract": "We study pointwise ergodic averages of products along commuting measure-preserving maps in which one function comes from a Gaussian system. First we determine exactly when such a function forces cancellation. For a weakly mixing Gaussian automorphism, the averages of a centered integrable real observation tend to zero almost surely against every prescribed bounded sequence of weights if and only if, for every fixed C, its conditional means on the Gaussian factors carried by at most C log log L frequency arcs of length 1/L tend to zero in L¹ uniformly. One sign sequence makes the averages oscillate almost surely for every observation that fails this test, with a null set that may depend on the observation. We extend the criterion to products along commuting Gaussian maps that are weakly mixing together with their pairwise ratios. Without weights, for any number of maps, the exact obstruction on compatible Gaussian extensions is the algebra generated by the first chaos eigenvectors of the time map and of its ratios to the other maps. Then we let the other functions be arbitrary bounded functions on an arbitrary commuting extension. For triples with one Gaussian and two arbitrary functions we prove almost sure convergence when time is weakly mixing and the two ratios have spectral mass at most a constant times (log log(1/ℓ))^(−b) on arcs of length ℓ, for some b > 3. With prescribed weights, finite conditional double logarithmic energy of the time frequency given the two ratio frequencies suffices when these are atomless and their difference has a density, and the double logarithm cannot be replaced by a function of smaller order. For three or more maps we give conditional energy criteria, and a sufficient criterion of conditional weak mixing along one ratio that is not restricted to Gaussian systems. We also treat Poisson factors, random fields with finite dependence and independent time slices. Pointwise convergence for arbitrary commuting triples remains open. This work was done with the assistance of AI tools under the author's supervision and steer; the author takes full responsibility for all contents.",
+      "category": "Mathematics",
+      "discipline": "Mathematics",
+      "latest_version": "MV1",
+      "version_count": 1,
+      "first_date": "2026-12-30T22:56:30Z",
+      "latest_date": "2026-12-30T22:56:30Z",
+      "published_date": "2026-12-30",
+      "pdf_url": "https://mathpreprints.org/PTBJG.GMJDD/v1.pdf",
+      "versions": [
+        {
+          "orig_version": "v1",
+          "version": "MV1",
+          "earliest_utc": "2026-12-30 22:56 UTC",
+          "earliest_utc_iso": "2026-12-30T22:56:30Z",
+          "earliest_source": "GitHub",
+          "date": "2026-12-30",
+          "pdf_url": "https://mathpreprints.org/PTBJG.GMJDD/v1.pdf",
+          "lean4": false,
+          "lean4_status": "none",
+          "lean4_url": "",
+          "note": "",
+          "zenodo_record_id": "25811221",
+          "zenodo_url": "https://zenodo.org/records/25811221",
+          "github_tag": "v1",
+          "github_tag_url": "https://github.com/david44hello/paper_gaussian_factor_ergodic_averages/tree/v1",
+          "hexagon_status": "NONE",
+          "palomar_id": "",
+          "platforms": {
+            "mathfolio": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://mathpreprints.org/PTBJG.GMJDD/mv1/",
+              "utc": "2026-12-30 23:14 UTC",
+              "has_pdf": true
+            },
+            "github": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://github.com/david44hello/paper_gaussian_factor_ergodic_averages/tree/v1",
+              "tag": "v1",
+              "utc": "2026-12-30 22:56 UTC"
+            },
+            "zenodo": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://zenodo.org/records/25811221",
+              "record_id": "25811221",
+              "doi": "10.5281/zenodo.25811221",
+              "version": "v1",
+              "utc": "2026-12-30 23:00 UTC"
+            },
+            "hexagon": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "version": "",
+              "utc": ""
+            },
+            "palomar": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "utc": ""
+            }
+          },
+          "version_slug": "mv1",
+          "authors": [
+            {
+              "name": "Dave Goel",
+              "orcid": "0009-0008-7568-1943",
+              "handle": "davegoel"
+            }
+          ],
+          "pdf_sha256": "ce12d9b4efe0bd39d5bc6d256177f0ad69c72cc46fee9d8d106cffb5418abc69",
+          "pdf_bytes": 1552170,
+          "proofs": {
+            "has_proofs": false
+          }
+        }
+      ],
+      "mirrors": {
+        "master": {
+          "version": "MV1",
+          "url": "https://mathfolio.org/PTBJG.GMJDD",
+          "status": "Master",
+          "pdf_url": "https://mathpreprints.org/PTBJG.GMJDD/v1.pdf"
+        },
+        "zenodo": {
+          "version": "MV1",
+          "doi": "10.5281/zenodo.25811220",
+          "record_id": "25811221",
+          "url": "https://doi.org/10.5281/zenodo.25811220",
+          "status": "Live (MV1)"
+        },
+        "github": {
+          "repo": "david44hello/paper_gaussian_factor_ergodic_averages",
+          "version": "MV1",
+          "tag": "v1",
+          "url": "https://github.com/david44hello/paper_gaussian_factor_ergodic_averages",
+          "status": "Live (MV1)"
+        },
+        "hexagon": {
+          "id": "",
+          "version": "",
+          "url": "",
+          "status": "Not on Hexagon"
+        },
+        "palomar": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "arxiv": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "lean4": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "summary": "",
+          "url": ""
+        },
+        "lean": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "url": ""
+        }
+      }
+    },
+    {
+      "master_id": "VRTBV.WMZDX",
+      "user": "davegoel",
+      "lifecycle_state": "ACTIVE",
+      "author": "Dave Goel",
+      "authors": [
+        {
+          "name": "Dave Goel",
+          "orcid": "0009-0008-7568-1943",
+          "handle": "davegoel"
+        }
+      ],
+      "orcid": "0009-0008-7568-1943",
+      "title": "Commuting Ergodic Averages Can First Diverge Pointwise Only If Exponentially Rare Patterns Appear Far Too Often",
+      "abstract": "For three or more commuting measure preserving transformations it is open whether multiple ergodic averages of bounded functions converge almost everywhere. We describe what a first failure has to look like, assuming convergence for one map fewer, as is known for triples. At almost every starting point the limiting laws of the orbit tuples have total variation diameter equal to the supremum p of their singular masses relative to one canonical limit. We show that p is the limiting upper frequency of finite patterns whose sections in every slot are exponentially rare when the other slots are fixed, and that one sequence of disjoint invariant events, chosen independently of the starting point, asymptotically carries the mass p. Consequently convergence holds on a system if and only if the limiting laws obtained at measurably chosen lengths, averaged over the starting point, are uniformly countably additive on the invariant events. A failure also forces divergence of averages built from two sets of time offsets with equal power sums through any prescribed degree. Suppose that a failure occurs for an ergodic action, and that for each map the chance of identifying a displacement of the starting point from any fixed number of samples of a limiting law, not all canonical, tends to zero as the range of displacements grows. Then the set of limiting laws generates a factor of zero entropy for each map, and it is almost surely constant if one of the maps is mildly mixing. Adjoining a circle rotation preserves p and makes the displacements identifiable from a known starting point, as far as the mass p allows, so the general problem reduces to that case. We also construct codes on the original space which generate it over a factor and whose values along sparse times are conditionally independent, and we find the sharp condition on pairwise errors in a spectral strong law of large numbers. We do not decide almost everywhere convergence for three or more maps. This work was done with the assistance of AI tools under the author's supervision and steer; the author takes full responsibility for all contents.",
+      "category": "Mathematics",
+      "discipline": "Mathematics",
+      "latest_version": "MV1",
+      "version_count": 1,
+      "first_date": "2026-12-30T22:54:30Z",
+      "latest_date": "2026-12-30T22:54:30Z",
+      "published_date": "2026-12-30",
+      "pdf_url": "https://mathpreprints.org/VRTBV.WMZDX/v1.pdf",
+      "versions": [
+        {
+          "orig_version": "v1",
+          "version": "MV1",
+          "earliest_utc": "2026-12-30 22:54 UTC",
+          "earliest_utc_iso": "2026-12-30T22:54:30Z",
+          "earliest_source": "GitHub",
+          "date": "2026-12-30",
+          "pdf_url": "https://mathpreprints.org/VRTBV.WMZDX/v1.pdf",
+          "lean4": false,
+          "lean4_status": "none",
+          "lean4_url": "",
+          "note": "",
+          "zenodo_record_id": "25811235",
+          "zenodo_url": "https://zenodo.org/records/25811235",
+          "github_tag": "v1",
+          "github_tag_url": "https://github.com/david44hello/paper_first_failure_commuting_ergodic_averages/tree/v1",
+          "hexagon_status": "NONE",
+          "palomar_id": "",
+          "platforms": {
+            "mathfolio": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://mathpreprints.org/VRTBV.WMZDX/mv1/",
+              "utc": "2026-12-30 23:14 UTC",
+              "has_pdf": true
+            },
+            "github": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://github.com/david44hello/paper_first_failure_commuting_ergodic_averages/tree/v1",
+              "tag": "v1",
+              "utc": "2026-12-30 22:54 UTC"
+            },
+            "zenodo": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://zenodo.org/records/25811235",
+              "record_id": "25811235",
+              "doi": "10.5281/zenodo.25811235",
+              "version": "v1",
+              "utc": "2026-12-30 23:00 UTC"
+            },
+            "hexagon": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "version": "",
+              "utc": ""
+            },
+            "palomar": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "utc": ""
+            }
+          },
+          "version_slug": "mv1",
+          "authors": [
+            {
+              "name": "Dave Goel",
+              "orcid": "0009-0008-7568-1943",
+              "handle": "davegoel"
+            }
+          ],
+          "pdf_sha256": "38d1a2dc6da2c5d4c0b2fc677e3173758f04ebb57c0983b4b036229d476f9eaa",
+          "pdf_bytes": 1581878,
+          "proofs": {
+            "has_proofs": false
+          }
+        }
+      ],
+      "mirrors": {
+        "master": {
+          "version": "MV1",
+          "url": "https://mathfolio.org/VRTBV.WMZDX",
+          "status": "Master",
+          "pdf_url": "https://mathpreprints.org/VRTBV.WMZDX/v1.pdf"
+        },
+        "zenodo": {
+          "version": "MV1",
+          "doi": "10.5281/zenodo.25811234",
+          "record_id": "25811235",
+          "url": "https://doi.org/10.5281/zenodo.25811234",
+          "status": "Live (MV1)"
+        },
+        "github": {
+          "repo": "david44hello/paper_first_failure_commuting_ergodic_averages",
+          "version": "MV1",
+          "tag": "v1",
+          "url": "https://github.com/david44hello/paper_first_failure_commuting_ergodic_averages",
+          "status": "Live (MV1)"
+        },
+        "hexagon": {
+          "id": "",
+          "version": "",
+          "url": "",
+          "status": "Not on Hexagon"
+        },
+        "palomar": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "arxiv": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "lean4": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "summary": "",
+          "url": ""
+        },
+        "lean": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "url": ""
+        }
+      }
+    },
+    {
+      "master_id": "RPJWZ.MCQTS",
+      "user": "davegoel",
+      "lifecycle_state": "ACTIVE",
+      "author": "Dave Goel",
+      "authors": [
+        {
+          "name": "Dave Goel",
+          "orcid": "0009-0008-7568-1943",
+          "handle": "davegoel"
+        }
+      ],
+      "orcid": "0009-0008-7568-1943",
+      "title": "Random Signs Independent on Every Hyperplane Decide Whether Commuting Multiple Ergodic Averages Converge Pointwise",
+      "abstract": "Do the averages of f₁(T₁ⁿx) ⋯ fₖ(Tₖⁿx) over 1 ≤ n ≤ N converge for almost every x, for all commuting invertible measure-preserving transformations T₁,…,Tₖ and all bounded functions? For two maps the answer is yes by recent work. For k ≥ 3 the question is open, and we reduce it to one function with values ±1 that is used in every slot. Its values along the orbits may be assumed to form a random sign field on ℤᵏ that is free and ergodic, has any prescribed entropy per site below log 2, and is independent and fair on every proper affine hyperplane and on every set of at most 2k−1 sites. On sets of 2k sites only pairs of corners with a common starting point can be dependent, and without this dependence the averages would tend to zero. We also study the distance between a pair of observations and its translates in time, after the best change of phases that leaves the averages unchanged. If the joint distance for a block of k−1 slots is arbitrarily small on sets of times of positive density, the averages converge. We find the sharp lower bounds for the pair distances in terms of entropy, and for the sign fields above the pair distances at all nonzero times have the largest possible value one. When the ratios of the maps are weakly mixing and the functions have bounded spectral densities, there is a reduction that keeps weak mixing. The convergence question itself remains open for k ≥ 3. This work was done with the assistance of AI tools under the author's supervision and steer; the author takes full responsibility for all contents.",
+      "category": "Mathematics",
+      "discipline": "Mathematics",
+      "latest_version": "MV1",
+      "version_count": 1,
+      "first_date": "2026-12-30T22:45:25Z",
+      "latest_date": "2026-12-30T22:45:25Z",
+      "published_date": "2026-12-30",
+      "pdf_url": "https://mathpreprints.org/RPJWZ.MCQTS/v1.pdf",
+      "versions": [
+        {
+          "orig_version": "v1",
+          "version": "MV1",
+          "earliest_utc": "2026-12-30 22:45 UTC",
+          "earliest_utc_iso": "2026-12-30T22:45:25Z",
+          "earliest_source": "GitHub",
+          "date": "2026-12-30",
+          "pdf_url": "https://mathpreprints.org/RPJWZ.MCQTS/v1.pdf",
+          "lean4": false,
+          "lean4_status": "none",
+          "lean4_url": "",
+          "note": "",
+          "zenodo_record_id": "25811169",
+          "zenodo_url": "https://zenodo.org/records/25811169",
+          "github_tag": "v1",
+          "github_tag_url": "https://github.com/david44hello/paper_sign_fields_multiple_ergodic_averages/tree/v1",
+          "hexagon_status": "NONE",
+          "palomar_id": "",
+          "platforms": {
+            "mathfolio": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://mathpreprints.org/RPJWZ.MCQTS/mv1/",
+              "utc": "2026-12-30 23:14 UTC",
+              "has_pdf": true
+            },
+            "github": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://github.com/david44hello/paper_sign_fields_multiple_ergodic_averages/tree/v1",
+              "tag": "v1",
+              "utc": "2026-12-30 22:45 UTC"
+            },
+            "zenodo": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://zenodo.org/records/25811169",
+              "record_id": "25811169",
+              "doi": "10.5281/zenodo.25811169",
+              "version": "v1",
+              "utc": "2026-12-30 22:50 UTC"
+            },
+            "hexagon": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "version": "",
+              "utc": ""
+            },
+            "palomar": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "utc": ""
+            }
+          },
+          "version_slug": "mv1",
+          "authors": [
+            {
+              "name": "Dave Goel",
+              "orcid": "0009-0008-7568-1943",
+              "handle": "davegoel"
+            }
+          ],
+          "pdf_sha256": "64f7c6cda5d998d7e62bb5688154655ad429c1b9918f453810b1ebc3d513bea9",
+          "pdf_bytes": 821269,
+          "proofs": {
+            "has_proofs": false
+          }
+        }
+      ],
+      "mirrors": {
+        "master": {
+          "version": "MV1",
+          "url": "https://mathfolio.org/RPJWZ.MCQTS",
+          "status": "Master",
+          "pdf_url": "https://mathpreprints.org/RPJWZ.MCQTS/v1.pdf"
+        },
+        "zenodo": {
+          "version": "MV1",
+          "doi": "10.5281/zenodo.25811168",
+          "record_id": "25811169",
+          "url": "https://doi.org/10.5281/zenodo.25811168",
+          "status": "Live (MV1)"
+        },
+        "github": {
+          "repo": "david44hello/paper_sign_fields_multiple_ergodic_averages",
+          "version": "MV1",
+          "tag": "v1",
+          "url": "https://github.com/david44hello/paper_sign_fields_multiple_ergodic_averages",
+          "status": "Live (MV1)"
+        },
+        "hexagon": {
+          "id": "",
+          "version": "",
+          "url": "",
+          "status": "Not on Hexagon"
+        },
+        "palomar": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "arxiv": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "lean4": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "summary": "",
+          "url": ""
+        },
+        "lean": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "url": ""
+        }
+      }
+    },
     {
       "master_id": "LXJDB.BLGKF",
       "user": "davegoel",
@@ -15375,17 +16285,89 @@
         }
       ],
       "orcid": "0009-0008-7568-1943",
-      "title": "No Magnetic Field, However Strong, Can Lift the Energy Ceiling That Radiation Drag Sets for a Confined Charge",
-      "abstract": "An accelerated charge radiates, and the radiation slows it down. How much energy can a charged particle reach in a bounded region, and what does the radiation do to its motion? We prove five laws for three-dimensional motion in prescribed electromagnetic fields. They concern three models: the Lorentz force with the dominant radiation drag, the full Landau–Lifshitz equation, and the drag reduced by the mean quantum factor of Ritus and Erber. (1) With the dominant drag, a particle in a ball in which the electric field is bounded has an explicit energy ceiling that no magnetic field can lift, however strong it is. In the classical limit, some orbits come within a factor of 1.668 of this ceiling. (2) With the same drag, an ultrarelativistic electron that is not losing energy in an ideal magnetohydrodynamic flow of speed at most $\\beta c$ has a critical synchrotron photon energy of at most $158\\,\\Gamma\\beta$ MeV, where $\\Gamma=(1-\\beta^2)^{-1/2}$. (3) In every static magnetic field, the full Landau–Lifshitz equation cools a particle by an exact hyperbolic-cotangent law, which bounds its energy by the field met along the orbit, whatever the initial energy. (4) The full Landau–Lifshitz flow strictly contracts six-dimensional phase-space volume wherever a vacuum field does not vanish. Di Piazza's solution for plane waves extends to an exact identity along the orbits in three-dimensional forward waves. (5) The quantum factor $g(\\chi)$ strictly decreases, while $\\chi^{4/3}g(\\chi)$ strictly increases to an explicit constant. Hence the equilibrium energy on a circle of fixed radius grows with the electric field $E_0$ as $E_0^{3/4}$ in strong fields, and not as $E_0^{1/4}$, and the ceiling (1) has quantum versions if the magnetic field or the curvature of the orbit is bounded. In 57,808 numerically integrated orbits, no law that applies is violated, and data from colliders, flares of the Crab Nebula, laser experiments and cosmic accelerators show the scales. This work was done with the assistance of AI tools under the author's supervision and steer; the author takes full responsibility for all contents.",
+      "title": "No Magnetic Field Can Lift the Energy Ceiling That Classical Radiation Drag Sets for a Confined Charge",
+      "abstract": "An accelerated charge radiates, and the radiation slows it down. How much energy can a charged particle then reach in a bounded region? Without radiation, the limit grows with the magnetic field. We prove that under the Lorentz force with the dominant classical radiation drag, every orbit in a ball with bounded electric field has an explicit energy ceiling, set by the size of the ball, the electric field, and the initial energy. No magnetic field can lift it, however strong it is. The reason is geometric: a long orbit in the ball must bend, and bending costs energy. In the limit of weak electric fields, some orbits come within a factor of 1.668 of the ceiling. The full Landau–Lifshitz equation has a ceiling under explicit bounds on the fields and on their rate of change, and a quantum model has one if the magnetic field or the curvature of the orbit is bounded. We also prove laws for the emitted photons, for cooling, and for phase space. Lean source link (when available): https://github.com/david44hello/paper_radiation_reaction_five_laws/tree/main/lean This work was done with the assistance of AI tools under the author's supervision and steer; the author takes full responsibility for all contents (with machine-checked Lean 4 proofs linked where applicable).",
       "category": "Relativistic Electrodynamics / Strong-Field QED / High-Energy Astrophysics / Mathematical Physics",
       "discipline": "Physics & Science",
-      "latest_version": "MV1",
-      "version_count": 1,
+      "latest_version": "MV2",
+      "version_count": 2,
       "first_date": "2026-12-29T09:16:52Z",
-      "latest_date": "2026-12-29T09:16:52Z",
+      "latest_date": "2026-12-30T22:50:25Z",
       "published_date": "2026-12-29",
-      "pdf_url": "https://mathpreprints.org/RVHCR.VLWKS/v1.pdf",
+      "pdf_url": "https://mathpreprints.org/RVHCR.VLWKS/v2.pdf",
       "versions": [
+        {
+          "orig_version": "v2",
+          "version": "MV2",
+          "earliest_utc": "2026-12-30 22:50 UTC",
+          "earliest_utc_iso": "2026-12-30T22:50:25Z",
+          "earliest_source": "GitHub",
+          "date": "2026-12-30",
+          "pdf_url": "https://mathpreprints.org/RVHCR.VLWKS/v2.pdf",
+          "lean4": true,
+          "lean4_status": "verified",
+          "lean4_url": "https://github.com/david44hello/paper_radiation_reaction_five_laws/tree/v2",
+          "note": "",
+          "zenodo_record_id": "25811871",
+          "zenodo_url": "https://zenodo.org/records/25811871",
+          "github_tag": "v2",
+          "github_tag_url": "https://github.com/david44hello/paper_radiation_reaction_five_laws/tree/v2",
+          "hexagon_status": "QUEUED",
+          "palomar_id": "",
+          "platforms": {
+            "mathfolio": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://mathpreprints.org/RVHCR.VLWKS/mv2/",
+              "utc": "2026-12-30 22:55 UTC",
+              "has_pdf": true
+            },
+            "github": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://github.com/david44hello/paper_radiation_reaction_five_laws/tree/v2",
+              "tag": "v2",
+              "utc": "2026-12-30 22:50 UTC"
+            },
+            "zenodo": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://zenodo.org/records/25811871",
+              "record_id": "25811871",
+              "doi": "10.5281/zenodo.25811871",
+              "version": "v2",
+              "utc": "2026-12-30 22:55 UTC"
+            },
+            "hexagon": {
+              "present": false,
+              "status": "QUEUED",
+              "url": "https://hexagonmath.org/2612.11770",
+              "id": "2612.11770",
+              "version": "",
+              "utc": ""
+            },
+            "palomar": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "utc": ""
+            }
+          },
+          "version_slug": "mv2",
+          "authors": [
+            {
+              "name": "Dave Goel",
+              "orcid": "0009-0008-7568-1943",
+              "handle": "davegoel"
+            }
+          ],
+          "pdf_sha256": "f34870000f4fb0a37e70dd8b82f3008f0d4656218f8abc46c4f0aa4cff8ae651",
+          "pdf_bytes": 1513610,
+          "proofs": {
+            "has_proofs": false
+          }
+        },
         {
           "orig_version": "v1",
           "version": "MV1",
@@ -15477,24 +16459,24 @@
       ],
       "mirrors": {
         "master": {
-          "version": "MV1",
+          "version": "MV2",
           "url": "https://mathfolio.org/RVHCR.VLWKS",
           "status": "Master",
-          "pdf_url": "https://mathpreprints.org/RVHCR.VLWKS/v1.pdf"
+          "pdf_url": "https://mathpreprints.org/RVHCR.VLWKS/v2.pdf"
         },
         "zenodo": {
-          "version": "MV1",
+          "version": "MV2",
           "doi": "10.5281/zenodo.25747069",
-          "record_id": "25747070",
+          "record_id": "25811871",
           "url": "https://doi.org/10.5281/zenodo.25747069",
-          "status": "Live (MV1)"
+          "status": "Live (MV2)"
         },
         "github": {
           "repo": "david44hello/paper_radiation_reaction_five_laws",
-          "version": "MV1",
-          "tag": "v1",
+          "version": "MV2",
+          "tag": "v2",
           "url": "https://github.com/david44hello/paper_radiation_reaction_five_laws",
-          "status": "Live (MV1)"
+          "status": "Live (MV2)"
         },
         "hexagon": {
           "id": "2612.11770",
