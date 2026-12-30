@@ -1,7 +1,7 @@
 {
   "site_name": "MathPreprints",
   "domain": "mathpreprints.org",
-  "generated_utc": "2026-12-30T15:47:21Z",
+  "generated_utc": "2026-12-30T15:51:19Z",
   "users": [
     {
       "username": "davegoel",
@@ -382,17 +382,105 @@
         }
       ],
       "orcid": "0009-0008-7568-1943",
-      "title": "A Column of Hard-Sphere Boltzmann Gas Under Gravity Reaches the Ground's Temperature at Every Height, However Far From Equilibrium It Starts",
-      "abstract": "Maxwell and Boltzmann concluded that a column of gas in equilibrium under gravity has the same temperature at all heights, and Loschmidt disputed it in 1876. We prove for the Boltzmann equation that a column of gas really reaches this state, however far from it the gas starts. The gas consists of hard spheres above a horizontal wall under constant gravity, and its state depends only on the height. It forgets its initial state except for its mass. In the end the temperature is the one of the wall at all heights, uniformly on bounded intervals of heights, and the density decreases exponentially with the height. We only suppose that the initial state is bounded, that for large energies E of a particle it decays faster than E⁻³ by a small power, and that its entropy relative to the equilibrium is finite. The wall has a fixed temperature, and it reflects at least a small part of the particles diffusely and the other ones like a mirror. (An isolated column, above a perfect mirror, is not covered.) We also show that the column may need a long time. If some particles are reflected as by a mirror and the initial state is at least a multiple of exp(−E/θ₀) with a temperature θ₀ that is higher than the one of the wall, the distance to the equilibrium in L¹ is at least exp(−C t^{2/3}) for large times t, so that it decreases more slowly than every exponential. The reason is that fast particles fly high and meet the gas near the ground only rarely. For two families of heavier tails we find how fast the column relaxes, for disturbances of any size. If the tail is a power of the energy and if we measure the disturbance with enough weight for high energies, it decreases exactly like a power of t, which depends only on the tail and on the weight. If the tail is exp(−c E^{λ/2}) with 0 < λ < 2, the disturbance is at most of the order exp(−c′ t^{λ/(1+λ)}), and this exponent is the right one if some particles are reflected as by a mirror. This work was done with the assistance of AI tools under the author's supervision and steer; the author takes full responsibility for all contents.",
+      "title": "A Column of Hard-Sphere Boltzmann Gas Under Gravity Becomes Isothermal, Even When Isolated, However Far From Equilibrium It Starts",
+      "abstract": "Is the air in a high column colder at the top than at the bottom, if we wait long enough? Maxwell and Boltzmann concluded that a column of gas in equilibrium under gravity has the same temperature at all heights, and Loschmidt disputed it in 1876. We prove for the Boltzmann equation that a column of gas really reaches this state, however far from it the gas starts. The gas consists of hard spheres under constant gravity, and its state depends only on the height. In the old dispute the column is isolated. We let it stand above a perfect mirror. Then for every initial state with finite mass, energy and entropy there is a solution that becomes isothermal, and its final temperature is the one that belongs to its energy. This solution conserves the mass, the horizontal momentum and the energy, and it converges to the isothermal state with the same three quantities, in L¹ with the energy as a weight. The main difficulty is to exclude that a vanishing part of the gas carries energy to larger and larger velocities. If the column stands on a wall with a fixed temperature that reflects at least a small part of the particles diffusely and the other ones like a mirror, then the gas forgets its initial state except for its mass. In the end the temperature is the one of the wall at all heights, uniformly on bounded intervals of heights. Here we only suppose that the initial state is bounded, that for large energies E of a particle it decays faster than E⁻³ by a small power, and that its entropy relative to the equilibrium is finite. The column may need a long time, because fast particles fly high and meet the gas near the ground only rarely. If some particles are reflected as by a mirror and the initial state is at least a multiple of exp(−E/θ₀) with a temperature θ₀ that is higher than the one of the wall, the distance to the equilibrium in L¹ is at least exp(−C t^{2/3}) for large times t. If the initial state lies between two multiples of (1 + E)^{-p/2} with p > 7, we find the exact order of this distance, and for each wall there is exactly one critical mass at which it changes. For a lighter column it is t^{-(p-5)}. For a heavier one it is the larger order t^{-(p-q_*)},...",
       "category": "Mathematics",
       "discipline": "Mathematics",
-      "latest_version": "MV1",
-      "version_count": 1,
+      "latest_version": "MV2",
+      "version_count": 2,
       "first_date": "2026-12-30T15:21:20Z",
-      "latest_date": "2026-12-30T15:21:20Z",
+      "latest_date": "2026-12-30T15:46:31Z",
       "published_date": "2026-12-30",
-      "pdf_url": "https://mathpreprints.org/HTTGF.RPXCD/v1.pdf",
+      "pdf_url": "https://mathpreprints.org/HTTGF.RPXCD/v2.pdf",
       "versions": [
+        {
+          "orig_version": "v2",
+          "version": "MV2",
+          "earliest_utc": "2026-12-30 15:46 UTC",
+          "earliest_utc_iso": "2026-12-30T15:46:31Z",
+          "earliest_source": "GitHub",
+          "date": "2026-12-30",
+          "pdf_url": "https://mathpreprints.org/HTTGF.RPXCD/v2.pdf",
+          "lean4": false,
+          "lean4_status": "none",
+          "lean4_url": "",
+          "note": "",
+          "zenodo_record_id": "25798126",
+          "zenodo_url": "https://zenodo.org/records/25798126",
+          "github_tag": "v2",
+          "github_tag_url": "https://github.com/david44hello/paper_gas_column_gravity_isothermal/tree/v2",
+          "hexagon_status": "NONE",
+          "palomar_id": "",
+          "platforms": {
+            "mathfolio": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://mathpreprints.org/HTTGF.RPXCD/mv2/",
+              "utc": "2026-12-30 15:50 UTC",
+              "has_pdf": true
+            },
+            "github": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://github.com/david44hello/paper_gas_column_gravity_isothermal/tree/v2",
+              "tag": "v2",
+              "utc": "2026-12-30 15:46 UTC"
+            },
+            "zenodo": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://zenodo.org/records/25798126",
+              "record_id": "25798126",
+              "doi": "10.5281/zenodo.25798126",
+              "version": "v2",
+              "utc": "2026-12-30 15:50 UTC"
+            },
+            "hexagon": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "version": "",
+              "utc": ""
+            },
+            "palomar": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "utc": ""
+            }
+          },
+          "version_slug": "mv2",
+          "authors": [
+            {
+              "name": "Dave Goel",
+              "orcid": "0009-0008-7568-1943",
+              "handle": "davegoel"
+            }
+          ],
+          "pdf_sha256": "5654cde68b779990e9d900c95028da46bf8cbaa7b480373ec4ff832a6e9f6463",
+          "pdf_bytes": 1219829,
+          "proofs": {
+            "has_proofs": true,
+            "sha256sums_url": "https://mathpreprints.org/HTTGF.RPXCD/proofs/v2/SHA256SUMS.txt",
+            "tsr_url": "https://mathpreprints.org/HTTGF.RPXCD/proofs/v2/gas_column_gravity_isothermal_v2.pdf.tsr",
+            "tsr_sums_url": "https://mathpreprints.org/HTTGF.RPXCD/proofs/v2/SHA256SUMS.txt.tsr",
+            "ots_url": "https://mathpreprints.org/HTTGF.RPXCD/proofs/v2/gas_column_gravity_isothermal_v2.pdf.ots",
+            "ots_sums_url": "https://mathpreprints.org/HTTGF.RPXCD/proofs/v2/SHA256SUMS.txt.ots",
+            "proof_doc_url": "https://mathpreprints.org/HTTGF.RPXCD/proofs/v2/TIMESTAMP_PROOF.md",
+            "github_timestamps_url": "https://github.com/david44hello/paper_gas_column_gravity_isothermal/tree/main/timestamps/v2",
+            "files": [
+              "SHA256SUMS.txt",
+              "SHA256SUMS.txt.ots",
+              "SHA256SUMS.txt.tsr",
+              "TIMESTAMP_PROOF.md",
+              "TIMESTAMP_PROOF.txt",
+              "gas_column_gravity_isothermal_v2.pdf.ots",
+              "gas_column_gravity_isothermal_v2.pdf.tsr"
+            ]
+          }
+        },
         {
           "orig_version": "v1",
           "version": "MV1",
@@ -484,24 +572,24 @@
       ],
       "mirrors": {
         "master": {
-          "version": "MV1",
+          "version": "MV2",
           "url": "https://mathfolio.org/HTTGF.RPXCD",
           "status": "Master",
-          "pdf_url": "https://mathpreprints.org/HTTGF.RPXCD/v1.pdf"
+          "pdf_url": "https://mathpreprints.org/HTTGF.RPXCD/v2.pdf"
         },
         "zenodo": {
-          "version": "MV1",
+          "version": "MV2",
           "doi": "10.5281/zenodo.25797131",
-          "record_id": "25797132",
+          "record_id": "25798126",
           "url": "https://doi.org/10.5281/zenodo.25797131",
-          "status": "Live (MV1)"
+          "status": "Live (MV2)"
         },
         "github": {
           "repo": "david44hello/paper_gas_column_gravity_isothermal",
-          "version": "MV1",
-          "tag": "v1",
+          "version": "MV2",
+          "tag": "v2",
           "url": "https://github.com/david44hello/paper_gas_column_gravity_isothermal",
-          "status": "Live (MV1)"
+          "status": "Live (MV2)"
         },
         "hexagon": {
           "id": "",
@@ -5537,7 +5625,7 @@
           "earliest_utc_iso": "2026-12-30T01:41:42Z",
           "earliest_source": "GitHub",
           "date": "2026-12-30",
-          "pdf_url": "https://mathpreprints.org/GTKWV.XRSDS/v1.pdf",
+          "pdf_url": "https://zenodo.org/records/25773870/files/simultaneous_illumination_parallel_planes_v1.pdf",
           "lean4": false,
           "lean4_status": "none",
           "lean4_url": "",
