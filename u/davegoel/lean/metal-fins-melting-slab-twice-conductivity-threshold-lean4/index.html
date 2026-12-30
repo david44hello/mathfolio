@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Lean 4 Proof (21 Direct + 16 Given Model &amp; Analytical Inputs): Metal Fins Minimize a Melting Slab&#x27;s Latent-Heat Resistance Only Above Twice the Melting Conductivity · Lean Blog · MathPreprints</title>
+  <meta name="description" content="We formalized 37 compared statements (21 direct, including the sharp 3D Dirichlet fin threshold, plus 16 given explicit model and analytical hypotheses) of Dave Goel&#x27;s (2026) melting-slab paper in Lean 4.">
+  <link rel="canonical" href="https://mathpreprints.org/u/davegoel/lean/metal-fins-melting-slab-twice-conductivity-threshold-lean4/">
+  <link rel="alternate" type="application/rss+xml" title="Dave Goel — Lean Blog RSS" href="https://mathpreprints.org/u/davegoel/lean/feed.xml">
+  <meta property="og:site_name" content="MathPreprints">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Lean 4 Proof (21 Direct + 16 Given Model &amp; Analytical Inputs): Metal Fins Minimize a Melting Slab&#x27;s Latent-Heat Resistance Only Above Twice the Melting Conductivity · Lean Blog · MathPreprints">
+  <meta property="og:description" content="We formalized 37 compared statements (21 direct, including the sharp 3D Dirichlet fin threshold, plus 16 given explicit model and analytical hypotheses) of Dave Goel&#x27;s (2026) melting-slab paper in Lean 4.">
+  <meta property="og:url" content="https://mathpreprints.org/u/davegoel/lean/metal-fins-melting-slab-twice-conductivity-threshold-lean4/">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Lean 4 Proof (21 Direct + 16 Given Model &amp; Analytical Inputs): Metal Fins Minimize a Melting Slab&#x27;s Latent-Heat Resistance Only Above Twice the Melting Conductivity · Lean Blog · MathPreprints">
+  <meta name="twitter:description" content="We formalized 37 compared statements (21 direct, including the sharp 3D Dirichlet fin threshold, plus 16 given explicit model and analytical hypotheses) of Dave Goel&#x27;s (2026) melting-slab paper in Lean 4.">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","headline":"Lean 4 Proof (21 Direct + 16 Given Model & Analytical Inputs): Metal Fins Minimize a Melting Slab's Latent-Heat Resistance Only Above Twice the Melting Conductivity","description":"We formalized 37 compared statements (21 direct, including the sharp 3D Dirichlet fin threshold, plus 16 given explicit model and analytical hypotheses) of Dave Goel's (2026) melting-slab paper in Lean 4.","datePublished":"2026-12-30","dateModified":"2026-12-30","url":"https://mathpreprints.org/u/davegoel/lean/metal-fins-melting-slab-twice-conductivity-threshold-lean4/","mainEntityOfPage":{"@type":"WebPage","@id":"https://mathpreprints.org/u/davegoel/lean/metal-fins-melting-slab-twice-conductivity-threshold-lean4/"},"author":{"@type":"Person","name":"Dave Goel","url":"https://mathpreprints.org/u/davegoel/"},"publisher":{"@type":"Organization","name":"MathPreprints","url":"https://mathpreprints.org/"},"keywords":"Lean 4, Heat Transfer, Phase Change, Stefan Problem, Variational Methods","about":{"@type":"ScholarlyArticle","name":"Metal Fins Minimize a Melting Slab's Latent-Heat Resistance Only If They Conduct Over Twice as Well as the Melting Material","url":"https://mathpreprints.org/WKRNZ.VWGKJ/"}}</script>
+  <link rel="icon" href="../../../../assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../../../../assets/style.css?v=97e7b35f">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="shell site-header-inner">
+      <a class="wordmark" href="../../../../" aria-label="MathPreprints home">
+        <span>MATHPREPRINTS</span><span class="wordmark-accent">.org</span>
+      </a>
+      <nav class="site-nav" aria-label="Primary navigation">
+        <a href="../../../../">Researchers</a>
+        <a href="../../../../u/davegoel/">Dave Goel</a>
+        <a href="../../../../u/davegoel/lean/" aria-current="page">Lean Blog</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="record-page" id="main-content" tabindex="-1">
+    <div class="shell">
+      <div class="up-nav-row">
+        <a class="btn-up" href="../../../../u/davegoel/lean/">↑ Back to Lean Blog</a>
+        <nav class="breadcrumbs" aria-label="Breadcrumb">
+          <a href="../../../../">MathPreprints</a>
+          <span class="sep">/</span>
+          <a href="../../../../u/davegoel/">Dave Goel</a>
+          <span class="sep">/</span>
+          <a href="../../../../u/davegoel/lean/">Lean Blog</a>
+          <span class="sep">/</span>
+          <span>metal-fins-melting-slab-twice-conductivity-threshold-lean4</span>
+        </nav>
+      </div>
+
+      <article class="lean-article-shell">
+        <header class="record-header-card">
+          <div class="master-id-bar">
+            <div class="lean-post-badges">
+              <span class="pill pill-live"><span class="pill-dot" aria-hidden="true"></span>Verified Proof</span><span class="pill pill-lean">37 Statements Checked (21 Direct + 16 Conditional)</span>
+            </div>
+            <div class="master-id-actions">
+              <button class="btn btn-sm" type="button" data-copy-text="https://mathpreprints.org/u/davegoel/lean/metal-fins-melting-slab-twice-conductivity-threshold-lean4/">Copy Post URL</button>
+              <a class="btn btn-sm" href="../../../../u/davegoel/lean/feed.xml">RSS</a>
+            </div>
+          </div>
+
+          <h1>Lean 4 Proof (21 Direct + 16 Given Model &amp; Analytical Inputs): Metal Fins Minimize a Melting Slab&#x27;s Latent-Heat Resistance Only Above Twice the Melting Conductivity</h1>
+
+          <div class="tag-row">
+            <span class="tag">Lean 4</span><span class="tag">Heat Transfer</span><span class="tag">Phase Change</span><span class="tag">Stefan Problem</span><span class="tag">Variational Methods</span>
+          </div>
+
+          <p class="record-meta-line">Published <strong>Dec 30, 2026</strong> <span aria-hidden="true">·</span> Paper by Dave Goel <span aria-hidden="true">·</span> Lean 4, lean4lean, nanoda, con-ron, con-leche, leanchecker-paranoid · lake comparator (37 statements) · 21 direct + 16 conditional</p>
+        </header>
+
+        <div class="record-layout">
+          <div class="record-primary">
+            <section class="paper-card lean-article-card">
+              <nav class="action-bar" aria-label="Proof and paper links">
+                <a class="btn btn-primary" href="../../../../WKRNZ.VWGKJ/">MathPreprints Paper (WKRNZ.VWGKJ)</a>
+<a class="btn" href="https://github.com/david44hello/paper_melting_freezing_laws/tree/main/lean" target="_blank" rel="noopener noreferrer">Lean 4 Repository ↗</a>
+              </nav>
+
+              <div class="lean-article-body">
+                <p>We formalized 37 compared statements of Dave Goel&#x27;s (2026) melting-slab paper in Lean 4: 21 are proved directly — including the sharp 3D variational Dirichlet fin threshold (normalized and scaled, <code>0 &lt; φ &lt; 1</code>) showing fins beat the flat design precisely when metal conductivity exceeds twice the melting material&#x27;s — and 16 are proved given explicit model, PDE, and analytical hypotheses (Lions–Magenes–Temam time-trace existence, Reynolds transport, anisotropic first variation), with no custom axioms and no paper proof step assumed. PDE-to-variational passages (Theorems 1–5), moving-boundary existence, and numerical/experimental comparisons remain outside Lean.</p>
+<p>The proofs passed Lean 4, <code>lean4lean</code>, <code>nanoda</code>, <code>con-ron</code>, <code>con-leche</code>, and <code>leanchecker-paranoid</code>, compared by <code>lake comparator</code>. See the paper and <code>lean/README.md</code> for exact scope and exclusions.</p>
+<h2>Links</h2>
+<ul><li><a href="https://mathpreprints.org/WKRNZ.VWGKJ/" target="_blank" rel="noopener noreferrer">Paper on MathPreprints</a></li><li><a href="https://github.com/david44hello/paper_melting_freezing_laws/tree/main/lean" target="_blank" rel="noopener noreferrer">Lean 4 proof repository (<code>main/lean</code>)</a></li><li><a href="https://github.com/david44hello/paper_melting_freezing_laws/blob/main/lean/README.md" target="_blank" rel="noopener noreferrer">Lean verification overview (<code>lean/README.md</code>)</a></li></ul>
+              </div>
+            </section>
+          </div>
+
+          <aside class="record-sidebar">
+            <section class="side-card">
+              <h2>Verification Details</h2>
+              <dl class="identifier-list">
+                <div class="identifier-row"><dt>Published</dt><dd>Dec 30, 2026 (2026-12-30)</dd></div>
+<div class="identifier-row"><dt>Scope</dt><dd><strong>37 Statements Checked (21 Direct + 16 Conditional)</strong></dd></div>
+<div class="identifier-row"><dt>Paper</dt><dd><a href="../../../../WKRNZ.VWGKJ/">Metal Fins Minimize a Melting Slab&#x27;s Latent-Heat Resistance Only If They Conduct Over Twice as Well as the Melting Material</a></dd></div>
+<div class="identifier-row"><dt>Master ID</dt><dd><a href="../../../../WKRNZ.VWGKJ/">WKRNZ.VWGKJ</a></dd></div>
+<div class="identifier-row"><dt>Paper Authors</dt><dd>Dave Goel</dd></div>
+<div class="identifier-row"><dt>Lean 4 Code</dt><dd><a href="https://github.com/david44hello/paper_melting_freezing_laws/tree/main/lean" target="_blank" rel="noopener noreferrer">david44hello/paper_melting_freezing_laws ↗</a></dd></div>
+<div class="identifier-row"><dt>Verification</dt><dd>Lean 4, lean4lean, nanoda, con-ron, con-leche, leanchecker-paranoid · lake comparator (37 statements) · 21 direct + 16 conditional</dd></div>
+              </dl>
+              <div class="citation-actions">
+                <button class="btn btn-primary btn-sm" type="button" data-copy-text="https://mathpreprints.org/u/davegoel/lean/metal-fins-melting-slab-twice-conductivity-threshold-lean4/">Copy Post URL</button>
+                <a class="btn btn-sm" href="../../../../u/davegoel/lean/">All Lean Posts</a>
+              </div>
+            </section>
+          </aside>
+        </div>
+      </article>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="shell site-footer-inner">
+      <span>Permanent URL: <a href="https://mathpreprints.org/u/davegoel/lean/metal-fins-melting-slab-twice-conductivity-threshold-lean4/">https://mathpreprints.org/u/davegoel/lean/metal-fins-melting-slab-twice-conductivity-threshold-lean4/</a></span>
+      <span><a href="../../../../u/davegoel/lean/feed.xml">RSS Feed</a> · Updated Dec 30, 2026</span>
+    </div>
+  </footer>
+
+  <script src="../../../../assets/app.js?v=56f8e504" defer></script>
+</body>
+</html>
