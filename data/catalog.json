@@ -1,7 +1,7 @@
 {
   "site_name": "MathPreprints",
   "domain": "mathpreprints.org",
-  "generated_utc": "2026-12-30T15:26:35Z",
+  "generated_utc": "2026-12-30T15:31:18Z",
   "users": [
     {
       "username": "davegoel",
@@ -9,7 +9,7 @@
       "orcid": "0009-0008-7568-1943",
       "affiliation": "Independent",
       "hosting_mode": "hosted",
-      "paper_count": 681,
+      "paper_count": 682,
       "profile_path": "/u/davegoel/",
       "scholar_url": "https://scholar.google.com/citations?user=9O2t-MoAAAAJ",
       "arxiv_url": "https://arxiv.org/a/goel_d_2.html",
@@ -37,8 +37,173 @@
       "external_works": []
     }
   ],
-  "paper_count": 681,
+  "paper_count": 682,
   "papers": [
+    {
+      "master_id": "LWZDZ.RSNFP",
+      "user": "davegoel",
+      "lifecycle_state": "ACTIVE",
+      "author": "Dave Goel",
+      "authors": [
+        {
+          "name": "Dave Goel",
+          "orcid": "0009-0008-7568-1943",
+          "handle": "davegoel"
+        }
+      ],
+      "orcid": "0009-0008-7568-1943",
+      "title": "Hilbert's (1912) Boltzmann Expansion Holds to Every Order Until the First Shock for Planar Hard-Sphere Gases: Only the Initial Relative Entropy Counts",
+      "abstract": "In 1912 Hilbert solved the Boltzmann equation formally by a power series in the mean free path ε. The series begins with a flow of Euler, and at the next order viscosity and heat conduction appear. To justify this step from the Boltzmann equation to the equations of fluids is a part of Hilbert's sixth problem. Is the series a property of the gas, or only of special solutions that are constructed near it? We prove for hard spheres and one space variable, up to the first shock of the flow, that it is a property of the gas, to every order: only one number counts, the entropy of the initial state relative to the series. Let Fₖ be the expansion up to the order εᵏ, written in a positive form, at a smooth flow without vacuum on [0,T] that is constant on each side of a bounded interval. Then for small ε the entropy of the gas relative to Fₖ is on [0,T] at most C(H₀+ε²ᵏ⁺²), where H₀ is its value at the time zero and C depends only on the expansion and on T. This holds for all initial states with finite H₀ that are bounded by some multiple, however large, of (1+|v|)^(−p), p > 6. They may contain dense drops, holes and beams of fast particles. The order is exact for infinitely many k, among them 0 and 1, for every flow that is not constant: no gas stays closer to Fₖ on the whole of [0,T] than c(H₀+ε²ᵏ⁺²). For the compressible equations of Navier–Stokes the same holds with ε⁴, if the gas is compared, at the time zero too, with the local Maxwellian of the viscous flow and its first correction, and this is exact too. And if the entropy of the initial state relative to the local equilibrium of a flow that is not constant is at most ε⁴, for example if the gas starts in this equilibrium, then its density, momentum and energy agree with Navier–Stokes up to Cε² in L¹ on bounded intervals, but at some time and on some interval they differ from Euler by at least c ε. The proof measures the entropy relative to M e^ψ, where M is a local Maxwellian and ψ its correction. The entropy production that belongs to ψ is zero exactly for vacuum and for the products of e^ψ with Maxwellians. If the gas is compared with these states and not with Maxwellians, all collision terms that are linear...",
+      "category": "Mathematics",
+      "discipline": "Mathematics",
+      "latest_version": "MV1",
+      "version_count": 1,
+      "first_date": "2026-12-30T15:26:21Z",
+      "latest_date": "2026-12-30T15:26:21Z",
+      "published_date": "2026-12-30",
+      "pdf_url": "https://mathpreprints.org/LWZDZ.RSNFP/v1.pdf",
+      "versions": [
+        {
+          "orig_version": "v1",
+          "version": "MV1",
+          "earliest_utc": "2026-12-30 15:26 UTC",
+          "earliest_utc_iso": "2026-12-30T15:26:21Z",
+          "earliest_source": "GitHub",
+          "date": "2026-12-30",
+          "pdf_url": "https://mathpreprints.org/LWZDZ.RSNFP/v1.pdf",
+          "lean4": false,
+          "lean4_status": "none",
+          "lean4_url": "",
+          "note": "",
+          "zenodo_record_id": "25797174",
+          "zenodo_url": "https://zenodo.org/records/25797174",
+          "github_tag": "v1",
+          "github_tag_url": "https://github.com/david44hello/paper_hilbert_expansion_every_order/tree/v1",
+          "hexagon_status": "NONE",
+          "palomar_id": "",
+          "platforms": {
+            "mathfolio": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://mathpreprints.org/LWZDZ.RSNFP/mv1/",
+              "utc": "2026-12-30 15:30 UTC",
+              "has_pdf": true
+            },
+            "github": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://github.com/david44hello/paper_hilbert_expansion_every_order/tree/v1",
+              "tag": "v1",
+              "utc": "2026-12-30 15:26 UTC"
+            },
+            "zenodo": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://zenodo.org/records/25797174",
+              "record_id": "25797174",
+              "doi": "10.5281/zenodo.25797174",
+              "version": "v1",
+              "utc": "2026-12-30 15:30 UTC"
+            },
+            "hexagon": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "version": "",
+              "utc": ""
+            },
+            "palomar": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "utc": ""
+            }
+          },
+          "version_slug": "mv1",
+          "authors": [
+            {
+              "name": "Dave Goel",
+              "orcid": "0009-0008-7568-1943",
+              "handle": "davegoel"
+            }
+          ],
+          "pdf_sha256": "6bc7b7462ed5f0e72bce3d2f7264bda855915cc4fc213de41dc83f2b261c64fe",
+          "pdf_bytes": 597567,
+          "proofs": {
+            "has_proofs": true,
+            "sha256sums_url": "https://mathpreprints.org/LWZDZ.RSNFP/proofs/v1/SHA256SUMS.txt",
+            "tsr_url": "https://mathpreprints.org/LWZDZ.RSNFP/proofs/v1/hilbert_expansion_every_order_v1.pdf.tsr",
+            "tsr_sums_url": "https://mathpreprints.org/LWZDZ.RSNFP/proofs/v1/SHA256SUMS.txt.tsr",
+            "ots_url": "https://mathpreprints.org/LWZDZ.RSNFP/proofs/v1/hilbert_expansion_every_order_v1.pdf.ots",
+            "ots_sums_url": "https://mathpreprints.org/LWZDZ.RSNFP/proofs/v1/SHA256SUMS.txt.ots",
+            "proof_doc_url": "https://mathpreprints.org/LWZDZ.RSNFP/proofs/v1/TIMESTAMP_PROOF.md",
+            "github_timestamps_url": "https://github.com/david44hello/paper_hilbert_expansion_every_order/tree/main/timestamps/v1",
+            "files": [
+              "SHA256SUMS.txt",
+              "SHA256SUMS.txt.ots",
+              "SHA256SUMS.txt.tsr",
+              "TIMESTAMP_PROOF.md",
+              "TIMESTAMP_PROOF.txt",
+              "hilbert_expansion_every_order_v1.pdf.ots",
+              "hilbert_expansion_every_order_v1.pdf.tsr"
+            ]
+          }
+        }
+      ],
+      "mirrors": {
+        "master": {
+          "version": "MV1",
+          "url": "https://mathfolio.org/LWZDZ.RSNFP",
+          "status": "Master",
+          "pdf_url": "https://mathpreprints.org/LWZDZ.RSNFP/v1.pdf"
+        },
+        "zenodo": {
+          "version": "MV1",
+          "doi": "10.5281/zenodo.25797173",
+          "record_id": "25797174",
+          "url": "https://doi.org/10.5281/zenodo.25797173",
+          "status": "Live (MV1)"
+        },
+        "github": {
+          "repo": "david44hello/paper_hilbert_expansion_every_order",
+          "version": "MV1",
+          "tag": "v1",
+          "url": "https://github.com/david44hello/paper_hilbert_expansion_every_order",
+          "status": "Live (MV1)"
+        },
+        "hexagon": {
+          "id": "",
+          "version": "",
+          "url": "",
+          "status": "Not on Hexagon"
+        },
+        "palomar": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "arxiv": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "lean4": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "summary": "",
+          "url": ""
+        },
+        "lean": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "url": ""
+        }
+      }
+    },
     {
       "master_id": "HTTGF.RPXCD",
       "user": "davegoel",
