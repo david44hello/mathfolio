@@ -1,7 +1,7 @@
 {
   "site_name": "MathPreprints",
   "domain": "mathpreprints.org",
-  "generated_utc": "2026-12-30T02:28:38Z",
+  "generated_utc": "2026-12-30T02:32:32Z",
   "users": [
     {
       "username": "davegoel",
@@ -236,15 +236,15 @@
           "earliest_source": "GitHub",
           "date": "2026-12-30",
           "pdf_url": "https://mathpreprints.org/JBKKS.ZVBBC/v1.pdf",
-          "lean4": false,
-          "lean4_status": "none",
-          "lean4_url": "",
+          "lean4": true,
+          "lean4_status": "verified",
+          "lean4_url": "https://github.com/david44hello/paper_mild_mixing_relative_products/tree/v1",
           "note": "",
           "zenodo_record_id": "25774309",
           "zenodo_url": "https://zenodo.org/records/25774309",
           "github_tag": "v1",
           "github_tag_url": "https://github.com/david44hello/paper_mild_mixing_relative_products/tree/v1",
-          "hexagon_status": "NONE",
+          "hexagon_status": "QUEUED",
           "palomar_id": "",
           "platforms": {
             "mathfolio": {
@@ -272,7 +272,7 @@
             },
             "hexagon": {
               "present": false,
-              "status": "NONE",
+              "status": "QUEUED",
               "url": "",
               "id": "",
               "version": "",
@@ -355,17 +355,17 @@
           "status": ""
         },
         "lean4": {
-          "status": "NONE",
-          "verified": false,
-          "label": "",
-          "summary": "",
-          "url": ""
+          "status": "VERIFIED",
+          "verified": true,
+          "label": "Lean 4",
+          "summary": "Lean 4 verified (19 checked statements)",
+          "url": "https://github.com/david44hello/paper_mild_mixing_relative_products/tree/main/lean"
         },
         "lean": {
-          "status": "NONE",
-          "verified": false,
-          "label": "",
-          "url": ""
+          "status": "VERIFIED",
+          "verified": true,
+          "label": "Lean 4 verified (19 checked statements)",
+          "url": "https://github.com/david44hello/paper_mild_mixing_relative_products/tree/main/lean"
         }
       }
     },
