@@ -1,7 +1,7 @@
 {
   "site_name": "MathPreprints",
   "domain": "mathpreprints.org",
-  "generated_utc": "2026-12-30T02:02:02Z",
+  "generated_utc": "2026-12-30T02:06:41Z",
   "users": [
     {
       "username": "davegoel",
@@ -9,7 +9,7 @@
       "orcid": "0009-0008-7568-1943",
       "affiliation": "Independent",
       "hosting_mode": "hosted",
-      "paper_count": 654,
+      "paper_count": 655,
       "profile_path": "/u/davegoel/",
       "scholar_url": "https://scholar.google.com/citations?user=9O2t-MoAAAAJ",
       "arxiv_url": "https://arxiv.org/a/goel_d_2.html",
@@ -37,8 +37,173 @@
       "external_works": []
     }
   ],
-  "paper_count": 654,
+  "paper_count": 655,
   "papers": [
+    {
+      "master_id": "NZBHZ.NXSZG",
+      "user": "davegoel",
+      "lifecycle_state": "ACTIVE",
+      "author": "Dave Goel",
+      "authors": [
+        {
+          "name": "Dave Goel",
+          "orcid": "0009-0008-7568-1943",
+          "handle": "davegoel"
+        }
+      ],
+      "orcid": "0009-0008-7568-1943",
+      "title": "Austin's (2010) General Structural Conjecture Is Fully Resolved: False as Printed, True Once Amended",
+      "abstract": "Austin's General Structural Conjecture (2010) predicts which parts of sated $\\mathbb Z^D$-systems can be correlated in a joining, when a prescribed subgroup acts on each system as a direct integral of pro-nilsystems of prescribed step. We determine exactly when the conjecture, as printed, is true. The printed conclusion confines all correlations to functions invariant under the prescribed subgroups, even where the prescribed step is positive. The diagonal joining of an irrational circle rotation with itself already violates this, so the printed conjecture is false in general. For two or more subgroups, none containing another, it holds when every prescribed step is zero, and otherwise precisely when $D\\ge2$, exactly one step is positive, and the subgroup carrying it lies in the rational span of each pair of the other subgroups, a condition that is empty for two subgroups. In both cases all correlations come from functions invariant under a sum of two of the subgroups. We then prove an amended form for all steps, in which the prescribed step replaces step zero in the printed conclusion: the correlations now come from factors on which sums of two subgroups act as direct integrals of pro-nilsystems, with the two steps added. Its proof combines satedness with the Tao–Ziegler concatenation theorem. This work was done with the assistance of AI tools under the author's supervision and steer; the author takes full responsibility for all contents.",
+      "category": "Mathematics",
+      "discipline": "Mathematics",
+      "latest_version": "MV1",
+      "version_count": 1,
+      "first_date": "2026-12-30T02:01:21Z",
+      "latest_date": "2026-12-30T02:01:21Z",
+      "published_date": "2026-12-30",
+      "pdf_url": "https://mathpreprints.org/NZBHZ.NXSZG/v1.pdf",
+      "versions": [
+        {
+          "orig_version": "v1",
+          "version": "MV1",
+          "earliest_utc": "2026-12-30 02:01 UTC",
+          "earliest_utc_iso": "2026-12-30T02:01:21Z",
+          "earliest_source": "GitHub",
+          "date": "2026-12-30",
+          "pdf_url": "https://mathpreprints.org/NZBHZ.NXSZG/v1.pdf",
+          "lean4": false,
+          "lean4_status": "none",
+          "lean4_url": "",
+          "note": "",
+          "zenodo_record_id": "25773920",
+          "zenodo_url": "https://zenodo.org/records/25773920",
+          "github_tag": "v1",
+          "github_tag_url": "https://github.com/david44hello/paper_austin_structural_conjecture_joinings/tree/v1",
+          "hexagon_status": "NONE",
+          "palomar_id": "",
+          "platforms": {
+            "mathfolio": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://mathpreprints.org/NZBHZ.NXSZG/mv1/",
+              "utc": "2026-12-30 02:06 UTC",
+              "has_pdf": true
+            },
+            "github": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://github.com/david44hello/paper_austin_structural_conjecture_joinings/tree/v1",
+              "tag": "v1",
+              "utc": "2026-12-30 02:01 UTC"
+            },
+            "zenodo": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://zenodo.org/records/25773920",
+              "record_id": "25773920",
+              "doi": "10.5281/zenodo.25773920",
+              "version": "v1",
+              "utc": "2026-12-30 02:05 UTC"
+            },
+            "hexagon": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "version": "",
+              "utc": ""
+            },
+            "palomar": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "utc": ""
+            }
+          },
+          "version_slug": "mv1",
+          "authors": [
+            {
+              "name": "Dave Goel",
+              "orcid": "0009-0008-7568-1943",
+              "handle": "davegoel"
+            }
+          ],
+          "pdf_sha256": "e8f8906148185cd467208b51611eea0571d04877ccba0983db4bcb27a198db79",
+          "pdf_bytes": 416004,
+          "proofs": {
+            "has_proofs": true,
+            "sha256sums_url": "https://mathpreprints.org/NZBHZ.NXSZG/proofs/v1/SHA256SUMS.txt",
+            "tsr_url": "https://mathpreprints.org/NZBHZ.NXSZG/proofs/v1/austin_structural_conjecture_joinings_v1.pdf.tsr",
+            "tsr_sums_url": "https://mathpreprints.org/NZBHZ.NXSZG/proofs/v1/SHA256SUMS.txt.tsr",
+            "ots_url": "https://mathpreprints.org/NZBHZ.NXSZG/proofs/v1/austin_structural_conjecture_joinings_v1.pdf.ots",
+            "ots_sums_url": "https://mathpreprints.org/NZBHZ.NXSZG/proofs/v1/SHA256SUMS.txt.ots",
+            "proof_doc_url": "https://mathpreprints.org/NZBHZ.NXSZG/proofs/v1/TIMESTAMP_PROOF.md",
+            "github_timestamps_url": "https://github.com/david44hello/paper_austin_structural_conjecture_joinings/tree/main/timestamps/v1",
+            "files": [
+              "SHA256SUMS.txt",
+              "SHA256SUMS.txt.ots",
+              "SHA256SUMS.txt.tsr",
+              "TIMESTAMP_PROOF.md",
+              "TIMESTAMP_PROOF.txt",
+              "austin_structural_conjecture_joinings_v1.pdf.ots",
+              "austin_structural_conjecture_joinings_v1.pdf.tsr"
+            ]
+          }
+        }
+      ],
+      "mirrors": {
+        "master": {
+          "version": "MV1",
+          "url": "https://mathfolio.org/NZBHZ.NXSZG",
+          "status": "Master",
+          "pdf_url": "https://mathpreprints.org/NZBHZ.NXSZG/v1.pdf"
+        },
+        "zenodo": {
+          "version": "MV1",
+          "doi": "10.5281/zenodo.25773919",
+          "record_id": "25773920",
+          "url": "https://doi.org/10.5281/zenodo.25773919",
+          "status": "Live (MV1)"
+        },
+        "github": {
+          "repo": "david44hello/paper_austin_structural_conjecture_joinings",
+          "version": "MV1",
+          "tag": "v1",
+          "url": "https://github.com/david44hello/paper_austin_structural_conjecture_joinings",
+          "status": "Live (MV1)"
+        },
+        "hexagon": {
+          "id": "",
+          "version": "",
+          "url": "",
+          "status": "Not on Hexagon"
+        },
+        "palomar": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "arxiv": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "lean4": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "summary": "",
+          "url": ""
+        },
+        "lean": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "url": ""
+        }
+      }
+    },
     {
       "master_id": "RBZNB.MBGWH",
       "user": "davegoel",
@@ -238,13 +403,13 @@
           "pdf_url": "https://mathpreprints.org/VSJQZ.RBSDS/v1.pdf",
           "lean4": true,
           "lean4_status": "partial",
-          "lean4_url": "https://github.com/david44hello/paper_noncommuting_ergodic_averages/tree/v1",
+          "lean4_url": "https://github.com/david44hello/paper_noncommuting_ergodic_averages/tree/main/lean",
           "note": "",
           "zenodo_record_id": "25773886",
           "zenodo_url": "https://zenodo.org/records/25773886",
           "github_tag": "v1",
           "github_tag_url": "https://github.com/david44hello/paper_noncommuting_ergodic_averages/tree/v1",
-          "hexagon_status": "NONE",
+          "hexagon_status": "QUEUED",
           "palomar_id": "",
           "platforms": {
             "mathfolio": {
@@ -272,7 +437,7 @@
             },
             "hexagon": {
               "present": false,
-              "status": "NONE",
+              "status": "QUEUED",
               "url": "",
               "id": "",
               "version": "",
@@ -359,13 +524,13 @@
           "verified": false,
           "label": "Lean 4 (partial)",
           "summary": "Partial Lean 4 companion (selected steps; see paper footnote)",
-          "url": "https://github.com/david44hello/paper_noncommuting_ergodic_averages"
+          "url": "https://github.com/david44hello/paper_noncommuting_ergodic_averages/tree/main/lean"
         },
         "lean": {
           "status": "PARTIAL",
           "verified": false,
           "label": "Partial Lean 4 companion (selected steps; see paper footnote)",
-          "url": "https://github.com/david44hello/paper_noncommuting_ergodic_averages"
+          "url": "https://github.com/david44hello/paper_noncommuting_ergodic_averages/tree/main/lean"
         }
       }
     },
@@ -4787,7 +4952,7 @@
           "zenodo_url": "https://zenodo.org/records/25766531",
           "github_tag": "v1",
           "github_tag_url": "https://github.com/david44hello/paper_hadwiger_illumination_anti_blocking/tree/v1",
-          "hexagon_status": "MODERATION",
+          "hexagon_status": "LIVE",
           "palomar_id": "",
           "platforms": {
             "mathfolio": {
@@ -4814,12 +4979,12 @@
               "utc": "2026-12-29 19:40 UTC"
             },
             "hexagon": {
-              "present": false,
-              "status": "MODERATION",
-              "url": "",
-              "id": "",
+              "present": true,
+              "status": "LIVE",
+              "url": "https://hexagonmath.org/2612.11820",
+              "id": "2612.11820",
               "version": "",
-              "utc": ""
+              "utc": "2026-12-30 01:42 UTC"
             },
             "palomar": {
               "present": false,
@@ -4882,10 +5047,10 @@
           "status": "Live (MV1)"
         },
         "hexagon": {
-          "id": "",
-          "version": "",
-          "url": "",
-          "status": "Not on Hexagon"
+          "id": "2612.11820",
+          "version": "MV1",
+          "url": "https://hexagonmath.org/2612.11820",
+          "status": "Live (MV1)"
         },
         "palomar": {
           "id": "",
