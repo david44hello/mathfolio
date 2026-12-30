@@ -9,7 +9,7 @@ Only 32-byte SHA-256 hashes left the author's workstation to obtain these proofs
 - **Proof Package Generated:** `2026-12-30 11:20:13 UTC`
 - **Manifest (`SHA256SUMS.txt`) SHA-256:** `84566a558641d1da762334741b7753fca081c36479f570cbb17c4f02c7a017de`
 - **RFC 3161 Trusted Timestamp (Instant UTC):** **VERIFIED — 2026-12-30 11:20:07 UTC** (signed by DigiCert, serial `0x5B40C65DB451AEB4A6CF122B5C24E7BF`; verified locally with OpenSSL against system CA root bundle)
-- **OpenTimestamps (Bitcoin Blockchain):** **Pending Bitcoin confirmation — submitted 2026-12-30 11:20 UTC** (4 public Bitcoin calendar(s) committed; Bitcoin block inclusion typically completes in 1–2 hours; not yet Bitcoin-confirmed)
+- **OpenTimestamps (Bitcoin Blockchain):** **Confirmed in Bitcoin block #982300 at 2026-12-30 11:37:29 UTC** (block hash `0000000000000000000080369612cbfdd419945a63486ca1fb288be1a2c07316`; cryptographically verified merkle root)
 
 ## Certified Files & Exact SHA-256 Fingerprints
 | File | Size (bytes) | SHA-256 |
@@ -21,8 +21,8 @@ Only 32-byte SHA-256 hashes left the author's workstation to obtain these proofs
 ## Cryptographic Proof Files in This Folder
 - **RFC 3161 (`.tsr`):** `SHA256SUMS.txt.tsr` certifies `SHA256SUMS.txt` (SHA-256 `84566a558641d1da762334741b7753fca081c36479f570cbb17c4f02c7a017de`) at **`2026-12-30 11:20:07 UTC`** via DigiCert (`http://timestamp.digicert.com`), status: **VERIFIED**.
 - **RFC 3161 (`.tsr`):** `thermoviscous_sound_five_laws_v2.pdf.tsr` certifies `thermoviscous_sound_five_laws_v2.pdf` (SHA-256 `873a15584611f12bef36eae1785a42881b6e136b455d70dcbfcb1b2a0c24d21e`) at **`2026-12-30 11:20:07 UTC`** via DigiCert (`http://timestamp.digicert.com`), status: **VERIFIED**.
-- **OpenTimestamps (`.ots`):** `SHA256SUMS.txt.ots` certifies `SHA256SUMS.txt` (SHA-256 `84566a558641d1da762334741b7753fca081c36479f570cbb17c4f02c7a017de`) — **Pending Bitcoin confirmation — submitted 2026-12-30 11:20 UTC** (calendars: `https://alice.btc.calendar.opentimestamps.org`, `https://bob.btc.calendar.opentimestamps.org`, `https://btc.calendar.catallaxy.com`, `https://finney.calendar.eternitywall.com`).
-- **OpenTimestamps (`.ots`):** `thermoviscous_sound_five_laws_v2.pdf.ots` certifies `thermoviscous_sound_five_laws_v2.pdf` (SHA-256 `873a15584611f12bef36eae1785a42881b6e136b455d70dcbfcb1b2a0c24d21e`) — **Pending Bitcoin confirmation — submitted 2026-12-30 11:20 UTC** (calendars: `https://alice.btc.calendar.opentimestamps.org`, `https://bob.btc.calendar.opentimestamps.org`, `https://btc.calendar.catallaxy.com`, `https://finney.calendar.eternitywall.com`).
+- **OpenTimestamps (`.ots`):** `SHA256SUMS.txt.ots` certifies `SHA256SUMS.txt` (SHA-256 `84566a558641d1da762334741b7753fca081c36479f570cbb17c4f02c7a017de`) — **Confirmed in Bitcoin block #982300 at `2026-12-30 11:37:29 UTC`** (block `0000000000000000000080369612cbfdd419945a63486ca1fb288be1a2c07316`).
+- **OpenTimestamps (`.ots`):** `thermoviscous_sound_five_laws_v2.pdf.ots` certifies `thermoviscous_sound_five_laws_v2.pdf` (SHA-256 `873a15584611f12bef36eae1785a42881b6e136b455d70dcbfcb1b2a0c24d21e`) — **Confirmed in Bitcoin block #982300 at `2026-12-30 11:37:29 UTC`** (block `0000000000000000000080369612cbfdd419945a63486ca1fb288be1a2c07316`).
 
 ## Public Links & Third-Party Web Archives
 - **Zenodo:** https://doi.org/10.5281/zenodo.25789254

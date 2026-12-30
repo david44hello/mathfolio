@@ -1,7 +1,7 @@
 {
   "site_name": "MathPreprints",
   "domain": "mathpreprints.org",
-  "generated_utc": "2026-12-30T12:19:53Z",
+  "generated_utc": "2026-12-30T12:38:28Z",
   "users": [
     {
       "username": "davegoel",
@@ -16937,17 +16937,105 @@
         }
       ],
       "orcid": "0009-0008-7568-1943",
-      "title": "No Uniform Axisymmetric Conductor Can Sustain an Axial Magnetic Dipole Without a Minimum Product of Flow and Field Asymmetry",
-      "abstract": "Cowling proved in 1933 that the motion of a conducting fluid cannot maintain a magnetic field that is symmetric about an axis. How far from symmetric must a maintained field be? We consider an incompressible flow in an axisymmetric conductor with uniform magnetic diffusivity and an insulating exterior. We prove that an axial dipole can be maintained only if the product of the non-axisymmetric velocity, in the maximum norm, and the root mean square of the non-axisymmetric field is at least an explicit multiple of the dipole measured outside. This holds for every axisymmetric circulation and every differential rotation. If the fluid is viscous and its non-axisymmetric motion either sticks to the boundary or slips freely without net equatorial angular momentum, then a steady dynamo with a nonzero axisymmetric poloidal field dissipates more power than the least Ohmic dissipation compatible with any finite set of its axisymmetric external multipoles, and we bound the excess from below. We prove four further results, under the hypotheses stated in the theorems. (1) For finitely many prescribed external multipoles, we find the least Ohmic dissipation: in closed form for balls and spherical shells whose conductivity depends only on the radius, and for the dipole of a homogeneous triaxial ellipsoid; and as a finite quadratic form for variable conductivity in general bodies. This extends results of Parker (1972) and Gubbins (1975) for the homogeneous ball. (2) In spherical shells whose diffusivity depends on the radius, the radial velocity limits the poloidal energy relative to the magnetic energy in the fluid, whatever the toroidal flow is, if the product of the radial velocity and the gradient of the diffusivity is small enough. For uniform diffusivity, we bound the axisymmetric toroidal energy that differential rotation alone can maintain. (3) In bodies of any shape with variable, possibly unbounded conductivity, every dynamo whose Ohmic dissipation has an infinite integral over time satisfies a family of lower bounds for conductivity-weighted norms of the velocity, with the constant of the sharp Sobolev inequality. (4) In a spherical shell with purely zonal flow...",
+      "title": "Maintaining an Axial Magnetic Dipole in a Uniform Axisymmetric Conductor Requires a Minimum Product of Flow and Field Asymmetry",
+      "abstract": "Cowling proved in 1933 that the motion of a conducting fluid cannot maintain a magnetic field that is symmetric about an axis. How far from symmetric must a maintained field be? For an incompressible flow in an axisymmetric conductor with uniform diffusivity, surrounded by an insulator, we prove that an axial dipole can be maintained only if the asymmetry of the flow times the asymmetry of the field is at least an explicit multiple of the dipole measured outside. This holds for every axisymmetric circulation and every differential rotation. A similar bound holds for an axisymmetric, Lipschitz continuous diffusivity if the circulation is steady. If the fluid sticks to the boundary, a steady dynamo also needs more power than the least Ohmic dissipation that its axisymmetric external field requires, and we bound the excess from below. We find the least dissipation in closed form for balls and shells with radial conductivity, and evaluate it for four planets and Ganymede. Further theorems bound the poloidal field by the radial motion, give lower bounds for the velocity in conductors of any shape, and show that a stable layer with zonal flow cannot amplify a drifting non-axisymmetric field. This work was done with the assistance of AI tools under the author's supervision and steer; the author takes full responsibility for all contents (with machine-checked Lean 4 proofs linked where applicable).",
       "category": "Magnetohydrodynamics / Planetary & Astrophysical Physics / Mathematical Physics",
       "discipline": "Physics & Science",
-      "latest_version": "MV1",
-      "version_count": 1,
+      "latest_version": "MV2",
+      "version_count": 2,
       "first_date": "2026-12-28T21:55:16Z",
-      "latest_date": "2026-12-28T21:55:16Z",
+      "latest_date": "2026-12-30T12:31:52Z",
       "published_date": "2026-12-28",
-      "pdf_url": "https://mathpreprints.org/FJRBL.VWZTM/v1.pdf",
+      "pdf_url": "https://mathpreprints.org/FJRBL.VWZTM/v2.pdf",
       "versions": [
+        {
+          "orig_version": "v2",
+          "version": "MV2",
+          "earliest_utc": "2026-12-30 12:31 UTC",
+          "earliest_utc_iso": "2026-12-30T12:31:52Z",
+          "earliest_source": "GitHub",
+          "date": "2026-12-30",
+          "pdf_url": "https://mathpreprints.org/FJRBL.VWZTM/v2.pdf",
+          "lean4": true,
+          "lean4_status": "verified",
+          "lean4_url": "https://github.com/david44hello/paper_axial_dipole_dynamo_bounds/tree/v2",
+          "note": "",
+          "zenodo_record_id": "25790842",
+          "zenodo_url": "https://zenodo.org/records/25790842",
+          "github_tag": "v2",
+          "github_tag_url": "https://github.com/david44hello/paper_axial_dipole_dynamo_bounds/tree/v2",
+          "hexagon_status": "QUEUED",
+          "palomar_id": "",
+          "platforms": {
+            "mathfolio": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://mathpreprints.org/FJRBL.VWZTM/mv2/",
+              "utc": "2026-12-30 12:36 UTC",
+              "has_pdf": true
+            },
+            "github": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://github.com/david44hello/paper_axial_dipole_dynamo_bounds/tree/v2",
+              "tag": "v2",
+              "utc": "2026-12-30 12:31 UTC"
+            },
+            "zenodo": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://zenodo.org/records/25790842",
+              "record_id": "25790842",
+              "doi": "10.5281/zenodo.25790842",
+              "version": "v2",
+              "utc": "2026-12-30 12:36 UTC"
+            },
+            "hexagon": {
+              "present": false,
+              "status": "QUEUED",
+              "url": "https://hexagonmath.org/2612.10790",
+              "id": "2612.10790",
+              "version": "",
+              "utc": ""
+            },
+            "palomar": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "utc": ""
+            }
+          },
+          "version_slug": "mv2",
+          "authors": [
+            {
+              "name": "Dave Goel",
+              "orcid": "0009-0008-7568-1943",
+              "handle": "davegoel"
+            }
+          ],
+          "pdf_sha256": "88c56d3d9469399bca7f67ea68c72174d4a885eadfb85e522342e31accffa75f",
+          "pdf_bytes": 982672,
+          "proofs": {
+            "has_proofs": true,
+            "sha256sums_url": "https://mathpreprints.org/FJRBL.VWZTM/proofs/v2/SHA256SUMS.txt",
+            "tsr_url": "https://mathpreprints.org/FJRBL.VWZTM/proofs/v2/axial_dipole_dynamo_bounds_v2.pdf.tsr",
+            "tsr_sums_url": "https://mathpreprints.org/FJRBL.VWZTM/proofs/v2/SHA256SUMS.txt.tsr",
+            "ots_url": "https://mathpreprints.org/FJRBL.VWZTM/proofs/v2/axial_dipole_dynamo_bounds_v2.pdf.ots",
+            "ots_sums_url": "https://mathpreprints.org/FJRBL.VWZTM/proofs/v2/SHA256SUMS.txt.ots",
+            "proof_doc_url": "https://mathpreprints.org/FJRBL.VWZTM/proofs/v2/TIMESTAMP_PROOF.md",
+            "github_timestamps_url": "https://github.com/david44hello/paper_axial_dipole_dynamo_bounds/tree/main/timestamps/v2",
+            "files": [
+              "SHA256SUMS.txt",
+              "SHA256SUMS.txt.ots",
+              "SHA256SUMS.txt.tsr",
+              "TIMESTAMP_PROOF.md",
+              "TIMESTAMP_PROOF.txt",
+              "axial_dipole_dynamo_bounds_v2.pdf.ots",
+              "axial_dipole_dynamo_bounds_v2.pdf.tsr"
+            ]
+          }
+        },
         {
           "orig_version": "v1",
           "version": "MV1",
@@ -16958,12 +17046,12 @@
           "pdf_url": "https://mathpreprints.org/FJRBL.VWZTM/v1.pdf",
           "lean4": true,
           "lean4_status": "verified",
-          "lean4_url": "https://github.com/david44hello/paper_axial_dipole_dynamo_bounds",
+          "lean4_url": "https://github.com/david44hello/paper_axial_dipole_dynamo_bounds/tree/v1",
           "note": "",
           "zenodo_record_id": "25730286",
           "zenodo_url": "https://zenodo.org/records/25730286",
-          "github_tag": "",
-          "github_tag_url": "https://github.com/david44hello/paper_axial_dipole_dynamo_bounds",
+          "github_tag": "v1",
+          "github_tag_url": "https://github.com/david44hello/paper_axial_dipole_dynamo_bounds/tree/v1",
           "hexagon_status": "LIVE",
           "palomar_id": "",
           "platforms": {
@@ -16977,8 +17065,8 @@
             "github": {
               "present": true,
               "status": "LIVE",
-              "url": "https://github.com/david44hello/paper_axial_dipole_dynamo_bounds",
-              "tag": "",
+              "url": "https://github.com/david44hello/paper_axial_dipole_dynamo_bounds/tree/v1",
+              "tag": "v1",
               "utc": ""
             },
             "zenodo": {
@@ -17039,24 +17127,24 @@
       ],
       "mirrors": {
         "master": {
-          "version": "MV1",
+          "version": "MV2",
           "url": "https://mathfolio.org/FJRBL.VWZTM",
           "status": "Master",
-          "pdf_url": "https://mathpreprints.org/FJRBL.VWZTM/v1.pdf"
+          "pdf_url": "https://mathpreprints.org/FJRBL.VWZTM/v2.pdf"
         },
         "zenodo": {
-          "version": "MV1",
+          "version": "MV2",
           "doi": "10.5281/zenodo.25730285",
-          "record_id": "25730286",
+          "record_id": "25790842",
           "url": "https://doi.org/10.5281/zenodo.25730285",
-          "status": "Live (MV1)"
+          "status": "Live (MV2)"
         },
         "github": {
           "repo": "david44hello/paper_axial_dipole_dynamo_bounds",
-          "version": "MV1",
-          "tag": "MV1",
+          "version": "MV2",
+          "tag": "v2",
           "url": "https://github.com/david44hello/paper_axial_dipole_dynamo_bounds",
-          "status": "Live (MV1)"
+          "status": "Live (MV2)"
         },
         "hexagon": {
           "id": "2612.10790",
@@ -28377,17 +28465,105 @@
         }
       ],
       "orcid": "0009-0008-7568-1943",
-      "title": "No Defect-Free Periodic Texture Beats Escape into the Third Dimension in Nematic Capillaries with Suitable Elastic Constants",
-      "abstract": "The elastic energy of a nematic liquid crystal has different constants for splay, twist and bend, and many sharp results on its defects are known only when the constants are equal. We construct an explicit calibration for unequal constants: after a divergence is added, the energy density is bounded from below, point by point, by a topological flux. This has three main consequences. First, it gives a short proof, without Cartesian currents, of the least energy of a pair of opposite point defects, which Giaquinta, Modica and Souček found in 1990, and it gives an explicit lower bound for every finite system of point defects. Second, in a cylindrical capillary the textures that escape into the third dimension, a mechanism found by Cladis and Kléman and by Meyer, minimize the energy among all three-dimensional textures that are periodic along the axis and free of defects, and not only among the axisymmetric ones. This holds for strong perpendicular anchoring if the splay constant is at most the twist constant, and for strong circular anchoring if it is at least the twist constant. Third, shifting the saddle-splay term gives sufficient conditions, on domains of any shape, for the stability of the uniform state in a magnetic field. We also treat colloidal particles of any genus, defect cores of finite size and chiral solitons. For flowing nematics with all six Leslie viscosities we split the viscous dissipation into independent modes and bound the dissipation and the enstrophy that a stationary active flow between no-slip walls can sustain. For two standard nematics the bound on the enstrophy is more than four times smaller than the one that uses only the smallest viscosity. Lean source link (when available): https://github.com/david44hello/paper_escaped_nematic_textures/tree/main/lean This work was done with the assistance of AI tools under the author's supervision and steer; the author takes full responsibility for all contents (with machine-checked Lean 4 proofs linked where applicable).",
+      "title": "No Periodic Texture Beats Escape into the Third Dimension in Nematic Capillaries with Suitable Elastic Constants",
+      "abstract": "In a thin capillary a nematic liquid crystal can avoid a line defect on the axis: its molecules turn toward the axis and escape into the third dimension. This has been known for more than fifty years, but only for equal elastic constants was it proved that no other three-dimensional texture has less energy. We prove it for unequal constants, among all textures that are periodic along the axis, with or without defects. We assume that the wall fixes the molecules, and that the splay constant is at most the twist constant if they stand perpendicular to the wall, and at least the twist constant if they lie along circles. The bend constant is arbitrary. For a perpendicular wall and softer twist we prove a lower bound, and we compute where the escaped texture becomes unstable against twist. The proof is a calibration: up to a divergence, the energy density is bounded from below at every point by a topological flux. It also gives bounds for finite systems of point defects, among them the least energy of a pair, which Giaquinta, Modica and Souček found in 1990. We add results on colloidal particles, magnetic fields, chiral solitons and active flows. Lean source link (when available): https://github.com/david44hello/paper_escaped_nematic_textures/tree/main/lean This work was done with the assistance of AI tools under the author's supervision and steer; the author takes full responsibility for all contents (with machine-checked Lean 4 proofs linked where applicable).",
       "category": "Liquid Crystals / Soft Matter Physics / Topological Field Theory / Nematohydrodynamics",
       "discipline": "Physics & Science",
-      "latest_version": "MV2",
-      "version_count": 2,
+      "latest_version": "MV3",
+      "version_count": 3,
       "first_date": "2026-12-26T20:30:59Z",
-      "latest_date": "2026-12-27T20:37:59Z",
+      "latest_date": "2026-12-30T12:31:25Z",
       "published_date": "2026-12-26",
-      "pdf_url": "https://mathpreprints.org/XLZKR.GQNHG/v2.pdf",
+      "pdf_url": "https://mathpreprints.org/XLZKR.GQNHG/v3.pdf",
       "versions": [
+        {
+          "orig_version": "v3",
+          "version": "MV3",
+          "earliest_utc": "2026-12-30 12:31 UTC",
+          "earliest_utc_iso": "2026-12-30T12:31:25Z",
+          "earliest_source": "GitHub",
+          "date": "2026-12-30",
+          "pdf_url": "https://mathpreprints.org/XLZKR.GQNHG/v3.pdf",
+          "lean4": true,
+          "lean4_status": "verified",
+          "lean4_url": "https://github.com/david44hello/paper_escaped_nematic_textures/tree/v3",
+          "note": "",
+          "zenodo_record_id": "25790823",
+          "zenodo_url": "https://zenodo.org/records/25790823",
+          "github_tag": "v3",
+          "github_tag_url": "https://github.com/david44hello/paper_escaped_nematic_textures/tree/v3",
+          "hexagon_status": "QUEUED",
+          "palomar_id": "",
+          "platforms": {
+            "mathfolio": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://mathpreprints.org/XLZKR.GQNHG/mv3/",
+              "utc": "2026-12-30 12:35 UTC",
+              "has_pdf": true
+            },
+            "github": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://github.com/david44hello/paper_escaped_nematic_textures/tree/v3",
+              "tag": "v3",
+              "utc": "2026-12-30 12:31 UTC"
+            },
+            "zenodo": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://zenodo.org/records/25790823",
+              "record_id": "25790823",
+              "doi": "10.5281/zenodo.25790823",
+              "version": "v3",
+              "utc": "2026-12-30 12:35 UTC"
+            },
+            "hexagon": {
+              "present": false,
+              "status": "QUEUED",
+              "url": "https://hexagonmath.org/2612.09962",
+              "id": "2612.09962",
+              "version": "",
+              "utc": ""
+            },
+            "palomar": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "utc": ""
+            }
+          },
+          "version_slug": "mv3",
+          "authors": [
+            {
+              "name": "Dave Goel",
+              "orcid": "0009-0008-7568-1943",
+              "handle": "davegoel"
+            }
+          ],
+          "pdf_sha256": "81048077e03257ee791667dbff4b893d8ffedd2e95a900a164c2b71c22bf3ca5",
+          "pdf_bytes": 965572,
+          "proofs": {
+            "has_proofs": true,
+            "sha256sums_url": "https://mathpreprints.org/XLZKR.GQNHG/proofs/v3/SHA256SUMS.txt",
+            "tsr_url": "https://mathpreprints.org/XLZKR.GQNHG/proofs/v3/escaped_nematic_textures_and_calibrations_v3.pdf.tsr",
+            "tsr_sums_url": "https://mathpreprints.org/XLZKR.GQNHG/proofs/v3/SHA256SUMS.txt.tsr",
+            "ots_url": "https://mathpreprints.org/XLZKR.GQNHG/proofs/v3/escaped_nematic_textures_and_calibrations_v3.pdf.ots",
+            "ots_sums_url": "https://mathpreprints.org/XLZKR.GQNHG/proofs/v3/SHA256SUMS.txt.ots",
+            "proof_doc_url": "https://mathpreprints.org/XLZKR.GQNHG/proofs/v3/TIMESTAMP_PROOF.md",
+            "github_timestamps_url": "https://github.com/david44hello/paper_escaped_nematic_textures/tree/main/timestamps/v3",
+            "files": [
+              "SHA256SUMS.txt",
+              "SHA256SUMS.txt.ots",
+              "SHA256SUMS.txt.tsr",
+              "TIMESTAMP_PROOF.md",
+              "TIMESTAMP_PROOF.txt",
+              "escaped_nematic_textures_and_calibrations_v3.pdf.ots",
+              "escaped_nematic_textures_and_calibrations_v3.pdf.tsr"
+            ]
+          }
+        },
         {
           "orig_version": "v2",
           "version": "MV2",
@@ -28395,7 +28571,7 @@
           "earliest_utc_iso": "2026-12-27T20:37:59Z",
           "earliest_source": "GitHub",
           "date": "2026-12-27",
-          "pdf_url": "https://mathpreprints.org/XLZKR.GQNHG/v2.pdf",
+          "pdf_url": "https://zenodo.org/records/25697381/files/escaped_nematic_textures_and_calibrations_v2.pdf",
           "lean4": true,
           "lean4_status": "verified",
           "lean4_url": "https://github.com/david44hello/paper_escaped_nematic_textures/tree/v2",
@@ -28483,7 +28659,7 @@
           "earliest_utc_iso": "2026-12-26T20:30:59Z",
           "earliest_source": "GitHub",
           "date": "2026-12-26",
-          "pdf_url": "https://zenodo.org/records/25667733/files/escaped_nematic_textures_and_calibrations_v1.pdf",
+          "pdf_url": "https://mathpreprints.org/XLZKR.GQNHG/v1.pdf",
           "lean4": false,
           "lean4_status": "none",
           "lean4_url": "",
@@ -28567,24 +28743,24 @@
       ],
       "mirrors": {
         "master": {
-          "version": "MV2",
+          "version": "MV3",
           "url": "https://mathfolio.org/XLZKR.GQNHG",
           "status": "Master",
-          "pdf_url": "https://mathpreprints.org/XLZKR.GQNHG/v2.pdf"
+          "pdf_url": "https://mathpreprints.org/XLZKR.GQNHG/v3.pdf"
         },
         "zenodo": {
-          "version": "MV2",
+          "version": "MV3",
           "doi": "10.5281/zenodo.25667732",
-          "record_id": "25697381",
+          "record_id": "25790823",
           "url": "https://doi.org/10.5281/zenodo.25667732",
-          "status": "Live (MV2)"
+          "status": "Live (MV3)"
         },
         "github": {
           "repo": "david44hello/paper_escaped_nematic_textures",
-          "version": "MV2",
-          "tag": "v2",
+          "version": "MV3",
+          "tag": "v3",
           "url": "https://github.com/david44hello/paper_escaped_nematic_textures",
-          "status": "Live (MV2)"
+          "status": "Live (MV3)"
         },
         "hexagon": {
           "id": "2612.09962",
@@ -54087,16 +54263,104 @@
       ],
       "orcid": "0009-0008-7568-1943",
       "title": "Light Doping Splits the 3D t-J Model into Hole-Free and Hole-Rich Phases at Every Fixed Weak Exchange",
-      "abstract": "We consider the t-J model on the simple cubic lattice in the thermodynamic limit, for a fixed small ratio J/t. Emery, Kivelson and Lin argued in 1990 that a lightly doped antiferromagnet separates into a phase without holes and a phase that is rich in holes. We prove this for the t-J model in three dimensions: there is J₀ > 0 such that for every fixed 0 < J/t ≤ J₀ the energy per site of the ground states is exactly an affine function of the density of holes on an interval [0, δ_J] with δ_J > 0. As J/t → 0, the number δ_J (J/t)^(-3/5) converges to a constant ρ_*, which is given explicitly in terms of the ground state energy of the undoped antiferromagnet. The two phases are seen in space: for every ν > 0 and small fixed J/t, if the density of holes is at most (1-ν) ρ_* (J/t)^(3/5), then a suitable cube size, which can be chosen as large as we like, and a suitable translation make the expected fraction of cubes with an intermediate density of holes arbitrarily small. So nearly every cube has either almost no holes, or at least the density (1-ν) ρ_* (J/t)^(3/5). The proof is a contour argument for strongly correlated states at a fixed value of J/t. The contours are defined by the numbers of holes in blocks on infinitely many scales. An essential step joins quantum states along a surface, with explicit local error bounds that are small compared with the contour gain in the application. Lean source link (when available): https://github.com/david44hello/paper_weak-exchange-phase-separation-t-j-model/tree/main/lean This work was done with the assistance of AI tools under the author's supervision and steer; the author takes full responsibility for all contents.",
+      "abstract": "When a few electrons are taken out of an antiferromagnetic insulator, they leave holes. Emery, Kivelson and Lin argued in 1990 for the t-J model that these holes gather: the system separates into a phase without holes and a phase that is rich in holes. For weak exchange J this was proved only in the limit in which J and the density of holes go to zero together, or up to a small relative error in the energy. We prove it on the simple cubic lattice at every fixed weak exchange. Let t be the hopping amplitude. There is J₀ > 0 such that for every fixed 0 < J/t ≤ J₀ the ground state energy per site in the thermodynamic limit, as a function of the density of holes, is exactly a straight line from zero up to a density δ_J > 0. The largest such δ_J is asymptotic to ρ_* (J/t)^(3/5) as J/t → 0, with a constant ρ_* that is explicit in terms of the ground state energy of the undoped antiferromagnet. The separation is also visible in space: if J/t is small enough and the density of holes is below δ_J and not too close to it, then in the ground states nearly every cube of a suitable division into large cubes has either almost no holes, or nearly the density δ_J or more. The proof combines contours on infinitely many scales with a method for joining quantum states along a surface. Lean source link (when available): https://github.com/david44hello/paper_weak-exchange-phase-separation-t-j-model/tree/main/lean This work was done with the assistance of AI tools under the author's supervision and steer; the author takes full responsibility for all contents (with machine-checked Lean 4 proofs linked where applicable).",
       "category": "Mathematics",
       "discipline": "Mathematics",
-      "latest_version": "MV2",
-      "version_count": 2,
+      "latest_version": "MV3",
+      "version_count": 3,
       "first_date": "2026-12-24T09:16:51Z",
-      "latest_date": "2026-12-28T06:23:51Z",
+      "latest_date": "2026-12-30T12:21:33Z",
       "published_date": "2026-12-24",
-      "pdf_url": "https://mathpreprints.org/TNHXL.LSBCJ/v2.pdf",
+      "pdf_url": "https://mathpreprints.org/TNHXL.LSBCJ/v3.pdf",
       "versions": [
+        {
+          "orig_version": "v3",
+          "version": "MV3",
+          "earliest_utc": "2026-12-30 12:21 UTC",
+          "earliest_utc_iso": "2026-12-30T12:21:33Z",
+          "earliest_source": "GitHub",
+          "date": "2026-12-30",
+          "pdf_url": "https://mathpreprints.org/TNHXL.LSBCJ/v3.pdf",
+          "lean4": true,
+          "lean4_status": "verified",
+          "lean4_url": "https://github.com/david44hello/paper_weak-exchange-phase-separation-t-j-model/tree/v3",
+          "note": "",
+          "zenodo_record_id": "25790360",
+          "zenodo_url": "https://zenodo.org/records/25790360",
+          "github_tag": "v3",
+          "github_tag_url": "https://github.com/david44hello/paper_weak-exchange-phase-separation-t-j-model/tree/v3",
+          "hexagon_status": "QUEUED",
+          "palomar_id": "",
+          "platforms": {
+            "mathfolio": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://mathpreprints.org/TNHXL.LSBCJ/mv3/",
+              "utc": "2026-12-30 12:37 UTC",
+              "has_pdf": true
+            },
+            "github": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://github.com/david44hello/paper_weak-exchange-phase-separation-t-j-model/tree/v3",
+              "tag": "v3",
+              "utc": "2026-12-30 12:21 UTC"
+            },
+            "zenodo": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://zenodo.org/records/25790360",
+              "record_id": "25790360",
+              "doi": "10.5281/zenodo.25790360",
+              "version": "v3",
+              "utc": "2026-12-30 12:37 UTC"
+            },
+            "hexagon": {
+              "present": false,
+              "status": "QUEUED",
+              "url": "https://hexagonmath.org/2612.10750",
+              "id": "2612.10750",
+              "version": "",
+              "utc": ""
+            },
+            "palomar": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "utc": ""
+            }
+          },
+          "version_slug": "mv3",
+          "authors": [
+            {
+              "name": "Dave Goel",
+              "orcid": "0009-0008-7568-1943",
+              "handle": "davegoel"
+            }
+          ],
+          "pdf_sha256": "518a6410620a85267ecdfbcbddb1e7bc0daf277b4c4ce6950ff9a79a1af560eb",
+          "pdf_bytes": 978946,
+          "proofs": {
+            "has_proofs": true,
+            "sha256sums_url": "https://mathpreprints.org/TNHXL.LSBCJ/proofs/v3/SHA256SUMS.txt",
+            "tsr_url": "https://mathpreprints.org/TNHXL.LSBCJ/proofs/v3/weak_exchange_t_j_model_v3.pdf.tsr",
+            "tsr_sums_url": "https://mathpreprints.org/TNHXL.LSBCJ/proofs/v3/SHA256SUMS.txt.tsr",
+            "ots_url": "https://mathpreprints.org/TNHXL.LSBCJ/proofs/v3/weak_exchange_t_j_model_v3.pdf.ots",
+            "ots_sums_url": "https://mathpreprints.org/TNHXL.LSBCJ/proofs/v3/SHA256SUMS.txt.ots",
+            "proof_doc_url": "https://mathpreprints.org/TNHXL.LSBCJ/proofs/v3/TIMESTAMP_PROOF.md",
+            "github_timestamps_url": "https://github.com/david44hello/paper_weak-exchange-phase-separation-t-j-model/tree/main/timestamps/v3",
+            "files": [
+              "SHA256SUMS.txt",
+              "SHA256SUMS.txt.ots",
+              "SHA256SUMS.txt.tsr",
+              "TIMESTAMP_PROOF.md",
+              "TIMESTAMP_PROOF.txt",
+              "weak_exchange_t_j_model_v3.pdf.ots",
+              "weak_exchange_t_j_model_v3.pdf.tsr"
+            ]
+          }
+        },
         {
           "orig_version": "v2",
           "version": "MV2",
@@ -54104,7 +54368,7 @@
           "earliest_utc_iso": "2026-12-28T06:23:51Z",
           "earliest_source": "Zenodo",
           "date": "2026-12-28",
-          "pdf_url": "https://mathpreprints.org/TNHXL.LSBCJ/v2.pdf",
+          "pdf_url": "https://zenodo.org/records/25705469/files/weak_exchange_t_j_model_v2.pdf",
           "lean4": true,
           "lean4_status": "verified",
           "lean4_url": "https://github.com/david44hello/paper_weak-exchange-phase-separation-t-j-model/tree/v2",
@@ -54192,7 +54456,7 @@
           "earliest_utc_iso": "2026-12-24T09:16:51Z",
           "earliest_source": "GitHub",
           "date": "2026-12-24",
-          "pdf_url": "https://zenodo.org/records/25595350/files/weak_exchange_t_j_model_v1.pdf",
+          "pdf_url": "https://mathpreprints.org/TNHXL.LSBCJ/v1.pdf",
           "lean4": false,
           "lean4_status": "none",
           "lean4_url": "",
@@ -54276,24 +54540,24 @@
       ],
       "mirrors": {
         "master": {
-          "version": "MV2",
+          "version": "MV3",
           "url": "https://mathfolio.org/TNHXL.LSBCJ",
           "status": "Master",
-          "pdf_url": "https://mathpreprints.org/TNHXL.LSBCJ/v2.pdf"
+          "pdf_url": "https://mathpreprints.org/TNHXL.LSBCJ/v3.pdf"
         },
         "zenodo": {
-          "version": "MV2",
+          "version": "MV3",
           "doi": "10.5281/zenodo.25595349",
-          "record_id": "25705469",
+          "record_id": "25790360",
           "url": "https://doi.org/10.5281/zenodo.25595349",
-          "status": "Live (MV2)"
+          "status": "Live (MV3)"
         },
         "github": {
           "repo": "david44hello/paper_weak-exchange-phase-separation-t-j-model",
-          "version": "MV2",
-          "tag": "v2",
+          "version": "MV3",
+          "tag": "v3",
           "url": "https://github.com/david44hello/paper_weak-exchange-phase-separation-t-j-model",
-          "status": "Live (MV2)"
+          "status": "Live (MV3)"
         },
         "hexagon": {
           "id": "2612.10750",
