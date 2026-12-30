@@ -1,7 +1,7 @@
 {
   "site_name": "MathPreprints",
   "domain": "mathpreprints.org",
-  "generated_utc": "2026-12-30T03:28:36Z",
+  "generated_utc": "2026-12-30T03:59:04Z",
   "users": [
     {
       "username": "davegoel",
@@ -9,7 +9,7 @@
       "orcid": "0009-0008-7568-1943",
       "affiliation": "Independent",
       "hosting_mode": "hosted",
-      "paper_count": 664,
+      "paper_count": 667,
       "profile_path": "/u/davegoel/",
       "scholar_url": "https://scholar.google.com/citations?user=9O2t-MoAAAAJ",
       "arxiv_url": "https://arxiv.org/a/goel_d_2.html",
@@ -37,8 +37,471 @@
       "external_works": []
     }
   ],
-  "paper_count": 664,
+  "paper_count": 667,
   "papers": [
+    {
+      "master_id": "CJZWQ.JDGPV",
+      "user": "davegoel",
+      "lifecycle_state": "ACTIVE",
+      "author": "Dave Goel",
+      "authors": [
+        {
+          "name": "Dave Goel",
+          "orcid": "0009-0008-7568-1943",
+          "handle": "davegoel"
+        }
+      ],
+      "orcid": "0009-0008-7568-1943",
+      "title": "Within One Loewy Layer of the Minimum, Carlsson's Rank Conjecture Holds at Every Odd Prime",
+      "abstract": "Let E = (ℤ/p)ʰ with p an odd prime and h ≥ 1, and let X be a nonempty finite free E-CW complex. We prove Carlsson's total ordinary mod-p Betti bound ∑_i dim_{𝔽_p} Hⁱ(X; 𝔽_p) ≥ 2ʰ whenever the sum of the Loewy lengths of the cohomology modules Hⁱ(X; 𝔽_p) over 𝔽_p E is at most h + 2, with no trivial-action, duality, or degree-gap assumption. Under trivial cohomology action, any at most h + 2 occupied degrees suffice; for h ≥ 4 and h + 2 alternating occupied degrees, the total Betti number is at least 2ʰ + 2h and, for connected spaces, individual ranks satisfy binomial lower bounds. The same algebraic method proves the Buchsbaum–Eisenbud–Horrocks rank inequalities for every nonzero homogeneous quotient of a standard graded polynomial ring over a field whose minimal graded free resolution is pure through codimension at least two, and proves total free rank at least 32 for bounded finite free complexes with nonzero finite-length homology over every five-dimensional equicharacteristic Cohen–Macaulay local factorial domain. Beyond total Loewy length h + 2, we transfer cup product to a chosen two-copy polynomial cyclic model of Peng and Wu and analyze the homology support Z of its adjacent complex for connected spaces with trivial action and alternating occupied degrees. For h + 3 alternating degrees, we prove the 2ʰ bound whenever h ≥ 2 and dim Z ≤ 1 (improving to 2ʰ + 2h at dim Z = 0), in rank five when dim Z ≤ 2, for every fixed upper bound on the first positive occupied degree in sufficiently large ranks when dim Z ≤ 2 (extending to up to (1 + η)h + 1 occupied degrees for η > 0 depending on that bound) or when dim Z ≤ 3 at h + 3 degrees, and under explicit height, span, gap, and bottom-support criteria. We also establish weighted Loewy-length inequalities over complete intersections, sparse-degree bounds independent of gaps, perfect-truncation criteria from cohomology products, and transgressive-product bounds allowing an even factor. The unrestricted odd-prime topological Carlsson conjecture remains open. This work was done with the assistance of AI tools under the author's supervision and steer; the author takes full responsibility for all contents.",
+      "category": "Mathematics",
+      "discipline": "Mathematics",
+      "latest_version": "MV1",
+      "version_count": 1,
+      "first_date": "2026-12-30T03:53:37Z",
+      "latest_date": "2026-12-30T03:53:37Z",
+      "published_date": "2026-12-30",
+      "pdf_url": "https://mathpreprints.org/CJZWQ.JDGPV/v1.pdf",
+      "versions": [
+        {
+          "orig_version": "v1",
+          "version": "MV1",
+          "earliest_utc": "2026-12-30 03:53 UTC",
+          "earliest_utc_iso": "2026-12-30T03:53:37Z",
+          "earliest_source": "GitHub",
+          "date": "2026-12-30",
+          "pdf_url": "https://mathpreprints.org/CJZWQ.JDGPV/v1.pdf",
+          "lean4": false,
+          "lean4_status": "none",
+          "lean4_url": "",
+          "note": "",
+          "zenodo_record_id": "25775640",
+          "zenodo_url": "https://zenodo.org/records/25775640",
+          "github_tag": "v1",
+          "github_tag_url": "https://github.com/david44hello/paper_carlsson_loewy_adjacent_support/tree/v1",
+          "hexagon_status": "NONE",
+          "palomar_id": "",
+          "platforms": {
+            "mathfolio": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://mathpreprints.org/CJZWQ.JDGPV/mv1/",
+              "utc": "2026-12-30 03:58 UTC",
+              "has_pdf": true
+            },
+            "github": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://github.com/david44hello/paper_carlsson_loewy_adjacent_support/tree/v1",
+              "tag": "v1",
+              "utc": "2026-12-30 03:53 UTC"
+            },
+            "zenodo": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://zenodo.org/records/25775640",
+              "record_id": "25775640",
+              "doi": "10.5281/zenodo.25775640",
+              "version": "v1",
+              "utc": "2026-12-30 03:55 UTC"
+            },
+            "hexagon": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "version": "",
+              "utc": ""
+            },
+            "palomar": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "utc": ""
+            }
+          },
+          "version_slug": "mv1",
+          "authors": [
+            {
+              "name": "Dave Goel",
+              "orcid": "0009-0008-7568-1943",
+              "handle": "davegoel"
+            }
+          ],
+          "pdf_sha256": "d973d95ad33986b1b69a358c43ea77173eafcb614c6e6deeb65c3d496853fe3a",
+          "pdf_bytes": 1499795,
+          "proofs": {
+            "has_proofs": true,
+            "sha256sums_url": "https://mathpreprints.org/CJZWQ.JDGPV/proofs/v1/SHA256SUMS.txt",
+            "tsr_url": "https://mathpreprints.org/CJZWQ.JDGPV/proofs/v1/carlsson_loewy_adjacent_support_v1.pdf.tsr",
+            "tsr_sums_url": "https://mathpreprints.org/CJZWQ.JDGPV/proofs/v1/SHA256SUMS.txt.tsr",
+            "ots_url": "https://mathpreprints.org/CJZWQ.JDGPV/proofs/v1/carlsson_loewy_adjacent_support_v1.pdf.ots",
+            "ots_sums_url": "https://mathpreprints.org/CJZWQ.JDGPV/proofs/v1/SHA256SUMS.txt.ots",
+            "proof_doc_url": "https://mathpreprints.org/CJZWQ.JDGPV/proofs/v1/TIMESTAMP_PROOF.md",
+            "github_timestamps_url": "https://github.com/david44hello/paper_carlsson_loewy_adjacent_support/tree/main/timestamps/v1",
+            "files": [
+              "SHA256SUMS.txt",
+              "SHA256SUMS.txt.ots",
+              "SHA256SUMS.txt.tsr",
+              "TIMESTAMP_PROOF.md",
+              "TIMESTAMP_PROOF.txt",
+              "carlsson_loewy_adjacent_support_v1.pdf.ots",
+              "carlsson_loewy_adjacent_support_v1.pdf.tsr"
+            ]
+          }
+        }
+      ],
+      "mirrors": {
+        "master": {
+          "version": "MV1",
+          "url": "https://mathfolio.org/CJZWQ.JDGPV",
+          "status": "Master",
+          "pdf_url": "https://mathpreprints.org/CJZWQ.JDGPV/v1.pdf"
+        },
+        "zenodo": {
+          "version": "MV1",
+          "doi": "10.5281/zenodo.25775639",
+          "record_id": "25775640",
+          "url": "https://doi.org/10.5281/zenodo.25775639",
+          "status": "Live (MV1)"
+        },
+        "github": {
+          "repo": "david44hello/paper_carlsson_loewy_adjacent_support",
+          "version": "MV1",
+          "tag": "v1",
+          "url": "https://github.com/david44hello/paper_carlsson_loewy_adjacent_support",
+          "status": "Live (MV1)"
+        },
+        "hexagon": {
+          "id": "",
+          "version": "",
+          "url": "",
+          "status": "Not on Hexagon"
+        },
+        "palomar": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "arxiv": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "lean4": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "summary": "",
+          "url": ""
+        },
+        "lean": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "url": ""
+        }
+      }
+    },
+    {
+      "master_id": "GHFTB.HHGTC",
+      "user": "davegoel",
+      "lifecycle_state": "ACTIVE",
+      "author": "Dave Goel",
+      "authors": [
+        {
+          "name": "Dave Goel",
+          "orcid": "0009-0008-7568-1943",
+          "handle": "davegoel"
+        }
+      ],
+      "orcid": "0009-0008-7568-1943",
+      "title": "Points on Null Affine Sections in Almost Every Direction Obey the Sharp Dimension Bound from Log-Squared Order Unconditionally and Logarithmic Order under a Wave Estimate",
+      "abstract": "Let m, k ≥ 2 be integers and let K in R^(m+k) be a fixed compact set. For a linear k-plane V and an integer j with 1 ≤ j ≤ k - 1, let S^j_V(K) be the set of points x in K whose parallel section K intersect (x + V) has zero j-dimensional Hausdorff measure; at j = 1 this includes all singleton section points where K intersect (x + V) = {x}. We establish two complementary families of almost-every-V upper bounds on dim_H S^j_V(K): unconditional bounds, and conditional bounds assuming the translated tube maximal estimate of OpenAI's preprint Local smoothing for the Euclidean wave equation (Corollary 9.1). Unconditionally, the sharp dimension bound m + j holds simultaneously over all 1 ≤ j ≤ k - 1 whenever j ≥ J + 8 + (J + 5) ln((m + j + 2)/j) with J = floor(log_2(m + j - 1)), with explicit geometric decay for j ≥ J + 7; for zero-length sections (j = 1) we prove dim_H S^1_V(K) ≤ m + min{log_2(m + 1) + 4, log_2(m + 16) + 9/4} uniformly in k, and we establish packing-dimension, fractional-dimension, lower-box, and sparse-cover bounds together with exceptional direction estimates. Assuming that translated tube maximal estimate in the dimensions of the induction, the sharp bound m + j holds from the logarithmic order j ≥ 6 + 4 ln((m + j + 2)/j) (with geometric decay for j ≥ 5); for zero-length sections we obtain the bound dim_H S^1_V(K) ≤ m + 5/2 - 1/(r - 1 + 7/r) (strictly below m + 5/2 for every m, k ≥ 2, where r = sqrt(8m + 9) for m ≤ 5 and r = sqrt(8m + 1) for m ≥ 6), the low-plane-dimension bounds m + 13/10, m + 1.600, m + 1.805, and m + 1.974 for k = 3, 4, 5, 6 respectively, the ambient Hausdorff-dimension bound max{m + j, (m + dim_H K)/2} (which yields m + 1 for zero-length sections whenever dim_H K ≤ m + 2), and refined bounds under low packing dimension such as m + 2 whenever dim_P K ≤ m + 4.804. Yuming He's general m + 1 conjecture for singleton sections remains open. This work was done with the assistance of AI tools under the author's supervision and steer; the author takes full responsibility for all contents.",
+      "category": "Mathematics",
+      "discipline": "Mathematics",
+      "latest_version": "MV1",
+      "version_count": 1,
+      "first_date": "2026-12-30T03:52:58Z",
+      "latest_date": "2026-12-30T03:52:58Z",
+      "published_date": "2026-12-30",
+      "pdf_url": "https://mathpreprints.org/GHFTB.HHGTC/v1.pdf",
+      "versions": [
+        {
+          "orig_version": "v1",
+          "version": "MV1",
+          "earliest_utc": "2026-12-30 03:52 UTC",
+          "earliest_utc_iso": "2026-12-30T03:52:58Z",
+          "earliest_source": "GitHub",
+          "date": "2026-12-30",
+          "pdf_url": "https://mathpreprints.org/GHFTB.HHGTC/v1.pdf",
+          "lean4": false,
+          "lean4_status": "none",
+          "lean4_url": "",
+          "note": "",
+          "zenodo_record_id": "25775478",
+          "zenodo_url": "https://zenodo.org/records/25775478",
+          "github_tag": "v1",
+          "github_tag_url": "https://github.com/david44hello/paper_null_affine_sections_dimension_bounds/tree/v1",
+          "hexagon_status": "NONE",
+          "palomar_id": "",
+          "platforms": {
+            "mathfolio": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://mathpreprints.org/GHFTB.HHGTC/mv1/",
+              "utc": "2026-12-30 03:58 UTC",
+              "has_pdf": true
+            },
+            "github": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://github.com/david44hello/paper_null_affine_sections_dimension_bounds/tree/v1",
+              "tag": "v1",
+              "utc": "2026-12-30 03:52 UTC"
+            },
+            "zenodo": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://zenodo.org/records/25775478",
+              "record_id": "25775478",
+              "doi": "10.5281/zenodo.25775478",
+              "version": "v1",
+              "utc": "2026-12-30 03:53 UTC"
+            },
+            "hexagon": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "version": "",
+              "utc": ""
+            },
+            "palomar": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "utc": ""
+            }
+          },
+          "version_slug": "mv1",
+          "authors": [
+            {
+              "name": "Dave Goel",
+              "orcid": "0009-0008-7568-1943",
+              "handle": "davegoel"
+            }
+          ],
+          "pdf_sha256": "0f3c153fef790448c5ff284f1f25ed5de3ef899175500057e6382d4beed591cc",
+          "pdf_bytes": 2481054,
+          "proofs": {
+            "has_proofs": false
+          }
+        }
+      ],
+      "mirrors": {
+        "master": {
+          "version": "MV1",
+          "url": "https://mathfolio.org/GHFTB.HHGTC",
+          "status": "Master",
+          "pdf_url": "https://mathpreprints.org/GHFTB.HHGTC/v1.pdf"
+        },
+        "zenodo": {
+          "version": "MV1",
+          "doi": "10.5281/zenodo.25775477",
+          "record_id": "25775478",
+          "url": "https://doi.org/10.5281/zenodo.25775477",
+          "status": "Live (MV1)"
+        },
+        "github": {
+          "repo": "david44hello/paper_null_affine_sections_dimension_bounds",
+          "version": "MV1",
+          "tag": "v1",
+          "url": "https://github.com/david44hello/paper_null_affine_sections_dimension_bounds",
+          "status": "Live (MV1)"
+        },
+        "hexagon": {
+          "id": "",
+          "version": "",
+          "url": "",
+          "status": "Not on Hexagon"
+        },
+        "palomar": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "arxiv": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "lean4": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "summary": "",
+          "url": ""
+        },
+        "lean": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "url": ""
+        }
+      }
+    },
+    {
+      "master_id": "QWTSV.WSMQG",
+      "user": "davegoel",
+      "lifecycle_state": "ACTIVE",
+      "author": "Dave Goel",
+      "authors": [
+        {
+          "name": "Dave Goel",
+          "orcid": "0009-0008-7568-1943",
+          "handle": "davegoel"
+        }
+      ],
+      "orcid": "0009-0008-7568-1943",
+      "title": "Gaussian Optimality of D4 at Every Rate in Cases of the Torquato–Stillinger (2008) Conjecture: FCC and Triangular Layers, Local Perturbations, Separated Defect Clusters, and Selected Checkerboard Tori",
+      "abstract": "We prove universal Gaussian optimality (at every positive parameter a, and hence for every nonnegative completely monotone function of squared distance), uniform local stability, defect resilience, and sharp torus phase-transition theorems for the four-dimensional checkerboard lattice D4 across four regimes of the Torquato–Stillinger and Cohn–Kumar–Schürmann problem. First, D4 minimizes every Gaussian energy among arbitrary stacks of independently rotated and translated face-centered cubic layers (D3 at density 1/2) at strictly increasing heights of asymptotic spacing one (with no positive lower bound on individual gaps), and among independently oriented and translated triangular layers in parallel planes at the fixed D4 scales (horizontal spacing sqrt(2) and transverse spacing 2/sqrt(3)) over a triangular transverse lattice or over arbitrary transverse sets of centered disk density sqrt(3)/2 with asymptotic placement recurrence at least one third. Second, for configurations of lower density at least 1/2, a single geometric neighborhood—defined solely by first and twenty-fourth neighbor distances off a vanishing fraction of sites, with no periodicity or lattice correspondence—gives quantitative Gaussian stability of D4 at every positive a and the energy comparison for positive mixtures; moreover, removing any finite collection of well-separated groups of up to three mutually adjacent sites (at all positive rates a, or up to four mutually adjacent sites for positive a up to 1.6) and inserting arbitrary points with repetitions strictly increases energy whenever the count is preserved and the configuration changes, with a partial-matching stability bound. Third, on the checkerboard torus R^4/D4*, the canonical subgroups of selected orders m in {4, 9, 16, 25} (1 subgroup for m = 4, 16; 8 signed-permutation subgroups for m = 9; 12 isotropic plane subgroups for m = 25) and their translates uniquely minimize every periodized Gaussian energy, extending for m = 9, 16, 25 to all probability measures with collision probability at least 1/m, with quantitative four-shell stability and sharp C^2 perturbation scales for m = 25, and all-rate Euclidean optimality for...",
+      "category": "Mathematics",
+      "discipline": "Mathematics",
+      "latest_version": "MV1",
+      "version_count": 1,
+      "first_date": "2026-12-30T03:51:46Z",
+      "latest_date": "2026-12-30T03:51:46Z",
+      "published_date": "2026-12-30",
+      "pdf_url": "https://mathpreprints.org/QWTSV.WSMQG/v1.pdf",
+      "versions": [
+        {
+          "orig_version": "v1",
+          "version": "MV1",
+          "earliest_utc": "2026-12-30 03:51 UTC",
+          "earliest_utc_iso": "2026-12-30T03:51:46Z",
+          "earliest_source": "GitHub",
+          "date": "2026-12-30",
+          "pdf_url": "https://mathpreprints.org/QWTSV.WSMQG/v1.pdf",
+          "lean4": false,
+          "lean4_status": "none",
+          "lean4_url": "",
+          "note": "",
+          "zenodo_record_id": "25771574",
+          "zenodo_url": "https://zenodo.org/records/25771574",
+          "github_tag": "v1",
+          "github_tag_url": "https://github.com/david44hello/paper_d4_universal_gaussian_optimality/tree/v1",
+          "hexagon_status": "NONE",
+          "palomar_id": "",
+          "platforms": {
+            "mathfolio": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://mathpreprints.org/QWTSV.WSMQG/mv1/",
+              "utc": "2026-12-30 03:58 UTC",
+              "has_pdf": true
+            },
+            "github": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://github.com/david44hello/paper_d4_universal_gaussian_optimality/tree/v1",
+              "tag": "v1",
+              "utc": "2026-12-30 03:51 UTC"
+            },
+            "zenodo": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://zenodo.org/records/25771574",
+              "record_id": "25771574",
+              "doi": "10.5281/zenodo.25771574",
+              "version": "v1",
+              "utc": "2026-12-30 03:52 UTC"
+            },
+            "hexagon": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "version": "",
+              "utc": ""
+            },
+            "palomar": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "utc": ""
+            }
+          },
+          "version_slug": "mv1",
+          "authors": [
+            {
+              "name": "Dave Goel",
+              "orcid": "0009-0008-7568-1943",
+              "handle": "davegoel"
+            }
+          ],
+          "pdf_sha256": "bca7c05cbbef211a945300ee61631796779d84a8852d75681e15416ce41f5e24",
+          "pdf_bytes": 1296305,
+          "proofs": {
+            "has_proofs": false
+          }
+        }
+      ],
+      "mirrors": {
+        "master": {
+          "version": "MV1",
+          "url": "https://mathfolio.org/QWTSV.WSMQG",
+          "status": "Master",
+          "pdf_url": "https://mathpreprints.org/QWTSV.WSMQG/v1.pdf"
+        },
+        "zenodo": {
+          "version": "MV1",
+          "doi": "10.5281/zenodo.25771573",
+          "record_id": "25771574",
+          "url": "https://doi.org/10.5281/zenodo.25771573",
+          "status": "Live (MV1)"
+        },
+        "github": {
+          "repo": "david44hello/paper_d4_universal_gaussian_optimality",
+          "version": "MV1",
+          "tag": "v1",
+          "url": "https://github.com/david44hello/paper_d4_universal_gaussian_optimality",
+          "status": "Live (MV1)"
+        },
+        "hexagon": {
+          "id": "",
+          "version": "",
+          "url": "",
+          "status": "Not on Hexagon"
+        },
+        "palomar": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "arxiv": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "lean4": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "summary": "",
+          "url": ""
+        },
+        "lean": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "url": ""
+        }
+      }
+    },
     {
       "master_id": "LFWCG.ZVZKK",
       "user": "davegoel",
@@ -236,15 +699,15 @@
           "earliest_source": "GitHub",
           "date": "2026-12-30",
           "pdf_url": "https://mathpreprints.org/TPHMK.HCLNJ/v1.pdf",
-          "lean4": false,
-          "lean4_status": "none",
-          "lean4_url": "",
+          "lean4": true,
+          "lean4_status": "partial",
+          "lean4_url": "https://github.com/david44hello/paper_d4_high_density_periods_layers/tree/main/lean",
           "note": "",
           "zenodo_record_id": "25772093",
           "zenodo_url": "https://zenodo.org/records/25772093",
           "github_tag": "v1",
           "github_tag_url": "https://github.com/david44hello/paper_d4_high_density_periods_layers/tree/v1",
-          "hexagon_status": "NONE",
+          "hexagon_status": "QUEUED",
           "palomar_id": "",
           "platforms": {
             "mathfolio": {
@@ -272,7 +735,7 @@
             },
             "hexagon": {
               "present": false,
-              "status": "NONE",
+              "status": "QUEUED",
               "url": "",
               "id": "",
               "version": "",
@@ -339,17 +802,17 @@
           "status": ""
         },
         "lean4": {
-          "status": "NONE",
+          "status": "PARTIAL",
           "verified": false,
-          "label": "",
-          "summary": "",
-          "url": ""
+          "label": "Lean 4 (partial)",
+          "summary": "Partial Lean 4 companion (selected steps; see paper footnote)",
+          "url": "https://github.com/david44hello/paper_d4_high_density_periods_layers/tree/main/lean"
         },
         "lean": {
-          "status": "NONE",
+          "status": "PARTIAL",
           "verified": false,
-          "label": "",
-          "url": ""
+          "label": "Partial Lean 4 companion (selected steps; see paper footnote)",
+          "url": "https://github.com/david44hello/paper_d4_high_density_periods_layers/tree/main/lean"
         }
       }
     },
@@ -3850,15 +4313,15 @@
           "earliest_source": "GitHub",
           "date": "2026-12-29",
           "pdf_url": "https://mathpreprints.org/PLFNB.BPMGS/v1.pdf",
-          "lean4": false,
-          "lean4_status": "none",
-          "lean4_url": "",
+          "lean4": true,
+          "lean4_status": "verified",
+          "lean4_url": "https://github.com/david44hello/paper_nested_vortices_unbounded_speed/tree/v1",
           "note": "",
           "zenodo_record_id": "25770134",
           "zenodo_url": "https://zenodo.org/records/25770134",
           "github_tag": "v1",
           "github_tag_url": "https://github.com/david44hello/paper_nested_vortices_unbounded_speed/tree/v1",
-          "hexagon_status": "NONE",
+          "hexagon_status": "QUEUED",
           "palomar_id": "",
           "platforms": {
             "mathfolio": {
@@ -3886,7 +4349,7 @@
             },
             "hexagon": {
               "present": false,
-              "status": "NONE",
+              "status": "QUEUED",
               "url": "",
               "id": "",
               "version": "",
@@ -3969,17 +4432,17 @@
           "status": ""
         },
         "lean4": {
-          "status": "NONE",
-          "verified": false,
-          "label": "",
-          "summary": "",
-          "url": ""
+          "status": "VERIFIED",
+          "verified": true,
+          "label": "Lean 4",
+          "summary": "Lean 4 verified (8 checked statements)",
+          "url": "https://github.com/david44hello/paper_nested_vortices_unbounded_speed/tree/main/lean"
         },
         "lean": {
-          "status": "NONE",
-          "verified": false,
-          "label": "",
-          "url": ""
+          "status": "VERIFIED",
+          "verified": true,
+          "label": "Lean 4 verified (8 checked statements)",
+          "url": "https://github.com/david44hello/paper_nested_vortices_unbounded_speed/tree/main/lean"
         }
       }
     },
@@ -7994,7 +8457,7 @@
           "zenodo_url": "https://zenodo.org/records/25754638",
           "github_tag": "v1",
           "github_tag_url": "https://github.com/david44hello/paper_hadwiger_illumination_lattice_polytopes/tree/v1",
-          "hexagon_status": "MODERATION",
+          "hexagon_status": "LIVE",
           "palomar_id": "",
           "platforms": {
             "mathfolio": {
@@ -8021,12 +8484,12 @@
               "utc": "2026-12-29 13:22 UTC"
             },
             "hexagon": {
-              "present": false,
-              "status": "MODERATION",
-              "url": "",
-              "id": "",
+              "present": true,
+              "status": "LIVE",
+              "url": "https://hexagonmath.org/2612.11933",
+              "id": "2612.11933",
               "version": "",
-              "utc": ""
+              "utc": "2026-12-30 03:22 UTC"
             },
             "palomar": {
               "present": false,
@@ -8089,10 +8552,10 @@
           "status": "Live (MV1)"
         },
         "hexagon": {
-          "id": "",
-          "version": "",
-          "url": "",
-          "status": "Not on Hexagon"
+          "id": "2612.11933",
+          "version": "MV1",
+          "url": "https://hexagonmath.org/2612.11933",
+          "status": "Live (MV1)"
         },
         "palomar": {
           "id": "",
@@ -11294,7 +11757,7 @@
           "zenodo_url": "https://zenodo.org/records/25741558",
           "github_tag": "v1",
           "github_tag_url": "https://github.com/david44hello/paper_lagrange_neck_horseshoes/tree/v1",
-          "hexagon_status": "QUEUED",
+          "hexagon_status": "MODERATION",
           "palomar_id": "",
           "platforms": {
             "mathfolio": {
@@ -11322,7 +11785,7 @@
             },
             "hexagon": {
               "present": false,
-              "status": "QUEUED",
+              "status": "MODERATION",
               "url": "",
               "id": "",
               "version": "",
@@ -11459,7 +11922,7 @@
           "zenodo_url": "https://zenodo.org/records/25741669",
           "github_tag": "v1",
           "github_tag_url": "https://github.com/david44hello/paper_infinitely_many_attracting_tori/tree/v1",
-          "hexagon_status": "MODERATION",
+          "hexagon_status": "LIVE",
           "palomar_id": "",
           "platforms": {
             "mathfolio": {
@@ -11486,12 +11949,12 @@
               "utc": "2026-12-29 06:35 UTC"
             },
             "hexagon": {
-              "present": false,
-              "status": "MODERATION",
-              "url": "",
-              "id": "",
+              "present": true,
+              "status": "LIVE",
+              "url": "https://hexagonmath.org/2612.11889",
+              "id": "2612.11889",
               "version": "",
-              "utc": ""
+              "utc": "2026-12-30 02:57 UTC"
             },
             "palomar": {
               "present": false,
@@ -11554,10 +12017,10 @@
           "status": "Live (MV1)"
         },
         "hexagon": {
-          "id": "",
-          "version": "",
-          "url": "",
-          "status": "Not on Hexagon"
+          "id": "2612.11889",
+          "version": "MV1",
+          "url": "https://hexagonmath.org/2612.11889",
+          "status": "Live (MV1)"
         },
         "palomar": {
           "id": "",
