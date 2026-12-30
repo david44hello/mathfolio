@@ -9,7 +9,7 @@ Only 32-byte SHA-256 hashes left the author's workstation to obtain these proofs
 - **Proof Package Generated:** `2026-12-30 15:25:13 UTC`
 - **Manifest (`SHA256SUMS.txt`) SHA-256:** `de6980dddba05461f7c65524a92acbb0e2c5402c0bee966d07be6f3bd30b1318`
 - **RFC 3161 Trusted Timestamp (Instant UTC):** **VERIFIED — 2026-12-30 15:25:07 UTC** (signed by DigiCert, serial `0xE840F87F8AA3EDA973B7C764F3A9A1EB`; verified locally with OpenSSL against system CA root bundle)
-- **OpenTimestamps (Bitcoin Blockchain):** **Pending Bitcoin confirmation — submitted 2026-12-30 15:25 UTC** (4 public Bitcoin calendar(s) committed; Bitcoin block inclusion typically completes in 1–2 hours; not yet Bitcoin-confirmed)
+- **OpenTimestamps (Bitcoin Blockchain):** **Confirmed in Bitcoin block #982328 at 2026-12-30 16:38:35 UTC** (block hash `000000000000000000009a77c3011048ae428b36a21ea26453e10c37766ae48c`; cryptographically verified merkle root)
 
 ## Certified Files & Exact SHA-256 Fingerprints
 | File | Size (bytes) | SHA-256 |
@@ -21,8 +21,8 @@ Only 32-byte SHA-256 hashes left the author's workstation to obtain these proofs
 ## Cryptographic Proof Files in This Folder
 - **RFC 3161 (`.tsr`):** `SHA256SUMS.txt.tsr` certifies `SHA256SUMS.txt` (SHA-256 `de6980dddba05461f7c65524a92acbb0e2c5402c0bee966d07be6f3bd30b1318`) at **`2026-12-30 15:25:07 UTC`** via DigiCert (`http://timestamp.digicert.com`), status: **VERIFIED**.
 - **RFC 3161 (`.tsr`):** `gas_column_gravity_isothermal_v1.pdf.tsr` certifies `gas_column_gravity_isothermal_v1.pdf` (SHA-256 `c5e0bfd2fe92b16986bcbfe4765fb40d205819c7636244fa58438f18f7fbd30e`) at **`2026-12-30 15:25:07 UTC`** via DigiCert (`http://timestamp.digicert.com`), status: **VERIFIED**.
-- **OpenTimestamps (`.ots`):** `SHA256SUMS.txt.ots` certifies `SHA256SUMS.txt` (SHA-256 `de6980dddba05461f7c65524a92acbb0e2c5402c0bee966d07be6f3bd30b1318`) — **Pending Bitcoin confirmation — submitted 2026-12-30 15:25 UTC** (calendars: `https://alice.btc.calendar.opentimestamps.org`, `https://bob.btc.calendar.opentimestamps.org`, `https://btc.calendar.catallaxy.com`, `https://finney.calendar.eternitywall.com`).
-- **OpenTimestamps (`.ots`):** `gas_column_gravity_isothermal_v1.pdf.ots` certifies `gas_column_gravity_isothermal_v1.pdf` (SHA-256 `c5e0bfd2fe92b16986bcbfe4765fb40d205819c7636244fa58438f18f7fbd30e`) — **Pending Bitcoin confirmation — submitted 2026-12-30 15:25 UTC** (calendars: `https://alice.btc.calendar.opentimestamps.org`, `https://bob.btc.calendar.opentimestamps.org`, `https://btc.calendar.catallaxy.com`, `https://finney.calendar.eternitywall.com`).
+- **OpenTimestamps (`.ots`):** `SHA256SUMS.txt.ots` certifies `SHA256SUMS.txt` (SHA-256 `de6980dddba05461f7c65524a92acbb0e2c5402c0bee966d07be6f3bd30b1318`) — **Confirmed in Bitcoin block #982328 at `2026-12-30 16:38:35 UTC`** (block `000000000000000000009a77c3011048ae428b36a21ea26453e10c37766ae48c`).
+- **OpenTimestamps (`.ots`):** `gas_column_gravity_isothermal_v1.pdf.ots` certifies `gas_column_gravity_isothermal_v1.pdf` (SHA-256 `c5e0bfd2fe92b16986bcbfe4765fb40d205819c7636244fa58438f18f7fbd30e`) — **Confirmed in Bitcoin block #982328 at `2026-12-30 16:38:35 UTC`** (block `000000000000000000009a77c3011048ae428b36a21ea26453e10c37766ae48c`).
 
 ## Public Links & Third-Party Web Archives
 - **Zenodo:** https://doi.org/10.5281/zenodo.25797132

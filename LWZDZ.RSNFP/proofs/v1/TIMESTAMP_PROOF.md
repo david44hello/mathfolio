@@ -9,7 +9,7 @@ Only 32-byte SHA-256 hashes left the author's workstation to obtain these proofs
 - **Proof Package Generated:** `2026-12-30 15:30:14 UTC`
 - **Manifest (`SHA256SUMS.txt`) SHA-256:** `49a6b2f0f5f5b2b7524ee2c2f9c92c8998196957ee10ef6f1ad2e5325b0c63e1`
 - **RFC 3161 Trusted Timestamp (Instant UTC):** **VERIFIED — 2026-12-30 15:30:08 UTC** (signed by DigiCert, serial `0x71E86AE05D1BD0EFEA42D64ABE7FAF67`; verified locally with OpenSSL against system CA root bundle)
-- **OpenTimestamps (Bitcoin Blockchain):** **Pending Bitcoin confirmation — submitted 2026-12-30 15:30 UTC** (4 public Bitcoin calendar(s) committed; Bitcoin block inclusion typically completes in 1–2 hours; not yet Bitcoin-confirmed)
+- **OpenTimestamps (Bitcoin Blockchain):** **Confirmed in Bitcoin block #982328 at 2026-12-30 16:38:35 UTC** (block hash `000000000000000000009a77c3011048ae428b36a21ea26453e10c37766ae48c`; cryptographically verified merkle root)
 
 ## Certified Files & Exact SHA-256 Fingerprints
 | File | Size (bytes) | SHA-256 |
@@ -21,8 +21,8 @@ Only 32-byte SHA-256 hashes left the author's workstation to obtain these proofs
 ## Cryptographic Proof Files in This Folder
 - **RFC 3161 (`.tsr`):** `SHA256SUMS.txt.tsr` certifies `SHA256SUMS.txt` (SHA-256 `49a6b2f0f5f5b2b7524ee2c2f9c92c8998196957ee10ef6f1ad2e5325b0c63e1`) at **`2026-12-30 15:30:08 UTC`** via DigiCert (`http://timestamp.digicert.com`), status: **VERIFIED**.
 - **RFC 3161 (`.tsr`):** `hilbert_expansion_every_order_v1.pdf.tsr` certifies `hilbert_expansion_every_order_v1.pdf` (SHA-256 `6bc7b7462ed5f0e72bce3d2f7264bda855915cc4fc213de41dc83f2b261c64fe`) at **`2026-12-30 15:30:08 UTC`** via DigiCert (`http://timestamp.digicert.com`), status: **VERIFIED**.
-- **OpenTimestamps (`.ots`):** `SHA256SUMS.txt.ots` certifies `SHA256SUMS.txt` (SHA-256 `49a6b2f0f5f5b2b7524ee2c2f9c92c8998196957ee10ef6f1ad2e5325b0c63e1`) — **Pending Bitcoin confirmation — submitted 2026-12-30 15:30 UTC** (calendars: `https://alice.btc.calendar.opentimestamps.org`, `https://bob.btc.calendar.opentimestamps.org`, `https://btc.calendar.catallaxy.com`, `https://finney.calendar.eternitywall.com`).
-- **OpenTimestamps (`.ots`):** `hilbert_expansion_every_order_v1.pdf.ots` certifies `hilbert_expansion_every_order_v1.pdf` (SHA-256 `6bc7b7462ed5f0e72bce3d2f7264bda855915cc4fc213de41dc83f2b261c64fe`) — **Pending Bitcoin confirmation — submitted 2026-12-30 15:30 UTC** (calendars: `https://alice.btc.calendar.opentimestamps.org`, `https://bob.btc.calendar.opentimestamps.org`, `https://btc.calendar.catallaxy.com`, `https://finney.calendar.eternitywall.com`).
+- **OpenTimestamps (`.ots`):** `SHA256SUMS.txt.ots` certifies `SHA256SUMS.txt` (SHA-256 `49a6b2f0f5f5b2b7524ee2c2f9c92c8998196957ee10ef6f1ad2e5325b0c63e1`) — **Confirmed in Bitcoin block #982328 at `2026-12-30 16:38:35 UTC`** (block `000000000000000000009a77c3011048ae428b36a21ea26453e10c37766ae48c`).
+- **OpenTimestamps (`.ots`):** `hilbert_expansion_every_order_v1.pdf.ots` certifies `hilbert_expansion_every_order_v1.pdf` (SHA-256 `6bc7b7462ed5f0e72bce3d2f7264bda855915cc4fc213de41dc83f2b261c64fe`) — **Confirmed in Bitcoin block #982328 at `2026-12-30 16:38:35 UTC`** (block `000000000000000000009a77c3011048ae428b36a21ea26453e10c37766ae48c`).
 
 ## Public Links & Third-Party Web Archives
 - **Zenodo:** https://doi.org/10.5281/zenodo.25797174

@@ -9,7 +9,7 @@ Only 32-byte SHA-256 hashes left the author's workstation to obtain these proofs
 - **Proof Package Generated:** `2026-12-30 16:40:13 UTC`
 - **Manifest (`SHA256SUMS.txt`) SHA-256:** `69e4e345d0ef8a7b7f6df3fae0bc17542817a234d20b63ad28c5de4f5ae35023`
 - **RFC 3161 Trusted Timestamp (Instant UTC):** **VERIFIED — 2026-12-30 16:40:07 UTC** (signed by DigiCert, serial `0xA70C1FE201E9786C591819F1C3A844F7`; verified locally with OpenSSL against system CA root bundle)
-- **OpenTimestamps (Bitcoin Blockchain):** **Pending Bitcoin confirmation — submitted 2026-12-30 16:40 UTC** (4 public Bitcoin calendar(s) committed; Bitcoin block inclusion typically completes in 1–2 hours; not yet Bitcoin-confirmed)
+- **OpenTimestamps (Bitcoin Blockchain):** **Confirmed in Bitcoin block #982330 at 2026-12-30 16:58:36 UTC** (block hash `00000000000000000001c0ccb330870e05ade7d2c99104fbcaf930e7c34cb36d`; cryptographically verified merkle root)
 
 ## Certified Files & Exact SHA-256 Fingerprints
 | File | Size (bytes) | SHA-256 |
@@ -21,8 +21,8 @@ Only 32-byte SHA-256 hashes left the author's workstation to obtain these proofs
 ## Cryptographic Proof Files in This Folder
 - **RFC 3161 (`.tsr`):** `SHA256SUMS.txt.tsr` certifies `SHA256SUMS.txt` (SHA-256 `69e4e345d0ef8a7b7f6df3fae0bc17542817a234d20b63ad28c5de4f5ae35023`) at **`2026-12-30 16:40:07 UTC`** via DigiCert (`http://timestamp.digicert.com`), status: **VERIFIED**.
 - **RFC 3161 (`.tsr`):** `schur_van_der_waerden_upper_bounds_v1.pdf.tsr` certifies `schur_van_der_waerden_upper_bounds_v1.pdf` (SHA-256 `469a11d475d22b4809ebc56a9d3000a035554a95dc638994869dd10bbedc20c0`) at **`2026-12-30 16:40:07 UTC`** via DigiCert (`http://timestamp.digicert.com`), status: **VERIFIED**.
-- **OpenTimestamps (`.ots`):** `SHA256SUMS.txt.ots` certifies `SHA256SUMS.txt` (SHA-256 `69e4e345d0ef8a7b7f6df3fae0bc17542817a234d20b63ad28c5de4f5ae35023`) — **Pending Bitcoin confirmation — submitted 2026-12-30 16:40 UTC** (calendars: `https://alice.btc.calendar.opentimestamps.org`, `https://bob.btc.calendar.opentimestamps.org`, `https://btc.calendar.catallaxy.com`, `https://finney.calendar.eternitywall.com`).
-- **OpenTimestamps (`.ots`):** `schur_van_der_waerden_upper_bounds_v1.pdf.ots` certifies `schur_van_der_waerden_upper_bounds_v1.pdf` (SHA-256 `469a11d475d22b4809ebc56a9d3000a035554a95dc638994869dd10bbedc20c0`) — **Pending Bitcoin confirmation — submitted 2026-12-30 16:40 UTC** (calendars: `https://alice.btc.calendar.opentimestamps.org`, `https://bob.btc.calendar.opentimestamps.org`, `https://btc.calendar.catallaxy.com`, `https://finney.calendar.eternitywall.com`).
+- **OpenTimestamps (`.ots`):** `SHA256SUMS.txt.ots` certifies `SHA256SUMS.txt` (SHA-256 `69e4e345d0ef8a7b7f6df3fae0bc17542817a234d20b63ad28c5de4f5ae35023`) — **Confirmed in Bitcoin block #982330 at `2026-12-30 16:58:36 UTC`** (block `00000000000000000001c0ccb330870e05ade7d2c99104fbcaf930e7c34cb36d`).
+- **OpenTimestamps (`.ots`):** `schur_van_der_waerden_upper_bounds_v1.pdf.ots` certifies `schur_van_der_waerden_upper_bounds_v1.pdf` (SHA-256 `469a11d475d22b4809ebc56a9d3000a035554a95dc638994869dd10bbedc20c0`) — **Confirmed in Bitcoin block #982330 at `2026-12-30 16:58:36 UTC`** (block `00000000000000000001c0ccb330870e05ade7d2c99104fbcaf930e7c34cb36d`).
 
 ## Public Links & Third-Party Web Archives
 - **Zenodo:** https://doi.org/10.5281/zenodo.25799444

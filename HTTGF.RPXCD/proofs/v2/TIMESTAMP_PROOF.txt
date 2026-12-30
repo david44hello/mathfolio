@@ -11,7 +11,7 @@ Timestamp Status at a Glance
 - Proof Package Generated: 2026-12-30 15:50:13 UTC
 - Manifest (SHA256SUMS.txt) SHA-256: b27188b53e6242490bd1d893eb6d32d73fe33db256fb0c4ce339e943aff30974
 - RFC 3161 Trusted Timestamp (Instant UTC): VERIFIED — 2026-12-30 15:50:07 UTC (signed by DigiCert, serial 0x86CD35885AC5A7B0F410DB1355D18589; verified locally with OpenSSL against system CA root bundle)
-- OpenTimestamps (Bitcoin Blockchain): Pending Bitcoin confirmation — submitted 2026-12-30 15:50 UTC (4 public Bitcoin calendar(s) committed; Bitcoin block inclusion typically completes in 1–2 hours; not yet Bitcoin-confirmed)
+- OpenTimestamps (Bitcoin Blockchain): Confirmed in Bitcoin block #982328 at 2026-12-30 16:38:35 UTC (block hash 000000000000000000009a77c3011048ae428b36a21ea26453e10c37766ae48c; cryptographically verified merkle root)
 
 Certified Files & Exact SHA-256 Fingerprints
 --------------------------------------------
@@ -24,8 +24,8 @@ Cryptographic Proof Files in This Folder
 ----------------------------------------
 - RFC 3161 (.tsr): SHA256SUMS.txt.tsr certifies SHA256SUMS.txt (SHA-256 b27188b53e6242490bd1d893eb6d32d73fe33db256fb0c4ce339e943aff30974) at 2026-12-30 15:50:07 UTC via DigiCert (http://timestamp.digicert.com), status: VERIFIED.
 - RFC 3161 (.tsr): gas_column_gravity_isothermal_v2.pdf.tsr certifies gas_column_gravity_isothermal_v2.pdf (SHA-256 5654cde68b779990e9d900c95028da46bf8cbaa7b480373ec4ff832a6e9f6463) at 2026-12-30 15:50:07 UTC via DigiCert (http://timestamp.digicert.com), status: VERIFIED.
-- OpenTimestamps (.ots): SHA256SUMS.txt.ots certifies SHA256SUMS.txt (SHA-256 b27188b53e6242490bd1d893eb6d32d73fe33db256fb0c4ce339e943aff30974) — Pending Bitcoin confirmation — submitted 2026-12-30 15:50 UTC (calendars: https://alice.btc.calendar.opentimestamps.org, https://bob.btc.calendar.opentimestamps.org, https://btc.calendar.catallaxy.com, https://finney.calendar.eternitywall.com).
-- OpenTimestamps (.ots): gas_column_gravity_isothermal_v2.pdf.ots certifies gas_column_gravity_isothermal_v2.pdf (SHA-256 5654cde68b779990e9d900c95028da46bf8cbaa7b480373ec4ff832a6e9f6463) — Pending Bitcoin confirmation — submitted 2026-12-30 15:50 UTC (calendars: https://alice.btc.calendar.opentimestamps.org, https://bob.btc.calendar.opentimestamps.org, https://btc.calendar.catallaxy.com, https://finney.calendar.eternitywall.com).
+- OpenTimestamps (.ots): SHA256SUMS.txt.ots certifies SHA256SUMS.txt (SHA-256 b27188b53e6242490bd1d893eb6d32d73fe33db256fb0c4ce339e943aff30974) — Confirmed in Bitcoin block #982328 at 2026-12-30 16:38:35 UTC (block 000000000000000000009a77c3011048ae428b36a21ea26453e10c37766ae48c).
+- OpenTimestamps (.ots): gas_column_gravity_isothermal_v2.pdf.ots certifies gas_column_gravity_isothermal_v2.pdf (SHA-256 5654cde68b779990e9d900c95028da46bf8cbaa7b480373ec4ff832a6e9f6463) — Confirmed in Bitcoin block #982328 at 2026-12-30 16:38:35 UTC (block 000000000000000000009a77c3011048ae428b36a21ea26453e10c37766ae48c).
 
 Public Links & Third-Party Web Archives
 ---------------------------------------
