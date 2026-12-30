@@ -1,7 +1,7 @@
 {
   "site_name": "MathPreprints",
   "domain": "mathpreprints.org",
-  "generated_utc": "2026-12-30T18:43:53Z",
+  "generated_utc": "2026-12-30T19:14:15Z",
   "users": [
     {
       "username": "davegoel",
@@ -1237,9 +1237,9 @@
           "earliest_source": "Zenodo",
           "date": "2026-12-30",
           "pdf_url": "https://mathpreprints.org/ZCDNX.RMSDN/v2.pdf",
-          "lean4": false,
-          "lean4_status": "none",
-          "lean4_url": "",
+          "lean4": true,
+          "lean4_status": "partial",
+          "lean4_url": "https://github.com/david44hello/paper_hard_sphere_gas_follows_euler/tree/main/lean",
           "note": "",
           "zenodo_record_id": "25790940",
           "zenodo_url": "https://zenodo.org/records/25790940",
@@ -1325,9 +1325,9 @@
           "earliest_source": "GitHub",
           "date": "2026-12-30",
           "pdf_url": "https://zenodo.org/records/25783827/files/hard_sphere_gas_follows_euler_v1.pdf",
-          "lean4": true,
-          "lean4_status": "partial",
-          "lean4_url": "https://github.com/david44hello/paper_hard_sphere_gas_follows_euler/tree/v1",
+          "lean4": false,
+          "lean4_status": "none",
+          "lean4_url": "",
           "note": "",
           "zenodo_record_id": "25783827",
           "zenodo_url": "https://zenodo.org/records/25783827",
@@ -1448,13 +1448,13 @@
           "verified": false,
           "label": "Lean 4 (partial)",
           "summary": "Partial Lean 4 companion (selected steps; see paper footnote)",
-          "url": "https://github.com/david44hello/paper_hard_sphere_gas_follows_euler"
+          "url": "https://github.com/david44hello/paper_hard_sphere_gas_follows_euler/tree/main/lean"
         },
         "lean": {
           "status": "PARTIAL",
           "verified": false,
           "label": "Partial Lean 4 companion (selected steps; see paper footnote)",
-          "url": "https://github.com/david44hello/paper_hard_sphere_gas_follows_euler"
+          "url": "https://github.com/david44hello/paper_hard_sphere_gas_follows_euler/tree/main/lean"
         }
       }
     },
