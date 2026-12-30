@@ -1,7 +1,7 @@
 {
   "site_name": "MathPreprints",
   "domain": "mathpreprints.org",
-  "generated_utc": "2026-12-30T02:46:42Z",
+  "generated_utc": "2026-12-30T02:56:19Z",
   "users": [
     {
       "username": "davegoel",
@@ -9,7 +9,7 @@
       "orcid": "0009-0008-7568-1943",
       "affiliation": "Independent",
       "hosting_mode": "hosted",
-      "paper_count": 659,
+      "paper_count": 661,
       "profile_path": "/u/davegoel/",
       "scholar_url": "https://scholar.google.com/citations?user=9O2t-MoAAAAJ",
       "arxiv_url": "https://arxiv.org/a/goel_d_2.html",
@@ -37,8 +37,322 @@
       "external_works": []
     }
   ],
-  "paper_count": 659,
+  "paper_count": 661,
   "papers": [
+    {
+      "master_id": "PBDNZ.KJWPJ",
+      "user": "davegoel",
+      "lifecycle_state": "ACTIVE",
+      "author": "Dave Goel",
+      "authors": [
+        {
+          "name": "Dave Goel",
+          "orcid": "0009-0008-7568-1943",
+          "handle": "davegoel"
+        }
+      ],
+      "orcid": "0009-0008-7568-1943",
+      "title": "Beyond Einstein's (1906) Formula: Force Chains and Inertia Bound the Viscosity of 3D Suspensions from Below",
+      "abstract": "Paint, fresh concrete, magma and emulsions are fluids that carry particles, drops or bubbles. Beyond very dilute and slow flows, their viscosity is mostly predicted by asymptotic formulas, simulations and empirical fits. We prove bounds and exact splittings for it in three dimensions, under explicitly stated hypotheses. The main results rest on new explicit constructions. First, for rigid spheres of arbitrary sizes, with or without Navier slip at their surfaces, we construct a stress field in exact equilibrium inside the narrow gaps between neighboring spheres. If the gap regions are disjoint, it gives a lower bound for the effective viscosity at every finite gap width. The bound is positive exactly when some set of balanced forces along the lines of centers does nonzero work on the imposed strain. For small gaps it recovers Reynolds' lubrication law without slip and, when the slip length scales with the gap, Hocking's law. Second, at every particle Reynolds number $\\mathrm{Re}_p$, the viscosity of a sheared suspension is the mean Stokes viscosity of its changing arrangements plus two nonnegative terms, one from inertia and one from collisions, which we assume to create no energy. For small $\\mathrm{Re}_p$ and an isolated sphere we compute in closed form the best lower bound for the inertial term that test flows in a concentric shell can give. It grows linearly with the radius of the shell. Hence, for one neutrally buoyant sphere in the middle of a shear cell, the inertial viscosity divided by $\\phi\\,\\mathrm{Re}_p^2$, where $\\phi$ is the volume fraction, tends to infinity when first $\\mathrm{Re}_p\\to0$ and then the cell grows in all directions. Further results treat Brownian particles with smooth soft interactions, whose thermal viscosity falls at least like the inverse square of the shear rate if the interactions and the mobility stay fixed and the drift is free of divergence; emulsions, where the effect of surface tension has an explicit upper bound in terms of the area of the surfaces at every viscosity ratio, bubbles included; and rough particles in contact, where sharp bounds on the contact stresses give lower bounds for the friction coefficient. The...",
+      "category": "Fluid Mechanics / Soft Condensed Matter / Continuum Mechanics / Mathematical Physics",
+      "discipline": "Physics & Science",
+      "latest_version": "MV1",
+      "version_count": 1,
+      "first_date": "2026-12-30T02:52:57Z",
+      "latest_date": "2026-12-30T02:52:57Z",
+      "published_date": "2026-12-30",
+      "pdf_url": "https://mathpreprints.org/PBDNZ.KJWPJ/v1.pdf",
+      "versions": [
+        {
+          "orig_version": "v1",
+          "version": "MV1",
+          "earliest_utc": "2026-12-30 02:52 UTC",
+          "earliest_utc_iso": "2026-12-30T02:52:57Z",
+          "earliest_source": "GitHub",
+          "date": "2026-12-30",
+          "pdf_url": "https://mathpreprints.org/PBDNZ.KJWPJ/v1.pdf",
+          "lean4": false,
+          "lean4_status": "none",
+          "lean4_url": "",
+          "note": "",
+          "zenodo_record_id": "25773980",
+          "zenodo_url": "https://zenodo.org/records/25773980",
+          "github_tag": "v1",
+          "github_tag_url": "https://github.com/david44hello/paper_suspension_viscosity_bounds/tree/v1",
+          "hexagon_status": "NONE",
+          "palomar_id": "",
+          "platforms": {
+            "mathfolio": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://mathpreprints.org/PBDNZ.KJWPJ/mv1/",
+              "utc": "2026-12-30 02:55 UTC",
+              "has_pdf": true
+            },
+            "github": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://github.com/david44hello/paper_suspension_viscosity_bounds/tree/v1",
+              "tag": "v1",
+              "utc": "2026-12-30 02:52 UTC"
+            },
+            "zenodo": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://zenodo.org/records/25773980",
+              "record_id": "25773980",
+              "doi": "10.5281/zenodo.25773980",
+              "version": "v1",
+              "utc": "2026-12-30 02:55 UTC"
+            },
+            "hexagon": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "version": "",
+              "utc": ""
+            },
+            "palomar": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "utc": ""
+            }
+          },
+          "version_slug": "mv1",
+          "authors": [
+            {
+              "name": "Dave Goel",
+              "orcid": "0009-0008-7568-1943",
+              "handle": "davegoel"
+            }
+          ],
+          "pdf_sha256": "60392703c1b4769a39ffdd299686a158cfedbb9f7395772ee3f861739c069ba8",
+          "pdf_bytes": 1035436,
+          "proofs": {
+            "has_proofs": true,
+            "sha256sums_url": "https://mathpreprints.org/PBDNZ.KJWPJ/proofs/v1/SHA256SUMS.txt",
+            "tsr_url": "https://mathpreprints.org/PBDNZ.KJWPJ/proofs/v1/suspension_viscosity_bounds_v1.pdf.tsr",
+            "tsr_sums_url": "https://mathpreprints.org/PBDNZ.KJWPJ/proofs/v1/SHA256SUMS.txt.tsr",
+            "ots_url": "https://mathpreprints.org/PBDNZ.KJWPJ/proofs/v1/suspension_viscosity_bounds_v1.pdf.ots",
+            "ots_sums_url": "https://mathpreprints.org/PBDNZ.KJWPJ/proofs/v1/SHA256SUMS.txt.ots",
+            "proof_doc_url": "https://mathpreprints.org/PBDNZ.KJWPJ/proofs/v1/TIMESTAMP_PROOF.md",
+            "github_timestamps_url": "https://github.com/david44hello/paper_suspension_viscosity_bounds/tree/main/timestamps/v1",
+            "files": [
+              "SHA256SUMS.txt",
+              "SHA256SUMS.txt.ots",
+              "SHA256SUMS.txt.tsr",
+              "TIMESTAMP_PROOF.md",
+              "TIMESTAMP_PROOF.txt",
+              "suspension_viscosity_bounds_v1.pdf.ots",
+              "suspension_viscosity_bounds_v1.pdf.tsr"
+            ]
+          }
+        }
+      ],
+      "mirrors": {
+        "master": {
+          "version": "MV1",
+          "url": "https://mathfolio.org/PBDNZ.KJWPJ",
+          "status": "Master",
+          "pdf_url": "https://mathpreprints.org/PBDNZ.KJWPJ/v1.pdf"
+        },
+        "zenodo": {
+          "version": "MV1",
+          "doi": "10.5281/zenodo.25773979",
+          "record_id": "25773980",
+          "url": "https://doi.org/10.5281/zenodo.25773979",
+          "status": "Live (MV1)"
+        },
+        "github": {
+          "repo": "david44hello/paper_suspension_viscosity_bounds",
+          "version": "MV1",
+          "tag": "v1",
+          "url": "https://github.com/david44hello/paper_suspension_viscosity_bounds",
+          "status": "Live (MV1)"
+        },
+        "hexagon": {
+          "id": "",
+          "version": "",
+          "url": "",
+          "status": "Not on Hexagon"
+        },
+        "palomar": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "arxiv": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "lean4": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "summary": "",
+          "url": ""
+        },
+        "lean": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "url": ""
+        }
+      }
+    },
+    {
+      "master_id": "CWDJJ.LWVZG",
+      "user": "davegoel",
+      "lifecycle_state": "ACTIVE",
+      "author": "Dave Goel",
+      "authors": [
+        {
+          "name": "Dave Goel",
+          "orcid": "0009-0008-7568-1943",
+          "handle": "davegoel"
+        }
+      ],
+      "orcid": "0009-0008-7568-1943",
+      "title": "Magnetic Soundings Cap How Deep a Planet Can Hide Its Conductors, Even in Fully 3D Interiors",
+      "abstract": "Magnetic measurements at the surface or from orbit sense electrical conductors deep inside planets and moons, such as hot or partly molten rock, or an ocean under ice. Rigorous bounds that need no model of the interior were known mainly for conductivity that depends on depth alone. We prove such bounds for three-dimensional interiors, in which the conductivity may vary in every direction and may be anisotropic. The setting is linear, quasi-static induction in nonmagnetic bodies: a sphere with spherical-harmonic data, or laterally periodic ground under a uniform source field. (1) Certain matrices built from the responses at several frequencies must be positive semidefinite. This gives a test on a single magnetotelluric impedance tensor. Every horizontally layered anisotropic Earth that ends at depth in one of three standard ways passes it with its laterally uniform response, and no invertible real distortion of the electric field by shallow structure can change the result. (2) Responses at several frequencies and harmonics together cap the depth of the shallowest conductor, where every region with nonzero conductivity counts, and bound a weighted integral of the conductivity over the whole interior from below. (3) At imaginary frequencies, the surface admittance of an uneven thin ocean layer over a mantle is enclosed between two bounds; if the mantle is isotropic and radially symmetric, the width of the enclosure depends on the ocean alone. (4) Integrals of the response over all frequencies obey exact sum rules. (5) At imaginary frequencies, traces of the response lie between those of two averaged one-dimensional models, for a sphere without a surface layer and for periodic ground. In a sample of 2,397 impedance tensors from the EarthScope USArray, the test flags 297 tensors whose off-diagonal phases both look normal; 90 of them exceed three standard deviations of a simple noise model. For Europa, if the published lower bound 0.70 for the induction amplitude is read as twice the modulus of the diagonal dipole response, the shallowest conductor lies at most 175.0 km deep. This value was known for uniform spherical shells, and it now holds for every...",
+      "category": "Geophysical & Planetary Electromagnetism / Solid-Earth & Icy-Moon Induction / Mathematical Physics",
+      "discipline": "Physics & Science",
+      "latest_version": "MV1",
+      "version_count": 1,
+      "first_date": "2026-12-30T02:52:12Z",
+      "latest_date": "2026-12-30T02:52:12Z",
+      "published_date": "2026-12-30",
+      "pdf_url": "https://mathpreprints.org/CWDJJ.LWVZG/v1.pdf",
+      "versions": [
+        {
+          "orig_version": "v1",
+          "version": "MV1",
+          "earliest_utc": "2026-12-30 02:52 UTC",
+          "earliest_utc_iso": "2026-12-30T02:52:12Z",
+          "earliest_source": "GitHub",
+          "date": "2026-12-30",
+          "pdf_url": "https://mathpreprints.org/CWDJJ.LWVZG/v1.pdf",
+          "lean4": false,
+          "lean4_status": "none",
+          "lean4_url": "",
+          "note": "",
+          "zenodo_record_id": "25774885",
+          "zenodo_url": "https://zenodo.org/records/25774885",
+          "github_tag": "v1",
+          "github_tag_url": "https://github.com/david44hello/paper_planetary_induction_bounds/tree/v1",
+          "hexagon_status": "NONE",
+          "palomar_id": "",
+          "platforms": {
+            "mathfolio": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://mathpreprints.org/CWDJJ.LWVZG/mv1/",
+              "utc": "2026-12-30 02:55 UTC",
+              "has_pdf": true
+            },
+            "github": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://github.com/david44hello/paper_planetary_induction_bounds/tree/v1",
+              "tag": "v1",
+              "utc": "2026-12-30 02:52 UTC"
+            },
+            "zenodo": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://zenodo.org/records/25774885",
+              "record_id": "25774885",
+              "doi": "10.5281/zenodo.25774885",
+              "version": "v1",
+              "utc": "2026-12-30 02:55 UTC"
+            },
+            "hexagon": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "version": "",
+              "utc": ""
+            },
+            "palomar": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "utc": ""
+            }
+          },
+          "version_slug": "mv1",
+          "authors": [
+            {
+              "name": "Dave Goel",
+              "orcid": "0009-0008-7568-1943",
+              "handle": "davegoel"
+            }
+          ],
+          "pdf_sha256": "492048f23f716a0b9b83590d3f9850d6ae3eb8cfae640e88d9e7155807424f7c",
+          "pdf_bytes": 1005222,
+          "proofs": {
+            "has_proofs": false
+          }
+        }
+      ],
+      "mirrors": {
+        "master": {
+          "version": "MV1",
+          "url": "https://mathfolio.org/CWDJJ.LWVZG",
+          "status": "Master",
+          "pdf_url": "https://mathpreprints.org/CWDJJ.LWVZG/v1.pdf"
+        },
+        "zenodo": {
+          "version": "MV1",
+          "doi": "10.5281/zenodo.25774884",
+          "record_id": "25774885",
+          "url": "https://doi.org/10.5281/zenodo.25774884",
+          "status": "Live (MV1)"
+        },
+        "github": {
+          "repo": "david44hello/paper_planetary_induction_bounds",
+          "version": "MV1",
+          "tag": "v1",
+          "url": "https://github.com/david44hello/paper_planetary_induction_bounds",
+          "status": "Live (MV1)"
+        },
+        "hexagon": {
+          "id": "",
+          "version": "",
+          "url": "",
+          "status": "Not on Hexagon"
+        },
+        "palomar": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "arxiv": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "lean4": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "summary": "",
+          "url": ""
+        },
+        "lean": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "url": ""
+        }
+      }
+    },
     {
       "master_id": "GVPTT.LXMPH",
       "user": "davegoel",
@@ -58493,7 +58807,7 @@
           "earliest_utc_iso": "2026-12-22T02:39:24Z",
           "earliest_source": "Zenodo",
           "date": "2026-12-22",
-          "pdf_url": "https://mathpreprints.org/PKZBQ.VDQTV/v1.pdf",
+          "pdf_url": "https://zenodo.org/records/25510818/files/exact_law_turbulent_mixing_heat_salt_v1.pdf",
           "lean4": false,
           "lean4_status": "none",
           "lean4_url": "",
