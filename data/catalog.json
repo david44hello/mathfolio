@@ -1,7 +1,7 @@
 {
   "site_name": "MathPreprints",
   "domain": "mathpreprints.org",
-  "generated_utc": "2026-12-30T06:34:30Z",
+  "generated_utc": "2026-12-30T06:45:19Z",
   "users": [
     {
       "username": "davegoel",
@@ -9,7 +9,7 @@
       "orcid": "0009-0008-7568-1943",
       "affiliation": "Independent",
       "hosting_mode": "hosted",
-      "paper_count": 674,
+      "paper_count": 675,
       "profile_path": "/u/davegoel/",
       "scholar_url": "https://scholar.google.com/citations?user=9O2t-MoAAAAJ",
       "arxiv_url": "https://arxiv.org/a/goel_d_2.html",
@@ -37,8 +37,173 @@
       "external_works": []
     }
   ],
-  "paper_count": 674,
+  "paper_count": 675,
   "papers": [
+    {
+      "master_id": "MZBKS.SNQLK",
+      "user": "davegoel",
+      "lifecycle_state": "ACTIVE",
+      "author": "Dave Goel",
+      "authors": [
+        {
+          "name": "Dave Goel",
+          "orcid": "0009-0008-7568-1943",
+          "handle": "davegoel"
+        }
+      ],
+      "orcid": "0009-0008-7568-1943",
+      "title": "Sufficient Lattice Density or Near-Maximal Projected Pair Counts Force 4D Checkerboard Rigidity at the Unit Fourier Gap",
+      "abstract": "We prove four purely analytic rigidity theorems for translation-bounded counting measures with an open Fourier gap, requiring no periodicity or structural regularity on the remaining points, and deduce conditional high-density Gaussian optimality of the four-dimensional checkerboard lattice D_4 in the Torquato–Stillinger (2008) conjecture. First, in every dimension k ≥ 2, removing a periodic subconfiguration P (a finite list of a ≥ 1 translates of a full-rank lattice L) of density d from a counting measure with open Fourier gap (ρ, g) (that is, Fourier transform ρ δ_0 on the open ball of radius g) leaves residual density bounded below by an explicit integral F(g/2) of sampling-matrix ranks over a reciprocal fundamental cell; equality forces every period of P to extend to the entire configuration, and when F(g/2) equals the volume of the ball of radius g/2 the inequality is strict, with a uniform positive excess depending only on k, g, and min_{m ≥ 0} |1 - m d/ρ| whenever a = 1 and ρ/d is nonintegral. Second, in ℝ^4 at the unit Fourier gap X̂ = (1/2) δ_0 on the open unit ball, X is congruent to D_4 whenever it contains one translate of a full-rank lattice of covolume at most 6.006 (past the covolume-6 one-third density threshold, where short-label triangles yield either a formal modulo-3 character assignment or a direct supporting-grid branch) or two translates of a common full-rank lattice of covolume at most 6.2, with all remaining points arbitrary. Third, in a single affine three-plane inside a unit-gap configuration X ⊂ ℝ^4, if a contained section Y has the induced three-dimensional Fourier gap Ŷ = (1/2) δ_0 on the open ball of squared radius 3/4 and contains a rank-three lattice translate of density at least 0.1591 (improving the trace-bound threshold 1/2 - π√3/16), then Y is congruent to the three-dimensional checkerboard D_3 and X to D_4. Fourth, in a single product window D_R^E × D_L^F of closed disks of radii R, L in orthogonal two-planes E, F ⊂ ℝ^4, the normalized count of ordered pairs whose orthogonal E-projections π_E differ by at most ε is asymptotically bounded by 1/(2√3) as R, L → ∞ and ε ↓ 0; a sufficiently small absolute deficit from this...",
+      "category": "Mathematics",
+      "discipline": "Mathematics",
+      "latest_version": "MV1",
+      "version_count": 1,
+      "first_date": "2026-12-30T06:36:46Z",
+      "latest_date": "2026-12-30T06:36:46Z",
+      "published_date": "2026-12-30",
+      "pdf_url": "https://mathpreprints.org/MZBKS.SNQLK/v1.pdf",
+      "versions": [
+        {
+          "orig_version": "v1",
+          "version": "MV1",
+          "earliest_utc": "2026-12-30 06:36 UTC",
+          "earliest_utc_iso": "2026-12-30T06:36:46Z",
+          "earliest_source": "GitHub",
+          "date": "2026-12-30",
+          "pdf_url": "https://mathpreprints.org/MZBKS.SNQLK/v1.pdf",
+          "lean4": false,
+          "lean4_status": "none",
+          "lean4_url": "",
+          "note": "",
+          "zenodo_record_id": "25780678",
+          "zenodo_url": "https://zenodo.org/records/25780678",
+          "github_tag": "v1",
+          "github_tag_url": "https://github.com/david44hello/paper_d4_sampling_equality_lattice_inclusion/tree/v1",
+          "hexagon_status": "NONE",
+          "palomar_id": "",
+          "platforms": {
+            "mathfolio": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://mathpreprints.org/MZBKS.SNQLK/mv1/",
+              "utc": "2026-12-30 06:43 UTC",
+              "has_pdf": true
+            },
+            "github": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://github.com/david44hello/paper_d4_sampling_equality_lattice_inclusion/tree/v1",
+              "tag": "v1",
+              "utc": "2026-12-30 06:36 UTC"
+            },
+            "zenodo": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://zenodo.org/records/25780678",
+              "record_id": "25780678",
+              "doi": "10.5281/zenodo.25780678",
+              "version": "v1",
+              "utc": "2026-12-30 06:40 UTC"
+            },
+            "hexagon": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "version": "",
+              "utc": ""
+            },
+            "palomar": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "utc": ""
+            }
+          },
+          "version_slug": "mv1",
+          "authors": [
+            {
+              "name": "Dave Goel",
+              "orcid": "0009-0008-7568-1943",
+              "handle": "davegoel"
+            }
+          ],
+          "pdf_sha256": "c0154dfaccaf190a1fd21a386a7d90ab0ef26a2125f287ed5a73d37ba59c6771",
+          "pdf_bytes": 648564,
+          "proofs": {
+            "has_proofs": true,
+            "sha256sums_url": "https://mathpreprints.org/MZBKS.SNQLK/proofs/v1/SHA256SUMS.txt",
+            "tsr_url": "https://mathpreprints.org/MZBKS.SNQLK/proofs/v1/d4_sampling_equality_lattice_inclusion_v1.pdf.tsr",
+            "tsr_sums_url": "https://mathpreprints.org/MZBKS.SNQLK/proofs/v1/SHA256SUMS.txt.tsr",
+            "ots_url": "https://mathpreprints.org/MZBKS.SNQLK/proofs/v1/d4_sampling_equality_lattice_inclusion_v1.pdf.ots",
+            "ots_sums_url": "https://mathpreprints.org/MZBKS.SNQLK/proofs/v1/SHA256SUMS.txt.ots",
+            "proof_doc_url": "https://mathpreprints.org/MZBKS.SNQLK/proofs/v1/TIMESTAMP_PROOF.md",
+            "github_timestamps_url": "https://github.com/david44hello/paper_d4_sampling_equality_lattice_inclusion/tree/main/timestamps/v1",
+            "files": [
+              "SHA256SUMS.txt",
+              "SHA256SUMS.txt.ots",
+              "SHA256SUMS.txt.tsr",
+              "TIMESTAMP_PROOF.md",
+              "TIMESTAMP_PROOF.txt",
+              "d4_sampling_equality_lattice_inclusion_v1.pdf.ots",
+              "d4_sampling_equality_lattice_inclusion_v1.pdf.tsr"
+            ]
+          }
+        }
+      ],
+      "mirrors": {
+        "master": {
+          "version": "MV1",
+          "url": "https://mathfolio.org/MZBKS.SNQLK",
+          "status": "Master",
+          "pdf_url": "https://mathpreprints.org/MZBKS.SNQLK/v1.pdf"
+        },
+        "zenodo": {
+          "version": "MV1",
+          "doi": "10.5281/zenodo.25780677",
+          "record_id": "25780678",
+          "url": "https://doi.org/10.5281/zenodo.25780677",
+          "status": "Live (MV1)"
+        },
+        "github": {
+          "repo": "david44hello/paper_d4_sampling_equality_lattice_inclusion",
+          "version": "MV1",
+          "tag": "v1",
+          "url": "https://github.com/david44hello/paper_d4_sampling_equality_lattice_inclusion",
+          "status": "Live (MV1)"
+        },
+        "hexagon": {
+          "id": "",
+          "version": "",
+          "url": "",
+          "status": "Not on Hexagon"
+        },
+        "palomar": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "arxiv": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "lean4": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "summary": "",
+          "url": ""
+        },
+        "lean": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "url": ""
+        }
+      }
+    },
     {
       "master_id": "JRBFH.JVZRW",
       "user": "davegoel",
@@ -19274,7 +19439,7 @@
           "zenodo_url": "https://zenodo.org/records/25694141",
           "github_tag": "v1",
           "github_tag_url": "https://github.com/david44hello/paper_graphical_zonotopes_girth_triangles/tree/v1",
-          "hexagon_status": "QUEUED",
+          "hexagon_status": "MODERATION",
           "palomar_id": "",
           "platforms": {
             "mathfolio": {
@@ -19302,7 +19467,7 @@
             },
             "hexagon": {
               "present": false,
-              "status": "QUEUED",
+              "status": "MODERATION",
               "url": "",
               "id": "",
               "version": "",
