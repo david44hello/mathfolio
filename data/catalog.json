@@ -1,7 +1,7 @@
 {
   "site_name": "MathPreprints",
   "domain": "mathpreprints.org",
-  "generated_utc": "2026-12-30T17:56:24Z",
+  "generated_utc": "2026-12-30T18:13:31Z",
   "users": [
     {
       "username": "davegoel",
@@ -323,7 +323,7 @@
           "earliest_utc_iso": "2026-12-30T15:31:20Z",
           "earliest_source": "GitHub",
           "date": "2026-12-30",
-          "pdf_url": "https://mathpreprints.org/ZSPNB.NMXKW/v1.pdf",
+          "pdf_url": "https://zenodo.org/records/25797213/files/boltzmann_many_futures_one_end_v1.pdf",
           "lean4": false,
           "lean4_status": "none",
           "lean4_url": "",
@@ -9597,15 +9597,15 @@
           "earliest_source": "GitHub",
           "date": "2026-12-29",
           "pdf_url": "https://mathpreprints.org/ZFVCH.ZNZDB/v2.pdf",
-          "lean4": false,
-          "lean4_status": "none",
-          "lean4_url": "",
+          "lean4": true,
+          "lean4_status": "partial",
+          "lean4_url": "https://github.com/david44hello/paper_hard_sphere_boltzmann_relaxation/tree/main/lean",
           "note": "",
           "zenodo_record_id": "25771235",
           "zenodo_url": "https://zenodo.org/records/25771235",
           "github_tag": "v2",
           "github_tag_url": "https://github.com/david44hello/paper_hard_sphere_boltzmann_relaxation/tree/v2",
-          "hexagon_status": "NONE",
+          "hexagon_status": "QUEUED",
           "palomar_id": "",
           "platforms": {
             "mathfolio": {
@@ -9633,7 +9633,7 @@
             },
             "hexagon": {
               "present": false,
-              "status": "NONE",
+              "status": "QUEUED",
               "url": "",
               "id": "",
               "version": "",
@@ -9804,17 +9804,17 @@
           "status": ""
         },
         "lean4": {
-          "status": "NONE",
+          "status": "PARTIAL",
           "verified": false,
-          "label": "",
-          "summary": "",
-          "url": ""
+          "label": "Lean 4 (partial)",
+          "summary": "Partial Lean 4 companion (selected steps; see paper footnote)",
+          "url": "https://github.com/david44hello/paper_hard_sphere_boltzmann_relaxation/tree/main/lean"
         },
         "lean": {
-          "status": "NONE",
+          "status": "PARTIAL",
           "verified": false,
-          "label": "",
-          "url": ""
+          "label": "Partial Lean 4 companion (selected steps; see paper footnote)",
+          "url": "https://github.com/david44hello/paper_hard_sphere_boltzmann_relaxation/tree/main/lean"
         }
       }
     },
