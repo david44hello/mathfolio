@@ -1,7 +1,7 @@
 {
   "site_name": "MathPreprints",
   "domain": "mathpreprints.org",
-  "generated_utc": "2026-12-30T11:39:27Z",
+  "generated_utc": "2026-12-30T11:42:58Z",
   "users": [
     {
       "username": "davegoel",
@@ -9,7 +9,7 @@
       "orcid": "0009-0008-7568-1943",
       "affiliation": "Independent",
       "hosting_mode": "hosted",
-      "paper_count": 679,
+      "paper_count": 680,
       "profile_path": "/u/davegoel/",
       "scholar_url": "https://scholar.google.com/citations?user=9O2t-MoAAAAJ",
       "arxiv_url": "https://arxiv.org/a/goel_d_2.html",
@@ -37,8 +37,173 @@
       "external_works": []
     }
   ],
-  "paper_count": 679,
+  "paper_count": 680,
   "papers": [
+    {
+      "master_id": "ZSHMH.GLCDR",
+      "user": "davegoel",
+      "lifecycle_state": "ACTIVE",
+      "author": "Dave Goel",
+      "authors": [
+        {
+          "name": "Dave Goel",
+          "orcid": "0009-0008-7568-1943",
+          "handle": "davegoel"
+        }
+      ],
+      "orcid": "0009-0008-7568-1943",
+      "title": "Many Jumps Are Stretched-Exponentially Rare in Bounded Bilinear Ergodic Averages of Two Commuting Maps",
+      "abstract": "Let S and Q be commuting measure-preserving maps of a probability space, not necessarily invertible. We bound how often the averages B_N(x) = N⁻¹ ∑_{n=1}^N f(Sⁿx)g(Qⁿx) can change by more than ε as N grows, where the endpoints of the changes may depend on the starting point x. For |f|, |g| ≤ 1 the largest number of disjoint changes exceeding ε has L^q norm at most C ε⁻² log²(2/ε) q⁶ for all 0 < ε ≤ 1 and 1 ≤ q < ∞, with an absolute constant C. Consequently the pointwise ρ-variation has a stretched exponential tail for every ρ > 2. For f, g ∈ L³ we prove that the pointwise ρ-variation is bounded in L^{3/2} by C_ρ ‖f‖₃ ‖g‖₃ for every ρ > 2, and that the sum of the absolute changes on at most m disjoint intervals satisfies the same estimate with the factor O(√m log(2+m)). For any fixed number k ≥ 2 of commuting invertible maps and bounded observations, we reduce uniform jump and variation bounds to a countable family of stationary binary fields on ℤ^k. We do not prove such uniform bounds for k ≥ 3. This work was done with the assistance of AI tools under the author's supervision and steer; the author takes full responsibility for all contents.",
+      "category": "Mathematics",
+      "discipline": "Mathematics",
+      "latest_version": "MV1",
+      "version_count": 1,
+      "first_date": "2026-12-30T11:36:34Z",
+      "latest_date": "2026-12-30T11:36:34Z",
+      "published_date": "2026-12-30",
+      "pdf_url": "https://mathpreprints.org/ZSHMH.GLCDR/v1.pdf",
+      "versions": [
+        {
+          "orig_version": "v1",
+          "version": "MV1",
+          "earliest_utc": "2026-12-30 11:36 UTC",
+          "earliest_utc_iso": "2026-12-30T11:36:34Z",
+          "earliest_source": "GitHub",
+          "date": "2026-12-30",
+          "pdf_url": "https://mathpreprints.org/ZSHMH.GLCDR/v1.pdf",
+          "lean4": false,
+          "lean4_status": "none",
+          "lean4_url": "",
+          "note": "",
+          "zenodo_record_id": "25789776",
+          "zenodo_url": "https://zenodo.org/records/25789776",
+          "github_tag": "v1",
+          "github_tag_url": "https://github.com/david44hello/paper_jump_counts_bilinear_ergodic_averages/tree/v1",
+          "hexagon_status": "NONE",
+          "palomar_id": "",
+          "platforms": {
+            "mathfolio": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://mathpreprints.org/ZSHMH.GLCDR/mv1/",
+              "utc": "2026-12-30 11:42 UTC",
+              "has_pdf": true
+            },
+            "github": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://github.com/david44hello/paper_jump_counts_bilinear_ergodic_averages/tree/v1",
+              "tag": "v1",
+              "utc": "2026-12-30 11:36 UTC"
+            },
+            "zenodo": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://zenodo.org/records/25789776",
+              "record_id": "25789776",
+              "doi": "10.5281/zenodo.25789776",
+              "version": "v1",
+              "utc": "2026-12-30 11:40 UTC"
+            },
+            "hexagon": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "version": "",
+              "utc": ""
+            },
+            "palomar": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "utc": ""
+            }
+          },
+          "version_slug": "mv1",
+          "authors": [
+            {
+              "name": "Dave Goel",
+              "orcid": "0009-0008-7568-1943",
+              "handle": "davegoel"
+            }
+          ],
+          "pdf_sha256": "23f87a9dddc327bb2c7269d053269043f52230d495a7d120d7c26ecbef65720f",
+          "pdf_bytes": 548762,
+          "proofs": {
+            "has_proofs": true,
+            "sha256sums_url": "https://mathpreprints.org/ZSHMH.GLCDR/proofs/v1/SHA256SUMS.txt",
+            "tsr_url": "https://mathpreprints.org/ZSHMH.GLCDR/proofs/v1/jump_counts_bilinear_ergodic_averages_v1.pdf.tsr",
+            "tsr_sums_url": "https://mathpreprints.org/ZSHMH.GLCDR/proofs/v1/SHA256SUMS.txt.tsr",
+            "ots_url": "https://mathpreprints.org/ZSHMH.GLCDR/proofs/v1/jump_counts_bilinear_ergodic_averages_v1.pdf.ots",
+            "ots_sums_url": "https://mathpreprints.org/ZSHMH.GLCDR/proofs/v1/SHA256SUMS.txt.ots",
+            "proof_doc_url": "https://mathpreprints.org/ZSHMH.GLCDR/proofs/v1/TIMESTAMP_PROOF.md",
+            "github_timestamps_url": "https://github.com/david44hello/paper_jump_counts_bilinear_ergodic_averages/tree/main/timestamps/v1",
+            "files": [
+              "SHA256SUMS.txt",
+              "SHA256SUMS.txt.ots",
+              "SHA256SUMS.txt.tsr",
+              "TIMESTAMP_PROOF.md",
+              "TIMESTAMP_PROOF.txt",
+              "jump_counts_bilinear_ergodic_averages_v1.pdf.ots",
+              "jump_counts_bilinear_ergodic_averages_v1.pdf.tsr"
+            ]
+          }
+        }
+      ],
+      "mirrors": {
+        "master": {
+          "version": "MV1",
+          "url": "https://mathfolio.org/ZSHMH.GLCDR",
+          "status": "Master",
+          "pdf_url": "https://mathpreprints.org/ZSHMH.GLCDR/v1.pdf"
+        },
+        "zenodo": {
+          "version": "MV1",
+          "doi": "10.5281/zenodo.25789775",
+          "record_id": "25789776",
+          "url": "https://doi.org/10.5281/zenodo.25789775",
+          "status": "Live (MV1)"
+        },
+        "github": {
+          "repo": "david44hello/paper_jump_counts_bilinear_ergodic_averages",
+          "version": "MV1",
+          "tag": "v1",
+          "url": "https://github.com/david44hello/paper_jump_counts_bilinear_ergodic_averages",
+          "status": "Live (MV1)"
+        },
+        "hexagon": {
+          "id": "",
+          "version": "",
+          "url": "",
+          "status": "Not on Hexagon"
+        },
+        "palomar": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "arxiv": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "lean4": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "summary": "",
+          "url": ""
+        },
+        "lean": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "url": ""
+        }
+      }
+    },
     {
       "master_id": "PDFVX.MZTFT",
       "user": "davegoel",
