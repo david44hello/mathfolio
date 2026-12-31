@@ -1,7 +1,7 @@
 {
   "site_name": "MathPreprints",
   "domain": "mathpreprints.org",
-  "generated_utc": "2026-12-31T04:16:53Z",
+  "generated_utc": "2026-12-31T04:26:18Z",
   "users": [
     {
       "username": "davegoel",
@@ -9,7 +9,7 @@
       "orcid": "0009-0008-7568-1943",
       "affiliation": "Independent",
       "hosting_mode": "hosted",
-      "paper_count": 699,
+      "paper_count": 700,
       "profile_path": "/u/davegoel/",
       "scholar_url": "https://scholar.google.com/citations?user=9O2t-MoAAAAJ",
       "arxiv_url": "https://arxiv.org/a/goel_d_2.html",
@@ -37,8 +37,173 @@
       "external_works": []
     }
   ],
-  "paper_count": 699,
+  "paper_count": 700,
   "papers": [
+    {
+      "master_id": "KBMTH.RMJSJ",
+      "user": "davegoel",
+      "lifecycle_state": "ACTIVE",
+      "author": "Dave Goel",
+      "authors": [
+        {
+          "name": "Dave Goel",
+          "orcid": "0009-0008-7568-1943",
+          "handle": "davegoel"
+        }
+      ],
+      "orcid": "0009-0008-7568-1943",
+      "title": "Mischler and Mouhot's (2013) Hard-Sphere Entropic Relaxation Problem Is Solved",
+      "abstract": "Kac (1956) proposed to derive the relaxation of a gas to equilibrium from N particles that collide at random in pairs, with estimates uniform in N. For hard spheres the known bounds for the entropy that are uniform in N suppose chaos, and Mischler and Mouhot (2013) left uniform-in-N entropic relaxation for hard spheres without a Fisher-information bound as an open problem. We settle this problem without chaos or Fisher-information assumptions. Let the N particles begin with any symmetric density of finite entropy on the sphere of momentum 0 and energy 3N, with arbitrary correlations. Then the relative entropy per particle satisfies h(t) ≤ 2e^(−ct)h(0) for all t > 0 and N ≥ 2, where c > 0 depends only on the law of the collisions. This holds for hard spheres and, without angular cut-off, for all repulsive forces r^(−p) with p > 5. For N → ∞ we get H(f(t)) ≤ 2e^(−ct)H(f(0)) for every solution f of the homogeneous Boltzmann equation with mass and temperature 1, momentum 0, constant energy, and a finite relative entropy H that does not increase. Cercignani (1982) conjectured that H is at most a constant times the entropy production. For these gases this is false, but it is true in the mean over a fixed time, with one constant for all these solutions (for hard spheres and bounded angular kernels, and likewise without cut-off via the H-theorem with equality). The heat flow on the sphere shows that the entropy is at most a constant times its production, up to what is known about the fast particles. Along the evolution this knowledge is lost, because fast particles collide often and become slow. Without cut-off we look at them with a small error, and what it hides is bounded by the production. Mixtures are treated by linearity, and densities near the equilibrium by the spectral gap of Carlen, Carvalho and Loss (2020). For Kac's walk, where the velocities are numbers, the production D satisfies D ≥ c h^(1+1/(k−1)) for each k > 1, if the symmetric density is at most e^(KN) and the moment of order 2k is bounded, with c free of N. Einav (2011) asked for such a bound. This work was done with the assistance of AI tools under the author's supervision and steer; the author...",
+      "category": "Mathematics",
+      "discipline": "Mathematics",
+      "latest_version": "MV1",
+      "version_count": 1,
+      "first_date": "2026-12-31T04:23:01Z",
+      "latest_date": "2026-12-31T04:23:01Z",
+      "published_date": "2026-12-31",
+      "pdf_url": "https://mathpreprints.org/KBMTH.RMJSJ/v1.pdf",
+      "versions": [
+        {
+          "orig_version": "v1",
+          "version": "MV1",
+          "earliest_utc": "2026-12-31 04:23 UTC",
+          "earliest_utc_iso": "2026-12-31T04:23:01Z",
+          "earliest_source": "GitHub",
+          "date": "2026-12-31",
+          "pdf_url": "https://mathpreprints.org/KBMTH.RMJSJ/v1.pdf",
+          "lean4": false,
+          "lean4_status": "none",
+          "lean4_url": "",
+          "note": "",
+          "zenodo_record_id": "25821219",
+          "zenodo_url": "https://zenodo.org/records/25821219",
+          "github_tag": "v1",
+          "github_tag_url": "https://github.com/david44hello/paper_kac_exponential_relaxation_without_chaos/tree/v1",
+          "hexagon_status": "NONE",
+          "palomar_id": "",
+          "platforms": {
+            "mathfolio": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://mathpreprints.org/KBMTH.RMJSJ/mv1/",
+              "utc": "2026-12-31 04:25 UTC",
+              "has_pdf": true
+            },
+            "github": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://github.com/david44hello/paper_kac_exponential_relaxation_without_chaos/tree/v1",
+              "tag": "v1",
+              "utc": "2026-12-31 04:23 UTC"
+            },
+            "zenodo": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://zenodo.org/records/25821219",
+              "record_id": "25821219",
+              "doi": "10.5281/zenodo.25821219",
+              "version": "v1",
+              "utc": "2026-12-31 04:25 UTC"
+            },
+            "hexagon": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "version": "",
+              "utc": ""
+            },
+            "palomar": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "utc": ""
+            }
+          },
+          "version_slug": "mv1",
+          "authors": [
+            {
+              "name": "Dave Goel",
+              "orcid": "0009-0008-7568-1943",
+              "handle": "davegoel"
+            }
+          ],
+          "pdf_sha256": "3dd96c064072fb55097d11a20050d287be8dd90fb3a573520fcc667282ef66d7",
+          "pdf_bytes": 918115,
+          "proofs": {
+            "has_proofs": true,
+            "sha256sums_url": "https://mathpreprints.org/KBMTH.RMJSJ/proofs/v1/SHA256SUMS.txt",
+            "tsr_url": "https://mathpreprints.org/KBMTH.RMJSJ/proofs/v1/kac_exponential_relaxation_without_chaos_v1.pdf.tsr",
+            "tsr_sums_url": "https://mathpreprints.org/KBMTH.RMJSJ/proofs/v1/SHA256SUMS.txt.tsr",
+            "ots_url": "https://mathpreprints.org/KBMTH.RMJSJ/proofs/v1/kac_exponential_relaxation_without_chaos_v1.pdf.ots",
+            "ots_sums_url": "https://mathpreprints.org/KBMTH.RMJSJ/proofs/v1/SHA256SUMS.txt.ots",
+            "proof_doc_url": "https://mathpreprints.org/KBMTH.RMJSJ/proofs/v1/TIMESTAMP_PROOF.md",
+            "github_timestamps_url": "https://github.com/david44hello/paper_kac_exponential_relaxation_without_chaos/tree/main/timestamps/v1",
+            "files": [
+              "SHA256SUMS.txt",
+              "SHA256SUMS.txt.ots",
+              "SHA256SUMS.txt.tsr",
+              "TIMESTAMP_PROOF.md",
+              "TIMESTAMP_PROOF.txt",
+              "kac_exponential_relaxation_without_chaos_v1.pdf.ots",
+              "kac_exponential_relaxation_without_chaos_v1.pdf.tsr"
+            ]
+          }
+        }
+      ],
+      "mirrors": {
+        "master": {
+          "version": "MV1",
+          "url": "https://mathfolio.org/KBMTH.RMJSJ",
+          "status": "Master",
+          "pdf_url": "https://mathpreprints.org/KBMTH.RMJSJ/v1.pdf"
+        },
+        "zenodo": {
+          "version": "MV1",
+          "doi": "10.5281/zenodo.25821218",
+          "record_id": "25821219",
+          "url": "https://doi.org/10.5281/zenodo.25821218",
+          "status": "Live (MV1)"
+        },
+        "github": {
+          "repo": "david44hello/paper_kac_exponential_relaxation_without_chaos",
+          "version": "MV1",
+          "tag": "v1",
+          "url": "https://github.com/david44hello/paper_kac_exponential_relaxation_without_chaos",
+          "status": "Live (MV1)"
+        },
+        "hexagon": {
+          "id": "",
+          "version": "",
+          "url": "",
+          "status": "Not on Hexagon"
+        },
+        "palomar": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "arxiv": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "lean4": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "summary": "",
+          "url": ""
+        },
+        "lean": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "url": ""
+        }
+      }
+    },
     {
       "master_id": "PKTJT.TCFZB",
       "user": "davegoel",
@@ -5889,7 +6054,7 @@
           "earliest_utc_iso": "2026-12-30T04:01:56Z",
           "earliest_source": "GitHub",
           "date": "2026-12-30",
-          "pdf_url": "https://mathpreprints.org/NDCRC.FQQTP/v1.pdf",
+          "pdf_url": "https://zenodo.org/records/25775735/files/moving_polynomial_phases_ergodic_averages_v1.pdf",
           "lean4": false,
           "lean4_status": "none",
           "lean4_url": "",
