@@ -1,7 +1,7 @@
 {
   "site_name": "MathPreprints",
   "domain": "mathpreprints.org",
-  "generated_utc": "2026-12-31T13:58:06Z",
+  "generated_utc": "2026-12-31T14:28:44Z",
   "users": [
     {
       "username": "davegoel",
@@ -9,7 +9,7 @@
       "orcid": "0009-0008-7568-1943",
       "affiliation": "Independent",
       "hosting_mode": "hosted",
-      "paper_count": 712,
+      "paper_count": 713,
       "profile_path": "/u/davegoel/",
       "scholar_url": "https://scholar.google.com/citations?user=9O2t-MoAAAAJ",
       "arxiv_url": "https://arxiv.org/a/goel_d_2.html",
@@ -37,8 +37,173 @@
       "external_works": []
     }
   ],
-  "paper_count": 712,
+  "paper_count": 713,
   "papers": [
+    {
+      "master_id": "ZVSDR.RZVXZ",
+      "user": "davegoel",
+      "lifecycle_state": "ACTIVE",
+      "author": "Dave Goel",
+      "authors": [
+        {
+          "name": "Dave Goel",
+          "orcid": "0009-0008-7568-1943",
+          "handle": "davegoel"
+        }
+      ],
+      "orcid": "0009-0008-7568-1943",
+      "title": "Pointwise Convergence for One-Ratio Unitary Cocycles Extends Beyond Periodicity and Zero Entropy",
+      "abstract": "We study pointwise almost everywhere convergence of multiple ergodic averages for commuting probability automorphisms weighted by a single matrix entry of a measurable unitary cocycle along one pairwise ratio. Assuming the recursive canonical-law convergence hypothesis G_k on the base, earlier work established convergence when the common action on the ergodic components of the ratio is periodic almost everywhere and the exterior observations have zero conditional entropy rate given the two endpoints. Here we remove both hypotheses across broad regimes. Without any periodicity assumption on the component action: (1) under G_k on the base, if an irreducible summand of the compact Mackey reduction factors through an equivariant compact Lie quotient whose identity component has finite center, then for every tuple of bounded observations, convergence holds simultaneously for all nilsequence weights, with no entropy assumption; (2) for a general equivariant compact Lie quotient on a measurably trivialized piece with log-integrable central torus cocycle, assuming only unweighted convergence on the base, nonzero weight-orbit projection onto the nonzero-Lyapunov Oseledets subspace forces positive normalized collision cost and hence simultaneous vanishing for all nilsequences under zero conditional entropy rate, whereas under G_k a Γ_P-invariant saturated isometric lattice filtration yields a relatively distal lift and simultaneous convergence for all nilsequences without log-integrability or entropy restrictions; (3) an explicit binary-odometer SL_2(ℤ) cocycle with zero Lyapunov exponents is relatively weakly mixing, realizes the exact Mackey automorphism of a scalar circle cocycle on a good base, and has sublinear collision cost, showing that Oseledets hyperbolicity is sharp for the collision-cost method; (4) for arbitrary compact reductions without a Lie quotient assumption, Clifford's theorem gives an explicit lower bound on collision cost in terms of kernel innovations, reducing failure of simultaneous vanishing (under unweighted convergence on the base and zero conditional entropy rate) to finite-memory past and future kernel determination. Removing the zero...",
+      "category": "Mathematics",
+      "discipline": "Mathematics",
+      "latest_version": "MV1",
+      "version_count": 1,
+      "first_date": "2026-12-31T13:57:00Z",
+      "latest_date": "2026-12-31T13:57:00Z",
+      "published_date": "2026-12-31",
+      "pdf_url": "https://mathpreprints.org/ZVSDR.RZVXZ/v1.pdf",
+      "versions": [
+        {
+          "orig_version": "v1",
+          "version": "MV1",
+          "earliest_utc": "2026-12-31 13:57 UTC",
+          "earliest_utc_iso": "2026-12-31T13:57:00Z",
+          "earliest_source": "GitHub",
+          "date": "2026-12-31",
+          "pdf_url": "https://mathpreprints.org/ZVSDR.RZVXZ/v1.pdf",
+          "lean4": false,
+          "lean4_status": "none",
+          "lean4_url": "",
+          "note": "",
+          "zenodo_record_id": "25835215",
+          "zenodo_url": "https://zenodo.org/records/25835215",
+          "github_tag": "v1",
+          "github_tag_url": "https://github.com/david44hello/paper_one_ratio_unitary_cocycles_ergodic_averages/tree/v1",
+          "hexagon_status": "NONE",
+          "palomar_id": "",
+          "platforms": {
+            "mathfolio": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://mathpreprints.org/ZVSDR.RZVXZ/mv1/",
+              "utc": "2026-12-31 14:28 UTC",
+              "has_pdf": true
+            },
+            "github": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://github.com/david44hello/paper_one_ratio_unitary_cocycles_ergodic_averages/tree/v1",
+              "tag": "v1",
+              "utc": "2026-12-31 13:57 UTC"
+            },
+            "zenodo": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://zenodo.org/records/25835215",
+              "record_id": "25835215",
+              "doi": "10.5281/zenodo.25835215",
+              "version": "v1",
+              "utc": "2026-12-31 14:00 UTC"
+            },
+            "hexagon": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "version": "",
+              "utc": ""
+            },
+            "palomar": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "utc": ""
+            }
+          },
+          "version_slug": "mv1",
+          "authors": [
+            {
+              "name": "Dave Goel",
+              "orcid": "0009-0008-7568-1943",
+              "handle": "davegoel"
+            }
+          ],
+          "pdf_sha256": "cdd20336315e3d9509d88bfd4a0bcdf8b9654ff8e38da0a1de9c89fb47d7fa66",
+          "pdf_bytes": 630342,
+          "proofs": {
+            "has_proofs": true,
+            "sha256sums_url": "https://mathpreprints.org/ZVSDR.RZVXZ/proofs/v1/SHA256SUMS.txt",
+            "tsr_url": "https://mathpreprints.org/ZVSDR.RZVXZ/proofs/v1/one_ratio_unitary_cocycles_v1.pdf.tsr",
+            "tsr_sums_url": "https://mathpreprints.org/ZVSDR.RZVXZ/proofs/v1/SHA256SUMS.txt.tsr",
+            "ots_url": "https://mathpreprints.org/ZVSDR.RZVXZ/proofs/v1/one_ratio_unitary_cocycles_v1.pdf.ots",
+            "ots_sums_url": "https://mathpreprints.org/ZVSDR.RZVXZ/proofs/v1/SHA256SUMS.txt.ots",
+            "proof_doc_url": "https://mathpreprints.org/ZVSDR.RZVXZ/proofs/v1/TIMESTAMP_PROOF.md",
+            "github_timestamps_url": "https://github.com/david44hello/paper_one_ratio_unitary_cocycles_ergodic_averages/tree/main/timestamps/v1",
+            "files": [
+              "SHA256SUMS.txt",
+              "SHA256SUMS.txt.ots",
+              "SHA256SUMS.txt.tsr",
+              "TIMESTAMP_PROOF.md",
+              "TIMESTAMP_PROOF.txt",
+              "one_ratio_unitary_cocycles_v1.pdf.ots",
+              "one_ratio_unitary_cocycles_v1.pdf.tsr"
+            ]
+          }
+        }
+      ],
+      "mirrors": {
+        "master": {
+          "version": "MV1",
+          "url": "https://mathfolio.org/ZVSDR.RZVXZ",
+          "status": "Master",
+          "pdf_url": "https://mathpreprints.org/ZVSDR.RZVXZ/v1.pdf"
+        },
+        "zenodo": {
+          "version": "MV1",
+          "doi": "10.5281/zenodo.25835214",
+          "record_id": "25835215",
+          "url": "https://doi.org/10.5281/zenodo.25835214",
+          "status": "Live (MV1)"
+        },
+        "github": {
+          "repo": "david44hello/paper_one_ratio_unitary_cocycles_ergodic_averages",
+          "version": "MV1",
+          "tag": "v1",
+          "url": "https://github.com/david44hello/paper_one_ratio_unitary_cocycles_ergodic_averages",
+          "status": "Live (MV1)"
+        },
+        "hexagon": {
+          "id": "",
+          "version": "",
+          "url": "",
+          "status": "Not on Hexagon"
+        },
+        "palomar": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "arxiv": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "lean4": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "summary": "",
+          "url": ""
+        },
+        "lean": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "url": ""
+        }
+      }
+    },
     {
       "master_id": "VJLFQ.FXGFL",
       "user": "davegoel",
