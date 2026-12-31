@@ -1,7 +1,7 @@
 {
   "site_name": "MathPreprints",
   "domain": "mathpreprints.org",
-  "generated_utc": "2026-12-31T19:01:46Z",
+  "generated_utc": "2026-12-31T19:28:08Z",
   "users": [
     {
       "username": "davegoel",
@@ -9,7 +9,7 @@
       "orcid": "0009-0008-7568-1943",
       "affiliation": "Independent",
       "hosting_mode": "hosted",
-      "paper_count": 723,
+      "paper_count": 724,
       "profile_path": "/u/davegoel/",
       "scholar_url": "https://scholar.google.com/citations?user=9O2t-MoAAAAJ",
       "arxiv_url": "https://arxiv.org/a/goel_d_2.html",
@@ -37,8 +37,173 @@
       "external_works": []
     }
   ],
-  "paper_count": 723,
+  "paper_count": 724,
   "papers": [
+    {
+      "master_id": "MDBQB.WFDFM",
+      "user": "davegoel",
+      "lifecycle_state": "ACTIVE",
+      "author": "Dave Goel",
+      "authors": [
+        {
+          "name": "Dave Goel",
+          "orcid": "0009-0008-7568-1943",
+          "handle": "davegoel"
+        }
+      ],
+      "orcid": "0009-0008-7568-1943",
+      "title": "Unrestricted-Width Bounded-Gap Cases of Carlsson's (1986) Rank Conjecture Hold",
+      "abstract": "Let p be an odd prime, let h ≥ 4, and let E = (ℤ/p)^h with basis g_1, …, g_h act freely on a connected nonempty finite E-CW complex X with ordinary cohomology M = H*(X; k) over the algebraic closure k of 𝔽_p. Carlsson's (1986) rank conjecture predicts that dim_k M ≥ 2^h. Under ordinary cohomological Borel vanishing d_2 = ⋯ = d_n = 0 for an odd integer n > 0, set d_0 = (n+1)/2, let r = ht(P_y : y ∈ U) be the height of the projected transgression polynomials of degree D_n = p d_0 on U = (M^n)^E, let Z be the set of y ∈ U with H(M, m_y) ≠ 0, and let A ≤ B be the smaller and global maxima over degrees j of the cyclic norm ranks b_j = max over u ∈ k^h of rank((∑_(i=1..h) u_i (g_i − 1))^(p−1) on M^j) in the two parities. We introduce a general two-sided non-constant-rank vector-bundle obstruction—the vector-bundle Schubert minor sieve—on arbitrary (possibly singular or reducible) quasi-projective schemes S pushing a Chow cycle α properly into a smooth scheme Ω with truncated cyclic mod-D Chow ring: for any morphism Φ : ℰ → ℱ of pointwise rank ≥ k ≥ 1 between arbitrary (not assumed split) bundles of ranks e, f with operational Chern classes in (ℤ/Dℤ)[H_S], an elementary partial flag-bundle pushforward on Fl_(e−k+1)(ℰ) → S kills every maximal minor of the associated e × (e−k+1) Toeplitz matrix of c(ℱ)/c(ℰ) capped with α, forcing deg gcd over 𝔽_q[X,Y] of (C̄_ℰ, C̄_ℱ) ≥ k for every prime q | D with q ∤ C_α whenever d_α + f(e−k+1) ≤ N. Applied to the iterated reduced jump-locus tower (for 1 ≤ A ≤ B), this yields four advances: (1) a universal bipartite rank cap A_j ≤ A at every nonempty tower step (with zero dimension or width bound on X), forcing termination in at most A steps at height-gap threshold R_pref(A, B) = O(A² + B²) independent of dim X and width W, hence mandatory two-sided homology deserts and an unrestricted-width bounded-prefix/bounded-gap Carlsson rank theorem under the prefix-spread arithmetic condition rad(d_0) ∤ ∏_(m=1..M) τ̃_m (p ∤ d_0; satisfied in particular for every prime d_0 > ⌊M/2⌋ p + 1, and for all odd n ≥ 3 with p ∤ d_0 at M = 1) above the height threshold r ≥ max(min(B, ⌊(B+3)/2⌋) + R_pref(A, B), h − 3); (2) for every W ≥ 4 with p ∤ d_0 and...",
+      "category": "Mathematics",
+      "discipline": "Mathematics",
+      "latest_version": "MV1",
+      "version_count": 1,
+      "first_date": "2026-12-31T19:21:54Z",
+      "latest_date": "2026-12-31T19:21:54Z",
+      "published_date": "2026-12-31",
+      "pdf_url": "https://mathpreprints.org/MDBQB.WFDFM/v1.pdf",
+      "versions": [
+        {
+          "orig_version": "v1",
+          "version": "MV1",
+          "earliest_utc": "2026-12-31 19:21 UTC",
+          "earliest_utc_iso": "2026-12-31T19:21:54Z",
+          "earliest_source": "GitHub",
+          "date": "2026-12-31",
+          "pdf_url": "https://mathpreprints.org/MDBQB.WFDFM/v1.pdf",
+          "lean4": false,
+          "lean4_status": "none",
+          "lean4_url": "",
+          "note": "",
+          "zenodo_record_id": "25844408",
+          "zenodo_url": "https://zenodo.org/records/25844408",
+          "github_tag": "v1",
+          "github_tag_url": "https://github.com/david44hello/paper_carlsson_rank_conjecture_vector_bundle_sieve/tree/v1",
+          "hexagon_status": "NONE",
+          "palomar_id": "",
+          "platforms": {
+            "mathfolio": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://mathpreprints.org/MDBQB.WFDFM/mv1/",
+              "utc": "2026-12-31 19:27 UTC",
+              "has_pdf": true
+            },
+            "github": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://github.com/david44hello/paper_carlsson_rank_conjecture_vector_bundle_sieve/tree/v1",
+              "tag": "v1",
+              "utc": "2026-12-31 19:21 UTC"
+            },
+            "zenodo": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://zenodo.org/records/25844408",
+              "record_id": "25844408",
+              "doi": "10.5281/zenodo.25844408",
+              "version": "v1",
+              "utc": "2026-12-31 19:25 UTC"
+            },
+            "hexagon": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "version": "",
+              "utc": ""
+            },
+            "palomar": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "utc": ""
+            }
+          },
+          "version_slug": "mv1",
+          "authors": [
+            {
+              "name": "Dave Goel",
+              "orcid": "0009-0008-7568-1943",
+              "handle": "davegoel"
+            }
+          ],
+          "pdf_sha256": "78812b0fd67ca56b48e52f6f0673a8d1b93da3bd8b4f7a61fa6105f8dd4575ab",
+          "pdf_bytes": 607630,
+          "proofs": {
+            "has_proofs": true,
+            "sha256sums_url": "https://mathpreprints.org/MDBQB.WFDFM/proofs/v1/SHA256SUMS.txt",
+            "tsr_url": "https://mathpreprints.org/MDBQB.WFDFM/proofs/v1/carlsson_rank_conjecture_vector_bundle_sieve_v1.pdf.tsr",
+            "tsr_sums_url": "https://mathpreprints.org/MDBQB.WFDFM/proofs/v1/SHA256SUMS.txt.tsr",
+            "ots_url": "https://mathpreprints.org/MDBQB.WFDFM/proofs/v1/carlsson_rank_conjecture_vector_bundle_sieve_v1.pdf.ots",
+            "ots_sums_url": "https://mathpreprints.org/MDBQB.WFDFM/proofs/v1/SHA256SUMS.txt.ots",
+            "proof_doc_url": "https://mathpreprints.org/MDBQB.WFDFM/proofs/v1/TIMESTAMP_PROOF.md",
+            "github_timestamps_url": "https://github.com/david44hello/paper_carlsson_rank_conjecture_vector_bundle_sieve/tree/main/timestamps/v1",
+            "files": [
+              "SHA256SUMS.txt",
+              "SHA256SUMS.txt.ots",
+              "SHA256SUMS.txt.tsr",
+              "TIMESTAMP_PROOF.md",
+              "TIMESTAMP_PROOF.txt",
+              "carlsson_rank_conjecture_vector_bundle_sieve_v1.pdf.ots",
+              "carlsson_rank_conjecture_vector_bundle_sieve_v1.pdf.tsr"
+            ]
+          }
+        }
+      ],
+      "mirrors": {
+        "master": {
+          "version": "MV1",
+          "url": "https://mathfolio.org/MDBQB.WFDFM",
+          "status": "Master",
+          "pdf_url": "https://mathpreprints.org/MDBQB.WFDFM/v1.pdf"
+        },
+        "zenodo": {
+          "version": "MV1",
+          "doi": "10.5281/zenodo.25844407",
+          "record_id": "25844408",
+          "url": "https://doi.org/10.5281/zenodo.25844407",
+          "status": "Live (MV1)"
+        },
+        "github": {
+          "repo": "david44hello/paper_carlsson_rank_conjecture_vector_bundle_sieve",
+          "version": "MV1",
+          "tag": "v1",
+          "url": "https://github.com/david44hello/paper_carlsson_rank_conjecture_vector_bundle_sieve",
+          "status": "Live (MV1)"
+        },
+        "hexagon": {
+          "id": "",
+          "version": "",
+          "url": "",
+          "status": "Not on Hexagon"
+        },
+        "palomar": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "arxiv": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "lean4": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "summary": "",
+          "url": ""
+        },
+        "lean": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "url": ""
+        }
+      }
+    },
     {
       "master_id": "KJGLT.RWLRQ",
       "user": "davegoel",
