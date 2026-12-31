@@ -9,7 +9,7 @@ Only 32-byte SHA-256 hashes left the author's workstation to obtain these proofs
 - **Proof Package Generated:** `2026-12-31 15:10:13 UTC`
 - **Manifest (`SHA256SUMS.txt`) SHA-256:** `57ad2c9e36a9afa2d3461ecc3536b9c29051cb39db901fa17d5cb67631c8c7de`
 - **RFC 3161 Trusted Timestamp (Instant UTC):** **VERIFIED — 2026-12-31 15:10:06 UTC** (signed by DigiCert, serial `0xF68C6861205AC0FF5890A4788B139CC1`; verified locally with OpenSSL against system CA root bundle)
-- **OpenTimestamps (Bitcoin Blockchain):** **Pending Bitcoin confirmation — submitted 2026-12-31 15:10 UTC** (4 public Bitcoin calendar(s) committed; Bitcoin block inclusion typically completes in 1–2 hours; not yet Bitcoin-confirmed)
+- **OpenTimestamps (Bitcoin Blockchain):** **Confirmed in Bitcoin block #982480 at 2026-12-31 15:56:53 UTC** (block hash `00000000000000000001761008a2be23766902887619b53d10853fb785580dae`; cryptographically verified merkle root)
 
 ## Certified Files & Exact SHA-256 Fingerprints
 | File | Size (bytes) | SHA-256 |
@@ -21,8 +21,8 @@ Only 32-byte SHA-256 hashes left the author's workstation to obtain these proofs
 ## Cryptographic Proof Files in This Folder
 - **RFC 3161 (`.tsr`):** `SHA256SUMS.txt.tsr` certifies `SHA256SUMS.txt` (SHA-256 `57ad2c9e36a9afa2d3461ecc3536b9c29051cb39db901fa17d5cb67631c8c7de`) at **`2026-12-31 15:10:06 UTC`** via DigiCert (`http://timestamp.digicert.com`), status: **VERIFIED**.
 - **RFC 3161 (`.tsr`):** `convection_dynamo_v1.pdf.tsr` certifies `convection_dynamo_v1.pdf` (SHA-256 `8ec87d7de2136c13382fd6d6ce28e8c908672d7c608fa6d53cc1f16ac7651c3d`) at **`2026-12-31 15:10:06 UTC`** via DigiCert (`http://timestamp.digicert.com`), status: **VERIFIED**.
-- **OpenTimestamps (`.ots`):** `SHA256SUMS.txt.ots` certifies `SHA256SUMS.txt` (SHA-256 `57ad2c9e36a9afa2d3461ecc3536b9c29051cb39db901fa17d5cb67631c8c7de`) — **Pending Bitcoin confirmation — submitted 2026-12-31 15:10 UTC** (calendars: `https://alice.btc.calendar.opentimestamps.org`, `https://bob.btc.calendar.opentimestamps.org`, `https://btc.calendar.catallaxy.com`, `https://finney.calendar.eternitywall.com`).
-- **OpenTimestamps (`.ots`):** `convection_dynamo_v1.pdf.ots` certifies `convection_dynamo_v1.pdf` (SHA-256 `8ec87d7de2136c13382fd6d6ce28e8c908672d7c608fa6d53cc1f16ac7651c3d`) — **Pending Bitcoin confirmation — submitted 2026-12-31 15:10 UTC** (calendars: `https://alice.btc.calendar.opentimestamps.org`, `https://bob.btc.calendar.opentimestamps.org`, `https://btc.calendar.catallaxy.com`, `https://finney.calendar.eternitywall.com`).
+- **OpenTimestamps (`.ots`):** `SHA256SUMS.txt.ots` certifies `SHA256SUMS.txt` (SHA-256 `57ad2c9e36a9afa2d3461ecc3536b9c29051cb39db901fa17d5cb67631c8c7de`) — **Confirmed in Bitcoin block #982480 at `2026-12-31 15:56:53 UTC`** (block `00000000000000000001761008a2be23766902887619b53d10853fb785580dae`).
+- **OpenTimestamps (`.ots`):** `convection_dynamo_v1.pdf.ots` certifies `convection_dynamo_v1.pdf` (SHA-256 `8ec87d7de2136c13382fd6d6ce28e8c908672d7c608fa6d53cc1f16ac7651c3d`) — **Confirmed in Bitcoin block #982480 at `2026-12-31 15:56:53 UTC`** (block `00000000000000000001761008a2be23766902887619b53d10853fb785580dae`).
 
 ## Public Links & Third-Party Web Archives
 - **Zenodo:** https://doi.org/10.5281/zenodo.25837578

@@ -9,7 +9,7 @@ Only 32-byte SHA-256 hashes left the author's workstation to obtain these proofs
 - **Proof Package Generated:** `2026-12-31 13:50:13 UTC`
 - **Manifest (`SHA256SUMS.txt`) SHA-256:** `db9677f2e4af3b8234e2348dbbf9d61514d6e44488126261be400f86058ce251`
 - **RFC 3161 Trusted Timestamp (Instant UTC):** **VERIFIED — 2026-12-31 13:50:06 UTC** (signed by DigiCert, serial `0x94364CD8A12C0ACB919751A78E20D4D4`; verified locally with OpenSSL against system CA root bundle)
-- **OpenTimestamps (Bitcoin Blockchain):** **Pending Bitcoin confirmation — submitted 2026-12-31 13:50 UTC** (4 public Bitcoin calendar(s) committed; Bitcoin block inclusion typically completes in 1–2 hours; not yet Bitcoin-confirmed)
+- **OpenTimestamps (Bitcoin Blockchain):** **Confirmed in Bitcoin block #982480 at 2026-12-31 15:56:53 UTC** (block hash `00000000000000000001761008a2be23766902887619b53d10853fb785580dae`; cryptographically verified merkle root)
 
 ## Certified Files & Exact SHA-256 Fingerprints
 | File | Size (bytes) | SHA-256 |
@@ -21,8 +21,8 @@ Only 32-byte SHA-256 hashes left the author's workstation to obtain these proofs
 ## Cryptographic Proof Files in This Folder
 - **RFC 3161 (`.tsr`):** `SHA256SUMS.txt.tsr` certifies `SHA256SUMS.txt` (SHA-256 `db9677f2e4af3b8234e2348dbbf9d61514d6e44488126261be400f86058ce251`) at **`2026-12-31 13:50:06 UTC`** via DigiCert (`http://timestamp.digicert.com`), status: **VERIFIED**.
 - **RFC 3161 (`.tsr`):** `carlsson_rank_conjecture_polynomial_degree_v1.pdf.tsr` certifies `carlsson_rank_conjecture_polynomial_degree_v1.pdf` (SHA-256 `ff1604f1a7edf0c6da4d29ce99458c507a72aab8adc0573090325cf73f27e50b`) at **`2026-12-31 13:50:06 UTC`** via DigiCert (`http://timestamp.digicert.com`), status: **VERIFIED**.
-- **OpenTimestamps (`.ots`):** `SHA256SUMS.txt.ots` certifies `SHA256SUMS.txt` (SHA-256 `db9677f2e4af3b8234e2348dbbf9d61514d6e44488126261be400f86058ce251`) — **Pending Bitcoin confirmation — submitted 2026-12-31 13:50 UTC** (calendars: `https://alice.btc.calendar.opentimestamps.org`, `https://bob.btc.calendar.opentimestamps.org`, `https://btc.calendar.catallaxy.com`, `https://finney.calendar.eternitywall.com`).
-- **OpenTimestamps (`.ots`):** `carlsson_rank_conjecture_polynomial_degree_v1.pdf.ots` certifies `carlsson_rank_conjecture_polynomial_degree_v1.pdf` (SHA-256 `ff1604f1a7edf0c6da4d29ce99458c507a72aab8adc0573090325cf73f27e50b`) — **Pending Bitcoin confirmation — submitted 2026-12-31 13:50 UTC** (calendars: `https://alice.btc.calendar.opentimestamps.org`, `https://bob.btc.calendar.opentimestamps.org`, `https://btc.calendar.catallaxy.com`, `https://finney.calendar.eternitywall.com`).
+- **OpenTimestamps (`.ots`):** `SHA256SUMS.txt.ots` certifies `SHA256SUMS.txt` (SHA-256 `db9677f2e4af3b8234e2348dbbf9d61514d6e44488126261be400f86058ce251`) — **Confirmed in Bitcoin block #982480 at `2026-12-31 15:56:53 UTC`** (block `00000000000000000001761008a2be23766902887619b53d10853fb785580dae`).
+- **OpenTimestamps (`.ots`):** `carlsson_rank_conjecture_polynomial_degree_v1.pdf.ots` certifies `carlsson_rank_conjecture_polynomial_degree_v1.pdf` (SHA-256 `ff1604f1a7edf0c6da4d29ce99458c507a72aab8adc0573090325cf73f27e50b`) — **Confirmed in Bitcoin block #982480 at `2026-12-31 15:56:53 UTC`** (block `00000000000000000001761008a2be23766902887619b53d10853fb785580dae`).
 
 ## Public Links & Third-Party Web Archives
 - **Zenodo:** https://doi.org/10.5281/zenodo.25835152

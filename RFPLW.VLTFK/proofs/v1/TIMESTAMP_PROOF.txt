@@ -11,7 +11,7 @@ Timestamp Status at a Glance
 - Proof Package Generated: 2026-12-31 14:42:10 UTC
 - Manifest (SHA256SUMS.txt) SHA-256: 41aabe6b842ed1cb990aa0030d4b16857a40aef2b7a4abe6fca0fba1edb2b85d
 - RFC 3161 Trusted Timestamp (Instant UTC): VERIFIED — 2026-12-31 14:42:04 UTC (signed by DigiCert, serial 0xFD43F3B9EC55FF48833948C9DB57A0ED; verified locally with OpenSSL against system CA root bundle)
-- OpenTimestamps (Bitcoin Blockchain): Pending Bitcoin confirmation — submitted 2026-12-31 14:42 UTC (4 public Bitcoin calendar(s) committed; Bitcoin block inclusion typically completes in 1–2 hours; not yet Bitcoin-confirmed)
+- OpenTimestamps (Bitcoin Blockchain): Confirmed in Bitcoin block #982480 at 2026-12-31 15:56:53 UTC (block hash 00000000000000000001761008a2be23766902887619b53d10853fb785580dae; cryptographically verified merkle root)
 
 Certified Files & Exact SHA-256 Fingerprints
 --------------------------------------------
@@ -24,8 +24,8 @@ Cryptographic Proof Files in This Folder
 ----------------------------------------
 - RFC 3161 (.tsr): SHA256SUMS.txt.tsr certifies SHA256SUMS.txt (SHA-256 41aabe6b842ed1cb990aa0030d4b16857a40aef2b7a4abe6fca0fba1edb2b85d) at 2026-12-31 14:42:04 UTC via DigiCert (http://timestamp.digicert.com), status: VERIFIED.
 - RFC 3161 (.tsr): soft_potential_boltzmann_landau_v1.pdf.tsr certifies soft_potential_boltzmann_landau_v1.pdf (SHA-256 9d03968fcba9179736ca57d71bb10eb3fc76014b6efc91447d6c8d49719ae122) at 2026-12-31 14:42:04 UTC via DigiCert (http://timestamp.digicert.com), status: VERIFIED.
-- OpenTimestamps (.ots): SHA256SUMS.txt.ots certifies SHA256SUMS.txt (SHA-256 41aabe6b842ed1cb990aa0030d4b16857a40aef2b7a4abe6fca0fba1edb2b85d) — Pending Bitcoin confirmation — submitted 2026-12-31 14:42 UTC (calendars: https://alice.btc.calendar.opentimestamps.org, https://bob.btc.calendar.opentimestamps.org, https://btc.calendar.catallaxy.com, https://finney.calendar.eternitywall.com).
-- OpenTimestamps (.ots): soft_potential_boltzmann_landau_v1.pdf.ots certifies soft_potential_boltzmann_landau_v1.pdf (SHA-256 9d03968fcba9179736ca57d71bb10eb3fc76014b6efc91447d6c8d49719ae122) — Pending Bitcoin confirmation — submitted 2026-12-31 14:42 UTC (calendars: https://alice.btc.calendar.opentimestamps.org, https://bob.btc.calendar.opentimestamps.org, https://btc.calendar.catallaxy.com, https://finney.calendar.eternitywall.com).
+- OpenTimestamps (.ots): SHA256SUMS.txt.ots certifies SHA256SUMS.txt (SHA-256 41aabe6b842ed1cb990aa0030d4b16857a40aef2b7a4abe6fca0fba1edb2b85d) — Confirmed in Bitcoin block #982480 at 2026-12-31 15:56:53 UTC (block 00000000000000000001761008a2be23766902887619b53d10853fb785580dae).
+- OpenTimestamps (.ots): soft_potential_boltzmann_landau_v1.pdf.ots certifies soft_potential_boltzmann_landau_v1.pdf (SHA-256 9d03968fcba9179736ca57d71bb10eb3fc76014b6efc91447d6c8d49719ae122) — Confirmed in Bitcoin block #982480 at 2026-12-31 15:56:53 UTC (block 00000000000000000001761008a2be23766902887619b53d10853fb785580dae).
 
 Public Links & Third-Party Web Archives
 ---------------------------------------
