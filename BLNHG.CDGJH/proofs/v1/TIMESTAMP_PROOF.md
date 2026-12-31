@@ -9,7 +9,7 @@ Only 32-byte SHA-256 hashes left the author's workstation to obtain these proofs
 - **Proof Package Generated:** `2026-12-31 04:51:04 UTC`
 - **Manifest (`SHA256SUMS.txt`) SHA-256:** `234105e5765009e0cd0b118bb934512357df23282a12716c43eaa16c1801fd9b`
 - **RFC 3161 Trusted Timestamp (Instant UTC):** **VERIFIED — 2026-12-31 04:50:58 UTC** (signed by DigiCert, serial `0xF5D57FA74258AA1DF618E009A7232DE0`; verified locally with OpenSSL against system CA root bundle)
-- **OpenTimestamps (Bitcoin Blockchain):** **Pending Bitcoin confirmation — submitted 2026-12-31 04:50 UTC** (4 public Bitcoin calendar(s) committed; Bitcoin block inclusion typically completes in 1–2 hours; not yet Bitcoin-confirmed)
+- **OpenTimestamps (Bitcoin Blockchain):** **Confirmed in Bitcoin block #982406 at 2026-12-31 06:22:43 UTC** (block hash `00000000000000000002135c8a2753d245873940257874093145b2fa08851906`; cryptographically verified merkle root)
 
 ## Certified Files & Exact SHA-256 Fingerprints
 | File | Size (bytes) | SHA-256 |
@@ -21,8 +21,8 @@ Only 32-byte SHA-256 hashes left the author's workstation to obtain these proofs
 ## Cryptographic Proof Files in This Folder
 - **RFC 3161 (`.tsr`):** `SHA256SUMS.txt.tsr` certifies `SHA256SUMS.txt` (SHA-256 `234105e5765009e0cd0b118bb934512357df23282a12716c43eaa16c1801fd9b`) at **`2026-12-31 04:50:58 UTC`** via DigiCert (`http://timestamp.digicert.com`), status: **VERIFIED**.
 - **RFC 3161 (`.tsr`):** `burns_katok_angular_rank_speeds_v1.pdf.tsr` certifies `burns_katok_angular_rank_speeds_v1.pdf` (SHA-256 `2ef3411cac680ad09fe8302086255120ceafc6935697650b55f02b8e6796294e`) at **`2026-12-31 04:50:58 UTC`** via DigiCert (`http://timestamp.digicert.com`), status: **VERIFIED**.
-- **OpenTimestamps (`.ots`):** `SHA256SUMS.txt.ots` certifies `SHA256SUMS.txt` (SHA-256 `234105e5765009e0cd0b118bb934512357df23282a12716c43eaa16c1801fd9b`) — **Pending Bitcoin confirmation — submitted 2026-12-31 04:50 UTC** (calendars: `https://alice.btc.calendar.opentimestamps.org`, `https://bob.btc.calendar.opentimestamps.org`, `https://btc.calendar.catallaxy.com`, `https://finney.calendar.eternitywall.com`).
-- **OpenTimestamps (`.ots`):** `burns_katok_angular_rank_speeds_v1.pdf.ots` certifies `burns_katok_angular_rank_speeds_v1.pdf` (SHA-256 `2ef3411cac680ad09fe8302086255120ceafc6935697650b55f02b8e6796294e`) — **Pending Bitcoin confirmation — submitted 2026-12-31 04:50 UTC** (calendars: `https://alice.btc.calendar.opentimestamps.org`, `https://bob.btc.calendar.opentimestamps.org`, `https://btc.calendar.catallaxy.com`, `https://finney.calendar.eternitywall.com`).
+- **OpenTimestamps (`.ots`):** `SHA256SUMS.txt.ots` certifies `SHA256SUMS.txt` (SHA-256 `234105e5765009e0cd0b118bb934512357df23282a12716c43eaa16c1801fd9b`) — **Confirmed in Bitcoin block #982406 at `2026-12-31 06:22:43 UTC`** (block `00000000000000000002135c8a2753d245873940257874093145b2fa08851906`).
+- **OpenTimestamps (`.ots`):** `burns_katok_angular_rank_speeds_v1.pdf.ots` certifies `burns_katok_angular_rank_speeds_v1.pdf` (SHA-256 `2ef3411cac680ad09fe8302086255120ceafc6935697650b55f02b8e6796294e`) — **Confirmed in Bitcoin block #982406 at `2026-12-31 06:22:43 UTC`** (block `00000000000000000002135c8a2753d245873940257874093145b2fa08851906`).
 
 ## Public Links & Third-Party Web Archives
 - **Zenodo:** https://doi.org/10.5281/zenodo.25821398

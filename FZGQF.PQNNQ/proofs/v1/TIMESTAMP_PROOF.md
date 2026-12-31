@@ -9,7 +9,7 @@ Only 32-byte SHA-256 hashes left the author's workstation to obtain these proofs
 - **Proof Package Generated:** `2026-12-31 04:59:20 UTC`
 - **Manifest (`SHA256SUMS.txt`) SHA-256:** `390ae99a39a2b283062d75304e7b9b327ccaf2f0a1605d6bb19eba56784fffd6`
 - **RFC 3161 Trusted Timestamp (Instant UTC):** **VERIFIED — 2026-12-31 04:59:14 UTC** (signed by DigiCert, serial `0x74D431888A1873B4A6572EB4DB54612C`; verified locally with OpenSSL against system CA root bundle)
-- **OpenTimestamps (Bitcoin Blockchain):** **Pending Bitcoin confirmation — submitted 2026-12-31 04:59 UTC** (4 public Bitcoin calendar(s) committed; Bitcoin block inclusion typically completes in 1–2 hours; not yet Bitcoin-confirmed)
+- **OpenTimestamps (Bitcoin Blockchain):** **Confirmed in Bitcoin block #982406 at 2026-12-31 06:22:43 UTC** (block hash `00000000000000000002135c8a2753d245873940257874093145b2fa08851906`; cryptographically verified merkle root)
 
 ## Certified Files & Exact SHA-256 Fingerprints
 | File | Size (bytes) | SHA-256 |
@@ -21,8 +21,8 @@ Only 32-byte SHA-256 hashes left the author's workstation to obtain these proofs
 ## Cryptographic Proof Files in This Folder
 - **RFC 3161 (`.tsr`):** `SHA256SUMS.txt.tsr` certifies `SHA256SUMS.txt` (SHA-256 `390ae99a39a2b283062d75304e7b9b327ccaf2f0a1605d6bb19eba56784fffd6`) at **`2026-12-31 04:59:14 UTC`** via DigiCert (`http://timestamp.digicert.com`), status: **VERIFIED**.
 - **RFC 3161 (`.tsr`):** `boltzmann_h_theorem_kac_particles_v1.pdf.tsr` certifies `boltzmann_h_theorem_kac_particles_v1.pdf` (SHA-256 `376a1d64ed00866c66ded9cc40417b43a83247589cd2078cc87478ea568e6499`) at **`2026-12-31 04:59:14 UTC`** via DigiCert (`http://timestamp.digicert.com`), status: **VERIFIED**.
-- **OpenTimestamps (`.ots`):** `SHA256SUMS.txt.ots` certifies `SHA256SUMS.txt` (SHA-256 `390ae99a39a2b283062d75304e7b9b327ccaf2f0a1605d6bb19eba56784fffd6`) — **Pending Bitcoin confirmation — submitted 2026-12-31 04:59 UTC** (calendars: `https://alice.btc.calendar.opentimestamps.org`, `https://bob.btc.calendar.opentimestamps.org`, `https://btc.calendar.catallaxy.com`, `https://finney.calendar.eternitywall.com`).
-- **OpenTimestamps (`.ots`):** `boltzmann_h_theorem_kac_particles_v1.pdf.ots` certifies `boltzmann_h_theorem_kac_particles_v1.pdf` (SHA-256 `376a1d64ed00866c66ded9cc40417b43a83247589cd2078cc87478ea568e6499`) — **Pending Bitcoin confirmation — submitted 2026-12-31 04:59 UTC** (calendars: `https://alice.btc.calendar.opentimestamps.org`, `https://bob.btc.calendar.opentimestamps.org`, `https://btc.calendar.catallaxy.com`, `https://finney.calendar.eternitywall.com`).
+- **OpenTimestamps (`.ots`):** `SHA256SUMS.txt.ots` certifies `SHA256SUMS.txt` (SHA-256 `390ae99a39a2b283062d75304e7b9b327ccaf2f0a1605d6bb19eba56784fffd6`) — **Confirmed in Bitcoin block #982406 at `2026-12-31 06:22:43 UTC`** (block `00000000000000000002135c8a2753d245873940257874093145b2fa08851906`).
+- **OpenTimestamps (`.ots`):** `boltzmann_h_theorem_kac_particles_v1.pdf.ots` certifies `boltzmann_h_theorem_kac_particles_v1.pdf` (SHA-256 `376a1d64ed00866c66ded9cc40417b43a83247589cd2078cc87478ea568e6499`) — **Confirmed in Bitcoin block #982406 at `2026-12-31 06:22:43 UTC`** (block `00000000000000000002135c8a2753d245873940257874093145b2fa08851906`).
 
 ## Public Links & Third-Party Web Archives
 - **Zenodo:** https://doi.org/10.5281/zenodo.25821128
