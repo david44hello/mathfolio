@@ -1,7 +1,7 @@
 {
   "site_name": "MathPreprints",
   "domain": "mathpreprints.org",
-  "generated_utc": "2026-12-31T15:51:20Z",
+  "generated_utc": "2026-12-31T16:01:50Z",
   "users": [
     {
       "username": "davegoel",
@@ -53858,7 +53858,7 @@
           "earliest_utc_iso": "2026-12-25T11:15:13Z",
           "earliest_source": "GitHub",
           "date": "2026-12-25",
-          "pdf_url": "https://mathpreprints.org/RNDMK.BTBCT/v1.pdf",
+          "pdf_url": "https://zenodo.org/records/25627841/files/specht_bounded_disk_v1.pdf",
           "lean4": false,
           "lean4_status": "none",
           "lean4_url": "",
@@ -59560,16 +59560,104 @@
       ],
       "orcid": "0009-0008-7568-1943",
       "title": "Light Doping Splits the Hubbard Model into an Undoped Phase and a Hole-Rich Phase at Every Fixed Strong Repulsion U",
-      "abstract": "We consider the Hubbard model with nearest-neighbor hopping on the square and on the simple cubic lattice, in the ground state and in the thermodynamic limit. We prove that for every fixed large repulsion U the energy per site is exactly an affine function of the density of holes on an interval [0, δ_U] with δ_U > 0. So a lightly doped system separates into the undoped one and a phase that is rich in holes. For the t-J model this was proposed by Emery, Kivelson and Lin in 1990. In units of (4/U)^(d/(d+2)), where d is 2 or 3, the length δ_U of the interval tends to a constant for large U, which is given explicitly in terms of the ground state energy of the undoped antiferromagnet. Let ν > 0, and let U be large depending on ν. In the ground states with a density of at most 1 - ν times the leading-order value of δ_U, nearly all large cubes, in the mean and for a suitable position of their grid, are nearly undoped, or have a density of at least 1 - ν times this value, on arbitrarily large scales. In a companion paper we proved that the energy is an affine function on an interval that begins at a small positive density, and it was open if the phase with few holes has any. The difficulty is that the undoped ground state contains empty sites too, in virtual pairs with doubly occupied sites, and that no local measurement that we know tells a real hole from a virtual one without a cost per volume. Here we define the real holes by a random matching of the doubly occupied sites with empty sites. The empty sites without a partner are the real holes, and their number is always the doping. The main new tool is an operator inequality for all states: the doubly occupied sites in a random neighborhood of the real holes cost the energy U/2 each, with an error that is proportional to the number of the real holes and not to the volume. Lean source link (when available): https://github.com/david44hello/paper_hubbard-model-phase-separation-from-zero-doping/tree/main/lean This work was done with the assistance of AI tools under the author's supervision and steer; the author takes full responsibility for all contents (with machine-checked Lean 4 proofs linked where applicable).",
+      "abstract": "Visscher argued in 1974 that the lightly doped Hubbard model on the simple cubic lattice at strong repulsion U separates into an undoped antiferromagnet and a hole-rich ferromagnet; Emery, Kivelson and Lin proposed a similar separation for the t-J model in 1990. For the pure Hubbard model with unit nearest-neighbor hopping on the square (d = 2) and simple cubic (d = 3) lattices, we prove that for every fixed large U the thermodynamic ground-state energy per site is exactly affine in the hole density on [0, δ_U] (δ_U > 0), with (U/4)^(d/(d+2)) δ_U → ρ_* as U → ∞, determined explicitly by the undoped spin-1/2 Heisenberg energy density. For every 0 < ν < 1 and U ≥ U_ν, in every ground state on a large even torus at density at most (1 - ν) ρ_* (4/U)^(d/(d+2)), on arbitrarily large scales for a suitable grid shift, the expected fraction of cubes that are nearly undoped or hole-rich approaches 1. A finite-range unitary circuit and random matching of doubly occupied and empty sites yield an operator inequality with error proportional to the real-hole count rather than the volume. Lean source link (when available): https://github.com/david44hello/paper_hubbard-model-phase-separation-from-zero-doping/tree/main/lean This work was done with the assistance of AI tools under the author's supervision and steer; the author takes full responsibility for all contents (with machine-checked Lean 4 proofs linked where applicable).",
       "category": "Mathematics",
       "discipline": "Mathematics",
-      "latest_version": "MV2",
-      "version_count": 2,
+      "latest_version": "MV3",
+      "version_count": 3,
       "first_date": "2026-12-24T11:36:53Z",
-      "latest_date": "2026-12-29T08:07:05Z",
+      "latest_date": "2026-12-31T15:57:07Z",
       "published_date": "2026-12-24",
-      "pdf_url": "https://mathpreprints.org/RBSTR.BZKPD/v2.pdf",
+      "pdf_url": "https://mathpreprints.org/RBSTR.BZKPD/v3.pdf",
       "versions": [
+        {
+          "orig_version": "v3",
+          "version": "MV3",
+          "earliest_utc": "2026-12-31 15:57 UTC",
+          "earliest_utc_iso": "2026-12-31T15:57:07Z",
+          "earliest_source": "GitHub",
+          "date": "2026-12-31",
+          "pdf_url": "https://mathpreprints.org/RBSTR.BZKPD/v3.pdf",
+          "lean4": true,
+          "lean4_status": "verified",
+          "lean4_url": "https://github.com/david44hello/paper_hubbard-model-phase-separation-from-zero-doping/tree/v3",
+          "note": "",
+          "zenodo_record_id": "25838475",
+          "zenodo_url": "https://zenodo.org/records/25838475",
+          "github_tag": "v3",
+          "github_tag_url": "https://github.com/david44hello/paper_hubbard-model-phase-separation-from-zero-doping/tree/v3",
+          "hexagon_status": "QUEUED",
+          "palomar_id": "",
+          "platforms": {
+            "mathfolio": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://mathpreprints.org/RBSTR.BZKPD/mv3/",
+              "utc": "2026-12-31 16:00 UTC",
+              "has_pdf": true
+            },
+            "github": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://github.com/david44hello/paper_hubbard-model-phase-separation-from-zero-doping/tree/v3",
+              "tag": "v3",
+              "utc": "2026-12-31 15:57 UTC"
+            },
+            "zenodo": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://zenodo.org/records/25838475",
+              "record_id": "25838475",
+              "doi": "10.5281/zenodo.25838475",
+              "version": "v3",
+              "utc": "2026-12-31 16:00 UTC"
+            },
+            "hexagon": {
+              "present": false,
+              "status": "QUEUED",
+              "url": "https://hexagonmath.org/2612.11015",
+              "id": "2612.11015",
+              "version": "",
+              "utc": ""
+            },
+            "palomar": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "utc": ""
+            }
+          },
+          "version_slug": "mv3",
+          "authors": [
+            {
+              "name": "Dave Goel",
+              "orcid": "0009-0008-7568-1943",
+              "handle": "davegoel"
+            }
+          ],
+          "pdf_sha256": "618d61c484e4e90bc103fc01e3ac63563c95b923538599b08905373231cb4f6a",
+          "pdf_bytes": 839031,
+          "proofs": {
+            "has_proofs": true,
+            "sha256sums_url": "https://mathpreprints.org/RBSTR.BZKPD/proofs/v3/SHA256SUMS.txt",
+            "tsr_url": "https://mathpreprints.org/RBSTR.BZKPD/proofs/v3/hubbard_model_undoped_and_hole_rich_v3.pdf.tsr",
+            "tsr_sums_url": "https://mathpreprints.org/RBSTR.BZKPD/proofs/v3/SHA256SUMS.txt.tsr",
+            "ots_url": "https://mathpreprints.org/RBSTR.BZKPD/proofs/v3/hubbard_model_undoped_and_hole_rich_v3.pdf.ots",
+            "ots_sums_url": "https://mathpreprints.org/RBSTR.BZKPD/proofs/v3/SHA256SUMS.txt.ots",
+            "proof_doc_url": "https://mathpreprints.org/RBSTR.BZKPD/proofs/v3/TIMESTAMP_PROOF.md",
+            "github_timestamps_url": "https://github.com/david44hello/paper_hubbard-model-phase-separation-from-zero-doping/tree/main/timestamps/v3",
+            "files": [
+              "SHA256SUMS.txt",
+              "SHA256SUMS.txt.ots",
+              "SHA256SUMS.txt.tsr",
+              "TIMESTAMP_PROOF.md",
+              "TIMESTAMP_PROOF.txt",
+              "hubbard_model_undoped_and_hole_rich_v3.pdf.ots",
+              "hubbard_model_undoped_and_hole_rich_v3.pdf.tsr"
+            ]
+          }
+        },
         {
           "orig_version": "v2",
           "version": "MV2",
@@ -59577,7 +59665,7 @@
           "earliest_utc_iso": "2026-12-29T08:07:05Z",
           "earliest_source": "GitHub",
           "date": "2026-12-29",
-          "pdf_url": "https://mathpreprints.org/RBSTR.BZKPD/v2.pdf",
+          "pdf_url": "https://zenodo.org/records/25745051/files/hubbard_model_undoped_and_hole_rich_v2.pdf",
           "lean4": true,
           "lean4_status": "verified",
           "lean4_url": "https://github.com/david44hello/paper_hubbard-model-phase-separation-from-zero-doping/tree/v2",
@@ -59665,7 +59753,7 @@
           "earliest_utc_iso": "2026-12-24T11:36:53Z",
           "earliest_source": "GitHub",
           "date": "2026-12-24",
-          "pdf_url": "https://zenodo.org/records/25599282/files/hubbard_model_undoped_and_hole_rich_v1.pdf",
+          "pdf_url": "https://mathpreprints.org/RBSTR.BZKPD/v1.pdf",
           "lean4": false,
           "lean4_status": "none",
           "lean4_url": "",
@@ -59749,24 +59837,24 @@
       ],
       "mirrors": {
         "master": {
-          "version": "MV2",
+          "version": "MV3",
           "url": "https://mathfolio.org/RBSTR.BZKPD",
           "status": "Master",
-          "pdf_url": "https://mathpreprints.org/RBSTR.BZKPD/v2.pdf"
+          "pdf_url": "https://mathpreprints.org/RBSTR.BZKPD/v3.pdf"
         },
         "zenodo": {
-          "version": "MV2",
+          "version": "MV3",
           "doi": "10.5281/zenodo.25599281",
-          "record_id": "25745051",
+          "record_id": "25838475",
           "url": "https://doi.org/10.5281/zenodo.25599281",
-          "status": "Live (MV2)"
+          "status": "Live (MV3)"
         },
         "github": {
           "repo": "david44hello/paper_hubbard-model-phase-separation-from-zero-doping",
-          "version": "MV2",
-          "tag": "v2",
+          "version": "MV3",
+          "tag": "v3",
           "url": "https://github.com/david44hello/paper_hubbard-model-phase-separation-from-zero-doping",
-          "status": "Live (MV2)"
+          "status": "Live (MV3)"
         },
         "hexagon": {
           "id": "2612.11015",
