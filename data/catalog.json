@@ -1,7 +1,7 @@
 {
   "site_name": "MathPreprints",
   "domain": "mathpreprints.org",
-  "generated_utc": "2026-12-31T14:59:01Z",
+  "generated_utc": "2026-12-31T15:11:38Z",
   "users": [
     {
       "username": "davegoel",
@@ -9,7 +9,7 @@
       "orcid": "0009-0008-7568-1943",
       "affiliation": "Independent",
       "hosting_mode": "hosted",
-      "paper_count": 715,
+      "paper_count": 716,
       "profile_path": "/u/davegoel/",
       "scholar_url": "https://scholar.google.com/citations?user=9O2t-MoAAAAJ",
       "arxiv_url": "https://arxiv.org/a/goel_d_2.html",
@@ -37,8 +37,173 @@
       "external_works": []
     }
   ],
-  "paper_count": 715,
+  "paper_count": 716,
   "papers": [
+    {
+      "master_id": "LPQBB.GLHJM",
+      "user": "davegoel",
+      "lifecycle_state": "ACTIVE",
+      "author": "Dave Goel",
+      "authors": [
+        {
+          "name": "Dave Goel",
+          "orcid": "0009-0008-7568-1943",
+          "handle": "davegoel"
+        }
+      ],
+      "orcid": "0009-0008-7568-1943",
+      "title": "Larmor's (1919) Dynamo Hypothesis Holds in a Rotating Spherical Shell",
+      "abstract": "The magnetic fields of the Earth, the Sun and other rotating bodies are thought to be made by dynamos: heat drives a flow of conducting fluid, and the flow keeps a magnetic field alive against electrical resistance. Larmor proposed in 1919 that a flow can do this. Computers have shown it for thermal convection since the 1980s, but a computation covers a finite time with finite resolution. Proofs were known for flows that are prescribed, for the growth of small magnetic disturbances in flows driven by a given force or by moving walls, and, very recently, for a plane layer heated above the onset of convection. We prove two theorems on the full equations, in which the field acts back on the flow and heating is the only source of energy. First, in a rotating spherical shell with a non-conducting core and exterior there is an exact solution with a magnetic field that never decays: flow, temperature and field drift around the axis at a constant rate. It lies next to the solution that has served since 2001 as the benchmark of numerical dynamo codes, and we enclose its rate of drift, its energies and the share of the axial dipole in the energy of the external field, about 93%. Second, in a periodic cell of a rotating plane layer there is a dynamo below the onset of convection. We impose two symmetries in space and exclude a mean horizontal field, which could not decay. At nine tenths of the critical heating for steady convection there is a periodic solution with flow and field, which turns by a right angle in a quarter of its period, for each Prandtl number from 1/4 on and all sufficiently large magnetic Prandtl numbers. In this class rest is linearly stable at that heating, and for Prandtl numbers from 5/8 on this is so in cells of every width. If the Prandtl number is infinite, so that the fluid has no inertia, and the magnetic diffusivity is small against the thermal one, flow and field need each other: every flow without a field dies, every field without a flow dies, and still a periodic state with both exists. Both proofs are computer-assisted, combining a Newton–Kantorovich argument with bounds computed in controlled arithmetic that hold on the full...",
+      "category": "Magnetohydrodynamics / Thermal Convection / Mathematical Physics",
+      "discipline": "Physics & Science",
+      "latest_version": "MV1",
+      "version_count": 1,
+      "first_date": "2026-12-31T15:06:52Z",
+      "latest_date": "2026-12-31T15:06:52Z",
+      "published_date": "2026-12-31",
+      "pdf_url": "https://mathpreprints.org/LPQBB.GLHJM/v1.pdf",
+      "versions": [
+        {
+          "orig_version": "v1",
+          "version": "MV1",
+          "earliest_utc": "2026-12-31 15:06 UTC",
+          "earliest_utc_iso": "2026-12-31T15:06:52Z",
+          "earliest_source": "GitHub",
+          "date": "2026-12-31",
+          "pdf_url": "https://mathpreprints.org/LPQBB.GLHJM/v1.pdf",
+          "lean4": false,
+          "lean4_status": "none",
+          "lean4_url": "",
+          "note": "",
+          "zenodo_record_id": "25837578",
+          "zenodo_url": "https://zenodo.org/records/25837578",
+          "github_tag": "v1",
+          "github_tag_url": "https://github.com/david44hello/paper_convection_dynamo/tree/v1",
+          "hexagon_status": "NONE",
+          "palomar_id": "",
+          "platforms": {
+            "mathfolio": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://mathpreprints.org/LPQBB.GLHJM/mv1/",
+              "utc": "2026-12-31 15:10 UTC",
+              "has_pdf": true
+            },
+            "github": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://github.com/david44hello/paper_convection_dynamo/tree/v1",
+              "tag": "v1",
+              "utc": "2026-12-31 15:06 UTC"
+            },
+            "zenodo": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://zenodo.org/records/25837578",
+              "record_id": "25837578",
+              "doi": "10.5281/zenodo.25837578",
+              "version": "v1",
+              "utc": "2026-12-31 15:10 UTC"
+            },
+            "hexagon": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "version": "",
+              "utc": ""
+            },
+            "palomar": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "utc": ""
+            }
+          },
+          "version_slug": "mv1",
+          "authors": [
+            {
+              "name": "Dave Goel",
+              "orcid": "0009-0008-7568-1943",
+              "handle": "davegoel"
+            }
+          ],
+          "pdf_sha256": "8ec87d7de2136c13382fd6d6ce28e8c908672d7c608fa6d53cc1f16ac7651c3d",
+          "pdf_bytes": 1031474,
+          "proofs": {
+            "has_proofs": true,
+            "sha256sums_url": "https://mathpreprints.org/LPQBB.GLHJM/proofs/v1/SHA256SUMS.txt",
+            "tsr_url": "https://mathpreprints.org/LPQBB.GLHJM/proofs/v1/convection_dynamo_v1.pdf.tsr",
+            "tsr_sums_url": "https://mathpreprints.org/LPQBB.GLHJM/proofs/v1/SHA256SUMS.txt.tsr",
+            "ots_url": "https://mathpreprints.org/LPQBB.GLHJM/proofs/v1/convection_dynamo_v1.pdf.ots",
+            "ots_sums_url": "https://mathpreprints.org/LPQBB.GLHJM/proofs/v1/SHA256SUMS.txt.ots",
+            "proof_doc_url": "https://mathpreprints.org/LPQBB.GLHJM/proofs/v1/TIMESTAMP_PROOF.md",
+            "github_timestamps_url": "https://github.com/david44hello/paper_convection_dynamo/tree/main/timestamps/v1",
+            "files": [
+              "SHA256SUMS.txt",
+              "SHA256SUMS.txt.ots",
+              "SHA256SUMS.txt.tsr",
+              "TIMESTAMP_PROOF.md",
+              "TIMESTAMP_PROOF.txt",
+              "convection_dynamo_v1.pdf.ots",
+              "convection_dynamo_v1.pdf.tsr"
+            ]
+          }
+        }
+      ],
+      "mirrors": {
+        "master": {
+          "version": "MV1",
+          "url": "https://mathfolio.org/LPQBB.GLHJM",
+          "status": "Master",
+          "pdf_url": "https://mathpreprints.org/LPQBB.GLHJM/v1.pdf"
+        },
+        "zenodo": {
+          "version": "MV1",
+          "doi": "10.5281/zenodo.25837577",
+          "record_id": "25837578",
+          "url": "https://doi.org/10.5281/zenodo.25837577",
+          "status": "Live (MV1)"
+        },
+        "github": {
+          "repo": "david44hello/paper_convection_dynamo",
+          "version": "MV1",
+          "tag": "v1",
+          "url": "https://github.com/david44hello/paper_convection_dynamo",
+          "status": "Live (MV1)"
+        },
+        "hexagon": {
+          "id": "",
+          "version": "",
+          "url": "",
+          "status": "Not on Hexagon"
+        },
+        "palomar": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "arxiv": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "lean4": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "summary": "",
+          "url": ""
+        },
+        "lean": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "url": ""
+        }
+      }
+    },
     {
       "master_id": "RFPLW.VLTFK",
       "user": "davegoel",
@@ -11258,9 +11423,9 @@
           "earliest_source": "GitHub",
           "date": "2026-12-31",
           "pdf_url": "https://mathpreprints.org/GTKWV.XRSDS/v3.pdf",
-          "lean4": false,
-          "lean4_status": "none",
-          "lean4_url": "",
+          "lean4": true,
+          "lean4_status": "partial",
+          "lean4_url": "https://github.com/david44hello/paper_simultaneous_illumination_parallel_planes/tree/v3",
           "note": "",
           "zenodo_record_id": "25820833",
           "zenodo_url": "https://zenodo.org/records/25820833",
@@ -11553,17 +11718,17 @@
           "status": ""
         },
         "lean4": {
-          "status": "NONE",
+          "status": "PARTIAL",
           "verified": false,
-          "label": "",
-          "summary": "",
-          "url": ""
+          "label": "Lean 4 (partial)",
+          "summary": "Partial Lean 4 companion (selected steps; see paper footnote)",
+          "url": "https://github.com/david44hello/paper_simultaneous_illumination_parallel_planes"
         },
         "lean": {
-          "status": "NONE",
+          "status": "PARTIAL",
           "verified": false,
-          "label": "",
-          "url": ""
+          "label": "Partial Lean 4 companion (selected steps; see paper footnote)",
+          "url": "https://github.com/david44hello/paper_simultaneous_illumination_parallel_planes"
         }
       }
     },
@@ -15153,8 +15318,8 @@
           "date": "2026-12-29",
           "pdf_url": "https://mathpreprints.org/ZFVCH.ZNZDB/v2.pdf",
           "lean4": true,
-          "lean4_status": "partial",
-          "lean4_url": "https://github.com/david44hello/paper_hard_sphere_boltzmann_relaxation/tree/main/lean",
+          "lean4_status": "verified",
+          "lean4_url": "https://github.com/david44hello/paper_hard_sphere_boltzmann_relaxation/tree/v2",
           "note": "",
           "zenodo_record_id": "25771235",
           "zenodo_url": "https://zenodo.org/records/25771235",
@@ -15359,16 +15524,16 @@
           "status": ""
         },
         "lean4": {
-          "status": "PARTIAL",
-          "verified": false,
-          "label": "Lean 4 (partial)",
-          "summary": "Partial Lean 4 companion (selected steps; see paper footnote)",
+          "status": "VERIFIED",
+          "verified": true,
+          "label": "Lean 4",
+          "summary": "Lean 4 verified (14 checked statements)",
           "url": "https://github.com/david44hello/paper_hard_sphere_boltzmann_relaxation/tree/main/lean"
         },
         "lean": {
-          "status": "PARTIAL",
-          "verified": false,
-          "label": "Partial Lean 4 companion (selected steps; see paper footnote)",
+          "status": "VERIFIED",
+          "verified": true,
+          "label": "Lean 4 verified (14 checked statements)",
           "url": "https://github.com/david44hello/paper_hard_sphere_boltzmann_relaxation/tree/main/lean"
         }
       }
