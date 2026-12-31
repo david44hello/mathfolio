@@ -1,7 +1,7 @@
 {
   "site_name": "MathPreprints",
   "domain": "mathpreprints.org",
-  "generated_utc": "2026-12-31T15:21:26Z",
+  "generated_utc": "2026-12-31T15:29:44Z",
   "users": [
     {
       "username": "davegoel",
@@ -2711,9 +2711,9 @@
           "earliest_source": "GitHub",
           "date": "2026-12-31",
           "pdf_url": "https://mathpreprints.org/KBMTH.RMJSJ/v2.pdf",
-          "lean4": false,
-          "lean4_status": "none",
-          "lean4_url": "",
+          "lean4": true,
+          "lean4_status": "partial",
+          "lean4_url": "https://github.com/david44hello/paper_kac_exponential_relaxation_without_chaos/tree/v2",
           "note": "",
           "zenodo_record_id": "25837864",
           "zenodo_url": "https://zenodo.org/records/25837864",
@@ -2798,7 +2798,7 @@
           "earliest_utc_iso": "2026-12-31T04:23:01Z",
           "earliest_source": "GitHub",
           "date": "2026-12-31",
-          "pdf_url": "https://mathpreprints.org/KBMTH.RMJSJ/v1.pdf",
+          "pdf_url": "https://zenodo.org/records/25821219/files/kac_exponential_relaxation_without_chaos_v1.pdf",
           "lean4": false,
           "lean4_status": "none",
           "lean4_url": "",
@@ -2918,17 +2918,17 @@
           "status": ""
         },
         "lean4": {
-          "status": "NONE",
+          "status": "PARTIAL",
           "verified": false,
-          "label": "",
-          "summary": "",
-          "url": ""
+          "label": "Lean 4 (partial)",
+          "summary": "Partial Lean 4 companion (selected steps; see paper footnote)",
+          "url": "https://github.com/david44hello/paper_kac_exponential_relaxation_without_chaos"
         },
         "lean": {
-          "status": "NONE",
+          "status": "PARTIAL",
           "verified": false,
-          "label": "",
-          "url": ""
+          "label": "Partial Lean 4 companion (selected steps; see paper footnote)",
+          "url": "https://github.com/david44hello/paper_kac_exponential_relaxation_without_chaos"
         }
       }
     },
