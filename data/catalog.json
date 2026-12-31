@@ -1,7 +1,7 @@
 {
   "site_name": "MathPreprints",
   "domain": "mathpreprints.org",
-  "generated_utc": "2026-12-31T19:28:08Z",
+  "generated_utc": "2026-12-31T19:36:22Z",
   "users": [
     {
       "username": "davegoel",
@@ -9,7 +9,7 @@
       "orcid": "0009-0008-7568-1943",
       "affiliation": "Independent",
       "hosting_mode": "hosted",
-      "paper_count": 724,
+      "paper_count": 725,
       "profile_path": "/u/davegoel/",
       "scholar_url": "https://scholar.google.com/citations?user=9O2t-MoAAAAJ",
       "arxiv_url": "https://arxiv.org/a/goel_d_2.html",
@@ -37,8 +37,173 @@
       "external_works": []
     }
   ],
-  "paper_count": 724,
+  "paper_count": 725,
   "papers": [
+    {
+      "master_id": "LLCHQ.WNKFD",
+      "user": "davegoel",
+      "lifecycle_state": "ACTIVE",
+      "author": "Dave Goel",
+      "authors": [
+        {
+          "name": "Dave Goel",
+          "orcid": "0009-0008-7568-1943",
+          "handle": "davegoel"
+        }
+      ],
+      "orcid": "0009-0008-7568-1943",
+      "title": "The 3D Coulomb Landau System Relaxes Uniformly in Particle Number",
+      "abstract": "We prove that the intrinsic spherical Fisher information per particle i_N(F) := (4/N) ∫_(S_N) |∇_(S_N) √F|² dπ_N decreases monotonically along the canonical 3D N-particle Landau semigroup on the momentum- and energy-conserving Boltzmann sphere S_N for every symmetric initial density F₀ with i_N(F₀) < ∞, all N ≥ 3, and −√20 ≤ γ ≤ 0 (covering physical Coulomb γ = −3 and extending past γ = −4). Lifting an exact two-sphere curvature–quartic identity with explicit traceless-Hessian and quartic remainders to S_N via Jacobi polar splitting yields, for −√20 < γ ≤ 0, a singular r^(γ−2) quadratic Fisher-dissipation functional J_γ(F) alongside quartic dissipation J_(γ,4)(F). A Parseval marginal identity gives global weighted H¹ bounds on √(f_(N:k)) for 1 ≤ k ≤ N−2, uniform-in-N unweighted interior-ball H¹ and L^(3k/(3k−2)) bounds for N ≥ 2k+3 (L³ at k = 1 for N ≥ 5), and an explicit outer-shell example proving that interior localization is necessary at finite N. Using J_γ for −3 ≤ γ < −2 (γ = −2−α, N ≥ 3, k ≥ 2, symmetric F₀ with i_N(F₀) < ∞), we propagate M₂ₖ(F(t)) uniformly in N without L^∞ bounds linearly in time up to k_lin^FI(α) = 4/α + α/2 (M₉ at Coulomb) and globally up to k_*^FI(α) = 1 + 8/α (M₁₈ at Coulomb), with a two-pancake barrier construction proving that M₁₈ is the sharp single-time Fisher-dissipation threshold for N-uniform derivative bounds. Combining this with a self-contained Maxwell Landau modified logarithmic Sobolev inequality, randomized coin-flip splitting, and Beckner tail localization on S_N yields uniform-in-N quantitative Coulomb relaxation without chaos for all N ≥ 6 and symmetric F₀ with M₉(F₀) < ∞ and i_N(F₀) < ∞: h(F(t)) ≤ C(M₉(F₀)+i_N(F₀)+1)(1+t)^(−4/3) log((2+i_N(F₀))(2+t)) with no L^∞ bound, and pure h(F(t)) ≤ C(1+K)(M₉(F₀)+i_N(F₀)+1)(1+t)^(−4/3) when F₀ ≤ e^(KN) (K ≥ 0). This work was done with the assistance of AI tools under the author's supervision and steer; the author takes full responsibility for all contents.",
+      "category": "Mathematics",
+      "discipline": "Mathematics",
+      "latest_version": "MV1",
+      "version_count": 1,
+      "first_date": "2026-12-31T19:31:55Z",
+      "latest_date": "2026-12-31T19:31:55Z",
+      "published_date": "2026-12-31",
+      "pdf_url": "https://mathpreprints.org/LLCHQ.WNKFD/v1.pdf",
+      "versions": [
+        {
+          "orig_version": "v1",
+          "version": "MV1",
+          "earliest_utc": "2026-12-31 19:31 UTC",
+          "earliest_utc_iso": "2026-12-31T19:31:55Z",
+          "earliest_source": "GitHub",
+          "date": "2026-12-31",
+          "pdf_url": "https://mathpreprints.org/LLCHQ.WNKFD/v1.pdf",
+          "lean4": false,
+          "lean4_status": "none",
+          "lean4_url": "",
+          "note": "",
+          "zenodo_record_id": "25844504",
+          "zenodo_url": "https://zenodo.org/records/25844504",
+          "github_tag": "v1",
+          "github_tag_url": "https://github.com/david44hello/paper_spherical_fisher_coulomb_landau/tree/v1",
+          "hexagon_status": "NONE",
+          "palomar_id": "",
+          "platforms": {
+            "mathfolio": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://mathpreprints.org/LLCHQ.WNKFD/mv1/",
+              "utc": "2026-12-31 19:35 UTC",
+              "has_pdf": true
+            },
+            "github": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://github.com/david44hello/paper_spherical_fisher_coulomb_landau/tree/v1",
+              "tag": "v1",
+              "utc": "2026-12-31 19:31 UTC"
+            },
+            "zenodo": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://zenodo.org/records/25844504",
+              "record_id": "25844504",
+              "doi": "10.5281/zenodo.25844504",
+              "version": "v1",
+              "utc": "2026-12-31 19:35 UTC"
+            },
+            "hexagon": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "version": "",
+              "utc": ""
+            },
+            "palomar": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "utc": ""
+            }
+          },
+          "version_slug": "mv1",
+          "authors": [
+            {
+              "name": "Dave Goel",
+              "orcid": "0009-0008-7568-1943",
+              "handle": "davegoel"
+            }
+          ],
+          "pdf_sha256": "7a00a8073a36e20e3ecb3cb524fbafd599bb05125f2d90639dcee66705ffa535",
+          "pdf_bytes": 846012,
+          "proofs": {
+            "has_proofs": true,
+            "sha256sums_url": "https://mathpreprints.org/LLCHQ.WNKFD/proofs/v1/SHA256SUMS.txt",
+            "tsr_url": "https://mathpreprints.org/LLCHQ.WNKFD/proofs/v1/spherical_fisher_coulomb_landau_v1.pdf.tsr",
+            "tsr_sums_url": "https://mathpreprints.org/LLCHQ.WNKFD/proofs/v1/SHA256SUMS.txt.tsr",
+            "ots_url": "https://mathpreprints.org/LLCHQ.WNKFD/proofs/v1/spherical_fisher_coulomb_landau_v1.pdf.ots",
+            "ots_sums_url": "https://mathpreprints.org/LLCHQ.WNKFD/proofs/v1/SHA256SUMS.txt.ots",
+            "proof_doc_url": "https://mathpreprints.org/LLCHQ.WNKFD/proofs/v1/TIMESTAMP_PROOF.md",
+            "github_timestamps_url": "https://github.com/david44hello/paper_spherical_fisher_coulomb_landau/tree/main/timestamps/v1",
+            "files": [
+              "SHA256SUMS.txt",
+              "SHA256SUMS.txt.ots",
+              "SHA256SUMS.txt.tsr",
+              "TIMESTAMP_PROOF.md",
+              "TIMESTAMP_PROOF.txt",
+              "spherical_fisher_coulomb_landau_v1.pdf.ots",
+              "spherical_fisher_coulomb_landau_v1.pdf.tsr"
+            ]
+          }
+        }
+      ],
+      "mirrors": {
+        "master": {
+          "version": "MV1",
+          "url": "https://mathfolio.org/LLCHQ.WNKFD",
+          "status": "Master",
+          "pdf_url": "https://mathpreprints.org/LLCHQ.WNKFD/v1.pdf"
+        },
+        "zenodo": {
+          "version": "MV1",
+          "doi": "10.5281/zenodo.25844503",
+          "record_id": "25844504",
+          "url": "https://doi.org/10.5281/zenodo.25844503",
+          "status": "Live (MV1)"
+        },
+        "github": {
+          "repo": "david44hello/paper_spherical_fisher_coulomb_landau",
+          "version": "MV1",
+          "tag": "v1",
+          "url": "https://github.com/david44hello/paper_spherical_fisher_coulomb_landau",
+          "status": "Live (MV1)"
+        },
+        "hexagon": {
+          "id": "",
+          "version": "",
+          "url": "",
+          "status": "Not on Hexagon"
+        },
+        "palomar": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "arxiv": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "lean4": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "summary": "",
+          "url": ""
+        },
+        "lean": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "url": ""
+        }
+      }
+    },
     {
       "master_id": "MDBQB.WFDFM",
       "user": "davegoel",
