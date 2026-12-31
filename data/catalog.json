@@ -1,7 +1,7 @@
 {
   "site_name": "MathPreprints",
   "domain": "mathpreprints.org",
-  "generated_utc": "2026-12-31T00:17:19Z",
+  "generated_utc": "2026-12-31T00:36:21Z",
   "users": [
     {
       "username": "davegoel",
@@ -9,7 +9,7 @@
       "orcid": "0009-0008-7568-1943",
       "affiliation": "Independent",
       "hosting_mode": "hosted",
-      "paper_count": 697,
+      "paper_count": 699,
       "profile_path": "/u/davegoel/",
       "scholar_url": "https://scholar.google.com/citations?user=9O2t-MoAAAAJ",
       "arxiv_url": "https://arxiv.org/a/goel_d_2.html",
@@ -37,8 +37,322 @@
       "external_works": []
     }
   ],
-  "paper_count": 697,
+  "paper_count": 699,
   "papers": [
+    {
+      "master_id": "PKTJT.TCFZB",
+      "user": "davegoel",
+      "lifecycle_state": "ACTIVE",
+      "author": "Dave Goel",
+      "authors": [
+        {
+          "name": "Dave Goel",
+          "orcid": "0009-0008-7568-1943",
+          "handle": "davegoel"
+        }
+      ],
+      "orcid": "0009-0008-7568-1943",
+      "title": "A Continuous Equivariant Map That Never Shortens One Distance Is an Isometry, Given Equal Marked Lengths in Negative Curvature",
+      "abstract": "Let two closed Riemannian manifolds of negative curvature and dimension at least four have the same marked length spectrum. Burns and Katok conjectured in 1985 that they are isometric. We prove that a continuous map between the universal covers which respects the marking and never shortens one single distance is an isometry. Precisely, if a continuous equivariant map sends every pair of points at distance t to a pair at distance at least t, for one t > 0, then it is an isometry. In the other direction we prove two-sided estimates. The mean speed of every locally Lipschitz map in the marking exceeds one by an amount comparable to the energy excess of the harmonic map plus the distance to the harmonic map, in position and in the full differential, where small distances enter squared and large ones to the first power. The least mean distance between the images of the two ends of a geodesic segment of length t exceeds t by an amount comparable to min(t,1) times the same energy excess, which vanishes only if the marking comes from an isometry. The smooth maps that minimize the mean squared distance converge uniformly to the harmonic map at the rate t² as t tends to zero. We also describe what a counterexample to the conjecture would have to look like. In one fixed coordinate box, every nontrivial free homotopy class would have based loops whose lengths in the two manifolds agree along a hypersurface and separate transversally there. A set of geodesics of positive measure would cross the levels of the Busemann displacement of the harmonic map in both directions. The constants depend only on the dimension and on common curvature bounds, except where we say otherwise. The full Burns–Katok conjecture remains open in dimension four and higher. This work was done with the assistance of AI tools under the author's supervision and steer; the author takes full responsibility for all contents.",
+      "category": "Mathematics",
+      "discipline": "Mathematics",
+      "latest_version": "MV1",
+      "version_count": 1,
+      "first_date": "2026-12-31T00:30:42Z",
+      "latest_date": "2026-12-31T00:30:42Z",
+      "published_date": "2026-12-31",
+      "pdf_url": "https://mathpreprints.org/PKTJT.TCFZB/v1.pdf",
+      "versions": [
+        {
+          "orig_version": "v1",
+          "version": "MV1",
+          "earliest_utc": "2026-12-31 00:30 UTC",
+          "earliest_utc_iso": "2026-12-31T00:30:42Z",
+          "earliest_source": "GitHub",
+          "date": "2026-12-31",
+          "pdf_url": "https://mathpreprints.org/PKTJT.TCFZB/v1.pdf",
+          "lean4": false,
+          "lean4_status": "none",
+          "lean4_url": "",
+          "note": "",
+          "zenodo_record_id": "25811602",
+          "zenodo_url": "https://zenodo.org/records/25811602",
+          "github_tag": "v1",
+          "github_tag_url": "https://github.com/david44hello/paper_marked_length_spectrum_maps/tree/v1",
+          "hexagon_status": "NONE",
+          "palomar_id": "",
+          "platforms": {
+            "mathfolio": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://mathpreprints.org/PKTJT.TCFZB/mv1/",
+              "utc": "2026-12-31 00:35 UTC",
+              "has_pdf": true
+            },
+            "github": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://github.com/david44hello/paper_marked_length_spectrum_maps/tree/v1",
+              "tag": "v1",
+              "utc": "2026-12-31 00:30 UTC"
+            },
+            "zenodo": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://zenodo.org/records/25811602",
+              "record_id": "25811602",
+              "doi": "10.5281/zenodo.25811602",
+              "version": "v1",
+              "utc": "2026-12-31 00:35 UTC"
+            },
+            "hexagon": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "version": "",
+              "utc": ""
+            },
+            "palomar": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "utc": ""
+            }
+          },
+          "version_slug": "mv1",
+          "authors": [
+            {
+              "name": "Dave Goel",
+              "orcid": "0009-0008-7568-1943",
+              "handle": "davegoel"
+            }
+          ],
+          "pdf_sha256": "c15380a7c351f228aa69dd81aab898a75840efa38df39ef6aaa9054bfc4764c6",
+          "pdf_bytes": 2226004,
+          "proofs": {
+            "has_proofs": true,
+            "sha256sums_url": "https://mathpreprints.org/PKTJT.TCFZB/proofs/v1/SHA256SUMS.txt",
+            "tsr_url": "https://mathpreprints.org/PKTJT.TCFZB/proofs/v1/marked_length_spectrum_maps_v1.pdf.tsr",
+            "tsr_sums_url": "https://mathpreprints.org/PKTJT.TCFZB/proofs/v1/SHA256SUMS.txt.tsr",
+            "ots_url": "https://mathpreprints.org/PKTJT.TCFZB/proofs/v1/marked_length_spectrum_maps_v1.pdf.ots",
+            "ots_sums_url": "https://mathpreprints.org/PKTJT.TCFZB/proofs/v1/SHA256SUMS.txt.ots",
+            "proof_doc_url": "https://mathpreprints.org/PKTJT.TCFZB/proofs/v1/TIMESTAMP_PROOF.md",
+            "github_timestamps_url": "https://github.com/david44hello/paper_marked_length_spectrum_maps/tree/main/timestamps/v1",
+            "files": [
+              "SHA256SUMS.txt",
+              "SHA256SUMS.txt.ots",
+              "SHA256SUMS.txt.tsr",
+              "TIMESTAMP_PROOF.md",
+              "TIMESTAMP_PROOF.txt",
+              "marked_length_spectrum_maps_v1.pdf.ots",
+              "marked_length_spectrum_maps_v1.pdf.tsr"
+            ]
+          }
+        }
+      ],
+      "mirrors": {
+        "master": {
+          "version": "MV1",
+          "url": "https://mathfolio.org/PKTJT.TCFZB",
+          "status": "Master",
+          "pdf_url": "https://mathpreprints.org/PKTJT.TCFZB/v1.pdf"
+        },
+        "zenodo": {
+          "version": "MV1",
+          "doi": "10.5281/zenodo.25811601",
+          "record_id": "25811602",
+          "url": "https://doi.org/10.5281/zenodo.25811601",
+          "status": "Live (MV1)"
+        },
+        "github": {
+          "repo": "david44hello/paper_marked_length_spectrum_maps",
+          "version": "MV1",
+          "tag": "v1",
+          "url": "https://github.com/david44hello/paper_marked_length_spectrum_maps",
+          "status": "Live (MV1)"
+        },
+        "hexagon": {
+          "id": "",
+          "version": "",
+          "url": "",
+          "status": "Not on Hexagon"
+        },
+        "palomar": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "arxiv": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "lean4": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "summary": "",
+          "url": ""
+        },
+        "lean": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "url": ""
+        }
+      }
+    },
+    {
+      "master_id": "HDDRH.WRMLR",
+      "user": "davegoel",
+      "lifecycle_state": "ACTIVE",
+      "author": "Dave Goel",
+      "authors": [
+        {
+          "name": "Dave Goel",
+          "orcid": "0009-0008-7568-1943",
+          "handle": "davegoel"
+        }
+      ],
+      "orcid": "0009-0008-7568-1943",
+      "title": "Equal Marked Lengths Force Analytically Conjugate Geodesic Flows on Closed Real Analytic Negatively Curved Manifolds",
+      "abstract": "Let a marking preserve the lengths of all closed geodesics of two smooth closed connected negatively curved Riemannian manifolds of dimension at least four. We prove that for real analytic metrics the normalized conjugacy of the geodesic flows is real analytic. If, for analytic metrics, the focal times of the conjugacy agree to infinite order at one unit vector, then the marking is induced by an isometry. For smooth metrics we average functions on one manifold over the images of the direction spheres of the other after a geodesic shift. The loss of squared norm divided by the squared shift has limiting variational values. Equality of one of them with the corresponding Laplace eigenvalue of either base divided by the dimension characterizes marked isometries. If the diameter of the image of a direction sphere, as a function of its base point, has only zeros of finite order, then the largest order determines the exact power of the norm loss at small shifts. Suppose that the marking is not induced by an isometry. The differential of the conjugacy matches unstable Jacobi fields on the two manifolds, and we show that this matching must change along the flow. At every shift its mean squared change is at least a power of the angular determinant excess times a factor that decays exponentially in the size of the shift, with constants that depend only on dimension and curvature bounds. There is also an interval of positive shifts on which the sum of the squared correlations of Laplace eigenfunctions up to frequency R is at least of order R log R. For a marked isometry this sum is at most of order R. The Burns–Katok conjecture that equal marked lengths force an isometry stays open in these dimensions. This work was done with the assistance of AI tools under the author's supervision and steer; the author takes full responsibility for all contents.",
+      "category": "Mathematics",
+      "discipline": "Mathematics",
+      "latest_version": "MV1",
+      "version_count": 1,
+      "first_date": "2026-12-31T00:20:35Z",
+      "latest_date": "2026-12-31T00:20:35Z",
+      "published_date": "2026-12-31",
+      "pdf_url": "https://mathpreprints.org/HDDRH.WRMLR/v1.pdf",
+      "versions": [
+        {
+          "orig_version": "v1",
+          "version": "MV1",
+          "earliest_utc": "2026-12-31 00:20 UTC",
+          "earliest_utc_iso": "2026-12-31T00:20:35Z",
+          "earliest_source": "GitHub",
+          "date": "2026-12-31",
+          "pdf_url": "https://mathpreprints.org/HDDRH.WRMLR/v1.pdf",
+          "lean4": false,
+          "lean4_status": "none",
+          "lean4_url": "",
+          "note": "",
+          "zenodo_record_id": "25811427",
+          "zenodo_url": "https://zenodo.org/records/25811427",
+          "github_tag": "v1",
+          "github_tag_url": "https://github.com/david44hello/paper_analytic_conjugacy_equal_marked_lengths/tree/v1",
+          "hexagon_status": "NONE",
+          "palomar_id": "",
+          "platforms": {
+            "mathfolio": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://mathpreprints.org/HDDRH.WRMLR/mv1/",
+              "utc": "2026-12-31 00:35 UTC",
+              "has_pdf": true
+            },
+            "github": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://github.com/david44hello/paper_analytic_conjugacy_equal_marked_lengths/tree/v1",
+              "tag": "v1",
+              "utc": "2026-12-31 00:20 UTC"
+            },
+            "zenodo": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://zenodo.org/records/25811427",
+              "record_id": "25811427",
+              "doi": "10.5281/zenodo.25811427",
+              "version": "v1",
+              "utc": "2026-12-31 00:25 UTC"
+            },
+            "hexagon": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "version": "",
+              "utc": ""
+            },
+            "palomar": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "utc": ""
+            }
+          },
+          "version_slug": "mv1",
+          "authors": [
+            {
+              "name": "Dave Goel",
+              "orcid": "0009-0008-7568-1943",
+              "handle": "davegoel"
+            }
+          ],
+          "pdf_sha256": "4bb6bb5c1e87031c6ea45372b4597098d1060d66fd56a129aa6aff6a7c4d89cd",
+          "pdf_bytes": 1860686,
+          "proofs": {
+            "has_proofs": false
+          }
+        }
+      ],
+      "mirrors": {
+        "master": {
+          "version": "MV1",
+          "url": "https://mathfolio.org/HDDRH.WRMLR",
+          "status": "Master",
+          "pdf_url": "https://mathpreprints.org/HDDRH.WRMLR/v1.pdf"
+        },
+        "zenodo": {
+          "version": "MV1",
+          "doi": "10.5281/zenodo.25811426",
+          "record_id": "25811427",
+          "url": "https://doi.org/10.5281/zenodo.25811426",
+          "status": "Live (MV1)"
+        },
+        "github": {
+          "repo": "david44hello/paper_analytic_conjugacy_equal_marked_lengths",
+          "version": "MV1",
+          "tag": "v1",
+          "url": "https://github.com/david44hello/paper_analytic_conjugacy_equal_marked_lengths",
+          "status": "Live (MV1)"
+        },
+        "hexagon": {
+          "id": "",
+          "version": "",
+          "url": "",
+          "status": "Not on Hexagon"
+        },
+        "palomar": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "arxiv": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "lean4": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "summary": "",
+          "url": ""
+        },
+        "lean": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "url": ""
+        }
+      }
+    },
     {
       "master_id": "TBLCL.ZGMQB",
       "user": "davegoel",
@@ -8703,7 +9017,7 @@
           "zenodo_url": "https://zenodo.org/records/25773814",
           "github_tag": "v1",
           "github_tag_url": "https://github.com/david44hello/paper_full_euler_small_periodic_data/tree/v1",
-          "hexagon_status": "QUEUED",
+          "hexagon_status": "MODERATION",
           "palomar_id": "",
           "platforms": {
             "mathfolio": {
@@ -8731,7 +9045,7 @@
             },
             "hexagon": {
               "present": false,
-              "status": "QUEUED",
+              "status": "MODERATION",
               "url": "",
               "id": "",
               "version": "",
