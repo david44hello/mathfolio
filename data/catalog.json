@@ -1,7 +1,7 @@
 {
   "site_name": "MathPreprints",
   "domain": "mathpreprints.org",
-  "generated_utc": "2026-12-31T15:33:03Z",
+  "generated_utc": "2026-12-31T15:42:43Z",
   "users": [
     {
       "username": "davegoel",
@@ -9,7 +9,7 @@
       "orcid": "0009-0008-7568-1943",
       "affiliation": "Independent",
       "hosting_mode": "hosted",
-      "paper_count": 716,
+      "paper_count": 717,
       "profile_path": "/u/davegoel/",
       "scholar_url": "https://scholar.google.com/citations?user=9O2t-MoAAAAJ",
       "arxiv_url": "https://arxiv.org/a/goel_d_2.html",
@@ -37,8 +37,173 @@
       "external_works": []
     }
   ],
-  "paper_count": 716,
+  "paper_count": 717,
   "papers": [
+    {
+      "master_id": "HCRNR.NGLVC",
+      "user": "davegoel",
+      "lifecycle_state": "ACTIVE",
+      "author": "Dave Goel",
+      "authors": [
+        {
+          "name": "Dave Goel",
+          "orcid": "0009-0008-7568-1943",
+          "handle": "davegoel"
+        }
+      ],
+      "orcid": "0009-0008-7568-1943",
+      "title": "Unions of Zero-Length 3-Plane Sections Typically Have Dimension Below Codimension Plus 5/4",
+      "abstract": "Let m ≥ 1 and k ≥ 2 be integers, and let K ⊂ ℝ^(m+k) be a fixed compact set. For a linear k-plane V and an integer 1 ≤ j < k, let S^j_V(K) be the set of points x ∈ K whose parallel section K ∩ (x + V) has zero j-dimensional Hausdorff measure; at j = 1 this includes all singleton section points where K ∩ (x + V) = {x}. We prove unconditional, pure-hand dimension bounds across all plane dimensions k, all orders 1 ≤ j < k, and all codimensions m ≥ 1, without assuming any translated tube maximal hypothesis. For three-planes (k = 3), we prove dim_H S^1_V(K) ≤ m + 1.24999 for almost every V (crossing the quarter threshold m + 5/4 reached by a companion two-radius proof), using only the three-dimensional Kakeya set theorem of Guth, Wang, and Zahl. For higher planes, we obtain unconditional zero-length (S^1_V(K)) bounds m + 1.585 at k = 4 (using Guth, Wang, and Zahl) and m + 1.987 at k = 5 (adding Katz and Zahl's four-dimensional maximal estimate), together with dim_H S^j_V(K) ≤ m + max(j, (k - 1)/2) for all k ≥ 5 with sharper entries for 6 ≤ k ≤ 14, and the sharp bound m + j whenever j ≥ 2 and k ≤ 2j + 1 or m ≤ j + 1 (and whenever j ≥ 5 and k ≤ 2j + 2 or m ≤ j + 2). Completely without Kakeya input, successive projections establish dim_H S^j_V(K) ≤ max(m + j, (m + dim_H K)/2) when min(m, k - j) ≤ 2^(j-1), dim_H S^j_V(K) ≤ m + max(j, 0.4k + 0.55), the golden-ratio bound m + αk + 2/3 (where α = (3 - √5)/2) whenever j ≤ (1 - 2α)k + 0.96, and sharp m + j whenever 3j ≥ 2m + 3 or 5j ≥ 2k + 3. We also prove an unconditional codimension reduction (a bound m + d at a single m_0 ≥ k - d implies it for every m ≥ 1), an unconditional joint point–direction Hausdorff dimension bound mk + (m + dim_P K)/2 for zero-dimensional sections and mk + max(m + j, (m + dim_P K)/2) for integer orders 1 ≤ j < k covering all pairs including exceptional directions, and, in a strictly separate conditional theorem (together with three-dimensional Kakeya), stronger small-plane zero-length bounds: m + 1.476, m + 1.711, m + 1.920, m + 2.0307 for k = 4, 5, 6, 7 assuming OpenAI's translated tube maximal preprint, or m + 1.476 at k = 4 and m + 1.780 at k = 5 assuming OpenAI's weighted four-dimensional...",
+      "category": "Mathematics",
+      "discipline": "Mathematics",
+      "latest_version": "MV1",
+      "version_count": 1,
+      "first_date": "2026-12-31T15:37:33Z",
+      "latest_date": "2026-12-31T15:37:33Z",
+      "published_date": "2026-12-31",
+      "pdf_url": "https://mathpreprints.org/HCRNR.NGLVC/v1.pdf",
+      "versions": [
+        {
+          "orig_version": "v1",
+          "version": "MV1",
+          "earliest_utc": "2026-12-31 15:37 UTC",
+          "earliest_utc_iso": "2026-12-31T15:37:33Z",
+          "earliest_source": "GitHub",
+          "date": "2026-12-31",
+          "pdf_url": "https://mathpreprints.org/HCRNR.NGLVC/v1.pdf",
+          "lean4": false,
+          "lean4_status": "none",
+          "lean4_url": "",
+          "note": "",
+          "zenodo_record_id": "25838394",
+          "zenodo_url": "https://zenodo.org/records/25838394",
+          "github_tag": "v1",
+          "github_tag_url": "https://github.com/david44hello/paper_unconditional_null_affine_sections/tree/v1",
+          "hexagon_status": "NONE",
+          "palomar_id": "",
+          "platforms": {
+            "mathfolio": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://mathpreprints.org/HCRNR.NGLVC/mv1/",
+              "utc": "2026-12-31 15:42 UTC",
+              "has_pdf": true
+            },
+            "github": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://github.com/david44hello/paper_unconditional_null_affine_sections/tree/v1",
+              "tag": "v1",
+              "utc": "2026-12-31 15:37 UTC"
+            },
+            "zenodo": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://zenodo.org/records/25838394",
+              "record_id": "25838394",
+              "doi": "10.5281/zenodo.25838394",
+              "version": "v1",
+              "utc": "2026-12-31 15:40 UTC"
+            },
+            "hexagon": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "version": "",
+              "utc": ""
+            },
+            "palomar": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "utc": ""
+            }
+          },
+          "version_slug": "mv1",
+          "authors": [
+            {
+              "name": "Dave Goel",
+              "orcid": "0009-0008-7568-1943",
+              "handle": "davegoel"
+            }
+          ],
+          "pdf_sha256": "a9d24acb9d3c0922c6e73c6e00010660f3aceeabd683fd68904056b7ebb605e3",
+          "pdf_bytes": 3985401,
+          "proofs": {
+            "has_proofs": true,
+            "sha256sums_url": "https://mathpreprints.org/HCRNR.NGLVC/proofs/v1/SHA256SUMS.txt",
+            "tsr_url": "https://mathpreprints.org/HCRNR.NGLVC/proofs/v1/unconditional_null_affine_sections_v1.pdf.tsr",
+            "tsr_sums_url": "https://mathpreprints.org/HCRNR.NGLVC/proofs/v1/SHA256SUMS.txt.tsr",
+            "ots_url": "https://mathpreprints.org/HCRNR.NGLVC/proofs/v1/unconditional_null_affine_sections_v1.pdf.ots",
+            "ots_sums_url": "https://mathpreprints.org/HCRNR.NGLVC/proofs/v1/SHA256SUMS.txt.ots",
+            "proof_doc_url": "https://mathpreprints.org/HCRNR.NGLVC/proofs/v1/TIMESTAMP_PROOF.md",
+            "github_timestamps_url": "https://github.com/david44hello/paper_unconditional_null_affine_sections/tree/main/timestamps/v1",
+            "files": [
+              "SHA256SUMS.txt",
+              "SHA256SUMS.txt.ots",
+              "SHA256SUMS.txt.tsr",
+              "TIMESTAMP_PROOF.md",
+              "TIMESTAMP_PROOF.txt",
+              "unconditional_null_affine_sections_v1.pdf.ots",
+              "unconditional_null_affine_sections_v1.pdf.tsr"
+            ]
+          }
+        }
+      ],
+      "mirrors": {
+        "master": {
+          "version": "MV1",
+          "url": "https://mathfolio.org/HCRNR.NGLVC",
+          "status": "Master",
+          "pdf_url": "https://mathpreprints.org/HCRNR.NGLVC/v1.pdf"
+        },
+        "zenodo": {
+          "version": "MV1",
+          "doi": "10.5281/zenodo.25838393",
+          "record_id": "25838394",
+          "url": "https://doi.org/10.5281/zenodo.25838393",
+          "status": "Live (MV1)"
+        },
+        "github": {
+          "repo": "david44hello/paper_unconditional_null_affine_sections",
+          "version": "MV1",
+          "tag": "v1",
+          "url": "https://github.com/david44hello/paper_unconditional_null_affine_sections",
+          "status": "Live (MV1)"
+        },
+        "hexagon": {
+          "id": "",
+          "version": "",
+          "url": "",
+          "status": "Not on Hexagon"
+        },
+        "palomar": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "arxiv": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "lean4": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "summary": "",
+          "url": ""
+        },
+        "lean": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "url": ""
+        }
+      }
+    },
     {
       "master_id": "LPQBB.GLHJM",
       "user": "davegoel",
@@ -5790,7 +5955,7 @@
           "earliest_utc_iso": "2026-12-30T16:36:29Z",
           "earliest_source": "GitHub",
           "date": "2026-12-30",
-          "pdf_url": "https://mathpreprints.org/NLWKN.QCVWC/v1.pdf",
+          "pdf_url": "https://zenodo.org/records/25799444/files/schur_van_der_waerden_upper_bounds_v1.pdf",
           "lean4": false,
           "lean4_status": "none",
           "lean4_url": "",
