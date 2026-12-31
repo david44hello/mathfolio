@@ -1,7 +1,7 @@
 {
   "site_name": "MathPreprints",
   "domain": "mathpreprints.org",
-  "generated_utc": "2026-12-31T00:36:21Z",
+  "generated_utc": "2026-12-31T01:17:40Z",
   "users": [
     {
       "username": "davegoel",
@@ -297,7 +297,23 @@
           "pdf_sha256": "4bb6bb5c1e87031c6ea45372b4597098d1060d66fd56a129aa6aff6a7c4d89cd",
           "pdf_bytes": 1860686,
           "proofs": {
-            "has_proofs": false
+            "has_proofs": true,
+            "sha256sums_url": "https://mathpreprints.org/HDDRH.WRMLR/proofs/v1/SHA256SUMS.txt",
+            "tsr_url": "https://mathpreprints.org/HDDRH.WRMLR/proofs/v1/analytic_conjugacy_equal_marked_lengths_v1.pdf.tsr",
+            "tsr_sums_url": "https://mathpreprints.org/HDDRH.WRMLR/proofs/v1/SHA256SUMS.txt.tsr",
+            "ots_url": "https://mathpreprints.org/HDDRH.WRMLR/proofs/v1/analytic_conjugacy_equal_marked_lengths_v1.pdf.ots",
+            "ots_sums_url": "https://mathpreprints.org/HDDRH.WRMLR/proofs/v1/SHA256SUMS.txt.ots",
+            "proof_doc_url": "https://mathpreprints.org/HDDRH.WRMLR/proofs/v1/TIMESTAMP_PROOF.md",
+            "github_timestamps_url": "https://github.com/david44hello/paper_analytic_conjugacy_equal_marked_lengths/tree/main/timestamps/v1",
+            "files": [
+              "SHA256SUMS.txt",
+              "SHA256SUMS.txt.ots",
+              "SHA256SUMS.txt.tsr",
+              "TIMESTAMP_PROOF.md",
+              "TIMESTAMP_PROOF.txt",
+              "analytic_conjugacy_equal_marked_lengths_v1.pdf.ots",
+              "analytic_conjugacy_equal_marked_lengths_v1.pdf.tsr"
+            ]
           }
         }
       ],
@@ -26606,7 +26622,7 @@
           "zenodo_url": "https://zenodo.org/records/25686558",
           "github_tag": "v1",
           "github_tag_url": "https://github.com/david44hello/paper_lp_subspaces_slicing_constant/tree/v1",
-          "hexagon_status": "QUEUED",
+          "hexagon_status": "MODERATION",
           "palomar_id": "",
           "platforms": {
             "mathfolio": {
@@ -26634,7 +26650,7 @@
             },
             "hexagon": {
               "present": false,
-              "status": "QUEUED",
+              "status": "MODERATION",
               "url": "",
               "id": "",
               "version": "",
