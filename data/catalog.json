@@ -1,7 +1,7 @@
 {
   "site_name": "MathPreprints",
   "domain": "mathpreprints.org",
-  "generated_utc": "2026-12-31T15:11:38Z",
+  "generated_utc": "2026-12-31T15:16:48Z",
   "users": [
     {
       "username": "davegoel",
@@ -4779,9 +4779,9 @@
           "earliest_source": "GitHub",
           "date": "2026-12-30",
           "pdf_url": "https://mathpreprints.org/VRCHH.LDBNV/v1.pdf",
-          "lean4": false,
-          "lean4_status": "none",
-          "lean4_url": "",
+          "lean4": true,
+          "lean4_status": "partial",
+          "lean4_url": "https://github.com/david44hello/paper_marked_length_spectrum_finiteness/tree/v1",
           "note": "",
           "zenodo_record_id": "25810739",
           "zenodo_url": "https://zenodo.org/records/25810739",
@@ -4898,17 +4898,17 @@
           "status": ""
         },
         "lean4": {
-          "status": "NONE",
+          "status": "PARTIAL",
           "verified": false,
-          "label": "",
-          "summary": "",
-          "url": ""
+          "label": "Lean 4 (partial)",
+          "summary": "Partial Lean 4 companion (selected steps; see paper footnote)",
+          "url": "https://github.com/david44hello/paper_marked_length_spectrum_finiteness"
         },
         "lean": {
-          "status": "NONE",
+          "status": "PARTIAL",
           "verified": false,
-          "label": "",
-          "url": ""
+          "label": "Partial Lean 4 companion (selected steps; see paper footnote)",
+          "url": "https://github.com/david44hello/paper_marked_length_spectrum_finiteness"
         }
       }
     },
@@ -22834,16 +22834,104 @@
       ],
       "orcid": "0009-0008-7568-1943",
       "title": "Uniformly Convex Gradient Flows Can Lose Differentiability Only from 3D On and Become Unbounded Only from 5D On",
-      "abstract": "Consider the $L^2$ gradient flow of an integral $\\int F(Du)$, where $F$ is a smooth uniformly convex function of the gradient alone, with bounded Hessian, and $u$ is vector-valued. We determine the space dimensions in which such a flow can develop a singularity from smooth periodic data, when the number of components is not restricted. Dimension three is the first in which the solution can lose differentiability, and dimension five is the first in which it can become unbounded. On the three-torus we construct a solution that keeps a uniform spatial Lipschitz bound up to its first singular time, when its spatial trace fails to be differentiable at one point. On the five-torus we construct a solution that becomes unbounded in finite time, and its trace at the blowup time has size comparable to $|x|^{-1/100}$ near one point. Both are the unique energy solutions for their data. In lower dimensions a theorem of Nečas and Šverák excludes these singularities. Each example starts from an explicit backward self-similar profile whose flux we realize by a uniformly convex function. We then remove the boundary by adjoining finitely many smooth solutions of the heat equation. The proof is computer-assisted: the convexity of the two densities rests on finitely many inequalities between rational numbers, checked in exact arithmetic and specified in full in the paper. This work was done with the assistance of AI tools under the author's supervision and steer; the author takes full responsibility for all contents.",
+      "abstract": "We determine the exact space dimensions in which the L² gradient flow u_t = div DF(Du) of a smooth, uniformly convex integrand F with bounded Hessian can lose differentiability or boundedness in finite time from smooth periodic data, when the target dimension m is unrestricted. Differentiability can fail from dimension three on, and boundedness from dimension five on. On the three-torus we build a solution on [-1, 0] that is uniformly Lipschitz in space and whose trace at t = 0 is not differentiable at the origin. On the five-torus we build a solution on [-1, 0] whose supremum grows like (-t)^(-1/200) as t ↑ 0, with terminal trace of order |x|^(-1/100). Both are unique energy solutions. In lower dimensions, forward energy continuation and a theorem of Nečas and Šverák rule out these singularities. In each computer-assisted construction we start from a backward self-similar profile, place it on the torus using smooth heat solutions, and verify the strict supporting inequalities in exact rational arithmetic. Lean source link (when available): https://github.com/david44hello/paper_uniformly_convex_flow_blowup/tree/main/lean This work was done with the assistance of AI tools under the author's supervision and steer; the author takes full responsibility for all contents (with machine-checked Lean 4 proofs linked where applicable).",
       "category": "Mathematics",
       "discipline": "Mathematics",
-      "latest_version": "MV1",
-      "version_count": 1,
+      "latest_version": "MV2",
+      "version_count": 2,
       "first_date": "2026-12-29T03:31:42Z",
-      "latest_date": "2026-12-29T03:31:42Z",
+      "latest_date": "2026-12-31T15:12:00Z",
       "published_date": "2026-12-29",
-      "pdf_url": "https://mathpreprints.org/TTBHC.CHSHD/v1.pdf",
+      "pdf_url": "https://mathpreprints.org/TTBHC.CHSHD/v2.pdf",
       "versions": [
+        {
+          "orig_version": "v2",
+          "version": "MV2",
+          "earliest_utc": "2026-12-31 15:12 UTC",
+          "earliest_utc_iso": "2026-12-31T15:12:00Z",
+          "earliest_source": "GitHub",
+          "date": "2026-12-31",
+          "pdf_url": "https://mathpreprints.org/TTBHC.CHSHD/v2.pdf",
+          "lean4": true,
+          "lean4_status": "verified",
+          "lean4_url": "https://github.com/david44hello/paper_uniformly_convex_flow_blowup/tree/v2",
+          "note": "",
+          "zenodo_record_id": "25837756",
+          "zenodo_url": "https://zenodo.org/records/25837756",
+          "github_tag": "v2",
+          "github_tag_url": "https://github.com/david44hello/paper_uniformly_convex_flow_blowup/tree/v2",
+          "hexagon_status": "QUEUED",
+          "palomar_id": "",
+          "platforms": {
+            "mathfolio": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://mathpreprints.org/TTBHC.CHSHD/mv2/",
+              "utc": "2026-12-31 15:15 UTC",
+              "has_pdf": true
+            },
+            "github": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://github.com/david44hello/paper_uniformly_convex_flow_blowup/tree/v2",
+              "tag": "v2",
+              "utc": "2026-12-31 15:12 UTC"
+            },
+            "zenodo": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://zenodo.org/records/25837756",
+              "record_id": "25837756",
+              "doi": "10.5281/zenodo.25837756",
+              "version": "v2",
+              "utc": "2026-12-31 15:15 UTC"
+            },
+            "hexagon": {
+              "present": false,
+              "status": "QUEUED",
+              "url": "https://hexagonmath.org/2612.11690",
+              "id": "2612.11690",
+              "version": "",
+              "utc": ""
+            },
+            "palomar": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "utc": ""
+            }
+          },
+          "version_slug": "mv2",
+          "authors": [
+            {
+              "name": "Dave Goel",
+              "orcid": "0009-0008-7568-1943",
+              "handle": "davegoel"
+            }
+          ],
+          "pdf_sha256": "5d1e8131b12a106b7c2d55a5bbadb771b56061b3d6033c3f8077051de5ae5a71",
+          "pdf_bytes": 607612,
+          "proofs": {
+            "has_proofs": true,
+            "sha256sums_url": "https://mathpreprints.org/TTBHC.CHSHD/proofs/v2/SHA256SUMS.txt",
+            "tsr_url": "https://mathpreprints.org/TTBHC.CHSHD/proofs/v2/uniformly_convex_flow_blowup_v2.pdf.tsr",
+            "tsr_sums_url": "https://mathpreprints.org/TTBHC.CHSHD/proofs/v2/SHA256SUMS.txt.tsr",
+            "ots_url": "https://mathpreprints.org/TTBHC.CHSHD/proofs/v2/uniformly_convex_flow_blowup_v2.pdf.ots",
+            "ots_sums_url": "https://mathpreprints.org/TTBHC.CHSHD/proofs/v2/SHA256SUMS.txt.ots",
+            "proof_doc_url": "https://mathpreprints.org/TTBHC.CHSHD/proofs/v2/TIMESTAMP_PROOF.md",
+            "github_timestamps_url": "https://github.com/david44hello/paper_uniformly_convex_flow_blowup/tree/main/timestamps/v2",
+            "files": [
+              "SHA256SUMS.txt",
+              "SHA256SUMS.txt.ots",
+              "SHA256SUMS.txt.tsr",
+              "TIMESTAMP_PROOF.md",
+              "TIMESTAMP_PROOF.txt",
+              "uniformly_convex_flow_blowup_v2.pdf.ots",
+              "uniformly_convex_flow_blowup_v2.pdf.tsr"
+            ]
+          }
+        },
         {
           "orig_version": "v1",
           "version": "MV1",
@@ -22935,24 +23023,24 @@
       ],
       "mirrors": {
         "master": {
-          "version": "MV1",
+          "version": "MV2",
           "url": "https://mathfolio.org/TTBHC.CHSHD",
           "status": "Master",
-          "pdf_url": "https://mathpreprints.org/TTBHC.CHSHD/v1.pdf"
+          "pdf_url": "https://mathpreprints.org/TTBHC.CHSHD/v2.pdf"
         },
         "zenodo": {
-          "version": "MV1",
+          "version": "MV2",
           "doi": "10.5281/zenodo.25737078",
-          "record_id": "25737079",
+          "record_id": "25837756",
           "url": "https://doi.org/10.5281/zenodo.25737078",
-          "status": "Live (MV1)"
+          "status": "Live (MV2)"
         },
         "github": {
           "repo": "david44hello/paper_uniformly_convex_flow_blowup",
-          "version": "MV1",
-          "tag": "v1",
+          "version": "MV2",
+          "tag": "v2",
           "url": "https://github.com/david44hello/paper_uniformly_convex_flow_blowup",
-          "status": "Live (MV1)"
+          "status": "Live (MV2)"
         },
         "hexagon": {
           "id": "2612.11690",
