@@ -1,7 +1,7 @@
 {
   "site_name": "MathPreprints",
   "domain": "mathpreprints.org",
-  "generated_utc": "2026-12-31T23:36:08Z",
+  "generated_utc": "2026-12-31T23:37:22Z",
   "users": [
     {
       "username": "davegoel",
@@ -61,7 +61,7 @@
       "first_date": "2026-12-31T23:31:57Z",
       "latest_date": "2026-12-31T23:31:57Z",
       "published_date": "2026-12-31",
-      "pdf_url": "",
+      "pdf_url": "https://mathpreprints.org/WZQGH.RRLLH/v1.pdf",
       "versions": [
         {
           "orig_version": "v1",
@@ -70,7 +70,7 @@
           "earliest_utc_iso": "2026-12-31T23:31:57Z",
           "earliest_source": "GitHub",
           "date": "2026-12-31",
-          "pdf_url": "",
+          "pdf_url": "https://mathpreprints.org/WZQGH.RRLLH/v1.pdf",
           "lean4": false,
           "lean4_status": "none",
           "lean4_url": "",
@@ -87,7 +87,7 @@
               "status": "LIVE",
               "url": "https://mathpreprints.org/WZQGH.RRLLH/mv1/",
               "utc": "2026-12-31 23:36 UTC",
-              "has_pdf": false
+              "has_pdf": true
             },
             "github": {
               "present": true,
@@ -129,10 +129,26 @@
               "handle": "davegoel"
             }
           ],
-          "pdf_sha256": "",
-          "pdf_bytes": 0,
+          "pdf_sha256": "1f3b4b192208da74f6e7ec0ef4d4ecda79ac18e87dc8f1a621515ee7c5e601ab",
+          "pdf_bytes": 747176,
           "proofs": {
-            "has_proofs": false
+            "has_proofs": true,
+            "sha256sums_url": "https://mathpreprints.org/WZQGH.RRLLH/proofs/v1/SHA256SUMS.txt",
+            "tsr_url": "https://mathpreprints.org/WZQGH.RRLLH/proofs/v1/polynomial_gowers_pet_peeling_v1.pdf.tsr",
+            "tsr_sums_url": "https://mathpreprints.org/WZQGH.RRLLH/proofs/v1/SHA256SUMS.txt.tsr",
+            "ots_url": "https://mathpreprints.org/WZQGH.RRLLH/proofs/v1/polynomial_gowers_pet_peeling_v1.pdf.ots",
+            "ots_sums_url": "https://mathpreprints.org/WZQGH.RRLLH/proofs/v1/SHA256SUMS.txt.ots",
+            "proof_doc_url": "https://mathpreprints.org/WZQGH.RRLLH/proofs/v1/TIMESTAMP_PROOF.md",
+            "github_timestamps_url": "https://github.com/david44hello/paper_polynomial_gowers_pet_peeling/tree/main/timestamps/v1",
+            "files": [
+              "SHA256SUMS.txt",
+              "SHA256SUMS.txt.ots",
+              "SHA256SUMS.txt.tsr",
+              "TIMESTAMP_PROOF.md",
+              "TIMESTAMP_PROOF.txt",
+              "polynomial_gowers_pet_peeling_v1.pdf.ots",
+              "polynomial_gowers_pet_peeling_v1.pdf.tsr"
+            ]
           }
         }
       ],
@@ -140,7 +156,8 @@
         "master": {
           "version": "MV1",
           "url": "https://mathfolio.org/WZQGH.RRLLH",
-          "status": "Master"
+          "status": "Master",
+          "pdf_url": "https://mathpreprints.org/WZQGH.RRLLH/v1.pdf"
         },
         "zenodo": {
           "version": "MV1",
