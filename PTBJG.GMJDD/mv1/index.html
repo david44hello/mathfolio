@@ -98,9 +98,17 @@
               <span class="card-heading-note">Self-contained verification artifacts for MV1</span>
             </div>
             <div class="sha256-panel"><div><div class="proof-strip-label">PDF SHA-256 (v1.pdf · 1,552,170 bytes (1.48 MB))</div><div class="sha256-code">ce12d9b4efe0bd39d5bc6d256177f0ad69c72cc46fee9d8d106cffb5418abc69</div></div><button class="btn btn-sm" type="button" data-copy-text="ce12d9b4efe0bd39d5bc6d256177f0ad69c72cc46fee9d8d106cffb5418abc69">Copy SHA-256</button></div>
+<div class="proof-downloads-grid"><a class="btn btn-sm" href="../proofs/v1/gaussian_factor_ergodic_averages_v1.pdf.tsr" download>Download RFC 3161 (.tsr)</a><a class="btn btn-sm" href="../proofs/v1/SHA256SUMS.txt.tsr" download>Download SHA256SUMS.tsr</a><a class="btn btn-sm" href="../proofs/v1/gaussian_factor_ergodic_averages_v1.pdf.ots" download>Download Bitcoin OTS (.ots)</a><a class="btn btn-sm" href="../proofs/v1/SHA256SUMS.txt.ots" download>Download SHA256SUMS.ots</a><a class="btn btn-sm" href="../proofs/v1/SHA256SUMS.txt" target="_blank" rel="noopener noreferrer">View SHA256SUMS.txt</a><a class="btn btn-sm" href="../proofs/v1/TIMESTAMP_PROOF.md" target="_blank" rel="noopener noreferrer">Read TIMESTAMP_PROOF.txt</a><a class="btn btn-sm" href="https://github.com/david44hello/paper_gaussian_factor_ergodic_averages/tree/main/timestamps/v1" target="_blank" rel="noopener noreferrer">GitHub timestamps/ ↗</a></div>
 <p class="verify-heading">Offline Verification Commands</p>
 <pre class="citation-box" id="verify-cmds"># 1. Verify PDF SHA-256 digest (v1.pdf)
-echo &quot;ce12d9b4efe0bd39d5bc6d256177f0ad69c72cc46fee9d8d106cffb5418abc69  v1.pdf&quot; | sha256sum -c -</pre>
+echo &quot;ce12d9b4efe0bd39d5bc6d256177f0ad69c72cc46fee9d8d106cffb5418abc69  v1.pdf&quot; | sha256sum -c -
+# (If you also downloaded the TeX and source ZIP from the release: sha256sum -c SHA256SUMS.txt)
+
+# 2. Verify RFC 3161 trusted timestamp token (DigiCert / FreeTSA CA bundle)
+openssl ts -verify -in gaussian_factor_ergodic_averages_v1.pdf.tsr -data v1.pdf -CAfile /etc/ssl/certs/ca-certificates.crt
+
+# 3. Verify Bitcoin OpenTimestamps anchor (requires opentimestamps-client)
+ots verify -f v1.pdf gaussian_factor_ergodic_averages_v1.pdf.ots</pre>
 <button class="btn btn-sm" type="button" data-copy-target="verify-cmds">Copy verification commands</button>
           </section>
 
@@ -153,7 +161,7 @@ echo &quot;ce12d9b4efe0bd39d5bc6d256177f0ad69c72cc46fee9d8d106cffb5418abc69  v1.
   <footer class="site-footer">
     <div class="shell site-footer-inner">
       <span>Permanent Version URL: <a href="https://mathpreprints.org/PTBJG.GMJDD/mv1/">https://mathpreprints.org/PTBJG.GMJDD/mv1/</a></span>
-      <span>Index updated Dec 30, 2026</span>
+      <span>Index updated Dec 31, 2026</span>
     </div>
   </footer>
 
