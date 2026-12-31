@@ -1,7 +1,7 @@
 {
   "site_name": "MathPreprints",
   "domain": "mathpreprints.org",
-  "generated_utc": "2026-12-31T04:01:45Z",
+  "generated_utc": "2026-12-31T04:06:18Z",
   "users": [
     {
       "username": "davegoel",
@@ -2286,16 +2286,104 @@
       ],
       "orcid": "0009-0008-7568-1943",
       "title": "Renormalized Solutions of the Boltzmann Equation Can Create Matter, but Never with Finitely Many Collisions",
-      "abstract": "DiPerna and Lions proved in 1989 that the Boltzmann equation has global renormalized solutions for initial data of any size. The solutions that they construct conserve the mass. Does this follow from the renormalized equation itself? We show that it does not. For the soft potentials |v−w|^γ, −2<γ<0, with Grad's cut-off and the angles of hard spheres, every radial initial state that does not depend on the position and has finite mass, energy and entropy, except zero, has infinitely many renormalized solutions, continuous in time with values in L¹, whose mass increases, while their energy is constant and their entropy is bounded. The matter comes in at a single velocity, and the renormalized equation, which is an equation for almost every velocity, does not see it. So this equation alone does not give uniqueness, not even for a Maxwellian as the initial state, and for some Maxwellians the additional solutions violate Boltzmann's H-theorem. A finite number of collisions excludes the creation of matter and the failure of the H-theorem. For hard spheres and for all power laws with Grad's cut-off we show that every renormalized solution with a bounded energy and finitely many collisions in a bounded time conserves the mass and satisfies the H-theorem with equality, in a periodic box and in the whole space (there the initial state needs a finite second moment in the position). We do not suppose any inequality for the entropy. For solutions that do not depend on the position, with finite entropy at the beginning, this equality is due to Lu (1999), for hard spheres and other kernels that are not soft. Gismondi, Golding and Novack conjectured in 2026 that there are steady renormalized solutions with finite mass, energy and entropy that are not Maxwellians. By our theorems an example for hard spheres in a periodic box, other than zero, needs at least two space variables and infinitely many collisions in a unit of time. Between the two results lies the finite entropy production that Lions demanded in 1994. For radial solutions without a position we show that it gives a constant mass for one explicit kernel, and for soft potentials if the density near v = 0 is at all...",
+      "abstract": "DiPerna and Lions proved in 1989 that the Boltzmann equation has global renormalized solutions for initial data of any size. The solutions that they construct conserve the mass. Does this follow from the renormalized equation itself? We show that it does not, and we prove which conditions restore the conservation of mass. For the soft potentials |v − w|^γ, −2 < γ < 0, with Grad's cut-off and the angles of hard spheres, every radial initial state that does not depend on the position and has finite mass, energy and entropy, except zero, has infinitely many renormalized solutions, continuous in time with values in L¹, whose mass increases, while their energy is constant and their entropy is bounded. The matter comes in at a single velocity, and the renormalized equation, which is an equation for almost every velocity, does not see it. So this equation alone does not give uniqueness, not even for a Maxwellian as the initial state, and for some Maxwellians the additional solutions violate Boltzmann's H-theorem. In 1994 Lions demanded in addition that the entropy production is finite. We prove for the same kernels (soft potentials, −2 < γ < 0, with Grad's cut-off and the angles of hard spheres) that this condition alone excludes the creation of matter: every radial renormalized solution without a position and with a finite entropy production conserves the mass, without any bound for the energy or the entropy. For solutions that depend on the position we show that finitely many collisions are enough. For hard spheres and for all power laws with Grad's cut-off every renormalized solution with a bounded energy and finitely many collisions in a bounded time conserves the mass and satisfies the H-theorem even with equality, in a periodic box and in the whole space (there the initial state needs a finite second moment in the position). Without a position this equality is due to Lu (1999), for hard spheres and other kernels that are not soft. It follows that steady solutions for hard spheres in a periodic box that are not Maxwellians, whose existence Gismondi, Golding and Novack conjectured in 2026, need at least two space variables and infinitely many collisions in a...",
       "category": "Mathematics",
       "discipline": "Mathematics",
-      "latest_version": "MV1",
-      "version_count": 1,
+      "latest_version": "MV2",
+      "version_count": 2,
       "first_date": "2026-12-30T20:46:30Z",
-      "latest_date": "2026-12-30T20:46:30Z",
+      "latest_date": "2026-12-31T04:00:29Z",
       "published_date": "2026-12-30",
-      "pdf_url": "https://mathpreprints.org/WJCQJ.DZDFB/v1.pdf",
+      "pdf_url": "https://mathpreprints.org/WJCQJ.DZDFB/v2.pdf",
       "versions": [
+        {
+          "orig_version": "v2",
+          "version": "MV2",
+          "earliest_utc": "2026-12-31 04:00 UTC",
+          "earliest_utc_iso": "2026-12-31T04:00:29Z",
+          "earliest_source": "GitHub",
+          "date": "2026-12-31",
+          "pdf_url": "https://mathpreprints.org/WJCQJ.DZDFB/v2.pdf",
+          "lean4": false,
+          "lean4_status": "none",
+          "lean4_url": "",
+          "note": "",
+          "zenodo_record_id": "25820903",
+          "zenodo_url": "https://zenodo.org/records/25820903",
+          "github_tag": "v2",
+          "github_tag_url": "https://github.com/david44hello/paper_boltzmann_renormalized_mass_entropy/tree/v2",
+          "hexagon_status": "NONE",
+          "palomar_id": "",
+          "platforms": {
+            "mathfolio": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://mathpreprints.org/WJCQJ.DZDFB/mv2/",
+              "utc": "2026-12-31 04:05 UTC",
+              "has_pdf": true
+            },
+            "github": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://github.com/david44hello/paper_boltzmann_renormalized_mass_entropy/tree/v2",
+              "tag": "v2",
+              "utc": "2026-12-31 04:00 UTC"
+            },
+            "zenodo": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://zenodo.org/records/25820903",
+              "record_id": "25820903",
+              "doi": "10.5281/zenodo.25820903",
+              "version": "v2",
+              "utc": "2026-12-31 04:05 UTC"
+            },
+            "hexagon": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "version": "",
+              "utc": ""
+            },
+            "palomar": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "utc": ""
+            }
+          },
+          "version_slug": "mv2",
+          "authors": [
+            {
+              "name": "Dave Goel",
+              "orcid": "0009-0008-7568-1943",
+              "handle": "davegoel"
+            }
+          ],
+          "pdf_sha256": "65508296c4c78f70fd2cb97c93b7a11ee42922c0bc7430161d7b8325403cbbce",
+          "pdf_bytes": 830194,
+          "proofs": {
+            "has_proofs": true,
+            "sha256sums_url": "https://mathpreprints.org/WJCQJ.DZDFB/proofs/v2/SHA256SUMS.txt",
+            "tsr_url": "https://mathpreprints.org/WJCQJ.DZDFB/proofs/v2/boltzmann_renormalized_mass_entropy_v2.pdf.tsr",
+            "tsr_sums_url": "https://mathpreprints.org/WJCQJ.DZDFB/proofs/v2/SHA256SUMS.txt.tsr",
+            "ots_url": "https://mathpreprints.org/WJCQJ.DZDFB/proofs/v2/boltzmann_renormalized_mass_entropy_v2.pdf.ots",
+            "ots_sums_url": "https://mathpreprints.org/WJCQJ.DZDFB/proofs/v2/SHA256SUMS.txt.ots",
+            "proof_doc_url": "https://mathpreprints.org/WJCQJ.DZDFB/proofs/v2/TIMESTAMP_PROOF.md",
+            "github_timestamps_url": "https://github.com/david44hello/paper_boltzmann_renormalized_mass_entropy/tree/main/timestamps/v2",
+            "files": [
+              "SHA256SUMS.txt",
+              "SHA256SUMS.txt.ots",
+              "SHA256SUMS.txt.tsr",
+              "TIMESTAMP_PROOF.md",
+              "TIMESTAMP_PROOF.txt",
+              "boltzmann_renormalized_mass_entropy_v2.pdf.ots",
+              "boltzmann_renormalized_mass_entropy_v2.pdf.tsr"
+            ]
+          }
+        },
         {
           "orig_version": "v1",
           "version": "MV1",
@@ -2387,24 +2475,24 @@
       ],
       "mirrors": {
         "master": {
-          "version": "MV1",
+          "version": "MV2",
           "url": "https://mathfolio.org/WJCQJ.DZDFB",
           "status": "Master",
-          "pdf_url": "https://mathpreprints.org/WJCQJ.DZDFB/v1.pdf"
+          "pdf_url": "https://mathpreprints.org/WJCQJ.DZDFB/v2.pdf"
         },
         "zenodo": {
-          "version": "MV1",
+          "version": "MV2",
           "doi": "10.5281/zenodo.25808123",
-          "record_id": "25808124",
+          "record_id": "25820903",
           "url": "https://doi.org/10.5281/zenodo.25808123",
-          "status": "Live (MV1)"
+          "status": "Live (MV2)"
         },
         "github": {
           "repo": "david44hello/paper_boltzmann_renormalized_mass_entropy",
-          "version": "MV1",
-          "tag": "v1",
+          "version": "MV2",
+          "tag": "v2",
           "url": "https://github.com/david44hello/paper_boltzmann_renormalized_mass_entropy",
-          "status": "Live (MV1)"
+          "status": "Live (MV2)"
         },
         "hexagon": {
           "id": "",
@@ -8617,7 +8705,7 @@
           "earliest_utc_iso": "2026-12-30T01:41:42Z",
           "earliest_source": "GitHub",
           "date": "2026-12-30",
-          "pdf_url": "https://mathpreprints.org/GTKWV.XRSDS/v1.pdf",
+          "pdf_url": "https://zenodo.org/records/25773870/files/simultaneous_illumination_parallel_planes_v1.pdf",
           "lean4": false,
           "lean4_status": "none",
           "lean4_url": "",
