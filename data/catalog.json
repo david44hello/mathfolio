@@ -1,7 +1,7 @@
 {
   "site_name": "MathPreprints",
   "domain": "mathpreprints.org",
-  "generated_utc": "2026-12-31T04:26:18Z",
+  "generated_utc": "2026-12-31T04:52:50Z",
   "users": [
     {
       "username": "davegoel",
@@ -9,7 +9,7 @@
       "orcid": "0009-0008-7568-1943",
       "affiliation": "Independent",
       "hosting_mode": "hosted",
-      "paper_count": 700,
+      "paper_count": 706,
       "profile_path": "/u/davegoel/",
       "scholar_url": "https://scholar.google.com/citations?user=9O2t-MoAAAAJ",
       "arxiv_url": "https://arxiv.org/a/goel_d_2.html",
@@ -37,8 +37,964 @@
       "external_works": []
     }
   ],
-  "paper_count": 700,
+  "paper_count": 706,
   "papers": [
+    {
+      "master_id": "BLNHG.CDGJH",
+      "user": "davegoel",
+      "lifecycle_state": "ACTIVE",
+      "author": "Dave Goel",
+      "authors": [
+        {
+          "name": "Dave Goel",
+          "orcid": "0009-0008-7568-1943",
+          "handle": "davegoel"
+        }
+      ],
+      "orcid": "0009-0008-7568-1943",
+      "title": "Burns and Katok's (1985) Conjecture Holds Under Everywhere-Singular Unshifted Angular Foot Derivatives",
+      "abstract": "Let M and N be smooth closed connected strictly negatively curved Riemannian manifolds of dimension n = d + 1 ≥ 4 with a marking preserving all closed geodesic lengths, and let h : SX → SY be the equivariant lift of the smooth strict contact geodesic-flow conjugacy normalized to commute with velocity reversal. We settle the Burns–Katok (1985) marked length spectrum rigidity conjecture in two new general regimes: first, whenever the unshifted angular foot derivative B_0(v) = d_v(π h|_{S_x X}) is everywhere singular, the marking is induced by an isometry; second, whenever the sectional curvatures corrected by three times the squared rotation speed of a crossing direction satisfy an explicit inequality on regular branches where the angular dilation exceeds one, the marking is induced by an isometry. In particular, for any hypothetical nonisometric marking, B_0 attains full rank d at some input, with a quantitative determinant lower bound near supporting feet at almost every base in directions with positive support derivative; for real analytic metrics, B_0 has full rank on an open dense set of full Liouville measure and the summed distribution of absolute focal speeds in Liouville probability (total mass d) has no atom at one and admits an L^(1+ε) density for some ε > 0. At nonzero shifts we localize full rank to nearby projected feet with quantitative bounds even when the source only lacks conjugate points (n ≥ 3). We also classify the frequency counting function of matched solenoidal metric variations for real analytic pairs of maximum crossing multiplicity two without covering components (bounded, logarithmic with explicit coefficient, or fractional power R^(1−1/m) for a finite integer m ≥ 2 at every sufficiently small fixed threshold), establish Fredholm local stability beyond the essential norm gap via shifted Sobolev orders (for γI − C at each fixed real γ ≠ 0 in the nonrecurrent case, and for I − C at small nonzero orders when each recurrent component has essential norm strictly below one, with higher-order formal obstructions when every recurrent pair carries exact forms), and prove in every dimension n ≥ 2 that infinitely many primitive classes, one in...",
+      "category": "Mathematics",
+      "discipline": "Mathematics",
+      "latest_version": "MV1",
+      "version_count": 1,
+      "first_date": "2026-12-31T04:45:52Z",
+      "latest_date": "2026-12-31T04:45:52Z",
+      "published_date": "2026-12-31",
+      "pdf_url": "",
+      "versions": [
+        {
+          "orig_version": "v1",
+          "version": "MV1",
+          "earliest_utc": "2026-12-31 04:45 UTC",
+          "earliest_utc_iso": "2026-12-31T04:45:52Z",
+          "earliest_source": "GitHub",
+          "date": "2026-12-31",
+          "pdf_url": "",
+          "lean4": false,
+          "lean4_status": "none",
+          "lean4_url": "",
+          "note": "",
+          "zenodo_record_id": "25821398",
+          "zenodo_url": "https://zenodo.org/records/25821398",
+          "github_tag": "v1",
+          "github_tag_url": "https://github.com/david44hello/paper_burns_katok_angular_rank_speeds/tree/v1",
+          "hexagon_status": "NONE",
+          "palomar_id": "",
+          "platforms": {
+            "mathfolio": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://mathpreprints.org/BLNHG.CDGJH/mv1/",
+              "utc": "2026-12-31 04:52 UTC",
+              "has_pdf": false
+            },
+            "github": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://github.com/david44hello/paper_burns_katok_angular_rank_speeds/tree/v1",
+              "tag": "v1",
+              "utc": "2026-12-31 04:45 UTC"
+            },
+            "zenodo": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://zenodo.org/records/25821398",
+              "record_id": "25821398",
+              "doi": "10.5281/zenodo.25821398",
+              "version": "v1",
+              "utc": "2026-12-31 04:50 UTC"
+            },
+            "hexagon": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "version": "",
+              "utc": ""
+            },
+            "palomar": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "utc": ""
+            }
+          },
+          "version_slug": "mv1",
+          "authors": [
+            {
+              "name": "Dave Goel",
+              "orcid": "0009-0008-7568-1943",
+              "handle": "davegoel"
+            }
+          ],
+          "pdf_sha256": "",
+          "pdf_bytes": 0,
+          "proofs": {
+            "has_proofs": false
+          }
+        }
+      ],
+      "mirrors": {
+        "master": {
+          "version": "MV1",
+          "url": "https://mathfolio.org/BLNHG.CDGJH",
+          "status": "Master"
+        },
+        "zenodo": {
+          "version": "MV1",
+          "doi": "10.5281/zenodo.25821397",
+          "record_id": "25821398",
+          "url": "https://doi.org/10.5281/zenodo.25821397",
+          "status": "Live (MV1)"
+        },
+        "github": {
+          "repo": "david44hello/paper_burns_katok_angular_rank_speeds",
+          "version": "MV1",
+          "tag": "v1",
+          "url": "https://github.com/david44hello/paper_burns_katok_angular_rank_speeds",
+          "status": "Live (MV1)"
+        },
+        "hexagon": {
+          "id": "",
+          "version": "",
+          "url": "",
+          "status": "Not on Hexagon"
+        },
+        "palomar": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "arxiv": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "lean4": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "summary": "",
+          "url": ""
+        },
+        "lean": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "url": ""
+        }
+      }
+    },
+    {
+      "master_id": "LHMKV.MSCMQ",
+      "user": "davegoel",
+      "lifecycle_state": "ACTIVE",
+      "author": "Dave Goel",
+      "authors": [
+        {
+          "name": "Dave Goel",
+          "orcid": "0009-0008-7568-1943",
+          "handle": "davegoel"
+        }
+      ],
+      "orcid": "0009-0008-7568-1943",
+      "title": "The List Edge Colouring Conjecture Holds for Distinct Incident 3-Lists",
+      "abstract": "The list edge colouring conjecture asserts that every finite loopless multigraph G admitting a proper ordinary k-edge colouring can be properly edge coloured from arbitrary fixed lists of k colours per edge. Focusing primarily on k = 3, we establish a unified family of local incident-list and reserved-matching criteria under which the conjecture holds, together with necessary repetition and girth bounds on any counterexample and sharp loss bounds. First, lists of size three suffice whenever incident edges have distinct lists, both for every three-edge-colourable multigraph and for every bridgeless cubic multigraph without assuming an ordinary three-edge colouring; we also give a general k-colour union condition and off-matching criteria on bridgeless cubic multigraphs. Second, fixing one matching class N of a proper ordinary three-edge colouring of G and directing the complementary paths and even cycles F = G − N, we mark a matching edge when its list equals that of the departing edge of F at some degree-three endpoint and call an edge of F joining endpoints of marked edges a contact. We prove list sufficiency for chains of repeated lists without triples under a reserve-propagation test, for noncrossing internal marks (with no external marks, or with acyclic external marks having one regular end), for arbitrary pairs of marks, for arbitrarily many marks with at most one direct gap per strong component, for arbitrarily long ordered runs of contacts, for separated contacts (at most one contact incidence per mark) on all paths and even cycles even when all nearby lists coincide, and for consecutive contacts along path decompositions when each mark has at most one end meeting contacts (plus specified stars and short alternating cycles). Every counterexample must contain a cycle and, writing g for its girth and T and R for the numbers of degree-three vertices with three and exactly two equal incident lists respectively, must satisfy 3T + R ≥ max{9, 3g/2 − 3} (and 3T + R ≥ 10 when g ≥ 7). Finally, we give an exact parity test for prescribed requests, a sharp twelve-vertex common-list triangle threshold forcing a bad unmarked end over a four-colour palette, and...",
+      "category": "Mathematics",
+      "discipline": "Mathematics",
+      "latest_version": "MV1",
+      "version_count": 1,
+      "first_date": "2026-12-31T04:41:50Z",
+      "latest_date": "2026-12-31T04:41:50Z",
+      "published_date": "2026-12-31",
+      "pdf_url": "https://mathpreprints.org/LHMKV.MSCMQ/v1.pdf",
+      "versions": [
+        {
+          "orig_version": "v1",
+          "version": "MV1",
+          "earliest_utc": "2026-12-31 04:41 UTC",
+          "earliest_utc_iso": "2026-12-31T04:41:50Z",
+          "earliest_source": "GitHub",
+          "date": "2026-12-31",
+          "pdf_url": "https://mathpreprints.org/LHMKV.MSCMQ/v1.pdf",
+          "lean4": false,
+          "lean4_status": "none",
+          "lean4_url": "",
+          "note": "",
+          "zenodo_record_id": "25821409",
+          "zenodo_url": "https://zenodo.org/records/25821409",
+          "github_tag": "v1",
+          "github_tag_url": "https://github.com/david44hello/paper_list_edge_colouring_local_restrictions/tree/v1",
+          "hexagon_status": "NONE",
+          "palomar_id": "",
+          "platforms": {
+            "mathfolio": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://mathpreprints.org/LHMKV.MSCMQ/mv1/",
+              "utc": "2026-12-31 04:49 UTC",
+              "has_pdf": true
+            },
+            "github": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://github.com/david44hello/paper_list_edge_colouring_local_restrictions/tree/v1",
+              "tag": "v1",
+              "utc": "2026-12-31 04:41 UTC"
+            },
+            "zenodo": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://zenodo.org/records/25821409",
+              "record_id": "25821409",
+              "doi": "10.5281/zenodo.25821409",
+              "version": "v1",
+              "utc": "2026-12-31 04:46 UTC"
+            },
+            "hexagon": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "version": "",
+              "utc": ""
+            },
+            "palomar": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "utc": ""
+            }
+          },
+          "version_slug": "mv1",
+          "authors": [
+            {
+              "name": "Dave Goel",
+              "orcid": "0009-0008-7568-1943",
+              "handle": "davegoel"
+            }
+          ],
+          "pdf_sha256": "16fe4e216f0421d5a870fe82cd23ea8248dd0a4ae3a0b6401002876e771698fa",
+          "pdf_bytes": 1019178,
+          "proofs": {
+            "has_proofs": true,
+            "sha256sums_url": "https://mathpreprints.org/LHMKV.MSCMQ/proofs/v1/SHA256SUMS.txt",
+            "tsr_url": "https://mathpreprints.org/LHMKV.MSCMQ/proofs/v1/list_edge_colouring_local_restrictions_v1.pdf.tsr",
+            "tsr_sums_url": "https://mathpreprints.org/LHMKV.MSCMQ/proofs/v1/SHA256SUMS.txt.tsr",
+            "ots_url": "https://mathpreprints.org/LHMKV.MSCMQ/proofs/v1/list_edge_colouring_local_restrictions_v1.pdf.ots",
+            "ots_sums_url": "https://mathpreprints.org/LHMKV.MSCMQ/proofs/v1/SHA256SUMS.txt.ots",
+            "proof_doc_url": "https://mathpreprints.org/LHMKV.MSCMQ/proofs/v1/TIMESTAMP_PROOF.md",
+            "github_timestamps_url": "https://github.com/david44hello/paper_list_edge_colouring_local_restrictions/tree/main/timestamps/v1",
+            "files": [
+              "SHA256SUMS.txt",
+              "SHA256SUMS.txt.ots",
+              "SHA256SUMS.txt.tsr",
+              "TIMESTAMP_PROOF.md",
+              "TIMESTAMP_PROOF.txt",
+              "list_edge_colouring_local_restrictions_v1.pdf.ots",
+              "list_edge_colouring_local_restrictions_v1.pdf.tsr"
+            ]
+          }
+        }
+      ],
+      "mirrors": {
+        "master": {
+          "version": "MV1",
+          "url": "https://mathfolio.org/LHMKV.MSCMQ",
+          "status": "Master",
+          "pdf_url": "https://mathpreprints.org/LHMKV.MSCMQ/v1.pdf"
+        },
+        "zenodo": {
+          "version": "MV1",
+          "doi": "10.5281/zenodo.25821408",
+          "record_id": "25821409",
+          "url": "https://doi.org/10.5281/zenodo.25821408",
+          "status": "Live (MV1)"
+        },
+        "github": {
+          "repo": "david44hello/paper_list_edge_colouring_local_restrictions",
+          "version": "MV1",
+          "tag": "v1",
+          "url": "https://github.com/david44hello/paper_list_edge_colouring_local_restrictions",
+          "status": "Live (MV1)"
+        },
+        "hexagon": {
+          "id": "",
+          "version": "",
+          "url": "",
+          "status": "Not on Hexagon"
+        },
+        "palomar": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "arxiv": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "lean4": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "summary": "",
+          "url": ""
+        },
+        "lean": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "url": ""
+        }
+      }
+    },
+    {
+      "master_id": "KFHJW.RJZTK",
+      "user": "davegoel",
+      "lifecycle_state": "ACTIVE",
+      "author": "Dave Goel",
+      "authors": [
+        {
+          "name": "Dave Goel",
+          "orcid": "0009-0008-7568-1943",
+          "handle": "davegoel"
+        }
+      ],
+      "orcid": "0009-0008-7568-1943",
+      "title": "Burns–Katok (1985) Conjecture Holds Under Global 1/5-Pinching in Dimensions 4–7",
+      "abstract": "Let M and N be smooth closed connected Riemannian manifolds of common dimension n ≥ 3 with a fundamental-group isomorphism preserving least lengths in corresponding nontrivial free homotopy classes (including iterates). If M has Anosov geodesic flow and N has no conjugate points, we prove that N also has Anosov geodesic flow, that M and N have equal volumes, and that a smooth strict contact time conjugacy of unit geodesic flows realizes the marking, without assuming Green-bundle continuity. This settles new cases of the Burns–Katok (1985) conjecture and the geodesic flow conjugacy problem. In dimension three, marked isometry follows whenever one manifold has Anosov flow and the other has nonpositive curvature, or one has both and the other has no conjugate points; a C¹ time conjugacy with one nonpositive three-manifold also induces the marking of an isometry. For the remaining results assume M has no conjugate points. In dimension four, with N nonpositive, marked isometry holds whenever each point of N admits a scale a > 0 satisfying two integral curvature bounds on unit-speed segments of length ≤ 1/a in the closed ball of radius 6/a (including [−11,−1] and examples with open flat balls). In dimensions 5,6,7, marked isometry holds when each point of N admits a scale a > 0 with a² ≤ −sec_N ≤ ba² on the closed ball of radius 6/a, for b = 8,6,5 respectively, covering one-sided global 1/5-pinching (a² ≤ −sec_N ≤ 5a² for one global a > 0) for n = 4,5,6,7. For strictly negative N (n ≥ 3), we also prove uniform small-diameter criteria, construct projection times recovering distances on both covers, and recover normalized slope spectra from long-segment volume ratios at n−1 distinct weights along any dense forward orbit with terminal vectors known. The unrestricted Burns–Katok conjecture in dimensions n ≥ 4 remains open. This work was done with the assistance of AI tools under the author's supervision and steer; the author takes full responsibility for all contents.",
+      "category": "Mathematics",
+      "discipline": "Mathematics",
+      "latest_version": "MV1",
+      "version_count": 1,
+      "first_date": "2026-12-31T04:40:21Z",
+      "latest_date": "2026-12-31T04:40:21Z",
+      "published_date": "2026-12-31",
+      "pdf_url": "",
+      "versions": [
+        {
+          "orig_version": "v1",
+          "version": "MV1",
+          "earliest_utc": "2026-12-31 04:40 UTC",
+          "earliest_utc_iso": "2026-12-31T04:40:21Z",
+          "earliest_source": "GitHub",
+          "date": "2026-12-31",
+          "pdf_url": "",
+          "lean4": false,
+          "lean4_status": "none",
+          "lean4_url": "",
+          "note": "",
+          "zenodo_record_id": "25821089",
+          "zenodo_url": "https://zenodo.org/records/25821089",
+          "github_tag": "v1",
+          "github_tag_url": "https://github.com/david44hello/paper_marked_lengths_anosov_rigidity/tree/v1",
+          "hexagon_status": "NONE",
+          "palomar_id": "",
+          "platforms": {
+            "mathfolio": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://mathpreprints.org/KFHJW.RJZTK/mv1/",
+              "utc": "2026-12-31 04:52 UTC",
+              "has_pdf": false
+            },
+            "github": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://github.com/david44hello/paper_marked_lengths_anosov_rigidity/tree/v1",
+              "tag": "v1",
+              "utc": "2026-12-31 04:40 UTC"
+            },
+            "zenodo": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://zenodo.org/records/25821089",
+              "record_id": "25821089",
+              "doi": "10.5281/zenodo.25821089",
+              "version": "v1",
+              "utc": "2026-12-31 04:49 UTC"
+            },
+            "hexagon": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "version": "",
+              "utc": ""
+            },
+            "palomar": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "utc": ""
+            }
+          },
+          "version_slug": "mv1",
+          "authors": [
+            {
+              "name": "Dave Goel",
+              "orcid": "0009-0008-7568-1943",
+              "handle": "davegoel"
+            }
+          ],
+          "pdf_sha256": "",
+          "pdf_bytes": 0,
+          "proofs": {
+            "has_proofs": false
+          }
+        }
+      ],
+      "mirrors": {
+        "master": {
+          "version": "MV1",
+          "url": "https://mathfolio.org/KFHJW.RJZTK",
+          "status": "Master"
+        },
+        "zenodo": {
+          "version": "MV1",
+          "doi": "10.5281/zenodo.25821088",
+          "record_id": "25821089",
+          "url": "https://doi.org/10.5281/zenodo.25821088",
+          "status": "Live (MV1)"
+        },
+        "github": {
+          "repo": "david44hello/paper_marked_lengths_anosov_rigidity",
+          "version": "MV1",
+          "tag": "v1",
+          "url": "https://github.com/david44hello/paper_marked_lengths_anosov_rigidity",
+          "status": "Live (MV1)"
+        },
+        "hexagon": {
+          "id": "",
+          "version": "",
+          "url": "",
+          "status": "Not on Hexagon"
+        },
+        "palomar": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "arxiv": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "lean4": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "summary": "",
+          "url": ""
+        },
+        "lean": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "url": ""
+        }
+      }
+    },
+    {
+      "master_id": "FFPLJ.TRMGV",
+      "user": "davegoel",
+      "lifecycle_state": "ACTIVE",
+      "author": "Dave Goel",
+      "authors": [
+        {
+          "name": "Dave Goel",
+          "orcid": "0009-0008-7568-1943",
+          "handle": "davegoel"
+        }
+      ],
+      "orcid": "0009-0008-7568-1943",
+      "title": "Fewer Same-Sign Permutations Guarantee Rainbow Perfect Matchings for Even Sizes Above Four",
+      "abstract": "",
+      "category": "Mathematics",
+      "discipline": "Mathematics",
+      "latest_version": "MV1",
+      "version_count": 1,
+      "first_date": "2026-12-31T04:35:17Z",
+      "latest_date": "2026-12-31T04:35:17Z",
+      "published_date": "2026-12-31",
+      "pdf_url": "https://mathpreprints.org/FFPLJ.TRMGV/v1.pdf",
+      "versions": [
+        {
+          "orig_version": "v1",
+          "version": "MV1",
+          "earliest_utc": "2026-12-31 04:35 UTC",
+          "earliest_utc_iso": "2026-12-31T04:35:17Z",
+          "earliest_source": "GitHub",
+          "date": "2026-12-31",
+          "pdf_url": "https://mathpreprints.org/FFPLJ.TRMGV/v1.pdf",
+          "lean4": false,
+          "lean4_status": "none",
+          "lean4_url": "",
+          "note": "",
+          "zenodo_record_id": "25821372",
+          "zenodo_url": "https://zenodo.org/records/25821372",
+          "github_tag": "v1",
+          "github_tag_url": "https://github.com/david44hello/paper_rainbow_matchings_cyclic_packings/tree/v1",
+          "hexagon_status": "NONE",
+          "palomar_id": "",
+          "platforms": {
+            "mathfolio": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://mathpreprints.org/FFPLJ.TRMGV/mv1/",
+              "utc": "2026-12-31 04:49 UTC",
+              "has_pdf": true
+            },
+            "github": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://github.com/david44hello/paper_rainbow_matchings_cyclic_packings/tree/v1",
+              "tag": "v1",
+              "utc": "2026-12-31 04:35 UTC"
+            },
+            "zenodo": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://zenodo.org/records/25821372",
+              "record_id": "25821372",
+              "doi": "10.5281/zenodo.25821372",
+              "version": "v1",
+              "utc": "2026-12-31 04:40 UTC"
+            },
+            "hexagon": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "version": "",
+              "utc": ""
+            },
+            "palomar": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "utc": ""
+            }
+          },
+          "version_slug": "mv1",
+          "authors": [
+            {
+              "name": "Dave Goel",
+              "orcid": "0009-0008-7568-1943",
+              "handle": "davegoel"
+            }
+          ],
+          "pdf_sha256": "3ef5c990739ff83f3ff04c39119137b009e83634cf6ff4671f690b24d9b5cba2",
+          "pdf_bytes": 470610,
+          "proofs": {
+            "has_proofs": true,
+            "sha256sums_url": "https://mathpreprints.org/FFPLJ.TRMGV/proofs/v1/SHA256SUMS.txt",
+            "tsr_url": "https://mathpreprints.org/FFPLJ.TRMGV/proofs/v1/rainbow_matchings_cyclic_packings_v1.pdf.tsr",
+            "tsr_sums_url": "https://mathpreprints.org/FFPLJ.TRMGV/proofs/v1/SHA256SUMS.txt.tsr",
+            "ots_url": "https://mathpreprints.org/FFPLJ.TRMGV/proofs/v1/rainbow_matchings_cyclic_packings_v1.pdf.ots",
+            "ots_sums_url": "https://mathpreprints.org/FFPLJ.TRMGV/proofs/v1/SHA256SUMS.txt.ots",
+            "proof_doc_url": "https://mathpreprints.org/FFPLJ.TRMGV/proofs/v1/TIMESTAMP_PROOF.md",
+            "github_timestamps_url": "https://github.com/david44hello/paper_rainbow_matchings_cyclic_packings/tree/main/timestamps/v1",
+            "files": [
+              "SHA256SUMS.txt",
+              "SHA256SUMS.txt.ots",
+              "SHA256SUMS.txt.tsr",
+              "TIMESTAMP_PROOF.md",
+              "TIMESTAMP_PROOF.txt",
+              "rainbow_matchings_cyclic_packings_v1.pdf.ots",
+              "rainbow_matchings_cyclic_packings_v1.pdf.tsr"
+            ]
+          }
+        }
+      ],
+      "mirrors": {
+        "master": {
+          "version": "MV1",
+          "url": "https://mathfolio.org/FFPLJ.TRMGV",
+          "status": "Master",
+          "pdf_url": "https://mathpreprints.org/FFPLJ.TRMGV/v1.pdf"
+        },
+        "zenodo": {
+          "version": "MV1",
+          "doi": "10.5281/zenodo.25821371",
+          "record_id": "25821372",
+          "url": "https://doi.org/10.5281/zenodo.25821371",
+          "status": "Live (MV1)"
+        },
+        "github": {
+          "repo": "david44hello/paper_rainbow_matchings_cyclic_packings",
+          "version": "MV1",
+          "tag": "v1",
+          "url": "https://github.com/david44hello/paper_rainbow_matchings_cyclic_packings",
+          "status": "Live (MV1)"
+        },
+        "hexagon": {
+          "id": "",
+          "version": "",
+          "url": "",
+          "status": "Not on Hexagon"
+        },
+        "palomar": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "arxiv": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "lean4": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "summary": "",
+          "url": ""
+        },
+        "lean": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "url": ""
+        }
+      }
+    },
+    {
+      "master_id": "LSNFP.ZXJHZ",
+      "user": "davegoel",
+      "lifecycle_state": "ACTIVE",
+      "author": "Dave Goel",
+      "authors": [
+        {
+          "name": "Dave Goel",
+          "orcid": "0009-0008-7568-1943",
+          "handle": "davegoel"
+        }
+      ],
+      "orcid": "0009-0008-7568-1943",
+      "title": "The List Edge Colouring Conjecture Holds for Bipartite or Unicyclic Colour Supports",
+      "abstract": "The list edge colouring conjecture asserts that every finite loopless multigraph admitting a proper k-edge colouring can be properly edge coloured from arbitrary fixed lists of at least k colours per edge. Extending Galvin's method, Fleiner proved that the lists suffice whenever the support of every colour (the subgraph of edges listing it) is bipartite. We prove a comprehensive family of sufficient conditions that settle the conjecture across broad classes of nonbipartite colour supports, together with sharp factor thresholds, obstructions, and a large-girth reduction. First, for every k ≥ 1, the lists suffice if every nonbipartite connected component of each colour support is unicyclic, with arbitrary trees, multiplicities, and overlaps; separate criteria cover ordered cactus supports and marked bipartite attachments. Second, allowing a family of reserved colours with at most two per list while all remaining supports are bipartite, the lists suffice whenever at most two odd cycles of exact-size lists carry a common reserved pair—both on every k-edge-colourable multigraph and on every subgraph of a bridgeless cubic multigraph without assuming 3-edge-colourability—and an Euler-tour parity criterion covers unbounded families. Third, every subcubic multigraph is list-colourable from lists of size at least 3 if each edge lists at least one colour whose support component has maximum degree at most 2. Fourth, using Tan's stable partitions and joint incidence-rank selection, besides arbitrary bipartite supports we handle one unrestricted colour alongside either an ordered family avoiding earlier colours and coverable outside paths on its odd cycles (including all supports with no two odd cycles sharing an edge) or pairwise edge-disjoint exceptional support components each having at most 11 edges or matching number at most 4; the bounds 9 and 3 are proved by hand, whereas the extension to 11 and 4 is computer-assisted via a finite check on reduced configurations of at most 19 vertices specified in full in the text, and we exhibit sharp obstructions for prescribed-rank reductions. Fifth, for even 2 ≤ h < k we determine the exact largest local edge-group size...",
+      "category": "Mathematics",
+      "discipline": "Mathematics",
+      "latest_version": "MV1",
+      "version_count": 1,
+      "first_date": "2026-12-31T04:30:21Z",
+      "latest_date": "2026-12-31T04:30:21Z",
+      "published_date": "2026-12-31",
+      "pdf_url": "https://mathpreprints.org/LSNFP.ZXJHZ/v1.pdf",
+      "versions": [
+        {
+          "orig_version": "v1",
+          "version": "MV1",
+          "earliest_utc": "2026-12-31 04:30 UTC",
+          "earliest_utc_iso": "2026-12-31T04:30:21Z",
+          "earliest_source": "GitHub",
+          "date": "2026-12-31",
+          "pdf_url": "https://mathpreprints.org/LSNFP.ZXJHZ/v1.pdf",
+          "lean4": false,
+          "lean4_status": "none",
+          "lean4_url": "",
+          "note": "",
+          "zenodo_record_id": "25821335",
+          "zenodo_url": "https://zenodo.org/records/25821335",
+          "github_tag": "v1",
+          "github_tag_url": "https://github.com/david44hello/paper_list_edge_colouring_colour_supports/tree/v1",
+          "hexagon_status": "NONE",
+          "palomar_id": "",
+          "platforms": {
+            "mathfolio": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://mathpreprints.org/LSNFP.ZXJHZ/mv1/",
+              "utc": "2026-12-31 04:49 UTC",
+              "has_pdf": true
+            },
+            "github": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://github.com/david44hello/paper_list_edge_colouring_colour_supports/tree/v1",
+              "tag": "v1",
+              "utc": "2026-12-31 04:30 UTC"
+            },
+            "zenodo": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://zenodo.org/records/25821335",
+              "record_id": "25821335",
+              "doi": "10.5281/zenodo.25821335",
+              "version": "v1",
+              "utc": "2026-12-31 04:35 UTC"
+            },
+            "hexagon": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "version": "",
+              "utc": ""
+            },
+            "palomar": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "utc": ""
+            }
+          },
+          "version_slug": "mv1",
+          "authors": [
+            {
+              "name": "Dave Goel",
+              "orcid": "0009-0008-7568-1943",
+              "handle": "davegoel"
+            }
+          ],
+          "pdf_sha256": "7180fdbbaf06c4703ba171871f001c251ca22e92a190ba227a215ad0f3111eac",
+          "pdf_bytes": 922538,
+          "proofs": {
+            "has_proofs": true,
+            "sha256sums_url": "https://mathpreprints.org/LSNFP.ZXJHZ/proofs/v1/SHA256SUMS.txt",
+            "tsr_url": "https://mathpreprints.org/LSNFP.ZXJHZ/proofs/v1/list_edge_colouring_colour_supports_v1.pdf.tsr",
+            "tsr_sums_url": "https://mathpreprints.org/LSNFP.ZXJHZ/proofs/v1/SHA256SUMS.txt.tsr",
+            "ots_url": "https://mathpreprints.org/LSNFP.ZXJHZ/proofs/v1/list_edge_colouring_colour_supports_v1.pdf.ots",
+            "ots_sums_url": "https://mathpreprints.org/LSNFP.ZXJHZ/proofs/v1/SHA256SUMS.txt.ots",
+            "proof_doc_url": "https://mathpreprints.org/LSNFP.ZXJHZ/proofs/v1/TIMESTAMP_PROOF.md",
+            "github_timestamps_url": "https://github.com/david44hello/paper_list_edge_colouring_colour_supports/tree/main/timestamps/v1",
+            "files": [
+              "SHA256SUMS.txt",
+              "SHA256SUMS.txt.ots",
+              "SHA256SUMS.txt.tsr",
+              "TIMESTAMP_PROOF.md",
+              "TIMESTAMP_PROOF.txt",
+              "list_edge_colouring_colour_supports_v1.pdf.ots",
+              "list_edge_colouring_colour_supports_v1.pdf.tsr"
+            ]
+          }
+        }
+      ],
+      "mirrors": {
+        "master": {
+          "version": "MV1",
+          "url": "https://mathfolio.org/LSNFP.ZXJHZ",
+          "status": "Master",
+          "pdf_url": "https://mathpreprints.org/LSNFP.ZXJHZ/v1.pdf"
+        },
+        "zenodo": {
+          "version": "MV1",
+          "doi": "10.5281/zenodo.25821334",
+          "record_id": "25821335",
+          "url": "https://doi.org/10.5281/zenodo.25821334",
+          "status": "Live (MV1)"
+        },
+        "github": {
+          "repo": "david44hello/paper_list_edge_colouring_colour_supports",
+          "version": "MV1",
+          "tag": "v1",
+          "url": "https://github.com/david44hello/paper_list_edge_colouring_colour_supports",
+          "status": "Live (MV1)"
+        },
+        "hexagon": {
+          "id": "",
+          "version": "",
+          "url": "",
+          "status": "Not on Hexagon"
+        },
+        "palomar": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "arxiv": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "lean4": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "summary": "",
+          "url": ""
+        },
+        "lean": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "url": ""
+        }
+      }
+    },
+    {
+      "master_id": "DRHRS.PKWZH",
+      "user": "davegoel",
+      "lifecycle_state": "ACTIVE",
+      "author": "Dave Goel",
+      "authors": [
+        {
+          "name": "Dave Goel",
+          "orcid": "0009-0008-7568-1943",
+          "handle": "davegoel"
+        }
+      ],
+      "orcid": "0009-0008-7568-1943",
+      "title": "Higher-Codimension Chow Obstructions Settle Arbitrary-Block Cases of Carlsson's (1986) Rank Conjecture",
+      "abstract": "Let p be an odd prime, let h ≥ 4, and let E = (ℤ/p)^h with basis g_1, …, g_h act freely on a connected nonempty finite E-CW complex X with ordinary cohomology M = H*(X; k) over k = F̄_p. Carlsson's (1986) rank conjecture predicts that the total ordinary mod-p Betti number dim_k M is at least 2^h. Under ordinary cohomological Borel vanishing d_2 = ⋯ = d_n = 0 for an odd integer n > 0, let U = (M^n)^E be the invariant cohomology in degree n, let P_y(u) be the projected transgression polynomial of degree D_n = p(n+1)/2, let r be the height of the ideal generated by {P_y : y ∈ U}, and let b_j be the maximum over u ∈ k^h of the rank of (∑_{i=1}^h u_i(g_i − 1))^(p−1) on M^j. Without assuming Poincaré duality, triviality of the group action, or any dimension bound, we prove that the universal multiplication complex over U becomes globally perfect on every cyclic subalgebra where P_y(u) is invertible, removing the coefficient-identity survival hypothesis of prior work, and we determine the exact maximum length σ of a mixed-degree regular transgressive exterior system (yielding dim_k M ≥ 2^h for σ ≥ h − 3). For any irreducible subvariety Z ⊆ U of codimension c with function field K = k(Z) and any K-subspace V ⊆ K^h of codimension s, writing Ω_0 = ℙ(V)_K ∖ {P_y|_V = 0}, we establish universal Schmidt-rank, irreducibility, Grothendieck parafactoriality, and higher-codimension smoothness theorems for the p-th root hypersurfaces {Q_y = 0} (Q_y = P_y^(1/p)), yielding universal mod-D_n Chow-ring isomorphisms CH^k(ℙ(V)_K)/D_n ≅ CH^k(Ω_0)/D_n unconditionally in codimension k = 2 (r − c − s ≥ 5) via Frobenius-transported derivations and in every codimension k ≥ 1 (r − c − 2s ≥ 2k + 1) when p ∤ (n+1)/2 via smooth linear sections and ℓ-adic Weak Lefschetz, together with universal higher Chern class bounds via flat determinantal perturbation. Combining these obstructions settles Carlsson's rank bound dim_k M ≥ 2^h for every fixed cyclic norm bound b_j ≤ B: for B = 1 at every odd n ≥ 1 with r ≥ max(3, h − 3); for B = 2 at every odd n ≥ 2p + 1 with r ≥ max(7, h − 3); and for every B ≥ 3 at every odd n > 2 max_{1 ≤ k ≤ B} C(B, k) p^(k−1) with p ∤ (n+1)/2 and r ≥ max(B + 7 + 2⌊(B −...",
+      "category": "Mathematics",
+      "discipline": "Mathematics",
+      "latest_version": "MV1",
+      "version_count": 1,
+      "first_date": "2026-12-31T04:25:21Z",
+      "latest_date": "2026-12-31T04:25:21Z",
+      "published_date": "2026-12-31",
+      "pdf_url": "https://mathpreprints.org/DRHRS.PKWZH/v1.pdf",
+      "versions": [
+        {
+          "orig_version": "v1",
+          "version": "MV1",
+          "earliest_utc": "2026-12-31 04:25 UTC",
+          "earliest_utc_iso": "2026-12-31T04:25:21Z",
+          "earliest_source": "GitHub",
+          "date": "2026-12-31",
+          "pdf_url": "https://mathpreprints.org/DRHRS.PKWZH/v1.pdf",
+          "lean4": false,
+          "lean4_status": "none",
+          "lean4_url": "",
+          "note": "",
+          "zenodo_record_id": "25821280",
+          "zenodo_url": "https://zenodo.org/records/25821280",
+          "github_tag": "v1",
+          "github_tag_url": "https://github.com/david44hello/paper_carlsson_rank_bound_bounded_cyclic_norms/tree/v1",
+          "hexagon_status": "NONE",
+          "palomar_id": "",
+          "platforms": {
+            "mathfolio": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://mathpreprints.org/DRHRS.PKWZH/mv1/",
+              "utc": "2026-12-31 04:49 UTC",
+              "has_pdf": true
+            },
+            "github": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://github.com/david44hello/paper_carlsson_rank_bound_bounded_cyclic_norms/tree/v1",
+              "tag": "v1",
+              "utc": "2026-12-31 04:25 UTC"
+            },
+            "zenodo": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://zenodo.org/records/25821280",
+              "record_id": "25821280",
+              "doi": "10.5281/zenodo.25821280",
+              "version": "v1",
+              "utc": "2026-12-31 04:30 UTC"
+            },
+            "hexagon": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "version": "",
+              "utc": ""
+            },
+            "palomar": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "utc": ""
+            }
+          },
+          "version_slug": "mv1",
+          "authors": [
+            {
+              "name": "Dave Goel",
+              "orcid": "0009-0008-7568-1943",
+              "handle": "davegoel"
+            }
+          ],
+          "pdf_sha256": "39aa16e8f3354e8f8bfa19603ce18f3ab13f0357bc92a04cbfb48cfcb60b0175",
+          "pdf_bytes": 856007,
+          "proofs": {
+            "has_proofs": true,
+            "sha256sums_url": "https://mathpreprints.org/DRHRS.PKWZH/proofs/v1/SHA256SUMS.txt",
+            "tsr_url": "https://mathpreprints.org/DRHRS.PKWZH/proofs/v1/carlsson_rank_bound_bounded_cyclic_norms_v1.pdf.tsr",
+            "tsr_sums_url": "https://mathpreprints.org/DRHRS.PKWZH/proofs/v1/SHA256SUMS.txt.tsr",
+            "ots_url": "https://mathpreprints.org/DRHRS.PKWZH/proofs/v1/carlsson_rank_bound_bounded_cyclic_norms_v1.pdf.ots",
+            "ots_sums_url": "https://mathpreprints.org/DRHRS.PKWZH/proofs/v1/SHA256SUMS.txt.ots",
+            "proof_doc_url": "https://mathpreprints.org/DRHRS.PKWZH/proofs/v1/TIMESTAMP_PROOF.md",
+            "github_timestamps_url": "https://github.com/david44hello/paper_carlsson_rank_bound_bounded_cyclic_norms/tree/main/timestamps/v1",
+            "files": [
+              "SHA256SUMS.txt",
+              "SHA256SUMS.txt.ots",
+              "SHA256SUMS.txt.tsr",
+              "TIMESTAMP_PROOF.md",
+              "TIMESTAMP_PROOF.txt",
+              "carlsson_rank_bound_bounded_cyclic_norms_v1.pdf.ots",
+              "carlsson_rank_bound_bounded_cyclic_norms_v1.pdf.tsr"
+            ]
+          }
+        }
+      ],
+      "mirrors": {
+        "master": {
+          "version": "MV1",
+          "url": "https://mathfolio.org/DRHRS.PKWZH",
+          "status": "Master",
+          "pdf_url": "https://mathpreprints.org/DRHRS.PKWZH/v1.pdf"
+        },
+        "zenodo": {
+          "version": "MV1",
+          "doi": "10.5281/zenodo.25821279",
+          "record_id": "25821280",
+          "url": "https://doi.org/10.5281/zenodo.25821279",
+          "status": "Live (MV1)"
+        },
+        "github": {
+          "repo": "david44hello/paper_carlsson_rank_bound_bounded_cyclic_norms",
+          "version": "MV1",
+          "tag": "v1",
+          "url": "https://github.com/david44hello/paper_carlsson_rank_bound_bounded_cyclic_norms",
+          "status": "Live (MV1)"
+        },
+        "hexagon": {
+          "id": "",
+          "version": "",
+          "url": "",
+          "status": "Not on Hexagon"
+        },
+        "palomar": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "arxiv": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "lean4": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "summary": "",
+          "url": ""
+        },
+        "lean": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "url": ""
+        }
+      }
+    },
     {
       "master_id": "KBMTH.RMJSJ",
       "user": "davegoel",
@@ -16249,7 +17205,7 @@
           "zenodo_url": "https://zenodo.org/records/25748852",
           "github_tag": "v1",
           "github_tag_url": "https://github.com/david44hello/paper_null_sections_affine_planes/tree/v1",
-          "hexagon_status": "MODERATION",
+          "hexagon_status": "LIVE",
           "palomar_id": "",
           "platforms": {
             "mathfolio": {
@@ -16276,12 +17232,12 @@
               "utc": "2026-12-29 10:25 UTC"
             },
             "hexagon": {
-              "present": false,
-              "status": "MODERATION",
-              "url": "",
-              "id": "",
+              "present": true,
+              "status": "LIVE",
+              "url": "https://hexagonmath.org/2612.12925",
+              "id": "2612.12925",
               "version": "",
-              "utc": ""
+              "utc": "2026-12-31 04:13 UTC"
             },
             "palomar": {
               "present": false,
@@ -16344,10 +17300,10 @@
           "status": "Live (MV1)"
         },
         "hexagon": {
-          "id": "",
-          "version": "",
-          "url": "",
-          "status": "Not on Hexagon"
+          "id": "2612.12925",
+          "version": "MV1",
+          "url": "https://hexagonmath.org/2612.12925",
+          "status": "Live (MV1)"
         },
         "palomar": {
           "id": "",
@@ -21562,7 +22518,7 @@
           "zenodo_url": "https://zenodo.org/records/25725086",
           "github_tag": "v1",
           "github_tag_url": "https://github.com/david44hello/paper_illumination_volume_bound_simplices/tree/v1",
-          "hexagon_status": "QUEUED",
+          "hexagon_status": "MODERATION",
           "palomar_id": "",
           "platforms": {
             "mathfolio": {
@@ -21590,7 +22546,7 @@
             },
             "hexagon": {
               "present": false,
-              "status": "QUEUED",
+              "status": "MODERATION",
               "url": "",
               "id": "",
               "version": "",
