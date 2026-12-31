@@ -9,7 +9,7 @@ Only 32-byte SHA-256 hashes left the author's workstation to obtain these proofs
 - **Proof Package Generated:** `2026-12-31 19:35:12 UTC`
 - **Manifest (`SHA256SUMS.txt`) SHA-256:** `f1be02882f58a37be71fdd49b15b29034e1dee838a3d27e08174c4dcfb578242`
 - **RFC 3161 Trusted Timestamp (Instant UTC):** **VERIFIED — 2026-12-31 19:35:06 UTC** (signed by DigiCert, serial `0x1B12B2499E57D338673F97ED8A564593`; verified locally with OpenSSL against system CA root bundle)
-- **OpenTimestamps (Bitcoin Blockchain):** **Pending Bitcoin confirmation — submitted 2026-12-31 19:35 UTC** (4 public Bitcoin calendar(s) committed; Bitcoin block inclusion typically completes in 1–2 hours; not yet Bitcoin-confirmed)
+- **OpenTimestamps (Bitcoin Blockchain):** **Confirmed in Bitcoin block #982511 at 2026-12-31 20:46:18 UTC** (block hash `00000000000000000000f6390bf6dfa9861b388ac575be46e479dce7c5001f8b`; cryptographically verified merkle root)
 
 ## Certified Files & Exact SHA-256 Fingerprints
 | File | Size (bytes) | SHA-256 |
@@ -21,8 +21,8 @@ Only 32-byte SHA-256 hashes left the author's workstation to obtain these proofs
 ## Cryptographic Proof Files in This Folder
 - **RFC 3161 (`.tsr`):** `SHA256SUMS.txt.tsr` certifies `SHA256SUMS.txt` (SHA-256 `f1be02882f58a37be71fdd49b15b29034e1dee838a3d27e08174c4dcfb578242`) at **`2026-12-31 19:35:06 UTC`** via DigiCert (`http://timestamp.digicert.com`), status: **VERIFIED**.
 - **RFC 3161 (`.tsr`):** `spherical_fisher_coulomb_landau_v1.pdf.tsr` certifies `spherical_fisher_coulomb_landau_v1.pdf` (SHA-256 `7a00a8073a36e20e3ecb3cb524fbafd599bb05125f2d90639dcee66705ffa535`) at **`2026-12-31 19:35:06 UTC`** via DigiCert (`http://timestamp.digicert.com`), status: **VERIFIED**.
-- **OpenTimestamps (`.ots`):** `SHA256SUMS.txt.ots` certifies `SHA256SUMS.txt` (SHA-256 `f1be02882f58a37be71fdd49b15b29034e1dee838a3d27e08174c4dcfb578242`) — **Pending Bitcoin confirmation — submitted 2026-12-31 19:35 UTC** (calendars: `https://alice.btc.calendar.opentimestamps.org`, `https://bob.btc.calendar.opentimestamps.org`, `https://btc.calendar.catallaxy.com`, `https://finney.calendar.eternitywall.com`).
-- **OpenTimestamps (`.ots`):** `spherical_fisher_coulomb_landau_v1.pdf.ots` certifies `spherical_fisher_coulomb_landau_v1.pdf` (SHA-256 `7a00a8073a36e20e3ecb3cb524fbafd599bb05125f2d90639dcee66705ffa535`) — **Pending Bitcoin confirmation — submitted 2026-12-31 19:35 UTC** (calendars: `https://alice.btc.calendar.opentimestamps.org`, `https://bob.btc.calendar.opentimestamps.org`, `https://btc.calendar.catallaxy.com`, `https://finney.calendar.eternitywall.com`).
+- **OpenTimestamps (`.ots`):** `SHA256SUMS.txt.ots` certifies `SHA256SUMS.txt` (SHA-256 `f1be02882f58a37be71fdd49b15b29034e1dee838a3d27e08174c4dcfb578242`) — **Confirmed in Bitcoin block #982511 at `2026-12-31 20:46:18 UTC`** (block `00000000000000000000f6390bf6dfa9861b388ac575be46e479dce7c5001f8b`).
+- **OpenTimestamps (`.ots`):** `spherical_fisher_coulomb_landau_v1.pdf.ots` certifies `spherical_fisher_coulomb_landau_v1.pdf` (SHA-256 `7a00a8073a36e20e3ecb3cb524fbafd599bb05125f2d90639dcee66705ffa535`) — **Confirmed in Bitcoin block #982511 at `2026-12-31 20:46:18 UTC`** (block `00000000000000000000f6390bf6dfa9861b388ac575be46e479dce7c5001f8b`).
 
 ## Public Links & Third-Party Web Archives
 - **Zenodo:** https://doi.org/10.5281/zenodo.25844504

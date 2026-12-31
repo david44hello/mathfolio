@@ -1,7 +1,7 @@
 {
   "site_name": "MathPreprints",
   "domain": "mathpreprints.org",
-  "generated_utc": "2026-12-31T21:31:14Z",
+  "generated_utc": "2026-12-31T23:36:08Z",
   "users": [
     {
       "username": "davegoel",
@@ -9,7 +9,7 @@
       "orcid": "0009-0008-7568-1943",
       "affiliation": "Independent",
       "hosting_mode": "hosted",
-      "paper_count": 726,
+      "paper_count": 727,
       "profile_path": "/u/davegoel/",
       "scholar_url": "https://scholar.google.com/citations?user=9O2t-MoAAAAJ",
       "arxiv_url": "https://arxiv.org/a/goel_d_2.html",
@@ -37,8 +37,156 @@
       "external_works": []
     }
   ],
-  "paper_count": 726,
+  "paper_count": 727,
   "papers": [
+    {
+      "master_id": "WZQGH.RRLLH",
+      "user": "davegoel",
+      "lifecycle_state": "ACTIVE",
+      "author": "Dave Goel",
+      "authors": [
+        {
+          "name": "Dave Goel",
+          "orcid": "0009-0008-7568-1943",
+          "handle": "davegoel"
+        }
+      ],
+      "orcid": "0009-0008-7568-1943",
+      "title": "Polynomial Ergodic Averages of Commuting Maps Reduce Pointwise to the Pinsker Factor",
+      "abstract": "We prove pointwise almost everywhere reduction to the full-group Pinsker factor Π_G(X)—together with finite-interval Gowers uniformity and simultaneous convergence for all finite-step nilsequences—for polynomial multiple ergodic averages (1/N) ∑_(n=1..N) w_n ∏_(m=1..k) f_m(T^(P_m(n)) x) of commuting invertible probability-preserving transformations T_1, …, T_r in a finitely generated abelian group G along integer-coefficient polynomials P_1, …, P_k ∈ ℤ^r[n] whose nonconstant leading shifts T^(lead(P_l)) and T^(lead(P_l − P_m)) (m ≠ l) have infinite order in G, without assuming distinct polynomial degrees, ergodicity, base convergence, or positive entropy (settling arbitrary equal-degree progressions T^(a_1 p(n)), …, T^(a_k p(n)) with pairwise distinct nonzero integers a_m and nonconstant p ∈ ℤ[n] on every K-system). The core engine is degree-preserving PET peeling, a symbolic finite-scale quantitative PET-induction inequality bounding both L²-norms of interval averages and the 2^(s+1)-th moments of the truncated Gowers norms ‖g̃_x‖_(U^(s+1)([1,N])) by polynomial-shift box integrals of a single slot f_l while preserving all target degrees under any polynomially l-transverse homomorphism φ : ℤ^r → ℤ, extending via a free Haar lift to admissible unitary cocycle twists (k ≥ 3, i, j ≠ l, deg(P_l − P_i) ≥ deg(q)). For any covariant φ-filtration (ℱ_m), bounded φ-martingale differences decay as O(N^(−γ)) in L² and O(N^(−γ_s)) in U^(s+1)-moments; transferring via the Mirek–Stein–Trojan ℓ²(ℤ^r) polynomial maximal inequality and asymmetric Gowers stability reduces f_l ∈ L^∞(ℱ_∞) to 𝔼[f_l | ℱ_(−∞)] simultaneously for all nilsequences. Inside zero G-entropy, this yields simultaneous-nilsequence convergence for degree-dominant polynomial averages on natural extensions of exact endomorphisms (illustrated by a zero-ℤ²-entropy order-5 non-associative loop cellular automaton) and single-slot reduction on irreducible principal algebraic ℤ^d-actions with an exposed unit vertex and nonzero non-unit opposite face, settling polynomial squares (T_1^(p(n)), T_2^(p(n)), (T_1 T_2)^(p(n))) on Ledrappier's three-dot system. Finally, combining quantitative PET with an exact Gaussian...",
+      "category": "Mathematics",
+      "discipline": "Mathematics",
+      "latest_version": "MV1",
+      "version_count": 1,
+      "first_date": "2026-12-31T23:31:57Z",
+      "latest_date": "2026-12-31T23:31:57Z",
+      "published_date": "2026-12-31",
+      "pdf_url": "",
+      "versions": [
+        {
+          "orig_version": "v1",
+          "version": "MV1",
+          "earliest_utc": "2026-12-31 23:31 UTC",
+          "earliest_utc_iso": "2026-12-31T23:31:57Z",
+          "earliest_source": "GitHub",
+          "date": "2026-12-31",
+          "pdf_url": "",
+          "lean4": false,
+          "lean4_status": "none",
+          "lean4_url": "",
+          "note": "",
+          "zenodo_record_id": "25852630",
+          "zenodo_url": "https://zenodo.org/records/25852630",
+          "github_tag": "v1",
+          "github_tag_url": "https://github.com/david44hello/paper_polynomial_gowers_pet_peeling/tree/v1",
+          "hexagon_status": "NONE",
+          "palomar_id": "",
+          "platforms": {
+            "mathfolio": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://mathpreprints.org/WZQGH.RRLLH/mv1/",
+              "utc": "2026-12-31 23:36 UTC",
+              "has_pdf": false
+            },
+            "github": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://github.com/david44hello/paper_polynomial_gowers_pet_peeling/tree/v1",
+              "tag": "v1",
+              "utc": "2026-12-31 23:31 UTC"
+            },
+            "zenodo": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://zenodo.org/records/25852630",
+              "record_id": "25852630",
+              "doi": "10.5281/zenodo.25852630",
+              "version": "v1",
+              "utc": "2026-12-31 23:35 UTC"
+            },
+            "hexagon": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "version": "",
+              "utc": ""
+            },
+            "palomar": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "utc": ""
+            }
+          },
+          "version_slug": "mv1",
+          "authors": [
+            {
+              "name": "Dave Goel",
+              "orcid": "0009-0008-7568-1943",
+              "handle": "davegoel"
+            }
+          ],
+          "pdf_sha256": "",
+          "pdf_bytes": 0,
+          "proofs": {
+            "has_proofs": false
+          }
+        }
+      ],
+      "mirrors": {
+        "master": {
+          "version": "MV1",
+          "url": "https://mathfolio.org/WZQGH.RRLLH",
+          "status": "Master"
+        },
+        "zenodo": {
+          "version": "MV1",
+          "doi": "10.5281/zenodo.25852629",
+          "record_id": "25852630",
+          "url": "https://doi.org/10.5281/zenodo.25852629",
+          "status": "Live (MV1)"
+        },
+        "github": {
+          "repo": "david44hello/paper_polynomial_gowers_pet_peeling",
+          "version": "MV1",
+          "tag": "v1",
+          "url": "https://github.com/david44hello/paper_polynomial_gowers_pet_peeling",
+          "status": "Live (MV1)"
+        },
+        "hexagon": {
+          "id": "",
+          "version": "",
+          "url": "",
+          "status": "Not on Hexagon"
+        },
+        "palomar": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "arxiv": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "lean4": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "summary": "",
+          "url": ""
+        },
+        "lean": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "url": ""
+        }
+      }
+    },
     {
       "master_id": "PSTRP.FZWZF",
       "user": "davegoel",
@@ -568,13 +716,13 @@
           "pdf_url": "https://mathpreprints.org/KJGLT.RWLRQ/v1.pdf",
           "lean4": true,
           "lean4_status": "partial",
-          "lean4_url": "https://github.com/david44hello/paper_carlsson_rank_conjecture_schubert_minor_sieve/tree/v1",
+          "lean4_url": "https://github.com/david44hello/paper_carlsson_rank_conjecture_schubert_minor_sieve/tree/main/lean",
           "note": "",
           "zenodo_record_id": "25840840",
           "zenodo_url": "https://zenodo.org/records/25840840",
           "github_tag": "v1",
           "github_tag_url": "https://github.com/david44hello/paper_carlsson_rank_conjecture_schubert_minor_sieve/tree/v1",
-          "hexagon_status": "NONE",
+          "hexagon_status": "QUEUED",
           "palomar_id": "",
           "platforms": {
             "mathfolio": {
@@ -602,7 +750,7 @@
             },
             "hexagon": {
               "present": false,
-              "status": "NONE",
+              "status": "QUEUED",
               "url": "",
               "id": "",
               "version": "",
@@ -689,13 +837,13 @@
           "verified": false,
           "label": "Lean 4 (partial)",
           "summary": "Partial Lean 4 companion (selected steps; see paper footnote)",
-          "url": "https://github.com/david44hello/paper_carlsson_rank_conjecture_schubert_minor_sieve"
+          "url": "https://github.com/david44hello/paper_carlsson_rank_conjecture_schubert_minor_sieve/tree/main/lean"
         },
         "lean": {
           "status": "PARTIAL",
           "verified": false,
           "label": "Partial Lean 4 companion (selected steps; see paper footnote)",
-          "url": "https://github.com/david44hello/paper_carlsson_rank_conjecture_schubert_minor_sieve"
+          "url": "https://github.com/david44hello/paper_carlsson_rank_conjecture_schubert_minor_sieve/tree/main/lean"
         }
       }
     },
@@ -6770,15 +6918,15 @@
           "earliest_source": "GitHub",
           "date": "2026-12-30",
           "pdf_url": "https://mathpreprints.org/JBLTL.KBJPF/v1.pdf",
-          "lean4": false,
-          "lean4_status": "none",
-          "lean4_url": "",
+          "lean4": true,
+          "lean4_status": "verified",
+          "lean4_url": "https://github.com/david44hello/paper_hadwiger_illumination_near_cube/tree/v1",
           "note": "",
           "zenodo_record_id": "25807623",
           "zenodo_url": "https://zenodo.org/records/25807623",
           "github_tag": "v1",
           "github_tag_url": "https://github.com/david44hello/paper_hadwiger_illumination_near_cube/tree/v1",
-          "hexagon_status": "NONE",
+          "hexagon_status": "QUEUED",
           "palomar_id": "",
           "platforms": {
             "mathfolio": {
@@ -6806,7 +6954,7 @@
             },
             "hexagon": {
               "present": false,
-              "status": "NONE",
+              "status": "QUEUED",
               "url": "",
               "id": "",
               "version": "",
@@ -6889,17 +7037,17 @@
           "status": ""
         },
         "lean4": {
-          "status": "NONE",
-          "verified": false,
-          "label": "",
-          "summary": "",
-          "url": ""
+          "status": "VERIFIED",
+          "verified": true,
+          "label": "Lean 4",
+          "summary": "Lean 4 verified (50 checked statements)",
+          "url": "https://github.com/david44hello/paper_hadwiger_illumination_near_cube/tree/main/lean"
         },
         "lean": {
-          "status": "NONE",
-          "verified": false,
-          "label": "",
-          "url": ""
+          "status": "VERIFIED",
+          "verified": true,
+          "label": "Lean 4 verified (50 checked statements)",
+          "url": "https://github.com/david44hello/paper_hadwiger_illumination_near_cube/tree/main/lean"
         }
       }
     },
@@ -6937,13 +7085,13 @@
           "pdf_url": "https://mathpreprints.org/WJCQJ.DZDFB/v2.pdf",
           "lean4": true,
           "lean4_status": "partial",
-          "lean4_url": "https://github.com/david44hello/paper_boltzmann_renormalized_mass_entropy/tree/v2",
+          "lean4_url": "https://github.com/david44hello/paper_boltzmann_renormalized_mass_entropy/tree/main/lean",
           "note": "",
           "zenodo_record_id": "25820903",
           "zenodo_url": "https://zenodo.org/records/25820903",
           "github_tag": "v2",
           "github_tag_url": "https://github.com/david44hello/paper_boltzmann_renormalized_mass_entropy/tree/v2",
-          "hexagon_status": "NONE",
+          "hexagon_status": "QUEUED",
           "palomar_id": "",
           "platforms": {
             "mathfolio": {
@@ -6971,7 +7119,7 @@
             },
             "hexagon": {
               "present": false,
-              "status": "NONE",
+              "status": "QUEUED",
               "url": "",
               "id": "",
               "version": "",
@@ -7146,13 +7294,13 @@
           "verified": false,
           "label": "Lean 4 (partial)",
           "summary": "Partial Lean 4 companion (selected steps; see paper footnote)",
-          "url": "https://github.com/david44hello/paper_boltzmann_renormalized_mass_entropy"
+          "url": "https://github.com/david44hello/paper_boltzmann_renormalized_mass_entropy/tree/main/lean"
         },
         "lean": {
           "status": "PARTIAL",
           "verified": false,
           "label": "Partial Lean 4 companion (selected steps; see paper footnote)",
-          "url": "https://github.com/david44hello/paper_boltzmann_renormalized_mass_entropy"
+          "url": "https://github.com/david44hello/paper_boltzmann_renormalized_mass_entropy/tree/main/lean"
         }
       }
     },
@@ -13339,13 +13487,13 @@
           "pdf_url": "https://mathpreprints.org/GTKWV.XRSDS/v3.pdf",
           "lean4": true,
           "lean4_status": "partial",
-          "lean4_url": "https://github.com/david44hello/paper_simultaneous_illumination_parallel_planes/tree/v3",
+          "lean4_url": "https://github.com/david44hello/paper_simultaneous_illumination_parallel_planes/tree/main/lean",
           "note": "",
           "zenodo_record_id": "25820833",
           "zenodo_url": "https://zenodo.org/records/25820833",
           "github_tag": "v3",
           "github_tag_url": "https://github.com/david44hello/paper_simultaneous_illumination_parallel_planes/tree/v3",
-          "hexagon_status": "NONE",
+          "hexagon_status": "QUEUED",
           "palomar_id": "",
           "platforms": {
             "mathfolio": {
@@ -13373,7 +13521,7 @@
             },
             "hexagon": {
               "present": false,
-              "status": "NONE",
+              "status": "QUEUED",
               "url": "",
               "id": "",
               "version": "",
@@ -13636,13 +13784,13 @@
           "verified": false,
           "label": "Lean 4 (partial)",
           "summary": "Partial Lean 4 companion (selected steps; see paper footnote)",
-          "url": "https://github.com/david44hello/paper_simultaneous_illumination_parallel_planes"
+          "url": "https://github.com/david44hello/paper_simultaneous_illumination_parallel_planes/tree/main/lean"
         },
         "lean": {
           "status": "PARTIAL",
           "verified": false,
           "label": "Partial Lean 4 companion (selected steps; see paper footnote)",
-          "url": "https://github.com/david44hello/paper_simultaneous_illumination_parallel_planes"
+          "url": "https://github.com/david44hello/paper_simultaneous_illumination_parallel_planes/tree/main/lean"
         }
       }
     },
