@@ -1,7 +1,7 @@
 {
   "site_name": "MathPreprints",
   "domain": "mathpreprints.org",
-  "generated_utc": "2026-12-31T04:59:36Z",
+  "generated_utc": "2026-12-31T05:03:56Z",
   "users": [
     {
       "username": "davegoel",
@@ -226,7 +226,7 @@
       "first_date": "2026-12-31T04:50:43Z",
       "latest_date": "2026-12-31T04:50:43Z",
       "published_date": "2026-12-31",
-      "pdf_url": "",
+      "pdf_url": "https://mathpreprints.org/FZGQF.PQNNQ/v1.pdf",
       "versions": [
         {
           "orig_version": "v1",
@@ -235,7 +235,7 @@
           "earliest_utc_iso": "2026-12-31T04:50:43Z",
           "earliest_source": "GitHub",
           "date": "2026-12-31",
-          "pdf_url": "",
+          "pdf_url": "https://mathpreprints.org/FZGQF.PQNNQ/v1.pdf",
           "lean4": false,
           "lean4_status": "none",
           "lean4_url": "",
@@ -252,7 +252,7 @@
               "status": "LIVE",
               "url": "https://mathpreprints.org/FZGQF.PQNNQ/mv1/",
               "utc": "2026-12-31 04:59 UTC",
-              "has_pdf": false
+              "has_pdf": true
             },
             "github": {
               "present": true,
@@ -294,10 +294,26 @@
               "handle": "davegoel"
             }
           ],
-          "pdf_sha256": "",
-          "pdf_bytes": 0,
+          "pdf_sha256": "376a1d64ed00866c66ded9cc40417b43a83247589cd2078cc87478ea568e6499",
+          "pdf_bytes": 999639,
           "proofs": {
-            "has_proofs": false
+            "has_proofs": true,
+            "sha256sums_url": "https://mathpreprints.org/FZGQF.PQNNQ/proofs/v1/SHA256SUMS.txt",
+            "tsr_url": "https://mathpreprints.org/FZGQF.PQNNQ/proofs/v1/boltzmann_h_theorem_kac_particles_v1.pdf.tsr",
+            "tsr_sums_url": "https://mathpreprints.org/FZGQF.PQNNQ/proofs/v1/SHA256SUMS.txt.tsr",
+            "ots_url": "https://mathpreprints.org/FZGQF.PQNNQ/proofs/v1/boltzmann_h_theorem_kac_particles_v1.pdf.ots",
+            "ots_sums_url": "https://mathpreprints.org/FZGQF.PQNNQ/proofs/v1/SHA256SUMS.txt.ots",
+            "proof_doc_url": "https://mathpreprints.org/FZGQF.PQNNQ/proofs/v1/TIMESTAMP_PROOF.md",
+            "github_timestamps_url": "https://github.com/david44hello/paper_boltzmann_h_theorem_kac_particles/tree/main/timestamps/v1",
+            "files": [
+              "SHA256SUMS.txt",
+              "SHA256SUMS.txt.ots",
+              "SHA256SUMS.txt.tsr",
+              "TIMESTAMP_PROOF.md",
+              "TIMESTAMP_PROOF.txt",
+              "boltzmann_h_theorem_kac_particles_v1.pdf.ots",
+              "boltzmann_h_theorem_kac_particles_v1.pdf.tsr"
+            ]
           }
         }
       ],
@@ -305,7 +321,8 @@
         "master": {
           "version": "MV1",
           "url": "https://mathfolio.org/FZGQF.PQNNQ",
-          "status": "Master"
+          "status": "Master",
+          "pdf_url": "https://mathpreprints.org/FZGQF.PQNNQ/v1.pdf"
         },
         "zenodo": {
           "version": "MV1",
@@ -22668,7 +22685,7 @@
           "zenodo_url": "https://zenodo.org/records/25725111",
           "github_tag": "v1",
           "github_tag_url": "https://github.com/david44hello/paper_pair_overlaps_random_illumination/tree/v1",
-          "hexagon_status": "QUEUED",
+          "hexagon_status": "MODERATION",
           "palomar_id": "",
           "platforms": {
             "mathfolio": {
@@ -22696,7 +22713,7 @@
             },
             "hexagon": {
               "present": false,
-              "status": "QUEUED",
+              "status": "MODERATION",
               "url": "",
               "id": "",
               "version": "",
@@ -22833,7 +22850,7 @@
           "zenodo_url": "https://zenodo.org/records/25725086",
           "github_tag": "v1",
           "github_tag_url": "https://github.com/david44hello/paper_illumination_volume_bound_simplices/tree/v1",
-          "hexagon_status": "MODERATION",
+          "hexagon_status": "LIVE",
           "palomar_id": "",
           "platforms": {
             "mathfolio": {
@@ -22860,12 +22877,12 @@
               "utc": "2026-12-28 18:20 UTC"
             },
             "hexagon": {
-              "present": false,
-              "status": "MODERATION",
-              "url": "",
-              "id": "",
+              "present": true,
+              "status": "LIVE",
+              "url": "https://hexagonmath.org/2612.12948",
+              "id": "2612.12948",
               "version": "",
-              "utc": ""
+              "utc": "2026-12-31 04:38 UTC"
             },
             "palomar": {
               "present": false,
@@ -22928,10 +22945,10 @@
           "status": "Live (MV1)"
         },
         "hexagon": {
-          "id": "",
-          "version": "",
-          "url": "",
-          "status": "Not on Hexagon"
+          "id": "2612.12948",
+          "version": "MV1",
+          "url": "https://hexagonmath.org/2612.12948",
+          "status": "Live (MV1)"
         },
         "palomar": {
           "id": "",
