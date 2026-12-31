@@ -1,7 +1,7 @@
 {
   "site_name": "MathPreprints",
   "domain": "mathpreprints.org",
-  "generated_utc": "2026-12-31T15:42:43Z",
+  "generated_utc": "2026-12-31T15:51:20Z",
   "users": [
     {
       "username": "davegoel",
@@ -53664,17 +53664,105 @@
         }
       ],
       "orcid": "0009-0008-7568-1943",
-      "title": "Specht's (1965) Zero-Location Problem Solved for Hermite and Laguerre Polynomials",
-      "abstract": "We resolve Wilhelm Specht's 1965 general (r,s) zero-location problem for Hermite and Laguerre polynomial expansions, establishing a uniform bounded disk for arbitrary fixed sparsity s ≥ 1 and arbitrary complex coefficients that complements all prior single-term strip bounds. Specifically, let {e_ℓ}_{ℓ ≥ 0} be any sequence of real polynomials with deg e_ℓ = ℓ satisfying a second-order Sturm–Liouville differential equation T e_ℓ = -λ_ℓ e_ℓ, where T = A(z) d²/dz² + B_1(z) d/dz has real polynomial coefficients, A(x) > 0 on some nonempty real interval, and the eigenvalues 0 ≤ λ_0 < λ_1 < … → ∞ have a uniform positive spectral gap inf_ℓ (λ_{ℓ+1} - λ_ℓ) > 0. We prove, without computing individual polynomial asymptotics, that for fixed D ≥ 1, B ≥ 0, and s ≥ 0, there exists a finite radius R such that every monic polynomial p of degree 1 ≤ r ≤ D with all roots in |z| ≤ B, perturbed by at most s higher basis polynomials with arbitrary complex coefficients, retains at least r zeros in |z| < R counted with multiplicity. This settles the (r,s) bounded-disk problem for Hermite polynomials H_ℓ and generalized Laguerre polynomials L_ℓ^(α) (α > -1) for all r, s ≥ 1, explains conceptually why these bases escape Schmeisser's 1972 s = 2 counterexample for general real-rooted systems, and provides a new unified, asymptotics-free proof of Schmeisser's 1967/1972 bounded-disk theorem for Jacobi polynomials P_ℓ^(α,β) (α, β > -1). For sparse Hermite perturbations, we also establish a real-center localization theorem: if p has at least j zeros in |z - x| ≤ R_0 (x ∈ ℝ), then p(z) + Σ_{a=1}^t c_a H_{n_a}(z) (t ≤ s) retains at least j zeros in |z - x| < R_1 for every R_1 > R_0 once n_1 is sufficiently large, uniformly over fixed (D, B, s, x, R_0, R_1).",
+      "title": "Specht's (1965) Hermite Strip Problem Is Fully Resolved",
+      "abstract": "Take a polynomial P of degree r and add to it s Hermite polynomials of higher degrees, with arbitrary complex coefficients. In 1965 Wilhelm Specht asked whether at least r zeros of the sum always lie in a horizontal strip around the real axis whose width depends only on P and s. We prove that the answer is yes. At least r zeros even lie in a disk around 0, with an explicit radius that grows linearly in s. As s → ∞, the smallest half-width of the strip and the smallest radius of the disk, divided by s, converge, and we find both limits for every P. For P(z) = 1 + 2z they are 1/4 and 1/2. For added powers of z, Montel asked for the best radius in 1923, and we find how it grows with s. The disk exists for the Laguerre polynomials, too, and for the Jacobi polynomials, where it is due to Schmeisser, we obtain a new proof.",
       "category": "Mathematics",
       "discipline": "Mathematics",
-      "latest_version": "MV2",
-      "version_count": 2,
+      "latest_version": "MV3",
+      "version_count": 3,
       "first_date": "2026-12-25T11:15:13Z",
-      "latest_date": "2026-12-25T19:52:30Z",
+      "latest_date": "2026-12-31T15:47:02Z",
       "published_date": "2026-12-25",
-      "pdf_url": "https://mathpreprints.org/RNDMK.BTBCT/v2.pdf",
+      "pdf_url": "https://mathpreprints.org/RNDMK.BTBCT/v3.pdf",
       "versions": [
+        {
+          "orig_version": "v3",
+          "version": "MV3",
+          "earliest_utc": "2026-12-31 15:47 UTC",
+          "earliest_utc_iso": "2026-12-31T15:47:02Z",
+          "earliest_source": "GitHub",
+          "date": "2026-12-31",
+          "pdf_url": "https://mathpreprints.org/RNDMK.BTBCT/v3.pdf",
+          "lean4": true,
+          "lean4_status": "partial",
+          "lean4_url": "https://github.com/david44hello/paper_specht_bounded_disk/tree/v3",
+          "note": "",
+          "zenodo_record_id": "25838160",
+          "zenodo_url": "https://zenodo.org/records/25838160",
+          "github_tag": "v3",
+          "github_tag_url": "https://github.com/david44hello/paper_specht_bounded_disk/tree/v3",
+          "hexagon_status": "QUEUED",
+          "palomar_id": "",
+          "platforms": {
+            "mathfolio": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://mathpreprints.org/RNDMK.BTBCT/mv3/",
+              "utc": "2026-12-31 15:50 UTC",
+              "has_pdf": true
+            },
+            "github": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://github.com/david44hello/paper_specht_bounded_disk/tree/v3",
+              "tag": "v3",
+              "utc": "2026-12-31 15:47 UTC"
+            },
+            "zenodo": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://zenodo.org/records/25838160",
+              "record_id": "25838160",
+              "doi": "10.5281/zenodo.25838160",
+              "version": "v3",
+              "utc": "2026-12-31 15:50 UTC"
+            },
+            "hexagon": {
+              "present": false,
+              "status": "QUEUED",
+              "url": "https://hexagonmath.org/2612.08014",
+              "id": "2612.08014",
+              "version": "",
+              "utc": ""
+            },
+            "palomar": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "utc": ""
+            }
+          },
+          "version_slug": "mv3",
+          "authors": [
+            {
+              "name": "Dave Goel",
+              "orcid": "0009-0008-7568-1943",
+              "handle": "davegoel"
+            }
+          ],
+          "pdf_sha256": "f782e3ac6455a1d3b16fefabc48d788c915113646fb3e8bf75e4b1b6fbe9216a",
+          "pdf_bytes": 1458870,
+          "proofs": {
+            "has_proofs": true,
+            "sha256sums_url": "https://mathpreprints.org/RNDMK.BTBCT/proofs/v3/SHA256SUMS.txt",
+            "tsr_url": "https://mathpreprints.org/RNDMK.BTBCT/proofs/v3/specht_bounded_disk_v3.pdf.tsr",
+            "tsr_sums_url": "https://mathpreprints.org/RNDMK.BTBCT/proofs/v3/SHA256SUMS.txt.tsr",
+            "ots_url": "https://mathpreprints.org/RNDMK.BTBCT/proofs/v3/specht_bounded_disk_v3.pdf.ots",
+            "ots_sums_url": "https://mathpreprints.org/RNDMK.BTBCT/proofs/v3/SHA256SUMS.txt.ots",
+            "proof_doc_url": "https://mathpreprints.org/RNDMK.BTBCT/proofs/v3/TIMESTAMP_PROOF.md",
+            "github_timestamps_url": "https://github.com/david44hello/paper_specht_bounded_disk/tree/main/timestamps/v3",
+            "files": [
+              "SHA256SUMS.txt",
+              "SHA256SUMS.txt.ots",
+              "SHA256SUMS.txt.tsr",
+              "TIMESTAMP_PROOF.md",
+              "TIMESTAMP_PROOF.txt",
+              "specht_bounded_disk_v3.pdf.ots",
+              "specht_bounded_disk_v3.pdf.tsr"
+            ]
+          }
+        },
         {
           "orig_version": "v2",
           "version": "MV2",
@@ -53682,9 +53770,9 @@
           "earliest_utc_iso": "2026-12-25T19:52:30Z",
           "earliest_source": "GitHub",
           "date": "2026-12-25",
-          "pdf_url": "https://mathpreprints.org/RNDMK.BTBCT/v2.pdf",
+          "pdf_url": "https://zenodo.org/records/25639620/files/specht_bounded_disk_v2.pdf",
           "lean4": true,
-          "lean4_status": "verified",
+          "lean4_status": "partial",
           "lean4_url": "https://github.com/david44hello/paper_specht_bounded_disk/tree/v2",
           "note": "",
           "zenodo_record_id": "25639620",
@@ -53770,7 +53858,7 @@
           "earliest_utc_iso": "2026-12-25T11:15:13Z",
           "earliest_source": "GitHub",
           "date": "2026-12-25",
-          "pdf_url": "https://zenodo.org/records/25627841/files/specht_bounded_disk_v1.pdf",
+          "pdf_url": "https://mathpreprints.org/RNDMK.BTBCT/v1.pdf",
           "lean4": false,
           "lean4_status": "none",
           "lean4_url": "",
@@ -53854,24 +53942,24 @@
       ],
       "mirrors": {
         "master": {
-          "version": "MV2",
+          "version": "MV3",
           "url": "https://mathfolio.org/RNDMK.BTBCT",
           "status": "Master",
-          "pdf_url": "https://mathpreprints.org/RNDMK.BTBCT/v2.pdf"
+          "pdf_url": "https://mathpreprints.org/RNDMK.BTBCT/v3.pdf"
         },
         "zenodo": {
-          "version": "MV2",
+          "version": "MV3",
           "doi": "10.5281/zenodo.25627840",
-          "record_id": "25639620",
+          "record_id": "25838160",
           "url": "https://doi.org/10.5281/zenodo.25627840",
-          "status": "Live (MV2)"
+          "status": "Live (MV3)"
         },
         "github": {
           "repo": "david44hello/paper_specht_bounded_disk",
-          "version": "MV2",
-          "tag": "v2",
+          "version": "MV3",
+          "tag": "v3",
           "url": "https://github.com/david44hello/paper_specht_bounded_disk",
-          "status": "Live (MV2)"
+          "status": "Live (MV3)"
         },
         "hexagon": {
           "id": "2612.08014",
@@ -53890,16 +53978,16 @@
           "status": ""
         },
         "lean4": {
-          "status": "VERIFIED",
-          "verified": true,
-          "label": "Lean 4",
-          "summary": "Lean 4 verified (7 checked statements)",
+          "status": "PARTIAL",
+          "verified": false,
+          "label": "Lean 4 (partial)",
+          "summary": "Partial Lean 4 companion (selected steps; see paper footnote)",
           "url": "https://github.com/david44hello/paper_specht_bounded_disk"
         },
         "lean": {
-          "status": "VERIFIED",
-          "verified": true,
-          "label": "Lean 4 verified (7 checked statements)",
+          "status": "PARTIAL",
+          "verified": false,
+          "label": "Partial Lean 4 companion (selected steps; see paper footnote)",
           "url": "https://github.com/david44hello/paper_specht_bounded_disk"
         }
       }
