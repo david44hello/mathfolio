@@ -1,7 +1,7 @@
 {
   "site_name": "MathPreprints",
   "domain": "mathpreprints.org",
-  "generated_utc": "2026-12-31T08:23:25Z",
+  "generated_utc": "2026-12-31T08:50:05Z",
   "users": [
     {
       "username": "davegoel",
@@ -9,7 +9,7 @@
       "orcid": "0009-0008-7568-1943",
       "affiliation": "Independent",
       "hosting_mode": "hosted",
-      "paper_count": 708,
+      "paper_count": 709,
       "profile_path": "/u/davegoel/",
       "scholar_url": "https://scholar.google.com/citations?user=9O2t-MoAAAAJ",
       "arxiv_url": "https://arxiv.org/a/goel_d_2.html",
@@ -37,8 +37,173 @@
       "external_works": []
     }
   ],
-  "paper_count": 708,
+  "paper_count": 709,
   "papers": [
+    {
+      "master_id": "TWDBM.QQJFT",
+      "user": "davegoel",
+      "lifecycle_state": "ACTIVE",
+      "author": "Dave Goel",
+      "authors": [
+        {
+          "name": "Dave Goel",
+          "orcid": "0009-0008-7568-1943",
+          "handle": "davegoel"
+        }
+      ],
+      "orcid": "0009-0008-7568-1943",
+      "title": "The List Edge Colouring Conjecture Holds Under 3-List Crossing and Cycle Conditions",
+      "abstract": "The List Edge Colouring Conjecture asks whether every finite loopless multigraph with an ordinary k-edge colouring admits a proper edge colouring from arbitrary fixed lists of k colours on its edges. For k = 3, an ordinary 3-edge colouring is equivalent to a matching M whose complement F consists of paths, isolated vertices, and even cycles. Directing each path and cycle of F, we mark an edge of M when its list agrees with the departing F-list at an end of degree three; an end of an unmarked matching edge is called good if at most one incident colour of F lies in its list. We prove that when the crossing graph of internal marks in every component of F is a disjoint union of cliques and the mixed multigraph Q of external marks (oriented from regular end to list-agreement end, undirected if both ends agree) has no traversable cycle, there is a proper list colouring in which every unmarked matching end is good, with no further list restrictions. Both hypotheses are sharp for class-wide simultaneous goodness among hereditary crossing classes and subgraph-closed mixed external classes, respectively, although the full List Edge Colouring Conjecture remains open. Allowing Q to be a pseudoforest with traversable cycles, we give an exact obstruction criterion on a cycle and prove proper list colourability under nonseparation of cycle link vertices (with internal marked crossing cliques retained off the cycles) when either (i) every unmarked edge with a critical end on a cycle stays inside its open arc and forms crossing cliques with the internal marks there, or (ii) Q is a spanning directed cycle of arrows and each open arc's family of internal marks and internal critical unmarked edges has crossing degree at most one (with arbitrary lists and unrestricted unmarked contacts between arcs and components). We extend these single-crossing results to pseudoforests whose traversable cycles consist of arrows (under acyclicity of interpart contacts and tree-side regularity, or via single-contact tree transfers, unrestricted attachments at one component per cycle keeping all tree ends good, and path rerouting for arbitrarily many contacts in a leaf), alongside sharp cubic...",
+      "category": "Mathematics",
+      "discipline": "Mathematics",
+      "latest_version": "MV1",
+      "version_count": 1,
+      "first_date": "2026-12-31T08:41:27Z",
+      "latest_date": "2026-12-31T08:41:27Z",
+      "published_date": "2026-12-31",
+      "pdf_url": "https://mathpreprints.org/TWDBM.QQJFT/v1.pdf",
+      "versions": [
+        {
+          "orig_version": "v1",
+          "version": "MV1",
+          "earliest_utc": "2026-12-31 08:41 UTC",
+          "earliest_utc_iso": "2026-12-31T08:41:27Z",
+          "earliest_source": "GitHub",
+          "date": "2026-12-31",
+          "pdf_url": "https://mathpreprints.org/TWDBM.QQJFT/v1.pdf",
+          "lean4": false,
+          "lean4_status": "none",
+          "lean4_url": "",
+          "note": "",
+          "zenodo_record_id": "25821582",
+          "zenodo_url": "https://zenodo.org/records/25821582",
+          "github_tag": "v1",
+          "github_tag_url": "https://github.com/david44hello/paper_three_list_edge_colouring_crossings_cycles/tree/v1",
+          "hexagon_status": "NONE",
+          "palomar_id": "",
+          "platforms": {
+            "mathfolio": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://mathpreprints.org/TWDBM.QQJFT/mv1/",
+              "utc": "2026-12-31 08:47 UTC",
+              "has_pdf": true
+            },
+            "github": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://github.com/david44hello/paper_three_list_edge_colouring_crossings_cycles/tree/v1",
+              "tag": "v1",
+              "utc": "2026-12-31 08:41 UTC"
+            },
+            "zenodo": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://zenodo.org/records/25821582",
+              "record_id": "25821582",
+              "doi": "10.5281/zenodo.25821582",
+              "version": "v1",
+              "utc": "2026-12-31 08:45 UTC"
+            },
+            "hexagon": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "version": "",
+              "utc": ""
+            },
+            "palomar": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "utc": ""
+            }
+          },
+          "version_slug": "mv1",
+          "authors": [
+            {
+              "name": "Dave Goel",
+              "orcid": "0009-0008-7568-1943",
+              "handle": "davegoel"
+            }
+          ],
+          "pdf_sha256": "25bb1abd0422f845534f22f0cb9c440b05566bd8431fccb5cd0a241a8a86a482",
+          "pdf_bytes": 860861,
+          "proofs": {
+            "has_proofs": true,
+            "sha256sums_url": "https://mathpreprints.org/TWDBM.QQJFT/proofs/v1/SHA256SUMS.txt",
+            "tsr_url": "https://mathpreprints.org/TWDBM.QQJFT/proofs/v1/three_list_edge_colouring_crossings_cycles_v1.pdf.tsr",
+            "tsr_sums_url": "https://mathpreprints.org/TWDBM.QQJFT/proofs/v1/SHA256SUMS.txt.tsr",
+            "ots_url": "https://mathpreprints.org/TWDBM.QQJFT/proofs/v1/three_list_edge_colouring_crossings_cycles_v1.pdf.ots",
+            "ots_sums_url": "https://mathpreprints.org/TWDBM.QQJFT/proofs/v1/SHA256SUMS.txt.ots",
+            "proof_doc_url": "https://mathpreprints.org/TWDBM.QQJFT/proofs/v1/TIMESTAMP_PROOF.md",
+            "github_timestamps_url": "https://github.com/david44hello/paper_three_list_edge_colouring_crossings_cycles/tree/main/timestamps/v1",
+            "files": [
+              "SHA256SUMS.txt",
+              "SHA256SUMS.txt.ots",
+              "SHA256SUMS.txt.tsr",
+              "TIMESTAMP_PROOF.md",
+              "TIMESTAMP_PROOF.txt",
+              "three_list_edge_colouring_crossings_cycles_v1.pdf.ots",
+              "three_list_edge_colouring_crossings_cycles_v1.pdf.tsr"
+            ]
+          }
+        }
+      ],
+      "mirrors": {
+        "master": {
+          "version": "MV1",
+          "url": "https://mathfolio.org/TWDBM.QQJFT",
+          "status": "Master",
+          "pdf_url": "https://mathpreprints.org/TWDBM.QQJFT/v1.pdf"
+        },
+        "zenodo": {
+          "version": "MV1",
+          "doi": "10.5281/zenodo.25821581",
+          "record_id": "25821582",
+          "url": "https://doi.org/10.5281/zenodo.25821581",
+          "status": "Live (MV1)"
+        },
+        "github": {
+          "repo": "david44hello/paper_three_list_edge_colouring_crossings_cycles",
+          "version": "MV1",
+          "tag": "v1",
+          "url": "https://github.com/david44hello/paper_three_list_edge_colouring_crossings_cycles",
+          "status": "Live (MV1)"
+        },
+        "hexagon": {
+          "id": "",
+          "version": "",
+          "url": "",
+          "status": "Not on Hexagon"
+        },
+        "palomar": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "arxiv": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "lean4": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "summary": "",
+          "url": ""
+        },
+        "lean": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "url": ""
+        }
+      }
+    },
     {
       "master_id": "HGHCL.XGKPX",
       "user": "davegoel",
@@ -19142,7 +19307,7 @@
           "zenodo_url": "https://zenodo.org/records/25735301",
           "github_tag": "v1",
           "github_tag_url": "https://github.com/david44hello/paper_palindromic-van-der-waerden-3-30-threshold/tree/v1",
-          "hexagon_status": "QUEUED",
+          "hexagon_status": "LIVE",
           "palomar_id": "",
           "platforms": {
             "mathfolio": {
@@ -19169,12 +19334,12 @@
               "utc": "2026-12-29 09:05 UTC"
             },
             "hexagon": {
-              "present": false,
-              "status": "QUEUED",
-              "url": "",
-              "id": "",
+              "present": true,
+              "status": "LIVE",
+              "url": "https://hexagonmath.org/2612.13129",
+              "id": "2612.13129",
               "version": "",
-              "utc": ""
+              "utc": "2026-12-31 08:23 UTC"
             },
             "palomar": {
               "present": false,
@@ -19237,10 +19402,10 @@
           "status": "Live (MV1)"
         },
         "hexagon": {
-          "id": "",
-          "version": "",
-          "url": "",
-          "status": "Not on Hexagon"
+          "id": "2612.13129",
+          "version": "MV1",
+          "url": "https://hexagonmath.org/2612.13129",
+          "status": "Live (MV1)"
         },
         "palomar": {
           "id": "",
@@ -26787,7 +26952,7 @@
           "zenodo_url": "https://zenodo.org/records/25746341",
           "github_tag": "v2",
           "github_tag_url": "https://github.com/david44hello/paper_schur-van-der-waerden-13-14/tree/v2",
-          "hexagon_status": "MODERATION",
+          "hexagon_status": "LIVE",
           "palomar_id": "",
           "platforms": {
             "mathfolio": {
@@ -26814,12 +26979,12 @@
               "utc": "2026-12-29 08:46 UTC"
             },
             "hexagon": {
-              "present": false,
-              "status": "MODERATION",
-              "url": "",
-              "id": "",
+              "present": true,
+              "status": "LIVE",
+              "url": "https://hexagonmath.org/2612.13098",
+              "id": "2612.13098",
               "version": "",
-              "utc": ""
+              "utc": "2026-12-31 07:58 UTC"
             },
             "palomar": {
               "present": false,
@@ -26970,10 +27135,10 @@
           "status": "Live (MV2)"
         },
         "hexagon": {
-          "id": "",
-          "version": "",
-          "url": "",
-          "status": "Not on Hexagon"
+          "id": "2612.13098",
+          "version": "MV2",
+          "url": "https://hexagonmath.org/2612.13098",
+          "status": "Live (MV2)"
         },
         "palomar": {
           "id": "",
@@ -55385,7 +55550,7 @@
           "zenodo_url": "https://zenodo.org/records/25700544",
           "github_tag": "v4",
           "github_tag_url": "https://github.com/david44hello/paper_3d-ising-ordered-phase-mass-gap/tree/v4",
-          "hexagon_status": "QUEUED",
+          "hexagon_status": "MODERATION",
           "palomar_id": "",
           "platforms": {
             "mathfolio": {
@@ -55413,7 +55578,7 @@
             },
             "hexagon": {
               "present": false,
-              "status": "QUEUED",
+              "status": "MODERATION",
               "url": "",
               "id": "",
               "version": "",
