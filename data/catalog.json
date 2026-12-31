@@ -1,7 +1,7 @@
 {
   "site_name": "MathPreprints",
   "domain": "mathpreprints.org",
-  "generated_utc": "2026-12-31T15:16:48Z",
+  "generated_utc": "2026-12-31T15:21:26Z",
   "users": [
     {
       "username": "davegoel",
@@ -2693,16 +2693,104 @@
       ],
       "orcid": "0009-0008-7568-1943",
       "title": "Mischler and Mouhot's (2013) Hard-Sphere Entropic Relaxation Problem Is Solved",
-      "abstract": "Kac (1956) proposed to derive the relaxation of a gas to equilibrium from N particles that collide at random in pairs, with estimates uniform in N. For hard spheres the known bounds for the entropy that are uniform in N suppose chaos, and Mischler and Mouhot (2013) left uniform-in-N entropic relaxation for hard spheres without a Fisher-information bound as an open problem. We settle this problem without chaos or Fisher-information assumptions. Let the N particles begin with any symmetric density of finite entropy on the sphere of momentum 0 and energy 3N, with arbitrary correlations. Then the relative entropy per particle satisfies h(t) ≤ 2e^(−ct)h(0) for all t > 0 and N ≥ 2, where c > 0 depends only on the law of the collisions. This holds for hard spheres and, without angular cut-off, for all repulsive forces r^(−p) with p > 5. For N → ∞ we get H(f(t)) ≤ 2e^(−ct)H(f(0)) for every solution f of the homogeneous Boltzmann equation with mass and temperature 1, momentum 0, constant energy, and a finite relative entropy H that does not increase. Cercignani (1982) conjectured that H is at most a constant times the entropy production. For these gases this is false, but it is true in the mean over a fixed time, with one constant for all these solutions (for hard spheres and bounded angular kernels, and likewise without cut-off via the H-theorem with equality). The heat flow on the sphere shows that the entropy is at most a constant times its production, up to what is known about the fast particles. Along the evolution this knowledge is lost, because fast particles collide often and become slow. Without cut-off we look at them with a small error, and what it hides is bounded by the production. Mixtures are treated by linearity, and densities near the equilibrium by the spectral gap of Carlen, Carvalho and Loss (2020). For Kac's walk, where the velocities are numbers, the production D satisfies D ≥ c h^(1+1/(k−1)) for each k > 1, if the symmetric density is at most e^(KN) and the moment of order 2k is bounded, with c free of N. Einav (2011) asked for such a bound. This work was done with the assistance of AI tools under the author's supervision and steer; the author...",
+      "abstract": "Kac (1956) proposed to derive the relaxation of a gas to equilibrium from N particles that collide at random in pairs, with estimates uniform in N. For hard spheres the known bounds for the entropy that are uniform in N suppose chaos, and Mischler and Mouhot (2013) left uniform-in-N entropic relaxation for hard spheres without a Fisher-information bound as an open problem. We settle this problem without chaos or Fisher-information assumptions. Let the N particles begin with any symmetric density of finite entropy on the sphere of momentum 0 and energy 3N, with arbitrary correlations. Then the relative entropy per particle satisfies h(t) ≤ 2e^(−ct)h(0) for all t > 0 and N ≥ 2, where c > 0 depends only on the law of the collisions. This holds for hard spheres and, without angular cut-off, for all repulsive forces r^(−p) with p > 5. For N → ∞ we get H(f(t)) ≤ 2e^(−ct)H(f(0)) for every solution f of the homogeneous Boltzmann equation with mass and temperature 1, momentum 0, constant energy, and a finite relative entropy H that does not increase. Cercignani (1982) conjectured that H is at most a constant times the entropy production. For these gases this is false, but it is true in the mean over a fixed time, with one constant for all these solutions (for hard spheres and bounded angular kernels, and likewise without cut-off via the H-theorem with equality). The heat flow on the sphere shows that the entropy is at most a constant times its production, up to what is known about the fast particles. Along the evolution this knowledge is lost, because fast particles collide often and become slow. Without cut-off we look at them with a small error, and what it hides is bounded by the production. Mixtures are treated by linearity, and densities near the equilibrium by the spectral gap of Carlen, Carvalho and Loss (2020). For Kac's walk, where the velocities are numbers, the production D satisfies D ≥ c h^(1+1/(k−1)) for each k > 1, if the symmetric density is at most e^(KN) and the moment of order 2k is bounded, with c free of N. Einav (2011) asked for such a bound. Lean source link (when available):...",
       "category": "Mathematics",
       "discipline": "Mathematics",
-      "latest_version": "MV1",
-      "version_count": 1,
+      "latest_version": "MV2",
+      "version_count": 2,
       "first_date": "2026-12-31T04:23:01Z",
-      "latest_date": "2026-12-31T04:23:01Z",
+      "latest_date": "2026-12-31T15:16:51Z",
       "published_date": "2026-12-31",
-      "pdf_url": "https://mathpreprints.org/KBMTH.RMJSJ/v1.pdf",
+      "pdf_url": "https://mathpreprints.org/KBMTH.RMJSJ/v2.pdf",
       "versions": [
+        {
+          "orig_version": "v2",
+          "version": "MV2",
+          "earliest_utc": "2026-12-31 15:16 UTC",
+          "earliest_utc_iso": "2026-12-31T15:16:51Z",
+          "earliest_source": "GitHub",
+          "date": "2026-12-31",
+          "pdf_url": "https://mathpreprints.org/KBMTH.RMJSJ/v2.pdf",
+          "lean4": false,
+          "lean4_status": "none",
+          "lean4_url": "",
+          "note": "",
+          "zenodo_record_id": "25837864",
+          "zenodo_url": "https://zenodo.org/records/25837864",
+          "github_tag": "v2",
+          "github_tag_url": "https://github.com/david44hello/paper_kac_exponential_relaxation_without_chaos/tree/v2",
+          "hexagon_status": "NONE",
+          "palomar_id": "",
+          "platforms": {
+            "mathfolio": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://mathpreprints.org/KBMTH.RMJSJ/mv2/",
+              "utc": "2026-12-31 15:20 UTC",
+              "has_pdf": true
+            },
+            "github": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://github.com/david44hello/paper_kac_exponential_relaxation_without_chaos/tree/v2",
+              "tag": "v2",
+              "utc": "2026-12-31 15:16 UTC"
+            },
+            "zenodo": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://zenodo.org/records/25837864",
+              "record_id": "25837864",
+              "doi": "10.5281/zenodo.25837864",
+              "version": "v2",
+              "utc": "2026-12-31 15:20 UTC"
+            },
+            "hexagon": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "version": "",
+              "utc": ""
+            },
+            "palomar": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "utc": ""
+            }
+          },
+          "version_slug": "mv2",
+          "authors": [
+            {
+              "name": "Dave Goel",
+              "orcid": "0009-0008-7568-1943",
+              "handle": "davegoel"
+            }
+          ],
+          "pdf_sha256": "fe6a43be43de70a8b9f063043dd8eebac987c682c9e19000954adbbf9312c244",
+          "pdf_bytes": 973078,
+          "proofs": {
+            "has_proofs": true,
+            "sha256sums_url": "https://mathpreprints.org/KBMTH.RMJSJ/proofs/v2/SHA256SUMS.txt",
+            "tsr_url": "https://mathpreprints.org/KBMTH.RMJSJ/proofs/v2/kac_exponential_relaxation_without_chaos_v2.pdf.tsr",
+            "tsr_sums_url": "https://mathpreprints.org/KBMTH.RMJSJ/proofs/v2/SHA256SUMS.txt.tsr",
+            "ots_url": "https://mathpreprints.org/KBMTH.RMJSJ/proofs/v2/kac_exponential_relaxation_without_chaos_v2.pdf.ots",
+            "ots_sums_url": "https://mathpreprints.org/KBMTH.RMJSJ/proofs/v2/SHA256SUMS.txt.ots",
+            "proof_doc_url": "https://mathpreprints.org/KBMTH.RMJSJ/proofs/v2/TIMESTAMP_PROOF.md",
+            "github_timestamps_url": "https://github.com/david44hello/paper_kac_exponential_relaxation_without_chaos/tree/main/timestamps/v2",
+            "files": [
+              "SHA256SUMS.txt",
+              "SHA256SUMS.txt.ots",
+              "SHA256SUMS.txt.tsr",
+              "TIMESTAMP_PROOF.md",
+              "TIMESTAMP_PROOF.txt",
+              "kac_exponential_relaxation_without_chaos_v2.pdf.ots",
+              "kac_exponential_relaxation_without_chaos_v2.pdf.tsr"
+            ]
+          }
+        },
         {
           "orig_version": "v1",
           "version": "MV1",
@@ -2794,24 +2882,24 @@
       ],
       "mirrors": {
         "master": {
-          "version": "MV1",
+          "version": "MV2",
           "url": "https://mathfolio.org/KBMTH.RMJSJ",
           "status": "Master",
-          "pdf_url": "https://mathpreprints.org/KBMTH.RMJSJ/v1.pdf"
+          "pdf_url": "https://mathpreprints.org/KBMTH.RMJSJ/v2.pdf"
         },
         "zenodo": {
-          "version": "MV1",
+          "version": "MV2",
           "doi": "10.5281/zenodo.25821218",
-          "record_id": "25821219",
+          "record_id": "25837864",
           "url": "https://doi.org/10.5281/zenodo.25821218",
-          "status": "Live (MV1)"
+          "status": "Live (MV2)"
         },
         "github": {
           "repo": "david44hello/paper_kac_exponential_relaxation_without_chaos",
-          "version": "MV1",
-          "tag": "v1",
+          "version": "MV2",
+          "tag": "v2",
           "url": "https://github.com/david44hello/paper_kac_exponential_relaxation_without_chaos",
-          "status": "Live (MV1)"
+          "status": "Live (MV2)"
         },
         "hexagon": {
           "id": "",
@@ -4781,13 +4869,13 @@
           "pdf_url": "https://mathpreprints.org/VRCHH.LDBNV/v1.pdf",
           "lean4": true,
           "lean4_status": "partial",
-          "lean4_url": "https://github.com/david44hello/paper_marked_length_spectrum_finiteness/tree/v1",
+          "lean4_url": "https://github.com/david44hello/paper_marked_length_spectrum_finiteness/tree/main/lean",
           "note": "",
           "zenodo_record_id": "25810739",
           "zenodo_url": "https://zenodo.org/records/25810739",
           "github_tag": "v1",
           "github_tag_url": "https://github.com/david44hello/paper_marked_length_spectrum_finiteness/tree/v1",
-          "hexagon_status": "NONE",
+          "hexagon_status": "QUEUED",
           "palomar_id": "",
           "platforms": {
             "mathfolio": {
@@ -4815,7 +4903,7 @@
             },
             "hexagon": {
               "present": false,
-              "status": "NONE",
+              "status": "QUEUED",
               "url": "",
               "id": "",
               "version": "",
@@ -4902,13 +4990,13 @@
           "verified": false,
           "label": "Lean 4 (partial)",
           "summary": "Partial Lean 4 companion (selected steps; see paper footnote)",
-          "url": "https://github.com/david44hello/paper_marked_length_spectrum_finiteness"
+          "url": "https://github.com/david44hello/paper_marked_length_spectrum_finiteness/tree/main/lean"
         },
         "lean": {
           "status": "PARTIAL",
           "verified": false,
           "label": "Partial Lean 4 companion (selected steps; see paper footnote)",
-          "url": "https://github.com/david44hello/paper_marked_length_spectrum_finiteness"
+          "url": "https://github.com/david44hello/paper_marked_length_spectrum_finiteness/tree/main/lean"
         }
       }
     },
@@ -22939,7 +23027,7 @@
           "earliest_utc_iso": "2026-12-29T03:31:42Z",
           "earliest_source": "GitHub",
           "date": "2026-12-29",
-          "pdf_url": "https://mathpreprints.org/TTBHC.CHSHD/v1.pdf",
+          "pdf_url": "https://zenodo.org/records/25737079/files/uniformly_convex_flow_blowup_v1.pdf",
           "lean4": true,
           "lean4_status": "verified",
           "lean4_url": "https://github.com/david44hello/paper_uniformly_convex_flow_blowup/tree/v1",
