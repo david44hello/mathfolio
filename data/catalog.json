@@ -1,7 +1,7 @@
 {
   "site_name": "MathPreprints",
   "domain": "mathpreprints.org",
-  "generated_utc": "2026-12-31T16:36:20Z",
+  "generated_utc": "2026-12-31T17:08:07Z",
   "users": [
     {
       "username": "davegoel",
@@ -9,7 +9,7 @@
       "orcid": "0009-0008-7568-1943",
       "affiliation": "Independent",
       "hosting_mode": "hosted",
-      "paper_count": 722,
+      "paper_count": 723,
       "profile_path": "/u/davegoel/",
       "scholar_url": "https://scholar.google.com/citations?user=9O2t-MoAAAAJ",
       "arxiv_url": "https://arxiv.org/a/goel_d_2.html",
@@ -37,8 +37,173 @@
       "external_works": []
     }
   ],
-  "paper_count": 722,
+  "paper_count": 723,
   "papers": [
+    {
+      "master_id": "KJGLT.RWLRQ",
+      "user": "davegoel",
+      "lifecycle_state": "ACTIVE",
+      "author": "Dave Goel",
+      "authors": [
+        {
+          "name": "Dave Goel",
+          "orcid": "0009-0008-7568-1943",
+          "handle": "davegoel"
+        }
+      ],
+      "orcid": "0009-0008-7568-1943",
+      "title": "Arbitrary-Width and Norm-Free Cases of Carlsson's (1986) Rank Conjecture Hold",
+      "abstract": "Let p be an odd prime, let h ≥ 4, and let E = (ℤ/p)^h act freely on a connected nonempty finite E-CW complex X with ordinary cohomology M = H^*(X;k) over k = F̄_p. Carlsson's (1986) rank conjecture predicts that dim_k M ≥ 2^h. Under ordinary cohomological Borel vanishing d₂ = ⋯ = dₙ = 0 for an odd integer n > 0, set d₀ = (n+1)/2, let r be the height of the projected transgression polynomials of degree pd₀ on U = (Mⁿ)^E, and let A ≤ B be the smaller and global maxima over degrees j of the cyclic norm ranks bⱼ = max_(u ∈ k^h) rank((∑_(i=1)^h uᵢ(gᵢ−1))^(p−1)|_(M^j)) in the two parities. Prior Chow-obstruction methods gave uniform-in-p width bounds only up to width 5n, capped homology-support codimensions only at c ≤ B, and required degree thresholds depending on B and Porteous constants. We introduce a non-constant-rank Sylvester–Schubert obstruction on arbitrary (possibly singular or reducible) quasi-projective degeneracy schemes—which we call the Schubert minor sieve—using Grassmannian Schubert duality to kill all maximal minors of the associated Sylvester matrix simultaneously, with zero Porteous constants. Combining this sieve with iterated jump-locus towers, Evans–Griffith syzygy bounds, and bipartite parity alternation yields four advances: (1) jump-locus nonemptiness at every odd n ≥ 3 (p ∤ d₀) without Porteous constants, single-parity homology elimination for every odd p ≥ 3 and every odd n ≥ 1 (including n = 1 and p ∣ d₀) above an explicit height threshold, and a sharp prime-factor divisibility obstruction for arbitrary-gap towers with no bound on bⱼ (for odd n ≥ 3, p ∤ d₀, above the tower height threshold); (2) uniform-in-p and uniform-in-h height bounds and Carlsson's rank bound for every finite width W ≥ 4 (plus sparse L-block annihilation for arbitrary L), together with a completely norm-free Carlsson rank theorem for bounded generic homology dimension and spread ≤ Wn at a linear-in-W prime-factor threshold; (3) unconditionally for every odd n ≥ 1 (without p ∤ d₀), the syzygy half-bound codimension cap c ≤ min(B, ⌊(B+3)/2⌋) (and c ≤ ⌊(B+1)/2⌋ on nonlinear components), with the sharp top codimension (B+3)/2 for odd B ≥ 3 eliminated at linear-in-B...",
+      "category": "Mathematics",
+      "discipline": "Mathematics",
+      "latest_version": "MV1",
+      "version_count": 1,
+      "first_date": "2026-12-31T17:02:26Z",
+      "latest_date": "2026-12-31T17:02:26Z",
+      "published_date": "2026-12-31",
+      "pdf_url": "https://mathpreprints.org/KJGLT.RWLRQ/v1.pdf",
+      "versions": [
+        {
+          "orig_version": "v1",
+          "version": "MV1",
+          "earliest_utc": "2026-12-31 17:02 UTC",
+          "earliest_utc_iso": "2026-12-31T17:02:26Z",
+          "earliest_source": "GitHub",
+          "date": "2026-12-31",
+          "pdf_url": "https://mathpreprints.org/KJGLT.RWLRQ/v1.pdf",
+          "lean4": false,
+          "lean4_status": "none",
+          "lean4_url": "",
+          "note": "",
+          "zenodo_record_id": "25840840",
+          "zenodo_url": "https://zenodo.org/records/25840840",
+          "github_tag": "v1",
+          "github_tag_url": "https://github.com/david44hello/paper_carlsson_rank_conjecture_schubert_minor_sieve/tree/v1",
+          "hexagon_status": "NONE",
+          "palomar_id": "",
+          "platforms": {
+            "mathfolio": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://mathpreprints.org/KJGLT.RWLRQ/mv1/",
+              "utc": "2026-12-31 17:07 UTC",
+              "has_pdf": true
+            },
+            "github": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://github.com/david44hello/paper_carlsson_rank_conjecture_schubert_minor_sieve/tree/v1",
+              "tag": "v1",
+              "utc": "2026-12-31 17:02 UTC"
+            },
+            "zenodo": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://zenodo.org/records/25840840",
+              "record_id": "25840840",
+              "doi": "10.5281/zenodo.25840840",
+              "version": "v1",
+              "utc": "2026-12-31 17:05 UTC"
+            },
+            "hexagon": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "version": "",
+              "utc": ""
+            },
+            "palomar": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "utc": ""
+            }
+          },
+          "version_slug": "mv1",
+          "authors": [
+            {
+              "name": "Dave Goel",
+              "orcid": "0009-0008-7568-1943",
+              "handle": "davegoel"
+            }
+          ],
+          "pdf_sha256": "bf74c97cbbc455fca2fcca35b1d28be690f58bae8699927844e4af2ea485b8d8",
+          "pdf_bytes": 667257,
+          "proofs": {
+            "has_proofs": true,
+            "sha256sums_url": "https://mathpreprints.org/KJGLT.RWLRQ/proofs/v1/SHA256SUMS.txt",
+            "tsr_url": "https://mathpreprints.org/KJGLT.RWLRQ/proofs/v1/carlsson_rank_conjecture_schubert_minor_sieve_v1.pdf.tsr",
+            "tsr_sums_url": "https://mathpreprints.org/KJGLT.RWLRQ/proofs/v1/SHA256SUMS.txt.tsr",
+            "ots_url": "https://mathpreprints.org/KJGLT.RWLRQ/proofs/v1/carlsson_rank_conjecture_schubert_minor_sieve_v1.pdf.ots",
+            "ots_sums_url": "https://mathpreprints.org/KJGLT.RWLRQ/proofs/v1/SHA256SUMS.txt.ots",
+            "proof_doc_url": "https://mathpreprints.org/KJGLT.RWLRQ/proofs/v1/TIMESTAMP_PROOF.md",
+            "github_timestamps_url": "https://github.com/david44hello/paper_carlsson_rank_conjecture_schubert_minor_sieve/tree/main/timestamps/v1",
+            "files": [
+              "SHA256SUMS.txt",
+              "SHA256SUMS.txt.ots",
+              "SHA256SUMS.txt.tsr",
+              "TIMESTAMP_PROOF.md",
+              "TIMESTAMP_PROOF.txt",
+              "carlsson_rank_conjecture_schubert_minor_sieve_v1.pdf.ots",
+              "carlsson_rank_conjecture_schubert_minor_sieve_v1.pdf.tsr"
+            ]
+          }
+        }
+      ],
+      "mirrors": {
+        "master": {
+          "version": "MV1",
+          "url": "https://mathfolio.org/KJGLT.RWLRQ",
+          "status": "Master",
+          "pdf_url": "https://mathpreprints.org/KJGLT.RWLRQ/v1.pdf"
+        },
+        "zenodo": {
+          "version": "MV1",
+          "doi": "10.5281/zenodo.25840839",
+          "record_id": "25840840",
+          "url": "https://doi.org/10.5281/zenodo.25840839",
+          "status": "Live (MV1)"
+        },
+        "github": {
+          "repo": "david44hello/paper_carlsson_rank_conjecture_schubert_minor_sieve",
+          "version": "MV1",
+          "tag": "v1",
+          "url": "https://github.com/david44hello/paper_carlsson_rank_conjecture_schubert_minor_sieve",
+          "status": "Live (MV1)"
+        },
+        "hexagon": {
+          "id": "",
+          "version": "",
+          "url": "",
+          "status": "Not on Hexagon"
+        },
+        "palomar": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "arxiv": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "lean4": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "summary": "",
+          "url": ""
+        },
+        "lean": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "url": ""
+        }
+      }
+    },
     {
       "master_id": "RBCCS.RQBSD",
       "user": "davegoel",
