@@ -1,7 +1,7 @@
 {
   "site_name": "MathPreprints",
   "domain": "mathpreprints.org",
-  "generated_utc": "2026-12-31T16:31:12Z",
+  "generated_utc": "2026-12-31T16:36:20Z",
   "users": [
     {
       "username": "davegoel",
@@ -9,7 +9,7 @@
       "orcid": "0009-0008-7568-1943",
       "affiliation": "Independent",
       "hosting_mode": "hosted",
-      "paper_count": 721,
+      "paper_count": 722,
       "profile_path": "/u/davegoel/",
       "scholar_url": "https://scholar.google.com/citations?user=9O2t-MoAAAAJ",
       "arxiv_url": "https://arxiv.org/a/goel_d_2.html",
@@ -37,8 +37,173 @@
       "external_works": []
     }
   ],
-  "paper_count": 721,
+  "paper_count": 722,
   "papers": [
+    {
+      "master_id": "RBCCS.RQBSD",
+      "user": "davegoel",
+      "lifecycle_state": "ACTIVE",
+      "author": "Dave Goel",
+      "authors": [
+        {
+          "name": "Dave Goel",
+          "orcid": "0009-0008-7568-1943",
+          "handle": "davegoel"
+        }
+      ],
+      "orcid": "0009-0008-7568-1943",
+      "title": "Rousset's (2014) Maxwell Landau Modified Log-Sobolev Problem Is Solved",
+      "abstract": "We settle in full the open large-N modified logarithmic Sobolev inequality (MLSI) problem noted by Rousset (2014) for the three-dimensional N-particle Maxwell Landau system on the Boltzmann sphere, prove optimal L^(|γ|/2)-scaling static entropy-production inequalities for soft-potential and Coulomb Landau particle systems (−3 ≤ γ ≤ 0) and the nonlinear Landau equation without chaos, Fisher information, or entropy-cap dependence, and establish uniform-in-N polynomial entropic relaxation—reaching (1+t)^(−2/3) for physical 3D N-particle Coulomb Landau (γ = −3)—without chaos or Fisher information. All constants are constructive and free of compactness arguments. For Maxwell molecules (γ = 0), a Stiefel Hardy tower combining an exact quadratic identity, horizontal-lift coercivity, an ε-regularized spherical-divergence collinear Hardy inequality, and a three-sphere Stiefel Sobolev–Jensen bound yields h(F) ≤ C_abs D_(L,0)(F) for all N ≥ 6 and every probability density F on S_N (without symmetry, L^∞, moment, or chaos assumptions), giving unconditional exponential decay h(F(t)) ≤ exp(−c_abs t) h(F₀) and directly implying the optimal unconditional bound D_(L,γ)(F) ≥ c_γ N^(−|γ|/2)h(F) for all −3 ≤ γ ≤ 0 and N ≥ 6. For symmetric densities F on S_N with H(F) < ∞ (N ≥ 6, −3 ≤ γ ≤ 0), a randomized coin-flip split and a direct seven-particle logarithmic entropy bound yield L^(|γ|/2)-scaling static bounds, giving uniform-in-N stretched-exponential decay exp(−c_γ t^(2/(2+|γ|))) for −2 ≤ γ ≤ 0 (both for F₀ ≤ e^(KN) with E_(2,a_*)(F₀) < ∞ and for unbounded data with u_(2,a_*)(F₀)+E_(2,a_*)(F₀) < ∞, a_* = 1/2000) as well as a nonlinear Villani–Cercignani inequality improving prior Coulomb decay rates of Carrapatoso–Desvillettes–He (2017) under all-interval entropy dissipation and moment bounds. For very soft and Coulomb potentials (−3 ≤ γ < −2), a collision-invariant cutoff and one-step integration by parts propagate M₂ₖ(F(t)) linearly in time to M₇ at γ = −3 and globally to the sharp single-time barrier M₁₀ (matched by instantaneous right-derivative blowup of M₂ₖ for 2k > 10 under bounded M₂ₖ and D_(L,γ)), giving h(F(t)) ≤ Cₖ(1+K)(M₂ₖ(F₀)+h(F₀)+1)(1+t)^(−(2k−5)/3) for physical...",
+      "category": "Mathematics",
+      "discipline": "Mathematics",
+      "latest_version": "MV1",
+      "version_count": 1,
+      "first_date": "2026-12-31T16:31:55Z",
+      "latest_date": "2026-12-31T16:31:55Z",
+      "published_date": "2026-12-31",
+      "pdf_url": "https://mathpreprints.org/RBCCS.RQBSD/v1.pdf",
+      "versions": [
+        {
+          "orig_version": "v1",
+          "version": "MV1",
+          "earliest_utc": "2026-12-31 16:31 UTC",
+          "earliest_utc_iso": "2026-12-31T16:31:55Z",
+          "earliest_source": "GitHub",
+          "date": "2026-12-31",
+          "pdf_url": "https://mathpreprints.org/RBCCS.RQBSD/v1.pdf",
+          "lean4": false,
+          "lean4_status": "none",
+          "lean4_url": "",
+          "note": "",
+          "zenodo_record_id": "25839863",
+          "zenodo_url": "https://zenodo.org/records/25839863",
+          "github_tag": "v1",
+          "github_tag_url": "https://github.com/david44hello/paper_coulomb_maxwell_landau_relaxation/tree/v1",
+          "hexagon_status": "NONE",
+          "palomar_id": "",
+          "platforms": {
+            "mathfolio": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://mathpreprints.org/RBCCS.RQBSD/mv1/",
+              "utc": "2026-12-31 16:35 UTC",
+              "has_pdf": true
+            },
+            "github": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://github.com/david44hello/paper_coulomb_maxwell_landau_relaxation/tree/v1",
+              "tag": "v1",
+              "utc": "2026-12-31 16:31 UTC"
+            },
+            "zenodo": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://zenodo.org/records/25839863",
+              "record_id": "25839863",
+              "doi": "10.5281/zenodo.25839863",
+              "version": "v1",
+              "utc": "2026-12-31 16:35 UTC"
+            },
+            "hexagon": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "version": "",
+              "utc": ""
+            },
+            "palomar": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "utc": ""
+            }
+          },
+          "version_slug": "mv1",
+          "authors": [
+            {
+              "name": "Dave Goel",
+              "orcid": "0009-0008-7568-1943",
+              "handle": "davegoel"
+            }
+          ],
+          "pdf_sha256": "ea68f1710f487884ba61a84453636c239626c92deaf2afb7a5cabe12f9e0bb98",
+          "pdf_bytes": 870320,
+          "proofs": {
+            "has_proofs": true,
+            "sha256sums_url": "https://mathpreprints.org/RBCCS.RQBSD/proofs/v1/SHA256SUMS.txt",
+            "tsr_url": "https://mathpreprints.org/RBCCS.RQBSD/proofs/v1/coulomb_maxwell_landau_relaxation_v1.pdf.tsr",
+            "tsr_sums_url": "https://mathpreprints.org/RBCCS.RQBSD/proofs/v1/SHA256SUMS.txt.tsr",
+            "ots_url": "https://mathpreprints.org/RBCCS.RQBSD/proofs/v1/coulomb_maxwell_landau_relaxation_v1.pdf.ots",
+            "ots_sums_url": "https://mathpreprints.org/RBCCS.RQBSD/proofs/v1/SHA256SUMS.txt.ots",
+            "proof_doc_url": "https://mathpreprints.org/RBCCS.RQBSD/proofs/v1/TIMESTAMP_PROOF.md",
+            "github_timestamps_url": "https://github.com/david44hello/paper_coulomb_maxwell_landau_relaxation/tree/main/timestamps/v1",
+            "files": [
+              "SHA256SUMS.txt",
+              "SHA256SUMS.txt.ots",
+              "SHA256SUMS.txt.tsr",
+              "TIMESTAMP_PROOF.md",
+              "TIMESTAMP_PROOF.txt",
+              "coulomb_maxwell_landau_relaxation_v1.pdf.ots",
+              "coulomb_maxwell_landau_relaxation_v1.pdf.tsr"
+            ]
+          }
+        }
+      ],
+      "mirrors": {
+        "master": {
+          "version": "MV1",
+          "url": "https://mathfolio.org/RBCCS.RQBSD",
+          "status": "Master",
+          "pdf_url": "https://mathpreprints.org/RBCCS.RQBSD/v1.pdf"
+        },
+        "zenodo": {
+          "version": "MV1",
+          "doi": "10.5281/zenodo.25839862",
+          "record_id": "25839863",
+          "url": "https://doi.org/10.5281/zenodo.25839862",
+          "status": "Live (MV1)"
+        },
+        "github": {
+          "repo": "david44hello/paper_coulomb_maxwell_landau_relaxation",
+          "version": "MV1",
+          "tag": "v1",
+          "url": "https://github.com/david44hello/paper_coulomb_maxwell_landau_relaxation",
+          "status": "Live (MV1)"
+        },
+        "hexagon": {
+          "id": "",
+          "version": "",
+          "url": "",
+          "status": "Not on Hexagon"
+        },
+        "palomar": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "arxiv": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "lean4": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "summary": "",
+          "url": ""
+        },
+        "lean": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "url": ""
+        }
+      }
+    },
     {
       "master_id": "FBHRK.LNHZD",
       "user": "davegoel",
