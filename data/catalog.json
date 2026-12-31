@@ -1,7 +1,7 @@
 {
   "site_name": "MathPreprints",
   "domain": "mathpreprints.org",
-  "generated_utc": "2026-12-31T03:49:42Z",
+  "generated_utc": "2026-12-31T04:01:45Z",
   "users": [
     {
       "username": "davegoel",
@@ -8424,16 +8424,104 @@
       ],
       "orcid": "0009-0008-7568-1943",
       "title": "Martini and Soltan's (1999) Planar Illumination Problem Is Solved, and Hadwiger's (1957) Conjecture Holds for 4D Convex Hulls of Six Parallel Planar Sets",
-      "abstract": "Martini and Soltan (1999) asked for the least number $b(t,d)$ of directions that always suffice to illuminate $t$ convex bodies in $\\mathbb{R}^d$ at the same time, where the bodies do not hide each other. We solve this problem in the plane: $b(t,2)=4,6,7,9$ for $t=1,2,3,4$, and $b(t,2)=2t$ for all $t\\ge 5$. For $t\\ge 5$ this improves the upper bound $2t+1$ of Soltan. We also compare the number of directions that $t$ planar bodies need with the largest number of pairwise disjoint intervals of illuminating directions at their boundary points, and we determine all pairs of values that occur. Then we use planar bodies as the fibers of bodies in higher dimensions. Hadwiger's illumination conjecture says that every convex body in $\\mathbb{R}^d$ can be illuminated by at most $2^d$ directions, and that only parallelotopes need all $2^d$. In the finite-plane setting, we prove the conjecture with the case of equality for all convex bodies in $\\mathbb{R}^4$ whose extreme points lie in at most six parallel two-dimensional planes, that is, for all convex hulls of six parallel planar sets, and for all convex bodies in $\\mathbb{R}^{n+2}$, $n\\ge 2$, whose extreme points lie in at most $2^n+1$ such planes (with arbitrary planar sections); in $\\mathbb{R}^3$, we prove that a convex body whose extreme points lie in at most three parallel planes needs eight directions only if it is a parallelepiped. Beyond finite families of parallel planes, we treat compact convex bodies $K\\subseteq B\\times[0,1]^2\\subset\\mathbb{R}^{n+2}$ projecting onto an arbitrary compact convex body $B\\subset\\mathbb{R}^n$ whose extreme-base fibers meet all four sides of $[0,1]^2$, with no polygonality, finiteness, smoothness, symmetry, or fiber-continuity hypotheses. For every planar convex body $B\\subset\\mathbb{R}^2$, if every extreme-base fiber contains either a horizontal or a vertical unit chord (with orientation allowed to vary freely across extreme points, subsuming crossed-chord fibers), we prove $I(K)\\le 16$, with equality if and only if $K$ is a four-dimensional parallelotope (and $I(K)\\le 15$ whenever $B$ is not a parallelogram). Without any unit-chord hypothesis, we establish an all-dimension...",
+      "abstract": "Martini and Soltan (1999) asked for the least number b(t,d) of directions that always suffice to illuminate t convex bodies in ℝᵈ at the same time, where the bodies do not hide each other. We solve this problem in the plane: b(t,2) = 4, 6, 7, 9 for t = 1, 2, 3, 4, and b(t,2) = 2t for all t ≥ 5. For t ≥ 5 this improves the upper bound 2t + 1 of Soltan. We also compare the number of directions that t planar bodies need with the largest number of pairwise disjoint intervals of illuminating directions at their boundary points, and we determine all pairs of values that occur. Then we use planar bodies as the fibers of bodies in higher dimensions. Hadwiger's illumination conjecture says that every convex body in ℝᵈ can be illuminated by at most 2ᵈ directions, and that only parallelotopes need all 2ᵈ. In the finite-plane setting, we prove the conjecture with the case of equality for all convex bodies in ℝ⁴ whose extreme points lie in at most six parallel two-dimensional planes, that is, for all convex hulls of six parallel planar sets, and for all convex bodies in ℝ^(n+2), n ≥ 2, whose extreme points lie in at most 2ⁿ + 1 such planes (with arbitrary planar sections); in ℝ³, we prove that a convex body whose extreme points lie in at most three parallel planes needs eight directions only if it is a parallelepiped. Beyond finite families of parallel planes, we treat compact convex bodies K ⊆ B × [0,1]² ⊂ ℝ^(n+2) projecting onto an arbitrary compact convex body B ⊂ ℝⁿ whose extreme-base fibers meet all four sides of [0,1]², with no polygonality, finiteness, smoothness, symmetry, or fiber-continuity hypotheses. For every planar convex body B ⊂ ℝ², if every extreme-base fiber contains either a horizontal or a vertical unit chord (with orientation allowed to vary freely across extreme points, subsuming crossed-chord fibers), we prove I(K) ≤ 16, with equality if and only if K is a four-dimensional parallelotope (and I(K) ≤ 15 whenever B is not a parallelogram). Without any unit-chord hypothesis, we establish an all-dimension corner-localized diagonal bound, prove I(K) ≤ 16 in ℝ⁴ whenever every corner of [0,1]² occurring in an extreme-base fiber is non-isolated along an...",
       "category": "Mathematics",
       "discipline": "Mathematics",
-      "latest_version": "MV2",
-      "version_count": 2,
+      "latest_version": "MV3",
+      "version_count": 3,
       "first_date": "2026-12-30T01:41:42Z",
-      "latest_date": "2026-12-30T15:45:04Z",
+      "latest_date": "2026-12-31T03:55:26Z",
       "published_date": "2026-12-30",
-      "pdf_url": "https://mathpreprints.org/GTKWV.XRSDS/v2.pdf",
+      "pdf_url": "https://mathpreprints.org/GTKWV.XRSDS/v3.pdf",
       "versions": [
+        {
+          "orig_version": "v3",
+          "version": "MV3",
+          "earliest_utc": "2026-12-31 03:55 UTC",
+          "earliest_utc_iso": "2026-12-31T03:55:26Z",
+          "earliest_source": "GitHub",
+          "date": "2026-12-31",
+          "pdf_url": "https://mathpreprints.org/GTKWV.XRSDS/v3.pdf",
+          "lean4": false,
+          "lean4_status": "none",
+          "lean4_url": "",
+          "note": "",
+          "zenodo_record_id": "25820833",
+          "zenodo_url": "https://zenodo.org/records/25820833",
+          "github_tag": "v3",
+          "github_tag_url": "https://github.com/david44hello/paper_simultaneous_illumination_parallel_planes/tree/v3",
+          "hexagon_status": "NONE",
+          "palomar_id": "",
+          "platforms": {
+            "mathfolio": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://mathpreprints.org/GTKWV.XRSDS/mv3/",
+              "utc": "2026-12-31 04:00 UTC",
+              "has_pdf": true
+            },
+            "github": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://github.com/david44hello/paper_simultaneous_illumination_parallel_planes/tree/v3",
+              "tag": "v3",
+              "utc": "2026-12-31 03:55 UTC"
+            },
+            "zenodo": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://zenodo.org/records/25820833",
+              "record_id": "25820833",
+              "doi": "10.5281/zenodo.25820833",
+              "version": "v3",
+              "utc": "2026-12-31 04:00 UTC"
+            },
+            "hexagon": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "version": "",
+              "utc": ""
+            },
+            "palomar": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "utc": ""
+            }
+          },
+          "version_slug": "mv3",
+          "authors": [
+            {
+              "name": "Dave Goel",
+              "orcid": "0009-0008-7568-1943",
+              "handle": "davegoel"
+            }
+          ],
+          "pdf_sha256": "69373b5dddf362ec921043531f9c0045342801381ff629d3328617f9c3ec6a15",
+          "pdf_bytes": 1697840,
+          "proofs": {
+            "has_proofs": true,
+            "sha256sums_url": "https://mathpreprints.org/GTKWV.XRSDS/proofs/v3/SHA256SUMS.txt",
+            "tsr_url": "https://mathpreprints.org/GTKWV.XRSDS/proofs/v3/simultaneous_illumination_parallel_planes_v3.pdf.tsr",
+            "tsr_sums_url": "https://mathpreprints.org/GTKWV.XRSDS/proofs/v3/SHA256SUMS.txt.tsr",
+            "ots_url": "https://mathpreprints.org/GTKWV.XRSDS/proofs/v3/simultaneous_illumination_parallel_planes_v3.pdf.ots",
+            "ots_sums_url": "https://mathpreprints.org/GTKWV.XRSDS/proofs/v3/SHA256SUMS.txt.ots",
+            "proof_doc_url": "https://mathpreprints.org/GTKWV.XRSDS/proofs/v3/TIMESTAMP_PROOF.md",
+            "github_timestamps_url": "https://github.com/david44hello/paper_simultaneous_illumination_parallel_planes/tree/main/timestamps/v3",
+            "files": [
+              "SHA256SUMS.txt",
+              "SHA256SUMS.txt.ots",
+              "SHA256SUMS.txt.tsr",
+              "TIMESTAMP_PROOF.md",
+              "TIMESTAMP_PROOF.txt",
+              "simultaneous_illumination_parallel_planes_v3.pdf.ots",
+              "simultaneous_illumination_parallel_planes_v3.pdf.tsr"
+            ]
+          }
+        },
         {
           "orig_version": "v2",
           "version": "MV2",
@@ -8441,7 +8529,7 @@
           "earliest_utc_iso": "2026-12-30T15:45:04Z",
           "earliest_source": "Zenodo",
           "date": "2026-12-30",
-          "pdf_url": "https://mathpreprints.org/GTKWV.XRSDS/v2.pdf",
+          "pdf_url": "https://zenodo.org/records/25798055/files/simultaneous_illumination_parallel_planes_v2.pdf",
           "lean4": false,
           "lean4_status": "none",
           "lean4_url": "",
@@ -8529,7 +8617,7 @@
           "earliest_utc_iso": "2026-12-30T01:41:42Z",
           "earliest_source": "GitHub",
           "date": "2026-12-30",
-          "pdf_url": "https://zenodo.org/records/25773870/files/simultaneous_illumination_parallel_planes_v1.pdf",
+          "pdf_url": "https://mathpreprints.org/GTKWV.XRSDS/v1.pdf",
           "lean4": false,
           "lean4_status": "none",
           "lean4_url": "",
@@ -8613,24 +8701,24 @@
       ],
       "mirrors": {
         "master": {
-          "version": "MV2",
+          "version": "MV3",
           "url": "https://mathfolio.org/GTKWV.XRSDS",
           "status": "Master",
-          "pdf_url": "https://mathpreprints.org/GTKWV.XRSDS/v2.pdf"
+          "pdf_url": "https://mathpreprints.org/GTKWV.XRSDS/v3.pdf"
         },
         "zenodo": {
-          "version": "MV2",
+          "version": "MV3",
           "doi": "10.5281/zenodo.25773869",
-          "record_id": "25798055",
+          "record_id": "25820833",
           "url": "https://doi.org/10.5281/zenodo.25773869",
-          "status": "Live (MV2)"
+          "status": "Live (MV3)"
         },
         "github": {
           "repo": "david44hello/paper_simultaneous_illumination_parallel_planes",
-          "version": "MV2",
-          "tag": "v2",
+          "version": "MV3",
+          "tag": "v3",
           "url": "https://github.com/david44hello/paper_simultaneous_illumination_parallel_planes",
-          "status": "Live (MV2)"
+          "status": "Live (MV3)"
         },
         "hexagon": {
           "id": "",
