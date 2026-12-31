@@ -1,7 +1,7 @@
 {
   "site_name": "MathPreprints",
   "domain": "mathpreprints.org",
-  "generated_utc": "2026-12-31T16:01:50Z",
+  "generated_utc": "2026-12-31T16:30:23Z",
   "users": [
     {
       "username": "davegoel",
@@ -9,7 +9,7 @@
       "orcid": "0009-0008-7568-1943",
       "affiliation": "Independent",
       "hosting_mode": "hosted",
-      "paper_count": 717,
+      "paper_count": 721,
       "profile_path": "/u/davegoel/",
       "scholar_url": "https://scholar.google.com/citations?user=9O2t-MoAAAAJ",
       "arxiv_url": "https://arxiv.org/a/goel_d_2.html",
@@ -37,8 +37,651 @@
       "external_works": []
     }
   ],
-  "paper_count": 717,
+  "paper_count": 721,
   "papers": [
+    {
+      "master_id": "FBHRK.LNHZD",
+      "user": "davegoel",
+      "lifecycle_state": "ACTIVE",
+      "author": "Dave Goel",
+      "authors": [
+        {
+          "name": "Dave Goel",
+          "orcid": "0009-0008-7568-1943",
+          "handle": "davegoel"
+        }
+      ],
+      "orcid": "0009-0008-7568-1943",
+      "title": "Loyd and Mondal's (2025) Perturbation Theorem Fails",
+      "abstract": "We give counterexamples to the general perturbation assertions of Loyd and Mondal (2025) in Theorem 1.5 and Corollary 1.7 on ergodic averages along sequences of slow growth. For any prescribed error allowance tending to infinity with the original height and any prescribed growth bound tending to infinity with the index, there exist a nondecreasing subpolynomial integer sequence with strong sweeping out on every aperiodic probability automorphism of a standard space and a perturbation whose averages converge almost surely for every integrable function on every probability-preserving system, with a weak type (1,1) maximal operator. The original sequence, the perturbed sequence, and the running maximum of the error all have successive differences of modulus at most one; the running maximum of the error stays within the prescribed allowance, its ratio to the original height tends to zero, and both sequences eventually stay below the prescribed growth bound. On any probability automorphism, bounded integer errors preserve strong sweeping out on a common conull set for each event in a residual family. We give an exact criterion for long plateaus and prove that slow variation of an unbounded positive nondecreasing sequence suffices for strong sweeping out on every aperiodic probability automorphism of a standard space under relative errors tending to zero in natural density. This work was done with the assistance of AI tools under the author's supervision and steer; the author takes full responsibility for all contents.",
+      "category": "Mathematics",
+      "discipline": "Mathematics",
+      "latest_version": "MV1",
+      "version_count": 1,
+      "first_date": "2026-12-31T16:26:59Z",
+      "latest_date": "2026-12-31T16:26:59Z",
+      "published_date": "2026-12-31",
+      "pdf_url": "",
+      "versions": [
+        {
+          "orig_version": "v1",
+          "version": "MV1",
+          "earliest_utc": "2026-12-31 16:26 UTC",
+          "earliest_utc_iso": "2026-12-31T16:26:59Z",
+          "earliest_source": "GitHub",
+          "date": "2026-12-31",
+          "pdf_url": "",
+          "lean4": false,
+          "lean4_status": "none",
+          "lean4_url": "",
+          "note": "",
+          "zenodo_record_id": "25839676",
+          "zenodo_url": "https://zenodo.org/records/25839676",
+          "github_tag": "v1",
+          "github_tag_url": "https://github.com/david44hello/paper_slow_growth_ergodic_perturbations/tree/v1",
+          "hexagon_status": "NONE",
+          "palomar_id": "",
+          "platforms": {
+            "mathfolio": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://mathpreprints.org/FBHRK.LNHZD/mv1/",
+              "utc": "2026-12-31 16:30 UTC",
+              "has_pdf": false
+            },
+            "github": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://github.com/david44hello/paper_slow_growth_ergodic_perturbations/tree/v1",
+              "tag": "v1",
+              "utc": "2026-12-31 16:26 UTC"
+            },
+            "zenodo": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://zenodo.org/records/25839676",
+              "record_id": "25839676",
+              "doi": "10.5281/zenodo.25839676",
+              "version": "v1",
+              "utc": "2026-12-31 16:30 UTC"
+            },
+            "hexagon": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "version": "",
+              "utc": ""
+            },
+            "palomar": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "utc": ""
+            }
+          },
+          "version_slug": "mv1",
+          "authors": [
+            {
+              "name": "Dave Goel",
+              "orcid": "0009-0008-7568-1943",
+              "handle": "davegoel"
+            }
+          ],
+          "pdf_sha256": "",
+          "pdf_bytes": 0,
+          "proofs": {
+            "has_proofs": false
+          }
+        }
+      ],
+      "mirrors": {
+        "master": {
+          "version": "MV1",
+          "url": "https://mathfolio.org/FBHRK.LNHZD",
+          "status": "Master"
+        },
+        "zenodo": {
+          "version": "MV1",
+          "doi": "10.5281/zenodo.25839675",
+          "record_id": "25839676",
+          "url": "https://doi.org/10.5281/zenodo.25839675",
+          "status": "Live (MV1)"
+        },
+        "github": {
+          "repo": "david44hello/paper_slow_growth_ergodic_perturbations",
+          "version": "MV1",
+          "tag": "v1",
+          "url": "https://github.com/david44hello/paper_slow_growth_ergodic_perturbations",
+          "status": "Live (MV1)"
+        },
+        "hexagon": {
+          "id": "",
+          "version": "",
+          "url": "",
+          "status": "Not on Hexagon"
+        },
+        "palomar": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "arxiv": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "lean4": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "summary": "",
+          "url": ""
+        },
+        "lean": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "url": ""
+        }
+      }
+    },
+    {
+      "master_id": "HDGNX.XDJZZ",
+      "user": "davegoel",
+      "lifecycle_state": "ACTIVE",
+      "author": "Dave Goel",
+      "authors": [
+        {
+          "name": "Dave Goel",
+          "orcid": "0009-0008-7568-1943",
+          "handle": "davegoel"
+        }
+      ],
+      "orcid": "0009-0008-7568-1943",
+      "title": "All-Points Return Times Can Fail Under Strict Ergodicity and Weak Mixing",
+      "abstract": "Whether the multiple ergodic averages N^(-1) ∑_(n=1)^N f_1(T_1^n x) ⋯ f_k(T_k^n x) converge almost everywhere for all k ≥ 3 commuting invertible measure-preserving transformations and bounded functions remains open. This paper establishes structural obstructions, sharp return-time counterexamples, stationary word-relation criteria, and spectral and return-density tests governing a potential failure. First, on hyperplane-independent sign fields of dimension k ≥ 3, we determine the complete Gram structure outside allowed corners and the coordinate-line laws for the reducing sign fields, prove a layer-occupation criterion for moving starts (sharp when each visited start occurs on one finite interval), and show that arbitrarily infrequent deterministic shifts of the starting point can force almost sure divergence even when every fixed lattice start converges to zero, while in these constructed examples independent stationary increments within the layer restore almost sure convergence to zero. Second, we construct a walk with bounded stationary increments at the critical N / log log N return rate whose generic deterministic sign word cancels uniformly against polynomial phases of each fixed degree yet attains extreme correlations ±1 as subsequential limits with almost every sample, determine sharp entropy and progression bounds, and give an o(N / log log log N) sufficient return-count condition for unweighted commuting products while keeping almost every commuting trajectory at upper mean distance at least 1 from the extreme word. Pushing this mechanism further, we construct a minimal, uniquely ergodic, weakly mixing, zero-entropy sign subshift in which a dense null set of points realizes every invariant joining and every measurable joining path against almost every point of any compact metric system with a homeomorphism and an ergodic invariant probability (and every 1-Lipschitz correlation path vanishing at 0 against almost every self-partner); thus a single strictly ergodic weakly mixing example gives negative answers to both all-points return-times questions of Assani and Host (Questions 2.17–2.18 of Assani and Presser), even with zero entropy and uniform...",
+      "category": "Mathematics",
+      "discipline": "Mathematics",
+      "latest_version": "MV1",
+      "version_count": 1,
+      "first_date": "2026-12-31T16:22:18Z",
+      "latest_date": "2026-12-31T16:22:18Z",
+      "published_date": "2026-12-31",
+      "pdf_url": "https://mathpreprints.org/HDGNX.XDJZZ/v1.pdf",
+      "versions": [
+        {
+          "orig_version": "v1",
+          "version": "MV1",
+          "earliest_utc": "2026-12-31 16:22 UTC",
+          "earliest_utc_iso": "2026-12-31T16:22:18Z",
+          "earliest_source": "GitHub",
+          "date": "2026-12-31",
+          "pdf_url": "https://mathpreprints.org/HDGNX.XDJZZ/v1.pdf",
+          "lean4": false,
+          "lean4_status": "none",
+          "lean4_url": "",
+          "note": "",
+          "zenodo_record_id": "25839156",
+          "zenodo_url": "https://zenodo.org/records/25839156",
+          "github_tag": "v1",
+          "github_tag_url": "https://github.com/david44hello/paper_stationary_words_commuting_ergodic_averages/tree/v1",
+          "hexagon_status": "NONE",
+          "palomar_id": "",
+          "platforms": {
+            "mathfolio": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://mathpreprints.org/HDGNX.XDJZZ/mv1/",
+              "utc": "2026-12-31 16:29 UTC",
+              "has_pdf": true
+            },
+            "github": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://github.com/david44hello/paper_stationary_words_commuting_ergodic_averages/tree/v1",
+              "tag": "v1",
+              "utc": "2026-12-31 16:22 UTC"
+            },
+            "zenodo": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://zenodo.org/records/25839156",
+              "record_id": "25839156",
+              "doi": "10.5281/zenodo.25839156",
+              "version": "v1",
+              "utc": "2026-12-31 16:25 UTC"
+            },
+            "hexagon": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "version": "",
+              "utc": ""
+            },
+            "palomar": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "utc": ""
+            }
+          },
+          "version_slug": "mv1",
+          "authors": [
+            {
+              "name": "Dave Goel",
+              "orcid": "0009-0008-7568-1943",
+              "handle": "davegoel"
+            }
+          ],
+          "pdf_sha256": "92c3f7a8710b5364c6059deae6e45a0d7a04cb0f30deaca81e0a6571fcac5e3a",
+          "pdf_bytes": 957185,
+          "proofs": {
+            "has_proofs": true,
+            "sha256sums_url": "https://mathpreprints.org/HDGNX.XDJZZ/proofs/v1/SHA256SUMS.txt",
+            "tsr_url": "https://mathpreprints.org/HDGNX.XDJZZ/proofs/v1/stationary_words_commuting_ergodic_averages_v1.pdf.tsr",
+            "tsr_sums_url": "https://mathpreprints.org/HDGNX.XDJZZ/proofs/v1/SHA256SUMS.txt.tsr",
+            "ots_url": "https://mathpreprints.org/HDGNX.XDJZZ/proofs/v1/stationary_words_commuting_ergodic_averages_v1.pdf.ots",
+            "ots_sums_url": "https://mathpreprints.org/HDGNX.XDJZZ/proofs/v1/SHA256SUMS.txt.ots",
+            "proof_doc_url": "https://mathpreprints.org/HDGNX.XDJZZ/proofs/v1/TIMESTAMP_PROOF.md",
+            "github_timestamps_url": "https://github.com/david44hello/paper_stationary_words_commuting_ergodic_averages/tree/main/timestamps/v1",
+            "files": [
+              "SHA256SUMS.txt",
+              "SHA256SUMS.txt.ots",
+              "SHA256SUMS.txt.tsr",
+              "TIMESTAMP_PROOF.md",
+              "TIMESTAMP_PROOF.txt",
+              "stationary_words_commuting_ergodic_averages_v1.pdf.ots",
+              "stationary_words_commuting_ergodic_averages_v1.pdf.tsr"
+            ]
+          }
+        }
+      ],
+      "mirrors": {
+        "master": {
+          "version": "MV1",
+          "url": "https://mathfolio.org/HDGNX.XDJZZ",
+          "status": "Master",
+          "pdf_url": "https://mathpreprints.org/HDGNX.XDJZZ/v1.pdf"
+        },
+        "zenodo": {
+          "version": "MV1",
+          "doi": "10.5281/zenodo.25839155",
+          "record_id": "25839156",
+          "url": "https://doi.org/10.5281/zenodo.25839155",
+          "status": "Live (MV1)"
+        },
+        "github": {
+          "repo": "david44hello/paper_stationary_words_commuting_ergodic_averages",
+          "version": "MV1",
+          "tag": "v1",
+          "url": "https://github.com/david44hello/paper_stationary_words_commuting_ergodic_averages",
+          "status": "Live (MV1)"
+        },
+        "hexagon": {
+          "id": "",
+          "version": "",
+          "url": "",
+          "status": "Not on Hexagon"
+        },
+        "palomar": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "arxiv": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "lean4": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "summary": "",
+          "url": ""
+        },
+        "lean": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "url": ""
+        }
+      }
+    },
+    {
+      "master_id": "JFJFK.VLPBV",
+      "user": "davegoel",
+      "lifecycle_state": "ACTIVE",
+      "author": "Dave Goel",
+      "authors": [
+        {
+          "name": "Dave Goel",
+          "orcid": "0009-0008-7568-1943",
+          "handle": "davegoel"
+        }
+      ],
+      "orcid": "0009-0008-7568-1943",
+      "title": "In Detected-Product and Excess-Generator Regimes, Carlsson's (1986) Rank Conjecture Holds",
+      "abstract": "Let p be an odd prime, let h ≥ 1, let E = (ℤ/p)^h, and let X be a connected nonempty finite free E-CW complex with ordinary mod-p cohomology M = H*(X; 𝔽_p) and group-algebra augmentation ideal J. Carlsson's (1986) rank conjecture predicts that the total mod-p Betti number satisfies dim_(𝔽_p) M ≥ 2^h without Poincaré duality or trivial-action hypotheses. We establish new sufficient conditions in two main directions that remove both cohomology-generation assumptions and rank cutoffs. First, suppose the first positive cohomology degree m is odd, the highest occupied degree is sm (1 ≤ s < h), and an E-invariant top-degree functional detects a product of s letters from an E-submodule W ⊆ H^m(X; 𝔽_p), with contraction kernel N ⊆ W and generated unital subalgebra Q ⊆ M. With no cohomology-generation, top-gap, integral-lift, or group-action hypothesis on W, we prove a modular restriction theorem for arbitrary 𝔽_p E-modules to small-codimension subgroups and deduce dim_(𝔽_p) Q ≥ 2^(s+1) (hence dim_(𝔽_p) M ≥ 2^h at s = h - 1) in every rank h whenever p ≥ 32000 and dim_(𝔽_p) N < (h - s)p/2000, and for all sufficiently large p whenever J^(⌊p - 26 p^(2/3)⌋) N = 0 regardless of dim_(𝔽_p) N; at smaller primes we also obtain explicit finite contraction-kernel bounds for p ≥ 7 (and a ℤ_(5)-liftable zero-kernel criterion at p = 5) under J^p W = 0, together with action-free quadratic (for N = 0, s = h - 1) and superexponential (for dim_(𝔽_p) N ≤ 7) rank bounds for sufficiently large p. Second, when M is generated as a unital algebra by its first positive group V = H^m(X; 𝔽_p) in odd degree m, with completely arbitrary E-action on V and no restriction on the highest occupied degree, we eliminate all rank caps and prove dim_(𝔽_p) M ≥ 2^h uniformly in h and m whenever p ≥ 32000 and dim_(𝔽_p) V < h + p^(5/3)/50 (or dim_(𝔽_p) V < h - 1 + p^(3/2) - 4p), and for every fixed ε > 0 and all sufficiently large primes p whenever dim_(𝔽_p) V < h + (∛61.02 - ε) p^(5/3) (where ∛61.02 ≈ 3.9369), while showing that any deficit dim_(𝔽_p) M < 2^h forces a cyclic subquotient of V over 𝔽̄_p with one-dimensional socle, dimension at least (∛61.02 - o(1)) p^(5/3), and simultaneous lower bounds across...",
+      "category": "Mathematics",
+      "discipline": "Mathematics",
+      "latest_version": "MV1",
+      "version_count": 1,
+      "first_date": "2026-12-31T16:11:53Z",
+      "latest_date": "2026-12-31T16:11:53Z",
+      "published_date": "2026-12-31",
+      "pdf_url": "https://mathpreprints.org/JFJFK.VLPBV/v1.pdf",
+      "versions": [
+        {
+          "orig_version": "v1",
+          "version": "MV1",
+          "earliest_utc": "2026-12-31 16:11 UTC",
+          "earliest_utc_iso": "2026-12-31T16:11:53Z",
+          "earliest_source": "GitHub",
+          "date": "2026-12-31",
+          "pdf_url": "https://mathpreprints.org/JFJFK.VLPBV/v1.pdf",
+          "lean4": false,
+          "lean4_status": "none",
+          "lean4_url": "",
+          "note": "",
+          "zenodo_record_id": "25839096",
+          "zenodo_url": "https://zenodo.org/records/25839096",
+          "github_tag": "v1",
+          "github_tag_url": "https://github.com/david44hello/paper_carlsson_rank_odd_primes_excess_generators/tree/v1",
+          "hexagon_status": "NONE",
+          "palomar_id": "",
+          "platforms": {
+            "mathfolio": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://mathpreprints.org/JFJFK.VLPBV/mv1/",
+              "utc": "2026-12-31 16:29 UTC",
+              "has_pdf": true
+            },
+            "github": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://github.com/david44hello/paper_carlsson_rank_odd_primes_excess_generators/tree/v1",
+              "tag": "v1",
+              "utc": "2026-12-31 16:11 UTC"
+            },
+            "zenodo": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://zenodo.org/records/25839096",
+              "record_id": "25839096",
+              "doi": "10.5281/zenodo.25839096",
+              "version": "v1",
+              "utc": "2026-12-31 16:15 UTC"
+            },
+            "hexagon": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "version": "",
+              "utc": ""
+            },
+            "palomar": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "utc": ""
+            }
+          },
+          "version_slug": "mv1",
+          "authors": [
+            {
+              "name": "Dave Goel",
+              "orcid": "0009-0008-7568-1943",
+              "handle": "davegoel"
+            }
+          ],
+          "pdf_sha256": "9fc620048a4520ab140477fca1c82a9a2ef7d48cc3af47ee3dc623ef691e30c8",
+          "pdf_bytes": 916117,
+          "proofs": {
+            "has_proofs": true,
+            "sha256sums_url": "https://mathpreprints.org/JFJFK.VLPBV/proofs/v1/SHA256SUMS.txt",
+            "tsr_url": "https://mathpreprints.org/JFJFK.VLPBV/proofs/v1/carlsson_rank_odd_primes_excess_generators_v1.pdf.tsr",
+            "tsr_sums_url": "https://mathpreprints.org/JFJFK.VLPBV/proofs/v1/SHA256SUMS.txt.tsr",
+            "ots_url": "https://mathpreprints.org/JFJFK.VLPBV/proofs/v1/carlsson_rank_odd_primes_excess_generators_v1.pdf.ots",
+            "ots_sums_url": "https://mathpreprints.org/JFJFK.VLPBV/proofs/v1/SHA256SUMS.txt.ots",
+            "proof_doc_url": "https://mathpreprints.org/JFJFK.VLPBV/proofs/v1/TIMESTAMP_PROOF.md",
+            "github_timestamps_url": "https://github.com/david44hello/paper_carlsson_rank_odd_primes_excess_generators/tree/main/timestamps/v1",
+            "files": [
+              "SHA256SUMS.txt",
+              "SHA256SUMS.txt.ots",
+              "SHA256SUMS.txt.tsr",
+              "TIMESTAMP_PROOF.md",
+              "TIMESTAMP_PROOF.txt",
+              "carlsson_rank_odd_primes_excess_generators_v1.pdf.ots",
+              "carlsson_rank_odd_primes_excess_generators_v1.pdf.tsr"
+            ]
+          }
+        }
+      ],
+      "mirrors": {
+        "master": {
+          "version": "MV1",
+          "url": "https://mathfolio.org/JFJFK.VLPBV",
+          "status": "Master",
+          "pdf_url": "https://mathpreprints.org/JFJFK.VLPBV/v1.pdf"
+        },
+        "zenodo": {
+          "version": "MV1",
+          "doi": "10.5281/zenodo.25839095",
+          "record_id": "25839096",
+          "url": "https://doi.org/10.5281/zenodo.25839095",
+          "status": "Live (MV1)"
+        },
+        "github": {
+          "repo": "david44hello/paper_carlsson_rank_odd_primes_excess_generators",
+          "version": "MV1",
+          "tag": "v1",
+          "url": "https://github.com/david44hello/paper_carlsson_rank_odd_primes_excess_generators",
+          "status": "Live (MV1)"
+        },
+        "hexagon": {
+          "id": "",
+          "version": "",
+          "url": "",
+          "status": "Not on Hexagon"
+        },
+        "palomar": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "arxiv": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "lean4": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "summary": "",
+          "url": ""
+        },
+        "lean": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "url": ""
+        }
+      }
+    },
+    {
+      "master_id": "HLNLF.CCSRL",
+      "user": "davegoel",
+      "lifecycle_state": "ACTIVE",
+      "author": "Dave Goel",
+      "authors": [
+        {
+          "name": "Dave Goel",
+          "orcid": "0009-0008-7568-1943",
+          "handle": "davegoel"
+        }
+      ],
+      "orcid": "0009-0008-7568-1943",
+      "title": "Finite-Scale Box Seminorms Control Gowers Uniformity for Commuting Maps",
+      "abstract": "We study pointwise almost everywhere convergence and Gowers uniformity of multiple ergodic averages A_N(w; f_1, …, f_k)(x) = N^(-1) ∑_(n=1)^N w_n ∏_(m=1)^k f_m(T_m^n x) for commuting invertible probability-preserving transformations T_1, …, T_k generating an abelian group G and bounded measurable functions f_1, …, f_k, without assuming base convergence, periodicity, or positive group entropy. First, we prove a universal finite-scale inequality bounding both ||A_N(w; f_1, …, f_k)||_(L^2) (uniformly over |w_n| ≤ 1) and the 2^(s+1)-th moments of the finite-interval Gowers norms ||g̃_x||_(U^(s+1)([1,N])) of g_x(n) = ∏_(m=1)^k f_m(T_m^n x) by an explicit finite-scale (s+k)-fold box-correlation average of a single slot f_l along T_l and T_l T_m^(-1) (m ≠ l). For k ≥ 3, these bounds extend unconditionally (up to factors d^(2^k) and d^(2^(s+k)), with no infinite-order assumption on T_i T_j^(-1)) to twists by a matrix entry of any measurable unitary cocycle along T_i T_j^(-1) with l ≠ i, j. Second, for any l-transverse homomorphism φ: G → ℤ (with φ(T_l) nonzero and distinct from φ(T_m) for m ≠ l) and G-covariant φ-filtration (F_m)_(m ∈ ℤ), bounded φ-martingale differences achieve O(N^(-2^(-(k-1)))) decay in squared L^2-norm and every 2^(s+1)-th Gowers moment; hence every f_l ∈ L^∞(F_∞) reduces almost everywhere to E[f_l | F_(-∞)] with vanishing of all U^(s+1)([1,N]) norms, simultaneous vanishing for all finite-step nilsequences, and pointwise vanishing for every fixed bounded weight w. A short elementary entropy argument places every finite-partition half-space tail inside the full-group Pinsker factor Π_G(X), yielding a joining-free ℤ^r-Pinsker reduction whenever T_l and T_l T_m^(-1) (m ≠ l) have infinite order. Third, inside zero G-entropy, half-space tails yield unconditional simultaneous-nilsequence reduction (and convergence for pairwise distinct nonzero exponents) on natural extensions of commuting exact endomorphisms (including an explicit zero-entropy nonlinear order-5 loop bipermutive cellular automaton) and, via Krull intersection and Pontryagin duality, single-slot reduction on irreducible principal algebraic ℤ^d-actions with an exposed unit-coefficient...",
+      "category": "Mathematics",
+      "discipline": "Mathematics",
+      "latest_version": "MV1",
+      "version_count": 1,
+      "first_date": "2026-12-31T16:01:51Z",
+      "latest_date": "2026-12-31T16:01:51Z",
+      "published_date": "2026-12-31",
+      "pdf_url": "https://mathpreprints.org/HLNLF.CCSRL/v1.pdf",
+      "versions": [
+        {
+          "orig_version": "v1",
+          "version": "MV1",
+          "earliest_utc": "2026-12-31 16:01 UTC",
+          "earliest_utc_iso": "2026-12-31T16:01:51Z",
+          "earliest_source": "GitHub",
+          "date": "2026-12-31",
+          "pdf_url": "https://mathpreprints.org/HLNLF.CCSRL/v1.pdf",
+          "lean4": false,
+          "lean4_status": "none",
+          "lean4_url": "",
+          "note": "",
+          "zenodo_record_id": "25839070",
+          "zenodo_url": "https://zenodo.org/records/25839070",
+          "github_tag": "v1",
+          "github_tag_url": "https://github.com/david44hello/paper_pointwise_gowers_commuting_averages/tree/v1",
+          "hexagon_status": "NONE",
+          "palomar_id": "",
+          "platforms": {
+            "mathfolio": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://mathpreprints.org/HLNLF.CCSRL/mv1/",
+              "utc": "2026-12-31 16:29 UTC",
+              "has_pdf": true
+            },
+            "github": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://github.com/david44hello/paper_pointwise_gowers_commuting_averages/tree/v1",
+              "tag": "v1",
+              "utc": "2026-12-31 16:01 UTC"
+            },
+            "zenodo": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://zenodo.org/records/25839070",
+              "record_id": "25839070",
+              "doi": "10.5281/zenodo.25839070",
+              "version": "v1",
+              "utc": "2026-12-31 16:05 UTC"
+            },
+            "hexagon": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "version": "",
+              "utc": ""
+            },
+            "palomar": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "utc": ""
+            }
+          },
+          "version_slug": "mv1",
+          "authors": [
+            {
+              "name": "Dave Goel",
+              "orcid": "0009-0008-7568-1943",
+              "handle": "davegoel"
+            }
+          ],
+          "pdf_sha256": "4e3b33d0c50b2a5081f49561141221032d6bf579eb4ce5c4ed8847bfefd56d42",
+          "pdf_bytes": 698446,
+          "proofs": {
+            "has_proofs": true,
+            "sha256sums_url": "https://mathpreprints.org/HLNLF.CCSRL/proofs/v1/SHA256SUMS.txt",
+            "tsr_url": "https://mathpreprints.org/HLNLF.CCSRL/proofs/v1/pointwise_gowers_commuting_averages_v1.pdf.tsr",
+            "tsr_sums_url": "https://mathpreprints.org/HLNLF.CCSRL/proofs/v1/SHA256SUMS.txt.tsr",
+            "ots_url": "https://mathpreprints.org/HLNLF.CCSRL/proofs/v1/pointwise_gowers_commuting_averages_v1.pdf.ots",
+            "ots_sums_url": "https://mathpreprints.org/HLNLF.CCSRL/proofs/v1/SHA256SUMS.txt.ots",
+            "proof_doc_url": "https://mathpreprints.org/HLNLF.CCSRL/proofs/v1/TIMESTAMP_PROOF.md",
+            "github_timestamps_url": "https://github.com/david44hello/paper_pointwise_gowers_commuting_averages/tree/main/timestamps/v1",
+            "files": [
+              "SHA256SUMS.txt",
+              "SHA256SUMS.txt.ots",
+              "SHA256SUMS.txt.tsr",
+              "TIMESTAMP_PROOF.md",
+              "TIMESTAMP_PROOF.txt",
+              "pointwise_gowers_commuting_averages_v1.pdf.ots",
+              "pointwise_gowers_commuting_averages_v1.pdf.tsr"
+            ]
+          }
+        }
+      ],
+      "mirrors": {
+        "master": {
+          "version": "MV1",
+          "url": "https://mathfolio.org/HLNLF.CCSRL",
+          "status": "Master",
+          "pdf_url": "https://mathpreprints.org/HLNLF.CCSRL/v1.pdf"
+        },
+        "zenodo": {
+          "version": "MV1",
+          "doi": "10.5281/zenodo.25839069",
+          "record_id": "25839070",
+          "url": "https://doi.org/10.5281/zenodo.25839069",
+          "status": "Live (MV1)"
+        },
+        "github": {
+          "repo": "david44hello/paper_pointwise_gowers_commuting_averages",
+          "version": "MV1",
+          "tag": "v1",
+          "url": "https://github.com/david44hello/paper_pointwise_gowers_commuting_averages",
+          "status": "Live (MV1)"
+        },
+        "hexagon": {
+          "id": "",
+          "version": "",
+          "url": "",
+          "status": "Not on Hexagon"
+        },
+        "palomar": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "arxiv": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "lean4": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "summary": "",
+          "url": ""
+        },
+        "lean": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "url": ""
+        }
+      }
+    },
     {
       "master_id": "HCRNR.NGLVC",
       "user": "davegoel",
@@ -59753,7 +60396,7 @@
           "earliest_utc_iso": "2026-12-24T11:36:53Z",
           "earliest_source": "GitHub",
           "date": "2026-12-24",
-          "pdf_url": "https://mathpreprints.org/RBSTR.BZKPD/v1.pdf",
+          "pdf_url": "https://zenodo.org/records/25599282/files/hubbard_model_undoped_and_hole_rich_v1.pdf",
           "lean4": false,
           "lean4_status": "none",
           "lean4_url": "",
