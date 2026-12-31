@@ -1,7 +1,7 @@
 {
   "site_name": "MathPreprints",
   "domain": "mathpreprints.org",
-  "generated_utc": "2026-12-31T16:30:23Z",
+  "generated_utc": "2026-12-31T16:31:12Z",
   "users": [
     {
       "username": "davegoel",
@@ -61,7 +61,7 @@
       "first_date": "2026-12-31T16:26:59Z",
       "latest_date": "2026-12-31T16:26:59Z",
       "published_date": "2026-12-31",
-      "pdf_url": "",
+      "pdf_url": "https://mathpreprints.org/FBHRK.LNHZD/v1.pdf",
       "versions": [
         {
           "orig_version": "v1",
@@ -70,7 +70,7 @@
           "earliest_utc_iso": "2026-12-31T16:26:59Z",
           "earliest_source": "GitHub",
           "date": "2026-12-31",
-          "pdf_url": "",
+          "pdf_url": "https://mathpreprints.org/FBHRK.LNHZD/v1.pdf",
           "lean4": false,
           "lean4_status": "none",
           "lean4_url": "",
@@ -87,7 +87,7 @@
               "status": "LIVE",
               "url": "https://mathpreprints.org/FBHRK.LNHZD/mv1/",
               "utc": "2026-12-31 16:30 UTC",
-              "has_pdf": false
+              "has_pdf": true
             },
             "github": {
               "present": true,
@@ -129,10 +129,26 @@
               "handle": "davegoel"
             }
           ],
-          "pdf_sha256": "",
-          "pdf_bytes": 0,
+          "pdf_sha256": "d45654f893b54104e0d76fb2e623e8d32e5dbb428621d192377e0491419b29cb",
+          "pdf_bytes": 390155,
           "proofs": {
-            "has_proofs": false
+            "has_proofs": true,
+            "sha256sums_url": "https://mathpreprints.org/FBHRK.LNHZD/proofs/v1/SHA256SUMS.txt",
+            "tsr_url": "https://mathpreprints.org/FBHRK.LNHZD/proofs/v1/slow_growth_ergodic_perturbations_v1.pdf.tsr",
+            "tsr_sums_url": "https://mathpreprints.org/FBHRK.LNHZD/proofs/v1/SHA256SUMS.txt.tsr",
+            "ots_url": "https://mathpreprints.org/FBHRK.LNHZD/proofs/v1/slow_growth_ergodic_perturbations_v1.pdf.ots",
+            "ots_sums_url": "https://mathpreprints.org/FBHRK.LNHZD/proofs/v1/SHA256SUMS.txt.ots",
+            "proof_doc_url": "https://mathpreprints.org/FBHRK.LNHZD/proofs/v1/TIMESTAMP_PROOF.md",
+            "github_timestamps_url": "https://github.com/david44hello/paper_slow_growth_ergodic_perturbations/tree/main/timestamps/v1",
+            "files": [
+              "SHA256SUMS.txt",
+              "SHA256SUMS.txt.ots",
+              "SHA256SUMS.txt.tsr",
+              "TIMESTAMP_PROOF.md",
+              "TIMESTAMP_PROOF.txt",
+              "slow_growth_ergodic_perturbations_v1.pdf.ots",
+              "slow_growth_ergodic_perturbations_v1.pdf.tsr"
+            ]
           }
         }
       ],
@@ -140,7 +156,8 @@
         "master": {
           "version": "MV1",
           "url": "https://mathfolio.org/FBHRK.LNHZD",
-          "status": "Master"
+          "status": "Master",
+          "pdf_url": "https://mathpreprints.org/FBHRK.LNHZD/v1.pdf"
         },
         "zenodo": {
           "version": "MV1",
