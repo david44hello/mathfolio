@@ -1,7 +1,7 @@
 {
   "site_name": "MathPreprints",
   "domain": "mathpreprints.org",
-  "generated_utc": "2026-12-31T21:03:56Z",
+  "generated_utc": "2026-12-31T21:31:14Z",
   "users": [
     {
       "username": "davegoel",
@@ -9,7 +9,7 @@
       "orcid": "0009-0008-7568-1943",
       "affiliation": "Independent",
       "hosting_mode": "hosted",
-      "paper_count": 725,
+      "paper_count": 726,
       "profile_path": "/u/davegoel/",
       "scholar_url": "https://scholar.google.com/citations?user=9O2t-MoAAAAJ",
       "arxiv_url": "https://arxiv.org/a/goel_d_2.html",
@@ -37,8 +37,173 @@
       "external_works": []
     }
   ],
-  "paper_count": 725,
+  "paper_count": 726,
   "papers": [
+    {
+      "master_id": "PSTRP.FZWZF",
+      "user": "davegoel",
+      "lifecycle_state": "ACTIVE",
+      "author": "Dave Goel",
+      "authors": [
+        {
+          "name": "Dave Goel",
+          "orcid": "0009-0008-7568-1943",
+          "handle": "davegoel"
+        }
+      ],
+      "orcid": "0009-0008-7568-1943",
+      "title": "3D Soft-Potential Boltzmann Systems Relax Uniformly in Particle Number Without Chaos",
+      "abstract": "We prove three results for the three-dimensional N-particle Boltzmann master equation on the Boltzmann sphere S_N. First, for the explicit sine-power angular kernel b_(pow,s)(cos θ) = (sin(θ/2))^(−2−2s) (0 < s < 1), we prove exact sine-power heat subordination: its Legendre eigenvalues λ_ℓ(b_(pow,s)) = ψ_s(ℓ(ℓ+1)) extend to a complete Bernstein function on ℂ ∖ (−∞, −1/4], giving an explicit strictly positive weight ω_s(t) with b_(pow,s)(cos θ)=∫₀^∞ h_t(cos θ)ω_s(t) dt for a.e. θ ∈ (0,π] and the computer-free spectral bound Λ_(b_(pow,s)) ≥ 3ψ_s(2Λ_local)/ψ_s(6) > 3 (2√(Λ_(b_(pow,s))) > 2√3 > 3). Second, via Jacobi polar splitting and monotone regularization, for all N ≥ 3, −3 ≤ γ ≤ 1, and symmetric F₀ with finite intrinsic spherical Fisher information i_N(F₀) < ∞, i_N(S_tF₀) decreases with full local r^(γ−2) dissipation J_γ whenever |γ|<2√(Λ_*) for our certified threshold Λ_* (covering −3 ≤ γ ≤ 1 for b ≡ 1, b_(pow,s), and certified comparison kernels, and −2 < γ ≤ 1 whenever 0 < B₂(b) < ∞, with monotonicity at γ = −2), yielding weighted H¹ (√(f_(N:k)), 1 ≤ k ≤ N−2) and uniform-in-N interior-ball H¹ (√(f_(N:k))) and L^(3k/(3k−2)) (f_(N:k)) bounds (N ≥ 2k+3). Third, under i_N(F₀) < ∞ and −3 ≤ γ < −2 (γ = −2−α), J_γ propagates velocity moments M₂ₖ uniformly in N without L^∞ bounds linearly in time to k = 4/α + α/2 (M₉ at γ = −3) and globally to k = 1 + 8/α (M₁₈ at γ = −3), while after establishing a single-hot-spike static obstruction for bounded cutoff soft potentials, a five-sphere triple rescue on S⁵ yields uniform-in-N, L^∞-free, zero-chaos polynomial relaxation (1+t)^(−((k−2−|γ|/2)/(1+|γ|/2))) log((2+i_N(F₀))(2+t)) across all −3 ≤ γ ≤ 0 under the above Fisher hypotheses and a positive band for b^(sym), for k > 2+|γ|/2 (up to 4/α + α/2 when γ < −2). This work was done with the assistance of AI tools under the author's supervision and steer; the author takes full responsibility for all contents.",
+      "category": "Mathematics",
+      "discipline": "Mathematics",
+      "latest_version": "MV1",
+      "version_count": 1,
+      "first_date": "2026-12-31T21:26:49Z",
+      "latest_date": "2026-12-31T21:26:49Z",
+      "published_date": "2026-12-31",
+      "pdf_url": "https://mathpreprints.org/PSTRP.FZWZF/v1.pdf",
+      "versions": [
+        {
+          "orig_version": "v1",
+          "version": "MV1",
+          "earliest_utc": "2026-12-31 21:26 UTC",
+          "earliest_utc_iso": "2026-12-31T21:26:49Z",
+          "earliest_source": "GitHub",
+          "date": "2026-12-31",
+          "pdf_url": "https://mathpreprints.org/PSTRP.FZWZF/v1.pdf",
+          "lean4": false,
+          "lean4_status": "none",
+          "lean4_url": "",
+          "note": "",
+          "zenodo_record_id": "25848485",
+          "zenodo_url": "https://zenodo.org/records/25848485",
+          "github_tag": "v1",
+          "github_tag_url": "https://github.com/david44hello/paper_soft_potential_boltzmann_fisher/tree/v1",
+          "hexagon_status": "NONE",
+          "palomar_id": "",
+          "platforms": {
+            "mathfolio": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://mathpreprints.org/PSTRP.FZWZF/mv1/",
+              "utc": "2026-12-31 21:30 UTC",
+              "has_pdf": true
+            },
+            "github": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://github.com/david44hello/paper_soft_potential_boltzmann_fisher/tree/v1",
+              "tag": "v1",
+              "utc": "2026-12-31 21:26 UTC"
+            },
+            "zenodo": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://zenodo.org/records/25848485",
+              "record_id": "25848485",
+              "doi": "10.5281/zenodo.25848485",
+              "version": "v1",
+              "utc": "2026-12-31 21:30 UTC"
+            },
+            "hexagon": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "version": "",
+              "utc": ""
+            },
+            "palomar": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "utc": ""
+            }
+          },
+          "version_slug": "mv1",
+          "authors": [
+            {
+              "name": "Dave Goel",
+              "orcid": "0009-0008-7568-1943",
+              "handle": "davegoel"
+            }
+          ],
+          "pdf_sha256": "775f83108b9bc5ee1d1192a8f3dd11fd2ba0ac023cf9ee6ccf70f4e99343509c",
+          "pdf_bytes": 892123,
+          "proofs": {
+            "has_proofs": true,
+            "sha256sums_url": "https://mathpreprints.org/PSTRP.FZWZF/proofs/v1/SHA256SUMS.txt",
+            "tsr_url": "https://mathpreprints.org/PSTRP.FZWZF/proofs/v1/soft_potential_boltzmann_fisher_v1.pdf.tsr",
+            "tsr_sums_url": "https://mathpreprints.org/PSTRP.FZWZF/proofs/v1/SHA256SUMS.txt.tsr",
+            "ots_url": "https://mathpreprints.org/PSTRP.FZWZF/proofs/v1/soft_potential_boltzmann_fisher_v1.pdf.ots",
+            "ots_sums_url": "https://mathpreprints.org/PSTRP.FZWZF/proofs/v1/SHA256SUMS.txt.ots",
+            "proof_doc_url": "https://mathpreprints.org/PSTRP.FZWZF/proofs/v1/TIMESTAMP_PROOF.md",
+            "github_timestamps_url": "https://github.com/david44hello/paper_soft_potential_boltzmann_fisher/tree/main/timestamps/v1",
+            "files": [
+              "SHA256SUMS.txt",
+              "SHA256SUMS.txt.ots",
+              "SHA256SUMS.txt.tsr",
+              "TIMESTAMP_PROOF.md",
+              "TIMESTAMP_PROOF.txt",
+              "soft_potential_boltzmann_fisher_v1.pdf.ots",
+              "soft_potential_boltzmann_fisher_v1.pdf.tsr"
+            ]
+          }
+        }
+      ],
+      "mirrors": {
+        "master": {
+          "version": "MV1",
+          "url": "https://mathfolio.org/PSTRP.FZWZF",
+          "status": "Master",
+          "pdf_url": "https://mathpreprints.org/PSTRP.FZWZF/v1.pdf"
+        },
+        "zenodo": {
+          "version": "MV1",
+          "doi": "10.5281/zenodo.25848484",
+          "record_id": "25848485",
+          "url": "https://doi.org/10.5281/zenodo.25848484",
+          "status": "Live (MV1)"
+        },
+        "github": {
+          "repo": "david44hello/paper_soft_potential_boltzmann_fisher",
+          "version": "MV1",
+          "tag": "v1",
+          "url": "https://github.com/david44hello/paper_soft_potential_boltzmann_fisher",
+          "status": "Live (MV1)"
+        },
+        "hexagon": {
+          "id": "",
+          "version": "",
+          "url": "",
+          "status": "Not on Hexagon"
+        },
+        "palomar": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "arxiv": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "lean4": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "summary": "",
+          "url": ""
+        },
+        "lean": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "url": ""
+        }
+      }
+    },
     {
       "master_id": "LLCHQ.WNKFD",
       "user": "davegoel",
@@ -2468,7 +2633,7 @@
           "earliest_utc_iso": "2026-12-31T09:06:24Z",
           "earliest_source": "GitHub",
           "date": "2026-12-31",
-          "pdf_url": "https://mathpreprints.org/SVSTM.CFPBK/v1.pdf",
+          "pdf_url": "https://zenodo.org/records/25827149/files/carlsson_rank_odd_primes_top_length_v1.pdf",
           "lean4": false,
           "lean4_status": "none",
           "lean4_url": "",
