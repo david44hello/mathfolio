@@ -1,7 +1,7 @@
 {
   "site_name": "MathPreprints",
   "domain": "mathpreprints.org",
-  "generated_utc": "2026-12-31T23:37:22Z",
+  "generated_utc": "2026-12-31T23:58:35Z",
   "users": [
     {
       "username": "davegoel",
@@ -9,7 +9,7 @@
       "orcid": "0009-0008-7568-1943",
       "affiliation": "Independent",
       "hosting_mode": "hosted",
-      "paper_count": 727,
+      "paper_count": 729,
       "profile_path": "/u/davegoel/",
       "scholar_url": "https://scholar.google.com/citations?user=9O2t-MoAAAAJ",
       "arxiv_url": "https://arxiv.org/a/goel_d_2.html",
@@ -37,8 +37,338 @@
       "external_works": []
     }
   ],
-  "paper_count": 727,
+  "paper_count": 729,
   "papers": [
+    {
+      "master_id": "MMNNW.TQJBN",
+      "user": "davegoel",
+      "lifecycle_state": "ACTIVE",
+      "author": "Dave Goel",
+      "authors": [
+        {
+          "name": "Dave Goel",
+          "orcid": "0009-0008-7568-1943",
+          "handle": "davegoel"
+        }
+      ],
+      "orcid": "0009-0008-7568-1943",
+      "title": "Bilinear and Two-Step Nilpotent Ergodic Averages Collapse into Centralizer Boxes",
+      "abstract": "While L²-norm convergence of multiple ergodic averages for measure-preserving actions of nilpotent groups was established by Walsh, almost-everywhere pointwise convergence and pointwise Gowers uniformity beyond distal systems remain widely open, even for linear bilinear averages (1/N) ∑_(n=1..N) f_1(T_U^n x) f_2(T_V^n x) of the discrete Heisenberg group H_3(ℤ). We introduce commutator-box peeling, a quantitative finite-scale reduction method that collapses non-abelian nilpotent multiple ergodic averages and all integrated finite-interval Gowers U^(s+1)([1,N])-moments of ∏_(m=1..k) f_m(T_m^n x)—for arbitrary distinct pairs in c-step nilpotent groups and arbitrary pairwise distinct k-tuples in 2-step nilpotent groups—into explicit finite-scale boxes supported inside the centralizer C_G(T_l), and inside the abelian subgroup ⟨T_l, Z(G)⟩ whenever G is 2-step nilpotent and T_l fails to commute with every other T_m (or whenever the Engel length equals c for c-step pairs). First, for any two transformations U, V in a c-step nilpotent group G of arbitrary step c ≥ 1, an exact iterated-commutator identity reduces every finite-interval Gowers U^(s+1)([1,N])-moment and every weighted L²-average (uniformly over 1-bounded weights) in r ≤ c steps, with explicit constant 2^(s+2) independent of c, to a commuting (s+2)-fold box along (U, y_r(h)) where y_r is the terminal Engel commutator. Second, for arbitrary k ≥ 2 pairwise distinct elements T_1, …, T_k of any 2-step nilpotent group G, a two-phase commuting/non-commuting symbolic PET reduction with a zero-shift specialization invariant and closed-form central PET collapses every Gowers U^(s+1)([1,N])-moment and weighted L²-average into a non-degenerate box inside C_G(T_l). Even though every homomorphism G → ℤ vanishes on [G, G], restricting to the subgroup H ≤ C_G(T_l) containing the commutator box permits l-transverse homomorphisms φ : H → ℤ that do not vanish on commutators. This yields quantitative N^(−γ) Gowers decay for H-covariant φ-martingale differences, unconditional simultaneous-nilsequence reduction to the abelian-subgroup Pinsker factor Π_H(X) (strictly refining the full-group Pinsker factor Π_G(X)), and...",
+      "category": "Mathematics",
+      "discipline": "Mathematics",
+      "latest_version": "MV1",
+      "version_count": 1,
+      "first_date": "2026-12-31T23:51:55Z",
+      "latest_date": "2026-12-31T23:51:55Z",
+      "published_date": "2026-12-31",
+      "pdf_url": "https://mathpreprints.org/MMNNW.TQJBN/v1.pdf",
+      "versions": [
+        {
+          "orig_version": "v1",
+          "version": "MV1",
+          "earliest_utc": "2026-12-31 23:51 UTC",
+          "earliest_utc_iso": "2026-12-31T23:51:55Z",
+          "earliest_source": "GitHub",
+          "date": "2026-12-31",
+          "pdf_url": "https://mathpreprints.org/MMNNW.TQJBN/v1.pdf",
+          "lean4": false,
+          "lean4_status": "none",
+          "lean4_url": "",
+          "note": "",
+          "zenodo_record_id": "25853258",
+          "zenodo_url": "https://zenodo.org/records/25853258",
+          "github_tag": "v1",
+          "github_tag_url": "https://github.com/david44hello/paper_pointwise_gowers_nilpotent_groups/tree/v1",
+          "hexagon_status": "NONE",
+          "palomar_id": "",
+          "platforms": {
+            "mathfolio": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://mathpreprints.org/MMNNW.TQJBN/mv1/",
+              "utc": "2026-12-31 23:57 UTC",
+              "has_pdf": true
+            },
+            "github": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://github.com/david44hello/paper_pointwise_gowers_nilpotent_groups/tree/v1",
+              "tag": "v1",
+              "utc": "2026-12-31 23:51 UTC"
+            },
+            "zenodo": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://zenodo.org/records/25853258",
+              "record_id": "25853258",
+              "doi": "10.5281/zenodo.25853258",
+              "version": "v1",
+              "utc": "2026-12-31 23:55 UTC"
+            },
+            "hexagon": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "version": "",
+              "utc": ""
+            },
+            "palomar": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "utc": ""
+            }
+          },
+          "version_slug": "mv1",
+          "authors": [
+            {
+              "name": "Dave Goel",
+              "orcid": "0009-0008-7568-1943",
+              "handle": "davegoel"
+            }
+          ],
+          "pdf_sha256": "a9e295c02a0092953a859e2332041bb87257e55f68deeda6fad7c24af00d165c",
+          "pdf_bytes": 742364,
+          "proofs": {
+            "has_proofs": true,
+            "sha256sums_url": "https://mathpreprints.org/MMNNW.TQJBN/proofs/v1/SHA256SUMS.txt",
+            "tsr_url": "https://mathpreprints.org/MMNNW.TQJBN/proofs/v1/pointwise_gowers_nilpotent_groups_v1.pdf.tsr",
+            "tsr_sums_url": "https://mathpreprints.org/MMNNW.TQJBN/proofs/v1/SHA256SUMS.txt.tsr",
+            "ots_url": "https://mathpreprints.org/MMNNW.TQJBN/proofs/v1/pointwise_gowers_nilpotent_groups_v1.pdf.ots",
+            "ots_sums_url": "https://mathpreprints.org/MMNNW.TQJBN/proofs/v1/SHA256SUMS.txt.ots",
+            "proof_doc_url": "https://mathpreprints.org/MMNNW.TQJBN/proofs/v1/TIMESTAMP_PROOF.md",
+            "github_timestamps_url": "https://github.com/david44hello/paper_pointwise_gowers_nilpotent_groups/tree/main/timestamps/v1",
+            "files": [
+              "SHA256SUMS.txt",
+              "SHA256SUMS.txt.ots",
+              "SHA256SUMS.txt.tsr",
+              "TIMESTAMP_PROOF.md",
+              "TIMESTAMP_PROOF.txt",
+              "pointwise_gowers_nilpotent_groups_v1.pdf.ots",
+              "pointwise_gowers_nilpotent_groups_v1.pdf.tsr"
+            ]
+          }
+        }
+      ],
+      "mirrors": {
+        "master": {
+          "version": "MV1",
+          "url": "https://mathfolio.org/MMNNW.TQJBN",
+          "status": "Master",
+          "pdf_url": "https://mathpreprints.org/MMNNW.TQJBN/v1.pdf"
+        },
+        "zenodo": {
+          "version": "MV1",
+          "doi": "10.5281/zenodo.25853257",
+          "record_id": "25853258",
+          "url": "https://doi.org/10.5281/zenodo.25853257",
+          "status": "Live (MV1)"
+        },
+        "github": {
+          "repo": "david44hello/paper_pointwise_gowers_nilpotent_groups",
+          "version": "MV1",
+          "tag": "v1",
+          "url": "https://github.com/david44hello/paper_pointwise_gowers_nilpotent_groups",
+          "status": "Live (MV1)"
+        },
+        "hexagon": {
+          "id": "",
+          "version": "",
+          "url": "",
+          "status": "Not on Hexagon"
+        },
+        "palomar": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "arxiv": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "lean4": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "summary": "",
+          "url": ""
+        },
+        "lean": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "url": ""
+        }
+      }
+    },
+    {
+      "master_id": "BNTFL.MBLPG",
+      "user": "davegoel",
+      "lifecycle_state": "ACTIVE",
+      "author": "Dave Goel",
+      "authors": [
+        {
+          "name": "Dave Goel",
+          "orcid": "0009-0008-7568-1943",
+          "handle": "davegoel"
+        }
+      ],
+      "orcid": "0009-0008-7568-1943",
+      "title": "Multiscale Odd-Prime Cases of Carlsson's (1986) Rank Conjecture Hold",
+      "abstract": "Let p be an odd prime, let h ≥ 1, let E = (ℤ/p)^h, and let X be a connected nonempty finite free E-CW complex with ordinary mod-p cohomology M = H*(X; 𝔽_p) and group-algebra augmentation ideal J ⊂ 𝔽_p E. Carlsson's (1986) rank conjecture predicts that the total mod-p Betti number satisfies dim_(𝔽_p) M ≥ 2^h without Poincaré duality or trivial-action hypotheses. We establish new odd-prime sufficient conditions and sharp modular-representation bounds that overcome four structural barriers in earlier detected-product and generator-bound work. First, for arbitrary n-dimensional 𝔽_p E-modules B and nilpotence exponents f ∈ [⌈30 ln p⌉ + 40, p], we introduce geometric tower restriction (multiscale Jordan-chain restriction), producing a subgroup H ≤ E (with augmentation ideal J_H) satisfying J_H^f B = 0 and codim H ≤ ρ(f) n at the near-optimal rate ρ(f) = O((ln(p/f) + 1)/f), improving earlier Θ(p/f²) bounds; a matching construction on (𝔽_p[t]/(t^p))^(⊕r) (r ≥ 1) proves ρ(f) ≥ (⌈p/f⌉ − 1)/p and shows that 2√(p − 1) − 2 is a hard lower barrier for black-box subgroup restriction. Second, we break the all-rank 2^(s+1) exterior-quotient barrier unconditionally: let V ⊆ M^(odd,>0) be a graded E-submodule with equivariant derived lifts, let y_1, …, y_ℓ (ℓ ≥ 0) be positive even classes of filtration weights at most d_1, …, d_ℓ ≤ p − 1 generating a unital subalgebra 𝒜 ⊆ M together with V, and let τ be the alternating s-form detected by a homogeneous transfer functional at a maximal even exponent tuple b = (b_1, …, b_ℓ) and maximal odd length s, with contraction kernel N, exterior quotient Q(τ), and allowance j = h − s − (1/(p − 1)) ∑_(i=1..ℓ) b_i d_i; assuming j > 0 and E-invariance of τ, there is an explicit absolute constant C_* such that for all sufficiently large primes p, J^(⌊p − C_* √(p ln p)⌋) N = 0 forces dim_(𝔽_p) Q(τ) ≥ (5/2) · 2^s and dim_(𝔽_p) 𝒜 ≥ (5/2) · 2^s ∏_(i=1..ℓ) (1 + b_i) (hence dim_(𝔽_p) M ≥ (5/4) · 2^h for a detected pure-odd product of maximal length s = h − 1), with no bound on dim V, dim N, or dim M and no structural hypothesis on V/N. Third, via purely algebraic exterior-quotient nilpotence transfer and geometric tower restriction, we upgrade...",
+      "category": "Mathematics",
+      "discipline": "Mathematics",
+      "latest_version": "MV1",
+      "version_count": 1,
+      "first_date": "2026-12-31T23:42:01Z",
+      "latest_date": "2026-12-31T23:42:01Z",
+      "published_date": "2026-12-31",
+      "pdf_url": "https://mathpreprints.org/BNTFL.MBLPG/v1.pdf",
+      "versions": [
+        {
+          "orig_version": "v1",
+          "version": "MV1",
+          "earliest_utc": "2026-12-31 23:42 UTC",
+          "earliest_utc_iso": "2026-12-31T23:42:01Z",
+          "earliest_source": "GitHub",
+          "date": "2026-12-31",
+          "pdf_url": "https://mathpreprints.org/BNTFL.MBLPG/v1.pdf",
+          "lean4": false,
+          "lean4_status": "none",
+          "lean4_url": "",
+          "note": "",
+          "zenodo_record_id": "25852632",
+          "zenodo_url": "https://zenodo.org/records/25852632",
+          "github_tag": "v1",
+          "github_tag_url": "https://github.com/david44hello/paper_carlsson_rank_multiscale_even_unconditional/tree/v1",
+          "hexagon_status": "NONE",
+          "palomar_id": "",
+          "platforms": {
+            "mathfolio": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://mathpreprints.org/BNTFL.MBLPG/mv1/",
+              "utc": "2026-12-31 23:57 UTC",
+              "has_pdf": true
+            },
+            "github": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://github.com/david44hello/paper_carlsson_rank_multiscale_even_unconditional/tree/v1",
+              "tag": "v1",
+              "utc": "2026-12-31 23:42 UTC"
+            },
+            "zenodo": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://zenodo.org/records/25852632",
+              "record_id": "25852632",
+              "doi": "10.5281/zenodo.25852632",
+              "version": "v1",
+              "utc": "2026-12-31 23:45 UTC"
+            },
+            "hexagon": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "version": "",
+              "utc": ""
+            },
+            "palomar": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "utc": ""
+            }
+          },
+          "version_slug": "mv1",
+          "authors": [
+            {
+              "name": "Dave Goel",
+              "orcid": "0009-0008-7568-1943",
+              "handle": "davegoel"
+            }
+          ],
+          "pdf_sha256": "06d4c4815514772ceda5018d7fd0f6fd72f36c3d6de8362d40050e55fcce5356",
+          "pdf_bytes": 953526,
+          "proofs": {
+            "has_proofs": true,
+            "sha256sums_url": "https://mathpreprints.org/BNTFL.MBLPG/proofs/v1/SHA256SUMS.txt",
+            "tsr_url": "https://mathpreprints.org/BNTFL.MBLPG/proofs/v1/carlsson_rank_multiscale_even_unconditional_v1.pdf.tsr",
+            "tsr_sums_url": "https://mathpreprints.org/BNTFL.MBLPG/proofs/v1/SHA256SUMS.txt.tsr",
+            "ots_url": "https://mathpreprints.org/BNTFL.MBLPG/proofs/v1/carlsson_rank_multiscale_even_unconditional_v1.pdf.ots",
+            "ots_sums_url": "https://mathpreprints.org/BNTFL.MBLPG/proofs/v1/SHA256SUMS.txt.ots",
+            "proof_doc_url": "https://mathpreprints.org/BNTFL.MBLPG/proofs/v1/TIMESTAMP_PROOF.md",
+            "github_timestamps_url": "https://github.com/david44hello/paper_carlsson_rank_multiscale_even_unconditional/tree/main/timestamps/v1",
+            "files": [
+              "SHA256SUMS.txt",
+              "SHA256SUMS.txt.ots",
+              "SHA256SUMS.txt.tsr",
+              "TIMESTAMP_PROOF.md",
+              "TIMESTAMP_PROOF.txt",
+              "carlsson_rank_multiscale_even_unconditional_v1.pdf.ots",
+              "carlsson_rank_multiscale_even_unconditional_v1.pdf.tsr"
+            ]
+          }
+        }
+      ],
+      "mirrors": {
+        "master": {
+          "version": "MV1",
+          "url": "https://mathfolio.org/BNTFL.MBLPG",
+          "status": "Master",
+          "pdf_url": "https://mathpreprints.org/BNTFL.MBLPG/v1.pdf"
+        },
+        "zenodo": {
+          "version": "MV1",
+          "doi": "10.5281/zenodo.25852631",
+          "record_id": "25852632",
+          "url": "https://doi.org/10.5281/zenodo.25852631",
+          "status": "Live (MV1)"
+        },
+        "github": {
+          "repo": "david44hello/paper_carlsson_rank_multiscale_even_unconditional",
+          "version": "MV1",
+          "tag": "v1",
+          "url": "https://github.com/david44hello/paper_carlsson_rank_multiscale_even_unconditional",
+          "status": "Live (MV1)"
+        },
+        "hexagon": {
+          "id": "",
+          "version": "",
+          "url": "",
+          "status": "Not on Hexagon"
+        },
+        "palomar": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "arxiv": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "lean4": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "summary": "",
+          "url": ""
+        },
+        "lean": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "url": ""
+        }
+      }
+    },
     {
       "master_id": "WZQGH.RRLLH",
       "user": "davegoel",
@@ -24000,16 +24330,104 @@
       ],
       "orcid": "0009-0008-7568-1943",
       "title": "Energy-Minimizing Griffith Cracks Are Regular Almost Everywhere in Every Dimension, Solving Labourie and Lemenant's (2023) Open Problem",
-      "abstract": "In the variational theory of brittle fracture, a crack $K$ and the displacement $u$ of a linearly elastic body minimize the Griffith energy, which is the elastic energy of $u$ outside $K$ plus the surface area $\\mathcal{H}^{N-1}(K)$ of the crack. We prove that in every dimension $N\\ge 2$, and for every constant symmetric positive-definite elasticity tensor, the crack of a local minimizer is a $C^{1,1/2}$ hypersurface outside a relatively closed set of $\\mathcal{H}^{N-1}$-measure zero. Labourie and Lemenant (2023) proved regularity in every dimension at places where the crack is flat and separates the two sides of a ball, and they named it a difficult open problem to show that this separation holds almost everywhere. We remove the separation assumption. In the plane this was done by Friedrich, Labourie and Stinson with a piecewise Korn inequality that is known, to our knowledge, only for $N=2$. Our main result is an $\\varepsilon$-regularity theorem for local almost-minimizers with gauge $h(t)=h(1)t^\\alpha$, $0<\\alpha<1$: if, in a ball centered on the crack, the crack is flat enough, the normalized jump of the displacement across it is large enough and the gauge is small enough, then in a smaller concentric ball the crack is a $C^{1,\\alpha/2}$ graph, and a $C^{1,1/2}$ hypersurface if $h\\equiv 0$. The new step is a quantitative separation theorem in every dimension, which uses no piecewise Korn inequality and does not assume that the crack is rectifiable: if a flat crack in a ball has nearly minimal area, the elastic energy is small, and the displacement has a definite and nearly constant jump across the crack, then a smaller concentric ball is separated by a Lipschitz graph that lies in the crack up to a set of small area. The proof integrates the symmetric gradient along lines in an open cone of directions, and combines the Besicovitch–Federer projection theorem with the Hardy–Littlewood maximal inequality. This work was done with the assistance of AI tools under the author's supervision and steer; the author takes full responsibility for all contents.",
+      "abstract": "In the variational theory of brittle fracture, a crack K and a displacement u minimize the Griffith energy: the elastic energy outside K plus the crack area ℋ^(N−1)(K). We prove that in every dimension N ≥ 2, for every constant symmetric positive-definite elasticity tensor, the crack of the strong representative of a GSBD² local minimizer is a C^(1,1/2) hypersurface outside a relatively closed ℋ^(N−1)-null set. We thus remove the a priori separation assumption of Labourie and Lemenant (2023) and solve their open problem without piecewise Korn inequalities. For a coral local almost-minimizer with gauge h(t) = h(1) t^α (0 < α < 1), if a ball centered on K is flat enough, with large normalized jump and small gauge, then K is a C^(1,α/2) graph in a smaller concentric ball (and C^(1,1/2) on the same concentric ball when h ≡ 0). The new step is a quantitative local separation theorem in ℝ^N assuming no rectifiability, proved by antipodal cone slicing. Lean source link (when available): https://github.com/david44hello/paper_griffith_crack_regularity/tree/main/lean This work was done with the assistance of AI tools under the author's supervision and steer; the author takes full responsibility for all contents.",
       "category": "Mathematics",
       "discipline": "Mathematics",
-      "latest_version": "MV1",
-      "version_count": 1,
+      "latest_version": "MV2",
+      "version_count": 2,
       "first_date": "2026-12-29T04:52:46Z",
-      "latest_date": "2026-12-29T04:52:46Z",
+      "latest_date": "2026-12-31T23:53:05Z",
       "published_date": "2026-12-29",
-      "pdf_url": "https://mathpreprints.org/GGDCJ.JMFXV/v1.pdf",
+      "pdf_url": "https://mathpreprints.org/GGDCJ.JMFXV/v2.pdf",
       "versions": [
+        {
+          "orig_version": "v2",
+          "version": "MV2",
+          "earliest_utc": "2026-12-31 23:53 UTC",
+          "earliest_utc_iso": "2026-12-31T23:53:05Z",
+          "earliest_source": "GitHub",
+          "date": "2026-12-31",
+          "pdf_url": "https://mathpreprints.org/GGDCJ.JMFXV/v2.pdf",
+          "lean4": true,
+          "lean4_status": "partial",
+          "lean4_url": "https://github.com/david44hello/paper_griffith_crack_regularity/tree/main/lean",
+          "note": "",
+          "zenodo_record_id": "25853225",
+          "zenodo_url": "https://zenodo.org/records/25853225",
+          "github_tag": "v2",
+          "github_tag_url": "https://github.com/david44hello/paper_griffith_crack_regularity/tree/v2",
+          "hexagon_status": "QUEUED",
+          "palomar_id": "",
+          "platforms": {
+            "mathfolio": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://mathpreprints.org/GGDCJ.JMFXV/mv2/",
+              "utc": "2026-12-31 23:55 UTC",
+              "has_pdf": true
+            },
+            "github": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://github.com/david44hello/paper_griffith_crack_regularity/tree/v2",
+              "tag": "v2",
+              "utc": "2026-12-31 23:53 UTC"
+            },
+            "zenodo": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://zenodo.org/records/25853225",
+              "record_id": "25853225",
+              "doi": "10.5281/zenodo.25853225",
+              "version": "v2",
+              "utc": "2026-12-31 23:55 UTC"
+            },
+            "hexagon": {
+              "present": false,
+              "status": "QUEUED",
+              "url": "https://hexagonmath.org/2612.13173",
+              "id": "2612.13173",
+              "version": "",
+              "utc": ""
+            },
+            "palomar": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "utc": ""
+            }
+          },
+          "version_slug": "mv2",
+          "authors": [
+            {
+              "name": "Dave Goel",
+              "orcid": "0009-0008-7568-1943",
+              "handle": "davegoel"
+            }
+          ],
+          "pdf_sha256": "32d88a690c055af501244415b00a8cadd4b73ecd04b734b0d52290cbdb823580",
+          "pdf_bytes": 962769,
+          "proofs": {
+            "has_proofs": true,
+            "sha256sums_url": "https://mathpreprints.org/GGDCJ.JMFXV/proofs/v2/SHA256SUMS.txt",
+            "tsr_url": "https://mathpreprints.org/GGDCJ.JMFXV/proofs/v2/griffith_crack_regularity_v2.pdf.tsr",
+            "tsr_sums_url": "https://mathpreprints.org/GGDCJ.JMFXV/proofs/v2/SHA256SUMS.txt.tsr",
+            "ots_url": "https://mathpreprints.org/GGDCJ.JMFXV/proofs/v2/griffith_crack_regularity_v2.pdf.ots",
+            "ots_sums_url": "https://mathpreprints.org/GGDCJ.JMFXV/proofs/v2/SHA256SUMS.txt.ots",
+            "proof_doc_url": "https://mathpreprints.org/GGDCJ.JMFXV/proofs/v2/TIMESTAMP_PROOF.md",
+            "github_timestamps_url": "https://github.com/david44hello/paper_griffith_crack_regularity/tree/main/timestamps/v2",
+            "files": [
+              "SHA256SUMS.txt",
+              "SHA256SUMS.txt.ots",
+              "SHA256SUMS.txt.tsr",
+              "TIMESTAMP_PROOF.md",
+              "TIMESTAMP_PROOF.txt",
+              "griffith_crack_regularity_v2.pdf.ots",
+              "griffith_crack_regularity_v2.pdf.tsr"
+            ]
+          }
+        },
         {
           "orig_version": "v1",
           "version": "MV1",
@@ -24101,24 +24519,24 @@
       ],
       "mirrors": {
         "master": {
-          "version": "MV1",
+          "version": "MV2",
           "url": "https://mathfolio.org/GGDCJ.JMFXV",
           "status": "Master",
-          "pdf_url": "https://mathpreprints.org/GGDCJ.JMFXV/v1.pdf"
+          "pdf_url": "https://mathpreprints.org/GGDCJ.JMFXV/v2.pdf"
         },
         "zenodo": {
-          "version": "MV1",
+          "version": "MV2",
           "doi": "10.5281/zenodo.25738412",
-          "record_id": "25738413",
+          "record_id": "25853225",
           "url": "https://doi.org/10.5281/zenodo.25738412",
-          "status": "Live (MV1)"
+          "status": "Live (MV2)"
         },
         "github": {
           "repo": "david44hello/paper_griffith_crack_regularity",
-          "version": "MV1",
-          "tag": "v1",
+          "version": "MV2",
+          "tag": "v2",
           "url": "https://github.com/david44hello/paper_griffith_crack_regularity",
-          "status": "Live (MV1)"
+          "status": "Live (MV2)"
         },
         "hexagon": {
           "id": "2612.13173",
