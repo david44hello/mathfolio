@@ -1,7 +1,7 @@
 {
   "site_name": "MathPreprints",
   "domain": "mathpreprints.org",
-  "generated_utc": "2027-01-01T20:19:42Z",
+  "generated_utc": "2027-01-01T20:20:58Z",
   "users": [
     {
       "username": "davegoel",
@@ -16090,17 +16090,105 @@
         }
       ],
       "orcid": "0009-0008-7568-1943",
-      "title": "A Planar Hard-Sphere Boltzmann Gas Follows Euler's Equations Until the First Shock, However Far From Local Equilibrium It Starts",
+      "title": "The Boltzmann–Euler Limit in Hilbert's (1900) Sixth Problem Holds Until the First Shock for Planar Hard-Sphere Gases, However Far From Local Equilibrium They Start",
       "abstract": "If the mean free path ε of a gas is small, the equations of Euler should describe it until a shock appears. This is a part of Hilbert's sixth problem. For the Boltzmann equation and smooth flows it is known for data that are close to a local Maxwellian. How much must one know about the gas at the beginning? We consider hard spheres, with one space and three velocity variables, and flows of any size with velocities in the direction of the space variable that are smooth on [0, T], without vacuum and constant far away. We give two answers. First, the gas may start far from local equilibrium. Let the datum be smooth in space, but possibly far from every Maxwellian at each point of a bounded interval outside of which the gas is in equilibrium. Then after a time of the order ε|log ε| the gas follows the flow that starts with the density, velocity and temperature of the datum, uniformly in space and in a weighted supremum norm in the velocity. Nothing has to be small except ε. Second, for rough data small entropy is enough. The entropy of the gas relative to the flow is on [0, T] at most C(H₀ + ε²), where H₀ is its value at the time zero and C depends only on the flow. The method of relative entropy would give such a bound if one could control the heat flux. To our knowledge this needed until now an assumption on the solution or stronger ones on the data. Here the data may contain dense drops, holes and beams of fast particles. The order is exact: on [0, T] no solution stays closer than c(H₀ + ε²) to a nonconstant flow, if ε is small. With a weaker rate the flow may have contact discontinuities of any strength, and the limit holds for all Riemann problems with velocities in this direction and without shocks and vacuum, on bounded time intervals. A rarefaction wave of any strength without vacuum, even one that starts from a jump, absorbs every disturbance with finite norm and entropy, however large: for fixed ε the solution converges to the wave for large times, uniformly in space. All data are bounded with velocity decay of an order larger than six, and in the second answer this need not be uniform in ε. The proof uses an exact identity for the entropy relative to...",
       "category": "Mathematics",
       "discipline": "Mathematics",
-      "latest_version": "MV2",
-      "version_count": 2,
+      "latest_version": "MV3",
+      "version_count": 3,
       "first_date": "2026-12-30T09:22:05Z",
-      "latest_date": "2026-12-30T15:10:04Z",
+      "latest_date": "2027-01-01T20:17:28Z",
       "published_date": "2026-12-30",
-      "pdf_url": "https://mathpreprints.org/ZCDNX.RMSDN/v2.pdf",
+      "pdf_url": "https://mathpreprints.org/ZCDNX.RMSDN/v3.pdf",
       "versions": [
+        {
+          "orig_version": "v3",
+          "version": "MV3",
+          "earliest_utc": "2027-01-01 20:17 UTC",
+          "earliest_utc_iso": "2027-01-01T20:17:28Z",
+          "earliest_source": "GitHub",
+          "date": "2027-01-01",
+          "pdf_url": "https://mathpreprints.org/ZCDNX.RMSDN/v3.pdf",
+          "lean4": true,
+          "lean4_status": "partial",
+          "lean4_url": "https://github.com/david44hello/paper_hard_sphere_gas_follows_euler/tree/main/lean",
+          "note": "",
+          "zenodo_record_id": "",
+          "zenodo_url": "",
+          "github_tag": "v3",
+          "github_tag_url": "https://github.com/david44hello/paper_hard_sphere_gas_follows_euler/tree/v3",
+          "hexagon_status": "NONE",
+          "palomar_id": "",
+          "platforms": {
+            "mathfolio": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://mathpreprints.org/ZCDNX.RMSDN/mv3/",
+              "utc": "2027-01-01 20:20 UTC",
+              "has_pdf": true
+            },
+            "github": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://github.com/david44hello/paper_hard_sphere_gas_follows_euler/tree/v3",
+              "tag": "v3",
+              "utc": "2027-01-01 20:17 UTC"
+            },
+            "zenodo": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "record_id": "",
+              "doi": "",
+              "version": "",
+              "utc": ""
+            },
+            "hexagon": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "version": "",
+              "utc": ""
+            },
+            "palomar": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "utc": ""
+            }
+          },
+          "version_slug": "mv3",
+          "authors": [
+            {
+              "name": "Dave Goel",
+              "orcid": "0009-0008-7568-1943",
+              "handle": "davegoel"
+            }
+          ],
+          "pdf_sha256": "f4e719adad31d7fff72d6172a80b7d6e313b8799a934b6dca99d199ec4fc8665",
+          "pdf_bytes": 1814925,
+          "proofs": {
+            "has_proofs": true,
+            "sha256sums_url": "https://mathpreprints.org/ZCDNX.RMSDN/proofs/v3/SHA256SUMS.txt",
+            "tsr_url": "https://mathpreprints.org/ZCDNX.RMSDN/proofs/v3/hard_sphere_gas_follows_euler_v3.pdf.tsr",
+            "tsr_sums_url": "https://mathpreprints.org/ZCDNX.RMSDN/proofs/v3/SHA256SUMS.txt.tsr",
+            "ots_url": "https://mathpreprints.org/ZCDNX.RMSDN/proofs/v3/hard_sphere_gas_follows_euler_v3.pdf.ots",
+            "ots_sums_url": "https://mathpreprints.org/ZCDNX.RMSDN/proofs/v3/SHA256SUMS.txt.ots",
+            "proof_doc_url": "https://mathpreprints.org/ZCDNX.RMSDN/proofs/v3/TIMESTAMP_PROOF.md",
+            "github_timestamps_url": "https://github.com/david44hello/paper_hard_sphere_gas_follows_euler/tree/main/timestamps/v3",
+            "files": [
+              "SHA256SUMS.txt",
+              "SHA256SUMS.txt.ots",
+              "SHA256SUMS.txt.tsr",
+              "TIMESTAMP_PROOF.md",
+              "TIMESTAMP_PROOF.txt",
+              "hard_sphere_gas_follows_euler_v3.pdf.ots",
+              "hard_sphere_gas_follows_euler_v3.pdf.tsr"
+            ]
+          }
+        },
         {
           "orig_version": "v2",
           "version": "MV2",
@@ -16108,7 +16196,7 @@
           "earliest_utc_iso": "2026-12-30T15:10:04Z",
           "earliest_source": "Zenodo",
           "date": "2026-12-30",
-          "pdf_url": "https://mathpreprints.org/ZCDNX.RMSDN/v2.pdf",
+          "pdf_url": "https://zenodo.org/records/25790940/files/hard_sphere_gas_follows_euler_v2.pdf",
           "lean4": true,
           "lean4_status": "partial",
           "lean4_url": "https://github.com/david44hello/paper_hard_sphere_gas_follows_euler/tree/main/lean",
@@ -16196,7 +16284,7 @@
           "earliest_utc_iso": "2026-12-30T09:22:05Z",
           "earliest_source": "GitHub",
           "date": "2026-12-30",
-          "pdf_url": "https://zenodo.org/records/25783827/files/hard_sphere_gas_follows_euler_v1.pdf",
+          "pdf_url": "https://mathpreprints.org/ZCDNX.RMSDN/v1.pdf",
           "lean4": false,
           "lean4_status": "none",
           "lean4_url": "",
@@ -16280,10 +16368,10 @@
       ],
       "mirrors": {
         "master": {
-          "version": "MV2",
+          "version": "MV3",
           "url": "https://mathfolio.org/ZCDNX.RMSDN",
           "status": "Master",
-          "pdf_url": "https://mathpreprints.org/ZCDNX.RMSDN/v2.pdf"
+          "pdf_url": "https://mathpreprints.org/ZCDNX.RMSDN/v3.pdf"
         },
         "zenodo": {
           "version": "MV2",
@@ -16294,10 +16382,10 @@
         },
         "github": {
           "repo": "david44hello/paper_hard_sphere_gas_follows_euler",
-          "version": "MV2",
-          "tag": "v2",
+          "version": "MV3",
+          "tag": "v3",
           "url": "https://github.com/david44hello/paper_hard_sphere_gas_follows_euler",
-          "status": "Live (MV2)"
+          "status": "Live (MV3)"
         },
         "hexagon": {
           "id": "2701.00068",
