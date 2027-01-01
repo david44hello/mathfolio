@@ -1,7 +1,7 @@
 {
   "site_name": "MathPreprints",
   "domain": "mathpreprints.org",
-  "generated_utc": "2027-01-01T18:45:01Z",
+  "generated_utc": "2027-01-01T20:16:37Z",
   "users": [
     {
       "username": "davegoel",
@@ -11584,13 +11584,101 @@
       "abstract": "Kac (1956) proposed to derive the relaxation of a gas to equilibrium from N particles that collide at random in pairs, with estimates uniform in N. For hard spheres the known bounds for the entropy that are uniform in N suppose chaos, and Mischler and Mouhot (2013) left uniform-in-N entropic relaxation for hard spheres without a Fisher-information bound as an open problem. We settle this problem without chaos or Fisher-information assumptions. Let the N particles begin with any symmetric density of finite entropy on the sphere of momentum 0 and energy 3N, with arbitrary correlations. Then the relative entropy per particle satisfies h(t) ≤ 2e^(−ct)h(0) for all t > 0 and N ≥ 2, where c > 0 depends only on the law of the collisions. This holds for hard spheres and, without angular cut-off, for all repulsive forces r^(−p) with p > 5. For N → ∞ we get H(f(t)) ≤ 2e^(−ct)H(f(0)) for every solution f of the homogeneous Boltzmann equation with mass and temperature 1, momentum 0, constant energy, and a finite relative entropy H that does not increase. Cercignani (1982) conjectured that H is at most a constant times the entropy production. For these gases this is false, but it is true in the mean over a fixed time, with one constant for all these solutions (for hard spheres and bounded angular kernels, and likewise without cut-off via the H-theorem with equality). The heat flow on the sphere shows that the entropy is at most a constant times its production, up to what is known about the fast particles. Along the evolution this knowledge is lost, because fast particles collide often and become slow. Without cut-off we look at them with a small error, and what it hides is bounded by the production. Mixtures are treated by linearity, and densities near the equilibrium by the spectral gap of Carlen, Carvalho and Loss (2020). For Kac's walk, where the velocities are numbers, the production D satisfies D ≥ c h^(1+1/(k−1)) for each k > 1, if the symmetric density is at most e^(KN) and the moment of order 2k is bounded, with c free of N. Einav (2011) asked for such a bound. Lean source link (when available):...",
       "category": "Mathematics",
       "discipline": "Mathematics",
-      "latest_version": "MV2",
-      "version_count": 2,
+      "latest_version": "MV3",
+      "version_count": 3,
       "first_date": "2026-12-31T04:23:01Z",
-      "latest_date": "2026-12-31T15:16:51Z",
+      "latest_date": "2027-01-01T20:12:26Z",
       "published_date": "2026-12-31",
-      "pdf_url": "https://mathpreprints.org/KBMTH.RMJSJ/v2.pdf",
+      "pdf_url": "https://mathpreprints.org/KBMTH.RMJSJ/v3.pdf",
       "versions": [
+        {
+          "orig_version": "v3",
+          "version": "MV3",
+          "earliest_utc": "2027-01-01 20:12 UTC",
+          "earliest_utc_iso": "2027-01-01T20:12:26Z",
+          "earliest_source": "GitHub",
+          "date": "2027-01-01",
+          "pdf_url": "https://mathpreprints.org/KBMTH.RMJSJ/v3.pdf",
+          "lean4": true,
+          "lean4_status": "partial",
+          "lean4_url": "https://github.com/david44hello/paper_kac_exponential_relaxation_without_chaos/tree/main/lean",
+          "note": "",
+          "zenodo_record_id": "",
+          "zenodo_url": "",
+          "github_tag": "v3",
+          "github_tag_url": "https://github.com/david44hello/paper_kac_exponential_relaxation_without_chaos/tree/v3",
+          "hexagon_status": "NONE",
+          "palomar_id": "",
+          "platforms": {
+            "mathfolio": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://mathpreprints.org/KBMTH.RMJSJ/mv3/",
+              "utc": "2027-01-01 20:15 UTC",
+              "has_pdf": true
+            },
+            "github": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://github.com/david44hello/paper_kac_exponential_relaxation_without_chaos/tree/v3",
+              "tag": "v3",
+              "utc": "2027-01-01 20:12 UTC"
+            },
+            "zenodo": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "record_id": "",
+              "doi": "",
+              "version": "",
+              "utc": ""
+            },
+            "hexagon": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "version": "",
+              "utc": ""
+            },
+            "palomar": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "utc": ""
+            }
+          },
+          "version_slug": "mv3",
+          "authors": [
+            {
+              "name": "Dave Goel",
+              "orcid": "0009-0008-7568-1943",
+              "handle": "davegoel"
+            }
+          ],
+          "pdf_sha256": "3725b06976896bf9c2cb0c8ccaacf21b36d7aeadf7c88f37447e795283be320d",
+          "pdf_bytes": 2091786,
+          "proofs": {
+            "has_proofs": true,
+            "sha256sums_url": "https://mathpreprints.org/KBMTH.RMJSJ/proofs/v3/SHA256SUMS.txt",
+            "tsr_url": "https://mathpreprints.org/KBMTH.RMJSJ/proofs/v3/kac_exponential_relaxation_without_chaos_v3.pdf.tsr",
+            "tsr_sums_url": "https://mathpreprints.org/KBMTH.RMJSJ/proofs/v3/SHA256SUMS.txt.tsr",
+            "ots_url": "https://mathpreprints.org/KBMTH.RMJSJ/proofs/v3/kac_exponential_relaxation_without_chaos_v3.pdf.ots",
+            "ots_sums_url": "https://mathpreprints.org/KBMTH.RMJSJ/proofs/v3/SHA256SUMS.txt.ots",
+            "proof_doc_url": "https://mathpreprints.org/KBMTH.RMJSJ/proofs/v3/TIMESTAMP_PROOF.md",
+            "github_timestamps_url": "https://github.com/david44hello/paper_kac_exponential_relaxation_without_chaos/tree/main/timestamps/v3",
+            "files": [
+              "SHA256SUMS.txt",
+              "SHA256SUMS.txt.ots",
+              "SHA256SUMS.txt.tsr",
+              "TIMESTAMP_PROOF.md",
+              "TIMESTAMP_PROOF.txt",
+              "kac_exponential_relaxation_without_chaos_v3.pdf.ots",
+              "kac_exponential_relaxation_without_chaos_v3.pdf.tsr"
+            ]
+          }
+        },
         {
           "orig_version": "v2",
           "version": "MV2",
@@ -11598,7 +11686,7 @@
           "earliest_utc_iso": "2026-12-31T15:16:51Z",
           "earliest_source": "GitHub",
           "date": "2026-12-31",
-          "pdf_url": "https://mathpreprints.org/KBMTH.RMJSJ/v2.pdf",
+          "pdf_url": "https://zenodo.org/records/25837864/files/kac_exponential_relaxation_without_chaos_v2.pdf",
           "lean4": true,
           "lean4_status": "partial",
           "lean4_url": "https://github.com/david44hello/paper_kac_exponential_relaxation_without_chaos/tree/main/lean",
@@ -11686,7 +11774,7 @@
           "earliest_utc_iso": "2026-12-31T04:23:01Z",
           "earliest_source": "GitHub",
           "date": "2026-12-31",
-          "pdf_url": "https://zenodo.org/records/25821219/files/kac_exponential_relaxation_without_chaos_v1.pdf",
+          "pdf_url": "https://mathpreprints.org/KBMTH.RMJSJ/v1.pdf",
           "lean4": false,
           "lean4_status": "none",
           "lean4_url": "",
@@ -11770,10 +11858,10 @@
       ],
       "mirrors": {
         "master": {
-          "version": "MV2",
+          "version": "MV3",
           "url": "https://mathfolio.org/KBMTH.RMJSJ",
           "status": "Master",
-          "pdf_url": "https://mathpreprints.org/KBMTH.RMJSJ/v2.pdf"
+          "pdf_url": "https://mathpreprints.org/KBMTH.RMJSJ/v3.pdf"
         },
         "zenodo": {
           "version": "MV2",
@@ -11784,10 +11872,10 @@
         },
         "github": {
           "repo": "david44hello/paper_kac_exponential_relaxation_without_chaos",
-          "version": "MV2",
-          "tag": "v2",
+          "version": "MV3",
+          "tag": "v3",
           "url": "https://github.com/david44hello/paper_kac_exponential_relaxation_without_chaos",
-          "status": "Live (MV2)"
+          "status": "Live (MV3)"
         },
         "hexagon": {
           "id": "2701.00223",
