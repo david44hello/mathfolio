@@ -11,7 +11,7 @@ Timestamp Status at a Glance
 - Proof Package Generated: 2027-01-01 11:30:12 UTC
 - Manifest (SHA256SUMS.txt) SHA-256: 13f1d74c879fd79cb79a90ca182f9310a8fa16bf74ddde04ab0025d147bf2915
 - RFC 3161 Trusted Timestamp (Instant UTC): VERIFIED — 2027-01-01 11:30:06 UTC (signed by DigiCert, serial 0xC545ED41D08CECC25E774C792B1AAEA6; verified locally with OpenSSL against system CA root bundle)
-- OpenTimestamps (Bitcoin Blockchain): Pending Bitcoin confirmation — submitted 2027-01-01 11:30 UTC (4 public Bitcoin calendar(s) committed; Bitcoin block inclusion typically completes in 1–2 hours; not yet Bitcoin-confirmed)
+- OpenTimestamps (Bitcoin Blockchain): Confirmed in Bitcoin block #982613 at 2027-01-01 11:41:46 UTC (block hash 0000000000000000000232dbcea47b836bbc3b6f0c44be6044a8265081427d0e; cryptographically verified merkle root)
 
 Certified Files & Exact SHA-256 Fingerprints
 --------------------------------------------
@@ -24,8 +24,8 @@ Cryptographic Proof Files in This Folder
 ----------------------------------------
 - RFC 3161 (.tsr): SHA256SUMS.txt.tsr certifies SHA256SUMS.txt (SHA-256 13f1d74c879fd79cb79a90ca182f9310a8fa16bf74ddde04ab0025d147bf2915) at 2027-01-01 11:30:06 UTC via DigiCert (http://timestamp.digicert.com), status: VERIFIED.
 - RFC 3161 (.tsr): sign_fields_multiple_ergodic_averages_v2.pdf.tsr certifies sign_fields_multiple_ergodic_averages_v2.pdf (SHA-256 1982a1603dd7d14a2800db643418cb51ad01b444e53a845b0d1be4d583246567) at 2027-01-01 11:30:06 UTC via DigiCert (http://timestamp.digicert.com), status: VERIFIED.
-- OpenTimestamps (.ots): SHA256SUMS.txt.ots certifies SHA256SUMS.txt (SHA-256 13f1d74c879fd79cb79a90ca182f9310a8fa16bf74ddde04ab0025d147bf2915) — Pending Bitcoin confirmation — submitted 2027-01-01 11:30 UTC (calendars: https://alice.btc.calendar.opentimestamps.org, https://bob.btc.calendar.opentimestamps.org, https://btc.calendar.catallaxy.com, https://finney.calendar.eternitywall.com).
-- OpenTimestamps (.ots): sign_fields_multiple_ergodic_averages_v2.pdf.ots certifies sign_fields_multiple_ergodic_averages_v2.pdf (SHA-256 1982a1603dd7d14a2800db643418cb51ad01b444e53a845b0d1be4d583246567) — Pending Bitcoin confirmation — submitted 2027-01-01 11:30 UTC (calendars: https://alice.btc.calendar.opentimestamps.org, https://bob.btc.calendar.opentimestamps.org, https://btc.calendar.catallaxy.com, https://finney.calendar.eternitywall.com).
+- OpenTimestamps (.ots): SHA256SUMS.txt.ots certifies SHA256SUMS.txt (SHA-256 13f1d74c879fd79cb79a90ca182f9310a8fa16bf74ddde04ab0025d147bf2915) — Confirmed in Bitcoin block #982613 at 2027-01-01 11:41:46 UTC (block 0000000000000000000232dbcea47b836bbc3b6f0c44be6044a8265081427d0e).
+- OpenTimestamps (.ots): sign_fields_multiple_ergodic_averages_v2.pdf.ots certifies sign_fields_multiple_ergodic_averages_v2.pdf (SHA-256 1982a1603dd7d14a2800db643418cb51ad01b444e53a845b0d1be4d583246567) — Confirmed in Bitcoin block #982613 at 2027-01-01 11:41:46 UTC (block 0000000000000000000232dbcea47b836bbc3b6f0c44be6044a8265081427d0e).
 
 Public Links & Third-Party Web Archives
 ---------------------------------------

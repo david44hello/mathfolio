@@ -1,7 +1,7 @@
 {
   "site_name": "MathPreprints",
   "domain": "mathpreprints.org",
-  "generated_utc": "2027-01-01T13:26:21Z",
+  "generated_utc": "2027-01-01T13:36:42Z",
   "users": [
     {
       "username": "davegoel",
@@ -9,7 +9,7 @@
       "orcid": "0009-0008-7568-1943",
       "affiliation": "Independent",
       "hosting_mode": "hosted",
-      "paper_count": 754,
+      "paper_count": 755,
       "profile_path": "/u/davegoel/",
       "scholar_url": "https://scholar.google.com/citations?user=9O2t-MoAAAAJ",
       "arxiv_url": "https://arxiv.org/a/goel_d_2.html",
@@ -37,8 +37,173 @@
       "external_works": []
     }
   ],
-  "paper_count": 754,
+  "paper_count": 755,
   "papers": [
+    {
+      "master_id": "CRTWM.TXJXL",
+      "user": "davegoel",
+      "lifecycle_state": "ACTIVE",
+      "author": "Dave Goel",
+      "authors": [
+        {
+          "name": "Dave Goel",
+          "orcid": "0009-0008-7568-1943",
+          "handle": "davegoel"
+        }
+      ],
+      "orcid": "0009-0008-7568-1943",
+      "title": "Singular Nonlinear and Mixed-Parity Cases of Carlsson's (1986) Rank Conjecture Hold",
+      "abstract": "Let p ≥ 3 be an odd prime, h ≥ 4, and E = (ℤ/p)^h act freely on a connected nonempty finite E-CW complex X with ordinary cohomology M = H*(X; k) over k = 𝔽_p^alg. Carlsson's (1986) rank conjecture predicts dim_k M ≥ 2^h without dimension, Poincaré duality, or trivial-action hypotheses. We break three structural barriers in the odd-prime Chow-obstruction and cyclic-model program by introducing three self-contained mechanisms: (1) a +3 Koszul-periodicity collapse combined with a characteristic-p Frobenius-lift Nakayama argument, proving automatic Λ₁-freeness of localized group cohomology and zero-splitting multi-stage Koszul perfection on the zero locus of lower transgressions without enlarging the bad locus; (2) local Steenrod linearization via a commutator–Moore-determinant proof of Serre's theorem and Kudo's transgression theorem for arbitrary nontrivial E-actions, extracting an exact 𝔽_p-rational linear subspace V(E') (for a rank-(h − c) subgroup E' ≤ E, with c = s on minimal-height components) inside arbitrarily singular nonlinear transgression loci under a cohomological gap or row-0 stability, and without any gap establishing a universal Steenrod height-jumping dichotomy; and (3) punctured-spectrum Picard splitting, which combines the New Intersection Theorem, double-end Eagon–Northcott bounds, and triviality of the Picard group on the punctured spectrum of a regular local ring to establish unconditional cyclic-norm rank bounds ≥ 2^c (1 ≤ c ≤ 4) and ≥ 8c − 16 (c ≥ 5) even in mixed-parity regimes where the Euler characteristic vanishes. Assembling (1) and (2) with characteristic-free isotropic linear extraction, Schur's bound on commuting nilpotent endomorphisms, and linear incidence mod-pd₀ Chow isomorphisms (for all odd degrees n = 2d₀ − 1, including p | d₀) proves dim_k M ≥ 2^h in zero-smoothness, zero-splitting, zero-Λ₁-freeness multi-stage nonlinear complete-intersection towers (at n_q ≥ 2p^(B-1) + 1 under uniform cyclic-norm bound b_j ≤ B), while assembling (1) and (3) proves dim_k M ≥ 2^h in arbitrarily singular mixed-parity (χ = 0) regimes for all odd n_q ≥ 1. The unrestricted odd-prime topological Carlsson conjecture remains open. This work was...",
+      "category": "Mathematics",
+      "discipline": "Mathematics",
+      "latest_version": "MV1",
+      "version_count": 1,
+      "first_date": "2027-01-01T13:32:04Z",
+      "latest_date": "2027-01-01T13:32:04Z",
+      "published_date": "2027-01-01",
+      "pdf_url": "https://mathpreprints.org/CRTWM.TXJXL/v1.pdf",
+      "versions": [
+        {
+          "orig_version": "v1",
+          "version": "MV1",
+          "earliest_utc": "2027-01-01 13:32 UTC",
+          "earliest_utc_iso": "2027-01-01T13:32:04Z",
+          "earliest_source": "GitHub",
+          "date": "2027-01-01",
+          "pdf_url": "https://mathpreprints.org/CRTWM.TXJXL/v1.pdf",
+          "lean4": false,
+          "lean4_status": "none",
+          "lean4_url": "",
+          "note": "",
+          "zenodo_record_id": "25867457",
+          "zenodo_url": "https://zenodo.org/records/25867457",
+          "github_tag": "v1",
+          "github_tag_url": "https://github.com/david44hello/paper_steenrod_linearization_carlsson/tree/v1",
+          "hexagon_status": "NONE",
+          "palomar_id": "",
+          "platforms": {
+            "mathfolio": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://mathpreprints.org/CRTWM.TXJXL/mv1/",
+              "utc": "2027-01-01 13:36 UTC",
+              "has_pdf": true
+            },
+            "github": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://github.com/david44hello/paper_steenrod_linearization_carlsson/tree/v1",
+              "tag": "v1",
+              "utc": "2027-01-01 13:32 UTC"
+            },
+            "zenodo": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://zenodo.org/records/25867457",
+              "record_id": "25867457",
+              "doi": "10.5281/zenodo.25867457",
+              "version": "v1",
+              "utc": "2027-01-01 13:35 UTC"
+            },
+            "hexagon": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "version": "",
+              "utc": ""
+            },
+            "palomar": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "utc": ""
+            }
+          },
+          "version_slug": "mv1",
+          "authors": [
+            {
+              "name": "Dave Goel",
+              "orcid": "0009-0008-7568-1943",
+              "handle": "davegoel"
+            }
+          ],
+          "pdf_sha256": "34149f08b715cba7bcd142d862f083cab2e6e87d2ee0391f9bf4665715dd401d",
+          "pdf_bytes": 641553,
+          "proofs": {
+            "has_proofs": true,
+            "sha256sums_url": "https://mathpreprints.org/CRTWM.TXJXL/proofs/v1/SHA256SUMS.txt",
+            "tsr_url": "https://mathpreprints.org/CRTWM.TXJXL/proofs/v1/steenrod_linearization_carlsson_v1.pdf.tsr",
+            "tsr_sums_url": "https://mathpreprints.org/CRTWM.TXJXL/proofs/v1/SHA256SUMS.txt.tsr",
+            "ots_url": "https://mathpreprints.org/CRTWM.TXJXL/proofs/v1/steenrod_linearization_carlsson_v1.pdf.ots",
+            "ots_sums_url": "https://mathpreprints.org/CRTWM.TXJXL/proofs/v1/SHA256SUMS.txt.ots",
+            "proof_doc_url": "https://mathpreprints.org/CRTWM.TXJXL/proofs/v1/TIMESTAMP_PROOF.md",
+            "github_timestamps_url": "https://github.com/david44hello/paper_steenrod_linearization_carlsson/tree/main/timestamps/v1",
+            "files": [
+              "SHA256SUMS.txt",
+              "SHA256SUMS.txt.ots",
+              "SHA256SUMS.txt.tsr",
+              "TIMESTAMP_PROOF.md",
+              "TIMESTAMP_PROOF.txt",
+              "steenrod_linearization_carlsson_v1.pdf.ots",
+              "steenrod_linearization_carlsson_v1.pdf.tsr"
+            ]
+          }
+        }
+      ],
+      "mirrors": {
+        "master": {
+          "version": "MV1",
+          "url": "https://mathfolio.org/CRTWM.TXJXL",
+          "status": "Master",
+          "pdf_url": "https://mathpreprints.org/CRTWM.TXJXL/v1.pdf"
+        },
+        "zenodo": {
+          "version": "MV1",
+          "doi": "10.5281/zenodo.25867456",
+          "record_id": "25867457",
+          "url": "https://doi.org/10.5281/zenodo.25867456",
+          "status": "Live (MV1)"
+        },
+        "github": {
+          "repo": "david44hello/paper_steenrod_linearization_carlsson",
+          "version": "MV1",
+          "tag": "v1",
+          "url": "https://github.com/david44hello/paper_steenrod_linearization_carlsson",
+          "status": "Live (MV1)"
+        },
+        "hexagon": {
+          "id": "",
+          "version": "",
+          "url": "",
+          "status": "Not on Hexagon"
+        },
+        "palomar": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "arxiv": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "lean4": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "summary": "",
+          "url": ""
+        },
+        "lean": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "url": ""
+        }
+      }
+    },
     {
       "master_id": "CXBQG.RGZWV",
       "user": "davegoel",
@@ -297,7 +462,23 @@
           "pdf_sha256": "0ffff1fa23ff56e8332102112e69d3e671d3c5e5e703c5b020a68567be9a7ac2",
           "pdf_bytes": 623359,
           "proofs": {
-            "has_proofs": false
+            "has_proofs": true,
+            "sha256sums_url": "https://mathpreprints.org/TLXST.DSMWP/proofs/v1/SHA256SUMS.txt",
+            "tsr_url": "https://mathpreprints.org/TLXST.DSMWP/proofs/v1/free_group_spherical_peeling_v1.pdf.tsr",
+            "tsr_sums_url": "https://mathpreprints.org/TLXST.DSMWP/proofs/v1/SHA256SUMS.txt.tsr",
+            "ots_url": "https://mathpreprints.org/TLXST.DSMWP/proofs/v1/free_group_spherical_peeling_v1.pdf.ots",
+            "ots_sums_url": "https://mathpreprints.org/TLXST.DSMWP/proofs/v1/SHA256SUMS.txt.ots",
+            "proof_doc_url": "https://mathpreprints.org/TLXST.DSMWP/proofs/v1/TIMESTAMP_PROOF.md",
+            "github_timestamps_url": "https://github.com/david44hello/paper_free_group_spherical_peeling/tree/main/timestamps/v1",
+            "files": [
+              "SHA256SUMS.txt",
+              "SHA256SUMS.txt.ots",
+              "SHA256SUMS.txt.tsr",
+              "TIMESTAMP_PROOF.md",
+              "TIMESTAMP_PROOF.txt",
+              "free_group_spherical_peeling_v1.pdf.ots",
+              "free_group_spherical_peeling_v1.pdf.tsr"
+            ]
           }
         }
       ],
@@ -1027,16 +1208,104 @@
       ],
       "orcid": "0009-0008-7568-1943",
       "title": "Every Largest or Near-Largest Set Avoiding p-Term Progressions Modulo p^2 Omits a Full Residue Class",
-      "abstract": "Halbeisen and Halbeisen (2005) proved that a subset of ℤ/p²ℤ containing no p-term arithmetic progression of nonzero step has size at most (p - 1)² for every prime p. We classify and count all sets attaining this bound: each omits one full residue class modulo p and exactly one point from each of the remaining p - 1 classes, giving exactly p^p maximum sets. Every set of this kind within one point of the maximum omits a residue class modulo p, and for sufficiently large primes the same holds within two points. The proof introduces the Carry-Shift Field Sum over 𝔽_p² together with a formal derivative identity. For every odd prime p and any hitting set H ⊆ ℤ/p²ℤ meeting every p-term arithmetic progression of nonzero step while containing no full residue class modulo p, we prove a carry-intersection stability bound in terms of the intersections of a fiber with its translates. For single-point pinning by a unit set K ⊆ (ℤ/p²ℤ)^× meeting every unit-step p-term progression through 0, we prove |K| ≥ p + 2 for every prime p ≥ 5 under 1 ≤ |K ∩ (x + pℤ/p²ℤ)| ≤ p - 1 (x ∈ 𝔽_p^×), give a multiplicative covering formulation with a Parseval bound, and prove unconditionally (allowing full nonzero fibers as well, provided K meets every nonzero residue class modulo p) the growing excess |K| - p ≥ exp((1/2 - o(1))√(log p log log p)) as p → ∞ via a Surplus Token Graph across multiple step classes and short cycles. Combining carry-intersection stability, single-point pinning, and Wilson's theorem yields the unconditional gap |H| ≥ 2p + 1 for every prime p ≥ 5, while no fiber-free hitting set exists at p = 3. Consequently, in any p-term progression-free subset of ℤ/p³ℤ, every p-coset slice of size (p - 1)² or (p - 1)² - 1 omits an entire residue class modulo p². For p ≥ 11, a polynomial-derivative argument forces any fiber-free hitting set of size 2p + 1 to have a fiber of size p - 1 or p - 2; combined with the growing pinning excess, this improves the unconditional fiber-free bound to |H| ≥ 2p + 2 (equivalently, at most (p - 1)² - 3 points in any progression-free set meeting every residue class modulo p) for all sufficiently large primes p. In the opposite direction, we construct...",
+      "abstract": "Halbeisen and Halbeisen (2005) proved that a subset of ℤ/p²ℤ containing no p-term arithmetic progression of nonzero step has size at most (p - 1)² for every prime p. We classify and count all sets attaining this bound: each omits one full residue class modulo p and exactly one point from each of the remaining p - 1 classes, giving exactly p^p maximum sets. Every set of this kind within one point of the maximum omits a residue class modulo p, and for sufficiently large primes the same holds within two points. The proof introduces the Carry-Shift Field Sum over 𝔽_p² together with a formal derivative identity. For every odd prime p and any hitting set H ⊆ ℤ/p²ℤ meeting every p-term arithmetic progression of nonzero step while containing no full residue class modulo p, we prove a carry-intersection stability bound in terms of the intersections of a fiber with its translates. For single-point pinning by a unit set K ⊆ (ℤ/p²ℤ)^× meeting every unit-step p-term progression through 0, we prove |K| ≥ p + 2 for every prime p ≥ 5 under 1 ≤ |K ∩ (x + pℤ/p²ℤ)| ≤ p - 1 (x ∈ 𝔽_p^×) and give a multiplicative covering formulation with a Parseval bound. Allowing full nonzero fibers as well (provided K meets every nonzero residue class modulo p), we establish an explicit finite inequality yielding the subpolynomial excess |K| - p ≥ exp((1/2 - o(1))√(log p log log p)) via a Surplus Token Graph across multiple step classes, and strengthen this asymptotically to the power lower bound |K| ≥ p + c p^(1/7) (log p)^(-8/7) for an absolute constant c > 0 and all sufficiently large primes p via a Prime-Separated Four-Cycle in a bipartite graph of wrapped prime-scale moves. Combining carry-intersection stability, single-point pinning, and Wilson's theorem yields the unconditional gap |H| ≥ 2p + 1 for every prime p ≥ 5, while no fiber-free hitting set exists at p = 3. Consequently, in any p-term progression-free subset of ℤ/p³ℤ, every p-coset slice of size (p - 1)² or (p - 1)² - 1 omits an entire residue class modulo p². For p ≥ 11, a polynomial-derivative argument forces any fiber-free hitting set of size 2p + 1 to have a fiber of size p - 1 or p - 2; combined with the growing pinning...",
       "category": "Mathematics",
       "discipline": "Mathematics",
-      "latest_version": "MV1",
-      "version_count": 1,
+      "latest_version": "MV2",
+      "version_count": 2,
       "first_date": "2027-01-01T09:05:35Z",
-      "latest_date": "2027-01-01T09:05:35Z",
+      "latest_date": "2027-01-01T13:27:07Z",
       "published_date": "2027-01-01",
-      "pdf_url": "https://mathpreprints.org/QKLHM.JTDQL/v1.pdf",
+      "pdf_url": "https://mathpreprints.org/QKLHM.JTDQL/v2.pdf",
       "versions": [
+        {
+          "orig_version": "v2",
+          "version": "MV2",
+          "earliest_utc": "2027-01-01 13:27 UTC",
+          "earliest_utc_iso": "2027-01-01T13:27:07Z",
+          "earliest_source": "GitHub",
+          "date": "2027-01-01",
+          "pdf_url": "https://mathpreprints.org/QKLHM.JTDQL/v2.pdf",
+          "lean4": false,
+          "lean4_status": "none",
+          "lean4_url": "",
+          "note": "",
+          "zenodo_record_id": "25867438",
+          "zenodo_url": "https://zenodo.org/records/25867438",
+          "github_tag": "v2",
+          "github_tag_url": "https://github.com/david44hello/paper_prime-square-progression-rigidity/tree/v2",
+          "hexagon_status": "NONE",
+          "palomar_id": "",
+          "platforms": {
+            "mathfolio": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://mathpreprints.org/QKLHM.JTDQL/mv2/",
+              "utc": "2027-01-01 13:30 UTC",
+              "has_pdf": true
+            },
+            "github": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://github.com/david44hello/paper_prime-square-progression-rigidity/tree/v2",
+              "tag": "v2",
+              "utc": "2027-01-01 13:27 UTC"
+            },
+            "zenodo": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://zenodo.org/records/25867438",
+              "record_id": "25867438",
+              "doi": "10.5281/zenodo.25867438",
+              "version": "v2",
+              "utc": "2027-01-01 13:30 UTC"
+            },
+            "hexagon": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "version": "",
+              "utc": ""
+            },
+            "palomar": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "utc": ""
+            }
+          },
+          "version_slug": "mv2",
+          "authors": [
+            {
+              "name": "Dave Goel",
+              "orcid": "0009-0008-7568-1943",
+              "handle": "davegoel"
+            }
+          ],
+          "pdf_sha256": "3c22f62849ce91ff4e307f783369299e97b68e53216328b146780f67dc6cb489",
+          "pdf_bytes": 571354,
+          "proofs": {
+            "has_proofs": true,
+            "sha256sums_url": "https://mathpreprints.org/QKLHM.JTDQL/proofs/v2/SHA256SUMS.txt",
+            "tsr_url": "https://mathpreprints.org/QKLHM.JTDQL/proofs/v2/prime_square_progression_rigidity_v2.pdf.tsr",
+            "tsr_sums_url": "https://mathpreprints.org/QKLHM.JTDQL/proofs/v2/SHA256SUMS.txt.tsr",
+            "ots_url": "https://mathpreprints.org/QKLHM.JTDQL/proofs/v2/prime_square_progression_rigidity_v2.pdf.ots",
+            "ots_sums_url": "https://mathpreprints.org/QKLHM.JTDQL/proofs/v2/SHA256SUMS.txt.ots",
+            "proof_doc_url": "https://mathpreprints.org/QKLHM.JTDQL/proofs/v2/TIMESTAMP_PROOF.md",
+            "github_timestamps_url": "https://github.com/david44hello/paper_prime-square-progression-rigidity/tree/main/timestamps/v2",
+            "files": [
+              "SHA256SUMS.txt",
+              "SHA256SUMS.txt.ots",
+              "SHA256SUMS.txt.tsr",
+              "TIMESTAMP_PROOF.md",
+              "TIMESTAMP_PROOF.txt",
+              "prime_square_progression_rigidity_v2.pdf.ots",
+              "prime_square_progression_rigidity_v2.pdf.tsr"
+            ]
+          }
+        },
         {
           "orig_version": "v1",
           "version": "MV1",
@@ -1128,24 +1397,24 @@
       ],
       "mirrors": {
         "master": {
-          "version": "MV1",
+          "version": "MV2",
           "url": "https://mathfolio.org/QKLHM.JTDQL",
           "status": "Master",
-          "pdf_url": "https://mathpreprints.org/QKLHM.JTDQL/v1.pdf"
+          "pdf_url": "https://mathpreprints.org/QKLHM.JTDQL/v2.pdf"
         },
         "zenodo": {
-          "version": "MV1",
+          "version": "MV2",
           "doi": "10.5281/zenodo.25862496",
-          "record_id": "25862497",
+          "record_id": "25867438",
           "url": "https://doi.org/10.5281/zenodo.25862496",
-          "status": "Live (MV1)"
+          "status": "Live (MV2)"
         },
         "github": {
           "repo": "david44hello/paper_prime-square-progression-rigidity",
-          "version": "MV1",
-          "tag": "v1",
+          "version": "MV2",
+          "tag": "v2",
           "url": "https://github.com/david44hello/paper_prime-square-progression-rigidity",
-          "status": "Live (MV1)"
+          "status": "Live (MV2)"
         },
         "hexagon": {
           "id": "",
