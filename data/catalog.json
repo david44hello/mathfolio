@@ -1,7 +1,7 @@
 {
   "site_name": "MathPreprints",
   "domain": "mathpreprints.org",
-  "generated_utc": "2027-01-01T13:14:35Z",
+  "generated_utc": "2027-01-01T13:17:17Z",
   "users": [
     {
       "username": "davegoel",
@@ -9,7 +9,7 @@
       "orcid": "0009-0008-7568-1943",
       "affiliation": "Independent",
       "hosting_mode": "hosted",
-      "paper_count": 750,
+      "paper_count": 751,
       "profile_path": "/u/davegoel/",
       "scholar_url": "https://scholar.google.com/citations?user=9O2t-MoAAAAJ",
       "arxiv_url": "https://arxiv.org/a/goel_d_2.html",
@@ -37,8 +37,173 @@
       "external_works": []
     }
   ],
-  "paper_count": 750,
+  "paper_count": 751,
   "papers": [
+    {
+      "master_id": "VMVXZ.CDJCT",
+      "user": "davegoel",
+      "lifecycle_state": "ACTIVE",
+      "author": "Dave Goel",
+      "authors": [
+        {
+          "name": "Dave Goel",
+          "orcid": "0009-0008-7568-1943",
+          "handle": "davegoel"
+        }
+      ],
+      "orcid": "0009-0008-7568-1943",
+      "title": "Michel's (1981) Boundary Rigidity Conjecture Holds for Generic Metrics",
+      "abstract": "Michel conjectured in 1981 that a simple Riemannian metric on a ball is determined, up to an isometry that fixes the boundary, by the distances between boundary points. We prove this for generic simple metrics in every dimension n ≥ 3, where the second metric is an arbitrary simple metric. Stefanov and Uhlmann proved in 2005 that generic simple metrics are determined among nearby metrics, and that the conjecture holds for an open dense set of pairs. The exceptions have infinite codimension: in a generic family with finitely many parameters every metric is determined. The same method solves the generic case of three related problems in dimension n ≥ 3. A generic metric with strictly convex boundary is determined by its lens data, which tell where, in which direction and after which time a geodesic leaves the manifold, among all regular metrics on all compact manifolds with the same boundary. A metric is regular if every covector is conormal to a geodesic that leaves the manifold at both ends and has no conjugate points. Other geodesics may have conjugate points or be trapped. A generic closed manifold with Anosov geodesic flow is determined by the lengths of its closed geodesics, marked by their free homotopy classes, among all closed manifolds with Anosov geodesic flow. This is, up to the isotopy class of the isometry, the generic case of a conjecture of Cekić and Lefeuvre, which extends the conjecture of Burns and Katok from 1985. Over every closed manifold with Anosov geodesic flow a generic unitary connection is determined, up to gauge, by the traces of its holonomies along closed geodesics. The proofs look at the infinitesimal changes of one metric that can be matched by changes of the other one, an idea of D'Ambrosio. A test with one highly oscillating function shows that matched changes are rare, unless zeros of Jacobi fields of the first metric correspond to zeros for the second one. For general metrics in dimension n ≥ 3 these questions remain open. This work was done with the assistance of AI tools under the author's supervision and steer; the author takes full responsibility for all contents.",
+      "category": "Mathematics",
+      "discipline": "Mathematics",
+      "latest_version": "MV1",
+      "version_count": 1,
+      "first_date": "2027-01-01T13:12:07Z",
+      "latest_date": "2027-01-01T13:12:07Z",
+      "published_date": "2027-01-01",
+      "pdf_url": "https://mathpreprints.org/VMVXZ.CDJCT/v1.pdf",
+      "versions": [
+        {
+          "orig_version": "v1",
+          "version": "MV1",
+          "earliest_utc": "2027-01-01 13:12 UTC",
+          "earliest_utc_iso": "2027-01-01T13:12:07Z",
+          "earliest_source": "GitHub",
+          "date": "2027-01-01",
+          "pdf_url": "https://mathpreprints.org/VMVXZ.CDJCT/v1.pdf",
+          "lean4": false,
+          "lean4_status": "none",
+          "lean4_url": "",
+          "note": "",
+          "zenodo_record_id": "25866903",
+          "zenodo_url": "https://zenodo.org/records/25866903",
+          "github_tag": "v1",
+          "github_tag_url": "https://github.com/david44hello/paper_michel_boundary_rigidity_generic/tree/v1",
+          "hexagon_status": "NONE",
+          "palomar_id": "",
+          "platforms": {
+            "mathfolio": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://mathpreprints.org/VMVXZ.CDJCT/mv1/",
+              "utc": "2027-01-01 13:16 UTC",
+              "has_pdf": true
+            },
+            "github": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://github.com/david44hello/paper_michel_boundary_rigidity_generic/tree/v1",
+              "tag": "v1",
+              "utc": "2027-01-01 13:12 UTC"
+            },
+            "zenodo": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://zenodo.org/records/25866903",
+              "record_id": "25866903",
+              "doi": "10.5281/zenodo.25866903",
+              "version": "v1",
+              "utc": "2027-01-01 13:15 UTC"
+            },
+            "hexagon": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "version": "",
+              "utc": ""
+            },
+            "palomar": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "utc": ""
+            }
+          },
+          "version_slug": "mv1",
+          "authors": [
+            {
+              "name": "Dave Goel",
+              "orcid": "0009-0008-7568-1943",
+              "handle": "davegoel"
+            }
+          ],
+          "pdf_sha256": "244a2e6add5a916d1244ac270fb74b09993edcb18c2774181da885f1ef8d881f",
+          "pdf_bytes": 787645,
+          "proofs": {
+            "has_proofs": true,
+            "sha256sums_url": "https://mathpreprints.org/VMVXZ.CDJCT/proofs/v1/SHA256SUMS.txt",
+            "tsr_url": "https://mathpreprints.org/VMVXZ.CDJCT/proofs/v1/michel_boundary_rigidity_generic_v1.pdf.tsr",
+            "tsr_sums_url": "https://mathpreprints.org/VMVXZ.CDJCT/proofs/v1/SHA256SUMS.txt.tsr",
+            "ots_url": "https://mathpreprints.org/VMVXZ.CDJCT/proofs/v1/michel_boundary_rigidity_generic_v1.pdf.ots",
+            "ots_sums_url": "https://mathpreprints.org/VMVXZ.CDJCT/proofs/v1/SHA256SUMS.txt.ots",
+            "proof_doc_url": "https://mathpreprints.org/VMVXZ.CDJCT/proofs/v1/TIMESTAMP_PROOF.md",
+            "github_timestamps_url": "https://github.com/david44hello/paper_michel_boundary_rigidity_generic/tree/main/timestamps/v1",
+            "files": [
+              "SHA256SUMS.txt",
+              "SHA256SUMS.txt.ots",
+              "SHA256SUMS.txt.tsr",
+              "TIMESTAMP_PROOF.md",
+              "TIMESTAMP_PROOF.txt",
+              "michel_boundary_rigidity_generic_v1.pdf.ots",
+              "michel_boundary_rigidity_generic_v1.pdf.tsr"
+            ]
+          }
+        }
+      ],
+      "mirrors": {
+        "master": {
+          "version": "MV1",
+          "url": "https://mathfolio.org/VMVXZ.CDJCT",
+          "status": "Master",
+          "pdf_url": "https://mathpreprints.org/VMVXZ.CDJCT/v1.pdf"
+        },
+        "zenodo": {
+          "version": "MV1",
+          "doi": "10.5281/zenodo.25866902",
+          "record_id": "25866903",
+          "url": "https://doi.org/10.5281/zenodo.25866902",
+          "status": "Live (MV1)"
+        },
+        "github": {
+          "repo": "david44hello/paper_michel_boundary_rigidity_generic",
+          "version": "MV1",
+          "tag": "v1",
+          "url": "https://github.com/david44hello/paper_michel_boundary_rigidity_generic",
+          "status": "Live (MV1)"
+        },
+        "hexagon": {
+          "id": "",
+          "version": "",
+          "url": "",
+          "status": "Not on Hexagon"
+        },
+        "palomar": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "arxiv": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "lean4": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "summary": "",
+          "url": ""
+        },
+        "lean": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "url": ""
+        }
+      }
+    },
     {
       "master_id": "MJVQD.TZTKS",
       "user": "davegoel",
