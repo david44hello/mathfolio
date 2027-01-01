@@ -1,7 +1,7 @@
 {
   "site_name": "MathPreprints",
   "domain": "mathpreprints.org",
-  "generated_utc": "2027-01-01T23:21:20Z",
+  "generated_utc": "2027-01-01T23:51:31Z",
   "users": [
     {
       "username": "davegoel",
@@ -9,7 +9,7 @@
       "orcid": "0009-0008-7568-1943",
       "affiliation": "Independent",
       "hosting_mode": "hosted",
-      "paper_count": 769,
+      "paper_count": 770,
       "profile_path": "/u/davegoel/",
       "scholar_url": "https://scholar.google.com/citations?user=9O2t-MoAAAAJ",
       "arxiv_url": "https://arxiv.org/a/goel_d_2.html",
@@ -37,8 +37,173 @@
       "external_works": []
     }
   ],
-  "paper_count": 769,
+  "paper_count": 770,
   "papers": [
+    {
+      "master_id": "XSJVM.TMGPD",
+      "user": "davegoel",
+      "lifecycle_state": "ACTIVE",
+      "author": "Dave Goel",
+      "authors": [
+        {
+          "name": "Dave Goel",
+          "orcid": "0009-0008-7568-1943",
+          "handle": "davegoel"
+        }
+      ],
+      "orcid": "0009-0008-7568-1943",
+      "title": "Constant-Rank, Steenrod-Hull, and Quadratic Mixed-Parity Cases of Carlsson's (1986) Rank Conjecture Hold",
+      "abstract": "Let p ≥ 3 be an odd prime, h ≥ 4, and E = (ℤ/p)^h act freely on a connected nonempty finite E-CW complex X with ordinary mod-p cohomology M = H^*(X;k) over k an algebraic closure of F_p (arising from M_(F_p) = H*(X; F_p)). Carlsson's (1986) rank conjecture (the mod-p counterpart of Halperin's 1985 toral rank conjecture) predicts dim_k M ≥ 2^h without dimension, Poincaré duality, or trivial-action hypotheses. Because the purely algebraic analogue fails in all ranks h ≥ 8 (Iyengar–Walker 2018), genuinely topological mod-p Steenrod operations, characteristic-p vector-bundle positivity, and local syzygy theory play a central role. Building on the higher-codimension Chow-obstruction and cyclic-model framework, we establish four self-contained mechanisms that settle broad new sub-(h−3) odd-prime families of Carlsson's rank conjecture across all odd transgression degrees n = 2d₀−1 ≥ 1 (including all p | d₀). First, for any proper homogeneous ideal I ⊆ F_p[t₁, ..., t_h] generated in degrees ≤ d₀, we prove that the finite-step Steenrod tower I_(m+1) = I_m + ⟨P^k(g)⟩ (ranging over nonzero homogeneous g ∈ I_m and 1 ≤ k ≤ deg(g) − 1) simultaneously eliminates all non-linear minimal primes at each step, yielding ht(I_m) ≥ min(ht(I) + m, h − λ_(F_p)(V(I))) and exact convergence √(I_m) = √(A_p(I)) = ⋂_(W_k ⊆ V(I)) I(W) for m ≥ h−ht(I); alongside this, we establish even-to-odd Bockstein–Kudo transgression transfer β P^k(x) ∈ U_(j+1+k(p−1))(F_p) for arbitrary nontrivial E-actions. Second, whenever the norm-image rank-drop locus Z_(drop)(D'ᵈ⁺ⁿ;V₀) has codimension ≥ t₁+1 in P(V₀) (automatic for constant-rank / constant-Jordan-type modules), a self-inverse dual-bundle Chern involution confines every real root of the reciprocal Chern polynomial P_(rec)(u) to [−p,−1], eliminating all odd degrees n ≥ 3 at generic homology rank a = 1 with a degree threshold independent of the norm-rank bound B = b_(max)(M) or p under the cyclic-perfection and linear-subspace hypotheses (and an explicit rank-drop matrix proves sharpness of the codimension hypothesis). Third, characteristic-p Kleiman–Schubert hook positivity combined with a dual Eneström–Kakeya disk intersection confines every complex...",
+      "category": "Mathematics",
+      "discipline": "Mathematics",
+      "latest_version": "MV1",
+      "version_count": 1,
+      "first_date": "2027-01-01T23:41:55Z",
+      "latest_date": "2027-01-01T23:41:55Z",
+      "published_date": "2027-01-01",
+      "pdf_url": "https://mathpreprints.org/XSJVM.TMGPD/v1.pdf",
+      "versions": [
+        {
+          "orig_version": "v1",
+          "version": "MV1",
+          "earliest_utc": "2027-01-01 23:41 UTC",
+          "earliest_utc_iso": "2027-01-01T23:41:55Z",
+          "earliest_source": "GitHub",
+          "date": "2027-01-01",
+          "pdf_url": "https://mathpreprints.org/XSJVM.TMGPD/v1.pdf",
+          "lean4": false,
+          "lean4_status": "none",
+          "lean4_url": "",
+          "note": "",
+          "zenodo_record_id": "25882311",
+          "zenodo_url": "https://zenodo.org/records/25882311",
+          "github_tag": "v1",
+          "github_tag_url": "https://github.com/david44hello/paper_carlsson_constant_rank_quadratic_syzygy/tree/v1",
+          "hexagon_status": "NONE",
+          "palomar_id": "",
+          "platforms": {
+            "mathfolio": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://mathpreprints.org/XSJVM.TMGPD/mv1/",
+              "utc": "2027-01-01 23:50 UTC",
+              "has_pdf": true
+            },
+            "github": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://github.com/david44hello/paper_carlsson_constant_rank_quadratic_syzygy/tree/v1",
+              "tag": "v1",
+              "utc": "2027-01-01 23:41 UTC"
+            },
+            "zenodo": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://zenodo.org/records/25882311",
+              "record_id": "25882311",
+              "doi": "10.5281/zenodo.25882311",
+              "version": "v1",
+              "utc": "2027-01-01 23:45 UTC"
+            },
+            "hexagon": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "version": "",
+              "utc": ""
+            },
+            "palomar": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "utc": ""
+            }
+          },
+          "version_slug": "mv1",
+          "authors": [
+            {
+              "name": "Dave Goel",
+              "orcid": "0009-0008-7568-1943",
+              "handle": "davegoel"
+            }
+          ],
+          "pdf_sha256": "92d555c4c1f526ba4ac778ea9688cfecd396553b92503d5f615a24347bb9a407",
+          "pdf_bytes": 647855,
+          "proofs": {
+            "has_proofs": true,
+            "sha256sums_url": "https://mathpreprints.org/XSJVM.TMGPD/proofs/v1/SHA256SUMS.txt",
+            "tsr_url": "https://mathpreprints.org/XSJVM.TMGPD/proofs/v1/carlsson_constant_rank_quadratic_syzygy_v1.pdf.tsr",
+            "tsr_sums_url": "https://mathpreprints.org/XSJVM.TMGPD/proofs/v1/SHA256SUMS.txt.tsr",
+            "ots_url": "https://mathpreprints.org/XSJVM.TMGPD/proofs/v1/carlsson_constant_rank_quadratic_syzygy_v1.pdf.ots",
+            "ots_sums_url": "https://mathpreprints.org/XSJVM.TMGPD/proofs/v1/SHA256SUMS.txt.ots",
+            "proof_doc_url": "https://mathpreprints.org/XSJVM.TMGPD/proofs/v1/TIMESTAMP_PROOF.md",
+            "github_timestamps_url": "https://github.com/david44hello/paper_carlsson_constant_rank_quadratic_syzygy/tree/main/timestamps/v1",
+            "files": [
+              "SHA256SUMS.txt",
+              "SHA256SUMS.txt.ots",
+              "SHA256SUMS.txt.tsr",
+              "TIMESTAMP_PROOF.md",
+              "TIMESTAMP_PROOF.txt",
+              "carlsson_constant_rank_quadratic_syzygy_v1.pdf.ots",
+              "carlsson_constant_rank_quadratic_syzygy_v1.pdf.tsr"
+            ]
+          }
+        }
+      ],
+      "mirrors": {
+        "master": {
+          "version": "MV1",
+          "url": "https://mathfolio.org/XSJVM.TMGPD",
+          "status": "Master",
+          "pdf_url": "https://mathpreprints.org/XSJVM.TMGPD/v1.pdf"
+        },
+        "zenodo": {
+          "version": "MV1",
+          "doi": "10.5281/zenodo.25882310",
+          "record_id": "25882311",
+          "url": "https://doi.org/10.5281/zenodo.25882310",
+          "status": "Live (MV1)"
+        },
+        "github": {
+          "repo": "david44hello/paper_carlsson_constant_rank_quadratic_syzygy",
+          "version": "MV1",
+          "tag": "v1",
+          "url": "https://github.com/david44hello/paper_carlsson_constant_rank_quadratic_syzygy",
+          "status": "Live (MV1)"
+        },
+        "hexagon": {
+          "id": "",
+          "version": "",
+          "url": "",
+          "status": "Not on Hexagon"
+        },
+        "palomar": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "arxiv": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "lean4": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "summary": "",
+          "url": ""
+        },
+        "lean": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "url": ""
+        }
+      }
+    },
     {
       "master_id": "TZMDL.RNTWZ",
       "user": "davegoel",
@@ -7199,15 +7364,15 @@
           "earliest_source": "GitHub",
           "date": "2026-12-31",
           "pdf_url": "https://mathpreprints.org/LLCHQ.WNKFD/v1.pdf",
-          "lean4": false,
-          "lean4_status": "none",
-          "lean4_url": "",
+          "lean4": true,
+          "lean4_status": "verified",
+          "lean4_url": "https://github.com/david44hello/paper_spherical_fisher_coulomb_landau/tree/main/lean",
           "note": "",
           "zenodo_record_id": "25844504",
           "zenodo_url": "https://zenodo.org/records/25844504",
           "github_tag": "v1",
           "github_tag_url": "https://github.com/david44hello/paper_spherical_fisher_coulomb_landau/tree/v1",
-          "hexagon_status": "NONE",
+          "hexagon_status": "QUEUED",
           "palomar_id": "",
           "platforms": {
             "mathfolio": {
@@ -7235,7 +7400,7 @@
             },
             "hexagon": {
               "present": false,
-              "status": "NONE",
+              "status": "QUEUED",
               "url": "",
               "id": "",
               "version": "",
@@ -7318,17 +7483,17 @@
           "status": ""
         },
         "lean4": {
-          "status": "NONE",
-          "verified": false,
-          "label": "",
-          "summary": "",
-          "url": ""
+          "status": "VERIFIED",
+          "verified": true,
+          "label": "Lean 4",
+          "summary": "Lean 4 verified (15 checked statements)",
+          "url": "https://github.com/david44hello/paper_spherical_fisher_coulomb_landau/tree/main/lean"
         },
         "lean": {
-          "status": "NONE",
-          "verified": false,
-          "label": "",
-          "url": ""
+          "status": "VERIFIED",
+          "verified": true,
+          "label": "Lean 4 verified (15 checked statements)",
+          "url": "https://github.com/david44hello/paper_spherical_fisher_coulomb_landau/tree/main/lean"
         }
       }
     },
