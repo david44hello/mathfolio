@@ -1,7 +1,7 @@
 {
   "site_name": "MathPreprints",
   "domain": "mathpreprints.org",
-  "generated_utc": "2027-01-01T00:05:13Z",
+  "generated_utc": "2027-01-01T00:08:28Z",
   "users": [
     {
       "username": "davegoel",
@@ -9,7 +9,7 @@
       "orcid": "0009-0008-7568-1943",
       "affiliation": "Independent",
       "hosting_mode": "hosted",
-      "paper_count": 729,
+      "paper_count": 730,
       "profile_path": "/u/davegoel/",
       "scholar_url": "https://scholar.google.com/citations?user=9O2t-MoAAAAJ",
       "arxiv_url": "https://arxiv.org/a/goel_d_2.html",
@@ -37,8 +37,173 @@
       "external_works": []
     }
   ],
-  "paper_count": 729,
+  "paper_count": 730,
   "papers": [
+    {
+      "master_id": "SQGQN.CFVJX",
+      "user": "davegoel",
+      "lifecycle_state": "ACTIVE",
+      "author": "Dave Goel",
+      "authors": [
+        {
+          "name": "Dave Goel",
+          "orcid": "0009-0008-7568-1943",
+          "handle": "davegoel"
+        }
+      ],
+      "orcid": "0009-0008-7568-1943",
+      "title": "Syzygy-Slack Cases of Carlsson's (1986) Rank Conjecture Hold Beyond Borel Vanishing",
+      "abstract": "Let p be an odd prime, let h ≥ 4, and let E = (ℤ/p)^h act freely on a connected nonempty finite E-CW complex X with ordinary cohomology M = H*(X; k) over k = F̄_p. Carlsson's (1986) rank conjecture predicts that dim_k M ≥ 2^h. Prior higher-codimension Chow-obstruction theorems for Carlsson's conjecture required exact global ordinary Borel vanishing d_2 = ⋯ = d_n = 0 on E_2^(*,*) = H*(BE; M) (for an odd integer n = 2i − 1 ≥ 1 with d_0 = (n + 1)/2), bounded the degree exponent by the global cyclic norm rank B = max_j b_j (with A ≤ B the smaller parity maximum), and eliminated codimension-c components of the nonexact locus 𝒵 of points y ∈ U with H*(M, m_y) ≠ 0 only at degree O_A(p^(A−c)) or at c = (A + 5)/2 for odd A ≥ 5. We break all three barriers via three general techniques and four theorems with no dimension, Poincaré duality, or trivial-action hypotheses: (1) by support-codimension Borel transfer, when the lower-differential support variety W_(<n+1)(X) = ⋃_(r=2..n) V_E(im d_r) ⊆ 𝔸^h_k has codimension w_0 ≥ 1, Evens–Venkov finite generation yields K_(n+1) = 0, localized derived nilpotence, general w_0-plane avoidance, and global cyclic perfection on Ω_0, transferring every higher-codimension Chow obstruction unconditionally upon replacing the transgression height r by r_eff = min(r, w_0) (including all finite-dimensional lower differentials w_0 = h, and full-support cases via subgroup descent E' ≤ E when X|_(E') has w'_0 ≥ 1); (2) by block-triangular kernel-bundle perturbation, Chern bounds 0 ≤ N_j(ℰ_ker) ≤ C(t, j)(p − 1)^j for ℰ_ker = ker(m_y|_(im X(u)^(p−1))) replace B in the degree exponent by the kernel norm rank κ (giving p-independent n ≥ 2 B − 1 for κ = 1 and linear-in-p n ≥ B(B − 1)p + 1 for κ = 2, even when p | d_0, and O_B(p^(κ−1)) for κ ≥ 3 with p ∤ d_0, above the height threshold r_eff ≥ max(R_ker(B, κ), h − 3)), drop nonlinear components (c ≥ 2, initial-equation degree q_deg ≥ 2 on span(Z)) to O_B(p^(B−2)) unconditionally and to O_B(p^max(0, B − q_deg)) when V has a k-rational point with P_y(u_0) ≠ 0 (p ∤ d_0 when the exponent is ≥ 2), and uniformly sharpen the earlier threshold M(B, p) to 2 p^(B−1) (p ∤ d_0 for B ≥ 3); (3) by iterated...",
+      "category": "Mathematics",
+      "discipline": "Mathematics",
+      "latest_version": "MV1",
+      "version_count": 1,
+      "first_date": "2027-01-01T00:02:05Z",
+      "latest_date": "2027-01-01T00:02:05Z",
+      "published_date": "2027-01-01",
+      "pdf_url": "https://mathpreprints.org/SQGQN.CFVJX/v1.pdf",
+      "versions": [
+        {
+          "orig_version": "v1",
+          "version": "MV1",
+          "earliest_utc": "2027-01-01 00:02 UTC",
+          "earliest_utc_iso": "2027-01-01T00:02:05Z",
+          "earliest_source": "GitHub",
+          "date": "2027-01-01",
+          "pdf_url": "https://mathpreprints.org/SQGQN.CFVJX/v1.pdf",
+          "lean4": false,
+          "lean4_status": "none",
+          "lean4_url": "",
+          "note": "",
+          "zenodo_record_id": "25853607",
+          "zenodo_url": "https://zenodo.org/records/25853607",
+          "github_tag": "v1",
+          "github_tag_url": "https://github.com/david44hello/paper_carlsson_rank_conjecture_support_codimension_transfer/tree/v1",
+          "hexagon_status": "NONE",
+          "palomar_id": "",
+          "platforms": {
+            "mathfolio": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://mathpreprints.org/SQGQN.CFVJX/mv1/",
+              "utc": "2027-01-01 00:07 UTC",
+              "has_pdf": true
+            },
+            "github": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://github.com/david44hello/paper_carlsson_rank_conjecture_support_codimension_transfer/tree/v1",
+              "tag": "v1",
+              "utc": "2027-01-01 00:02 UTC"
+            },
+            "zenodo": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://zenodo.org/records/25853607",
+              "record_id": "25853607",
+              "doi": "10.5281/zenodo.25853607",
+              "version": "v1",
+              "utc": "2027-01-01 00:05 UTC"
+            },
+            "hexagon": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "version": "",
+              "utc": ""
+            },
+            "palomar": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "utc": ""
+            }
+          },
+          "version_slug": "mv1",
+          "authors": [
+            {
+              "name": "Dave Goel",
+              "orcid": "0009-0008-7568-1943",
+              "handle": "davegoel"
+            }
+          ],
+          "pdf_sha256": "7a659c70c83224fb2b19142dcef1715caaf53b291d0512ba90e0d2fdd64cb86b",
+          "pdf_bytes": 653504,
+          "proofs": {
+            "has_proofs": true,
+            "sha256sums_url": "https://mathpreprints.org/SQGQN.CFVJX/proofs/v1/SHA256SUMS.txt",
+            "tsr_url": "https://mathpreprints.org/SQGQN.CFVJX/proofs/v1/carlsson_rank_conjecture_support_codimension_transfer_v1.pdf.tsr",
+            "tsr_sums_url": "https://mathpreprints.org/SQGQN.CFVJX/proofs/v1/SHA256SUMS.txt.tsr",
+            "ots_url": "https://mathpreprints.org/SQGQN.CFVJX/proofs/v1/carlsson_rank_conjecture_support_codimension_transfer_v1.pdf.ots",
+            "ots_sums_url": "https://mathpreprints.org/SQGQN.CFVJX/proofs/v1/SHA256SUMS.txt.ots",
+            "proof_doc_url": "https://mathpreprints.org/SQGQN.CFVJX/proofs/v1/TIMESTAMP_PROOF.md",
+            "github_timestamps_url": "https://github.com/david44hello/paper_carlsson_rank_conjecture_support_codimension_transfer/tree/main/timestamps/v1",
+            "files": [
+              "SHA256SUMS.txt",
+              "SHA256SUMS.txt.ots",
+              "SHA256SUMS.txt.tsr",
+              "TIMESTAMP_PROOF.md",
+              "TIMESTAMP_PROOF.txt",
+              "carlsson_rank_conjecture_support_codimension_transfer_v1.pdf.ots",
+              "carlsson_rank_conjecture_support_codimension_transfer_v1.pdf.tsr"
+            ]
+          }
+        }
+      ],
+      "mirrors": {
+        "master": {
+          "version": "MV1",
+          "url": "https://mathfolio.org/SQGQN.CFVJX",
+          "status": "Master",
+          "pdf_url": "https://mathpreprints.org/SQGQN.CFVJX/v1.pdf"
+        },
+        "zenodo": {
+          "version": "MV1",
+          "doi": "10.5281/zenodo.25853606",
+          "record_id": "25853607",
+          "url": "https://doi.org/10.5281/zenodo.25853606",
+          "status": "Live (MV1)"
+        },
+        "github": {
+          "repo": "david44hello/paper_carlsson_rank_conjecture_support_codimension_transfer",
+          "version": "MV1",
+          "tag": "v1",
+          "url": "https://github.com/david44hello/paper_carlsson_rank_conjecture_support_codimension_transfer",
+          "status": "Live (MV1)"
+        },
+        "hexagon": {
+          "id": "",
+          "version": "",
+          "url": "",
+          "status": "Not on Hexagon"
+        },
+        "palomar": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "arxiv": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "lean4": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "summary": "",
+          "url": ""
+        },
+        "lean": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "url": ""
+        }
+      }
+    },
     {
       "master_id": "MMNNW.TQJBN",
       "user": "davegoel",
