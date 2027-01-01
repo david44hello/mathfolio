@@ -1,7 +1,7 @@
 {
   "site_name": "MathPreprints",
   "domain": "mathpreprints.org",
-  "generated_utc": "2027-01-01T03:39:26Z",
+  "generated_utc": "2027-01-01T03:45:44Z",
   "users": [
     {
       "username": "davegoel",
@@ -9,7 +9,7 @@
       "orcid": "0009-0008-7568-1943",
       "affiliation": "Independent",
       "hosting_mode": "hosted",
-      "paper_count": 735,
+      "paper_count": 736,
       "profile_path": "/u/davegoel/",
       "scholar_url": "https://scholar.google.com/citations?user=9O2t-MoAAAAJ",
       "arxiv_url": "https://arxiv.org/a/goel_d_2.html",
@@ -37,8 +37,156 @@
       "external_works": []
     }
   ],
-  "paper_count": 735,
+  "paper_count": 736,
   "papers": [
+    {
+      "master_id": "QHNPD.CKBFB",
+      "user": "davegoel",
+      "lifecycle_state": "ACTIVE",
+      "author": "Dave Goel",
+      "authors": [
+        {
+          "name": "Dave Goel",
+          "orcid": "0009-0008-7568-1943",
+          "handle": "davegoel"
+        }
+      ],
+      "orcid": "0009-0008-7568-1943",
+      "title": "Pipe Flow Is Nonlinearly Stable to Small Disturbances at Every Reynolds Number",
+      "abstract": "Water flowing through a round pipe turns turbulent when it is fast enough, as Reynolds found in 1883, yet no computation up to Reynolds number 10⁷ has found a wave (a normal mode of the linearised equations) that grows on the smooth, laminar flow. We prove stability for the full incompressible Navier–Stokes equations at every Reynolds number Re > 0: all divergence-free disturbances that vanish at the wall and are sufficiently small in the Sobolev space H² die out exponentially in H¹ and L^∞, in the infinite pipe and for every axial period with periodic disturbance pressure (fixed mean pressure gradient). How small they must be depends on Re, on the domain, and on the requested decay rate; we give no explicit threshold, and disturbances may grow transiently at first. Thus, at a fixed Reynolds number in a given pipe with a given mean pressure gradient, turbulence cannot arise from the fully developed laminar flow without an initial disturbance of finite size in H², giving the pipe-flow counterpart of Romanov's 1973 theorem for plane Couette flow. We also study how fast the disturbances die out in the end: for all axial and azimuthal wavenumbers, every wave decays faster than e^(−5.79 t/Re), except the purely axial heat mode J₀(jr) e_z, where j is the first positive zero of the Bessel function J₀, which decays as e^(−j² t/Re) with j²=5.783… Consequently, for a fixed mean pressure gradient and any axial period, the slowest wave decays at exactly the same rate as in a fluid at rest, however large the Reynolds number. The proof is computer-assisted: it reduces the linearised eigenvalue problem to a single analytic wall function and establishes, partly by certified computations with proved bounds for all errors (detailed in the final section), that this function has no zero corresponding to slower decay. This work was done with the assistance of AI tools under the author's supervision and steer; the author takes full responsibility for all contents.",
+      "category": "Fluid Mechanics / Hydrodynamic Stability / Mathematical Physics",
+      "discipline": "Physics & Science",
+      "latest_version": "MV1",
+      "version_count": 1,
+      "first_date": "2027-01-01T03:42:02Z",
+      "latest_date": "2027-01-01T03:42:02Z",
+      "published_date": "2027-01-01",
+      "pdf_url": "",
+      "versions": [
+        {
+          "orig_version": "v1",
+          "version": "MV1",
+          "earliest_utc": "2027-01-01 03:42 UTC",
+          "earliest_utc_iso": "2027-01-01T03:42:02Z",
+          "earliest_source": "GitHub",
+          "date": "2027-01-01",
+          "pdf_url": "",
+          "lean4": false,
+          "lean4_status": "none",
+          "lean4_url": "",
+          "note": "",
+          "zenodo_record_id": "25857130",
+          "zenodo_url": "https://zenodo.org/records/25857130",
+          "github_tag": "v1",
+          "github_tag_url": "https://github.com/david44hello/paper_pipe_flow_nonlinear_stability/tree/v1",
+          "hexagon_status": "NONE",
+          "palomar_id": "",
+          "platforms": {
+            "mathfolio": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://mathpreprints.org/QHNPD.CKBFB/mv1/",
+              "utc": "2027-01-01 03:45 UTC",
+              "has_pdf": false
+            },
+            "github": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://github.com/david44hello/paper_pipe_flow_nonlinear_stability/tree/v1",
+              "tag": "v1",
+              "utc": "2027-01-01 03:42 UTC"
+            },
+            "zenodo": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://zenodo.org/records/25857130",
+              "record_id": "25857130",
+              "doi": "10.5281/zenodo.25857130",
+              "version": "v1",
+              "utc": "2027-01-01 03:45 UTC"
+            },
+            "hexagon": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "version": "",
+              "utc": ""
+            },
+            "palomar": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "utc": ""
+            }
+          },
+          "version_slug": "mv1",
+          "authors": [
+            {
+              "name": "Dave Goel",
+              "orcid": "0009-0008-7568-1943",
+              "handle": "davegoel"
+            }
+          ],
+          "pdf_sha256": "",
+          "pdf_bytes": 0,
+          "proofs": {
+            "has_proofs": false
+          }
+        }
+      ],
+      "mirrors": {
+        "master": {
+          "version": "MV1",
+          "url": "https://mathfolio.org/QHNPD.CKBFB",
+          "status": "Master"
+        },
+        "zenodo": {
+          "version": "MV1",
+          "doi": "10.5281/zenodo.25857129",
+          "record_id": "25857130",
+          "url": "https://doi.org/10.5281/zenodo.25857129",
+          "status": "Live (MV1)"
+        },
+        "github": {
+          "repo": "david44hello/paper_pipe_flow_nonlinear_stability",
+          "version": "MV1",
+          "tag": "v1",
+          "url": "https://github.com/david44hello/paper_pipe_flow_nonlinear_stability",
+          "status": "Live (MV1)"
+        },
+        "hexagon": {
+          "id": "",
+          "version": "",
+          "url": "",
+          "status": "Not on Hexagon"
+        },
+        "palomar": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "arxiv": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "lean4": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "summary": "",
+          "url": ""
+        },
+        "lean": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "url": ""
+        }
+      }
+    },
     {
       "master_id": "FQDTH.HJGBM",
       "user": "davegoel",
