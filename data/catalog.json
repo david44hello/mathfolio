@@ -1,7 +1,7 @@
 {
   "site_name": "MathPreprints",
   "domain": "mathpreprints.org",
-  "generated_utc": "2027-01-01T15:01:26Z",
+  "generated_utc": "2027-01-01T15:06:22Z",
   "users": [
     {
       "username": "davegoel",
@@ -9,7 +9,7 @@
       "orcid": "0009-0008-7568-1943",
       "affiliation": "Independent",
       "hosting_mode": "hosted",
-      "paper_count": 764,
+      "paper_count": 765,
       "profile_path": "/u/davegoel/",
       "scholar_url": "https://scholar.google.com/citations?user=9O2t-MoAAAAJ",
       "arxiv_url": "https://arxiv.org/a/goel_d_2.html",
@@ -37,8 +37,173 @@
       "external_works": []
     }
   ],
-  "paper_count": 764,
+  "paper_count": 765,
   "papers": [
+    {
+      "master_id": "SNMNM.JGMXK",
+      "user": "davegoel",
+      "lifecycle_state": "ACTIVE",
+      "author": "Dave Goel",
+      "authors": [
+        {
+          "name": "Dave Goel",
+          "orcid": "0009-0008-7568-1943",
+          "handle": "davegoel"
+        }
+      ],
+      "orcid": "0009-0008-7568-1943",
+      "title": "One Filter Recovers the Singular Part of Almost Every Orbit from Its Distant Past",
+      "abstract": "Let T be an invertible measure-preserving map of a standard probability space. We construct one linear filter that recovers, for each square integrable function, along almost every orbit, the part of the function that has singular spectrum. The filter is a lower triangular contraction whose rows and columns tend to zero. At time t it uses only earlier values of the function, at distances that tend to infinity as slowly as we like. The error tends to zero in mean square on initial segments of the orbit. The same holds relative to any factor, and nothing outside this singular part can be recovered in this way. We then ask when one scalar filter works for all systems. An analytic set of frequencies can be recovered if and only if it lies in a countable union of closed sets of measure zero. The exact spectral projection onto a Borel set of frequencies is possible if and only if the set has measure zero and both the set and its complement are countable unions of closed sets. A second group of results concerns prediction by translates at vanishing cost. For every family of invariant joint laws with given marginals over a common factor, take the supremum of the gain over the family at each cost. As the cost tends to zero, the distant past alone gives the same limit as all translates. If the spectrum is carried by a set of covering exponent d < 1, then any N^β of the first N translates may be missing, for every β < 1−d, and this exponent is sharp at the coefficient cost that we obtain. We also compute the largest oscillation of weighted averages on an orbit when the oscillations of the shifted averages are square summable. For averages of products along commuting maps we obtain equivalent tests for cancellation at a common starting point. These tests assume convergence for one map fewer, which is known for two maps, and some of them assume more. For three arbitrary commuting maps pointwise convergence remains open. This work was done with the assistance of AI tools under the author's supervision and steer; the author takes full responsibility for all contents.",
+      "category": "Mathematics",
+      "discipline": "Mathematics",
+      "latest_version": "MV1",
+      "version_count": 1,
+      "first_date": "2027-01-01T15:01:58Z",
+      "latest_date": "2027-01-01T15:01:58Z",
+      "published_date": "2027-01-01",
+      "pdf_url": "https://mathpreprints.org/SNMNM.JGMXK/v1.pdf",
+      "versions": [
+        {
+          "orig_version": "v1",
+          "version": "MV1",
+          "earliest_utc": "2027-01-01 15:01 UTC",
+          "earliest_utc_iso": "2027-01-01T15:01:58Z",
+          "earliest_source": "GitHub",
+          "date": "2027-01-01",
+          "pdf_url": "https://mathpreprints.org/SNMNM.JGMXK/v1.pdf",
+          "lean4": false,
+          "lean4_status": "none",
+          "lean4_url": "",
+          "note": "",
+          "zenodo_record_id": "25868072",
+          "zenodo_url": "https://zenodo.org/records/25868072",
+          "github_tag": "v1",
+          "github_tag_url": "https://github.com/david44hello/paper_causal_filters_singular_part/tree/v1",
+          "hexagon_status": "NONE",
+          "palomar_id": "",
+          "platforms": {
+            "mathfolio": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://mathpreprints.org/SNMNM.JGMXK/mv1/",
+              "utc": "2027-01-01 15:05 UTC",
+              "has_pdf": true
+            },
+            "github": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://github.com/david44hello/paper_causal_filters_singular_part/tree/v1",
+              "tag": "v1",
+              "utc": "2027-01-01 15:01 UTC"
+            },
+            "zenodo": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://zenodo.org/records/25868072",
+              "record_id": "25868072",
+              "doi": "10.5281/zenodo.25868072",
+              "version": "v1",
+              "utc": "2027-01-01 15:05 UTC"
+            },
+            "hexagon": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "version": "",
+              "utc": ""
+            },
+            "palomar": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "utc": ""
+            }
+          },
+          "version_slug": "mv1",
+          "authors": [
+            {
+              "name": "Dave Goel",
+              "orcid": "0009-0008-7568-1943",
+              "handle": "davegoel"
+            }
+          ],
+          "pdf_sha256": "47484c59017b43d49e6f52e1bbfc45e30ceb3cc1d35e48469543ce6da61f69e5",
+          "pdf_bytes": 1027680,
+          "proofs": {
+            "has_proofs": true,
+            "sha256sums_url": "https://mathpreprints.org/SNMNM.JGMXK/proofs/v1/SHA256SUMS.txt",
+            "tsr_url": "https://mathpreprints.org/SNMNM.JGMXK/proofs/v1/causal_filters_singular_part_v1.pdf.tsr",
+            "tsr_sums_url": "https://mathpreprints.org/SNMNM.JGMXK/proofs/v1/SHA256SUMS.txt.tsr",
+            "ots_url": "https://mathpreprints.org/SNMNM.JGMXK/proofs/v1/causal_filters_singular_part_v1.pdf.ots",
+            "ots_sums_url": "https://mathpreprints.org/SNMNM.JGMXK/proofs/v1/SHA256SUMS.txt.ots",
+            "proof_doc_url": "https://mathpreprints.org/SNMNM.JGMXK/proofs/v1/TIMESTAMP_PROOF.md",
+            "github_timestamps_url": "https://github.com/david44hello/paper_causal_filters_singular_part/tree/main/timestamps/v1",
+            "files": [
+              "SHA256SUMS.txt",
+              "SHA256SUMS.txt.ots",
+              "SHA256SUMS.txt.tsr",
+              "TIMESTAMP_PROOF.md",
+              "TIMESTAMP_PROOF.txt",
+              "causal_filters_singular_part_v1.pdf.ots",
+              "causal_filters_singular_part_v1.pdf.tsr"
+            ]
+          }
+        }
+      ],
+      "mirrors": {
+        "master": {
+          "version": "MV1",
+          "url": "https://mathfolio.org/SNMNM.JGMXK",
+          "status": "Master",
+          "pdf_url": "https://mathpreprints.org/SNMNM.JGMXK/v1.pdf"
+        },
+        "zenodo": {
+          "version": "MV1",
+          "doi": "10.5281/zenodo.25868071",
+          "record_id": "25868072",
+          "url": "https://doi.org/10.5281/zenodo.25868071",
+          "status": "Live (MV1)"
+        },
+        "github": {
+          "repo": "david44hello/paper_causal_filters_singular_part",
+          "version": "MV1",
+          "tag": "v1",
+          "url": "https://github.com/david44hello/paper_causal_filters_singular_part",
+          "status": "Live (MV1)"
+        },
+        "hexagon": {
+          "id": "",
+          "version": "",
+          "url": "",
+          "status": "Not on Hexagon"
+        },
+        "palomar": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "arxiv": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "lean4": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "summary": "",
+          "url": ""
+        },
+        "lean": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "url": ""
+        }
+      }
+    },
     {
       "master_id": "MNZVJ.XLCZR",
       "user": "davegoel",
