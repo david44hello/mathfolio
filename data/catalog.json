@@ -1,7 +1,7 @@
 {
   "site_name": "MathPreprints",
   "domain": "mathpreprints.org",
-  "generated_utc": "2027-01-01T14:21:19Z",
+  "generated_utc": "2027-01-01T14:28:01Z",
   "users": [
     {
       "username": "davegoel",
@@ -9,7 +9,7 @@
       "orcid": "0009-0008-7568-1943",
       "affiliation": "Independent",
       "hosting_mode": "hosted",
-      "paper_count": 760,
+      "paper_count": 761,
       "profile_path": "/u/davegoel/",
       "scholar_url": "https://scholar.google.com/citations?user=9O2t-MoAAAAJ",
       "arxiv_url": "https://arxiv.org/a/goel_d_2.html",
@@ -37,8 +37,173 @@
       "external_works": []
     }
   ],
-  "paper_count": 760,
+  "paper_count": 761,
   "papers": [
+    {
+      "master_id": "HKQMS.LHRHD",
+      "user": "davegoel",
+      "lifecycle_state": "ACTIVE",
+      "author": "Dave Goel",
+      "authors": [
+        {
+          "name": "Dave Goel",
+          "orcid": "0009-0008-7568-1943",
+          "handle": "davegoel"
+        }
+      ],
+      "orcid": "0009-0008-7568-1943",
+      "title": "Dobrushin Gibbs Fields and Quantum Shifts Obey Pointwise Multiple Ergodic Theorems on Every Countably Infinite Group",
+      "abstract": "We introduce Dobrushin exposure peeling, a self-contained framework that breaks both the amenability barrier and the indicability (homomorphism-to-ℤ) barrier in pointwise multiple ergodic theory for arbitrary countably infinite discrete groups G—covering Kazhdan Property (T) lattices such as SL_d(ℤ) (d ≥ 3), non-indicable amenable groups such as Grigorchuk's group and the infinite locally finite group S_∞, Gromov-hyperbolic groups with b₁ = 0, and infinite simple groups, as well as interacting Dobrushin Gibbs random fields (such as high-temperature Ising, Potts, and lattice-gas models) on arbitrary Cayley graphs. From a single Neumann-series conservation identity D^T(R_u x) = D^T x − x_u e_u (D = (I − C)⁻¹), we prove from first principles Dobrushin contraction, Dobrushin–Azuma–Hoeffding exposure concentration, and quantitative k-fold mixing on arbitrary countable site sets, together with a universal discrete Nash ℓ²-decay bound on infinite Schreier graphs H ∖ G, Rota's L² and Hopf's weak-(1,1) maximal inequalities, and a short Bernoulli-thinning proof of Lindenstrauss's tempered-Følner weak-(1,1) maximal inequality. Combining these tools, we prove: (1) pointwise multiple ergodic theorems relative to an arbitrary base (Z, η) for commuting G-actions on factors of G^k-invariant Dobrushin Gibbs random fields and generalized Bernoulli shifts, and for a single G-action along asymptotically separated bounded-multiplicity trajectories (for quasilocal observables, upgrading to full L^∞ for finite-kernel endomorphisms), together with simultaneous all-dimension unitary Uniform Wiener–Wintner convergence over Hom(G, U(d)) (d ≥ 1) when G is finitely generated with sub-concentration diameter; (2) on every countably infinite amenable group, universal Hilbert-space operator-norm Wiener–Wintner convergence simultaneously over all unitary representations, upgrading along quantitative tempered Følner sequences to universal return-times theorems for every classical G-system (h ∈ L¹) and every arbitrary (possibly Type III) target W*-system; and (3) noncommutative multilinear bilateral and two-sided almost uniform convergence in tracial and Type III quantum G-shifts. Five...",
+      "category": "Mathematics",
+      "discipline": "Mathematics",
+      "latest_version": "MV1",
+      "version_count": 1,
+      "first_date": "2027-01-01T14:21:58Z",
+      "latest_date": "2027-01-01T14:21:58Z",
+      "published_date": "2027-01-01",
+      "pdf_url": "https://mathpreprints.org/HKQMS.LHRHD/v1.pdf",
+      "versions": [
+        {
+          "orig_version": "v1",
+          "version": "MV1",
+          "earliest_utc": "2027-01-01 14:21 UTC",
+          "earliest_utc_iso": "2027-01-01T14:21:58Z",
+          "earliest_source": "GitHub",
+          "date": "2027-01-01",
+          "pdf_url": "https://mathpreprints.org/HKQMS.LHRHD/v1.pdf",
+          "lean4": false,
+          "lean4_status": "none",
+          "lean4_url": "",
+          "note": "",
+          "zenodo_record_id": "25868102",
+          "zenodo_url": "https://zenodo.org/records/25868102",
+          "github_tag": "v1",
+          "github_tag_url": "https://github.com/david44hello/paper_dobrushin_exposure_peeling/tree/v1",
+          "hexagon_status": "NONE",
+          "palomar_id": "",
+          "platforms": {
+            "mathfolio": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://mathpreprints.org/HKQMS.LHRHD/mv1/",
+              "utc": "2027-01-01 14:27 UTC",
+              "has_pdf": true
+            },
+            "github": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://github.com/david44hello/paper_dobrushin_exposure_peeling/tree/v1",
+              "tag": "v1",
+              "utc": "2027-01-01 14:21 UTC"
+            },
+            "zenodo": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://zenodo.org/records/25868102",
+              "record_id": "25868102",
+              "doi": "10.5281/zenodo.25868102",
+              "version": "v1",
+              "utc": "2027-01-01 14:25 UTC"
+            },
+            "hexagon": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "version": "",
+              "utc": ""
+            },
+            "palomar": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "utc": ""
+            }
+          },
+          "version_slug": "mv1",
+          "authors": [
+            {
+              "name": "Dave Goel",
+              "orcid": "0009-0008-7568-1943",
+              "handle": "davegoel"
+            }
+          ],
+          "pdf_sha256": "c807df6b3512aaf1715cff88147367dd0313165520a7ee9a2bc9ae0dc6fbfa52",
+          "pdf_bytes": 666517,
+          "proofs": {
+            "has_proofs": true,
+            "sha256sums_url": "https://mathpreprints.org/HKQMS.LHRHD/proofs/v1/SHA256SUMS.txt",
+            "tsr_url": "https://mathpreprints.org/HKQMS.LHRHD/proofs/v1/dobrushin_exposure_peeling_v1.pdf.tsr",
+            "tsr_sums_url": "https://mathpreprints.org/HKQMS.LHRHD/proofs/v1/SHA256SUMS.txt.tsr",
+            "ots_url": "https://mathpreprints.org/HKQMS.LHRHD/proofs/v1/dobrushin_exposure_peeling_v1.pdf.ots",
+            "ots_sums_url": "https://mathpreprints.org/HKQMS.LHRHD/proofs/v1/SHA256SUMS.txt.ots",
+            "proof_doc_url": "https://mathpreprints.org/HKQMS.LHRHD/proofs/v1/TIMESTAMP_PROOF.md",
+            "github_timestamps_url": "https://github.com/david44hello/paper_dobrushin_exposure_peeling/tree/main/timestamps/v1",
+            "files": [
+              "SHA256SUMS.txt",
+              "SHA256SUMS.txt.ots",
+              "SHA256SUMS.txt.tsr",
+              "TIMESTAMP_PROOF.md",
+              "TIMESTAMP_PROOF.txt",
+              "dobrushin_exposure_peeling_v1.pdf.ots",
+              "dobrushin_exposure_peeling_v1.pdf.tsr"
+            ]
+          }
+        }
+      ],
+      "mirrors": {
+        "master": {
+          "version": "MV1",
+          "url": "https://mathfolio.org/HKQMS.LHRHD",
+          "status": "Master",
+          "pdf_url": "https://mathpreprints.org/HKQMS.LHRHD/v1.pdf"
+        },
+        "zenodo": {
+          "version": "MV1",
+          "doi": "10.5281/zenodo.25868101",
+          "record_id": "25868102",
+          "url": "https://doi.org/10.5281/zenodo.25868101",
+          "status": "Live (MV1)"
+        },
+        "github": {
+          "repo": "david44hello/paper_dobrushin_exposure_peeling",
+          "version": "MV1",
+          "tag": "v1",
+          "url": "https://github.com/david44hello/paper_dobrushin_exposure_peeling",
+          "status": "Live (MV1)"
+        },
+        "hexagon": {
+          "id": "",
+          "version": "",
+          "url": "",
+          "status": "Not on Hexagon"
+        },
+        "palomar": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "arxiv": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "lean4": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "summary": "",
+          "url": ""
+        },
+        "lean": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "url": ""
+        }
+      }
+    },
     {
       "master_id": "KKDTR.VNQKF",
       "user": "davegoel",
@@ -132,7 +297,23 @@
           "pdf_sha256": "4de3d54fb31fee14b2b6337bb217dc61d41325935cd3822b08ef56b7685ad0b4",
           "pdf_bytes": 615597,
           "proofs": {
-            "has_proofs": false
+            "has_proofs": true,
+            "sha256sums_url": "https://mathpreprints.org/KKDTR.VNQKF/proofs/v1/SHA256SUMS.txt",
+            "tsr_url": "https://mathpreprints.org/KKDTR.VNQKF/proofs/v1/multilinear_ergodic_singular_integrals_v1.pdf.tsr",
+            "tsr_sums_url": "https://mathpreprints.org/KKDTR.VNQKF/proofs/v1/SHA256SUMS.txt.tsr",
+            "ots_url": "https://mathpreprints.org/KKDTR.VNQKF/proofs/v1/multilinear_ergodic_singular_integrals_v1.pdf.ots",
+            "ots_sums_url": "https://mathpreprints.org/KKDTR.VNQKF/proofs/v1/SHA256SUMS.txt.ots",
+            "proof_doc_url": "https://mathpreprints.org/KKDTR.VNQKF/proofs/v1/TIMESTAMP_PROOF.md",
+            "github_timestamps_url": "https://github.com/david44hello/paper_multilinear_ergodic_singular_integrals/tree/main/timestamps/v1",
+            "files": [
+              "SHA256SUMS.txt",
+              "SHA256SUMS.txt.ots",
+              "SHA256SUMS.txt.tsr",
+              "TIMESTAMP_PROOF.md",
+              "TIMESTAMP_PROOF.txt",
+              "multilinear_ergodic_singular_integrals_v1.pdf.ots",
+              "multilinear_ergodic_singular_integrals_v1.pdf.tsr"
+            ]
           }
         }
       ],
