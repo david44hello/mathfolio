@@ -1,7 +1,7 @@
 {
   "site_name": "MathPreprints",
   "domain": "mathpreprints.org",
-  "generated_utc": "2027-01-01T04:03:04Z",
+  "generated_utc": "2027-01-01T04:32:17Z",
   "users": [
     {
       "username": "davegoel",
@@ -132,7 +132,23 @@
           "pdf_sha256": "fc86e89309587e51c037c8965752aa3efeffb1a5e49538ebd752433b2e3c7c22",
           "pdf_bytes": 1044630,
           "proofs": {
-            "has_proofs": false
+            "has_proofs": true,
+            "sha256sums_url": "https://mathpreprints.org/QHNPD.CKBFB/proofs/v1/SHA256SUMS.txt",
+            "tsr_url": "https://mathpreprints.org/QHNPD.CKBFB/proofs/v1/pipe_flow_nonlinear_stability_v1.pdf.tsr",
+            "tsr_sums_url": "https://mathpreprints.org/QHNPD.CKBFB/proofs/v1/SHA256SUMS.txt.tsr",
+            "ots_url": "https://mathpreprints.org/QHNPD.CKBFB/proofs/v1/pipe_flow_nonlinear_stability_v1.pdf.ots",
+            "ots_sums_url": "https://mathpreprints.org/QHNPD.CKBFB/proofs/v1/SHA256SUMS.txt.ots",
+            "proof_doc_url": "https://mathpreprints.org/QHNPD.CKBFB/proofs/v1/TIMESTAMP_PROOF.md",
+            "github_timestamps_url": "https://github.com/david44hello/paper_pipe_flow_nonlinear_stability/tree/main/timestamps/v1",
+            "files": [
+              "SHA256SUMS.txt",
+              "SHA256SUMS.txt.ots",
+              "SHA256SUMS.txt.tsr",
+              "TIMESTAMP_PROOF.md",
+              "TIMESTAMP_PROOF.txt",
+              "pipe_flow_nonlinear_stability_v1.pdf.ots",
+              "pipe_flow_nonlinear_stability_v1.pdf.tsr"
+            ]
           }
         }
       ],
@@ -3792,7 +3808,7 @@
           "zenodo_url": "https://zenodo.org/records/25835521",
           "github_tag": "v1",
           "github_tag_url": "https://github.com/david44hello/paper_soft_potential_boltzmann_landau/tree/v1",
-          "hexagon_status": "QUEUED",
+          "hexagon_status": "LIVE",
           "palomar_id": "",
           "platforms": {
             "mathfolio": {
@@ -3819,12 +3835,12 @@
               "utc": "2026-12-31 14:42 UTC"
             },
             "hexagon": {
-              "present": false,
-              "status": "QUEUED",
-              "url": "",
-              "id": "",
+              "present": true,
+              "status": "LIVE",
+              "url": "https://hexagonmath.org/2701.00196",
+              "id": "2701.00196",
               "version": "",
-              "utc": ""
+              "utc": "2027-01-01 04:13 UTC"
             },
             "palomar": {
               "present": false,
@@ -3887,10 +3903,10 @@
           "status": "Live (MV1)"
         },
         "hexagon": {
-          "id": "",
-          "version": "",
-          "url": "",
-          "status": "Not on Hexagon"
+          "id": "2701.00196",
+          "version": "MV1",
+          "url": "https://hexagonmath.org/2701.00196",
+          "status": "Live (MV1)"
         },
         "palomar": {
           "id": "",
@@ -35584,7 +35600,7 @@
           "earliest_utc_iso": "2026-12-27T04:26:37Z",
           "earliest_source": "GitHub",
           "date": "2026-12-27",
-          "pdf_url": "https://mathpreprints.org/KSFRP.KDWHP/v1.pdf",
+          "pdf_url": "https://zenodo.org/records/25675823/files/minimal_hypersurfaces_dimension_nine_and_higher_v1.pdf",
           "lean4": false,
           "lean4_status": "none",
           "lean4_url": "",
@@ -57767,7 +57783,7 @@
           "zenodo_url": "https://zenodo.org/records/25680862",
           "github_tag": "v2",
           "github_tag_url": "https://github.com/david44hello/paper_curved-mcf-generic-nonfattening/tree/v2",
-          "hexagon_status": "MODERATION",
+          "hexagon_status": "LIVE",
           "palomar_id": "",
           "platforms": {
             "mathfolio": {
@@ -57794,12 +57810,12 @@
               "utc": "2026-12-27 09:55 UTC"
             },
             "hexagon": {
-              "present": false,
-              "status": "MODERATION",
-              "url": "",
-              "id": "",
+              "present": true,
+              "status": "LIVE",
+              "url": "https://hexagonmath.org/2701.00176",
+              "id": "2701.00176",
               "version": "",
-              "utc": ""
+              "utc": "2027-01-01 03:48 UTC"
             },
             "palomar": {
               "present": false,
@@ -57950,10 +57966,10 @@
           "status": "Live (MV2)"
         },
         "hexagon": {
-          "id": "",
-          "version": "",
-          "url": "",
-          "status": "Not on Hexagon"
+          "id": "2701.00176",
+          "version": "MV2",
+          "url": "https://hexagonmath.org/2701.00176",
+          "status": "Live (MV2)"
         },
         "palomar": {
           "id": "",

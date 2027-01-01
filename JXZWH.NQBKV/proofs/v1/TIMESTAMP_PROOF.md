@@ -9,7 +9,7 @@ Only 32-byte SHA-256 hashes left the author's workstation to obtain these proofs
 - **Proof Package Generated:** `2027-01-01 02:30:14 UTC`
 - **Manifest (`SHA256SUMS.txt`) SHA-256:** `4259abe4ab56c130d2bd027d4a14947ae0e874cf9af36602d437066a3d226b73`
 - **RFC 3161 Trusted Timestamp (Instant UTC):** **VERIFIED — 2027-01-01 02:30:06 UTC** (signed by DigiCert, serial `0x6D2CBA7D0B57EFFE9196C846E730BFF9`; verified locally with OpenSSL against system CA root bundle)
-- **OpenTimestamps (Bitcoin Blockchain):** **Pending Bitcoin confirmation — submitted 2027-01-01 02:30 UTC** (4 public Bitcoin calendar(s) committed; Bitcoin block inclusion typically completes in 1–2 hours; not yet Bitcoin-confirmed)
+- **OpenTimestamps (Bitcoin Blockchain):** **Confirmed in Bitcoin block #982560 at 2027-01-01 02:34:15 UTC** (block hash `00000000000000000000a6cc40ea52ee6f4da002936d85e72aa83ee279eb9286`; cryptographically verified merkle root)
 
 ## Certified Files & Exact SHA-256 Fingerprints
 | File | Size (bytes) | SHA-256 |
@@ -21,8 +21,8 @@ Only 32-byte SHA-256 hashes left the author's workstation to obtain these proofs
 ## Cryptographic Proof Files in This Folder
 - **RFC 3161 (`.tsr`):** `SHA256SUMS.txt.tsr` certifies `SHA256SUMS.txt` (SHA-256 `4259abe4ab56c130d2bd027d4a14947ae0e874cf9af36602d437066a3d226b73`) at **`2027-01-01 02:30:06 UTC`** via DigiCert (`http://timestamp.digicert.com`), status: **VERIFIED**.
 - **RFC 3161 (`.tsr`):** `boltzmann_landau_fisher_relaxation_v1.pdf.tsr` certifies `boltzmann_landau_fisher_relaxation_v1.pdf` (SHA-256 `33f2a4016e973cfb15d58aa8184fa79605c93a930a258d2f2452d265a6ee0c60`) at **`2027-01-01 02:30:06 UTC`** via DigiCert (`http://timestamp.digicert.com`), status: **VERIFIED**.
-- **OpenTimestamps (`.ots`):** `SHA256SUMS.txt.ots` certifies `SHA256SUMS.txt` (SHA-256 `4259abe4ab56c130d2bd027d4a14947ae0e874cf9af36602d437066a3d226b73`) — **Pending Bitcoin confirmation — submitted 2027-01-01 02:30 UTC** (calendars: `https://alice.btc.calendar.opentimestamps.org`, `https://bob.btc.calendar.opentimestamps.org`, `https://btc.calendar.catallaxy.com`, `https://finney.calendar.eternitywall.com`).
-- **OpenTimestamps (`.ots`):** `boltzmann_landau_fisher_relaxation_v1.pdf.ots` certifies `boltzmann_landau_fisher_relaxation_v1.pdf` (SHA-256 `33f2a4016e973cfb15d58aa8184fa79605c93a930a258d2f2452d265a6ee0c60`) — **Pending Bitcoin confirmation — submitted 2027-01-01 02:30 UTC** (calendars: `https://alice.btc.calendar.opentimestamps.org`, `https://bob.btc.calendar.opentimestamps.org`, `https://btc.calendar.catallaxy.com`, `https://finney.calendar.eternitywall.com`).
+- **OpenTimestamps (`.ots`):** `SHA256SUMS.txt.ots` certifies `SHA256SUMS.txt` (SHA-256 `4259abe4ab56c130d2bd027d4a14947ae0e874cf9af36602d437066a3d226b73`) — **Confirmed in Bitcoin block #982560 at `2027-01-01 02:34:15 UTC`** (block `00000000000000000000a6cc40ea52ee6f4da002936d85e72aa83ee279eb9286`).
+- **OpenTimestamps (`.ots`):** `boltzmann_landau_fisher_relaxation_v1.pdf.ots` certifies `boltzmann_landau_fisher_relaxation_v1.pdf` (SHA-256 `33f2a4016e973cfb15d58aa8184fa79605c93a930a258d2f2452d265a6ee0c60`) — **Confirmed in Bitcoin block #982560 at `2027-01-01 02:34:15 UTC`** (block `00000000000000000000a6cc40ea52ee6f4da002936d85e72aa83ee279eb9286`).
 
 ## Public Links & Third-Party Web Archives
 - **Zenodo:** https://doi.org/10.5281/zenodo.25855913

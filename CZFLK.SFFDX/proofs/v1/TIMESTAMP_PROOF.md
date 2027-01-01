@@ -9,7 +9,7 @@ Only 32-byte SHA-256 hashes left the author's workstation to obtain these proofs
 - **Proof Package Generated:** `2027-01-01 02:20:12 UTC`
 - **Manifest (`SHA256SUMS.txt`) SHA-256:** `291146bbebd92bbea4f1226946677a0836b7928b4e15f7421e1c3fe96982821b`
 - **RFC 3161 Trusted Timestamp (Instant UTC):** **VERIFIED — 2027-01-01 02:20:06 UTC** (signed by DigiCert, serial `0x73175F60D408D289304A895B85AE9F1A`; verified locally with OpenSSL against system CA root bundle)
-- **OpenTimestamps (Bitcoin Blockchain):** **Pending Bitcoin confirmation — submitted 2027-01-01 02:20 UTC** (4 public Bitcoin calendar(s) committed; Bitcoin block inclusion typically completes in 1–2 hours; not yet Bitcoin-confirmed)
+- **OpenTimestamps (Bitcoin Blockchain):** **Confirmed in Bitcoin block #982559 at 2027-01-01 02:31:52 UTC** (block hash `0000000000000000000152ccc23f23e205b3a617af0a5cb79c5417c2eda2b298`; cryptographically verified merkle root)
 
 ## Certified Files & Exact SHA-256 Fingerprints
 | File | Size (bytes) | SHA-256 |
@@ -21,8 +21,8 @@ Only 32-byte SHA-256 hashes left the author's workstation to obtain these proofs
 ## Cryptographic Proof Files in This Folder
 - **RFC 3161 (`.tsr`):** `SHA256SUMS.txt.tsr` certifies `SHA256SUMS.txt` (SHA-256 `291146bbebd92bbea4f1226946677a0836b7928b4e15f7421e1c3fe96982821b`) at **`2027-01-01 02:20:06 UTC`** via DigiCert (`http://timestamp.digicert.com`), status: **VERIFIED**.
 - **RFC 3161 (`.tsr`):** `convex_fronts_hyperbolic_space_v1.pdf.tsr` certifies `convex_fronts_hyperbolic_space_v1.pdf` (SHA-256 `cd8cd0979aefcfe55516e03de8a3f11130b91e29a24ae774cd33bfefe69068e8`) at **`2027-01-01 02:20:06 UTC`** via DigiCert (`http://timestamp.digicert.com`), status: **VERIFIED**.
-- **OpenTimestamps (`.ots`):** `SHA256SUMS.txt.ots` certifies `SHA256SUMS.txt` (SHA-256 `291146bbebd92bbea4f1226946677a0836b7928b4e15f7421e1c3fe96982821b`) — **Pending Bitcoin confirmation — submitted 2027-01-01 02:20 UTC** (calendars: `https://alice.btc.calendar.opentimestamps.org`, `https://bob.btc.calendar.opentimestamps.org`, `https://btc.calendar.catallaxy.com`, `https://finney.calendar.eternitywall.com`).
-- **OpenTimestamps (`.ots`):** `convex_fronts_hyperbolic_space_v1.pdf.ots` certifies `convex_fronts_hyperbolic_space_v1.pdf` (SHA-256 `cd8cd0979aefcfe55516e03de8a3f11130b91e29a24ae774cd33bfefe69068e8`) — **Pending Bitcoin confirmation — submitted 2027-01-01 02:20 UTC** (calendars: `https://alice.btc.calendar.opentimestamps.org`, `https://bob.btc.calendar.opentimestamps.org`, `https://btc.calendar.catallaxy.com`, `https://finney.calendar.eternitywall.com`).
+- **OpenTimestamps (`.ots`):** `SHA256SUMS.txt.ots` certifies `SHA256SUMS.txt` (SHA-256 `291146bbebd92bbea4f1226946677a0836b7928b4e15f7421e1c3fe96982821b`) — **Confirmed in Bitcoin block #982559 at `2027-01-01 02:31:52 UTC`** (block `0000000000000000000152ccc23f23e205b3a617af0a5cb79c5417c2eda2b298`).
+- **OpenTimestamps (`.ots`):** `convex_fronts_hyperbolic_space_v1.pdf.ots` certifies `convex_fronts_hyperbolic_space_v1.pdf` (SHA-256 `cd8cd0979aefcfe55516e03de8a3f11130b91e29a24ae774cd33bfefe69068e8`) — **Confirmed in Bitcoin block #982559 at `2027-01-01 02:31:52 UTC`** (block `0000000000000000000152ccc23f23e205b3a617af0a5cb79c5417c2eda2b298`).
 
 ## Public Links & Third-Party Web Archives
 - **Zenodo:** https://doi.org/10.5281/zenodo.25856158
