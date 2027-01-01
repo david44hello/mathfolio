@@ -1,7 +1,7 @@
 {
   "site_name": "MathPreprints",
   "domain": "mathpreprints.org",
-  "generated_utc": "2027-01-01T14:16:27Z",
+  "generated_utc": "2027-01-01T14:21:19Z",
   "users": [
     {
       "username": "davegoel",
@@ -9,7 +9,7 @@
       "orcid": "0009-0008-7568-1943",
       "affiliation": "Independent",
       "hosting_mode": "hosted",
-      "paper_count": 758,
+      "paper_count": 760,
       "profile_path": "/u/davegoel/",
       "scholar_url": "https://scholar.google.com/citations?user=9O2t-MoAAAAJ",
       "arxiv_url": "https://arxiv.org/a/goel_d_2.html",
@@ -37,8 +37,322 @@
       "external_works": []
     }
   ],
-  "paper_count": 758,
+  "paper_count": 760,
   "papers": [
+    {
+      "master_id": "KKDTR.VNQKF",
+      "user": "davegoel",
+      "lifecycle_state": "ACTIVE",
+      "author": "Dave Goel",
+      "authors": [
+        {
+          "name": "Dave Goel",
+          "orcid": "0009-0008-7568-1943",
+          "handle": "davegoel"
+        }
+      ],
+      "orcid": "0009-0008-7568-1943",
+      "title": "Multilinear Ergodic Singular Integrals and Polynomial Carleson Operators Converge Pointwise and Noncommutatively for Log-Dini Filtered Observables",
+      "abstract": "We establish pointwise almost-everywhere convergence, finite r-variation (r > 2), simultaneous all-degree polynomial Carleson control, higher-dimensional ℤ^d Calderón–Zygmund extensions, and noncommutative two-sided almost uniform convergence for multilinear ergodic singular integrals of arbitrary arity k ≥ 1—including the trilinear and k-linear ergodic Hilbert transforms (k ≥ 3) whose Euclidean L^p boundedness remains open. Every theorem is proved completely from first principles via multiscale martingale peeling, with zero external load-bearing citations and without standard Borel, separability, ergodicity, hyperfiniteness, or asymptotic abelianness hypotheses. On any invertible measure-preserving ℤ-system (X, B, μ, T) with a T-covariant filtration (F_m)_(m ∈ ℤ) and tail σ-algebra T := ⋂_(m ∈ ℤ) F_m, let D_log^p(X, μ, F_•) (p = 2 or ∞) denote the Log-Dini filtration space of bounded observables satisfying ∑_(L=0)^∞ (L + 1) ω_p(f; 2^L) < ∞ (containing all finite-cylinder observables, all Hölder-continuous observables on Bernoulli shifts, and all observables with polylogarithmic decay ω_p(f; m) = O((log(m + 2))^(-2 - δ)) (δ > 0)). For any admissible integer-valued polynomials P₁, …, P_k ∈ ℚ[n] with deg P_j ≥ 1 and pairwise non-constant differences deg(P_i − P_j) ≥ 1, and any discrete Calderón–Zygmund size-1 kernel |K(n)| ≤ C_K / |n|, we prove: (i) for f₁, …, f_k ∈ D_log², the tail-subtracted truncated singular integrals converge μ-a.e. (both one-sided halves separately) and in L² with finite L¹ r-variation for every r > 2 (yielding raw principal-value k-linear polynomial ergodic Hilbert transform convergence and r-variation on every K-system); (ii) for f₁, …, f_k ∈ D_log^∞, writing e(t) := exp(2πit), the polynomial-modulated singular integrals with phase e(Q(n)) are uniformly Cauchy and maximally finite over all real polynomials Q ∈ ℝ[n] of degree ≤ d, simultaneously for every d ≥ 0 on a single μ-full-measure set; (iii) via cone partitioning and coordinate-directed filtrations, all three properties extend to higher-dimensional ℤ^d Calderón–Zygmund kernels |K(n)| ≤ C_K ‖n‖_∞^(-d) along distinct nonzero linear integer dilations T^(c_j n) for every d ≥ 1 and k ≥...",
+      "category": "Mathematics",
+      "discipline": "Mathematics",
+      "latest_version": "MV1",
+      "version_count": 1,
+      "first_date": "2027-01-01T14:17:38Z",
+      "latest_date": "2027-01-01T14:17:38Z",
+      "published_date": "2027-01-01",
+      "pdf_url": "https://mathpreprints.org/KKDTR.VNQKF/v1.pdf",
+      "versions": [
+        {
+          "orig_version": "v1",
+          "version": "MV1",
+          "earliest_utc": "2027-01-01 14:17 UTC",
+          "earliest_utc_iso": "2027-01-01T14:17:38Z",
+          "earliest_source": "GitHub",
+          "date": "2027-01-01",
+          "pdf_url": "https://mathpreprints.org/KKDTR.VNQKF/v1.pdf",
+          "lean4": false,
+          "lean4_status": "none",
+          "lean4_url": "",
+          "note": "",
+          "zenodo_record_id": "25868138",
+          "zenodo_url": "https://zenodo.org/records/25868138",
+          "github_tag": "v1",
+          "github_tag_url": "https://github.com/david44hello/paper_multilinear_ergodic_singular_integrals/tree/v1",
+          "hexagon_status": "NONE",
+          "palomar_id": "",
+          "platforms": {
+            "mathfolio": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://mathpreprints.org/KKDTR.VNQKF/mv1/",
+              "utc": "2027-01-01 14:20 UTC",
+              "has_pdf": true
+            },
+            "github": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://github.com/david44hello/paper_multilinear_ergodic_singular_integrals/tree/v1",
+              "tag": "v1",
+              "utc": "2027-01-01 14:17 UTC"
+            },
+            "zenodo": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://zenodo.org/records/25868138",
+              "record_id": "25868138",
+              "doi": "10.5281/zenodo.25868138",
+              "version": "v1",
+              "utc": "2027-01-01 14:20 UTC"
+            },
+            "hexagon": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "version": "",
+              "utc": ""
+            },
+            "palomar": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "utc": ""
+            }
+          },
+          "version_slug": "mv1",
+          "authors": [
+            {
+              "name": "Dave Goel",
+              "orcid": "0009-0008-7568-1943",
+              "handle": "davegoel"
+            }
+          ],
+          "pdf_sha256": "4de3d54fb31fee14b2b6337bb217dc61d41325935cd3822b08ef56b7685ad0b4",
+          "pdf_bytes": 615597,
+          "proofs": {
+            "has_proofs": false
+          }
+        }
+      ],
+      "mirrors": {
+        "master": {
+          "version": "MV1",
+          "url": "https://mathfolio.org/KKDTR.VNQKF",
+          "status": "Master",
+          "pdf_url": "https://mathpreprints.org/KKDTR.VNQKF/v1.pdf"
+        },
+        "zenodo": {
+          "version": "MV1",
+          "doi": "10.5281/zenodo.25868137",
+          "record_id": "25868138",
+          "url": "https://doi.org/10.5281/zenodo.25868137",
+          "status": "Live (MV1)"
+        },
+        "github": {
+          "repo": "david44hello/paper_multilinear_ergodic_singular_integrals",
+          "version": "MV1",
+          "tag": "v1",
+          "url": "https://github.com/david44hello/paper_multilinear_ergodic_singular_integrals",
+          "status": "Live (MV1)"
+        },
+        "hexagon": {
+          "id": "",
+          "version": "",
+          "url": "",
+          "status": "Not on Hexagon"
+        },
+        "palomar": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "arxiv": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "lean4": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "summary": "",
+          "url": ""
+        },
+        "lean": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "url": ""
+        }
+      }
+    },
+    {
+      "master_id": "BQGSK.XDVBS",
+      "user": "davegoel",
+      "lifecycle_state": "ACTIVE",
+      "author": "Dave Goel",
+      "authors": [
+        {
+          "name": "Dave Goel",
+          "orcid": "0009-0008-7568-1943",
+          "handle": "davegoel"
+        }
+      ],
+      "orcid": "0009-0008-7568-1943",
+      "title": "One Can Hear the Complex Projective Plane",
+      "abstract": "We prove that the complex projective plane with the Fubini–Study metric is determined by the spectrum of its Laplace operator on functions: every closed Riemannian manifold with the same eigenvalues and multiplicities is isometric to it. Nothing is assumed about the topology or the curvature of the other manifold. In 1973 Tanno proved this under the additional assumption that the other manifold is a Kähler manifold. We also show that on a closed complex manifold of any dimension a Kähler–Einstein metric with nonzero scalar curvature is determined by its spectrum among all Kähler metrics on this complex manifold. Three heat coefficients are sufficient, and the Kähler class is not prescribed. In complex dimension two we compare with all Riemannian metrics. If M is a closed complex surface with a Kähler–Einstein metric, of any sign of the scalar curvature, then every Riemannian metric on the same smooth manifold with the same spectrum is a Kähler–Einstein metric for some complex structure. It follows that the product of two round spheres of the same size, closed quotients of the complex hyperbolic plane by holomorphic isometries, and closed quotients of the product of two hyperbolic planes of the same curvature by irreducible groups of holomorphic isometries are determined by their spectrum among all Riemannian metrics on the same smooth manifold. The proofs are short. They use the Gauss–Bonnet formula, theorems of LeBrun and of Gursky and LeBrun on the curvature of four-manifolds, and for the projective plane the topology of manifolds all of whose geodesics are closed. This work was done with the assistance of AI tools under the author's supervision and steer; the author takes full responsibility for all contents.",
+      "category": "Mathematics",
+      "discipline": "Mathematics",
+      "latest_version": "MV1",
+      "version_count": 1,
+      "first_date": "2027-01-01T14:16:55Z",
+      "latest_date": "2027-01-01T14:16:55Z",
+      "published_date": "2027-01-01",
+      "pdf_url": "https://mathpreprints.org/BQGSK.XDVBS/v1.pdf",
+      "versions": [
+        {
+          "orig_version": "v1",
+          "version": "MV1",
+          "earliest_utc": "2027-01-01 14:16 UTC",
+          "earliest_utc_iso": "2027-01-01T14:16:55Z",
+          "earliest_source": "GitHub",
+          "date": "2027-01-01",
+          "pdf_url": "https://mathpreprints.org/BQGSK.XDVBS/v1.pdf",
+          "lean4": false,
+          "lean4_status": "none",
+          "lean4_url": "",
+          "note": "",
+          "zenodo_record_id": "25867726",
+          "zenodo_url": "https://zenodo.org/records/25867726",
+          "github_tag": "v1",
+          "github_tag_url": "https://github.com/david44hello/paper_hear_complex_projective_plane/tree/v1",
+          "hexagon_status": "NONE",
+          "palomar_id": "",
+          "platforms": {
+            "mathfolio": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://mathpreprints.org/BQGSK.XDVBS/mv1/",
+              "utc": "2027-01-01 14:20 UTC",
+              "has_pdf": true
+            },
+            "github": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://github.com/david44hello/paper_hear_complex_projective_plane/tree/v1",
+              "tag": "v1",
+              "utc": "2027-01-01 14:16 UTC"
+            },
+            "zenodo": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://zenodo.org/records/25867726",
+              "record_id": "25867726",
+              "doi": "10.5281/zenodo.25867726",
+              "version": "v1",
+              "utc": "2027-01-01 14:20 UTC"
+            },
+            "hexagon": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "version": "",
+              "utc": ""
+            },
+            "palomar": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "utc": ""
+            }
+          },
+          "version_slug": "mv1",
+          "authors": [
+            {
+              "name": "Dave Goel",
+              "orcid": "0009-0008-7568-1943",
+              "handle": "davegoel"
+            }
+          ],
+          "pdf_sha256": "a27754603f137b722e6424a1ebfebb743dd397d6165862305fe76beb76a44d35",
+          "pdf_bytes": 438968,
+          "proofs": {
+            "has_proofs": true,
+            "sha256sums_url": "https://mathpreprints.org/BQGSK.XDVBS/proofs/v1/SHA256SUMS.txt",
+            "tsr_url": "https://mathpreprints.org/BQGSK.XDVBS/proofs/v1/hear_complex_projective_plane_v1.pdf.tsr",
+            "tsr_sums_url": "https://mathpreprints.org/BQGSK.XDVBS/proofs/v1/SHA256SUMS.txt.tsr",
+            "ots_url": "https://mathpreprints.org/BQGSK.XDVBS/proofs/v1/hear_complex_projective_plane_v1.pdf.ots",
+            "ots_sums_url": "https://mathpreprints.org/BQGSK.XDVBS/proofs/v1/SHA256SUMS.txt.ots",
+            "proof_doc_url": "https://mathpreprints.org/BQGSK.XDVBS/proofs/v1/TIMESTAMP_PROOF.md",
+            "github_timestamps_url": "https://github.com/david44hello/paper_hear_complex_projective_plane/tree/main/timestamps/v1",
+            "files": [
+              "SHA256SUMS.txt",
+              "SHA256SUMS.txt.ots",
+              "SHA256SUMS.txt.tsr",
+              "TIMESTAMP_PROOF.md",
+              "TIMESTAMP_PROOF.txt",
+              "hear_complex_projective_plane_v1.pdf.ots",
+              "hear_complex_projective_plane_v1.pdf.tsr"
+            ]
+          }
+        }
+      ],
+      "mirrors": {
+        "master": {
+          "version": "MV1",
+          "url": "https://mathfolio.org/BQGSK.XDVBS",
+          "status": "Master",
+          "pdf_url": "https://mathpreprints.org/BQGSK.XDVBS/v1.pdf"
+        },
+        "zenodo": {
+          "version": "MV1",
+          "doi": "10.5281/zenodo.25867725",
+          "record_id": "25867726",
+          "url": "https://doi.org/10.5281/zenodo.25867725",
+          "status": "Live (MV1)"
+        },
+        "github": {
+          "repo": "david44hello/paper_hear_complex_projective_plane",
+          "version": "MV1",
+          "tag": "v1",
+          "url": "https://github.com/david44hello/paper_hear_complex_projective_plane",
+          "status": "Live (MV1)"
+        },
+        "hexagon": {
+          "id": "",
+          "version": "",
+          "url": "",
+          "status": "Not on Hexagon"
+        },
+        "palomar": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "arxiv": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "lean4": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "summary": "",
+          "url": ""
+        },
+        "lean": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "url": ""
+        }
+      }
+    },
     {
       "master_id": "DJPDB.MGTRV",
       "user": "davegoel",
@@ -11620,7 +11934,7 @@
           "earliest_utc_iso": "2026-12-30T22:45:25Z",
           "earliest_source": "GitHub",
           "date": "2026-12-30",
-          "pdf_url": "https://mathpreprints.org/RPJWZ.MCQTS/v1.pdf",
+          "pdf_url": "https://zenodo.org/records/25811169/files/sign_fields_multiple_ergodic_averages_v1.pdf",
           "lean4": false,
           "lean4_status": "none",
           "lean4_url": "",
