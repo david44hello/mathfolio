@@ -1,7 +1,7 @@
 {
   "site_name": "MathPreprints",
   "domain": "mathpreprints.org",
-  "generated_utc": "2027-01-01T13:19:14Z",
+  "generated_utc": "2027-01-01T13:21:17Z",
   "users": [
     {
       "username": "davegoel",
@@ -9,7 +9,7 @@
       "orcid": "0009-0008-7568-1943",
       "affiliation": "Independent",
       "hosting_mode": "hosted",
-      "paper_count": 751,
+      "paper_count": 752,
       "profile_path": "/u/davegoel/",
       "scholar_url": "https://scholar.google.com/citations?user=9O2t-MoAAAAJ",
       "arxiv_url": "https://arxiv.org/a/goel_d_2.html",
@@ -37,8 +37,173 @@
       "external_works": []
     }
   ],
-  "paper_count": 751,
+  "paper_count": 752,
   "papers": [
+    {
+      "master_id": "DSQPV.FLLQC",
+      "user": "davegoel",
+      "lifecycle_state": "ACTIVE",
+      "author": "Dave Goel",
+      "authors": [
+        {
+          "name": "Dave Goel",
+          "orcid": "0009-0008-7568-1943",
+          "handle": "davegoel"
+        }
+      ],
+      "orcid": "0009-0008-7568-1943",
+      "title": "The Katok–Gromov (1983) Minimal Entropy Conjecture Holds for Kähler Metrics on Irreducible Quotients of Rank at Least Three",
+      "abstract": "The minimal entropy conjecture, which goes back to Katok (1982) and Gromov (1983), says that a locally symmetric metric of noncompact type, suitably scaled on the factors, has the least volume entropy among all metrics of the same volume on a closed manifold. It is open in general if the rank is greater than one. We prove it for Kähler metrics on closed quotients X of bounded symmetric domains of rank at least three by irreducible groups. If the domain is irreducible, we compare with all closed Kähler manifolds that are homotopy equivalent to X. On closed quotients of all bounded symmetric domains, of any rank, a locally symmetric Kähler metric is the unique metric of least volume entropy in its Kähler class, and also the unique metric in this class with the largest bottom of the spectrum on the universal covering. The energy of a holomorphic map depends only on the Kähler classes, so one map tests all metrics of a class. This replaces the conformal factor in an argument of Katok. There are two applications. First, we answer a question of Cho and Choi (2026): the Kähler–Einstein metric is the unique maximizer of the bottom of the spectrum among all Kähler metrics on such a quotient whose Ricci form is bounded below by minus the Kähler form, but it is not the unique one among all such complete metrics on the unit ball. Second, the Burns–Katok (1985) conjecture holds for negatively curved Kähler metrics on closed manifolds that are homotopy equivalent to a closed ball quotient of complex dimension at least two with one-dimensional H^(1,1): two such metrics with the same marked length spectrum are isometric. Examples are the fake projective planes, and there are others in infinitely many dimensions. This work was done with the assistance of AI tools under the author's supervision and steer; the author takes full responsibility for all contents.",
+      "category": "Mathematics",
+      "discipline": "Mathematics",
+      "latest_version": "MV1",
+      "version_count": 1,
+      "first_date": "2027-01-01T13:16:51Z",
+      "latest_date": "2027-01-01T13:16:51Z",
+      "published_date": "2027-01-01",
+      "pdf_url": "https://mathpreprints.org/DSQPV.FLLQC/v1.pdf",
+      "versions": [
+        {
+          "orig_version": "v1",
+          "version": "MV1",
+          "earliest_utc": "2027-01-01 13:16 UTC",
+          "earliest_utc_iso": "2027-01-01T13:16:51Z",
+          "earliest_source": "GitHub",
+          "date": "2027-01-01",
+          "pdf_url": "https://mathpreprints.org/DSQPV.FLLQC/v1.pdf",
+          "lean4": false,
+          "lean4_status": "none",
+          "lean4_url": "",
+          "note": "",
+          "zenodo_record_id": "25866901",
+          "zenodo_url": "https://zenodo.org/records/25866901",
+          "github_tag": "v1",
+          "github_tag_url": "https://github.com/david44hello/paper_kahler_minimal_entropy/tree/v1",
+          "hexagon_status": "NONE",
+          "palomar_id": "",
+          "platforms": {
+            "mathfolio": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://mathpreprints.org/DSQPV.FLLQC/mv1/",
+              "utc": "2027-01-01 13:20 UTC",
+              "has_pdf": true
+            },
+            "github": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://github.com/david44hello/paper_kahler_minimal_entropy/tree/v1",
+              "tag": "v1",
+              "utc": "2027-01-01 13:16 UTC"
+            },
+            "zenodo": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://zenodo.org/records/25866901",
+              "record_id": "25866901",
+              "doi": "10.5281/zenodo.25866901",
+              "version": "v1",
+              "utc": "2027-01-01 13:20 UTC"
+            },
+            "hexagon": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "version": "",
+              "utc": ""
+            },
+            "palomar": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "utc": ""
+            }
+          },
+          "version_slug": "mv1",
+          "authors": [
+            {
+              "name": "Dave Goel",
+              "orcid": "0009-0008-7568-1943",
+              "handle": "davegoel"
+            }
+          ],
+          "pdf_sha256": "f7ba33c4da7024a56825afe5ad3e25ee85bd4fb900f751e2eed905ea235e0744",
+          "pdf_bytes": 599511,
+          "proofs": {
+            "has_proofs": true,
+            "sha256sums_url": "https://mathpreprints.org/DSQPV.FLLQC/proofs/v1/SHA256SUMS.txt",
+            "tsr_url": "https://mathpreprints.org/DSQPV.FLLQC/proofs/v1/kahler_minimal_entropy_v1.pdf.tsr",
+            "tsr_sums_url": "https://mathpreprints.org/DSQPV.FLLQC/proofs/v1/SHA256SUMS.txt.tsr",
+            "ots_url": "https://mathpreprints.org/DSQPV.FLLQC/proofs/v1/kahler_minimal_entropy_v1.pdf.ots",
+            "ots_sums_url": "https://mathpreprints.org/DSQPV.FLLQC/proofs/v1/SHA256SUMS.txt.ots",
+            "proof_doc_url": "https://mathpreprints.org/DSQPV.FLLQC/proofs/v1/TIMESTAMP_PROOF.md",
+            "github_timestamps_url": "https://github.com/david44hello/paper_kahler_minimal_entropy/tree/main/timestamps/v1",
+            "files": [
+              "SHA256SUMS.txt",
+              "SHA256SUMS.txt.ots",
+              "SHA256SUMS.txt.tsr",
+              "TIMESTAMP_PROOF.md",
+              "TIMESTAMP_PROOF.txt",
+              "kahler_minimal_entropy_v1.pdf.ots",
+              "kahler_minimal_entropy_v1.pdf.tsr"
+            ]
+          }
+        }
+      ],
+      "mirrors": {
+        "master": {
+          "version": "MV1",
+          "url": "https://mathfolio.org/DSQPV.FLLQC",
+          "status": "Master",
+          "pdf_url": "https://mathpreprints.org/DSQPV.FLLQC/v1.pdf"
+        },
+        "zenodo": {
+          "version": "MV1",
+          "doi": "10.5281/zenodo.25866900",
+          "record_id": "25866901",
+          "url": "https://doi.org/10.5281/zenodo.25866900",
+          "status": "Live (MV1)"
+        },
+        "github": {
+          "repo": "david44hello/paper_kahler_minimal_entropy",
+          "version": "MV1",
+          "tag": "v1",
+          "url": "https://github.com/david44hello/paper_kahler_minimal_entropy",
+          "status": "Live (MV1)"
+        },
+        "hexagon": {
+          "id": "",
+          "version": "",
+          "url": "",
+          "status": "Not on Hexagon"
+        },
+        "palomar": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "arxiv": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "lean4": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "summary": "",
+          "url": ""
+        },
+        "lean": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "url": ""
+        }
+      }
+    },
     {
       "master_id": "VMVXZ.CDJCT",
       "user": "davegoel",
