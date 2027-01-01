@@ -1,7 +1,7 @@
 {
   "site_name": "MathPreprints",
   "domain": "mathpreprints.org",
-  "generated_utc": "2027-01-01T15:16:13Z",
+  "generated_utc": "2027-01-01T15:26:17Z",
   "users": [
     {
       "username": "davegoel",
@@ -9,7 +9,7 @@
       "orcid": "0009-0008-7568-1943",
       "affiliation": "Independent",
       "hosting_mode": "hosted",
-      "paper_count": 767,
+      "paper_count": 768,
       "profile_path": "/u/davegoel/",
       "scholar_url": "https://scholar.google.com/citations?user=9O2t-MoAAAAJ",
       "arxiv_url": "https://arxiv.org/a/goel_d_2.html",
@@ -37,8 +37,173 @@
       "external_works": []
     }
   ],
-  "paper_count": 767,
+  "paper_count": 768,
   "papers": [
+    {
+      "master_id": "SKKCH.XSFCH",
+      "user": "davegoel",
+      "lifecycle_state": "ACTIVE",
+      "author": "Dave Goel",
+      "authors": [
+        {
+          "name": "Dave Goel",
+          "orcid": "0009-0008-7568-1943",
+          "handle": "davegoel"
+        }
+      ],
+      "orcid": "0009-0008-7568-1943",
+      "title": "Wolpert's (1979) Length Spectrum Theorem Holds for Generic Surfaces of Variable Negative Curvature",
+      "abstract": "Wolpert proved in 1979 that a generic closed orientable hyperbolic surface is determined up to isometry, among hyperbolic surfaces, by the lengths of its closed geodesics, counted with multiplicity. We prove a theorem of this kind for generic surfaces of variable negative curvature, and we use only the set of the lengths. We do not suppose that the multiplicities of the lengths, the homotopy classes of the geodesics or the genus of the second surface are known. More precisely, let h be a smooth negatively curved metric on a closed surface, and let J ≥ 1. If the number k is large in comparison with h and J, then a generic metric of class Cᵏ near h is determined up to isometry by its set of lengths among all closed surfaces of class Cᵏ whose curvature is in the interval [−J, −1/J]. The second surface can be far away from the first one, and there is no bound for the derivatives of its metric. We also have a version for smooth metrics, in which the derivatives of the curvature of the second metric are controlled by the first metric, in an arbitrary prescribed way. Examples of Vignéras and Sunada show that one cannot omit the word generic. The earlier results on unmarked lengths in variable curvature that we know compare metrics that are close to each other or joined by a deformation, or suppose that one of them is hyperbolic. The main step recovers the homotopy classes from the lengths. By a theorem of Drach and Kaloshin the lengths are well separated for almost all metrics in suitable families, and so we can follow a second surface with the same lengths when the first metric is changed. For this we prove a stability estimate for integrals over closed geodesics that needs only finitely many derivatives of the metric, by elementary means. Then we look at the closed geodesics that run around one fixed closed geodesic very often. The leading terms of their lengths give a homeomorphism between the circles at infinity, which is linear in suitable coordinates, and we show that it is equivariant. We call this reading the boundary from one geodesic. This work was done with the assistance of AI tools under the author's supervision and steer; the author takes full...",
+      "category": "Mathematics",
+      "discipline": "Mathematics",
+      "latest_version": "MV1",
+      "version_count": 1,
+      "first_date": "2027-01-01T15:21:50Z",
+      "latest_date": "2027-01-01T15:21:50Z",
+      "published_date": "2027-01-01",
+      "pdf_url": "https://mathpreprints.org/SKKCH.XSFCH/v1.pdf",
+      "versions": [
+        {
+          "orig_version": "v1",
+          "version": "MV1",
+          "earliest_utc": "2027-01-01 15:21 UTC",
+          "earliest_utc_iso": "2027-01-01T15:21:50Z",
+          "earliest_source": "GitHub",
+          "date": "2027-01-01",
+          "pdf_url": "https://mathpreprints.org/SKKCH.XSFCH/v1.pdf",
+          "lean4": false,
+          "lean4_status": "none",
+          "lean4_url": "",
+          "note": "",
+          "zenodo_record_id": "25868990",
+          "zenodo_url": "https://zenodo.org/records/25868990",
+          "github_tag": "v1",
+          "github_tag_url": "https://github.com/david44hello/paper_generic_length_spectrum_surfaces/tree/v1",
+          "hexagon_status": "NONE",
+          "palomar_id": "",
+          "platforms": {
+            "mathfolio": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://mathpreprints.org/SKKCH.XSFCH/mv1/",
+              "utc": "2027-01-01 15:25 UTC",
+              "has_pdf": true
+            },
+            "github": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://github.com/david44hello/paper_generic_length_spectrum_surfaces/tree/v1",
+              "tag": "v1",
+              "utc": "2027-01-01 15:21 UTC"
+            },
+            "zenodo": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://zenodo.org/records/25868990",
+              "record_id": "25868990",
+              "doi": "10.5281/zenodo.25868990",
+              "version": "v1",
+              "utc": "2027-01-01 15:25 UTC"
+            },
+            "hexagon": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "version": "",
+              "utc": ""
+            },
+            "palomar": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "utc": ""
+            }
+          },
+          "version_slug": "mv1",
+          "authors": [
+            {
+              "name": "Dave Goel",
+              "orcid": "0009-0008-7568-1943",
+              "handle": "davegoel"
+            }
+          ],
+          "pdf_sha256": "bb9e3f9f60f29c293c992141ddc43cc39f5b0cc97934c526634db1f479110ed4",
+          "pdf_bytes": 589524,
+          "proofs": {
+            "has_proofs": true,
+            "sha256sums_url": "https://mathpreprints.org/SKKCH.XSFCH/proofs/v1/SHA256SUMS.txt",
+            "tsr_url": "https://mathpreprints.org/SKKCH.XSFCH/proofs/v1/generic_length_spectrum_surfaces_v1.pdf.tsr",
+            "tsr_sums_url": "https://mathpreprints.org/SKKCH.XSFCH/proofs/v1/SHA256SUMS.txt.tsr",
+            "ots_url": "https://mathpreprints.org/SKKCH.XSFCH/proofs/v1/generic_length_spectrum_surfaces_v1.pdf.ots",
+            "ots_sums_url": "https://mathpreprints.org/SKKCH.XSFCH/proofs/v1/SHA256SUMS.txt.ots",
+            "proof_doc_url": "https://mathpreprints.org/SKKCH.XSFCH/proofs/v1/TIMESTAMP_PROOF.md",
+            "github_timestamps_url": "https://github.com/david44hello/paper_generic_length_spectrum_surfaces/tree/main/timestamps/v1",
+            "files": [
+              "SHA256SUMS.txt",
+              "SHA256SUMS.txt.ots",
+              "SHA256SUMS.txt.tsr",
+              "TIMESTAMP_PROOF.md",
+              "TIMESTAMP_PROOF.txt",
+              "generic_length_spectrum_surfaces_v1.pdf.ots",
+              "generic_length_spectrum_surfaces_v1.pdf.tsr"
+            ]
+          }
+        }
+      ],
+      "mirrors": {
+        "master": {
+          "version": "MV1",
+          "url": "https://mathfolio.org/SKKCH.XSFCH",
+          "status": "Master",
+          "pdf_url": "https://mathpreprints.org/SKKCH.XSFCH/v1.pdf"
+        },
+        "zenodo": {
+          "version": "MV1",
+          "doi": "10.5281/zenodo.25868989",
+          "record_id": "25868990",
+          "url": "https://doi.org/10.5281/zenodo.25868989",
+          "status": "Live (MV1)"
+        },
+        "github": {
+          "repo": "david44hello/paper_generic_length_spectrum_surfaces",
+          "version": "MV1",
+          "tag": "v1",
+          "url": "https://github.com/david44hello/paper_generic_length_spectrum_surfaces",
+          "status": "Live (MV1)"
+        },
+        "hexagon": {
+          "id": "",
+          "version": "",
+          "url": "",
+          "status": "Not on Hexagon"
+        },
+        "palomar": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "arxiv": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "lean4": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "summary": "",
+          "url": ""
+        },
+        "lean": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "url": ""
+        }
+      }
+    },
     {
       "master_id": "ZBDXQ.WFVNP",
       "user": "davegoel",
