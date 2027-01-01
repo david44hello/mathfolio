@@ -11,7 +11,7 @@ Timestamp Status at a Glance
 - Proof Package Generated: 2027-01-01 20:15:51 UTC
 - Manifest (SHA256SUMS.txt) SHA-256: bbdb74e73364a4e3719e8d013b7e4e833a0e759e991ad4477dc373a0b7f44ed9
 - RFC 3161 Trusted Timestamp (Instant UTC): VERIFIED — 2027-01-01 20:15:45 UTC (signed by DigiCert, serial 0x48F4A262AD45D1FD35BB252306DF5E1E; verified locally with OpenSSL against system CA root bundle)
-- OpenTimestamps (Bitcoin Blockchain): Pending Bitcoin confirmation — submitted 2027-01-01 20:15 UTC (4 public Bitcoin calendar(s) committed; Bitcoin block inclusion typically completes in 1–2 hours; not yet Bitcoin-confirmed)
+- OpenTimestamps (Bitcoin Blockchain): Confirmed in Bitcoin block #982662 at 2027-01-01 20:19:10 UTC (block hash 0000000000000000000187c220ce05ede8acbed9d09345f74ee3f2b1c334c119; cryptographically verified merkle root)
 
 Certified Files & Exact SHA-256 Fingerprints
 --------------------------------------------
@@ -24,8 +24,8 @@ Cryptographic Proof Files in This Folder
 ----------------------------------------
 - RFC 3161 (.tsr): SHA256SUMS.txt.tsr certifies SHA256SUMS.txt (SHA-256 bbdb74e73364a4e3719e8d013b7e4e833a0e759e991ad4477dc373a0b7f44ed9) at 2027-01-01 20:15:45 UTC via DigiCert (http://timestamp.digicert.com), status: VERIFIED.
 - RFC 3161 (.tsr): kac_exponential_relaxation_without_chaos_v3.pdf.tsr certifies kac_exponential_relaxation_without_chaos_v3.pdf (SHA-256 3725b06976896bf9c2cb0c8ccaacf21b36d7aeadf7c88f37447e795283be320d) at 2027-01-01 20:15:45 UTC via DigiCert (http://timestamp.digicert.com), status: VERIFIED.
-- OpenTimestamps (.ots): SHA256SUMS.txt.ots certifies SHA256SUMS.txt (SHA-256 bbdb74e73364a4e3719e8d013b7e4e833a0e759e991ad4477dc373a0b7f44ed9) — Pending Bitcoin confirmation — submitted 2027-01-01 20:15 UTC (calendars: https://alice.btc.calendar.opentimestamps.org, https://bob.btc.calendar.opentimestamps.org, https://btc.calendar.catallaxy.com, https://finney.calendar.eternitywall.com).
-- OpenTimestamps (.ots): kac_exponential_relaxation_without_chaos_v3.pdf.ots certifies kac_exponential_relaxation_without_chaos_v3.pdf (SHA-256 3725b06976896bf9c2cb0c8ccaacf21b36d7aeadf7c88f37447e795283be320d) — Pending Bitcoin confirmation — submitted 2027-01-01 20:15 UTC (calendars: https://alice.btc.calendar.opentimestamps.org, https://bob.btc.calendar.opentimestamps.org, https://btc.calendar.catallaxy.com, https://finney.calendar.eternitywall.com).
+- OpenTimestamps (.ots): SHA256SUMS.txt.ots certifies SHA256SUMS.txt (SHA-256 bbdb74e73364a4e3719e8d013b7e4e833a0e759e991ad4477dc373a0b7f44ed9) — Confirmed in Bitcoin block #982662 at 2027-01-01 20:19:10 UTC (block 0000000000000000000187c220ce05ede8acbed9d09345f74ee3f2b1c334c119).
+- OpenTimestamps (.ots): kac_exponential_relaxation_without_chaos_v3.pdf.ots certifies kac_exponential_relaxation_without_chaos_v3.pdf (SHA-256 3725b06976896bf9c2cb0c8ccaacf21b36d7aeadf7c88f37447e795283be320d) — Confirmed in Bitcoin block #982662 at 2027-01-01 20:19:10 UTC (block 0000000000000000000187c220ce05ede8acbed9d09345f74ee3f2b1c334c119).
 
 Public Links & Third-Party Web Archives
 ---------------------------------------
