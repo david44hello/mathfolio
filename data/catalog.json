@@ -1,7 +1,7 @@
 {
   "site_name": "MathPreprints",
   "domain": "mathpreprints.org",
-  "generated_utc": "2027-01-01T07:51:04Z",
+  "generated_utc": "2027-01-01T08:10:56Z",
   "users": [
     {
       "username": "davegoel",
@@ -10620,15 +10620,15 @@
           "earliest_source": "GitHub",
           "date": "2026-12-30",
           "pdf_url": "https://mathpreprints.org/HTTGF.RPXCD/v2.pdf",
-          "lean4": false,
-          "lean4_status": "none",
-          "lean4_url": "",
+          "lean4": true,
+          "lean4_status": "partial",
+          "lean4_url": "https://github.com/david44hello/paper_gas_column_gravity_isothermal/tree/main/lean",
           "note": "",
           "zenodo_record_id": "25798126",
           "zenodo_url": "https://zenodo.org/records/25798126",
           "github_tag": "v2",
           "github_tag_url": "https://github.com/david44hello/paper_gas_column_gravity_isothermal/tree/v2",
-          "hexagon_status": "NONE",
+          "hexagon_status": "QUEUED",
           "palomar_id": "",
           "platforms": {
             "mathfolio": {
@@ -10656,7 +10656,7 @@
             },
             "hexagon": {
               "present": false,
-              "status": "NONE",
+              "status": "QUEUED",
               "url": "",
               "id": "",
               "version": "",
@@ -10827,17 +10827,17 @@
           "status": ""
         },
         "lean4": {
-          "status": "NONE",
+          "status": "PARTIAL",
           "verified": false,
-          "label": "",
-          "summary": "",
-          "url": ""
+          "label": "Lean 4 (partial)",
+          "summary": "Partial Lean 4 companion (selected steps; see paper footnote)",
+          "url": "https://github.com/david44hello/paper_gas_column_gravity_isothermal/tree/main/lean"
         },
         "lean": {
-          "status": "NONE",
+          "status": "PARTIAL",
           "verified": false,
-          "label": "",
-          "url": ""
+          "label": "Partial Lean 4 companion (selected steps; see paper footnote)",
+          "url": "https://github.com/david44hello/paper_gas_column_gravity_isothermal/tree/main/lean"
         }
       }
     },
@@ -37633,7 +37633,7 @@
           "zenodo_url": "https://zenodo.org/records/25682286",
           "github_tag": "v2",
           "github_tag_url": "https://github.com/david44hello/paper_pipe_flow_energy_growth/tree/v2",
-          "hexagon_status": "MODERATION",
+          "hexagon_status": "LIVE",
           "palomar_id": "",
           "platforms": {
             "mathfolio": {
@@ -37660,12 +37660,12 @@
               "utc": "2026-12-27 10:05 UTC"
             },
             "hexagon": {
-              "present": false,
-              "status": "MODERATION",
-              "url": "",
-              "id": "",
+              "present": true,
+              "status": "LIVE",
+              "url": "https://hexagonmath.org/2701.00314",
+              "id": "2701.00314",
               "version": "",
-              "utc": ""
+              "utc": "2027-01-01 07:33 UTC"
             },
             "palomar": {
               "present": false,
@@ -37816,10 +37816,10 @@
           "status": "Live (MV2)"
         },
         "hexagon": {
-          "id": "",
-          "version": "",
-          "url": "",
-          "status": "Not on Hexagon"
+          "id": "2701.00314",
+          "version": "MV2",
+          "url": "https://hexagonmath.org/2701.00314",
+          "status": "Live (MV2)"
         },
         "palomar": {
           "id": "",
