@@ -1,7 +1,7 @@
 {
   "site_name": "MathPreprints",
   "domain": "mathpreprints.org",
-  "generated_utc": "2027-01-01T08:10:56Z",
+  "generated_utc": "2027-01-01T08:32:41Z",
   "users": [
     {
       "username": "davegoel",
@@ -9,7 +9,7 @@
       "orcid": "0009-0008-7568-1943",
       "affiliation": "Independent",
       "hosting_mode": "hosted",
-      "paper_count": 742,
+      "paper_count": 743,
       "profile_path": "/u/davegoel/",
       "scholar_url": "https://scholar.google.com/citations?user=9O2t-MoAAAAJ",
       "arxiv_url": "https://arxiv.org/a/goel_d_2.html",
@@ -37,8 +37,173 @@
       "external_works": []
     }
   ],
-  "paper_count": 742,
+  "paper_count": 743,
   "papers": [
+    {
+      "master_id": "MRPZG.DMTVQ",
+      "user": "davegoel",
+      "lifecycle_state": "ACTIVE",
+      "author": "Dave Goel",
+      "authors": [
+        {
+          "name": "Dave Goel",
+          "orcid": "0009-0008-7568-1943",
+          "handle": "davegoel"
+        }
+      ],
+      "orcid": "0009-0008-7568-1943",
+      "title": "Martingale Peeling Reduces Non-Algebraic and Indicable Amenable Multiple Ergodic Averages Pointwise to the Pinsker Factor",
+      "abstract": "We establish a non-algebraic martingale-peeling framework proving pointwise reduction of multiple ergodic averages to the zero-entropy Pinsker factor, pointwise Gowers uniformity, and unconditional pointwise convergence on K-systems across two settings where algebraic van der Corput and PET differencing fail: non-algebraic ℤ^d-trajectories (Part I) and tempered Følner averages of countable indicable amenable group actions (Part II). In Part I, we introduce monotone-cube peeling, a transference principle showing that for any measure-preserving ℤ^d-action and any tuple of trajectories with a directional peeling order and dyadically summable pairwise collision densities, single-term weak-L^p maximal ergodic bounds alone imply all-order pointwise Gowers U^q([1, N]) uniformity (q ≥ 1), simultaneous cancellation against all real polynomial phases (and all finite-step nilsequences under uniformly growing increments), and almost-everywhere vanishing against arbitrary fixed bounded weights relative to the Pinsker factor. We prove self-contained weak-(1, 1) maximal bounds for sublinear concave regular-variation sequences, Beatty sequences, and eventually monotone bounded-multiplicity positive-density sequences, and combine the principle with classical single-term L^2 maximal theorems (Bourgain, Wierdl, and Boshernitzan–Kolesnik–Quas–Wierdl) to handle arbitrary separated mixtures of polynomials, primes, fractional powers ±⌊c n^α⌋ (α > 0, α ∉ ℤ), polynomial-growth Hardy-field sequences meeting the Boshernitzan–Kolesnik–Quas–Wierdl L^2 criterion with |φ(t)|/(log t)^γ → ∞ (γ > 2), sublinear concave sequences, and Beatty sequences, as well as arbitrary (even identical) sequences along commuting maps. In Part II, we introduce Følner-slab peeling, a completely self-contained framework with zero external load-bearing citations for countable indicable amenable groups G (admitting a surjective homomorphism π : G → ℤ, without standard Borel, separability, ergodicity, finite-entropy, orderability, or torsion-free hypotheses). Proving from scratch (i) a short randomized backward-selection proof of Lindenstrauss's tempered weak-(1, 1) maximal inequality with explicit constant 4(C +...",
+      "category": "Mathematics",
+      "discipline": "Mathematics",
+      "latest_version": "MV1",
+      "version_count": 1,
+      "first_date": "2027-01-01T08:19:41Z",
+      "latest_date": "2027-01-01T08:19:41Z",
+      "published_date": "2027-01-01",
+      "pdf_url": "https://mathpreprints.org/MRPZG.DMTVQ/v1.pdf",
+      "versions": [
+        {
+          "orig_version": "v1",
+          "version": "MV1",
+          "earliest_utc": "2027-01-01 08:19 UTC",
+          "earliest_utc_iso": "2027-01-01T08:19:41Z",
+          "earliest_source": "GitHub",
+          "date": "2027-01-01",
+          "pdf_url": "https://mathpreprints.org/MRPZG.DMTVQ/v1.pdf",
+          "lean4": false,
+          "lean4_status": "none",
+          "lean4_url": "",
+          "note": "",
+          "zenodo_record_id": "25861468",
+          "zenodo_url": "https://zenodo.org/records/25861468",
+          "github_tag": "v1",
+          "github_tag_url": "https://github.com/david44hello/paper_non_algebraic_peeling_ergodic_averages/tree/v1",
+          "hexagon_status": "NONE",
+          "palomar_id": "",
+          "platforms": {
+            "mathfolio": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://mathpreprints.org/MRPZG.DMTVQ/mv1/",
+              "utc": "2027-01-01 08:32 UTC",
+              "has_pdf": true
+            },
+            "github": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://github.com/david44hello/paper_non_algebraic_peeling_ergodic_averages/tree/v1",
+              "tag": "v1",
+              "utc": "2027-01-01 08:19 UTC"
+            },
+            "zenodo": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://zenodo.org/records/25861468",
+              "record_id": "25861468",
+              "doi": "10.5281/zenodo.25861468",
+              "version": "v1",
+              "utc": "2027-01-01 08:30 UTC"
+            },
+            "hexagon": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "version": "",
+              "utc": ""
+            },
+            "palomar": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "utc": ""
+            }
+          },
+          "version_slug": "mv1",
+          "authors": [
+            {
+              "name": "Dave Goel",
+              "orcid": "0009-0008-7568-1943",
+              "handle": "davegoel"
+            }
+          ],
+          "pdf_sha256": "6b17ad8076ff11b9167d853687ca8f12b731734d200c18397240a40932c4e2f0",
+          "pdf_bytes": 833066,
+          "proofs": {
+            "has_proofs": true,
+            "sha256sums_url": "https://mathpreprints.org/MRPZG.DMTVQ/proofs/v1/SHA256SUMS.txt",
+            "tsr_url": "https://mathpreprints.org/MRPZG.DMTVQ/proofs/v1/non_algebraic_peeling_ergodic_averages_v1.pdf.tsr",
+            "tsr_sums_url": "https://mathpreprints.org/MRPZG.DMTVQ/proofs/v1/SHA256SUMS.txt.tsr",
+            "ots_url": "https://mathpreprints.org/MRPZG.DMTVQ/proofs/v1/non_algebraic_peeling_ergodic_averages_v1.pdf.ots",
+            "ots_sums_url": "https://mathpreprints.org/MRPZG.DMTVQ/proofs/v1/SHA256SUMS.txt.ots",
+            "proof_doc_url": "https://mathpreprints.org/MRPZG.DMTVQ/proofs/v1/TIMESTAMP_PROOF.md",
+            "github_timestamps_url": "https://github.com/david44hello/paper_non_algebraic_peeling_ergodic_averages/tree/main/timestamps/v1",
+            "files": [
+              "SHA256SUMS.txt",
+              "SHA256SUMS.txt.ots",
+              "SHA256SUMS.txt.tsr",
+              "TIMESTAMP_PROOF.md",
+              "TIMESTAMP_PROOF.txt",
+              "non_algebraic_peeling_ergodic_averages_v1.pdf.ots",
+              "non_algebraic_peeling_ergodic_averages_v1.pdf.tsr"
+            ]
+          }
+        }
+      ],
+      "mirrors": {
+        "master": {
+          "version": "MV1",
+          "url": "https://mathfolio.org/MRPZG.DMTVQ",
+          "status": "Master",
+          "pdf_url": "https://mathpreprints.org/MRPZG.DMTVQ/v1.pdf"
+        },
+        "zenodo": {
+          "version": "MV1",
+          "doi": "10.5281/zenodo.25861467",
+          "record_id": "25861468",
+          "url": "https://doi.org/10.5281/zenodo.25861467",
+          "status": "Live (MV1)"
+        },
+        "github": {
+          "repo": "david44hello/paper_non_algebraic_peeling_ergodic_averages",
+          "version": "MV1",
+          "tag": "v1",
+          "url": "https://github.com/david44hello/paper_non_algebraic_peeling_ergodic_averages",
+          "status": "Live (MV1)"
+        },
+        "hexagon": {
+          "id": "",
+          "version": "",
+          "url": "",
+          "status": "Not on Hexagon"
+        },
+        "palomar": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "arxiv": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "lean4": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "summary": "",
+          "url": ""
+        },
+        "lean": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "url": ""
+        }
+      }
+    },
     {
       "master_id": "SKGXW.HWHFF",
       "user": "davegoel",
@@ -2906,7 +3071,7 @@
           "zenodo_url": "https://zenodo.org/records/25840840",
           "github_tag": "v1",
           "github_tag_url": "https://github.com/david44hello/paper_carlsson_rank_conjecture_schubert_minor_sieve/tree/v1",
-          "hexagon_status": "QUEUED",
+          "hexagon_status": "MODERATION",
           "palomar_id": "",
           "platforms": {
             "mathfolio": {
@@ -2934,7 +3099,7 @@
             },
             "hexagon": {
               "present": false,
-              "status": "QUEUED",
+              "status": "MODERATION",
               "url": "",
               "id": "",
               "version": "",
