@@ -1,7 +1,7 @@
 {
   "site_name": "MathPreprints",
   "domain": "mathpreprints.org",
-  "generated_utc": "2027-01-01T06:21:24Z",
+  "generated_utc": "2027-01-01T07:09:54Z",
   "users": [
     {
       "username": "davegoel",
@@ -3696,7 +3696,23 @@
           "pdf_sha256": "aa3a1ec9a929d6bc5182214e41bbfb4013f97e25b7d8b899be696efdf2bf9895",
           "pdf_bytes": 4067630,
           "proofs": {
-            "has_proofs": false
+            "has_proofs": true,
+            "sha256sums_url": "https://mathpreprints.org/HCRNR.NGLVC/proofs/v2/SHA256SUMS.txt",
+            "tsr_url": "https://mathpreprints.org/HCRNR.NGLVC/proofs/v2/unconditional_null_affine_sections_v2.pdf.tsr",
+            "tsr_sums_url": "https://mathpreprints.org/HCRNR.NGLVC/proofs/v2/SHA256SUMS.txt.tsr",
+            "ots_url": "https://mathpreprints.org/HCRNR.NGLVC/proofs/v2/unconditional_null_affine_sections_v2.pdf.ots",
+            "ots_sums_url": "https://mathpreprints.org/HCRNR.NGLVC/proofs/v2/SHA256SUMS.txt.ots",
+            "proof_doc_url": "https://mathpreprints.org/HCRNR.NGLVC/proofs/v2/TIMESTAMP_PROOF.md",
+            "github_timestamps_url": "https://github.com/david44hello/paper_unconditional_null_affine_sections/tree/main/timestamps/v2",
+            "files": [
+              "SHA256SUMS.txt",
+              "SHA256SUMS.txt.ots",
+              "SHA256SUMS.txt.tsr",
+              "TIMESTAMP_PROOF.md",
+              "TIMESTAMP_PROOF.txt",
+              "unconditional_null_affine_sections_v2.pdf.ots",
+              "unconditional_null_affine_sections_v2.pdf.tsr"
+            ]
           }
         },
         {
@@ -3706,7 +3722,7 @@
           "earliest_utc_iso": "2026-12-31T15:37:33Z",
           "earliest_source": "GitHub",
           "date": "2026-12-31",
-          "pdf_url": "https://mathpreprints.org/HCRNR.NGLVC/v1.pdf",
+          "pdf_url": "https://zenodo.org/records/25838394/files/unconditional_null_affine_sections_v1.pdf",
           "lean4": false,
           "lean4_status": "none",
           "lean4_url": "",
@@ -44476,7 +44492,7 @@
           "earliest_utc_iso": "2026-12-26T10:05:54Z",
           "earliest_source": "GitHub",
           "date": "2026-12-26",
-          "pdf_url": "https://mathpreprints.org/LTHJV.NZZDV/v1.pdf",
+          "pdf_url": "https://zenodo.org/records/25653674/files/polya_initial_ranks_high_dimension_v1.pdf",
           "lean4": false,
           "lean4_status": "none",
           "lean4_url": "",
@@ -72153,7 +72169,7 @@
           "zenodo_url": "https://zenodo.org/records/25679258",
           "github_tag": "v2",
           "github_tag_url": "https://github.com/david44hello/paper_weak-tits-alternative-cat0-groups/tree/v2",
-          "hexagon_status": "QUEUED",
+          "hexagon_status": "MODERATION",
           "palomar_id": "",
           "platforms": {
             "mathfolio": {
@@ -72181,7 +72197,7 @@
             },
             "hexagon": {
               "present": false,
-              "status": "QUEUED",
+              "status": "MODERATION",
               "url": "",
               "id": "",
               "version": "",
@@ -115058,7 +115074,7 @@
           "zenodo_url": "https://zenodo.org/records/25680539",
           "github_tag": "v2",
           "github_tag_url": "https://github.com/david44hello/paper_entanglement-cost-noncomputability/tree/v2",
-          "hexagon_status": "QUEUED",
+          "hexagon_status": "MODERATION",
           "palomar_id": "",
           "platforms": {
             "mathfolio": {
@@ -115086,7 +115102,7 @@
             },
             "hexagon": {
               "present": false,
-              "status": "QUEUED",
+              "status": "MODERATION",
               "url": "",
               "id": "",
               "version": "",

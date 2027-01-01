@@ -11,7 +11,7 @@ Timestamp Status at a Glance
 - Proof Package Generated: 2027-01-01 05:25:12 UTC
 - Manifest (SHA256SUMS.txt) SHA-256: 90c8712a5a2810c6c097a3d999ac36e213daf3e064160c987960676aa8f0a044
 - RFC 3161 Trusted Timestamp (Instant UTC): VERIFIED — 2027-01-01 05:25:06 UTC (signed by DigiCert, serial 0x51FD9B75803FB98101940AA643161821; verified locally with OpenSSL against system CA root bundle)
-- OpenTimestamps (Bitcoin Blockchain): Pending Bitcoin confirmation — submitted 2027-01-01 05:25 UTC (4 public Bitcoin calendar(s) committed; Bitcoin block inclusion typically completes in 1–2 hours; not yet Bitcoin-confirmed)
+- OpenTimestamps (Bitcoin Blockchain): Confirmed in Bitcoin block #982582 at 2027-01-01 05:46:38 UTC (block hash 000000000000000000014645cef3a410d38e5b101c2c8018a141fe860eb976ff; cryptographically verified merkle root)
 
 Certified Files & Exact SHA-256 Fingerprints
 --------------------------------------------
@@ -24,8 +24,8 @@ Cryptographic Proof Files in This Folder
 ----------------------------------------
 - RFC 3161 (.tsr): SHA256SUMS.txt.tsr certifies SHA256SUMS.txt (SHA-256 90c8712a5a2810c6c097a3d999ac36e213daf3e064160c987960676aa8f0a044) at 2027-01-01 05:25:06 UTC via DigiCert (http://timestamp.digicert.com), status: VERIFIED.
 - RFC 3161 (.tsr): uniform_landau_fisher_contraction_v1.pdf.tsr certifies uniform_landau_fisher_contraction_v1.pdf (SHA-256 4ab47aa8c01e2fdb06258d7348398773c5163001ad805b4d33a74d50587ba9fd) at 2027-01-01 05:25:06 UTC via DigiCert (http://timestamp.digicert.com), status: VERIFIED.
-- OpenTimestamps (.ots): SHA256SUMS.txt.ots certifies SHA256SUMS.txt (SHA-256 90c8712a5a2810c6c097a3d999ac36e213daf3e064160c987960676aa8f0a044) — Pending Bitcoin confirmation — submitted 2027-01-01 05:25 UTC (calendars: https://alice.btc.calendar.opentimestamps.org, https://bob.btc.calendar.opentimestamps.org, https://btc.calendar.catallaxy.com, https://finney.calendar.eternitywall.com).
-- OpenTimestamps (.ots): uniform_landau_fisher_contraction_v1.pdf.ots certifies uniform_landau_fisher_contraction_v1.pdf (SHA-256 4ab47aa8c01e2fdb06258d7348398773c5163001ad805b4d33a74d50587ba9fd) — Pending Bitcoin confirmation — submitted 2027-01-01 05:25 UTC (calendars: https://alice.btc.calendar.opentimestamps.org, https://bob.btc.calendar.opentimestamps.org, https://btc.calendar.catallaxy.com, https://finney.calendar.eternitywall.com).
+- OpenTimestamps (.ots): SHA256SUMS.txt.ots certifies SHA256SUMS.txt (SHA-256 90c8712a5a2810c6c097a3d999ac36e213daf3e064160c987960676aa8f0a044) — Confirmed in Bitcoin block #982582 at 2027-01-01 05:46:38 UTC (block 000000000000000000014645cef3a410d38e5b101c2c8018a141fe860eb976ff).
+- OpenTimestamps (.ots): uniform_landau_fisher_contraction_v1.pdf.ots certifies uniform_landau_fisher_contraction_v1.pdf (SHA-256 4ab47aa8c01e2fdb06258d7348398773c5163001ad805b4d33a74d50587ba9fd) — Confirmed in Bitcoin block #982582 at 2027-01-01 05:46:38 UTC (block 000000000000000000014645cef3a410d38e5b101c2c8018a141fe860eb976ff).
 
 Public Links & Third-Party Web Archives
 ---------------------------------------
