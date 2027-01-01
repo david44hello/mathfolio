@@ -1,7 +1,7 @@
 {
   "site_name": "MathPreprints",
   "domain": "mathpreprints.org",
-  "generated_utc": "2027-01-01T09:03:50Z",
+  "generated_utc": "2027-01-01T09:11:23Z",
   "users": [
     {
       "username": "davegoel",
@@ -9,7 +9,7 @@
       "orcid": "0009-0008-7568-1943",
       "affiliation": "Independent",
       "hosting_mode": "hosted",
-      "paper_count": 745,
+      "paper_count": 746,
       "profile_path": "/u/davegoel/",
       "scholar_url": "https://scholar.google.com/citations?user=9O2t-MoAAAAJ",
       "arxiv_url": "https://arxiv.org/a/goel_d_2.html",
@@ -37,8 +37,173 @@
       "external_works": []
     }
   ],
-  "paper_count": 745,
+  "paper_count": 746,
   "papers": [
+    {
+      "master_id": "NDVBJ.WGNPQ",
+      "user": "davegoel",
+      "lifecycle_state": "ACTIVE",
+      "author": "Dave Goel",
+      "authors": [
+        {
+          "name": "Dave Goel",
+          "orcid": "0009-0008-7568-1943",
+          "handle": "davegoel"
+        }
+      ],
+      "orcid": "0009-0008-7568-1943",
+      "title": "The List Edge Colouring Conjecture Holds When Incident Lists Share at Most Two Colours",
+      "abstract": "We prove that for every integer k ≥ 4, every finite loopless multigraph of maximum degree at most k admits a proper edge colouring from fixed edge lists of size at least k whenever any two distinct incident edges (including parallel edges) share at most two listed colours. No ordinary proper k-edge colouring is assumed, so the conclusion holds even when the ordinary chromatic index exceeds k. In addition, for every positive integer k ≥ 1, every finite loopless multigraph admitting an ordinary proper k-edge colouring—and, at k = 3, every finite loopless multigraph of maximum degree at most 3 having a matching covering all degree-3 vertices—admits a proper colouring from fixed lists of size at least k under the same pairwise intersection bound of at most two colours. Our proof is algebraic and entirely by hand, expanding a weighted product of vertex determinants over a rational function field and prescribing rows via Lovett's polynomial independence theorem. Two general mechanisms drive the argument: successive row forcing, in which varying local interpolation depths force one directed factor at a time using only moments on edges still present, and rank-one pairing, which factors residual extra-edge bilinear forms into products of leading polynomial coefficients at odd degrees without requiring a covering matching. Small degrees are resolved using Hall's theorem, Tutte's perfect matching theorem, and variable edge-weight perturbations at k = 4 and k = 5 that separate opposing cycle orientations. The pairwise list-intersection restriction is retained throughout; the unrestricted list edge colouring conjecture remains open. This work was done with the assistance of AI tools under the author's supervision and steer; the author takes full responsibility for all contents.",
+      "category": "Mathematics",
+      "discipline": "Mathematics",
+      "latest_version": "MV1",
+      "version_count": 1,
+      "first_date": "2027-01-01T09:00:17Z",
+      "latest_date": "2027-01-01T09:00:17Z",
+      "published_date": "2027-01-01",
+      "pdf_url": "https://mathpreprints.org/NDVBJ.WGNPQ/v1.pdf",
+      "versions": [
+        {
+          "orig_version": "v1",
+          "version": "MV1",
+          "earliest_utc": "2027-01-01 09:00 UTC",
+          "earliest_utc_iso": "2027-01-01T09:00:17Z",
+          "earliest_source": "GitHub",
+          "date": "2027-01-01",
+          "pdf_url": "https://mathpreprints.org/NDVBJ.WGNPQ/v1.pdf",
+          "lean4": false,
+          "lean4_status": "none",
+          "lean4_url": "",
+          "note": "",
+          "zenodo_record_id": "25862403",
+          "zenodo_url": "https://zenodo.org/records/25862403",
+          "github_tag": "v1",
+          "github_tag_url": "https://github.com/david44hello/paper_list_edge_colouring_two_common_colours/tree/v1",
+          "hexagon_status": "NONE",
+          "palomar_id": "",
+          "platforms": {
+            "mathfolio": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://mathpreprints.org/NDVBJ.WGNPQ/mv1/",
+              "utc": "2027-01-01 09:10 UTC",
+              "has_pdf": true
+            },
+            "github": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://github.com/david44hello/paper_list_edge_colouring_two_common_colours/tree/v1",
+              "tag": "v1",
+              "utc": "2027-01-01 09:00 UTC"
+            },
+            "zenodo": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://zenodo.org/records/25862403",
+              "record_id": "25862403",
+              "doi": "10.5281/zenodo.25862403",
+              "version": "v1",
+              "utc": "2027-01-01 09:10 UTC"
+            },
+            "hexagon": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "version": "",
+              "utc": ""
+            },
+            "palomar": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "utc": ""
+            }
+          },
+          "version_slug": "mv1",
+          "authors": [
+            {
+              "name": "Dave Goel",
+              "orcid": "0009-0008-7568-1943",
+              "handle": "davegoel"
+            }
+          ],
+          "pdf_sha256": "7e0a0b206c6a427361121fe8d7b7cbfce068f67f279fb0b7fcbbac73b596b43c",
+          "pdf_bytes": 470263,
+          "proofs": {
+            "has_proofs": true,
+            "sha256sums_url": "https://mathpreprints.org/NDVBJ.WGNPQ/proofs/v1/SHA256SUMS.txt",
+            "tsr_url": "https://mathpreprints.org/NDVBJ.WGNPQ/proofs/v1/list_edge_colouring_two_common_colours_v1.pdf.tsr",
+            "tsr_sums_url": "https://mathpreprints.org/NDVBJ.WGNPQ/proofs/v1/SHA256SUMS.txt.tsr",
+            "ots_url": "https://mathpreprints.org/NDVBJ.WGNPQ/proofs/v1/list_edge_colouring_two_common_colours_v1.pdf.ots",
+            "ots_sums_url": "https://mathpreprints.org/NDVBJ.WGNPQ/proofs/v1/SHA256SUMS.txt.ots",
+            "proof_doc_url": "https://mathpreprints.org/NDVBJ.WGNPQ/proofs/v1/TIMESTAMP_PROOF.md",
+            "github_timestamps_url": "https://github.com/david44hello/paper_list_edge_colouring_two_common_colours/tree/main/timestamps/v1",
+            "files": [
+              "SHA256SUMS.txt",
+              "SHA256SUMS.txt.ots",
+              "SHA256SUMS.txt.tsr",
+              "TIMESTAMP_PROOF.md",
+              "TIMESTAMP_PROOF.txt",
+              "list_edge_colouring_two_common_colours_v1.pdf.ots",
+              "list_edge_colouring_two_common_colours_v1.pdf.tsr"
+            ]
+          }
+        }
+      ],
+      "mirrors": {
+        "master": {
+          "version": "MV1",
+          "url": "https://mathfolio.org/NDVBJ.WGNPQ",
+          "status": "Master",
+          "pdf_url": "https://mathpreprints.org/NDVBJ.WGNPQ/v1.pdf"
+        },
+        "zenodo": {
+          "version": "MV1",
+          "doi": "10.5281/zenodo.25862402",
+          "record_id": "25862403",
+          "url": "https://doi.org/10.5281/zenodo.25862402",
+          "status": "Live (MV1)"
+        },
+        "github": {
+          "repo": "david44hello/paper_list_edge_colouring_two_common_colours",
+          "version": "MV1",
+          "tag": "v1",
+          "url": "https://github.com/david44hello/paper_list_edge_colouring_two_common_colours",
+          "status": "Live (MV1)"
+        },
+        "hexagon": {
+          "id": "",
+          "version": "",
+          "url": "",
+          "status": "Not on Hexagon"
+        },
+        "palomar": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "arxiv": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "lean4": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "summary": "",
+          "url": ""
+        },
+        "lean": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "url": ""
+        }
+      }
+    },
     {
       "master_id": "SLJGJ.NGLWN",
       "user": "davegoel",
@@ -6052,7 +6217,7 @@
           "zenodo_url": "https://zenodo.org/records/25821389",
           "github_tag": "v1",
           "github_tag_url": "https://github.com/david44hello/paper_carlsson_rank_quadratic_generators_odd_primes/tree/v1",
-          "hexagon_status": "QUEUED",
+          "hexagon_status": "MODERATION",
           "palomar_id": "",
           "platforms": {
             "mathfolio": {
@@ -6080,7 +6245,7 @@
             },
             "hexagon": {
               "present": false,
-              "status": "QUEUED",
+              "status": "MODERATION",
               "url": "",
               "id": "",
               "version": "",
