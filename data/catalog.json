@@ -1,7 +1,7 @@
 {
   "site_name": "MathPreprints",
   "domain": "mathpreprints.org",
-  "generated_utc": "2027-01-01T08:43:01Z",
+  "generated_utc": "2027-01-01T08:52:45Z",
   "users": [
     {
       "username": "davegoel",
@@ -9,7 +9,7 @@
       "orcid": "0009-0008-7568-1943",
       "affiliation": "Independent",
       "hosting_mode": "hosted",
-      "paper_count": 744,
+      "paper_count": 745,
       "profile_path": "/u/davegoel/",
       "scholar_url": "https://scholar.google.com/citations?user=9O2t-MoAAAAJ",
       "arxiv_url": "https://arxiv.org/a/goel_d_2.html",
@@ -37,8 +37,173 @@
       "external_works": []
     }
   ],
-  "paper_count": 744,
+  "paper_count": 745,
   "papers": [
+    {
+      "master_id": "SLJGJ.NGLWN",
+      "user": "davegoel",
+      "lifecycle_state": "ACTIVE",
+      "author": "Dave Goel",
+      "authors": [
+        {
+          "name": "Dave Goel",
+          "orcid": "0009-0008-7568-1943",
+          "handle": "davegoel"
+        }
+      ],
+      "orcid": "0009-0008-7568-1943",
+      "title": "Low-Height and Prime-Independent Linear Cases of Carlsson's (1986) Rank Conjecture Hold",
+      "abstract": "Let p ≥ 3 be an odd prime, h ≥ 4, and E = (ℤ/p)^h act freely on a connected nonempty finite E-CW complex X with ordinary cohomology M = H^*(X; k) over the algebraic closure k of 𝔽_p. Carlsson's (1986) rank conjecture predicts that dim_k M ≥ 2^h without dimension, Poincaré duality, or trivial-action hypotheses. Across the higher-codimension Chow-obstruction program at odd transgression degree n = 2d_0 - 1 ≥ 1 (D_n = p d_0), five structural barriers persisted: every prior rank bound required exterior-selection height at least h - 3, single-factor Chow rings were D_n-torsion and required p ∤ d_0 beyond linear spaces, unrestricted-width degree thresholds scaled exponentially as n > 2 p^(B - 1), codimension caps scaled linearly in the cyclic norm rank, and Walker's Adams-operation method required single-degree localized homology and failed when the Euler ratio fell below 2^(-c). We break all five barriers across all odd n ≥ 1 (including n = 1 with zero Borel vanishing and all p ∣ d_0) under support-codimension Borel vanishing without smoothness assumptions. First, simultaneous block strict upper-triangularization of rad(kE) proves dim_k M ≥ R_ext(M) · 2^σ with zero Borel-vanishing, norm, or width assumptions, lowering the universal h - 3 floor to h_eff(X) = min(h - 3, h - ⌊log_2 R_ext(M)⌋)—strictly below h - 3 for all p ≥ 17 with nonzero cyclic norm rank and for all odd p ≥ 3 when the Loewy length or low-degree cohomology reaches 16. Second, torsion-free two-factor integral Chow rings CH^q(Ω_two) ≅ ℤ · H_1^q (H_2 = -D_n H_1) yield sign-reinforcement elimination at every odd n ≥ 1 (including n = 1) for linear components with bounded homology-jump locus and D'^(d - n) equal to 0 or k (D'^(d - 2n) = 0), and a polynomial-root divisibility whose Cauchy root bound collapses the elimination threshold n > 2 p^(B - 1) on linear bounded-jump components to the completely p-independent linear threshold n ≥ n^*(B) + 2 (in particular n > 2.89 B). Third, iterated Adams operations ψ^(2^r) combined with Cohen-completion and Bass–Papp uniserial splitting establish exponential-in-c norm bounds and logarithmic codimension caps for arbitrary multi-degree same-parity localized homology...",
+      "category": "Mathematics",
+      "discipline": "Mathematics",
+      "latest_version": "MV1",
+      "version_count": 1,
+      "first_date": "2027-01-01T08:38:42Z",
+      "latest_date": "2027-01-01T08:38:42Z",
+      "published_date": "2027-01-01",
+      "pdf_url": "https://mathpreprints.org/SLJGJ.NGLWN/v1.pdf",
+      "versions": [
+        {
+          "orig_version": "v1",
+          "version": "MV1",
+          "earliest_utc": "2027-01-01 08:38 UTC",
+          "earliest_utc_iso": "2027-01-01T08:38:42Z",
+          "earliest_source": "GitHub",
+          "date": "2027-01-01",
+          "pdf_url": "https://mathpreprints.org/SLJGJ.NGLWN/v1.pdf",
+          "lean4": false,
+          "lean4_status": "none",
+          "lean4_url": "",
+          "note": "",
+          "zenodo_record_id": "25861945",
+          "zenodo_url": "https://zenodo.org/records/25861945",
+          "github_tag": "v1",
+          "github_tag_url": "https://github.com/david44hello/paper_carlsson_rank_conjecture_subh3_twofactor/tree/v1",
+          "hexagon_status": "NONE",
+          "palomar_id": "",
+          "platforms": {
+            "mathfolio": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://mathpreprints.org/SLJGJ.NGLWN/mv1/",
+              "utc": "2027-01-01 08:52 UTC",
+              "has_pdf": true
+            },
+            "github": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://github.com/david44hello/paper_carlsson_rank_conjecture_subh3_twofactor/tree/v1",
+              "tag": "v1",
+              "utc": "2027-01-01 08:38 UTC"
+            },
+            "zenodo": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://zenodo.org/records/25861945",
+              "record_id": "25861945",
+              "doi": "10.5281/zenodo.25861945",
+              "version": "v1",
+              "utc": "2027-01-01 08:50 UTC"
+            },
+            "hexagon": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "version": "",
+              "utc": ""
+            },
+            "palomar": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "utc": ""
+            }
+          },
+          "version_slug": "mv1",
+          "authors": [
+            {
+              "name": "Dave Goel",
+              "orcid": "0009-0008-7568-1943",
+              "handle": "davegoel"
+            }
+          ],
+          "pdf_sha256": "c75170919b00e6b2218ccd561cadef273ef2775ce2a39eb55fdb5af3c4b2a13a",
+          "pdf_bytes": 695882,
+          "proofs": {
+            "has_proofs": true,
+            "sha256sums_url": "https://mathpreprints.org/SLJGJ.NGLWN/proofs/v1/SHA256SUMS.txt",
+            "tsr_url": "https://mathpreprints.org/SLJGJ.NGLWN/proofs/v1/carlsson_subh3_twofactor_v1.pdf.tsr",
+            "tsr_sums_url": "https://mathpreprints.org/SLJGJ.NGLWN/proofs/v1/SHA256SUMS.txt.tsr",
+            "ots_url": "https://mathpreprints.org/SLJGJ.NGLWN/proofs/v1/carlsson_subh3_twofactor_v1.pdf.ots",
+            "ots_sums_url": "https://mathpreprints.org/SLJGJ.NGLWN/proofs/v1/SHA256SUMS.txt.ots",
+            "proof_doc_url": "https://mathpreprints.org/SLJGJ.NGLWN/proofs/v1/TIMESTAMP_PROOF.md",
+            "github_timestamps_url": "https://github.com/david44hello/paper_carlsson_rank_conjecture_subh3_twofactor/tree/main/timestamps/v1",
+            "files": [
+              "SHA256SUMS.txt",
+              "SHA256SUMS.txt.ots",
+              "SHA256SUMS.txt.tsr",
+              "TIMESTAMP_PROOF.md",
+              "TIMESTAMP_PROOF.txt",
+              "carlsson_subh3_twofactor_v1.pdf.ots",
+              "carlsson_subh3_twofactor_v1.pdf.tsr"
+            ]
+          }
+        }
+      ],
+      "mirrors": {
+        "master": {
+          "version": "MV1",
+          "url": "https://mathfolio.org/SLJGJ.NGLWN",
+          "status": "Master",
+          "pdf_url": "https://mathpreprints.org/SLJGJ.NGLWN/v1.pdf"
+        },
+        "zenodo": {
+          "version": "MV1",
+          "doi": "10.5281/zenodo.25861944",
+          "record_id": "25861945",
+          "url": "https://doi.org/10.5281/zenodo.25861944",
+          "status": "Live (MV1)"
+        },
+        "github": {
+          "repo": "david44hello/paper_carlsson_rank_conjecture_subh3_twofactor",
+          "version": "MV1",
+          "tag": "v1",
+          "url": "https://github.com/david44hello/paper_carlsson_rank_conjecture_subh3_twofactor",
+          "status": "Live (MV1)"
+        },
+        "hexagon": {
+          "id": "",
+          "version": "",
+          "url": "",
+          "status": "Not on Hexagon"
+        },
+        "palomar": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "arxiv": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "lean4": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "summary": "",
+          "url": ""
+        },
+        "lean": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "url": ""
+        }
+      }
+    },
     {
       "master_id": "QWXMZ.JRZDW",
       "user": "davegoel",
@@ -3236,7 +3401,7 @@
           "zenodo_url": "https://zenodo.org/records/25840840",
           "github_tag": "v1",
           "github_tag_url": "https://github.com/david44hello/paper_carlsson_rank_conjecture_schubert_minor_sieve/tree/v1",
-          "hexagon_status": "MODERATION",
+          "hexagon_status": "LIVE",
           "palomar_id": "",
           "platforms": {
             "mathfolio": {
@@ -3263,12 +3428,12 @@
               "utc": "2026-12-31 17:05 UTC"
             },
             "hexagon": {
-              "present": false,
-              "status": "MODERATION",
-              "url": "",
-              "id": "",
+              "present": true,
+              "status": "LIVE",
+              "url": "https://hexagonmath.org/2701.00349",
+              "id": "2701.00349",
               "version": "",
-              "utc": ""
+              "utc": "2027-01-01 08:19 UTC"
             },
             "palomar": {
               "present": false,
@@ -3331,10 +3496,10 @@
           "status": "Live (MV1)"
         },
         "hexagon": {
-          "id": "",
-          "version": "",
-          "url": "",
-          "status": "Not on Hexagon"
+          "id": "2701.00349",
+          "version": "MV1",
+          "url": "https://hexagonmath.org/2701.00349",
+          "status": "Live (MV1)"
         },
         "palomar": {
           "id": "",
@@ -5879,15 +6044,15 @@
           "earliest_source": "GitHub",
           "date": "2026-12-31",
           "pdf_url": "https://mathpreprints.org/HGHCL.XGKPX/v1.pdf",
-          "lean4": false,
-          "lean4_status": "none",
-          "lean4_url": "",
+          "lean4": true,
+          "lean4_status": "partial",
+          "lean4_url": "https://github.com/david44hello/paper_carlsson_rank_quadratic_generators_odd_primes/tree/main/lean",
           "note": "",
           "zenodo_record_id": "25821389",
           "zenodo_url": "https://zenodo.org/records/25821389",
           "github_tag": "v1",
           "github_tag_url": "https://github.com/david44hello/paper_carlsson_rank_quadratic_generators_odd_primes/tree/v1",
-          "hexagon_status": "NONE",
+          "hexagon_status": "QUEUED",
           "palomar_id": "",
           "platforms": {
             "mathfolio": {
@@ -5915,7 +6080,7 @@
             },
             "hexagon": {
               "present": false,
-              "status": "NONE",
+              "status": "QUEUED",
               "url": "",
               "id": "",
               "version": "",
@@ -5998,17 +6163,17 @@
           "status": ""
         },
         "lean4": {
-          "status": "NONE",
+          "status": "PARTIAL",
           "verified": false,
-          "label": "",
-          "summary": "",
-          "url": ""
+          "label": "Lean 4 (partial)",
+          "summary": "Partial Lean 4 companion (selected steps; see paper footnote)",
+          "url": "https://github.com/david44hello/paper_carlsson_rank_quadratic_generators_odd_primes/tree/main/lean"
         },
         "lean": {
-          "status": "NONE",
+          "status": "PARTIAL",
           "verified": false,
-          "label": "",
-          "url": ""
+          "label": "Partial Lean 4 companion (selected steps; see paper footnote)",
+          "url": "https://github.com/david44hello/paper_carlsson_rank_quadratic_generators_odd_primes/tree/main/lean"
         }
       }
     },
@@ -24466,7 +24631,7 @@
           "zenodo_url": "https://zenodo.org/records/25747250",
           "github_tag": "v1",
           "github_tag_url": "https://github.com/david44hello/paper_limit_cycles_closed_surfaces/tree/v1",
-          "hexagon_status": "QUEUED",
+          "hexagon_status": "MODERATION",
           "palomar_id": "",
           "platforms": {
             "mathfolio": {
@@ -24494,7 +24659,7 @@
             },
             "hexagon": {
               "present": false,
-              "status": "QUEUED",
+              "status": "MODERATION",
               "url": "",
               "id": "",
               "version": "",
