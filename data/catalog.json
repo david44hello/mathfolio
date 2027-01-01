@@ -1,7 +1,7 @@
 {
   "site_name": "MathPreprints",
   "domain": "mathpreprints.org",
-  "generated_utc": "2027-01-01T05:58:34Z",
+  "generated_utc": "2027-01-01T06:21:24Z",
   "users": [
     {
       "username": "davegoel",
@@ -3617,16 +3617,88 @@
       ],
       "orcid": "0009-0008-7568-1943",
       "title": "Unions of Zero-Length 3-Plane Sections Typically Have Dimension Below Codimension Plus 5/4",
-      "abstract": "Let m ≥ 1 and k ≥ 2 be integers, and let K ⊂ ℝ^(m+k) be a fixed compact set. For a linear k-plane V and an integer 1 ≤ j < k, let S^j_V(K) be the set of points x ∈ K whose parallel section K ∩ (x + V) has zero j-dimensional Hausdorff measure; at j = 1 this includes all singleton section points where K ∩ (x + V) = {x}. We prove unconditional, pure-hand dimension bounds across all plane dimensions k, all orders 1 ≤ j < k, and all codimensions m ≥ 1, without assuming any translated tube maximal hypothesis. For three-planes (k = 3), we prove dim_H S^1_V(K) ≤ m + 1.24999 for almost every V (crossing the quarter threshold m + 5/4 reached by a companion two-radius proof), using only the three-dimensional Kakeya set theorem of Guth, Wang, and Zahl. For higher planes, we obtain unconditional zero-length (S^1_V(K)) bounds m + 1.585 at k = 4 (using Guth, Wang, and Zahl) and m + 1.987 at k = 5 (adding Katz and Zahl's four-dimensional maximal estimate), together with dim_H S^j_V(K) ≤ m + max(j, (k - 1)/2) for all k ≥ 5 with sharper entries for 6 ≤ k ≤ 14, and the sharp bound m + j whenever j ≥ 2 and k ≤ 2j + 1 or m ≤ j + 1 (and whenever j ≥ 5 and k ≤ 2j + 2 or m ≤ j + 2). Completely without Kakeya input, successive projections establish dim_H S^j_V(K) ≤ max(m + j, (m + dim_H K)/2) when min(m, k - j) ≤ 2^(j-1), dim_H S^j_V(K) ≤ m + max(j, 0.4k + 0.55), the golden-ratio bound m + αk + 2/3 (where α = (3 - √5)/2) whenever j ≤ (1 - 2α)k + 0.96, and sharp m + j whenever 3j ≥ 2m + 3 or 5j ≥ 2k + 3. We also prove an unconditional codimension reduction (a bound m + d at a single m_0 ≥ k - d implies it for every m ≥ 1), an unconditional joint point–direction Hausdorff dimension bound mk + (m + dim_P K)/2 for zero-dimensional sections and mk + max(m + j, (m + dim_P K)/2) for integer orders 1 ≤ j < k covering all pairs including exceptional directions, and, in a strictly separate conditional theorem (together with three-dimensional Kakeya), stronger small-plane zero-length bounds: m + 1.476, m + 1.711, m + 1.920, m + 2.0307 for k = 4, 5, 6, 7 assuming OpenAI's translated tube maximal preprint, or m + 1.476 at k = 4 and m + 1.780 at k = 5 assuming OpenAI's weighted four-dimensional...",
+      "abstract": "Let m ≥ 1 and k ≥ 2 be integers, and let K ⊂ ℝ^(m+k) be a fixed compact set. For a linear k-plane V and an integer 1 ≤ j < k, let S^j_V(K) be the set of points x ∈ K whose parallel section K ∩ (x + V) has zero j-dimensional Hausdorff measure; at j = 1 this includes all singleton section points where K ∩ (x + V) consists solely of x. We prove unconditional dimension bounds across all plane dimensions k, all orders 1 ≤ j < k, and all codimensions m ≥ 1, without assuming any translated tube maximal hypothesis. For three-planes (k = 3), we prove dim_H S^1_V(K) ≤ m + 1.228 for almost every V via a five-scale comparison and a computer-assisted exact rational linear-inequality recurrence (specified in full in Appendix A54 so it can be repeated from the text), together with a pure-hand proof reaching dim_H S^1_V(K) ≤ m + 1.24999 (crossing the quarter threshold m + 5/4 reached by a companion two-radius hand proof), using the three-dimensional Kakeya set theorem of Guth, Wang, and Zahl as the only higher-dimensional Kakeya input. For higher planes, we obtain unconditional zero-length (S^1_V(K)) bounds m + 1.585 at k = 4 (using Guth, Wang, and Zahl) and m + 1.987 at k = 5 (adding Katz and Zahl's four-dimensional maximal estimate), together with dim_H S^j_V(K) ≤ m + max(j, (k - 1)/2) for all k ≥ 5 with sharper entries for 6 ≤ k ≤ 14, and the sharp bound m + j whenever j ≥ 2 and either k ≤ 2j + 1 or m ≤ j + 1 (and whenever j ≥ 5 and either k ≤ 2j + 2 or m ≤ j + 2). Completely without Kakeya input, successive projections establish dim_H S^j_V(K) ≤ max(m + j, (m + dim_H K)/2) when min(m, k - j) ≤ 2^(j-1), dim_H S^j_V(K) ≤ m + max(j, 0.4k + 0.55), the golden-ratio bound m + αk + 2/3 (where α = (3 - √5)/2) whenever j ≤ (1 - 2α)k + 0.96, and sharp m + j whenever 3j ≥ 2m + 3 or 5j ≥ 2k + 3. We also prove an unconditional codimension reduction (a bound m + d at a single m_0 ≥ k - d implies it for every m ≥ 1), an unconditional joint point–direction Hausdorff dimension bound mk + (m + dim_P K)/2 for zero-dimensional sections and mk + max(m + j, (m + dim_P K)/2) for integer orders 1 ≤ j < k covering all pairs including exceptional directions, and, in a separate conditional theorem...",
       "category": "Mathematics",
       "discipline": "Mathematics",
-      "latest_version": "MV1",
-      "version_count": 1,
+      "latest_version": "MV2",
+      "version_count": 2,
       "first_date": "2026-12-31T15:37:33Z",
-      "latest_date": "2026-12-31T15:37:33Z",
+      "latest_date": "2027-01-01T06:14:19Z",
       "published_date": "2026-12-31",
-      "pdf_url": "https://mathpreprints.org/HCRNR.NGLVC/v1.pdf",
+      "pdf_url": "https://mathpreprints.org/HCRNR.NGLVC/v2.pdf",
       "versions": [
+        {
+          "orig_version": "v2",
+          "version": "MV2",
+          "earliest_utc": "2027-01-01 06:14 UTC",
+          "earliest_utc_iso": "2027-01-01T06:14:19Z",
+          "earliest_source": "GitHub",
+          "date": "2027-01-01",
+          "pdf_url": "https://mathpreprints.org/HCRNR.NGLVC/v2.pdf",
+          "lean4": false,
+          "lean4_status": "none",
+          "lean4_url": "",
+          "note": "",
+          "zenodo_record_id": "25859317",
+          "zenodo_url": "https://zenodo.org/records/25859317",
+          "github_tag": "v2",
+          "github_tag_url": "https://github.com/david44hello/paper_unconditional_null_affine_sections/tree/v2",
+          "hexagon_status": "NONE",
+          "palomar_id": "",
+          "platforms": {
+            "mathfolio": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://mathpreprints.org/HCRNR.NGLVC/mv2/",
+              "utc": "2027-01-01 06:20 UTC",
+              "has_pdf": true
+            },
+            "github": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://github.com/david44hello/paper_unconditional_null_affine_sections/tree/v2",
+              "tag": "v2",
+              "utc": "2027-01-01 06:14 UTC"
+            },
+            "zenodo": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://zenodo.org/records/25859317",
+              "record_id": "25859317",
+              "doi": "10.5281/zenodo.25859317",
+              "version": "v2",
+              "utc": "2027-01-01 06:20 UTC"
+            },
+            "hexagon": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "version": "",
+              "utc": ""
+            },
+            "palomar": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "utc": ""
+            }
+          },
+          "version_slug": "mv2",
+          "authors": [
+            {
+              "name": "Dave Goel",
+              "orcid": "0009-0008-7568-1943",
+              "handle": "davegoel"
+            }
+          ],
+          "pdf_sha256": "aa3a1ec9a929d6bc5182214e41bbfb4013f97e25b7d8b899be696efdf2bf9895",
+          "pdf_bytes": 4067630,
+          "proofs": {
+            "has_proofs": false
+          }
+        },
         {
           "orig_version": "v1",
           "version": "MV1",
@@ -3718,24 +3790,24 @@
       ],
       "mirrors": {
         "master": {
-          "version": "MV1",
+          "version": "MV2",
           "url": "https://mathfolio.org/HCRNR.NGLVC",
           "status": "Master",
-          "pdf_url": "https://mathpreprints.org/HCRNR.NGLVC/v1.pdf"
+          "pdf_url": "https://mathpreprints.org/HCRNR.NGLVC/v2.pdf"
         },
         "zenodo": {
-          "version": "MV1",
+          "version": "MV2",
           "doi": "10.5281/zenodo.25838393",
-          "record_id": "25838394",
+          "record_id": "25859317",
           "url": "https://doi.org/10.5281/zenodo.25838393",
-          "status": "Live (MV1)"
+          "status": "Live (MV2)"
         },
         "github": {
           "repo": "david44hello/paper_unconditional_null_affine_sections",
-          "version": "MV1",
-          "tag": "v1",
+          "version": "MV2",
+          "tag": "v2",
           "url": "https://github.com/david44hello/paper_unconditional_null_affine_sections",
-          "status": "Live (MV1)"
+          "status": "Live (MV2)"
         },
         "hexagon": {
           "id": "",
@@ -8780,7 +8852,7 @@
           "zenodo_url": "https://zenodo.org/records/25810739",
           "github_tag": "v1",
           "github_tag_url": "https://github.com/david44hello/paper_marked_length_spectrum_finiteness/tree/v1",
-          "hexagon_status": "MODERATION",
+          "hexagon_status": "LIVE",
           "palomar_id": "",
           "platforms": {
             "mathfolio": {
@@ -8807,12 +8879,12 @@
               "utc": "2026-12-30 22:20 UTC"
             },
             "hexagon": {
-              "present": false,
-              "status": "MODERATION",
-              "url": "",
-              "id": "",
+              "present": true,
+              "status": "LIVE",
+              "url": "https://hexagonmath.org/2701.00264",
+              "id": "2701.00264",
               "version": "",
-              "utc": ""
+              "utc": "2027-01-01 05:53 UTC"
             },
             "palomar": {
               "present": false,
@@ -8875,10 +8947,10 @@
           "status": "Live (MV1)"
         },
         "hexagon": {
-          "id": "",
-          "version": "",
-          "url": "",
-          "status": "Not on Hexagon"
+          "id": "2701.00264",
+          "version": "MV1",
+          "url": "https://hexagonmath.org/2701.00264",
+          "status": "Live (MV1)"
         },
         "palomar": {
           "id": "",
@@ -30791,7 +30863,7 @@
           "zenodo_url": "https://zenodo.org/records/25701223",
           "github_tag": "v1",
           "github_tag_url": "https://github.com/david44hello/paper_liquid_metal_flows_in_magnetic_fields/tree/v1",
-          "hexagon_status": "QUEUED",
+          "hexagon_status": "MODERATION",
           "palomar_id": "",
           "platforms": {
             "mathfolio": {
@@ -30819,7 +30891,7 @@
             },
             "hexagon": {
               "present": false,
-              "status": "QUEUED",
+              "status": "MODERATION",
               "url": "",
               "id": "",
               "version": "",
@@ -44122,17 +44194,105 @@
         }
       ],
       "orcid": "0009-0008-7568-1943",
-      "title": "High-Dimensional Drums of Any Shape Obey Pólya's (1954) Conjecture at Every Tone up to a Superexponential Rank",
-      "abstract": "Pólya conjectured in 1954 that every Dirichlet eigenvalue of a domain in R^d is at least the value that Weyl's law predicts from its rank and the volume of the domain. We prove this with strict inequality for every open set of finite positive volume and every rank up to (1.825√d)^d, when d exceeds a threshold independent of the set. The proof uses operator-valued Lieb–Thirring inequalities and monotonicity of normalized Riesz means to reduce the count to heat traces on random sections, and samples a Brownian bridge at finitely many times. For 1 ≤ p 0, and (c√(dm))^d for bounded open sets whose parallel sections of dimension 1 ≤ m 0 depends only on d. Hence at fixed volume the infimum of the (j+1)st eigenvalue is strictly larger than that of the jth. We assume neither existence nor regularity of optimal sets. Lean source link (when available): https://github.com/david44hello/paper_polya_initial_ranks_high_dimension/tree/main/lean This work was done with the assistance of AI tools under the author's supervision and steer; the author takes full responsibility for all contents.",
+      "title": "Gaps Between Optimal Dirichlet Eigenvalues Decay at Most Polynomially in Every Dimension",
+      "abstract": "Among the open sets of given volume in ℝ^d, d ≥ 2, how small can the jth Dirichlet eigenvalue be? The best sets are known only for j ≤ 2, and we know of no earlier lower bound, in terms of j, for the gap between two consecutive optimal values. We prove that these gaps decay at most polynomially in j, in every dimension. In terms of volume, we prove that m_(j+1) − m_j ≥ c_d j^(−(d−1)/2), where c_d > 0 depends only on d, and m_j is the infimum of the volumes of the open sets that have at least j Dirichlet eigenvalues in [0,1]. The proof uses neither existence nor regularity of optimal sets. We also prove a sharp rearrangement theorem. A random point of an open set is moved by finitely many centered jointly Gaussian vectors, which are isotropic in a common random plane of positive dimension less than d. If the matrix of covariances between the vectors has rank at most d, then among all open sets of the same volume the ball has the greatest probability of containing all moved points. For every matrix of higher rank, this fails for some volume. In all sufficiently high dimensions, the theorem gives another proof of Pólya's inequality for the ranks up to (1.825√d)^d, and an explicit upper bound for the number of low eigenvalues. Lean source link (when available): https://github.com/david44hello/paper_polya_initial_ranks_high_dimension/tree/main/lean This work was done with the assistance of AI tools under the author's supervision and steer; the author takes full responsibility for all contents.",
       "category": "Mathematics",
       "discipline": "Mathematics",
-      "latest_version": "MV3",
-      "version_count": 3,
+      "latest_version": "MV4",
+      "version_count": 4,
       "first_date": "2026-12-26T10:05:54Z",
-      "latest_date": "2026-12-27T13:37:18Z",
+      "latest_date": "2027-01-01T06:16:59Z",
       "published_date": "2026-12-26",
-      "pdf_url": "https://mathpreprints.org/LTHJV.NZZDV/v3.pdf",
+      "pdf_url": "https://mathpreprints.org/LTHJV.NZZDV/v4.pdf",
       "versions": [
+        {
+          "orig_version": "v4",
+          "version": "MV4",
+          "earliest_utc": "2027-01-01 06:16 UTC",
+          "earliest_utc_iso": "2027-01-01T06:16:59Z",
+          "earliest_source": "GitHub",
+          "date": "2027-01-01",
+          "pdf_url": "https://mathpreprints.org/LTHJV.NZZDV/v4.pdf",
+          "lean4": true,
+          "lean4_status": "partial",
+          "lean4_url": "https://github.com/david44hello/paper_polya_initial_ranks_high_dimension/tree/main/lean",
+          "note": "",
+          "zenodo_record_id": "25859032",
+          "zenodo_url": "https://zenodo.org/records/25859032",
+          "github_tag": "v4",
+          "github_tag_url": "https://github.com/david44hello/paper_polya_initial_ranks_high_dimension/tree/v4",
+          "hexagon_status": "QUEUED",
+          "palomar_id": "",
+          "platforms": {
+            "mathfolio": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://mathpreprints.org/LTHJV.NZZDV/mv4/",
+              "utc": "2027-01-01 06:20 UTC",
+              "has_pdf": true
+            },
+            "github": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://github.com/david44hello/paper_polya_initial_ranks_high_dimension/tree/v4",
+              "tag": "v4",
+              "utc": "2027-01-01 06:16 UTC"
+            },
+            "zenodo": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://zenodo.org/records/25859032",
+              "record_id": "25859032",
+              "doi": "10.5281/zenodo.25859032",
+              "version": "v4",
+              "utc": "2027-01-01 06:20 UTC"
+            },
+            "hexagon": {
+              "present": false,
+              "status": "QUEUED",
+              "url": "https://hexagonmath.org/2612.09361",
+              "id": "2612.09361",
+              "version": "",
+              "utc": ""
+            },
+            "palomar": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "utc": ""
+            }
+          },
+          "version_slug": "mv4",
+          "authors": [
+            {
+              "name": "Dave Goel",
+              "orcid": "0009-0008-7568-1943",
+              "handle": "davegoel"
+            }
+          ],
+          "pdf_sha256": "34b68f677fa91d627680ad2a1f1a86734fff0d408561bab9d5928b58cf73be10",
+          "pdf_bytes": 689000,
+          "proofs": {
+            "has_proofs": true,
+            "sha256sums_url": "https://mathpreprints.org/LTHJV.NZZDV/proofs/v4/SHA256SUMS.txt",
+            "tsr_url": "https://mathpreprints.org/LTHJV.NZZDV/proofs/v4/polya_initial_ranks_high_dimension_v4.pdf.tsr",
+            "tsr_sums_url": "https://mathpreprints.org/LTHJV.NZZDV/proofs/v4/SHA256SUMS.txt.tsr",
+            "ots_url": "https://mathpreprints.org/LTHJV.NZZDV/proofs/v4/polya_initial_ranks_high_dimension_v4.pdf.ots",
+            "ots_sums_url": "https://mathpreprints.org/LTHJV.NZZDV/proofs/v4/SHA256SUMS.txt.ots",
+            "proof_doc_url": "https://mathpreprints.org/LTHJV.NZZDV/proofs/v4/TIMESTAMP_PROOF.md",
+            "github_timestamps_url": "https://github.com/david44hello/paper_polya_initial_ranks_high_dimension/tree/main/timestamps/v4",
+            "files": [
+              "SHA256SUMS.txt",
+              "SHA256SUMS.txt.ots",
+              "SHA256SUMS.txt.tsr",
+              "TIMESTAMP_PROOF.md",
+              "TIMESTAMP_PROOF.txt",
+              "polya_initial_ranks_high_dimension_v4.pdf.ots",
+              "polya_initial_ranks_high_dimension_v4.pdf.tsr"
+            ]
+          }
+        },
         {
           "orig_version": "v3",
           "version": "MV3",
@@ -44140,7 +44300,7 @@
           "earliest_utc_iso": "2026-12-27T13:37:18Z",
           "earliest_source": "GitHub",
           "date": "2026-12-27",
-          "pdf_url": "https://mathpreprints.org/LTHJV.NZZDV/v3.pdf",
+          "pdf_url": "https://zenodo.org/records/25688167/files/polya_initial_ranks_high_dimension_v3.pdf",
           "lean4": true,
           "lean4_status": "partial",
           "lean4_url": "https://github.com/david44hello/paper_polya_initial_ranks_high_dimension/tree/main/lean",
@@ -44316,7 +44476,7 @@
           "earliest_utc_iso": "2026-12-26T10:05:54Z",
           "earliest_source": "GitHub",
           "date": "2026-12-26",
-          "pdf_url": "https://zenodo.org/records/25653674/files/polya_initial_ranks_high_dimension_v1.pdf",
+          "pdf_url": "https://mathpreprints.org/LTHJV.NZZDV/v1.pdf",
           "lean4": false,
           "lean4_status": "none",
           "lean4_url": "",
@@ -44400,24 +44560,24 @@
       ],
       "mirrors": {
         "master": {
-          "version": "MV3",
+          "version": "MV4",
           "url": "https://mathfolio.org/LTHJV.NZZDV",
           "status": "Master",
-          "pdf_url": "https://mathpreprints.org/LTHJV.NZZDV/v3.pdf"
+          "pdf_url": "https://mathpreprints.org/LTHJV.NZZDV/v4.pdf"
         },
         "zenodo": {
-          "version": "MV3",
+          "version": "MV4",
           "doi": "10.5281/zenodo.25653673",
-          "record_id": "25688167",
+          "record_id": "25859032",
           "url": "https://doi.org/10.5281/zenodo.25653673",
-          "status": "Live (MV3)"
+          "status": "Live (MV4)"
         },
         "github": {
           "repo": "david44hello/paper_polya_initial_ranks_high_dimension",
-          "version": "MV3",
-          "tag": "v3",
+          "version": "MV4",
+          "tag": "v4",
           "url": "https://github.com/david44hello/paper_polya_initial_ranks_high_dimension",
-          "status": "Live (MV3)"
+          "status": "Live (MV4)"
         },
         "hexagon": {
           "id": "2612.09361",
