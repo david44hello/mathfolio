@@ -1,7 +1,7 @@
 {
   "site_name": "MathPreprints",
   "domain": "mathpreprints.org",
-  "generated_utc": "2027-01-01T09:28:04Z",
+  "generated_utc": "2027-01-01T09:38:03Z",
   "users": [
     {
       "username": "davegoel",
@@ -9,7 +9,7 @@
       "orcid": "0009-0008-7568-1943",
       "affiliation": "Independent",
       "hosting_mode": "hosted",
-      "paper_count": 747,
+      "paper_count": 748,
       "profile_path": "/u/davegoel/",
       "scholar_url": "https://scholar.google.com/citations?user=9O2t-MoAAAAJ",
       "arxiv_url": "https://arxiv.org/a/goel_d_2.html",
@@ -37,7 +37,7 @@
       "external_works": []
     }
   ],
-  "paper_count": 747,
+  "paper_count": 748,
   "papers": [
     {
       "master_id": "QKLHM.JTDQL",
@@ -171,6 +171,171 @@
           "version": "MV1",
           "tag": "v1",
           "url": "https://github.com/david44hello/paper_prime-square-progression-rigidity",
+          "status": "Live (MV1)"
+        },
+        "hexagon": {
+          "id": "",
+          "version": "",
+          "url": "",
+          "status": "Not on Hexagon"
+        },
+        "palomar": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "arxiv": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "lean4": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "summary": "",
+          "url": ""
+        },
+        "lean": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "url": ""
+        }
+      }
+    },
+    {
+      "master_id": "ZBTNQ.WRPBS",
+      "user": "davegoel",
+      "lifecycle_state": "ACTIVE",
+      "author": "Dave Goel",
+      "authors": [
+        {
+          "name": "Dave Goel",
+          "orcid": "0009-0008-7568-1943",
+          "handle": "davegoel"
+        }
+      ],
+      "orcid": "0009-0008-7568-1943",
+      "title": "Two-Label Cubic Multigraphs with Repeated Triples Satisfy the List Edge Colouring Conjecture Under Circuit Criteria",
+      "abstract": "The list edge colouring conjecture asserts that every finite loopless multigraph admitting a proper ordinary k-edge colouring admits a proper edge colouring from arbitrary fixed lists of k colours on its edges. We study k = 3 in the repeated-triple regime: let G be a finite loopless cubic multigraph admitting a proper ordinary three-edge colouring, with a fixed list of three distinct colours on each edge such that exactly two distinct triples occur at every vertex. Each connected component of the edges of one triple is a path or cycle, called a piece; at a vertex whose two triples share two colours, record that unordered pair as its label, and assume that each piece sees at most two distinct labels. For each label, join the two incident pieces at every vertex carrying that label, record at each piece its two maximum counts of edge-disjoint circuits through it for its labels (padded with zeros if fewer than two labels occur on it), and delete bridges; form a multigraph R on the resulting components by linking the two components of each piece lying on circuits for two labels. When R is a forest, we prove that the lists suffice if any one of the following holds: (1) in some ordinary three-edge colouring, one matching class has at most seven odd distances between consecutive occurrences around every odd cycle piece (with no length or order bound); (2) G has at most 156 vertices; (3) every odd cycle piece has length at most 29; or (4) at every odd cycle piece at least one of its two padded circuit counts is at most 1, or their sum is at most 9. Without the forest hypothesis, we prove a local cut and circuit-count obstruction theorem showing in particular that the lists suffice at arbitrary order whenever every odd cycle piece has at least one padded circuit count at most 1; we also prove sufficiency whenever on every odd cycle piece some colour of its triple is absent from all exterior lists along it, establish weighted edge-disjoint circuit criteria, short-piece criteria allowing all three labels, and an order bound of 88 vertices with no forest or circuit restriction, and independently show via a lifted matching (whose complementary cycles need not be even) that...",
+      "category": "Mathematics",
+      "discipline": "Mathematics",
+      "latest_version": "MV1",
+      "version_count": 1,
+      "first_date": "2027-01-01T09:04:25Z",
+      "latest_date": "2027-01-01T09:04:25Z",
+      "published_date": "2027-01-01",
+      "pdf_url": "https://mathpreprints.org/ZBTNQ.WRPBS/v1.pdf",
+      "versions": [
+        {
+          "orig_version": "v1",
+          "version": "MV1",
+          "earliest_utc": "2027-01-01 09:04 UTC",
+          "earliest_utc_iso": "2027-01-01T09:04:25Z",
+          "earliest_source": "GitHub",
+          "date": "2027-01-01",
+          "pdf_url": "https://mathpreprints.org/ZBTNQ.WRPBS/v1.pdf",
+          "lean4": false,
+          "lean4_status": "none",
+          "lean4_url": "",
+          "note": "",
+          "zenodo_record_id": "25862477",
+          "zenodo_url": "https://zenodo.org/records/25862477",
+          "github_tag": "v1",
+          "github_tag_url": "https://github.com/david44hello/paper_list_edge_colouring_repeated_triples/tree/v1",
+          "hexagon_status": "NONE",
+          "palomar_id": "",
+          "platforms": {
+            "mathfolio": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://mathpreprints.org/ZBTNQ.WRPBS/mv1/",
+              "utc": "2027-01-01 09:37 UTC",
+              "has_pdf": true
+            },
+            "github": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://github.com/david44hello/paper_list_edge_colouring_repeated_triples/tree/v1",
+              "tag": "v1",
+              "utc": "2027-01-01 09:04 UTC"
+            },
+            "zenodo": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://zenodo.org/records/25862477",
+              "record_id": "25862477",
+              "doi": "10.5281/zenodo.25862477",
+              "version": "v1",
+              "utc": "2027-01-01 09:35 UTC"
+            },
+            "hexagon": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "version": "",
+              "utc": ""
+            },
+            "palomar": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "utc": ""
+            }
+          },
+          "version_slug": "mv1",
+          "authors": [
+            {
+              "name": "Dave Goel",
+              "orcid": "0009-0008-7568-1943",
+              "handle": "davegoel"
+            }
+          ],
+          "pdf_sha256": "e45472a9b4ede8af8fee59b23ff715e9706b7b5a2ace0da431a27caffaac2037",
+          "pdf_bytes": 930596,
+          "proofs": {
+            "has_proofs": true,
+            "sha256sums_url": "https://mathpreprints.org/ZBTNQ.WRPBS/proofs/v1/SHA256SUMS.txt",
+            "tsr_url": "https://mathpreprints.org/ZBTNQ.WRPBS/proofs/v1/list_edge_colouring_repeated_triples_v1.pdf.tsr",
+            "tsr_sums_url": "https://mathpreprints.org/ZBTNQ.WRPBS/proofs/v1/SHA256SUMS.txt.tsr",
+            "ots_url": "https://mathpreprints.org/ZBTNQ.WRPBS/proofs/v1/list_edge_colouring_repeated_triples_v1.pdf.ots",
+            "ots_sums_url": "https://mathpreprints.org/ZBTNQ.WRPBS/proofs/v1/SHA256SUMS.txt.ots",
+            "proof_doc_url": "https://mathpreprints.org/ZBTNQ.WRPBS/proofs/v1/TIMESTAMP_PROOF.md",
+            "github_timestamps_url": "https://github.com/david44hello/paper_list_edge_colouring_repeated_triples/tree/main/timestamps/v1",
+            "files": [
+              "SHA256SUMS.txt",
+              "SHA256SUMS.txt.ots",
+              "SHA256SUMS.txt.tsr",
+              "TIMESTAMP_PROOF.md",
+              "TIMESTAMP_PROOF.txt",
+              "list_edge_colouring_repeated_triples_v1.pdf.ots",
+              "list_edge_colouring_repeated_triples_v1.pdf.tsr"
+            ]
+          }
+        }
+      ],
+      "mirrors": {
+        "master": {
+          "version": "MV1",
+          "url": "https://mathfolio.org/ZBTNQ.WRPBS",
+          "status": "Master",
+          "pdf_url": "https://mathpreprints.org/ZBTNQ.WRPBS/v1.pdf"
+        },
+        "zenodo": {
+          "version": "MV1",
+          "doi": "10.5281/zenodo.25862476",
+          "record_id": "25862477",
+          "url": "https://doi.org/10.5281/zenodo.25862476",
+          "status": "Live (MV1)"
+        },
+        "github": {
+          "repo": "david44hello/paper_list_edge_colouring_repeated_triples",
+          "version": "MV1",
+          "tag": "v1",
+          "url": "https://github.com/david44hello/paper_list_edge_colouring_repeated_triples",
           "status": "Live (MV1)"
         },
         "hexagon": {
@@ -7627,7 +7792,7 @@
           "earliest_utc_iso": "2026-12-31T04:30:21Z",
           "earliest_source": "GitHub",
           "date": "2026-12-31",
-          "pdf_url": "https://mathpreprints.org/LSNFP.ZXJHZ/v1.pdf",
+          "pdf_url": "https://zenodo.org/records/25821335/files/list_edge_colouring_colour_supports_v1.pdf",
           "lean4": false,
           "lean4_status": "none",
           "lean4_url": "",
@@ -11629,7 +11794,7 @@
           "zenodo_url": "https://zenodo.org/records/25798126",
           "github_tag": "v2",
           "github_tag_url": "https://github.com/david44hello/paper_gas_column_gravity_isothermal/tree/v2",
-          "hexagon_status": "QUEUED",
+          "hexagon_status": "MODERATION",
           "palomar_id": "",
           "platforms": {
             "mathfolio": {
@@ -11657,7 +11822,7 @@
             },
             "hexagon": {
               "present": false,
-              "status": "QUEUED",
+              "status": "MODERATION",
               "url": "",
               "id": "",
               "version": "",
