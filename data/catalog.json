@@ -1,7 +1,7 @@
 {
   "site_name": "MathPreprints",
   "domain": "mathpreprints.org",
-  "generated_utc": "2027-01-01T05:26:24Z",
+  "generated_utc": "2027-01-01T05:32:08Z",
   "users": [
     {
       "username": "davegoel",
@@ -9,7 +9,7 @@
       "orcid": "0009-0008-7568-1943",
       "affiliation": "Independent",
       "hosting_mode": "hosted",
-      "paper_count": 739,
+      "paper_count": 741,
       "profile_path": "/u/davegoel/",
       "scholar_url": "https://scholar.google.com/citations?user=9O2t-MoAAAAJ",
       "arxiv_url": "https://arxiv.org/a/goel_d_2.html",
@@ -37,7 +37,7 @@
       "external_works": []
     }
   ],
-  "paper_count": 739,
+  "paper_count": 741,
   "papers": [
     {
       "master_id": "KPRMF.VXLXR",
@@ -5374,8 +5374,8 @@
           "date": "2026-12-31",
           "pdf_url": "https://mathpreprints.org/FZGQF.PQNNQ/v1.pdf",
           "lean4": true,
-          "lean4_status": "partial",
-          "lean4_url": "https://github.com/david44hello/paper_boltzmann_h_theorem_kac_particles/tree/main/lean",
+          "lean4_status": "verified",
+          "lean4_url": "https://github.com/david44hello/paper_boltzmann_h_theorem_kac_particles/tree/v1",
           "note": "",
           "zenodo_record_id": "25821128",
           "zenodo_url": "https://zenodo.org/records/25821128",
@@ -5492,16 +5492,16 @@
           "status": ""
         },
         "lean4": {
-          "status": "PARTIAL",
-          "verified": false,
-          "label": "Lean 4 (partial)",
-          "summary": "Partial Lean 4 companion (selected steps; see paper footnote)",
+          "status": "VERIFIED",
+          "verified": true,
+          "label": "Lean 4",
+          "summary": "Lean 4 verified (22 checked statements)",
           "url": "https://github.com/david44hello/paper_boltzmann_h_theorem_kac_particles/tree/main/lean"
         },
         "lean": {
-          "status": "PARTIAL",
-          "verified": false,
-          "label": "Partial Lean 4 companion (selected steps; see paper footnote)",
+          "status": "VERIFIED",
+          "verified": true,
+          "label": "Lean 4 verified (22 checked statements)",
           "url": "https://github.com/david44hello/paper_boltzmann_h_theorem_kac_particles/tree/main/lean"
         }
       }
@@ -6459,7 +6459,7 @@
           "zenodo_url": "https://zenodo.org/records/25821280",
           "github_tag": "v1",
           "github_tag_url": "https://github.com/david44hello/paper_carlsson_rank_bound_bounded_cyclic_norms/tree/v1",
-          "hexagon_status": "QUEUED",
+          "hexagon_status": "MODERATION",
           "palomar_id": "",
           "platforms": {
             "mathfolio": {
@@ -6487,7 +6487,7 @@
             },
             "hexagon": {
               "present": false,
-              "status": "QUEUED",
+              "status": "MODERATION",
               "url": "",
               "id": "",
               "version": "",
@@ -184553,6 +184553,299 @@
       }
     },
     {
+      "master_id": "GHNXS.QRSLT",
+      "user": "davegoel",
+      "lifecycle_state": "ACTIVE",
+      "author": "Dave Goel",
+      "authors": [
+        {
+          "name": "Dave Goel",
+          "orcid": "0009-0008-7568-1943",
+          "handle": "davegoel"
+        }
+      ],
+      "orcid": "0009-0008-7568-1943",
+      "title": "Expanded Version of \"Bermond's (1978) Conjecture on Cartesian Products Holds at Large Rank\"",
+      "abstract": "In 1978, Bermond conjectured that the Cartesian product of any two graphs whose edges partition into Hamilton cycles again admits such a partition. If two finite simple graphs decompose into r and s edge-disjoint Hamilton cycles, call r and s their ranks; order the factors so that 1 ≤ r ≤ s, and let n be the number of vertices in the rank-s factor. We prove Bermond's conjecture uniformly at large rank: there exists an absolute constant s0 such that whenever s ≥ s0, the Cartesian product decomposes into r + s edge-disjoint Hamilton cycles for every admissible vertex count n ≥ 2s + 1 (with no slack beyond simplicity), independently of the rank r and order of the other factor, leaving only a finite range of the larger rank s where open cases can still occur. Stong's (1991) theorem left a general gap in which the smaller-rank factor has odd order and rank 1 or 2, and the larger-rank factor has order below his linear bound in the rank ratio; our uniform theorem closes every large-rank case at or above s0. We also prove two standalone theorems that build the product cycles directly from the given factor cycles. First, for every fixed η > 0, Bermond's conjecture holds uniformly whenever s ≥ s1(η) and the rank-s factor has order n ≥ (2 + η)s, immediately covering every product with a large-rank bipartite Hamilton-decomposable factor. Second, for each fixed odd cycle Cm, the conjecture holds across all admissible orders n ≥ 2s + 1 once s is sufficiently large relative to m. In addition, for every sufficiently large almost-complete 2s-regular graph H on n vertices and every s-edge subgraph X of maximum degree at most 2 (allowing cycles), we construct a Hamilton decomposition placing one edge of X in each cycle. Finally, in the near-complete regime (n = 2s + d with small d/n), we give an alternative five-layer decomposition of Cm □ H (odd m ≥ 5) whose auxiliary 2s-regular layer host H' differs from H in symmetric difference at most 4 (exchanging at most two edges for two non-edges) regardless of d, together with non-bipartite twin-clique hosts at the bipartite threshold n = 4s and worked small-order examples of the base wiring and return permutations. The main results...",
+      "category": "math.CO — Combinatorics",
+      "discipline": "Mathematics",
+      "latest_version": "MV3",
+      "version_count": 3,
+      "first_date": "2026-12-03T18:34:53Z",
+      "latest_date": "2026-12-05T16:33:52Z",
+      "published_date": "2026-12-03",
+      "pdf_url": "https://mathpreprints.org/GHNXS.QRSLT/v2.pdf",
+      "versions": [
+        {
+          "orig_version": "v2",
+          "version": "MV3",
+          "earliest_utc": "2026-12-05 16:33 UTC",
+          "earliest_utc_iso": "2026-12-05T16:33:52Z",
+          "earliest_source": "Zenodo",
+          "date": "2026-12-05",
+          "pdf_url": "https://mathpreprints.org/GHNXS.QRSLT/v2.pdf",
+          "lean4": true,
+          "lean4_status": "partial",
+          "lean4_url": "https://github.com/david44hello/paper_bermond-1978-conjecture-cartesian-products/tree/v2.00",
+          "note": "",
+          "zenodo_record_id": "24867768",
+          "zenodo_url": "https://zenodo.org/records/24867768",
+          "github_tag": "v2.00",
+          "github_tag_url": "https://github.com/david44hello/paper_bermond-1978-conjecture-cartesian-products/tree/v2.00",
+          "hexagon_status": "NONE",
+          "palomar_id": "",
+          "platforms": {
+            "mathfolio": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://mathpreprints.org/GHNXS.QRSLT/mv3/",
+              "utc": "2027-01-01 05:28 UTC",
+              "has_pdf": true
+            },
+            "github": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://github.com/david44hello/paper_bermond-1978-conjecture-cartesian-products/tree/v2.00",
+              "tag": "v2.00",
+              "utc": ""
+            },
+            "zenodo": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://zenodo.org/records/24867768",
+              "record_id": "24867768",
+              "doi": "10.5281/zenodo.24867768",
+              "version": "2.00",
+              "utc": "2026-12-05 16:33 UTC"
+            },
+            "hexagon": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "version": "",
+              "utc": ""
+            },
+            "palomar": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "utc": ""
+            }
+          },
+          "version_slug": "mv3",
+          "authors": [
+            {
+              "name": "Dave Goel",
+              "orcid": "0009-0008-7568-1943",
+              "handle": "davegoel"
+            }
+          ],
+          "pdf_sha256": "119e21f834c7fcb6ea3302f16c9a75f8982aa3723dd920a7121344c162da25d8",
+          "pdf_bytes": 859674,
+          "proofs": {
+            "has_proofs": false
+          }
+        },
+        {
+          "orig_version": "v1.11",
+          "version": "MV2",
+          "earliest_utc": "2026-12-04 00:03 UTC",
+          "earliest_utc_iso": "2026-12-04T00:03:03Z",
+          "earliest_source": "Zenodo",
+          "date": "2026-12-04",
+          "pdf_url": "https://zenodo.org/records/24804327/files/Goel_expanded_version_bermonds_1978_conjecture_on_cartesian_products_holds_at_large_rank.pdf",
+          "lean4": false,
+          "lean4_status": "none",
+          "lean4_url": "",
+          "note": "",
+          "zenodo_record_id": "24804327",
+          "zenodo_url": "https://zenodo.org/records/24804327",
+          "github_tag": "",
+          "github_tag_url": "",
+          "hexagon_status": "LIVE",
+          "palomar_id": "",
+          "platforms": {
+            "mathfolio": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://mathpreprints.org/GHNXS.QRSLT/mv2/",
+              "utc": "2027-01-01 05:28 UTC",
+              "has_pdf": true
+            },
+            "github": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "tag": "",
+              "utc": ""
+            },
+            "zenodo": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://zenodo.org/records/24804327",
+              "record_id": "24804327",
+              "doi": "10.5281/zenodo.24804327",
+              "version": "1.11",
+              "utc": "2026-12-04 00:03 UTC"
+            },
+            "hexagon": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://hexagonmath.org/2612.00351v2",
+              "id": "2612.00351",
+              "version": "v2",
+              "utc": ""
+            },
+            "palomar": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "utc": ""
+            }
+          },
+          "version_slug": "mv2",
+          "authors": [
+            {
+              "name": "Dave Goel",
+              "orcid": "0009-0008-7568-1943",
+              "handle": "davegoel"
+            }
+          ],
+          "pdf_sha256": "d9e966789760ea7c49dd02a02759e8637942cb297992a2bdbf305bd318f220a2",
+          "pdf_bytes": 856659,
+          "proofs": {
+            "has_proofs": false
+          }
+        },
+        {
+          "orig_version": "v1.1",
+          "version": "MV1",
+          "earliest_utc": "2026-12-03 18:34 UTC",
+          "earliest_utc_iso": "2026-12-03T18:34:53Z",
+          "earliest_source": "Zenodo",
+          "date": "2026-12-03",
+          "pdf_url": "https://zenodo.org/records/24781725/files/Goel_expanded_version_bermonds_1978_conjecture_on_cartesian_products_holds_at_large_rank.pdf",
+          "lean4": false,
+          "lean4_status": "none",
+          "lean4_url": "",
+          "note": "",
+          "zenodo_record_id": "24781725",
+          "zenodo_url": "https://zenodo.org/records/24781725",
+          "github_tag": "",
+          "github_tag_url": "",
+          "hexagon_status": "LIVE",
+          "palomar_id": "",
+          "platforms": {
+            "mathfolio": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://mathpreprints.org/GHNXS.QRSLT/mv1/",
+              "utc": "2027-01-01 05:28 UTC",
+              "has_pdf": true
+            },
+            "github": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "tag": "",
+              "utc": ""
+            },
+            "zenodo": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://zenodo.org/records/24781725",
+              "record_id": "24781725",
+              "doi": "10.5281/zenodo.24781725",
+              "version": "1.01",
+              "utc": "2026-12-03 18:34 UTC"
+            },
+            "hexagon": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://hexagonmath.org/2612.00351v1",
+              "id": "2612.00351",
+              "version": "v1",
+              "utc": ""
+            },
+            "palomar": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "utc": ""
+            }
+          },
+          "version_slug": "mv1",
+          "authors": [
+            {
+              "name": "Dave Goel",
+              "orcid": "0009-0008-7568-1943",
+              "handle": "davegoel"
+            }
+          ],
+          "pdf_sha256": "f395808e7ceb0941db3bac614b4a9e5edb79c8f919642afa03abbe1507c10bd7",
+          "pdf_bytes": 792440,
+          "proofs": {
+            "has_proofs": false
+          }
+        }
+      ],
+      "mirrors": {
+        "master": {
+          "version": "MV3",
+          "url": "https://mathfolio.org/GHNXS.QRSLT",
+          "status": "Master",
+          "pdf_url": "https://mathpreprints.org/GHNXS.QRSLT/v2.pdf"
+        },
+        "zenodo": {
+          "version": "MV3",
+          "doi": "10.5281/zenodo.24781724",
+          "record_id": "24867768",
+          "url": "https://doi.org/10.5281/zenodo.24781724",
+          "status": "Live (MV3)"
+        },
+        "github": {
+          "repo": "david44hello/paper_bermond-1978-conjecture-cartesian-products",
+          "version": "MV3",
+          "tag": "v2.00",
+          "url": "https://github.com/david44hello/paper_bermond-1978-conjecture-cartesian-products",
+          "status": "Live (MV3)"
+        },
+        "hexagon": {
+          "id": "2612.00351",
+          "version": "MV2",
+          "url": "https://hexagonmath.org/2612.00351",
+          "status": "Live (MV2)"
+        },
+        "palomar": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "arxiv": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "lean4": {
+          "status": "PARTIAL",
+          "verified": false,
+          "label": "Lean 4 (partial)",
+          "summary": "Partial Lean 4 companion (selected steps; see paper footnote)",
+          "url": "https://github.com/david44hello/paper_bermond-1978-conjecture-cartesian-products"
+        },
+        "lean": {
+          "status": "PARTIAL",
+          "verified": false,
+          "label": "Partial Lean 4 companion (selected steps; see paper footnote)",
+          "url": "https://github.com/david44hello/paper_bermond-1978-conjecture-cartesian-products"
+        }
+      }
+    },
+    {
       "master_id": "SZSIZ.JCBRT",
       "user": "davegoel",
       "lifecycle_state": "ACTIVE",
@@ -197891,155 +198184,6 @@
       }
     },
     {
-      "master_id": "LYTHZ.QZNNB",
-      "user": "davegoel",
-      "lifecycle_state": "ACTIVE",
-      "author": "Dave Goel",
-      "authors": [
-        {
-          "name": "Dave Goel",
-          "orcid": "0009-0008-7568-1943",
-          "handle": "davegoel"
-        }
-      ],
-      "orcid": "0009-0008-7568-1943",
-      "title": "The Osserman (1990) conjecture is fully resolved, and other miscellanea",
-      "abstract": "The Osserman conjecture says that a Riemannian manifold whose Jacobi operators have the same eigenvalues in every unit direction is flat or locally rank-one symmetric. Chi and Nikolayevsky proved it in every dimension except one remaining case: dimension sixteen, when a Jacobi eigenvalue has multiplicity seven or eight. Nikolayevsky reduced this remaining case to a purely algebraic statement, the Nikolayevsky (2009) conjecture, his Conjecture A. We prove the Nikolayevsky (2009) conjecture. Hence the Osserman conjecture is true in every dimension, including its pointwise form in dimension sixteen. The same result completes the conformal Osserman conjecture, which is stated for dimensions greater than four. Conjecture A says that an Osserman algebraic curvature tensor on ℝ16 whose reduced Jacobi operator has an eigenvalue of multiplicity seven or eight has a Clifford structure or is a linear combination of the constant-curvature tensor and an orthogonal pullback of the Cayley-plane curvature tensor. For the two-eigenvalue case, we construct a Cartan–Münzner quartic and recover the original Jacobi eigenspaces from its isoparametric classification. For the remaining multiplicity patterns, we study a rational coherent factor of the Jacobi family. Its transpose pencil, polar divisors and residue images reduce the possible poles to cases excluded by degree bounds, real positivity and homogeneous factorization. A frame-independent closed-kernel identity completes the passage from local pole reductions to the algebraic classification.",
-      "category": "math.DG — Differential Geometry",
-      "discipline": "Mathematics",
-      "latest_version": "MV1",
-      "version_count": 1,
-      "first_date": "2026-11-24T05:10:01Z",
-      "latest_date": "2026-11-24T05:10:01Z",
-      "published_date": "2026-11-24",
-      "pdf_url": "https://mathpreprints.org/LYTHZ.QZNNB/v3.70.pdf",
-      "versions": [
-        {
-          "orig_version": "v3.70",
-          "version": "MV1",
-          "earliest_utc": "2026-11-24 05:10 UTC",
-          "earliest_utc_iso": "2026-11-24T05:10:01Z",
-          "earliest_source": "Zenodo",
-          "date": "2026-11-24",
-          "pdf_url": "https://mathpreprints.org/LYTHZ.QZNNB/v3.70.pdf",
-          "lean4": false,
-          "lean4_status": "none",
-          "lean4_url": "",
-          "note": "",
-          "zenodo_record_id": "24487754",
-          "zenodo_url": "https://zenodo.org/records/24487754",
-          "github_tag": "",
-          "github_tag_url": "https://github.com/david44hello/papers_supporting_materials/tree/main/osserman-1990-conjecture",
-          "hexagon_status": "LIVE",
-          "palomar_id": "",
-          "platforms": {
-            "mathfolio": {
-              "present": true,
-              "status": "LIVE",
-              "url": "https://mathpreprints.org/LYTHZ.QZNNB/mv1/",
-              "utc": "2026-12-21 23:22 UTC",
-              "has_pdf": true
-            },
-            "github": {
-              "present": true,
-              "status": "LIVE",
-              "url": "https://github.com/david44hello/papers_supporting_materials/tree/main/osserman-1990-conjecture",
-              "tag": "",
-              "utc": "2026-11-24 05:10 UTC"
-            },
-            "zenodo": {
-              "present": true,
-              "status": "LIVE",
-              "url": "https://zenodo.org/records/24487754",
-              "record_id": "24487754",
-              "doi": "10.5281/zenodo.24487754",
-              "version": "3.70",
-              "utc": "2026-11-24 05:10 UTC"
-            },
-            "hexagon": {
-              "present": true,
-              "status": "LIVE",
-              "url": "https://hexagonmath.org/2611.00546v2",
-              "id": "2611.00546",
-              "version": "v2",
-              "utc": ""
-            },
-            "palomar": {
-              "present": false,
-              "status": "NONE",
-              "url": "",
-              "id": "",
-              "utc": ""
-            }
-          },
-          "version_slug": "mv1",
-          "authors": [
-            {
-              "name": "Dave Goel",
-              "orcid": "0009-0008-7568-1943",
-              "handle": "davegoel"
-            }
-          ],
-          "pdf_sha256": "e0e5f84b32d3b8e4cd34b9b42e2c5e5e26ff2b478e378ab8abf587ecd8ddbb4b",
-          "pdf_bytes": 850854,
-          "proofs": {
-            "has_proofs": false
-          }
-        }
-      ],
-      "mirrors": {
-        "master": {
-          "version": "MV1",
-          "url": "https://mathfolio.org/LYTHZ.QZNNB",
-          "status": "Master",
-          "pdf_url": "https://mathpreprints.org/LYTHZ.QZNNB/v3.70.pdf"
-        },
-        "zenodo": {
-          "version": "MV1",
-          "doi": "10.5281/zenodo.23603278",
-          "record_id": "24487754",
-          "url": "https://doi.org/10.5281/zenodo.23603278",
-          "status": "Live (MV1)"
-        },
-        "github": {
-          "repo": "david44hello/papers_supporting_materials",
-          "version": "MV1",
-          "tag": "",
-          "url": "https://github.com/david44hello/papers_supporting_materials/tree/main/osserman-1990-conjecture",
-          "status": "Live (MV1)"
-        },
-        "hexagon": {
-          "id": "2611.00546",
-          "version": "MV1",
-          "url": "https://hexagonmath.org/2611.00546",
-          "status": "Live (MV1)"
-        },
-        "palomar": {
-          "id": "",
-          "url": "",
-          "status": ""
-        },
-        "arxiv": {
-          "id": "",
-          "url": "",
-          "status": ""
-        },
-        "lean4": {
-          "status": "NONE",
-          "verified": false,
-          "label": "",
-          "summary": "",
-          "url": ""
-        },
-        "lean": {
-          "status": "NONE",
-          "verified": false,
-          "label": "",
-          "url": ""
-        }
-      }
-    },
-    {
       "master_id": "JGVPC.ONOUJ",
       "user": "davegoel",
       "lifecycle_state": "ACTIVE",
@@ -204122,7 +204266,7 @@
       "first_date": "2026-11-05T03:30:08Z",
       "latest_date": "2026-11-23T10:35:22Z",
       "published_date": "2026-11-05",
-      "pdf_url": "",
+      "pdf_url": "https://mathpreprints.org/HNRJM.STVQP/v4.20.pdf",
       "versions": [
         {
           "orig_version": "v4.20",
@@ -204131,7 +204275,7 @@
           "earliest_utc_iso": "2026-11-23T10:35:22Z",
           "earliest_source": "Zenodo",
           "date": "2026-11-23",
-          "pdf_url": "",
+          "pdf_url": "https://mathpreprints.org/HNRJM.STVQP/v4.20.pdf",
           "lean4": false,
           "lean4_status": "none",
           "lean4_url": "",
@@ -204148,7 +204292,7 @@
               "status": "LIVE",
               "url": "https://mathpreprints.org/HNRJM.STVQP/mv2/",
               "utc": "2027-01-01 05:26 UTC",
-              "has_pdf": false
+              "has_pdf": true
             },
             "github": {
               "present": false,
@@ -204190,8 +204334,8 @@
               "handle": "davegoel"
             }
           ],
-          "pdf_sha256": "",
-          "pdf_bytes": 0,
+          "pdf_sha256": "5e112196ceac2644453be981cf7a1725ce308a5a89b894fc96b9b626841ae115",
+          "pdf_bytes": 1014733,
           "proofs": {
             "has_proofs": false
           }
@@ -204203,7 +204347,7 @@
           "earliest_utc_iso": "2026-11-05T03:30:08Z",
           "earliest_source": "Zenodo",
           "date": "2026-11-05",
-          "pdf_url": "",
+          "pdf_url": "https://zenodo.org/records/23609693/files/Goel_Xia_equations_Higman-McLaughlin_1961_exact_counts_expanded.pdf",
           "lean4": false,
           "lean4_status": "none",
           "lean4_url": "",
@@ -204220,7 +204364,7 @@
               "status": "LIVE",
               "url": "https://mathpreprints.org/HNRJM.STVQP/mv1/",
               "utc": "2027-01-01 05:26 UTC",
-              "has_pdf": false
+              "has_pdf": true
             },
             "github": {
               "present": true,
@@ -204262,8 +204406,8 @@
               "handle": "davegoel"
             }
           ],
-          "pdf_sha256": "",
-          "pdf_bytes": 0,
+          "pdf_sha256": "98526316e85f224308ab9e09c00a56d38e596b7422787274c2f33ce45d629f2c",
+          "pdf_bytes": 1008664,
           "proofs": {
             "has_proofs": false
           }
@@ -204273,7 +204417,8 @@
         "master": {
           "version": "MV2",
           "url": "https://mathfolio.org/HNRJM.STVQP",
-          "status": "Master"
+          "status": "Master",
+          "pdf_url": "https://mathpreprints.org/HNRJM.STVQP/v4.20.pdf"
         },
         "zenodo": {
           "version": "MV2",
@@ -205130,7 +205275,7 @@
       "first_date": "2026-10-30T23:22:10Z",
       "latest_date": "2026-11-27T19:45:40Z",
       "published_date": "2026-10-30",
-      "pdf_url": "",
+      "pdf_url": "https://mathpreprints.org/XXMCN.WBLSL/v3.pdf",
       "versions": [
         {
           "orig_version": "v3",
@@ -205139,7 +205284,7 @@
           "earliest_utc_iso": "2026-11-27T19:45:40Z",
           "earliest_source": "Zenodo",
           "date": "2026-11-27",
-          "pdf_url": "",
+          "pdf_url": "https://mathpreprints.org/XXMCN.WBLSL/v3.pdf",
           "lean4": false,
           "lean4_status": "none",
           "lean4_url": "",
@@ -205156,7 +205301,7 @@
               "status": "LIVE",
               "url": "https://mathpreprints.org/XXMCN.WBLSL/mv3/",
               "utc": "2027-01-01 05:26 UTC",
-              "has_pdf": false
+              "has_pdf": true
             },
             "github": {
               "present": true,
@@ -205198,8 +205343,8 @@
               "handle": "davegoel"
             }
           ],
-          "pdf_sha256": "",
-          "pdf_bytes": 0,
+          "pdf_sha256": "fe40d44e8aeac0a5cdefa60b8b7c48b424adb11bd0c4ad956f6247257ea51e30",
+          "pdf_bytes": 1204651,
           "proofs": {
             "has_proofs": false
           }
@@ -205211,7 +205356,7 @@
           "earliest_utc_iso": "2026-11-25T18:41:08Z",
           "earliest_source": "Zenodo",
           "date": "2026-11-25",
-          "pdf_url": "",
+          "pdf_url": "https://zenodo.org/records/24540902/files/Goel_Esperet_et_al_2025_flow_reconfiguration_problem.pdf",
           "lean4": false,
           "lean4_status": "none",
           "lean4_url": "",
@@ -205228,7 +205373,7 @@
               "status": "LIVE",
               "url": "https://mathpreprints.org/XXMCN.WBLSL/mv2/",
               "utc": "2027-01-01 05:26 UTC",
-              "has_pdf": false
+              "has_pdf": true
             },
             "github": {
               "present": true,
@@ -205270,8 +205415,8 @@
               "handle": "davegoel"
             }
           ],
-          "pdf_sha256": "",
-          "pdf_bytes": 0,
+          "pdf_sha256": "e4f320e9f51ed22fdd6a1cdd380ac16391d0ca559ed07d00b18b7996652eddf6",
+          "pdf_bytes": 1186295,
           "proofs": {
             "has_proofs": false
           }
@@ -205283,7 +205428,7 @@
           "earliest_utc_iso": "2026-10-30T23:22:10Z",
           "earliest_source": "Zenodo",
           "date": "2026-10-30",
-          "pdf_url": "",
+          "pdf_url": "https://zenodo.org/records/23824040/files/Goel_Esperet_et_al_2025_flow_reconfiguration_problem.pdf",
           "lean4": false,
           "lean4_status": "none",
           "lean4_url": "",
@@ -205300,7 +205445,7 @@
               "status": "LIVE",
               "url": "https://mathpreprints.org/XXMCN.WBLSL/mv1/",
               "utc": "2027-01-01 05:26 UTC",
-              "has_pdf": false
+              "has_pdf": true
             },
             "github": {
               "present": true,
@@ -205342,8 +205487,8 @@
               "handle": "davegoel"
             }
           ],
-          "pdf_sha256": "",
-          "pdf_bytes": 0,
+          "pdf_sha256": "204f46b525c06c5c2229d6d642fbe2ce459534afe4364c9cea889d3d4889d2a4",
+          "pdf_bytes": 1183569,
           "proofs": {
             "has_proofs": false
           }
@@ -205353,7 +205498,8 @@
         "master": {
           "version": "MV3",
           "url": "https://mathfolio.org/XXMCN.WBLSL",
-          "status": "Master"
+          "status": "Master",
+          "pdf_url": "https://mathpreprints.org/XXMCN.WBLSL/v3.pdf"
         },
         "zenodo": {
           "version": "MV3",
@@ -209063,8 +209209,8 @@
               "handle": "davegoel"
             }
           ],
-          "pdf_sha256": "fac73db30d9149de3f84a109bf61596b0641c8e4b09c49a440f830115b615696",
-          "pdf_bytes": 1978580,
+          "pdf_sha256": "0b8fc364d6d7b830532e2628ecdbb0e14bdd1902a4200bf5a01049bf4ea2b7a6",
+          "pdf_bytes": 2107181,
           "proofs": {
             "has_proofs": false
           }
@@ -209768,6 +209914,592 @@
       }
     },
     {
+      "master_id": "LYTHZ.QZNNB",
+      "user": "davegoel",
+      "lifecycle_state": "ACTIVE",
+      "author": "Dave Goel",
+      "authors": [
+        {
+          "name": "Dave Goel",
+          "orcid": "0009-0008-7568-1943",
+          "handle": "davegoel"
+        }
+      ],
+      "orcid": "0009-0008-7568-1943",
+      "title": "The Osserman (1990) conjecture is fully resolved, and other miscellanea",
+      "abstract": "The Osserman conjecture says that a Riemannian manifold whose Jacobi operators have the same eigenvalues in every unit direction is flat or locally rank-one symmetric. Chi and Nikolayevsky proved it in every dimension except one remaining case: dimension sixteen, when a Jacobi eigenvalue has multiplicity seven or eight. Nikolayevsky reduced this remaining case to a purely algebraic statement, the Nikolayevsky (2009) conjecture, his Conjecture A. We prove the Nikolayevsky (2009) conjecture. Hence the Osserman conjecture is true in every dimension, including its pointwise form in dimension sixteen. The same result completes the conformal Osserman conjecture, which is stated for dimensions greater than four. Conjecture A says that an Osserman algebraic curvature tensor on ℝ16 whose reduced Jacobi operator has an eigenvalue of multiplicity seven or eight has a Clifford structure or is a linear combination of the constant-curvature tensor and an orthogonal pullback of the Cayley-plane curvature tensor. For the two-eigenvalue case, we construct a Cartan–Münzner quartic and recover the original Jacobi eigenspaces from its isoparametric classification. For the remaining multiplicity patterns, we study a rational coherent factor of the Jacobi family. Its transpose pencil, polar divisors and residue images reduce the possible poles to cases excluded by degree bounds, real positivity and homogeneous factorization. A frame-independent closed-kernel identity completes the passage from local pole reductions to the algebraic classification.",
+      "category": "math.DG — Differential Geometry",
+      "discipline": "Mathematics",
+      "latest_version": "MV3",
+      "version_count": 3,
+      "first_date": "2026-10-23T19:32:41Z",
+      "latest_date": "2026-11-24T05:10:01Z",
+      "published_date": "2026-10-23",
+      "pdf_url": "https://mathpreprints.org/LYTHZ.QZNNB/v3.70.pdf",
+      "versions": [
+        {
+          "orig_version": "v3.70",
+          "version": "MV3",
+          "earliest_utc": "2026-11-24 05:10 UTC",
+          "earliest_utc_iso": "2026-11-24T05:10:01Z",
+          "earliest_source": "Zenodo",
+          "date": "2026-11-24",
+          "pdf_url": "https://mathpreprints.org/LYTHZ.QZNNB/v3.70.pdf",
+          "lean4": false,
+          "lean4_status": "none",
+          "lean4_url": "",
+          "note": "",
+          "zenodo_record_id": "24487754",
+          "zenodo_url": "https://zenodo.org/records/24487754",
+          "github_tag": "",
+          "github_tag_url": "https://github.com/david44hello/papers_supporting_materials/tree/main/osserman-1990-conjecture",
+          "hexagon_status": "NONE",
+          "palomar_id": "",
+          "platforms": {
+            "mathfolio": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://mathpreprints.org/LYTHZ.QZNNB/mv3/",
+              "utc": "2026-12-21 23:22 UTC",
+              "has_pdf": true
+            },
+            "github": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://github.com/david44hello/papers_supporting_materials/tree/main/osserman-1990-conjecture",
+              "tag": "",
+              "utc": "2026-11-24 05:10 UTC"
+            },
+            "zenodo": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://zenodo.org/records/24487754",
+              "record_id": "24487754",
+              "doi": "10.5281/zenodo.24487754",
+              "version": "3.70",
+              "utc": "2026-11-24 05:10 UTC"
+            },
+            "hexagon": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "version": "",
+              "utc": ""
+            },
+            "palomar": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "utc": ""
+            }
+          },
+          "version_slug": "mv3",
+          "authors": [
+            {
+              "name": "Dave Goel",
+              "orcid": "0009-0008-7568-1943",
+              "handle": "davegoel"
+            }
+          ],
+          "pdf_sha256": "ea6a652098c84a4cb2f1dd4988192fa5d98fe870a794a4670c45151ff1a08523",
+          "pdf_bytes": 873403,
+          "proofs": {
+            "has_proofs": false
+          }
+        },
+        {
+          "orig_version": "v3.60",
+          "version": "MV2",
+          "earliest_utc": "2026-10-28 22:38 UTC",
+          "earliest_utc_iso": "2026-10-28T22:38:56Z",
+          "earliest_source": "Zenodo",
+          "date": "2026-10-28",
+          "pdf_url": "https://zenodo.org/records/23744921/files/Goel_The_Osserman_1990_conjecture_is_fully_resolved_and_other_miscellanea.pdf",
+          "lean4": false,
+          "lean4_status": "none",
+          "lean4_url": "",
+          "note": "",
+          "zenodo_record_id": "23744921",
+          "zenodo_url": "https://zenodo.org/records/23744921",
+          "github_tag": "",
+          "github_tag_url": "",
+          "hexagon_status": "LIVE",
+          "palomar_id": "",
+          "platforms": {
+            "mathfolio": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://mathpreprints.org/LYTHZ.QZNNB/mv2/",
+              "utc": "2026-12-21 23:22 UTC",
+              "has_pdf": true
+            },
+            "github": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "tag": "",
+              "utc": ""
+            },
+            "zenodo": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://zenodo.org/records/23744921",
+              "record_id": "23744921",
+              "doi": "10.5281/zenodo.23744921",
+              "version": "3.60",
+              "utc": "2026-10-28 22:38 UTC"
+            },
+            "hexagon": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://hexagonmath.org/2611.00546v2",
+              "id": "2611.00546",
+              "version": "v2",
+              "utc": ""
+            },
+            "palomar": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "utc": ""
+            }
+          },
+          "version_slug": "mv2",
+          "authors": [
+            {
+              "name": "Dave Goel",
+              "orcid": "0009-0008-7568-1943",
+              "handle": "davegoel"
+            }
+          ],
+          "pdf_sha256": "8363311287b75e6f283a631f31fc90b99b3eb962f645191285c81ea07d9541c7",
+          "pdf_bytes": 817049,
+          "proofs": {
+            "has_proofs": false
+          }
+        },
+        {
+          "orig_version": "v3.20",
+          "version": "MV1",
+          "earliest_utc": "2026-10-23 19:32 UTC",
+          "earliest_utc_iso": "2026-10-23T19:32:41Z",
+          "earliest_source": "Zenodo",
+          "date": "2026-10-23",
+          "pdf_url": "https://zenodo.org/records/23603279/files/Goel_The_Osserman_conjecture_is_true.pdf",
+          "lean4": false,
+          "lean4_status": "none",
+          "lean4_url": "",
+          "note": "",
+          "zenodo_record_id": "23603279",
+          "zenodo_url": "https://zenodo.org/records/23603279",
+          "github_tag": "",
+          "github_tag_url": "",
+          "hexagon_status": "LIVE",
+          "palomar_id": "",
+          "platforms": {
+            "mathfolio": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://mathpreprints.org/LYTHZ.QZNNB/mv1/",
+              "utc": "2026-12-21 23:22 UTC",
+              "has_pdf": true
+            },
+            "github": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "tag": "",
+              "utc": ""
+            },
+            "zenodo": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://zenodo.org/records/23603279",
+              "record_id": "23603279",
+              "doi": "10.5281/zenodo.23603279",
+              "version": "3.20",
+              "utc": "2026-10-23 19:32 UTC"
+            },
+            "hexagon": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://hexagonmath.org/2611.00546v1",
+              "id": "2611.00546",
+              "version": "v1",
+              "utc": ""
+            },
+            "palomar": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "utc": ""
+            }
+          },
+          "version_slug": "mv1",
+          "authors": [
+            {
+              "name": "Dave Goel",
+              "orcid": "0009-0008-7568-1943",
+              "handle": "davegoel"
+            }
+          ],
+          "pdf_sha256": "26c9b9bf1d57d48f19420b92469ff5f8e03b3274b40ee886d003b5a2058c10b9",
+          "pdf_bytes": 835313,
+          "proofs": {
+            "has_proofs": false
+          }
+        }
+      ],
+      "mirrors": {
+        "master": {
+          "version": "MV3",
+          "url": "https://mathfolio.org/LYTHZ.QZNNB",
+          "status": "Master",
+          "pdf_url": "https://mathpreprints.org/LYTHZ.QZNNB/v3.70.pdf"
+        },
+        "zenodo": {
+          "version": "MV3",
+          "doi": "10.5281/zenodo.23603278",
+          "record_id": "24487754",
+          "url": "https://doi.org/10.5281/zenodo.23603278",
+          "status": "Live (MV3)"
+        },
+        "github": {
+          "repo": "david44hello/papers_supporting_materials",
+          "version": "MV3",
+          "tag": "",
+          "url": "https://github.com/david44hello/papers_supporting_materials/tree/main/osserman-1990-conjecture",
+          "status": "Live (MV3)"
+        },
+        "hexagon": {
+          "id": "2611.00546",
+          "version": "MV2",
+          "url": "https://hexagonmath.org/2611.00546",
+          "status": "Live (MV2)"
+        },
+        "palomar": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "arxiv": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "lean4": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "summary": "",
+          "url": ""
+        },
+        "lean": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "url": ""
+        }
+      }
+    },
+    {
+      "master_id": "MCJXD.JRTLT",
+      "user": "davegoel",
+      "lifecycle_state": "ACTIVE",
+      "author": "Dave Goel",
+      "authors": [
+        {
+          "name": "Dave Goel",
+          "orcid": "0009-0008-7568-1943",
+          "handle": "davegoel"
+        }
+      ],
+      "orcid": "0009-0008-7568-1943",
+      "title": "Flow reconfiguration with one modulus for all graphs, Cereceda's conjecture for bipartite 2-degenerate graphs, and other miscellanea",
+      "abstract": "This paper answers a question of Esperet, Hendrey, Lagoutte, Marseloo, Norin and Steiner on flow reconfiguration and makes inroads into Cereceda's recolouring conjecture for d = 2. Parts I and II are about flows. For a finite multigraph G and an integer k ≥ 2, let Mk(G) be the graph on the nowhere-zero ℤk-flows of G, and Ik(G) the graph on the integer flows F of G with 1 ≤ |F(e)| ≤ k − 1 on every edge; two flows are adjacent if the support of their difference is a cycle. We prove that Mk(G) and Ik(G) are connected for every finite bridgeless loopless multigraph G if k = 40, if k = 48, or if k is a multiple of 4 with k ≥ 52. This answers their Problem 1.2. The same holds for k = 66, for every prime power pN with N ≥ 6, and for a set of moduli of natural density one; these results do not cover every k ≥ 40. A master theorem for finite abelian groups gives the connectivity of the flow graph F(G, Γ) for every abelian group Γ of order 40, and a binary form of it for every abelian group of exponent dividing 4 and order at least 32, in particular 𝔽25 (Esperet et al. proved 𝔽28). Part III is about colourings: two proper k-colourings of a graph G are adjacent if they differ at exactly one vertex. Cereceda conjectured that this graph has diameter O(n2) for every d-degenerate graph on n vertices and k = d + 2; the case d = 2 is open. For four colours we prove the diameter bound 2n(n + 1) for every bipartite graph of degeneracy at most 2, with the order n2 sharp in this class, also at girth 6; the bound 5n(n + 1) when an independent set of vertices of degree at most 2 is added; and, with a computer-verified certificate, 4n(n + 1) for every graph of cone width at most 2, a class that contains all graphs of treewidth at most 2 and some graphs of treewidth 3 with triangles.",
+      "category": "math.CO — Combinatorics",
+      "discipline": "Mathematics",
+      "latest_version": "MV3",
+      "version_count": 3,
+      "first_date": "2026-10-23T19:31:20Z",
+      "latest_date": "2026-11-27T19:46:00Z",
+      "published_date": "2026-10-23",
+      "pdf_url": "https://mathpreprints.org/MCJXD.JRTLT/v3.pdf",
+      "versions": [
+        {
+          "orig_version": "v3",
+          "version": "MV3",
+          "earliest_utc": "2026-11-27 19:46 UTC",
+          "earliest_utc_iso": "2026-11-27T19:46:00Z",
+          "earliest_source": "Zenodo",
+          "date": "2026-11-27",
+          "pdf_url": "https://mathpreprints.org/MCJXD.JRTLT/v3.pdf",
+          "lean4": false,
+          "lean4_status": "none",
+          "lean4_url": "",
+          "note": "",
+          "zenodo_record_id": "24602792",
+          "zenodo_url": "https://zenodo.org/records/24602792",
+          "github_tag": "",
+          "github_tag_url": "",
+          "hexagon_status": "LIVE",
+          "palomar_id": "",
+          "platforms": {
+            "mathfolio": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://mathpreprints.org/MCJXD.JRTLT/mv3/",
+              "utc": "2027-01-01 05:28 UTC",
+              "has_pdf": true
+            },
+            "github": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "tag": "",
+              "utc": ""
+            },
+            "zenodo": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://zenodo.org/records/24602792",
+              "record_id": "24602792",
+              "doi": "10.5281/zenodo.24602792",
+              "version": "2026-11-27",
+              "utc": "2026-11-27 19:46 UTC"
+            },
+            "hexagon": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://hexagonmath.org/2611.00520v3",
+              "id": "2611.00520",
+              "version": "v3",
+              "utc": ""
+            },
+            "palomar": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "utc": ""
+            }
+          },
+          "version_slug": "mv3",
+          "authors": [
+            {
+              "name": "Dave Goel",
+              "orcid": "0009-0008-7568-1943",
+              "handle": "davegoel"
+            }
+          ],
+          "pdf_sha256": "c6660cc892e63bdec46d25d03f6345abb554225b6a470ff99f17505326de4f22",
+          "pdf_bytes": 1782967,
+          "proofs": {
+            "has_proofs": false
+          }
+        },
+        {
+          "orig_version": "v2",
+          "version": "MV2",
+          "earliest_utc": "2026-11-25 18:40 UTC",
+          "earliest_utc_iso": "2026-11-25T18:40:13Z",
+          "earliest_source": "Zenodo",
+          "date": "2026-11-25",
+          "pdf_url": "https://zenodo.org/records/24540877/files/Goel_flow_reconfiguration_one_modulus_and_Cereceda_conjecture.pdf",
+          "lean4": false,
+          "lean4_status": "none",
+          "lean4_url": "",
+          "note": "",
+          "zenodo_record_id": "24540877",
+          "zenodo_url": "https://zenodo.org/records/24540877",
+          "github_tag": "",
+          "github_tag_url": "",
+          "hexagon_status": "LIVE",
+          "palomar_id": "",
+          "platforms": {
+            "mathfolio": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://mathpreprints.org/MCJXD.JRTLT/mv2/",
+              "utc": "2027-01-01 05:28 UTC",
+              "has_pdf": true
+            },
+            "github": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "tag": "",
+              "utc": ""
+            },
+            "zenodo": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://zenodo.org/records/24540877",
+              "record_id": "24540877",
+              "doi": "10.5281/zenodo.24540877",
+              "version": "2026-11-25",
+              "utc": "2026-11-25 18:40 UTC"
+            },
+            "hexagon": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://hexagonmath.org/2611.00520v2",
+              "id": "2611.00520",
+              "version": "v2",
+              "utc": ""
+            },
+            "palomar": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "utc": ""
+            }
+          },
+          "version_slug": "mv2",
+          "authors": [
+            {
+              "name": "Dave Goel",
+              "orcid": "0009-0008-7568-1943",
+              "handle": "davegoel"
+            }
+          ],
+          "pdf_sha256": "4260c0dfa2943cdad0e8ab5137e4559a22a53289ed7507fa79f8f6c15ed6c9cb",
+          "pdf_bytes": 1780175,
+          "proofs": {
+            "has_proofs": false
+          }
+        },
+        {
+          "orig_version": "v2.30",
+          "version": "MV1",
+          "earliest_utc": "2026-10-23 19:31 UTC",
+          "earliest_utc_iso": "2026-10-23T19:31:20Z",
+          "earliest_source": "Zenodo",
+          "date": "2026-10-23",
+          "pdf_url": "https://zenodo.org/records/23603238/files/Goel_flow_reconfiguration_one_modulus_and_Cereceda_conjecture.pdf",
+          "lean4": false,
+          "lean4_status": "none",
+          "lean4_url": "",
+          "note": "",
+          "zenodo_record_id": "23603238",
+          "zenodo_url": "https://zenodo.org/records/23603238",
+          "github_tag": "",
+          "github_tag_url": "",
+          "hexagon_status": "LIVE",
+          "palomar_id": "",
+          "platforms": {
+            "mathfolio": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://mathpreprints.org/MCJXD.JRTLT/mv1/",
+              "utc": "2027-01-01 05:28 UTC",
+              "has_pdf": true
+            },
+            "github": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "tag": "",
+              "utc": ""
+            },
+            "zenodo": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://zenodo.org/records/23603238",
+              "record_id": "23603238",
+              "doi": "10.5281/zenodo.23603238",
+              "version": "2.30",
+              "utc": "2026-10-23 19:31 UTC"
+            },
+            "hexagon": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://hexagonmath.org/2611.00520v1",
+              "id": "2611.00520",
+              "version": "v1",
+              "utc": ""
+            },
+            "palomar": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "utc": ""
+            }
+          },
+          "version_slug": "mv1",
+          "authors": [
+            {
+              "name": "Dave Goel",
+              "orcid": "0009-0008-7568-1943",
+              "handle": "davegoel"
+            }
+          ],
+          "pdf_sha256": "2f3888b7f2a2846f10ff825774909fe52c582db271eddd7188d1d6569f9420e1",
+          "pdf_bytes": 1732299,
+          "proofs": {
+            "has_proofs": false
+          }
+        }
+      ],
+      "mirrors": {
+        "master": {
+          "version": "MV3",
+          "url": "https://mathfolio.org/MCJXD.JRTLT",
+          "status": "Master",
+          "pdf_url": "https://mathpreprints.org/MCJXD.JRTLT/v3.pdf"
+        },
+        "zenodo": {
+          "version": "MV3",
+          "doi": "10.5281/zenodo.23603237",
+          "record_id": "24602792",
+          "url": "https://doi.org/10.5281/zenodo.23603237",
+          "status": "Live (MV3)"
+        },
+        "github": {
+          "repo": "david44hello/paper_cereceda-2007-conjecture-bipartite-2-degenerate",
+          "version": "",
+          "tag": "",
+          "url": "https://github.com/david44hello/paper_cereceda-2007-conjecture-bipartite-2-degenerate",
+          "status": "Live ()"
+        },
+        "hexagon": {
+          "id": "2611.00520",
+          "version": "MV3",
+          "url": "https://hexagonmath.org/2611.00520",
+          "status": "Live (MV3)"
+        },
+        "palomar": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "arxiv": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "lean4": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "summary": "",
+          "url": ""
+        },
+        "lean": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "url": ""
+        }
+      }
+    },
+    {
       "master_id": "QCFTK.DEZDN",
       "user": "davegoel",
       "lifecycle_state": "ACTIVE",
@@ -209857,8 +210589,8 @@
               "handle": "davegoel"
             }
           ],
-          "pdf_sha256": "cfeec39ef545ad37eb252baf073a97d2d62c68610ee15dafac15df9c790d4fce",
-          "pdf_bytes": 559433,
+          "pdf_sha256": "1f33774f82f8279d772a541516384283651360d8aa72d707176653dd1d03573e",
+          "pdf_bytes": 578280,
           "proofs": {
             "has_proofs": false
           }
@@ -209870,7 +210602,7 @@
           "earliest_utc_iso": "2026-10-28T21:28:09Z",
           "earliest_source": "Zenodo",
           "date": "2026-10-28",
-          "pdf_url": "",
+          "pdf_url": "https://zenodo.org/records/23716623/files/Goel_Lee_conjecture_order_chain_diameters.pdf",
           "lean4": false,
           "lean4_status": "none",
           "lean4_url": "",
@@ -209887,7 +210619,7 @@
               "status": "LIVE",
               "url": "https://mathpreprints.org/QCFTK.DEZDN/mv2/",
               "utc": "2026-12-21 23:22 UTC",
-              "has_pdf": false
+              "has_pdf": true
             },
             "github": {
               "present": false,
@@ -209929,8 +210661,8 @@
               "handle": "davegoel"
             }
           ],
-          "pdf_sha256": "",
-          "pdf_bytes": 0,
+          "pdf_sha256": "b3d411c4cce40060e3cac3ccb7e2f4c06795b98ca14f60448f0d054bb0007169",
+          "pdf_bytes": 577218,
           "proofs": {
             "has_proofs": false
           }
@@ -209942,7 +210674,7 @@
           "earliest_utc_iso": "2026-10-23T17:55:51Z",
           "earliest_source": "Zenodo",
           "date": "2026-10-23",
-          "pdf_url": "",
+          "pdf_url": "https://zenodo.org/records/23351399/files/Goel_Lee_conjecture_order_chain_diameters.pdf",
           "lean4": false,
           "lean4_status": "none",
           "lean4_url": "",
@@ -209959,7 +210691,7 @@
               "status": "LIVE",
               "url": "https://mathpreprints.org/QCFTK.DEZDN/mv1/",
               "utc": "2026-12-21 23:22 UTC",
-              "has_pdf": false
+              "has_pdf": true
             },
             "github": {
               "present": true,
@@ -210001,8 +210733,8 @@
               "handle": "davegoel"
             }
           ],
-          "pdf_sha256": "",
-          "pdf_bytes": 0,
+          "pdf_sha256": "1d2d77255e0f64aa1a10adccf3165bf2a5e5ab0d1759d71cb2a32d84abd2ff80",
+          "pdf_bytes": 521298,
           "proofs": {
             "has_proofs": false
           }
