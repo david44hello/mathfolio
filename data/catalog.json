@@ -1,7 +1,7 @@
 {
   "site_name": "MathPreprints",
   "domain": "mathpreprints.org",
-  "generated_utc": "2027-01-01T02:46:16Z",
+  "generated_utc": "2027-01-01T03:02:57Z",
   "users": [
     {
       "username": "davegoel",
@@ -9,7 +9,7 @@
       "orcid": "0009-0008-7568-1943",
       "affiliation": "Independent",
       "hosting_mode": "hosted",
-      "paper_count": 733,
+      "paper_count": 734,
       "profile_path": "/u/davegoel/",
       "scholar_url": "https://scholar.google.com/citations?user=9O2t-MoAAAAJ",
       "arxiv_url": "https://arxiv.org/a/goel_d_2.html",
@@ -37,8 +37,173 @@
       "external_works": []
     }
   ],
-  "paper_count": 733,
+  "paper_count": 734,
   "papers": [
+    {
+      "master_id": "QRTVB.WBLZM",
+      "user": "davegoel",
+      "lifecycle_state": "ACTIVE",
+      "author": "Dave Goel",
+      "authors": [
+        {
+          "name": "Dave Goel",
+          "orcid": "0009-0008-7568-1943",
+          "handle": "davegoel"
+        }
+      ],
+      "orcid": "0009-0008-7568-1943",
+      "title": "Divisible-Degree Cases of Carlsson's (1986) Rank Conjecture Hold",
+      "abstract": "Let p be an odd prime, h ≥ 4, and E = (ℤ/p)^h act freely on a connected nonempty finite E-CW complex X with ordinary cohomology M = H*(X; k) (k = F̄_p). Carlsson's (1986) rank conjecture predicts dim_k M ≥ 2^h without dimension, Poincaré duality, or trivial-action hypotheses. Under ordinary Borel vanishing d_2 = ⋯ = d_n = 0 (n ≥ 1 odd), put d_0 = (n + 1)/2, D_n = p d_0, U = (M^n)^E, P_y(u) = π(d_(n+1) y)(u_1^p, …, u_h^p), r = ht(P_y : y ∈ U), let 𝒵 be the locus of y ∈ U with H*(M, m_y) ≠ 0, and assume bipartite cyclic norm bounds b_j ≤ A in one parity and b_j ≤ B in the other (1 ≤ A ≤ B). Prior higher-codimension Chow obstructions required p ∤ d_0 for every codimension k ≥ 3 (confining p | d_0 results to b_j ≤ 2, A = 1, width ≤ 5n, or mod-p single-parity prefixes), required height r − c − 2s ≥ 2k + 1, and in unrestricted-width bipartite bounds for A ≥ 2 required p ∤ d_0. We break these barriers via three techniques and four advances: (1) by universal incidence vector-bundle Chow descent, vector-bundle homotopy invariance on 𝒳 ⊂ ℙ^(h−1)_k × W^(1/p) proves CH^(k_0)(ℙ(V)_K)/D_n ≅ CH^(k_0)(Ω_0)/D_n for every linear W ⊆ U (codimension c), every K-subspace V ⊆ K^h (codimension s), every odd n ≥ 1 (all p | d_0, including pure powers d_0 = p^ν), and every k_0 ≥ 1 at the sharp halved threshold r − c − s ≥ k_0 + 1, with explicit examples proving sharpness of both r − c ≥ k_0 + 1 and linearity of W; for nonlinear Z ⊆ U with p | d_0 and r − c − s ≥ k_0 + 1, crystalline Weak Lefschetz yields the same isomorphism when σ_sing := codim Sing(Q_y = 0) ≥ 2(k_0 + s) + 1, while Frobenius derivations prove p^2 | deg(Y_0) for every singular-locus cycle without smoothness; (2) by automatic linearity of top syzygy components, every component Z ⊆ 𝒵 (c < r) at c_max(A) = min(A, ⌊(A + 5)/2⌋) (A ≥ 3) or uniform c = ⌊(B + 3)/2⌋, B − 1, or B (B ≥ 3) is unconditionally linear, extending top bipartite syzygy (c_0 = c_max(A)) and uniform (c = B, ⌊(B + 3)/2⌋) Carlsson rank theorems (for codim_U 𝒵 ≥ c_0, r ≥ max(…, h − 3)) into p | d_0 at halved Chow height budgets under explicit degree bounds and mild (2p(p + 1))-coprimality or v_p(d_0) ≥ O(A^2) (resp. O(B^2)) side-conditions; (3) on linear...",
+      "category": "Mathematics",
+      "discipline": "Mathematics",
+      "latest_version": "MV1",
+      "version_count": 1,
+      "first_date": "2027-01-01T02:39:20Z",
+      "latest_date": "2027-01-01T02:39:20Z",
+      "published_date": "2027-01-01",
+      "pdf_url": "https://mathpreprints.org/QRTVB.WBLZM/v1.pdf",
+      "versions": [
+        {
+          "orig_version": "v1",
+          "version": "MV1",
+          "earliest_utc": "2027-01-01 02:39 UTC",
+          "earliest_utc_iso": "2027-01-01T02:39:20Z",
+          "earliest_source": "GitHub",
+          "date": "2027-01-01",
+          "pdf_url": "https://mathpreprints.org/QRTVB.WBLZM/v1.pdf",
+          "lean4": false,
+          "lean4_status": "none",
+          "lean4_url": "",
+          "note": "",
+          "zenodo_record_id": "25856625",
+          "zenodo_url": "https://zenodo.org/records/25856625",
+          "github_tag": "v1",
+          "github_tag_url": "https://github.com/david44hello/paper_carlsson_rank_conjecture_linear_chow/tree/v1",
+          "hexagon_status": "NONE",
+          "palomar_id": "",
+          "platforms": {
+            "mathfolio": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://mathpreprints.org/QRTVB.WBLZM/mv1/",
+              "utc": "2027-01-01 03:02 UTC",
+              "has_pdf": true
+            },
+            "github": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://github.com/david44hello/paper_carlsson_rank_conjecture_linear_chow/tree/v1",
+              "tag": "v1",
+              "utc": "2027-01-01 02:39 UTC"
+            },
+            "zenodo": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://zenodo.org/records/25856625",
+              "record_id": "25856625",
+              "doi": "10.5281/zenodo.25856625",
+              "version": "v1",
+              "utc": "2027-01-01 03:00 UTC"
+            },
+            "hexagon": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "version": "",
+              "utc": ""
+            },
+            "palomar": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "utc": ""
+            }
+          },
+          "version_slug": "mv1",
+          "authors": [
+            {
+              "name": "Dave Goel",
+              "orcid": "0009-0008-7568-1943",
+              "handle": "davegoel"
+            }
+          ],
+          "pdf_sha256": "dd8de7c9a6dafbe73ba5ab1ca45c807808fe50de7fd1fdfee5206989364f7b8d",
+          "pdf_bytes": 632337,
+          "proofs": {
+            "has_proofs": true,
+            "sha256sums_url": "https://mathpreprints.org/QRTVB.WBLZM/proofs/v1/SHA256SUMS.txt",
+            "tsr_url": "https://mathpreprints.org/QRTVB.WBLZM/proofs/v1/carlsson_rank_conjecture_linear_chow_v1.pdf.tsr",
+            "tsr_sums_url": "https://mathpreprints.org/QRTVB.WBLZM/proofs/v1/SHA256SUMS.txt.tsr",
+            "ots_url": "https://mathpreprints.org/QRTVB.WBLZM/proofs/v1/carlsson_rank_conjecture_linear_chow_v1.pdf.ots",
+            "ots_sums_url": "https://mathpreprints.org/QRTVB.WBLZM/proofs/v1/SHA256SUMS.txt.ots",
+            "proof_doc_url": "https://mathpreprints.org/QRTVB.WBLZM/proofs/v1/TIMESTAMP_PROOF.md",
+            "github_timestamps_url": "https://github.com/david44hello/paper_carlsson_rank_conjecture_linear_chow/tree/main/timestamps/v1",
+            "files": [
+              "SHA256SUMS.txt",
+              "SHA256SUMS.txt.ots",
+              "SHA256SUMS.txt.tsr",
+              "TIMESTAMP_PROOF.md",
+              "TIMESTAMP_PROOF.txt",
+              "carlsson_rank_conjecture_linear_chow_v1.pdf.ots",
+              "carlsson_rank_conjecture_linear_chow_v1.pdf.tsr"
+            ]
+          }
+        }
+      ],
+      "mirrors": {
+        "master": {
+          "version": "MV1",
+          "url": "https://mathfolio.org/QRTVB.WBLZM",
+          "status": "Master",
+          "pdf_url": "https://mathpreprints.org/QRTVB.WBLZM/v1.pdf"
+        },
+        "zenodo": {
+          "version": "MV1",
+          "doi": "10.5281/zenodo.25856624",
+          "record_id": "25856625",
+          "url": "https://doi.org/10.5281/zenodo.25856624",
+          "status": "Live (MV1)"
+        },
+        "github": {
+          "repo": "david44hello/paper_carlsson_rank_conjecture_linear_chow",
+          "version": "MV1",
+          "tag": "v1",
+          "url": "https://github.com/david44hello/paper_carlsson_rank_conjecture_linear_chow",
+          "status": "Live (MV1)"
+        },
+        "hexagon": {
+          "id": "",
+          "version": "",
+          "url": "",
+          "status": "Not on Hexagon"
+        },
+        "palomar": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "arxiv": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "lean4": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "summary": "",
+          "url": ""
+        },
+        "lean": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "url": ""
+        }
+      }
+    },
     {
       "master_id": "CZFLK.SFFDX",
       "user": "davegoel",
@@ -5031,7 +5196,7 @@
           "earliest_utc_iso": "2026-12-31T04:40:21Z",
           "earliest_source": "GitHub",
           "date": "2026-12-31",
-          "pdf_url": "https://mathpreprints.org/KFHJW.RJZTK/v1.pdf",
+          "pdf_url": "https://zenodo.org/records/25821089/files/marked_lengths_anosov_rigidity_v1.pdf",
           "lean4": false,
           "lean4_status": "none",
           "lean4_url": "",
@@ -93982,7 +94147,7 @@
           "zenodo_url": "https://zenodo.org/records/25679946",
           "github_tag": "v4",
           "github_tag_url": "https://github.com/david44hello/paper_farrell-jones-surgery-injectivity-away-from-two/tree/v4",
-          "hexagon_status": "QUEUED",
+          "hexagon_status": "MODERATION",
           "palomar_id": "",
           "platforms": {
             "mathfolio": {
@@ -94010,7 +94175,7 @@
             },
             "hexagon": {
               "present": false,
-              "status": "QUEUED",
+              "status": "MODERATION",
               "url": "https://hexagonmath.org/2612.04025",
               "id": "2612.04025",
               "version": "",
