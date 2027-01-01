@@ -1,7 +1,7 @@
 {
   "site_name": "MathPreprints",
   "domain": "mathpreprints.org",
-  "generated_utc": "2027-01-01T15:06:22Z",
+  "generated_utc": "2027-01-01T15:16:13Z",
   "users": [
     {
       "username": "davegoel",
@@ -9,7 +9,7 @@
       "orcid": "0009-0008-7568-1943",
       "affiliation": "Independent",
       "hosting_mode": "hosted",
-      "paper_count": 765,
+      "paper_count": 767,
       "profile_path": "/u/davegoel/",
       "scholar_url": "https://scholar.google.com/citations?user=9O2t-MoAAAAJ",
       "arxiv_url": "https://arxiv.org/a/goel_d_2.html",
@@ -37,8 +37,338 @@
       "external_works": []
     }
   ],
-  "paper_count": 765,
+  "paper_count": 767,
   "papers": [
+    {
+      "master_id": "ZBDXQ.WFVNP",
+      "user": "davegoel",
+      "lifecycle_state": "ACTIVE",
+      "author": "Dave Goel",
+      "authors": [
+        {
+          "name": "Dave Goel",
+          "orcid": "0009-0008-7568-1943",
+          "handle": "davegoel"
+        }
+      ],
+      "orcid": "0009-0008-7568-1943",
+      "title": "Constant-Degree and Large-Prime Cases of Carlsson's (1986) Rank Conjecture Hold",
+      "abstract": "Let p ≥ 3 be an odd prime, h ≥ 4, and E = (ℤ/p)^h act freely on a connected nonempty finite E-CW complex X with ordinary mod-p cohomology M = H*(X; k) over the algebraic closure k of 𝔽_p. Carlsson's (1986) rank conjecture predicts dim_k M ≥ 2^h without dimension, Poincaré duality, or trivial-action hypotheses. Across earlier higher-codimension Chow-obstruction results at odd transgression degrees n = 2d₀ − 1 ≥ 1, every degree threshold for arbitrary generic homology rank a ≥ 1 grew at least linearly in the cyclic norm rank B = b_max(M) (from n ≥ 2p^(B−1) + 1 down to n ≥ 2.89 B), while every root-confinement obstruction stopped at n ≥ 3 and the trivial-norm collapse required p ≥ 2^h − 1. We break both barriers by introducing three self-contained mechanisms: (1) dual-bundle Segre generating duality and lacunary hook-Schur Pringsheim confinement for globally generated rank-t₁ dual pairs (F, G = F^∨(δ)) on ℙ^m_k (m ≥ t₁), establishing universal Segre–Chern caps and t₁-independent complex-root confinement |z₀| < R(m/t₁) δ with R(α) → 1 as α → ∞, together with exact minimal-dimension elimination of all odd n ≥ 3 for t₁ = 1, 2, 3 and dual sharpness at t₁ = 4, m = 4 and in codimension t₁ for every even t₁ ≥ 2; (2) ambient-restriction Chow decoupling, restricting L₀ ≅ ℙ^(t₁) ⊆ M₀ ≅ ℙ^m ⊆ ℙ(V₀) ∖ Z_drop to deliver m-th order Segre positivity at zero extra dim W₀ = t₁ + 1 cost in both single-stage and singular multi-stage nonlinear towers—slashing the degree threshold for all a ≥ 1, all B ≥ 1, and all p | d₀ to O(1) (n ≥ 11 for m ≥ t₁, n ≥ 7 for m ≥ 2t₁, n ≥ 5 for m ≥ (5/2)t₁, and all odd n ≥ 3 for m ≥ 5t₁ under the subspace, ker_E, and rank-drop codimension hypotheses)—alongside a rank-floor codimension barrier eliminating scalar-factor-divisible norm matrices at all odd n ≥ 1 whenever the restricted transgression height is at least 2; and (3) parity-Euler total-norm-rank collapse, using χ(M) = 0 and T(M; u) ≤ ⌊(2^h − 2)/p⌋ to prove H*(M, m_y) = 0 whenever P_y|_(V₀) ≢ 0 for p ≥ 2^(h−1) (yielding unconditional c₁(X) ≥ r₁(X) at n = 1 with zero hypotheses on X), to eliminate components of codimension 2 ≤ c < r_eff at all n ≥ 1 and c = 1 at all n ≥ 3 with zero rank-drop...",
+      "category": "Mathematics",
+      "discipline": "Mathematics",
+      "latest_version": "MV1",
+      "version_count": 1,
+      "first_date": "2027-01-01T15:12:21Z",
+      "latest_date": "2027-01-01T15:12:21Z",
+      "published_date": "2027-01-01",
+      "pdf_url": "https://mathpreprints.org/ZBDXQ.WFVNP/v1.pdf",
+      "versions": [
+        {
+          "orig_version": "v1",
+          "version": "MV1",
+          "earliest_utc": "2027-01-01 15:12 UTC",
+          "earliest_utc_iso": "2027-01-01T15:12:21Z",
+          "earliest_source": "GitHub",
+          "date": "2027-01-01",
+          "pdf_url": "https://mathpreprints.org/ZBDXQ.WFVNP/v1.pdf",
+          "lean4": false,
+          "lean4_status": "none",
+          "lean4_url": "",
+          "note": "",
+          "zenodo_record_id": "25869366",
+          "zenodo_url": "https://zenodo.org/records/25869366",
+          "github_tag": "v1",
+          "github_tag_url": "https://github.com/david44hello/paper_carlsson_const_deg_large_p/tree/v1",
+          "hexagon_status": "NONE",
+          "palomar_id": "",
+          "platforms": {
+            "mathfolio": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://mathpreprints.org/ZBDXQ.WFVNP/mv1/",
+              "utc": "2027-01-01 15:15 UTC",
+              "has_pdf": true
+            },
+            "github": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://github.com/david44hello/paper_carlsson_const_deg_large_p/tree/v1",
+              "tag": "v1",
+              "utc": "2027-01-01 15:12 UTC"
+            },
+            "zenodo": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://zenodo.org/records/25869366",
+              "record_id": "25869366",
+              "doi": "10.5281/zenodo.25869366",
+              "version": "v1",
+              "utc": "2027-01-01 15:15 UTC"
+            },
+            "hexagon": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "version": "",
+              "utc": ""
+            },
+            "palomar": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "utc": ""
+            }
+          },
+          "version_slug": "mv1",
+          "authors": [
+            {
+              "name": "Dave Goel",
+              "orcid": "0009-0008-7568-1943",
+              "handle": "davegoel"
+            }
+          ],
+          "pdf_sha256": "e067ffc93670ab66b4fb556a7c2fc0a06e23274f798e08d488497985466704f7",
+          "pdf_bytes": 653511,
+          "proofs": {
+            "has_proofs": true,
+            "sha256sums_url": "https://mathpreprints.org/ZBDXQ.WFVNP/proofs/v1/SHA256SUMS.txt",
+            "tsr_url": "https://mathpreprints.org/ZBDXQ.WFVNP/proofs/v1/carlsson_const_deg_large_p_v1.pdf.tsr",
+            "tsr_sums_url": "https://mathpreprints.org/ZBDXQ.WFVNP/proofs/v1/SHA256SUMS.txt.tsr",
+            "ots_url": "https://mathpreprints.org/ZBDXQ.WFVNP/proofs/v1/carlsson_const_deg_large_p_v1.pdf.ots",
+            "ots_sums_url": "https://mathpreprints.org/ZBDXQ.WFVNP/proofs/v1/SHA256SUMS.txt.ots",
+            "proof_doc_url": "https://mathpreprints.org/ZBDXQ.WFVNP/proofs/v1/TIMESTAMP_PROOF.md",
+            "github_timestamps_url": "https://github.com/david44hello/paper_carlsson_const_deg_large_p/tree/main/timestamps/v1",
+            "files": [
+              "SHA256SUMS.txt",
+              "SHA256SUMS.txt.ots",
+              "SHA256SUMS.txt.tsr",
+              "TIMESTAMP_PROOF.md",
+              "TIMESTAMP_PROOF.txt",
+              "carlsson_const_deg_large_p_v1.pdf.ots",
+              "carlsson_const_deg_large_p_v1.pdf.tsr"
+            ]
+          }
+        }
+      ],
+      "mirrors": {
+        "master": {
+          "version": "MV1",
+          "url": "https://mathfolio.org/ZBDXQ.WFVNP",
+          "status": "Master",
+          "pdf_url": "https://mathpreprints.org/ZBDXQ.WFVNP/v1.pdf"
+        },
+        "zenodo": {
+          "version": "MV1",
+          "doi": "10.5281/zenodo.25869365",
+          "record_id": "25869366",
+          "url": "https://doi.org/10.5281/zenodo.25869365",
+          "status": "Live (MV1)"
+        },
+        "github": {
+          "repo": "david44hello/paper_carlsson_const_deg_large_p",
+          "version": "MV1",
+          "tag": "v1",
+          "url": "https://github.com/david44hello/paper_carlsson_const_deg_large_p",
+          "status": "Live (MV1)"
+        },
+        "hexagon": {
+          "id": "",
+          "version": "",
+          "url": "",
+          "status": "Not on Hexagon"
+        },
+        "palomar": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "arxiv": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "lean4": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "summary": "",
+          "url": ""
+        },
+        "lean": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "url": ""
+        }
+      }
+    },
+    {
+      "master_id": "MVKGK.PCFWG",
+      "user": "davegoel",
+      "lifecycle_state": "ACTIVE",
+      "author": "Dave Goel",
+      "authors": [
+        {
+          "name": "Dave Goel",
+          "orcid": "0009-0008-7568-1943",
+          "handle": "davegoel"
+        }
+      ],
+      "orcid": "0009-0008-7568-1943",
+      "title": "Multilinear Polynomial Ergodic Averages and Hilbert Transforms Converge Pointwise for Smooth Observables on Hyperbolic Classical and Quantum Tori",
+      "abstract": "We introduce lacunary spectral peeling, a purely Fourier-analytic and algebraic framework—requiring no covariant filtrations, no Markov partitions, and no martingale structure—that establishes pointwise multiple ergodic theorems, simultaneous all-degree polynomial Uniform Wiener–Wintner theorems, universal return-times theorems, multilinear ergodic Hilbert transforms, and polynomial Carleson operators on both classical tori 𝕋^d and noncommutative quantum tori M_Θ = L^∞(𝕋_Θ^d, τ). For commuting nonsingular hyperbolic matrices B₁, …, B_k ∈ M_d(ℤ) and integer-valued polynomials P₁, …, P_k ∈ ℚ[n] (deg P_j ≥ 1) forming a spectrally separated tuple, this covers: (i) any hyperbolic toral automorphism A ∈ GL_d(ℤ) (such as Arnold's cat map) along arbitrary admissible polynomials (deg(P_i − P_j) ≥ 1); (ii) Furstenberg's endomorphisms ×m₁, …, ×m_k on 𝕋 with pairwise distinct |m_j| ≥ 2 along P_j(n) = n or spectrally separated polynomial orbits; (iii) spectrally separated Katok–Spatzier commuting hyperbolic ℤ^r-actions on 𝕋^d; and (iv) hyperbolic quantum cat maps α_A (A ∈ SL₂(ℤ)) and spectrally separated commuting hyperbolic symplectic automorphisms in Sp_(2g)(ℤ) on M_Θ. The proof combines a companion-matrix determinant lower bound forcing universal Hadamard norm-lacunarity above a logarithmic frequency horizon N₀(ξ) = O(log(M + 2)), dimension-free B_p-Sidon Schatten-2p concentration on M_Θ via Kaplansky subadditivity alone, and a quartic-logarithmic horizon H(ξ) ≍ (log(M + 16))^4 paired with binary-tree chaining. On 𝕋^d, we prove simultaneous all-degree polynomial Uniform Wiener–Wintner convergence on the Wiener algebra A_W(𝕋^d) (with O(N^(-1/2) log N) rate on trigonometric polynomials), upgraded for linear orbits P_j(n) = c_j n to all f₁, …, f_k ∈ L^∞(𝕋^d) and universal L¹ return times; for arbitrary kernels |K(n)| ≤ C_K / |n| and every arity k ≥ 1, we prove pointwise convergence, finite L¹ r-variation (r > 2), and all-degree polynomial Carleson convergence of centered multilinear singular integrals on the Log-Log Wiener space A_(log log)(𝕋^d) (containing H^s(𝕋^d) for all s > d/2), yielding uncentered k-linear ergodic Hilbert transforms for odd kernels in the two-sided...",
+      "category": "Mathematics",
+      "discipline": "Mathematics",
+      "latest_version": "MV1",
+      "version_count": 1,
+      "first_date": "2027-01-01T15:06:53Z",
+      "latest_date": "2027-01-01T15:06:53Z",
+      "published_date": "2027-01-01",
+      "pdf_url": "https://mathpreprints.org/MVKGK.PCFWG/v1.pdf",
+      "versions": [
+        {
+          "orig_version": "v1",
+          "version": "MV1",
+          "earliest_utc": "2027-01-01 15:06 UTC",
+          "earliest_utc_iso": "2027-01-01T15:06:53Z",
+          "earliest_source": "GitHub",
+          "date": "2027-01-01",
+          "pdf_url": "https://mathpreprints.org/MVKGK.PCFWG/v1.pdf",
+          "lean4": false,
+          "lean4_status": "none",
+          "lean4_url": "",
+          "note": "",
+          "zenodo_record_id": "25869239",
+          "zenodo_url": "https://zenodo.org/records/25869239",
+          "github_tag": "v1",
+          "github_tag_url": "https://github.com/david44hello/paper_lacunary_spectral_peeling_tori/tree/v1",
+          "hexagon_status": "NONE",
+          "palomar_id": "",
+          "platforms": {
+            "mathfolio": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://mathpreprints.org/MVKGK.PCFWG/mv1/",
+              "utc": "2027-01-01 15:15 UTC",
+              "has_pdf": true
+            },
+            "github": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://github.com/david44hello/paper_lacunary_spectral_peeling_tori/tree/v1",
+              "tag": "v1",
+              "utc": "2027-01-01 15:06 UTC"
+            },
+            "zenodo": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://zenodo.org/records/25869239",
+              "record_id": "25869239",
+              "doi": "10.5281/zenodo.25869239",
+              "version": "v1",
+              "utc": "2027-01-01 15:10 UTC"
+            },
+            "hexagon": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "version": "",
+              "utc": ""
+            },
+            "palomar": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "utc": ""
+            }
+          },
+          "version_slug": "mv1",
+          "authors": [
+            {
+              "name": "Dave Goel",
+              "orcid": "0009-0008-7568-1943",
+              "handle": "davegoel"
+            }
+          ],
+          "pdf_sha256": "c9ea7b3521f3b42035f8869581ff5dc829de0a3f83d17127667fb4b5817d7838",
+          "pdf_bytes": 670167,
+          "proofs": {
+            "has_proofs": true,
+            "sha256sums_url": "https://mathpreprints.org/MVKGK.PCFWG/proofs/v1/SHA256SUMS.txt",
+            "tsr_url": "https://mathpreprints.org/MVKGK.PCFWG/proofs/v1/lacunary_spectral_peeling_tori_v1.pdf.tsr",
+            "tsr_sums_url": "https://mathpreprints.org/MVKGK.PCFWG/proofs/v1/SHA256SUMS.txt.tsr",
+            "ots_url": "https://mathpreprints.org/MVKGK.PCFWG/proofs/v1/lacunary_spectral_peeling_tori_v1.pdf.ots",
+            "ots_sums_url": "https://mathpreprints.org/MVKGK.PCFWG/proofs/v1/SHA256SUMS.txt.ots",
+            "proof_doc_url": "https://mathpreprints.org/MVKGK.PCFWG/proofs/v1/TIMESTAMP_PROOF.md",
+            "github_timestamps_url": "https://github.com/david44hello/paper_lacunary_spectral_peeling_tori/tree/main/timestamps/v1",
+            "files": [
+              "SHA256SUMS.txt",
+              "SHA256SUMS.txt.ots",
+              "SHA256SUMS.txt.tsr",
+              "TIMESTAMP_PROOF.md",
+              "TIMESTAMP_PROOF.txt",
+              "lacunary_spectral_peeling_tori_v1.pdf.ots",
+              "lacunary_spectral_peeling_tori_v1.pdf.tsr"
+            ]
+          }
+        }
+      ],
+      "mirrors": {
+        "master": {
+          "version": "MV1",
+          "url": "https://mathfolio.org/MVKGK.PCFWG",
+          "status": "Master",
+          "pdf_url": "https://mathpreprints.org/MVKGK.PCFWG/v1.pdf"
+        },
+        "zenodo": {
+          "version": "MV1",
+          "doi": "10.5281/zenodo.25869238",
+          "record_id": "25869239",
+          "url": "https://doi.org/10.5281/zenodo.25869238",
+          "status": "Live (MV1)"
+        },
+        "github": {
+          "repo": "david44hello/paper_lacunary_spectral_peeling_tori",
+          "version": "MV1",
+          "tag": "v1",
+          "url": "https://github.com/david44hello/paper_lacunary_spectral_peeling_tori",
+          "status": "Live (MV1)"
+        },
+        "hexagon": {
+          "id": "",
+          "version": "",
+          "url": "",
+          "status": "Not on Hexagon"
+        },
+        "palomar": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "arxiv": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "lean4": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "summary": "",
+          "url": ""
+        },
+        "lean": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "url": ""
+        }
+      }
+    },
     {
       "master_id": "SNMNM.JGMXK",
       "user": "davegoel",

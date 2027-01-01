@@ -9,7 +9,7 @@ Only 32-byte SHA-256 hashes left the author's workstation to obtain these proofs
 - **Proof Package Generated:** `2027-01-01 13:40:13 UTC`
 - **Manifest (`SHA256SUMS.txt`) SHA-256:** `8f447b093dbdaf89fb5a3292f530940484ed4dff6cd5157c65d844bf4412ea9d`
 - **RFC 3161 Trusted Timestamp (Instant UTC):** **VERIFIED — 2027-01-01 13:40:07 UTC** (signed by DigiCert, serial `0x41B30C699BDCD2B6AFAA18C1AC6E352A`; verified locally with OpenSSL against system CA root bundle)
-- **OpenTimestamps (Bitcoin Blockchain):** **Pending Bitcoin confirmation — submitted 2027-01-01 13:40 UTC** (4 public Bitcoin calendar(s) committed; Bitcoin block inclusion typically completes in 1–2 hours; not yet Bitcoin-confirmed)
+- **OpenTimestamps (Bitcoin Blockchain):** **Confirmed in Bitcoin block #982624 at 2027-01-01 14:16:56 UTC** (block hash `000000000000000000008879bb59ce3002808e481a5322e62e658adf309cffe6`; cryptographically verified merkle root)
 
 ## Certified Files & Exact SHA-256 Fingerprints
 | File | Size (bytes) | SHA-256 |
@@ -21,8 +21,8 @@ Only 32-byte SHA-256 hashes left the author's workstation to obtain these proofs
 ## Cryptographic Proof Files in This Folder
 - **RFC 3161 (`.tsr`):** `SHA256SUMS.txt.tsr` certifies `SHA256SUMS.txt` (SHA-256 `8f447b093dbdaf89fb5a3292f530940484ed4dff6cd5157c65d844bf4412ea9d`) at **`2027-01-01 13:40:07 UTC`** via DigiCert (`http://timestamp.digicert.com`), status: **VERIFIED**.
 - **RFC 3161 (`.tsr`):** `modular_martingale_peeling_v1.pdf.tsr` certifies `modular_martingale_peeling_v1.pdf` (SHA-256 `8f765ee1d58ba07f4d08b1b01a46f11fbd732fd623ebff977bcfb5dcd8292035`) at **`2027-01-01 13:40:07 UTC`** via DigiCert (`http://timestamp.digicert.com`), status: **VERIFIED**.
-- **OpenTimestamps (`.ots`):** `SHA256SUMS.txt.ots` certifies `SHA256SUMS.txt` (SHA-256 `8f447b093dbdaf89fb5a3292f530940484ed4dff6cd5157c65d844bf4412ea9d`) — **Pending Bitcoin confirmation — submitted 2027-01-01 13:40 UTC** (calendars: `https://alice.btc.calendar.opentimestamps.org`, `https://bob.btc.calendar.opentimestamps.org`, `https://btc.calendar.catallaxy.com`, `https://finney.calendar.eternitywall.com`).
-- **OpenTimestamps (`.ots`):** `modular_martingale_peeling_v1.pdf.ots` certifies `modular_martingale_peeling_v1.pdf` (SHA-256 `8f765ee1d58ba07f4d08b1b01a46f11fbd732fd623ebff977bcfb5dcd8292035`) — **Pending Bitcoin confirmation — submitted 2027-01-01 13:40 UTC** (calendars: `https://alice.btc.calendar.opentimestamps.org`, `https://bob.btc.calendar.opentimestamps.org`, `https://btc.calendar.catallaxy.com`, `https://finney.calendar.eternitywall.com`).
+- **OpenTimestamps (`.ots`):** `SHA256SUMS.txt.ots` certifies `SHA256SUMS.txt` (SHA-256 `8f447b093dbdaf89fb5a3292f530940484ed4dff6cd5157c65d844bf4412ea9d`) — **Confirmed in Bitcoin block #982624 at `2027-01-01 14:16:56 UTC`** (block `000000000000000000008879bb59ce3002808e481a5322e62e658adf309cffe6`).
+- **OpenTimestamps (`.ots`):** `modular_martingale_peeling_v1.pdf.ots` certifies `modular_martingale_peeling_v1.pdf` (SHA-256 `8f765ee1d58ba07f4d08b1b01a46f11fbd732fd623ebff977bcfb5dcd8292035`) — **Confirmed in Bitcoin block #982624 at `2027-01-01 14:16:56 UTC`** (block `000000000000000000008879bb59ce3002808e481a5322e62e658adf309cffe6`).
 
 ## Public Links & Third-Party Web Archives
 - **Zenodo:** https://doi.org/10.5281/zenodo.25867500
