@@ -9,7 +9,7 @@ Only 32-byte SHA-256 hashes left the author's workstation to obtain these proofs
 - **Proof Package Generated:** `2026-12-31 23:55:14 UTC`
 - **Manifest (`SHA256SUMS.txt`) SHA-256:** `ad77fe12f93b5a0fb4de2d9b0579d5ceed453da3ab38db2b05b318d480c77906`
 - **RFC 3161 Trusted Timestamp (Instant UTC):** **VERIFIED — 2026-12-31 23:55:08 UTC** (signed by DigiCert, serial `0xFB1604B5C6A067B7622FCE95DF5DF71A`; verified locally with OpenSSL against system CA root bundle)
-- **OpenTimestamps (Bitcoin Blockchain):** **Pending Bitcoin confirmation — submitted 2026-12-31 23:55 UTC** (4 public Bitcoin calendar(s) committed; Bitcoin block inclusion typically completes in 1–2 hours; not yet Bitcoin-confirmed)
+- **OpenTimestamps (Bitcoin Blockchain):** **Confirmed in Bitcoin block #982537 at 2026-12-31 23:59:14 UTC** (block hash `00000000000000000001d90bf4fdfbb4f5daf28f688a65319d37338a49ee927d`; cryptographically verified merkle root)
 
 ## Certified Files & Exact SHA-256 Fingerprints
 | File | Size (bytes) | SHA-256 |
@@ -21,8 +21,8 @@ Only 32-byte SHA-256 hashes left the author's workstation to obtain these proofs
 ## Cryptographic Proof Files in This Folder
 - **RFC 3161 (`.tsr`):** `SHA256SUMS.txt.tsr` certifies `SHA256SUMS.txt` (SHA-256 `ad77fe12f93b5a0fb4de2d9b0579d5ceed453da3ab38db2b05b318d480c77906`) at **`2026-12-31 23:55:08 UTC`** via DigiCert (`http://timestamp.digicert.com`), status: **VERIFIED**.
 - **RFC 3161 (`.tsr`):** `pointwise_gowers_nilpotent_groups_v1.pdf.tsr` certifies `pointwise_gowers_nilpotent_groups_v1.pdf` (SHA-256 `a9e295c02a0092953a859e2332041bb87257e55f68deeda6fad7c24af00d165c`) at **`2026-12-31 23:55:08 UTC`** via DigiCert (`http://timestamp.digicert.com`), status: **VERIFIED**.
-- **OpenTimestamps (`.ots`):** `SHA256SUMS.txt.ots` certifies `SHA256SUMS.txt` (SHA-256 `ad77fe12f93b5a0fb4de2d9b0579d5ceed453da3ab38db2b05b318d480c77906`) — **Pending Bitcoin confirmation — submitted 2026-12-31 23:55 UTC** (calendars: `https://alice.btc.calendar.opentimestamps.org`, `https://bob.btc.calendar.opentimestamps.org`, `https://btc.calendar.catallaxy.com`, `https://finney.calendar.eternitywall.com`).
-- **OpenTimestamps (`.ots`):** `pointwise_gowers_nilpotent_groups_v1.pdf.ots` certifies `pointwise_gowers_nilpotent_groups_v1.pdf` (SHA-256 `a9e295c02a0092953a859e2332041bb87257e55f68deeda6fad7c24af00d165c`) — **Pending Bitcoin confirmation — submitted 2026-12-31 23:55 UTC** (calendars: `https://alice.btc.calendar.opentimestamps.org`, `https://bob.btc.calendar.opentimestamps.org`, `https://btc.calendar.catallaxy.com`, `https://finney.calendar.eternitywall.com`).
+- **OpenTimestamps (`.ots`):** `SHA256SUMS.txt.ots` certifies `SHA256SUMS.txt` (SHA-256 `ad77fe12f93b5a0fb4de2d9b0579d5ceed453da3ab38db2b05b318d480c77906`) — **Confirmed in Bitcoin block #982537 at `2026-12-31 23:59:14 UTC`** (block `00000000000000000001d90bf4fdfbb4f5daf28f688a65319d37338a49ee927d`).
+- **OpenTimestamps (`.ots`):** `pointwise_gowers_nilpotent_groups_v1.pdf.ots` certifies `pointwise_gowers_nilpotent_groups_v1.pdf` (SHA-256 `a9e295c02a0092953a859e2332041bb87257e55f68deeda6fad7c24af00d165c`) — **Confirmed in Bitcoin block #982537 at `2026-12-31 23:59:14 UTC`** (block `00000000000000000001d90bf4fdfbb4f5daf28f688a65319d37338a49ee927d`).
 
 ## Public Links & Third-Party Web Archives
 - **Zenodo:** https://doi.org/10.5281/zenodo.25853258
