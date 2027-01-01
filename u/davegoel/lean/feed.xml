@@ -6,7 +6,7 @@
     <atom:link href="https://mathpreprints.org/u/davegoel/lean/feed.xml" rel="self" type="application/rss+xml" />
     <description>Verified Lean 4 proof announcements and notes by Dave Goel on MathPreprints.</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 01 Jan 2027 07:48:43 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 07:51:10 +0000</lastBuildDate>
     <item>
       <title>Lean 4 Proof, Given Explicit Inputs: Grazing Collisions Give 3D Soft-Potential Gases Uniform Entropy Production Without Chaos</title>
       <link>https://mathpreprints.org/u/davegoel/lean/soft-potential-boltzmann-landau-entropy-production-lean4/</link>
@@ -18,6 +18,19 @@
       <category>landau-equation</category>
       <category>pde</category>
       <category>statistical-mechanics</category>
+      <category>lean4</category>
+    </item>
+    <item>
+      <title>Lean 4 Proof, Given Cited Results: Boltzmann's H-Theorem Holds with Equality for Villani's (1998) H-Solutions</title>
+      <link>https://mathpreprints.org/u/davegoel/lean/boltzmann-h-theorem-equality-villani-h-solutions-lean4/</link>
+      <guid isPermaLink="true">https://mathpreprints.org/u/davegoel/lean/boltzmann-h-theorem-equality-villani-h-solutions-lean4/</guid>
+      <pubDate>Fri, 01 Jan 2027 00:00:00 +0000</pubDate>
+      <description>Given six cited theorems (Lu–Mouhot, Heydecker, Xu, Fournier–Hauray, Tabary, and Goel's radial mass-conservation preprint) for four results, Lean 4 proves all 22 main theorems and corollaries (18 unconditionally) of Dave Goel's Boltzmann H-theorem and Kac particle-system paper, checked across five distinct kernel implementations with statements compared by lake comparator.</description>
+      <category>kinetic-theory</category>
+      <category>boltzmann-equation</category>
+      <category>landau-equation</category>
+      <category>kac-program</category>
+      <category>pde</category>
       <category>lean4</category>
     </item>
     <item>
