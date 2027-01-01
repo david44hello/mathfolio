@@ -1,7 +1,7 @@
 {
   "site_name": "MathPreprints",
   "domain": "mathpreprints.org",
-  "generated_utc": "2027-01-01T12:11:02Z",
+  "generated_utc": "2027-01-01T12:46:22Z",
   "users": [
     {
       "username": "davegoel",
@@ -1372,17 +1372,105 @@
         }
       ],
       "orcid": "0009-0008-7568-1943",
-      "title": "In Negative Curvature, the Marked Length Spectrum Forces Finitely Many Diffeomorphism Types and Hölder Precompactness Without Curvature Bounds",
-      "abstract": "Burns and Katok conjectured in 1985 that the marked length spectrum determines a closed negatively curved manifold up to isometry. Let N be a closed negatively curved manifold of dimension n ≥ 2, and consider all closed negatively curved manifolds M with the marked length spectrum of N, with no bound assumed on their curvature. We prove that for every ε > 0 these manifolds fall into finitely many classes such that any two manifolds in one class admit a (1+ε)-bi-Lipschitz diffeomorphism respecting the marking; in particular, there are only finitely many diffeomorphism types of such M, which appears to be new in dimension four. Moreover, in harmonic coordinates on balls of a fixed radius ρ > 0 depending only on N (smaller than half the shortest closed geodesic, so they embed in M), the metrics of all such M are uniformly bounded in C^(0,γ) for an exponent γ > 0 depending only on N, the set of these manifolds is precompact in C^(0,γ') for every γ'<γ, and on every coordinate ball of radius r contained in the ball of radius ρ/2 about the centre of the chart the scale-invariant integrals r²⁻ⁿ∫|Ric| dvol and r²⁻ⁿ∫|∂ g|² dvol are bounded by Cr^γ and Cr^(2γ), respectively. If in addition n ≥ 4 and a lower curvature bound sec_M ≥ −κ is imposed, then only finitely many such M exist up to isometry, even though their sectional curvatures may approach zero. All constants remain uniform when the metric on N varies in a C²-compact set (and a C³-compact set for the Hölder bounds). The proofs establish that pointed equivariant Gromov–Hausdorff limits of the universal covers contain no flat strips, that visual angles in every M decay exponentially in the Gromov product and are bounded by a power of the visual angles in N, and that at small scales the Busemann functions on the universal cover of M are uniformly almost affine with a power rate. The Burns–Katok conjecture itself remains open for n ≥ 4. This work was done with the assistance of AI tools under the author's supervision and steer; the author takes full responsibility for all contents.",
+      "title": "The Burns–Katok (1985) Conjecture Holds for an Open Dense Set of Metrics, and Up to Finite Ambiguity for All",
+      "abstract": "Burns and Katok conjectured in 1985 that the marked length spectrum, which lists the lengths of the closed geodesics together with their free homotopy classes, determines a closed negatively curved manifold up to isometry. We prove that it always leaves only finitely many possibilities. For every closed negatively curved manifold N of any dimension there are, up to isometry, only finitely many closed negatively curved manifolds M with the marked length spectrum of N. Nothing is assumed about the curvature of M except its sign. So the marked lengths bound the curvature of M and all its derivatives. The number of these manifolds stays bounded when the metric of N varies in a compact set of negatively curved metrics. We also prove that on every closed manifold of dimension at least three the conjecture holds for an open dense set of negatively curved metrics, where D'Ambrosio had a residual set, and that the metrics for which it fails have infinite codimension, without the generic conditions in D'Ambrosio's theorem. The proofs begin with bounds that need no curvature assumption: in harmonic coordinates on balls of a fixed radius the metrics of all such M are bounded in a Hölder norm, and they fall into finitely many classes of almost isometric manifolds. The main new step shows that long and narrow strips that are almost flat are exponentially rare, uniformly for all M. It is a count of areas in the space of geodesics of N. For open density we count all limits of such manifolds M, which may be singular. The conjecture itself remains open in dimension at least four for the remaining metrics. Lean source link (when available): https://github.com/david44hello/paper_mls_finiteness_holder_bounds/tree/main/lean This work was done with the assistance of AI tools under the author's supervision and steer; the author takes full responsibility for all contents.",
       "category": "Mathematics",
       "discipline": "Mathematics",
-      "latest_version": "MV1",
-      "version_count": 1,
+      "latest_version": "MV2",
+      "version_count": 2,
       "first_date": "2027-01-01T07:16:49Z",
-      "latest_date": "2027-01-01T07:16:49Z",
+      "latest_date": "2027-01-01T12:41:54Z",
       "published_date": "2027-01-01",
-      "pdf_url": "https://mathpreprints.org/SKGXW.HWHFF/v1.pdf",
+      "pdf_url": "https://mathpreprints.org/SKGXW.HWHFF/v2.pdf",
       "versions": [
+        {
+          "orig_version": "v2",
+          "version": "MV2",
+          "earliest_utc": "2027-01-01 12:41 UTC",
+          "earliest_utc_iso": "2027-01-01T12:41:54Z",
+          "earliest_source": "GitHub",
+          "date": "2027-01-01",
+          "pdf_url": "https://mathpreprints.org/SKGXW.HWHFF/v2.pdf",
+          "lean4": false,
+          "lean4_status": "none",
+          "lean4_url": "",
+          "note": "",
+          "zenodo_record_id": "25866287",
+          "zenodo_url": "https://zenodo.org/records/25866287",
+          "github_tag": "v2",
+          "github_tag_url": "https://github.com/david44hello/paper_mls_finiteness_holder_bounds/tree/v2",
+          "hexagon_status": "NONE",
+          "palomar_id": "",
+          "platforms": {
+            "mathfolio": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://mathpreprints.org/SKGXW.HWHFF/mv2/",
+              "utc": "2027-01-01 12:45 UTC",
+              "has_pdf": true
+            },
+            "github": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://github.com/david44hello/paper_mls_finiteness_holder_bounds/tree/v2",
+              "tag": "v2",
+              "utc": "2027-01-01 12:41 UTC"
+            },
+            "zenodo": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://zenodo.org/records/25866287",
+              "record_id": "25866287",
+              "doi": "10.5281/zenodo.25866287",
+              "version": "v2",
+              "utc": "2027-01-01 12:45 UTC"
+            },
+            "hexagon": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "version": "",
+              "utc": ""
+            },
+            "palomar": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "utc": ""
+            }
+          },
+          "version_slug": "mv2",
+          "authors": [
+            {
+              "name": "Dave Goel",
+              "orcid": "0009-0008-7568-1943",
+              "handle": "davegoel"
+            }
+          ],
+          "pdf_sha256": "02c8d34b2b82984b7d9e934cf8c2ba509ed770b93b6b1e0b8bf10dadaa0f342b",
+          "pdf_bytes": 876914,
+          "proofs": {
+            "has_proofs": true,
+            "sha256sums_url": "https://mathpreprints.org/SKGXW.HWHFF/proofs/v2/SHA256SUMS.txt",
+            "tsr_url": "https://mathpreprints.org/SKGXW.HWHFF/proofs/v2/mls_finiteness_holder_bounds_v2.pdf.tsr",
+            "tsr_sums_url": "https://mathpreprints.org/SKGXW.HWHFF/proofs/v2/SHA256SUMS.txt.tsr",
+            "ots_url": "https://mathpreprints.org/SKGXW.HWHFF/proofs/v2/mls_finiteness_holder_bounds_v2.pdf.ots",
+            "ots_sums_url": "https://mathpreprints.org/SKGXW.HWHFF/proofs/v2/SHA256SUMS.txt.ots",
+            "proof_doc_url": "https://mathpreprints.org/SKGXW.HWHFF/proofs/v2/TIMESTAMP_PROOF.md",
+            "github_timestamps_url": "https://github.com/david44hello/paper_mls_finiteness_holder_bounds/tree/main/timestamps/v2",
+            "files": [
+              "SHA256SUMS.txt",
+              "SHA256SUMS.txt.ots",
+              "SHA256SUMS.txt.tsr",
+              "TIMESTAMP_PROOF.md",
+              "TIMESTAMP_PROOF.txt",
+              "mls_finiteness_holder_bounds_v2.pdf.ots",
+              "mls_finiteness_holder_bounds_v2.pdf.tsr"
+            ]
+          }
+        },
         {
           "orig_version": "v1",
           "version": "MV1",
@@ -1474,24 +1562,24 @@
       ],
       "mirrors": {
         "master": {
-          "version": "MV1",
+          "version": "MV2",
           "url": "https://mathfolio.org/SKGXW.HWHFF",
           "status": "Master",
-          "pdf_url": "https://mathpreprints.org/SKGXW.HWHFF/v1.pdf"
+          "pdf_url": "https://mathpreprints.org/SKGXW.HWHFF/v2.pdf"
         },
         "zenodo": {
-          "version": "MV1",
+          "version": "MV2",
           "doi": "10.5281/zenodo.25859672",
-          "record_id": "25859673",
+          "record_id": "25866287",
           "url": "https://doi.org/10.5281/zenodo.25859672",
-          "status": "Live (MV1)"
+          "status": "Live (MV2)"
         },
         "github": {
           "repo": "david44hello/paper_mls_finiteness_holder_bounds",
-          "version": "MV1",
-          "tag": "v1",
+          "version": "MV2",
+          "tag": "v2",
           "url": "https://github.com/david44hello/paper_mls_finiteness_holder_bounds",
-          "status": "Live (MV1)"
+          "status": "Live (MV2)"
         },
         "hexagon": {
           "id": "",
