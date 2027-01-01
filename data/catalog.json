@@ -1,7 +1,7 @@
 {
   "site_name": "MathPreprints",
   "domain": "mathpreprints.org",
-  "generated_utc": "2027-01-01T11:31:21Z",
+  "generated_utc": "2027-01-01T12:11:02Z",
   "users": [
     {
       "username": "davegoel",
@@ -9,7 +9,7 @@
       "orcid": "0009-0008-7568-1943",
       "affiliation": "Independent",
       "hosting_mode": "hosted",
-      "paper_count": 749,
+      "paper_count": 750,
       "profile_path": "/u/davegoel/",
       "scholar_url": "https://scholar.google.com/citations?user=9O2t-MoAAAAJ",
       "arxiv_url": "https://arxiv.org/a/goel_d_2.html",
@@ -37,8 +37,173 @@
       "external_works": []
     }
   ],
-  "paper_count": 749,
+  "paper_count": 750,
   "papers": [
+    {
+      "master_id": "MJVQD.TZTKS",
+      "user": "davegoel",
+      "lifecycle_state": "ACTIVE",
+      "author": "Dave Goel",
+      "authors": [
+        {
+          "name": "Dave Goel",
+          "orcid": "0009-0008-7568-1943",
+          "handle": "davegoel"
+        }
+      ],
+      "orcid": "0009-0008-7568-1943",
+      "title": "Complex Periodic Orbits in a Nonalgebraic Birkhoff Billiard Band Would Hit Almost Every Wall Point over Every Phase Arc",
+      "abstract": "Suppose that a strictly convex planar billiard table with real analytic boundary of positive curvature is not algebraic, and that it still has an open band of chords on which the billiard map is an analytic translation and the impacts trace the boundary regularly. Whether such a table exists is an open form of Birkhoff's question. We follow its orbits to complex phases, up to the height where the joint continuation of the impacts in phase and rotation stops. Assume that the continued boundary germs have the plane as universal cover, and take a rational rotation of finite height. We prove that below this height the complex orbits hit the wall again and again. Take any wall label outside one set of logarithmic capacity zero, any arc of phases, and any two impacts that are one or two steps apart in the period. Then at least one of the two visits this label infinitely often over this arc as the phase approaches the edge. The weighted visits of the two together have an explicit lower rate that requires no growth condition on the continued wall. For each such label and each single impact, the weighted visits over a full period of phases have total weight asymptotic to half the mean absolute imaginary part of the lifted label. Tested against fixed continuous functions, they are distributed over the phases like this absolute imaginary part. All but a vanishing fraction of this weight persists when the rotation and the label vary in explicit shrinking complex disks. Almost nowhere on the upper edge does a chord line have an angular limit. At nonreal rotations, for every type of cover, the height is continuous, and it is Hölder continuous of exponent one half near every point of an open dense set. This work was done with the assistance of AI tools under the author's supervision and steer; the author takes full responsibility for all contents.",
+      "category": "Mathematics",
+      "discipline": "Mathematics",
+      "latest_version": "MV1",
+      "version_count": 1,
+      "first_date": "2027-01-01T12:06:52Z",
+      "latest_date": "2027-01-01T12:06:52Z",
+      "published_date": "2027-01-01",
+      "pdf_url": "https://mathpreprints.org/MJVQD.TZTKS/v1.pdf",
+      "versions": [
+        {
+          "orig_version": "v1",
+          "version": "MV1",
+          "earliest_utc": "2027-01-01 12:06 UTC",
+          "earliest_utc_iso": "2027-01-01T12:06:52Z",
+          "earliest_source": "GitHub",
+          "date": "2027-01-01",
+          "pdf_url": "https://mathpreprints.org/MJVQD.TZTKS/v1.pdf",
+          "lean4": false,
+          "lean4_status": "none",
+          "lean4_url": "",
+          "note": "",
+          "zenodo_record_id": "25865334",
+          "zenodo_url": "https://zenodo.org/records/25865334",
+          "github_tag": "v1",
+          "github_tag_url": "https://github.com/david44hello/paper_billiard_edge_visits/tree/v1",
+          "hexagon_status": "NONE",
+          "palomar_id": "",
+          "platforms": {
+            "mathfolio": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://mathpreprints.org/MJVQD.TZTKS/mv1/",
+              "utc": "2027-01-01 12:10 UTC",
+              "has_pdf": true
+            },
+            "github": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://github.com/david44hello/paper_billiard_edge_visits/tree/v1",
+              "tag": "v1",
+              "utc": "2027-01-01 12:06 UTC"
+            },
+            "zenodo": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://zenodo.org/records/25865334",
+              "record_id": "25865334",
+              "doi": "10.5281/zenodo.25865334",
+              "version": "v1",
+              "utc": "2027-01-01 12:10 UTC"
+            },
+            "hexagon": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "version": "",
+              "utc": ""
+            },
+            "palomar": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "utc": ""
+            }
+          },
+          "version_slug": "mv1",
+          "authors": [
+            {
+              "name": "Dave Goel",
+              "orcid": "0009-0008-7568-1943",
+              "handle": "davegoel"
+            }
+          ],
+          "pdf_sha256": "66c59399b952a72b75bdb42cc0537f9a54876bee8862a32e74fa8127e6396659",
+          "pdf_bytes": 681546,
+          "proofs": {
+            "has_proofs": true,
+            "sha256sums_url": "https://mathpreprints.org/MJVQD.TZTKS/proofs/v1/SHA256SUMS.txt",
+            "tsr_url": "https://mathpreprints.org/MJVQD.TZTKS/proofs/v1/billiard_edge_visits_v1.pdf.tsr",
+            "tsr_sums_url": "https://mathpreprints.org/MJVQD.TZTKS/proofs/v1/SHA256SUMS.txt.tsr",
+            "ots_url": "https://mathpreprints.org/MJVQD.TZTKS/proofs/v1/billiard_edge_visits_v1.pdf.ots",
+            "ots_sums_url": "https://mathpreprints.org/MJVQD.TZTKS/proofs/v1/SHA256SUMS.txt.ots",
+            "proof_doc_url": "https://mathpreprints.org/MJVQD.TZTKS/proofs/v1/TIMESTAMP_PROOF.md",
+            "github_timestamps_url": "https://github.com/david44hello/paper_billiard_edge_visits/tree/main/timestamps/v1",
+            "files": [
+              "SHA256SUMS.txt",
+              "SHA256SUMS.txt.ots",
+              "SHA256SUMS.txt.tsr",
+              "TIMESTAMP_PROOF.md",
+              "TIMESTAMP_PROOF.txt",
+              "billiard_edge_visits_v1.pdf.ots",
+              "billiard_edge_visits_v1.pdf.tsr"
+            ]
+          }
+        }
+      ],
+      "mirrors": {
+        "master": {
+          "version": "MV1",
+          "url": "https://mathfolio.org/MJVQD.TZTKS",
+          "status": "Master",
+          "pdf_url": "https://mathpreprints.org/MJVQD.TZTKS/v1.pdf"
+        },
+        "zenodo": {
+          "version": "MV1",
+          "doi": "10.5281/zenodo.25865333",
+          "record_id": "25865334",
+          "url": "https://doi.org/10.5281/zenodo.25865333",
+          "status": "Live (MV1)"
+        },
+        "github": {
+          "repo": "david44hello/paper_billiard_edge_visits",
+          "version": "MV1",
+          "tag": "v1",
+          "url": "https://github.com/david44hello/paper_billiard_edge_visits",
+          "status": "Live (MV1)"
+        },
+        "hexagon": {
+          "id": "",
+          "version": "",
+          "url": "",
+          "status": "Not on Hexagon"
+        },
+        "palomar": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "arxiv": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "lean4": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "summary": "",
+          "url": ""
+        },
+        "lean": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "url": ""
+        }
+      }
+    },
     {
       "master_id": "MQRRQ.TKWSX",
       "user": "davegoel",
@@ -9871,7 +10036,7 @@
           "earliest_utc_iso": "2026-12-30T22:45:25Z",
           "earliest_source": "GitHub",
           "date": "2026-12-30",
-          "pdf_url": "https://mathpreprints.org/RPJWZ.MCQTS/v1.pdf",
+          "pdf_url": "https://zenodo.org/records/25811169/files/sign_fields_multiple_ergodic_averages_v1.pdf",
           "lean4": false,
           "lean4_status": "none",
           "lean4_url": "",
