@@ -9,7 +9,7 @@ Only 32-byte SHA-256 hashes left the author's workstation to obtain these proofs
 - **Proof Package Generated:** `2027-01-01 15:10:12 UTC`
 - **Manifest (`SHA256SUMS.txt`) SHA-256:** `c13c8463223caae7b2b73dd40f082e8a398284ec875683e5f52e2bddbe125f42`
 - **RFC 3161 Trusted Timestamp (Instant UTC):** **VERIFIED — 2027-01-01 15:10:06 UTC** (signed by DigiCert, serial `0xE07E2DB9579C093D120AB3ACF0057D74`; verified locally with OpenSSL against system CA root bundle)
-- **OpenTimestamps (Bitcoin Blockchain):** **Pending Bitcoin confirmation — submitted 2027-01-01 15:10 UTC** (4 public Bitcoin calendar(s) committed; Bitcoin block inclusion typically completes in 1–2 hours; not yet Bitcoin-confirmed)
+- **OpenTimestamps (Bitcoin Blockchain):** **Confirmed in Bitcoin block #982635 at 2027-01-01 15:38:45 UTC** (block hash `00000000000000000001d953978e01b95d47f07a2bdf37d60184d2ac930dcf24`; cryptographically verified merkle root)
 
 ## Certified Files & Exact SHA-256 Fingerprints
 | File | Size (bytes) | SHA-256 |
@@ -21,8 +21,8 @@ Only 32-byte SHA-256 hashes left the author's workstation to obtain these proofs
 ## Cryptographic Proof Files in This Folder
 - **RFC 3161 (`.tsr`):** `SHA256SUMS.txt.tsr` certifies `SHA256SUMS.txt` (SHA-256 `c13c8463223caae7b2b73dd40f082e8a398284ec875683e5f52e2bddbe125f42`) at **`2027-01-01 15:10:06 UTC`** via DigiCert (`http://timestamp.digicert.com`), status: **VERIFIED**.
 - **RFC 3161 (`.tsr`):** `lacunary_spectral_peeling_tori_v1.pdf.tsr` certifies `lacunary_spectral_peeling_tori_v1.pdf` (SHA-256 `c9ea7b3521f3b42035f8869581ff5dc829de0a3f83d17127667fb4b5817d7838`) at **`2027-01-01 15:10:06 UTC`** via DigiCert (`http://timestamp.digicert.com`), status: **VERIFIED**.
-- **OpenTimestamps (`.ots`):** `SHA256SUMS.txt.ots` certifies `SHA256SUMS.txt` (SHA-256 `c13c8463223caae7b2b73dd40f082e8a398284ec875683e5f52e2bddbe125f42`) — **Pending Bitcoin confirmation — submitted 2027-01-01 15:10 UTC** (calendars: `https://alice.btc.calendar.opentimestamps.org`, `https://bob.btc.calendar.opentimestamps.org`, `https://btc.calendar.catallaxy.com`, `https://finney.calendar.eternitywall.com`).
-- **OpenTimestamps (`.ots`):** `lacunary_spectral_peeling_tori_v1.pdf.ots` certifies `lacunary_spectral_peeling_tori_v1.pdf` (SHA-256 `c9ea7b3521f3b42035f8869581ff5dc829de0a3f83d17127667fb4b5817d7838`) — **Pending Bitcoin confirmation — submitted 2027-01-01 15:10 UTC** (calendars: `https://alice.btc.calendar.opentimestamps.org`, `https://bob.btc.calendar.opentimestamps.org`, `https://btc.calendar.catallaxy.com`, `https://finney.calendar.eternitywall.com`).
+- **OpenTimestamps (`.ots`):** `SHA256SUMS.txt.ots` certifies `SHA256SUMS.txt` (SHA-256 `c13c8463223caae7b2b73dd40f082e8a398284ec875683e5f52e2bddbe125f42`) — **Confirmed in Bitcoin block #982635 at `2027-01-01 15:38:45 UTC`** (block `00000000000000000001d953978e01b95d47f07a2bdf37d60184d2ac930dcf24`).
+- **OpenTimestamps (`.ots`):** `lacunary_spectral_peeling_tori_v1.pdf.ots` certifies `lacunary_spectral_peeling_tori_v1.pdf` (SHA-256 `c9ea7b3521f3b42035f8869581ff5dc829de0a3f83d17127667fb4b5817d7838`) — **Confirmed in Bitcoin block #982635 at `2027-01-01 15:38:45 UTC`** (block `00000000000000000001d953978e01b95d47f07a2bdf37d60184d2ac930dcf24`).
 
 ## Public Links & Third-Party Web Archives
 - **Zenodo:** https://doi.org/10.5281/zenodo.25869239

@@ -9,7 +9,7 @@ Only 32-byte SHA-256 hashes left the author's workstation to obtain these proofs
 - **Proof Package Generated:** `2027-01-01 15:00:13 UTC`
 - **Manifest (`SHA256SUMS.txt`) SHA-256:** `ae97093b776860ddc3f625841591ed63e8d48c2bec707670f4cd037bdc6c9142`
 - **RFC 3161 Trusted Timestamp (Instant UTC):** **VERIFIED — 2027-01-01 15:00:07 UTC** (signed by DigiCert, serial `0x20B1EC809CE1AE71C6FAE837BD20FD87`; verified locally with OpenSSL against system CA root bundle)
-- **OpenTimestamps (Bitcoin Blockchain):** **Pending Bitcoin confirmation — submitted 2027-01-01 15:00 UTC** (4 public Bitcoin calendar(s) committed; Bitcoin block inclusion typically completes in 1–2 hours; not yet Bitcoin-confirmed)
+- **OpenTimestamps (Bitcoin Blockchain):** **Confirmed in Bitcoin block #982633 at 2027-01-01 15:12:09 UTC** (block hash `00000000000000000000804cdb695756afbe63e487f72f9ec6ea3758b6013608`; cryptographically verified merkle root)
 
 ## Certified Files & Exact SHA-256 Fingerprints
 | File | Size (bytes) | SHA-256 |
@@ -21,8 +21,8 @@ Only 32-byte SHA-256 hashes left the author's workstation to obtain these proofs
 ## Cryptographic Proof Files in This Folder
 - **RFC 3161 (`.tsr`):** `SHA256SUMS.txt.tsr` certifies `SHA256SUMS.txt` (SHA-256 `ae97093b776860ddc3f625841591ed63e8d48c2bec707670f4cd037bdc6c9142`) at **`2027-01-01 15:00:07 UTC`** via DigiCert (`http://timestamp.digicert.com`), status: **VERIFIED**.
 - **RFC 3161 (`.tsr`):** `billiard_singular_impacts_v1.pdf.tsr` certifies `billiard_singular_impacts_v1.pdf` (SHA-256 `d6071035947cc1fb258d63bddbfc03f930aecb72e81607335ba9e344ecca77a0`) at **`2027-01-01 15:00:07 UTC`** via DigiCert (`http://timestamp.digicert.com`), status: **VERIFIED**.
-- **OpenTimestamps (`.ots`):** `SHA256SUMS.txt.ots` certifies `SHA256SUMS.txt` (SHA-256 `ae97093b776860ddc3f625841591ed63e8d48c2bec707670f4cd037bdc6c9142`) — **Pending Bitcoin confirmation — submitted 2027-01-01 15:00 UTC** (calendars: `https://alice.btc.calendar.opentimestamps.org`, `https://bob.btc.calendar.opentimestamps.org`, `https://btc.calendar.catallaxy.com`, `https://finney.calendar.eternitywall.com`).
-- **OpenTimestamps (`.ots`):** `billiard_singular_impacts_v1.pdf.ots` certifies `billiard_singular_impacts_v1.pdf` (SHA-256 `d6071035947cc1fb258d63bddbfc03f930aecb72e81607335ba9e344ecca77a0`) — **Pending Bitcoin confirmation — submitted 2027-01-01 15:00 UTC** (calendars: `https://alice.btc.calendar.opentimestamps.org`, `https://bob.btc.calendar.opentimestamps.org`, `https://btc.calendar.catallaxy.com`, `https://finney.calendar.eternitywall.com`).
+- **OpenTimestamps (`.ots`):** `SHA256SUMS.txt.ots` certifies `SHA256SUMS.txt` (SHA-256 `ae97093b776860ddc3f625841591ed63e8d48c2bec707670f4cd037bdc6c9142`) — **Confirmed in Bitcoin block #982633 at `2027-01-01 15:12:09 UTC`** (block `00000000000000000000804cdb695756afbe63e487f72f9ec6ea3758b6013608`).
+- **OpenTimestamps (`.ots`):** `billiard_singular_impacts_v1.pdf.ots` certifies `billiard_singular_impacts_v1.pdf` (SHA-256 `d6071035947cc1fb258d63bddbfc03f930aecb72e81607335ba9e344ecca77a0`) — **Confirmed in Bitcoin block #982633 at `2027-01-01 15:12:09 UTC`** (block `00000000000000000000804cdb695756afbe63e487f72f9ec6ea3758b6013608`).
 
 ## Public Links & Third-Party Web Archives
 - **Zenodo:** https://doi.org/10.5281/zenodo.25868797

@@ -11,7 +11,7 @@ Timestamp Status at a Glance
 - Proof Package Generated: 2027-01-01 14:45:13 UTC
 - Manifest (SHA256SUMS.txt) SHA-256: 9aee8e3280092729efcdda7373f874ea8c449a2c5da90fb09c08fad845bf4562
 - RFC 3161 Trusted Timestamp (Instant UTC): VERIFIED — 2027-01-01 14:45:07 UTC (signed by DigiCert, serial 0xC65EB3888C191DE5754243A7BF397802; verified locally with OpenSSL against system CA root bundle)
-- OpenTimestamps (Bitcoin Blockchain): Pending Bitcoin confirmation — submitted 2027-01-01 14:45 UTC (4 public Bitcoin calendar(s) committed; Bitcoin block inclusion typically completes in 1–2 hours; not yet Bitcoin-confirmed)
+- OpenTimestamps (Bitcoin Blockchain): Confirmed in Bitcoin block #982629 at 2027-01-01 14:52:23 UTC (block hash 000000000000000000004baeccb30943e2746a4a2c7299e21526bfd0f10ae36a; cryptographically verified merkle root)
 
 Certified Files & Exact SHA-256 Fingerprints
 --------------------------------------------
@@ -24,8 +24,8 @@ Cryptographic Proof Files in This Folder
 ----------------------------------------
 - RFC 3161 (.tsr): SHA256SUMS.txt.tsr certifies SHA256SUMS.txt (SHA-256 9aee8e3280092729efcdda7373f874ea8c449a2c5da90fb09c08fad845bf4562) at 2027-01-01 14:45:07 UTC via DigiCert (http://timestamp.digicert.com), status: VERIFIED.
 - RFC 3161 (.tsr): spectral_tower_heights_v1.pdf.tsr certifies spectral_tower_heights_v1.pdf (SHA-256 f7e6cbc349c69984af310d6642ba3a67c48d53945459b757159662b93f85b00e) at 2027-01-01 14:45:07 UTC via DigiCert (http://timestamp.digicert.com), status: VERIFIED.
-- OpenTimestamps (.ots): SHA256SUMS.txt.ots certifies SHA256SUMS.txt (SHA-256 9aee8e3280092729efcdda7373f874ea8c449a2c5da90fb09c08fad845bf4562) — Pending Bitcoin confirmation — submitted 2027-01-01 14:45 UTC (calendars: https://alice.btc.calendar.opentimestamps.org, https://bob.btc.calendar.opentimestamps.org, https://btc.calendar.catallaxy.com, https://finney.calendar.eternitywall.com).
-- OpenTimestamps (.ots): spectral_tower_heights_v1.pdf.ots certifies spectral_tower_heights_v1.pdf (SHA-256 f7e6cbc349c69984af310d6642ba3a67c48d53945459b757159662b93f85b00e) — Pending Bitcoin confirmation — submitted 2027-01-01 14:45 UTC (calendars: https://alice.btc.calendar.opentimestamps.org, https://bob.btc.calendar.opentimestamps.org, https://btc.calendar.catallaxy.com, https://finney.calendar.eternitywall.com).
+- OpenTimestamps (.ots): SHA256SUMS.txt.ots certifies SHA256SUMS.txt (SHA-256 9aee8e3280092729efcdda7373f874ea8c449a2c5da90fb09c08fad845bf4562) — Confirmed in Bitcoin block #982629 at 2027-01-01 14:52:23 UTC (block 000000000000000000004baeccb30943e2746a4a2c7299e21526bfd0f10ae36a).
+- OpenTimestamps (.ots): spectral_tower_heights_v1.pdf.ots certifies spectral_tower_heights_v1.pdf (SHA-256 f7e6cbc349c69984af310d6642ba3a67c48d53945459b757159662b93f85b00e) — Confirmed in Bitcoin block #982629 at 2027-01-01 14:52:23 UTC (block 000000000000000000004baeccb30943e2746a4a2c7299e21526bfd0f10ae36a).
 
 Public Links & Third-Party Web Archives
 ---------------------------------------

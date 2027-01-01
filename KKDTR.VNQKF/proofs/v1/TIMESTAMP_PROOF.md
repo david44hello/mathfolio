@@ -9,7 +9,7 @@ Only 32-byte SHA-256 hashes left the author's workstation to obtain these proofs
 - **Proof Package Generated:** `2027-01-01 14:20:13 UTC`
 - **Manifest (`SHA256SUMS.txt`) SHA-256:** `1d41dbf8a7210aea667a37e3deb0a7160ef236190e165bc6707ee5df1311917f`
 - **RFC 3161 Trusted Timestamp (Instant UTC):** **VERIFIED — 2027-01-01 14:20:07 UTC** (signed by DigiCert, serial `0xE4C90FCE118704D5F787C1BB0FDB1910`; verified locally with OpenSSL against system CA root bundle)
-- **OpenTimestamps (Bitcoin Blockchain):** **Pending Bitcoin confirmation — submitted 2027-01-01 14:20 UTC** (4 public Bitcoin calendar(s) committed; Bitcoin block inclusion typically completes in 1–2 hours; not yet Bitcoin-confirmed)
+- **OpenTimestamps (Bitcoin Blockchain):** **Confirmed in Bitcoin block #982626 at 2027-01-01 14:37:31 UTC** (block hash `00000000000000000000c07aac4648dd7ab725e00936aaf9e87f93583322ea63`; cryptographically verified merkle root)
 
 ## Certified Files & Exact SHA-256 Fingerprints
 | File | Size (bytes) | SHA-256 |
@@ -21,8 +21,8 @@ Only 32-byte SHA-256 hashes left the author's workstation to obtain these proofs
 ## Cryptographic Proof Files in This Folder
 - **RFC 3161 (`.tsr`):** `SHA256SUMS.txt.tsr` certifies `SHA256SUMS.txt` (SHA-256 `1d41dbf8a7210aea667a37e3deb0a7160ef236190e165bc6707ee5df1311917f`) at **`2027-01-01 14:20:07 UTC`** via DigiCert (`http://timestamp.digicert.com`), status: **VERIFIED**.
 - **RFC 3161 (`.tsr`):** `multilinear_ergodic_singular_integrals_v1.pdf.tsr` certifies `multilinear_ergodic_singular_integrals_v1.pdf` (SHA-256 `4de3d54fb31fee14b2b6337bb217dc61d41325935cd3822b08ef56b7685ad0b4`) at **`2027-01-01 14:20:07 UTC`** via DigiCert (`http://timestamp.digicert.com`), status: **VERIFIED**.
-- **OpenTimestamps (`.ots`):** `SHA256SUMS.txt.ots` certifies `SHA256SUMS.txt` (SHA-256 `1d41dbf8a7210aea667a37e3deb0a7160ef236190e165bc6707ee5df1311917f`) — **Pending Bitcoin confirmation — submitted 2027-01-01 14:20 UTC** (calendars: `https://alice.btc.calendar.opentimestamps.org`, `https://bob.btc.calendar.opentimestamps.org`, `https://btc.calendar.catallaxy.com`, `https://finney.calendar.eternitywall.com`).
-- **OpenTimestamps (`.ots`):** `multilinear_ergodic_singular_integrals_v1.pdf.ots` certifies `multilinear_ergodic_singular_integrals_v1.pdf` (SHA-256 `4de3d54fb31fee14b2b6337bb217dc61d41325935cd3822b08ef56b7685ad0b4`) — **Pending Bitcoin confirmation — submitted 2027-01-01 14:20 UTC** (calendars: `https://alice.btc.calendar.opentimestamps.org`, `https://bob.btc.calendar.opentimestamps.org`, `https://btc.calendar.catallaxy.com`, `https://finney.calendar.eternitywall.com`).
+- **OpenTimestamps (`.ots`):** `SHA256SUMS.txt.ots` certifies `SHA256SUMS.txt` (SHA-256 `1d41dbf8a7210aea667a37e3deb0a7160ef236190e165bc6707ee5df1311917f`) — **Confirmed in Bitcoin block #982626 at `2027-01-01 14:37:31 UTC`** (block `00000000000000000000c07aac4648dd7ab725e00936aaf9e87f93583322ea63`).
+- **OpenTimestamps (`.ots`):** `multilinear_ergodic_singular_integrals_v1.pdf.ots` certifies `multilinear_ergodic_singular_integrals_v1.pdf` (SHA-256 `4de3d54fb31fee14b2b6337bb217dc61d41325935cd3822b08ef56b7685ad0b4`) — **Confirmed in Bitcoin block #982626 at `2027-01-01 14:37:31 UTC`** (block `00000000000000000000c07aac4648dd7ab725e00936aaf9e87f93583322ea63`).
 
 ## Public Links & Third-Party Web Archives
 - **Zenodo:** https://doi.org/10.5281/zenodo.25868138
