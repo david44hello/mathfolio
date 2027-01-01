@@ -11,7 +11,7 @@ Timestamp Status at a Glance
 - Proof Package Generated: 2027-01-01 09:10:14 UTC
 - Manifest (SHA256SUMS.txt) SHA-256: 8b82c32ade9a4eda0119b7e215a9e020159d1ec4e51ef166746bd89d803b1680
 - RFC 3161 Trusted Timestamp (Instant UTC): VERIFIED — 2027-01-01 09:10:06 UTC (signed by DigiCert, serial 0x6C4045A7ECF1DE5B899F4AAA5609472B; verified locally with OpenSSL against system CA root bundle)
-- OpenTimestamps (Bitcoin Blockchain): Pending Bitcoin confirmation — submitted 2027-01-01 09:10 UTC (4 public Bitcoin calendar(s) committed; Bitcoin block inclusion typically completes in 1–2 hours; not yet Bitcoin-confirmed)
+- OpenTimestamps (Bitcoin Blockchain): Confirmed in Bitcoin block #982605 at 2027-01-01 09:34:01 UTC (block hash 000000000000000000003b1fb95e540d3aec6ce5d178d4c1526bf2cd3f55b15e; cryptographically verified merkle root)
 
 Certified Files & Exact SHA-256 Fingerprints
 --------------------------------------------
@@ -24,8 +24,8 @@ Cryptographic Proof Files in This Folder
 ----------------------------------------
 - RFC 3161 (.tsr): SHA256SUMS.txt.tsr certifies SHA256SUMS.txt (SHA-256 8b82c32ade9a4eda0119b7e215a9e020159d1ec4e51ef166746bd89d803b1680) at 2027-01-01 09:10:06 UTC via DigiCert (http://timestamp.digicert.com), status: VERIFIED.
 - RFC 3161 (.tsr): list_edge_colouring_two_common_colours_v1.pdf.tsr certifies list_edge_colouring_two_common_colours_v1.pdf (SHA-256 7e0a0b206c6a427361121fe8d7b7cbfce068f67f279fb0b7fcbbac73b596b43c) at 2027-01-01 09:10:06 UTC via DigiCert (http://timestamp.digicert.com), status: VERIFIED.
-- OpenTimestamps (.ots): SHA256SUMS.txt.ots certifies SHA256SUMS.txt (SHA-256 8b82c32ade9a4eda0119b7e215a9e020159d1ec4e51ef166746bd89d803b1680) — Pending Bitcoin confirmation — submitted 2027-01-01 09:10 UTC (calendars: https://alice.btc.calendar.opentimestamps.org, https://bob.btc.calendar.opentimestamps.org, https://btc.calendar.catallaxy.com, https://finney.calendar.eternitywall.com).
-- OpenTimestamps (.ots): list_edge_colouring_two_common_colours_v1.pdf.ots certifies list_edge_colouring_two_common_colours_v1.pdf (SHA-256 7e0a0b206c6a427361121fe8d7b7cbfce068f67f279fb0b7fcbbac73b596b43c) — Pending Bitcoin confirmation — submitted 2027-01-01 09:10 UTC (calendars: https://alice.btc.calendar.opentimestamps.org, https://bob.btc.calendar.opentimestamps.org, https://btc.calendar.catallaxy.com, https://finney.calendar.eternitywall.com).
+- OpenTimestamps (.ots): SHA256SUMS.txt.ots certifies SHA256SUMS.txt (SHA-256 8b82c32ade9a4eda0119b7e215a9e020159d1ec4e51ef166746bd89d803b1680) — Confirmed in Bitcoin block #982605 at 2027-01-01 09:34:01 UTC (block 000000000000000000003b1fb95e540d3aec6ce5d178d4c1526bf2cd3f55b15e).
+- OpenTimestamps (.ots): list_edge_colouring_two_common_colours_v1.pdf.ots certifies list_edge_colouring_two_common_colours_v1.pdf (SHA-256 7e0a0b206c6a427361121fe8d7b7cbfce068f67f279fb0b7fcbbac73b596b43c) — Confirmed in Bitcoin block #982605 at 2027-01-01 09:34:01 UTC (block 000000000000000000003b1fb95e540d3aec6ce5d178d4c1526bf2cd3f55b15e).
 
 Public Links & Third-Party Web Archives
 ---------------------------------------

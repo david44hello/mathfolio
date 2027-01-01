@@ -1,7 +1,7 @@
 {
   "site_name": "MathPreprints",
   "domain": "mathpreprints.org",
-  "generated_utc": "2027-01-01T12:46:22Z",
+  "generated_utc": "2027-01-01T13:14:35Z",
   "users": [
     {
       "username": "davegoel",
@@ -1478,7 +1478,7 @@
           "earliest_utc_iso": "2027-01-01T07:16:49Z",
           "earliest_source": "GitHub",
           "date": "2027-01-01",
-          "pdf_url": "https://mathpreprints.org/SKGXW.HWHFF/v1.pdf",
+          "pdf_url": "https://zenodo.org/records/25859673/files/mls_finiteness_holder_bounds_v1.pdf",
           "lean4": false,
           "lean4_status": "none",
           "lean4_url": "",
@@ -4471,15 +4471,15 @@
           "earliest_source": "GitHub",
           "date": "2026-12-31",
           "pdf_url": "https://mathpreprints.org/RBCCS.RQBSD/v1.pdf",
-          "lean4": false,
-          "lean4_status": "none",
-          "lean4_url": "",
+          "lean4": true,
+          "lean4_status": "verified",
+          "lean4_url": "https://github.com/david44hello/paper_coulomb_maxwell_landau_relaxation/tree/main/lean",
           "note": "",
           "zenodo_record_id": "25839863",
           "zenodo_url": "https://zenodo.org/records/25839863",
           "github_tag": "v1",
           "github_tag_url": "https://github.com/david44hello/paper_coulomb_maxwell_landau_relaxation/tree/v1",
-          "hexagon_status": "NONE",
+          "hexagon_status": "QUEUED",
           "palomar_id": "",
           "platforms": {
             "mathfolio": {
@@ -4507,7 +4507,7 @@
             },
             "hexagon": {
               "present": false,
-              "status": "NONE",
+              "status": "QUEUED",
               "url": "",
               "id": "",
               "version": "",
@@ -4590,17 +4590,17 @@
           "status": ""
         },
         "lean4": {
-          "status": "NONE",
-          "verified": false,
-          "label": "",
-          "summary": "",
-          "url": ""
+          "status": "VERIFIED",
+          "verified": true,
+          "label": "Lean 4",
+          "summary": "Lean 4 verified (16 checked statements)",
+          "url": "https://github.com/david44hello/paper_coulomb_maxwell_landau_relaxation/tree/main/lean"
         },
         "lean": {
-          "status": "NONE",
-          "verified": false,
-          "label": "",
-          "url": ""
+          "status": "VERIFIED",
+          "verified": true,
+          "label": "Lean 4 verified (16 checked statements)",
+          "url": "https://github.com/david44hello/paper_coulomb_maxwell_landau_relaxation/tree/main/lean"
         }
       }
     },
@@ -46162,7 +46162,7 @@
           "zenodo_url": "https://zenodo.org/records/25859032",
           "github_tag": "v4",
           "github_tag_url": "https://github.com/david44hello/paper_polya_initial_ranks_high_dimension/tree/v4",
-          "hexagon_status": "MODERATION",
+          "hexagon_status": "LIVE",
           "palomar_id": "",
           "platforms": {
             "mathfolio": {
@@ -46189,12 +46189,12 @@
               "utc": "2027-01-01 06:20 UTC"
             },
             "hexagon": {
-              "present": false,
-              "status": "MODERATION",
+              "present": true,
+              "status": "LIVE",
               "url": "https://hexagonmath.org/2612.09361",
               "id": "2612.09361",
               "version": "",
-              "utc": ""
+              "utc": "2027-01-01 07:50 UTC"
             },
             "palomar": {
               "present": false,
@@ -46522,9 +46522,9 @@
         },
         "hexagon": {
           "id": "2612.09361",
-          "version": "MV3",
+          "version": "MV4",
           "url": "https://hexagonmath.org/2612.09361",
-          "status": "Live (MV3)"
+          "status": "Live (MV4)"
         },
         "palomar": {
           "id": "",
