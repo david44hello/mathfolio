@@ -1,7 +1,7 @@
 {
   "site_name": "MathPreprints",
   "domain": "mathpreprints.org",
-  "generated_utc": "2027-01-01T03:45:44Z",
+  "generated_utc": "2027-01-01T03:52:58Z",
   "users": [
     {
       "username": "davegoel",
@@ -61,7 +61,7 @@
       "first_date": "2027-01-01T03:42:02Z",
       "latest_date": "2027-01-01T03:42:02Z",
       "published_date": "2027-01-01",
-      "pdf_url": "",
+      "pdf_url": "https://mathpreprints.org/QHNPD.CKBFB/v1.pdf",
       "versions": [
         {
           "orig_version": "v1",
@@ -70,7 +70,7 @@
           "earliest_utc_iso": "2027-01-01T03:42:02Z",
           "earliest_source": "GitHub",
           "date": "2027-01-01",
-          "pdf_url": "",
+          "pdf_url": "https://mathpreprints.org/QHNPD.CKBFB/v1.pdf",
           "lean4": false,
           "lean4_status": "none",
           "lean4_url": "",
@@ -87,7 +87,7 @@
               "status": "LIVE",
               "url": "https://mathpreprints.org/QHNPD.CKBFB/mv1/",
               "utc": "2027-01-01 03:45 UTC",
-              "has_pdf": false
+              "has_pdf": true
             },
             "github": {
               "present": true,
@@ -129,8 +129,8 @@
               "handle": "davegoel"
             }
           ],
-          "pdf_sha256": "",
-          "pdf_bytes": 0,
+          "pdf_sha256": "fc86e89309587e51c037c8965752aa3efeffb1a5e49538ebd752433b2e3c7c22",
+          "pdf_bytes": 1044630,
           "proofs": {
             "has_proofs": false
           }
@@ -140,7 +140,8 @@
         "master": {
           "version": "MV1",
           "url": "https://mathfolio.org/QHNPD.CKBFB",
-          "status": "Master"
+          "status": "Master",
+          "pdf_url": "https://mathpreprints.org/QHNPD.CKBFB/v1.pdf"
         },
         "zenodo": {
           "version": "MV1",
@@ -531,16 +532,104 @@
       ],
       "orcid": "0009-0008-7568-1943",
       "title": "The Front Inequality Holds in Hyperbolic Space, Fails in Variable Curvature from Dimension Four",
-      "abstract": "This paper consists of two mathematically independent parts studying sharp Blaschke–Santaló type inequalities and variational mechanisms motivated by the Burns–Katok marked length spectrum rigidity conjecture. In Part I, let S be a closed convex hypersurface in a negatively curved Hadamard manifold of dimension n = d + 1 whose inward unit normals each have d focal times, all reached inside S. We study the integral of a density built from the angular speeds of the front at its focal points, each evaluated at its own focal time. In dimensions two and three this integral is at most the volume of the unit sphere S^d, by Gauss–Bonnet and by a theorem of D'Ambrosio, and the same sharp bound in every negatively curved space would imply the Burns–Katok conjecture. We prove the bound in hyperbolic space of every dimension n ≥ 4 and show that from dimension four on it is false in variable negative curvature, including on universal covers of closed negatively curved manifolds and, in dimension four, for reversal-symmetric fronts. In hyperbolic space the bound gives an inequality between curvature integrals for any closed connected smooth hypersurface in dimension n ≥ 4 with principal curvatures greater than one, following from a stronger Blaschke–Santaló type product bound on its forward and backward visual volumes via a theorem of Guan, Viaclovsky, and Wang on the Schouten tensor. For small fronts the bound holds to second order in every negatively curved metric, and near flat space we obtain an exact first-variation formula for fronts of any size, proving the bound to first order when the negative of the linearized curvature is formed from convex Hessians and for pointwise 2-pinching in dimension four while yielding the counterexamples via circle-symmetric fronts. In Part II, we consider smooth deformations of a closed Finsler manifold that preserve its geodesic flow up to strict contact conjugacy. The Holmes–Thompson volume stays constant while the first variation of the Busemann volume is −2n times the integral of Shen's S-curvature against the generator with positive weight, so the critical points are exactly the metrics of vanishing S-curvature. When the geodesic...",
+      "abstract": "In Part I, let S be a closed convex hypersurface in a negatively curved Hadamard manifold of dimension n = d + 1 whose inward unit normals each have d focal times, all reached inside S. We study the integral of a density built from the angular speeds of the front at its focal points, each evaluated at its own focal time. In dimensions two and three this integral is at most the volume of the unit sphere S^d by Gauss–Bonnet and a theorem of D'Ambrosio, and the same sharp bound in every negatively curved space would imply the Burns–Katok conjecture on marked length spectra. We prove the bound in hyperbolic space of every dimension n ≥ 4—where for any closed connected smooth hypersurface with principal curvatures greater than one it follows from a stronger Blaschke–Santaló type product bound on its forward and backward visual volumes via a theorem of Guan, Viaclovsky, and Wang on the Schouten tensor—and show that from dimension four on it is false in variable negative curvature, including on universal covers of closed negatively curved manifolds and, in dimension four, for reversal-symmetric fronts. For small fronts the bound holds to second order in every negatively curved metric, and near flat space an exact first-variation formula proves it to first order when the negative of the linearized curvature is formed from convex Hessians and for pointwise 2-pinching in dimension four while yielding the counterexamples via circle-symmetric fronts. In an independent Part II, we show that along smooth deformations of a closed Finsler manifold preserving its geodesic flow up to strict contact conjugacy, the first variation of the Busemann volume is −2n times the integral of Shen's S-curvature against the generator with positive weight, so under a dense orbit the critical points (and metrics of constant S-curvature) are precisely the Riemannian metrics, and any reversible Finsler metric on a closed manifold whose Anosov geodesic flow is time-conjugate to the Anosov geodesic flow of a closed Riemannian manifold has Busemann volume at least the Riemannian volume, with equality only if it is Riemannian. Neither part proves or disproves the unrestricted Burns–Katok conjecture...",
       "category": "Mathematics",
       "discipline": "Mathematics",
-      "latest_version": "MV1",
-      "version_count": 1,
+      "latest_version": "MV2",
+      "version_count": 2,
       "first_date": "2027-01-01T02:06:53Z",
-      "latest_date": "2027-01-01T02:06:53Z",
+      "latest_date": "2027-01-01T03:39:26Z",
       "published_date": "2027-01-01",
-      "pdf_url": "https://mathpreprints.org/CZFLK.SFFDX/v1.pdf",
+      "pdf_url": "https://mathpreprints.org/CZFLK.SFFDX/v2.pdf",
       "versions": [
+        {
+          "orig_version": "v2",
+          "version": "MV2",
+          "earliest_utc": "2027-01-01 03:39 UTC",
+          "earliest_utc_iso": "2027-01-01T03:39:26Z",
+          "earliest_source": "GitHub",
+          "date": "2027-01-01",
+          "pdf_url": "https://mathpreprints.org/CZFLK.SFFDX/v2.pdf",
+          "lean4": false,
+          "lean4_status": "none",
+          "lean4_url": "",
+          "note": "",
+          "zenodo_record_id": "25857464",
+          "zenodo_url": "https://zenodo.org/records/25857464",
+          "github_tag": "v2",
+          "github_tag_url": "https://github.com/david44hello/paper_convex_fronts_hyperbolic_space/tree/v2",
+          "hexagon_status": "NONE",
+          "palomar_id": "",
+          "platforms": {
+            "mathfolio": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://mathpreprints.org/CZFLK.SFFDX/mv2/",
+              "utc": "2027-01-01 03:50 UTC",
+              "has_pdf": true
+            },
+            "github": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://github.com/david44hello/paper_convex_fronts_hyperbolic_space/tree/v2",
+              "tag": "v2",
+              "utc": "2027-01-01 03:39 UTC"
+            },
+            "zenodo": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://zenodo.org/records/25857464",
+              "record_id": "25857464",
+              "doi": "10.5281/zenodo.25857464",
+              "version": "v2",
+              "utc": "2027-01-01 03:50 UTC"
+            },
+            "hexagon": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "version": "",
+              "utc": ""
+            },
+            "palomar": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "utc": ""
+            }
+          },
+          "version_slug": "mv2",
+          "authors": [
+            {
+              "name": "Dave Goel",
+              "orcid": "0009-0008-7568-1943",
+              "handle": "davegoel"
+            }
+          ],
+          "pdf_sha256": "5ea0d6360fe08b3f7305868e737c7cb74addd121a3a195f4abc1811ed1d0caf0",
+          "pdf_bytes": 535911,
+          "proofs": {
+            "has_proofs": true,
+            "sha256sums_url": "https://mathpreprints.org/CZFLK.SFFDX/proofs/v2/SHA256SUMS.txt",
+            "tsr_url": "https://mathpreprints.org/CZFLK.SFFDX/proofs/v2/convex_fronts_hyperbolic_space_v2.pdf.tsr",
+            "tsr_sums_url": "https://mathpreprints.org/CZFLK.SFFDX/proofs/v2/SHA256SUMS.txt.tsr",
+            "ots_url": "https://mathpreprints.org/CZFLK.SFFDX/proofs/v2/convex_fronts_hyperbolic_space_v2.pdf.ots",
+            "ots_sums_url": "https://mathpreprints.org/CZFLK.SFFDX/proofs/v2/SHA256SUMS.txt.ots",
+            "proof_doc_url": "https://mathpreprints.org/CZFLK.SFFDX/proofs/v2/TIMESTAMP_PROOF.md",
+            "github_timestamps_url": "https://github.com/david44hello/paper_convex_fronts_hyperbolic_space/tree/main/timestamps/v2",
+            "files": [
+              "SHA256SUMS.txt",
+              "SHA256SUMS.txt.ots",
+              "SHA256SUMS.txt.tsr",
+              "TIMESTAMP_PROOF.md",
+              "TIMESTAMP_PROOF.txt",
+              "convex_fronts_hyperbolic_space_v2.pdf.ots",
+              "convex_fronts_hyperbolic_space_v2.pdf.tsr"
+            ]
+          }
+        },
         {
           "orig_version": "v1",
           "version": "MV1",
@@ -632,24 +721,24 @@
       ],
       "mirrors": {
         "master": {
-          "version": "MV1",
+          "version": "MV2",
           "url": "https://mathfolio.org/CZFLK.SFFDX",
           "status": "Master",
-          "pdf_url": "https://mathpreprints.org/CZFLK.SFFDX/v1.pdf"
+          "pdf_url": "https://mathpreprints.org/CZFLK.SFFDX/v2.pdf"
         },
         "zenodo": {
-          "version": "MV1",
+          "version": "MV2",
           "doi": "10.5281/zenodo.25856157",
-          "record_id": "25856158",
+          "record_id": "25857464",
           "url": "https://doi.org/10.5281/zenodo.25856157",
-          "status": "Live (MV1)"
+          "status": "Live (MV2)"
         },
         "github": {
           "repo": "david44hello/paper_convex_fronts_hyperbolic_space",
-          "version": "MV1",
-          "tag": "v1",
+          "version": "MV2",
+          "tag": "v2",
           "url": "https://github.com/david44hello/paper_convex_fronts_hyperbolic_space",
-          "status": "Live (MV1)"
+          "status": "Live (MV2)"
         },
         "hexagon": {
           "id": "",
@@ -8675,7 +8764,7 @@
           "zenodo_url": "https://zenodo.org/records/25807623",
           "github_tag": "v1",
           "github_tag_url": "https://github.com/david44hello/paper_hadwiger_illumination_near_cube/tree/v1",
-          "hexagon_status": "MODERATION",
+          "hexagon_status": "LIVE",
           "palomar_id": "",
           "platforms": {
             "mathfolio": {
@@ -8702,12 +8791,12 @@
               "utc": "2026-12-30 20:55 UTC"
             },
             "hexagon": {
-              "present": false,
-              "status": "MODERATION",
-              "url": "",
-              "id": "",
+              "present": true,
+              "status": "LIVE",
+              "url": "https://hexagonmath.org/2701.00028",
+              "id": "2701.00028",
               "version": "",
-              "utc": ""
+              "utc": "2027-01-01 00:28 UTC"
             },
             "palomar": {
               "present": false,
@@ -8770,10 +8859,10 @@
           "status": "Live (MV1)"
         },
         "hexagon": {
-          "id": "",
-          "version": "",
-          "url": "",
-          "status": "Not on Hexagon"
+          "id": "2701.00028",
+          "version": "MV1",
+          "url": "https://hexagonmath.org/2701.00028",
+          "status": "Live (MV1)"
         },
         "palomar": {
           "id": "",
@@ -11513,7 +11602,7 @@
           "zenodo_url": "https://zenodo.org/records/25779235",
           "github_tag": "v1",
           "github_tag_url": "https://github.com/david44hello/paper_free_boundary_minimal_hypersurfaces/tree/v1",
-          "hexagon_status": "MODERATION",
+          "hexagon_status": "LIVE",
           "palomar_id": "",
           "platforms": {
             "mathfolio": {
@@ -11540,12 +11629,12 @@
               "utc": "2026-12-30 05:35 UTC"
             },
             "hexagon": {
-              "present": false,
-              "status": "MODERATION",
-              "url": "",
-              "id": "",
+              "present": true,
+              "status": "LIVE",
+              "url": "https://hexagonmath.org/2612.13152",
+              "id": "2612.13152",
               "version": "",
-              "utc": ""
+              "utc": "2026-12-31 09:39 UTC"
             },
             "palomar": {
               "present": false,
@@ -11608,10 +11697,10 @@
           "status": "Live (MV1)"
         },
         "hexagon": {
-          "id": "",
-          "version": "",
-          "url": "",
-          "status": "Not on Hexagon"
+          "id": "2612.13152",
+          "version": "MV1",
+          "url": "https://hexagonmath.org/2612.13152",
+          "status": "Live (MV1)"
         },
         "palomar": {
           "id": "",
@@ -19136,7 +19225,7 @@
           "zenodo_url": "https://zenodo.org/records/25771235",
           "github_tag": "v2",
           "github_tag_url": "https://github.com/david44hello/paper_hard_sphere_boltzmann_relaxation/tree/v2",
-          "hexagon_status": "MODERATION",
+          "hexagon_status": "LIVE",
           "palomar_id": "",
           "platforms": {
             "mathfolio": {
@@ -19163,12 +19252,12 @@
               "utc": "2026-12-29 22:50 UTC"
             },
             "hexagon": {
-              "present": false,
-              "status": "MODERATION",
-              "url": "",
-              "id": "",
+              "present": true,
+              "status": "LIVE",
+              "url": "https://hexagonmath.org/2701.00010",
+              "id": "2701.00010",
               "version": "",
-              "utc": ""
+              "utc": "2027-01-01 00:03 UTC"
             },
             "palomar": {
               "present": false,
@@ -19319,10 +19408,10 @@
           "status": "Live (MV2)"
         },
         "hexagon": {
-          "id": "",
-          "version": "",
-          "url": "",
-          "status": "Not on Hexagon"
+          "id": "2701.00010",
+          "version": "MV2",
+          "url": "https://hexagonmath.org/2701.00010",
+          "status": "Live (MV2)"
         },
         "palomar": {
           "id": "",
@@ -57590,7 +57679,7 @@
           "zenodo_url": "https://zenodo.org/records/25680862",
           "github_tag": "v2",
           "github_tag_url": "https://github.com/david44hello/paper_curved-mcf-generic-nonfattening/tree/v2",
-          "hexagon_status": "QUEUED",
+          "hexagon_status": "MODERATION",
           "palomar_id": "",
           "platforms": {
             "mathfolio": {
@@ -57618,7 +57707,7 @@
             },
             "hexagon": {
               "present": false,
-              "status": "QUEUED",
+              "status": "MODERATION",
               "url": "",
               "id": "",
               "version": "",
