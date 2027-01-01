@@ -1,7 +1,7 @@
 {
   "site_name": "MathPreprints",
   "domain": "mathpreprints.org",
-  "generated_utc": "2027-01-01T07:09:54Z",
+  "generated_utc": "2027-01-01T07:11:28Z",
   "users": [
     {
       "username": "davegoel",
@@ -1219,16 +1219,104 @@
       ],
       "orcid": "0009-0008-7568-1943",
       "title": "The Croke–Dairbekov–Sharafutdinov (2000) Conjecture Holds for Almost Locally Symmetric Manifolds",
-      "abstract": "Croke, Dairbekov, and Sharafutdinov (2000) conjectured that for negatively curved metrics longer closed geodesics force larger volume, and Burns and Katok (1985) conjectured that the marked length spectrum determines a closed negatively curved manifold up to isometry. Let N be a closed oriented Riemannian manifold of dimension n ≥ 3 satisfying −κ ≤ sec_N ≤ −1 and |∇ R_N| ≤ ε, where ε > 0 depends only on n and κ. We prove that if M is any closed oriented Riemannian manifold with a continuous map f : M → N of degree one such that every closed curve c in M is at least as long as the closed geodesic of N in the free homotopy class of f ∘ c, then vol M ≥ vol N, with equality if and only if f is homotopic to an isometry. No curvature assumption is placed on M, and ε does not depend on the volume or topology of N. Combined with Hamenstädt's volume theorem (for κ < 4) and D'Ambrosio's theorem that equal marked lengths force equal volumes (for general κ), this settles the Burns–Katok conjecture for all such targets N, providing uniform C^3 neighborhoods of rigid metrics around every closed negatively curved rank-one locally symmetric manifold of dimension n ≥ 3 normalized to largest sectional curvature −1. The same method shows that compact domains of arbitrary size in the universal cover of N are strict minimal fillings against all compact fillings (not necessarily orientable or connected), with closeness independent of the domain. Second, for every closed negatively curved rank-one locally symmetric manifold (N_0, g_0) of dimension n ≥ 4, we prove that a negatively curved metric on N_0 that is C^0-close to g_0 with a lower curvature bound, or any closed negatively curved manifold N with π_1(N) ≅ π_1(N_0) having almost minimal volume entropy h(N)^n vol(N) and a lower curvature bound in units of h(N)^2, is determined by its marked length spectrum among all closed negatively curved manifolds, with closeness depending on (N_0, g_0) and on the curvature bound; we also show that for any closed negatively curved target the universal covers of all negatively curved competitors with the same marked length spectrum form a precompact family in the pointed equivariant...",
+      "abstract": "Croke, Dairbekov, and Sharafutdinov (2000) conjectured that for negatively curved metrics longer closed geodesics force larger volume, and Burns and Katok (1985) conjectured that the marked length spectrum determines a closed negatively curved manifold up to isometry. First, for closed oriented N (n ≥ 3) with −κ ≤ sec_N ≤ −1 and |∇ R_N| ≤ ε(n,κ), any closed oriented M with a degree-one map f:M → N non-shortening closed curves satisfies vol M ≥ vol N, with equality iff f is homotopic to an isometry (no curvature assumption on M, ε independent of volume or topology). With Hamenstädt's and D'Ambrosio's volume theorems, this settles Burns–Katok on uniform C³ neighborhoods of all closed negatively curved rank-one locally symmetric manifolds (n ≥ 3, largest curvature normalized to −1), and shows compact domains of any size in the universal cover of N are strict minimal fillings. Second, near any closed negatively curved rank-one locally symmetric (N₀,g₀) (n ≥ 4), we prove marked length rigidity for C⁰-close metrics and almost-minimal-entropy manifolds under a lower curvature bound, plus pointed equivariant Gromov–Hausdorff precompactness for arbitrary negatively curved targets. Third, we prove a scale-free direction-sphere diameter rigidity criterion in nonpositive curvature without pinching or Anosov assumptions (cₙ/√(κ) for n ≥ 4, c₄ = 4.4). Fourth, calling a closed negatively curved N strictly minimal if [N] is the unique least-volume integral n-cycle in its class in the quotient of the injective hull of its universal cover by π₁(N), we prove that strict minimality is an open condition (C⁰-stable under two-sided negative curvature bounds) and holds for all closed negatively curved locally symmetric and almost locally symmetric manifolds (n ≥ 3)—giving, with D'Ambrosio's volume theorem, open sets of rigid metrics in every dimension n ≥ 4 on closed manifolds not homotopy equivalent to any closed locally symmetric manifold. For every closed negatively curved (N,g₀), [N] is the strict minimum among cycles of its class near N, so vol(g) ≥ vol(g₀) for all g ≤ (1+ε)g₀ whose marked lengths are at least those of g₀; along a C² path of negatively curved metrics starting...",
       "category": "Mathematics",
       "discipline": "Mathematics",
-      "latest_version": "MV2",
-      "version_count": 2,
+      "latest_version": "MV3",
+      "version_count": 3,
       "first_date": "2027-01-01T01:51:51Z",
-      "latest_date": "2027-01-01T03:27:41Z",
+      "latest_date": "2027-01-01T07:06:57Z",
       "published_date": "2027-01-01",
-      "pdf_url": "https://mathpreprints.org/RNVBX.KTJJJ/v2.pdf",
+      "pdf_url": "https://mathpreprints.org/RNVBX.KTJJJ/v3.pdf",
       "versions": [
+        {
+          "orig_version": "v3",
+          "version": "MV3",
+          "earliest_utc": "2027-01-01 07:06 UTC",
+          "earliest_utc_iso": "2027-01-01T07:06:57Z",
+          "earliest_source": "GitHub",
+          "date": "2027-01-01",
+          "pdf_url": "https://mathpreprints.org/RNVBX.KTJJJ/v3.pdf",
+          "lean4": false,
+          "lean4_status": "none",
+          "lean4_url": "",
+          "note": "",
+          "zenodo_record_id": "25859674",
+          "zenodo_url": "https://zenodo.org/records/25859674",
+          "github_tag": "v3",
+          "github_tag_url": "https://github.com/david44hello/paper_almost_symmetric_volume_rigidity/tree/v3",
+          "hexagon_status": "NONE",
+          "palomar_id": "",
+          "platforms": {
+            "mathfolio": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://mathpreprints.org/RNVBX.KTJJJ/mv3/",
+              "utc": "2027-01-01 07:10 UTC",
+              "has_pdf": true
+            },
+            "github": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://github.com/david44hello/paper_almost_symmetric_volume_rigidity/tree/v3",
+              "tag": "v3",
+              "utc": "2027-01-01 07:06 UTC"
+            },
+            "zenodo": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://zenodo.org/records/25859674",
+              "record_id": "25859674",
+              "doi": "10.5281/zenodo.25859674",
+              "version": "v3",
+              "utc": "2027-01-01 07:10 UTC"
+            },
+            "hexagon": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "version": "",
+              "utc": ""
+            },
+            "palomar": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "utc": ""
+            }
+          },
+          "version_slug": "mv3",
+          "authors": [
+            {
+              "name": "Dave Goel",
+              "orcid": "0009-0008-7568-1943",
+              "handle": "davegoel"
+            }
+          ],
+          "pdf_sha256": "ec4b56440abcdb0c84384049d81064746d78d1e58faa0319e13bd4f3fee727eb",
+          "pdf_bytes": 824493,
+          "proofs": {
+            "has_proofs": true,
+            "sha256sums_url": "https://mathpreprints.org/RNVBX.KTJJJ/proofs/v3/SHA256SUMS.txt",
+            "tsr_url": "https://mathpreprints.org/RNVBX.KTJJJ/proofs/v3/almost_symmetric_volume_rigidity_v3.pdf.tsr",
+            "tsr_sums_url": "https://mathpreprints.org/RNVBX.KTJJJ/proofs/v3/SHA256SUMS.txt.tsr",
+            "ots_url": "https://mathpreprints.org/RNVBX.KTJJJ/proofs/v3/almost_symmetric_volume_rigidity_v3.pdf.ots",
+            "ots_sums_url": "https://mathpreprints.org/RNVBX.KTJJJ/proofs/v3/SHA256SUMS.txt.ots",
+            "proof_doc_url": "https://mathpreprints.org/RNVBX.KTJJJ/proofs/v3/TIMESTAMP_PROOF.md",
+            "github_timestamps_url": "https://github.com/david44hello/paper_almost_symmetric_volume_rigidity/tree/main/timestamps/v3",
+            "files": [
+              "SHA256SUMS.txt",
+              "SHA256SUMS.txt.ots",
+              "SHA256SUMS.txt.tsr",
+              "TIMESTAMP_PROOF.md",
+              "TIMESTAMP_PROOF.txt",
+              "almost_symmetric_volume_rigidity_v3.pdf.ots",
+              "almost_symmetric_volume_rigidity_v3.pdf.tsr"
+            ]
+          }
+        },
         {
           "orig_version": "v2",
           "version": "MV2",
@@ -1236,7 +1324,7 @@
           "earliest_utc_iso": "2027-01-01T03:27:41Z",
           "earliest_source": "GitHub",
           "date": "2027-01-01",
-          "pdf_url": "https://mathpreprints.org/RNVBX.KTJJJ/v2.pdf",
+          "pdf_url": "https://zenodo.org/records/25857235/files/almost_symmetric_volume_rigidity_v2.pdf",
           "lean4": false,
           "lean4_status": "none",
           "lean4_url": "",
@@ -1324,7 +1412,7 @@
           "earliest_utc_iso": "2027-01-01T01:51:51Z",
           "earliest_source": "GitHub",
           "date": "2027-01-01",
-          "pdf_url": "https://zenodo.org/records/25855934/files/almost_symmetric_volume_rigidity_v1.pdf",
+          "pdf_url": "https://mathpreprints.org/RNVBX.KTJJJ/v1.pdf",
           "lean4": false,
           "lean4_status": "none",
           "lean4_url": "",
@@ -1408,24 +1496,24 @@
       ],
       "mirrors": {
         "master": {
-          "version": "MV2",
+          "version": "MV3",
           "url": "https://mathfolio.org/RNVBX.KTJJJ",
           "status": "Master",
-          "pdf_url": "https://mathpreprints.org/RNVBX.KTJJJ/v2.pdf"
+          "pdf_url": "https://mathpreprints.org/RNVBX.KTJJJ/v3.pdf"
         },
         "zenodo": {
-          "version": "MV2",
+          "version": "MV3",
           "doi": "10.5281/zenodo.25855933",
-          "record_id": "25857235",
+          "record_id": "25859674",
           "url": "https://doi.org/10.5281/zenodo.25855933",
-          "status": "Live (MV2)"
+          "status": "Live (MV3)"
         },
         "github": {
           "repo": "david44hello/paper_almost_symmetric_volume_rigidity",
-          "version": "MV2",
-          "tag": "v2",
+          "version": "MV3",
+          "tag": "v3",
           "url": "https://github.com/david44hello/paper_almost_symmetric_volume_rigidity",
-          "status": "Live (MV2)"
+          "status": "Live (MV3)"
         },
         "hexagon": {
           "id": "",
