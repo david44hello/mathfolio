@@ -1,7 +1,7 @@
 {
   "site_name": "MathPreprints",
   "domain": "mathpreprints.org",
-  "generated_utc": "2027-01-01T20:25:58Z",
+  "generated_utc": "2027-01-01T20:46:25Z",
   "users": [
     {
       "username": "davegoel",
@@ -9,7 +9,7 @@
       "orcid": "0009-0008-7568-1943",
       "affiliation": "Independent",
       "hosting_mode": "hosted",
-      "paper_count": 768,
+      "paper_count": 769,
       "profile_path": "/u/davegoel/",
       "scholar_url": "https://scholar.google.com/citations?user=9O2t-MoAAAAJ",
       "arxiv_url": "https://arxiv.org/a/goel_d_2.html",
@@ -37,8 +37,173 @@
       "external_works": []
     }
   ],
-  "paper_count": 768,
+  "paper_count": 769,
   "papers": [
+    {
+      "master_id": "TZMDL.RNTWZ",
+      "user": "davegoel",
+      "lifecycle_state": "ACTIVE",
+      "author": "Dave Goel",
+      "authors": [
+        {
+          "name": "Dave Goel",
+          "orcid": "0009-0008-7568-1943",
+          "handle": "davegoel"
+        }
+      ],
+      "orcid": "0009-0008-7568-1943",
+      "title": "Clifford's (1878) Bound Improves by a Logarithm in Every Rank on Typical Riemann Surfaces",
+      "abstract": "Let S be a closed Riemann surface of genus g ≥ 2 and E a semistable vector bundle of rank r on S with Euler characteristic χ(E). The theorem of Riemann and Roch gives h⁰(S, E) ≥ max(0, χ(E)), and the theorem of Clifford (1878), extended to semistable bundles, allows an excess of the order rg. We show that on a typical surface of large genus, for the measure of Weil and Petersson, the excess h⁰(S, E) − max(0, χ(E)) is at most 4rg / log g for all semistable bundles of all ranks at the same time. This follows from a known estimate for the area of the part of a typical surface where the injectivity radius is small, and from an explicit upper bound for the excess on every surface in terms of the injectivity radii of the hyperbolic metric at its points, in which each short closed geodesic costs at most 3r/2. If the injectivity radius is at least R everywhere, then the bound is r(g − 1) / (2 log cosh(R/2)) for slope g−1, and for other slopes it decreases exponentially in R. For line bundles on typical surfaces the theorem of Brill and Noether gives more, so there the new content is in rank at least two. As applications we bound, in terms of R, the multiplicity of the theta divisor at every point and the dimension of the space of harmonic spinors, and we get a lower bound for the gonality of S of the order cosh²(R/2) / log cosh(R/2). For a fixed vector bundle on a closed surface we compute the limit of h⁰, divided by the degree of the covering, in every sequence of finite unramified coverings whose injectivity radius tends to infinity: it is the sum of max(0, χ) over the quotients of the Harder–Narasimhan filtration. In sequences of abelian coverings this is false in general, by examples of Raynaud. The proof is a mean value inequality on embedded hyperbolic discs. The same method works for line bundles on closed ball quotients whose Chern class is a multiple of the canonical class. This work was done with the assistance of AI tools under the author's supervision and steer; the author takes full responsibility for all contents.",
+      "category": "Mathematics",
+      "discipline": "Mathematics",
+      "latest_version": "MV1",
+      "version_count": 1,
+      "first_date": "2027-01-01T20:42:10Z",
+      "latest_date": "2027-01-01T20:42:10Z",
+      "published_date": "2027-01-01",
+      "pdf_url": "https://mathpreprints.org/TZMDL.RNTWZ/v1.pdf",
+      "versions": [
+        {
+          "orig_version": "v1",
+          "version": "MV1",
+          "earliest_utc": "2027-01-01 20:42 UTC",
+          "earliest_utc_iso": "2027-01-01T20:42:10Z",
+          "earliest_source": "GitHub",
+          "date": "2027-01-01",
+          "pdf_url": "https://mathpreprints.org/TZMDL.RNTWZ/v1.pdf",
+          "lean4": false,
+          "lean4_status": "none",
+          "lean4_url": "",
+          "note": "",
+          "zenodo_record_id": "25875425",
+          "zenodo_url": "https://zenodo.org/records/25875425",
+          "github_tag": "v1",
+          "github_tag_url": "https://github.com/david44hello/paper_semistable_bundles_typical_surfaces/tree/v1",
+          "hexagon_status": "NONE",
+          "palomar_id": "",
+          "platforms": {
+            "mathfolio": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://mathpreprints.org/TZMDL.RNTWZ/mv1/",
+              "utc": "2027-01-01 20:45 UTC",
+              "has_pdf": true
+            },
+            "github": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://github.com/david44hello/paper_semistable_bundles_typical_surfaces/tree/v1",
+              "tag": "v1",
+              "utc": "2027-01-01 20:42 UTC"
+            },
+            "zenodo": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://zenodo.org/records/25875425",
+              "record_id": "25875425",
+              "doi": "10.5281/zenodo.25875425",
+              "version": "v1",
+              "utc": "2027-01-01 20:45 UTC"
+            },
+            "hexagon": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "version": "",
+              "utc": ""
+            },
+            "palomar": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "utc": ""
+            }
+          },
+          "version_slug": "mv1",
+          "authors": [
+            {
+              "name": "Dave Goel",
+              "orcid": "0009-0008-7568-1943",
+              "handle": "davegoel"
+            }
+          ],
+          "pdf_sha256": "1511edff714f6c78f824c27a12a91317057c021af79ad191b53ccad53a9c8aa6",
+          "pdf_bytes": 475554,
+          "proofs": {
+            "has_proofs": true,
+            "sha256sums_url": "https://mathpreprints.org/TZMDL.RNTWZ/proofs/v1/SHA256SUMS.txt",
+            "tsr_url": "https://mathpreprints.org/TZMDL.RNTWZ/proofs/v1/semistable_bundles_typical_surfaces_v1.pdf.tsr",
+            "tsr_sums_url": "https://mathpreprints.org/TZMDL.RNTWZ/proofs/v1/SHA256SUMS.txt.tsr",
+            "ots_url": "https://mathpreprints.org/TZMDL.RNTWZ/proofs/v1/semistable_bundles_typical_surfaces_v1.pdf.ots",
+            "ots_sums_url": "https://mathpreprints.org/TZMDL.RNTWZ/proofs/v1/SHA256SUMS.txt.ots",
+            "proof_doc_url": "https://mathpreprints.org/TZMDL.RNTWZ/proofs/v1/TIMESTAMP_PROOF.md",
+            "github_timestamps_url": "https://github.com/david44hello/paper_semistable_bundles_typical_surfaces/tree/main/timestamps/v1",
+            "files": [
+              "SHA256SUMS.txt",
+              "SHA256SUMS.txt.ots",
+              "SHA256SUMS.txt.tsr",
+              "TIMESTAMP_PROOF.md",
+              "TIMESTAMP_PROOF.txt",
+              "semistable_bundles_typical_surfaces_v1.pdf.ots",
+              "semistable_bundles_typical_surfaces_v1.pdf.tsr"
+            ]
+          }
+        }
+      ],
+      "mirrors": {
+        "master": {
+          "version": "MV1",
+          "url": "https://mathfolio.org/TZMDL.RNTWZ",
+          "status": "Master",
+          "pdf_url": "https://mathpreprints.org/TZMDL.RNTWZ/v1.pdf"
+        },
+        "zenodo": {
+          "version": "MV1",
+          "doi": "10.5281/zenodo.25875424",
+          "record_id": "25875425",
+          "url": "https://doi.org/10.5281/zenodo.25875424",
+          "status": "Live (MV1)"
+        },
+        "github": {
+          "repo": "david44hello/paper_semistable_bundles_typical_surfaces",
+          "version": "MV1",
+          "tag": "v1",
+          "url": "https://github.com/david44hello/paper_semistable_bundles_typical_surfaces",
+          "status": "Live (MV1)"
+        },
+        "hexagon": {
+          "id": "",
+          "version": "",
+          "url": "",
+          "status": "Not on Hexagon"
+        },
+        "palomar": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "arxiv": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "lean4": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "summary": "",
+          "url": ""
+        },
+        "lean": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "url": ""
+        }
+      }
+    },
     {
       "master_id": "SKKCH.XSFCH",
       "user": "davegoel",
