@@ -1,7 +1,7 @@
 {
   "site_name": "MathPreprints",
   "domain": "mathpreprints.org",
-  "generated_utc": "2027-01-01T08:32:41Z",
+  "generated_utc": "2027-01-01T08:41:15Z",
   "users": [
     {
       "username": "davegoel",
@@ -9,7 +9,7 @@
       "orcid": "0009-0008-7568-1943",
       "affiliation": "Independent",
       "hosting_mode": "hosted",
-      "paper_count": 743,
+      "paper_count": 744,
       "profile_path": "/u/davegoel/",
       "scholar_url": "https://scholar.google.com/citations?user=9O2t-MoAAAAJ",
       "arxiv_url": "https://arxiv.org/a/goel_d_2.html",
@@ -37,8 +37,173 @@
       "external_works": []
     }
   ],
-  "paper_count": 743,
+  "paper_count": 744,
   "papers": [
+    {
+      "master_id": "QWXMZ.JRZDW",
+      "user": "davegoel",
+      "lifecycle_state": "ACTIVE",
+      "author": "Dave Goel",
+      "authors": [
+        {
+          "name": "Dave Goel",
+          "orcid": "0009-0008-7568-1943",
+          "handle": "davegoel"
+        }
+      ],
+      "orcid": "0009-0008-7568-1943",
+      "title": "Riesz Mass for Billiard Continuation Heights and Harmonic Contacts Concentrates in Dimension at Most One",
+      "abstract": "Locally on a small complex step disk near an interior step of an analytic translation band of transverse chords (I ⊂ (0, π)) of a nonalgebraic real analytic strictly convex planar billiard of positive curvature with regular impact projections and no growth assumption on the continued boundary, the joint upper meromorphic continuation heights of the impact and centered chord are superharmonic with atomless Riesz measures; when the universal cover of continued boundary germs is the plane, both measures share a Borel carrier of Hausdorff dimension at most one and every nonreal step of finite height has an obstructed phase fiber of logarithmic capacity zero. Moreover, at every nonreal step t of finite height (on either a plane or finite-strip cover), the lifted label admits an exponential moment on horizontal circles uniform in strip height below h(t) (with an exponent depending on t). By contrast, at every real rational step of finite height, the phase annulus lifts to a biholomorphism onto the normalization of the irreducible periodic reflection curve containing the real orbit family, and on the plane cover the mean absolute imaginary part of the lifted label diverges toward the upper edge. As a standalone sharp planar potential-theory result supplying the carrier bound, for any subharmonic function (not identically −∞) on a plane disk and any uniformly bounded family of real harmonic functions of Hausdorff dimension zero in the supremum metric, the Riesz measure on the set where the subharmonic function agrees with some member of the family is carried, in the sense of outer measure, by a Borel set of Hausdorff dimension at most one; this follows from a variable-depth approximate contact criterion proved by selecting one harmonic comparison per scale via relative entropy and comparing with harmonic measure via the Jones–Wolff theorem. Finally, when the nonalgebraic boundary admits a periodic meromorphic parametrization on the plane whose derivatives have finite order, and complex steps approach an interior real step (irrational, or rational with nonconstant boundary-parameter displacement) with joint holomorphic lifts over a common phase strip of finite height...",
+      "category": "Mathematics",
+      "discipline": "Mathematics",
+      "latest_version": "MV1",
+      "version_count": 1,
+      "first_date": "2027-01-01T08:20:30Z",
+      "latest_date": "2027-01-01T08:20:30Z",
+      "published_date": "2027-01-01",
+      "pdf_url": "https://mathpreprints.org/QWXMZ.JRZDW/v1.pdf",
+      "versions": [
+        {
+          "orig_version": "v1",
+          "version": "MV1",
+          "earliest_utc": "2027-01-01 08:20 UTC",
+          "earliest_utc_iso": "2027-01-01T08:20:30Z",
+          "earliest_source": "GitHub",
+          "date": "2027-01-01",
+          "pdf_url": "https://mathpreprints.org/QWXMZ.JRZDW/v1.pdf",
+          "lean4": false,
+          "lean4_status": "none",
+          "lean4_url": "",
+          "note": "",
+          "zenodo_record_id": "25861478",
+          "zenodo_url": "https://zenodo.org/records/25861478",
+          "github_tag": "v1",
+          "github_tag_url": "https://github.com/david44hello/paper_billiard_phase_strips/tree/v1",
+          "hexagon_status": "NONE",
+          "palomar_id": "",
+          "platforms": {
+            "mathfolio": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://mathpreprints.org/QWXMZ.JRZDW/mv1/",
+              "utc": "2027-01-01 08:40 UTC",
+              "has_pdf": true
+            },
+            "github": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://github.com/david44hello/paper_billiard_phase_strips/tree/v1",
+              "tag": "v1",
+              "utc": "2027-01-01 08:20 UTC"
+            },
+            "zenodo": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://zenodo.org/records/25861478",
+              "record_id": "25861478",
+              "doi": "10.5281/zenodo.25861478",
+              "version": "v1",
+              "utc": "2027-01-01 08:40 UTC"
+            },
+            "hexagon": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "version": "",
+              "utc": ""
+            },
+            "palomar": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "utc": ""
+            }
+          },
+          "version_slug": "mv1",
+          "authors": [
+            {
+              "name": "Dave Goel",
+              "orcid": "0009-0008-7568-1943",
+              "handle": "davegoel"
+            }
+          ],
+          "pdf_sha256": "7694de854b1e6fc0df91e4b1444780922272e62232b509ff34346c05dba2a637",
+          "pdf_bytes": 838703,
+          "proofs": {
+            "has_proofs": true,
+            "sha256sums_url": "https://mathpreprints.org/QWXMZ.JRZDW/proofs/v1/SHA256SUMS.txt",
+            "tsr_url": "https://mathpreprints.org/QWXMZ.JRZDW/proofs/v1/billiard_phase_strips_v1.pdf.tsr",
+            "tsr_sums_url": "https://mathpreprints.org/QWXMZ.JRZDW/proofs/v1/SHA256SUMS.txt.tsr",
+            "ots_url": "https://mathpreprints.org/QWXMZ.JRZDW/proofs/v1/billiard_phase_strips_v1.pdf.ots",
+            "ots_sums_url": "https://mathpreprints.org/QWXMZ.JRZDW/proofs/v1/SHA256SUMS.txt.ots",
+            "proof_doc_url": "https://mathpreprints.org/QWXMZ.JRZDW/proofs/v1/TIMESTAMP_PROOF.md",
+            "github_timestamps_url": "https://github.com/david44hello/paper_billiard_phase_strips/tree/main/timestamps/v1",
+            "files": [
+              "SHA256SUMS.txt",
+              "SHA256SUMS.txt.ots",
+              "SHA256SUMS.txt.tsr",
+              "TIMESTAMP_PROOF.md",
+              "TIMESTAMP_PROOF.txt",
+              "billiard_phase_strips_v1.pdf.ots",
+              "billiard_phase_strips_v1.pdf.tsr"
+            ]
+          }
+        }
+      ],
+      "mirrors": {
+        "master": {
+          "version": "MV1",
+          "url": "https://mathfolio.org/QWXMZ.JRZDW",
+          "status": "Master",
+          "pdf_url": "https://mathpreprints.org/QWXMZ.JRZDW/v1.pdf"
+        },
+        "zenodo": {
+          "version": "MV1",
+          "doi": "10.5281/zenodo.25861477",
+          "record_id": "25861478",
+          "url": "https://doi.org/10.5281/zenodo.25861477",
+          "status": "Live (MV1)"
+        },
+        "github": {
+          "repo": "david44hello/paper_billiard_phase_strips",
+          "version": "MV1",
+          "tag": "v1",
+          "url": "https://github.com/david44hello/paper_billiard_phase_strips",
+          "status": "Live (MV1)"
+        },
+        "hexagon": {
+          "id": "",
+          "version": "",
+          "url": "",
+          "status": "Not on Hexagon"
+        },
+        "palomar": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "arxiv": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "lean4": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "summary": "",
+          "url": ""
+        },
+        "lean": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "url": ""
+        }
+      }
+    },
     {
       "master_id": "MRPZG.DMTVQ",
       "user": "davegoel",
