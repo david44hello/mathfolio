@@ -1,7 +1,7 @@
 {
   "site_name": "MathPreprints",
   "domain": "mathpreprints.org",
-  "generated_utc": "2027-01-01T20:20:58Z",
+  "generated_utc": "2027-01-01T20:23:45Z",
   "users": [
     {
       "username": "davegoel",
@@ -11581,7 +11581,7 @@
       ],
       "orcid": "0009-0008-7568-1943",
       "title": "Mischler and Mouhot's (2013) Hard-Sphere Entropic Relaxation Problem Is Solved",
-      "abstract": "Kac (1956) proposed to derive the relaxation of a gas to equilibrium from N particles that collide at random in pairs, with estimates uniform in N. For hard spheres the known bounds for the entropy that are uniform in N suppose chaos, and Mischler and Mouhot (2013) left uniform-in-N entropic relaxation for hard spheres without a Fisher-information bound as an open problem. We settle this problem without chaos or Fisher-information assumptions. Let the N particles begin with any symmetric density of finite entropy on the sphere of momentum 0 and energy 3N, with arbitrary correlations. Then the relative entropy per particle satisfies h(t) ≤ 2e^(−ct)h(0) for all t > 0 and N ≥ 2, where c > 0 depends only on the law of the collisions. This holds for hard spheres and, without angular cut-off, for all repulsive forces r^(−p) with p > 5. For N → ∞ we get H(f(t)) ≤ 2e^(−ct)H(f(0)) for every solution f of the homogeneous Boltzmann equation with mass and temperature 1, momentum 0, constant energy, and a finite relative entropy H that does not increase. Cercignani (1982) conjectured that H is at most a constant times the entropy production. For these gases this is false, but it is true in the mean over a fixed time, with one constant for all these solutions (for hard spheres and bounded angular kernels, and likewise without cut-off via the H-theorem with equality). The heat flow on the sphere shows that the entropy is at most a constant times its production, up to what is known about the fast particles. Along the evolution this knowledge is lost, because fast particles collide often and become slow. Without cut-off we look at them with a small error, and what it hides is bounded by the production. Mixtures are treated by linearity, and densities near the equilibrium by the spectral gap of Carlen, Carvalho and Loss (2020). For Kac's walk, where the velocities are numbers, the production D satisfies D ≥ c h^(1+1/(k−1)) for each k > 1, if the symmetric density is at most e^(KN) and the moment of order 2k is bounded, with c free of N. Einav (2011) asked for such a bound. Lean source link (when available):...",
+      "abstract": "Kac (1956) proposed to derive the relaxation of a gas to equilibrium from N particles that collide at random in pairs. Mischler and Mouhot (2013) asked whether the entropy per particle, or a normalized Wasserstein distance, relaxes at a rate that does not depend on N. Partial answers were known, most of them for nearly independent initial states. For hard spheres with momentum 0 and energy 3N we prove that the relative entropy per particle satisfies h(t) ≤ 2e^(−ct)h(0) for every N and every symmetric initial density of finite entropy, however strongly the particles are correlated, where c > 0 is an absolute constant. In the normalized distance W₁ every symmetric initial density relaxes exponentially, uniformly in N. Both results hold without angular cut-off for all repulsive forces r^(−p) with p > 5, at a rate that depends only on the force, and then even an infinite initial entropy is forgotten. As N → ∞ we obtain entropy bounds for the spatially homogeneous Boltzmann equation. For hard spheres Cercignani's (1982) inequality between the entropy and its production, which fails at single times, holds in the mean over a fixed interval of time. For Kac's walk we find the best possible power of the entropy in a lower bound for its production, uniformly in N, for symmetric densities bounded by e^(KN) with a bounded moment of order 2k > 2. For the fourth moment this answers a question of Carlen et al. (2010) and Einav (2011) for such densities. Lean source link (when available): https://github.com/david44hello/paper_kac_exponential_relaxation_without_chaos/tree/main/lean This work was done with the assistance of AI tools under the author's supervision and steer; the author takes full responsibility for all contents.",
       "category": "Mathematics",
       "discipline": "Mathematics",
       "latest_version": "MV3",
@@ -11603,8 +11603,8 @@
           "lean4_status": "partial",
           "lean4_url": "https://github.com/david44hello/paper_kac_exponential_relaxation_without_chaos/tree/main/lean",
           "note": "",
-          "zenodo_record_id": "",
-          "zenodo_url": "",
+          "zenodo_record_id": "25876071",
+          "zenodo_url": "https://zenodo.org/records/25876071",
           "github_tag": "v3",
           "github_tag_url": "https://github.com/david44hello/paper_kac_exponential_relaxation_without_chaos/tree/v3",
           "hexagon_status": "QUEUED",
@@ -11625,13 +11625,13 @@
               "utc": "2027-01-01 20:12 UTC"
             },
             "zenodo": {
-              "present": false,
-              "status": "NONE",
-              "url": "",
-              "record_id": "",
-              "doi": "",
-              "version": "",
-              "utc": ""
+              "present": true,
+              "status": "LIVE",
+              "url": "https://zenodo.org/records/25876071",
+              "record_id": "25876071",
+              "doi": "10.5281/zenodo.25876071",
+              "version": "v3",
+              "utc": "2027-01-01 20:21 UTC"
             },
             "hexagon": {
               "present": false,
@@ -11864,11 +11864,11 @@
           "pdf_url": "https://mathpreprints.org/KBMTH.RMJSJ/v3.pdf"
         },
         "zenodo": {
-          "version": "MV2",
+          "version": "MV3",
           "doi": "10.5281/zenodo.25821218",
-          "record_id": "25837864",
+          "record_id": "25876071",
           "url": "https://doi.org/10.5281/zenodo.25821218",
-          "status": "Live (MV2)"
+          "status": "Live (MV3)"
         },
         "github": {
           "repo": "david44hello/paper_kac_exponential_relaxation_without_chaos",
@@ -16117,7 +16117,7 @@
           "zenodo_url": "",
           "github_tag": "v3",
           "github_tag_url": "https://github.com/david44hello/paper_hard_sphere_gas_follows_euler/tree/v3",
-          "hexagon_status": "NONE",
+          "hexagon_status": "QUEUED",
           "palomar_id": "",
           "platforms": {
             "mathfolio": {
@@ -16145,9 +16145,9 @@
             },
             "hexagon": {
               "present": false,
-              "status": "NONE",
-              "url": "",
-              "id": "",
+              "status": "QUEUED",
+              "url": "https://hexagonmath.org/2701.00068",
+              "id": "2701.00068",
               "version": "",
               "utc": ""
             },
@@ -16284,7 +16284,7 @@
           "earliest_utc_iso": "2026-12-30T09:22:05Z",
           "earliest_source": "GitHub",
           "date": "2026-12-30",
-          "pdf_url": "https://mathpreprints.org/ZCDNX.RMSDN/v1.pdf",
+          "pdf_url": "https://zenodo.org/records/25783827/files/hard_sphere_gas_follows_euler_v1.pdf",
           "lean4": false,
           "lean4_status": "none",
           "lean4_url": "",
