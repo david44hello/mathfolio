@@ -1,7 +1,7 @@
 {
   "site_name": "MathPreprints",
   "domain": "mathpreprints.org",
-  "generated_utc": "2027-01-01T14:28:01Z",
+  "generated_utc": "2027-01-01T14:31:28Z",
   "users": [
     {
       "username": "davegoel",
@@ -9,7 +9,7 @@
       "orcid": "0009-0008-7568-1943",
       "affiliation": "Independent",
       "hosting_mode": "hosted",
-      "paper_count": 761,
+      "paper_count": 762,
       "profile_path": "/u/davegoel/",
       "scholar_url": "https://scholar.google.com/citations?user=9O2t-MoAAAAJ",
       "arxiv_url": "https://arxiv.org/a/goel_d_2.html",
@@ -37,8 +37,173 @@
       "external_works": []
     }
   ],
-  "paper_count": 761,
+  "paper_count": 762,
   "papers": [
+    {
+      "master_id": "PCCHK.GMJGR",
+      "user": "davegoel",
+      "lifecycle_state": "ACTIVE",
+      "author": "Dave Goel",
+      "authors": [
+        {
+          "name": "Dave Goel",
+          "orcid": "0009-0008-7568-1943",
+          "handle": "davegoel"
+        }
+      ],
+      "orcid": "0009-0008-7568-1943",
+      "title": "Song's (2025) Spherical Plateau Rigidity Conjecture Holds",
+      "abstract": "We prove Song's Rigidity Conjecture for the spherical Plateau problem. Let M be a closed oriented locally symmetric manifold of negative curvature and dimension at least three, for example a hyperbolic manifold, with fundamental group Γ. The problem asks for the limits of cycles of almost least volume that represent M in the quotient of the unit sphere of ℓ²(Γ) by the regular representation. Song proved that all these limits have the same intrinsic metric. We show that there is only one limit, also for the distances of the sphere: the minimal embedding of M that Besson, Courtois and Gallot found with the boundary representation of Γ. We also show that equivariant immersions of least volume are rigid for all representations weakly equivalent to the regular one. For surfaces this second statement is a theorem of Caniato, Li and Song, whose method can be extended to higher dimensions. For closed surfaces of genus at least two we classify the limits, for cycles of every genus: they are exactly the examples of Besson, Courtois and Gallot for the hyperbolic metrics on the surface, and for the hyperbolic surfaces that arise if disjoint simple closed curves are pinched. This answers a second question of Song. A third one concerns the volume entropy, which is least for the locally symmetric metric among all metrics on M of the same volume. We show that metrics on M with this volume whose entropies tend to the minimum converge to the locally symmetric one in the Gromov–Prokhorov topology, for their full distances. Song had proved convergence after small sets are removed. For products the answer is no, as follows from an example of Jang. On surfaces a metric of almost least entropy is close to the hyperbolic metric in its conformal class if no closed curve that is not contractible is short, and this condition cannot be omitted. The same stability holds with the lengths of closed curves in place of the entropy, also for some targets that are not locally symmetric. The proofs use a linear differential equation that cycles of almost least volume satisfy approximately, the cyclic order of a surface group at infinity as a calibration, and the fact that long shortcuts in a...",
+      "category": "Mathematics",
+      "discipline": "Mathematics",
+      "latest_version": "MV1",
+      "version_count": 1,
+      "first_date": "2027-01-01T14:26:56Z",
+      "latest_date": "2027-01-01T14:26:56Z",
+      "published_date": "2027-01-01",
+      "pdf_url": "https://mathpreprints.org/PCCHK.GMJGR/v1.pdf",
+      "versions": [
+        {
+          "orig_version": "v1",
+          "version": "MV1",
+          "earliest_utc": "2027-01-01 14:26 UTC",
+          "earliest_utc_iso": "2027-01-01T14:26:56Z",
+          "earliest_source": "GitHub",
+          "date": "2027-01-01",
+          "pdf_url": "https://mathpreprints.org/PCCHK.GMJGR/v1.pdf",
+          "lean4": false,
+          "lean4_status": "none",
+          "lean4_url": "",
+          "note": "",
+          "zenodo_record_id": "25867864",
+          "zenodo_url": "https://zenodo.org/records/25867864",
+          "github_tag": "v1",
+          "github_tag_url": "https://github.com/david44hello/paper_song_spherical_plateau_rigidity/tree/v1",
+          "hexagon_status": "NONE",
+          "palomar_id": "",
+          "platforms": {
+            "mathfolio": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://mathpreprints.org/PCCHK.GMJGR/mv1/",
+              "utc": "2027-01-01 14:30 UTC",
+              "has_pdf": true
+            },
+            "github": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://github.com/david44hello/paper_song_spherical_plateau_rigidity/tree/v1",
+              "tag": "v1",
+              "utc": "2027-01-01 14:26 UTC"
+            },
+            "zenodo": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://zenodo.org/records/25867864",
+              "record_id": "25867864",
+              "doi": "10.5281/zenodo.25867864",
+              "version": "v1",
+              "utc": "2027-01-01 14:30 UTC"
+            },
+            "hexagon": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "version": "",
+              "utc": ""
+            },
+            "palomar": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "utc": ""
+            }
+          },
+          "version_slug": "mv1",
+          "authors": [
+            {
+              "name": "Dave Goel",
+              "orcid": "0009-0008-7568-1943",
+              "handle": "davegoel"
+            }
+          ],
+          "pdf_sha256": "4cd6af5ba36f0189647b43c66baea5ab33640acee3e0afb2d7c864f2267312ac",
+          "pdf_bytes": 806228,
+          "proofs": {
+            "has_proofs": true,
+            "sha256sums_url": "https://mathpreprints.org/PCCHK.GMJGR/proofs/v1/SHA256SUMS.txt",
+            "tsr_url": "https://mathpreprints.org/PCCHK.GMJGR/proofs/v1/song_spherical_plateau_rigidity_v1.pdf.tsr",
+            "tsr_sums_url": "https://mathpreprints.org/PCCHK.GMJGR/proofs/v1/SHA256SUMS.txt.tsr",
+            "ots_url": "https://mathpreprints.org/PCCHK.GMJGR/proofs/v1/song_spherical_plateau_rigidity_v1.pdf.ots",
+            "ots_sums_url": "https://mathpreprints.org/PCCHK.GMJGR/proofs/v1/SHA256SUMS.txt.ots",
+            "proof_doc_url": "https://mathpreprints.org/PCCHK.GMJGR/proofs/v1/TIMESTAMP_PROOF.md",
+            "github_timestamps_url": "https://github.com/david44hello/paper_song_spherical_plateau_rigidity/tree/main/timestamps/v1",
+            "files": [
+              "SHA256SUMS.txt",
+              "SHA256SUMS.txt.ots",
+              "SHA256SUMS.txt.tsr",
+              "TIMESTAMP_PROOF.md",
+              "TIMESTAMP_PROOF.txt",
+              "song_spherical_plateau_rigidity_v1.pdf.ots",
+              "song_spherical_plateau_rigidity_v1.pdf.tsr"
+            ]
+          }
+        }
+      ],
+      "mirrors": {
+        "master": {
+          "version": "MV1",
+          "url": "https://mathfolio.org/PCCHK.GMJGR",
+          "status": "Master",
+          "pdf_url": "https://mathpreprints.org/PCCHK.GMJGR/v1.pdf"
+        },
+        "zenodo": {
+          "version": "MV1",
+          "doi": "10.5281/zenodo.25867863",
+          "record_id": "25867864",
+          "url": "https://doi.org/10.5281/zenodo.25867863",
+          "status": "Live (MV1)"
+        },
+        "github": {
+          "repo": "david44hello/paper_song_spherical_plateau_rigidity",
+          "version": "MV1",
+          "tag": "v1",
+          "url": "https://github.com/david44hello/paper_song_spherical_plateau_rigidity",
+          "status": "Live (MV1)"
+        },
+        "hexagon": {
+          "id": "",
+          "version": "",
+          "url": "",
+          "status": "Not on Hexagon"
+        },
+        "palomar": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "arxiv": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "lean4": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "summary": "",
+          "url": ""
+        },
+        "lean": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "url": ""
+        }
+      }
+    },
     {
       "master_id": "HKQMS.LHRHD",
       "user": "davegoel",
