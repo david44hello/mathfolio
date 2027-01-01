@@ -1,7 +1,7 @@
 {
   "site_name": "MathPreprints",
   "domain": "mathpreprints.org",
-  "generated_utc": "2027-01-01T03:52:58Z",
+  "generated_utc": "2027-01-01T04:03:04Z",
   "users": [
     {
       "username": "davegoel",
@@ -637,7 +637,7 @@
           "earliest_utc_iso": "2027-01-01T02:06:53Z",
           "earliest_source": "GitHub",
           "date": "2027-01-01",
-          "pdf_url": "https://mathpreprints.org/CZFLK.SFFDX/v1.pdf",
+          "pdf_url": "https://zenodo.org/records/25856158/files/convex_fronts_hyperbolic_space_v1.pdf",
           "lean4": false,
           "lean4_status": "none",
           "lean4_url": "",
@@ -3784,15 +3784,15 @@
           "earliest_source": "GitHub",
           "date": "2026-12-31",
           "pdf_url": "https://mathpreprints.org/RFPLW.VLTFK/v1.pdf",
-          "lean4": false,
-          "lean4_status": "none",
-          "lean4_url": "",
+          "lean4": true,
+          "lean4_status": "verified",
+          "lean4_url": "https://github.com/david44hello/paper_soft_potential_boltzmann_landau/tree/v1",
           "note": "",
           "zenodo_record_id": "25835521",
           "zenodo_url": "https://zenodo.org/records/25835521",
           "github_tag": "v1",
           "github_tag_url": "https://github.com/david44hello/paper_soft_potential_boltzmann_landau/tree/v1",
-          "hexagon_status": "NONE",
+          "hexagon_status": "QUEUED",
           "palomar_id": "",
           "platforms": {
             "mathfolio": {
@@ -3820,7 +3820,7 @@
             },
             "hexagon": {
               "present": false,
-              "status": "NONE",
+              "status": "QUEUED",
               "url": "",
               "id": "",
               "version": "",
@@ -3903,17 +3903,17 @@
           "status": ""
         },
         "lean4": {
-          "status": "NONE",
-          "verified": false,
-          "label": "",
-          "summary": "",
-          "url": ""
+          "status": "VERIFIED",
+          "verified": true,
+          "label": "Lean 4",
+          "summary": "Lean 4 verified (11 checked statements)",
+          "url": "https://github.com/david44hello/paper_soft_potential_boltzmann_landau/tree/main/lean"
         },
         "lean": {
-          "status": "NONE",
-          "verified": false,
-          "label": "",
-          "url": ""
+          "status": "VERIFIED",
+          "verified": true,
+          "label": "Lean 4 verified (11 checked statements)",
+          "url": "https://github.com/david44hello/paper_soft_potential_boltzmann_landau/tree/main/lean"
         }
       }
     },
@@ -5200,7 +5200,7 @@
           "zenodo_url": "https://zenodo.org/records/25821128",
           "github_tag": "v1",
           "github_tag_url": "https://github.com/david44hello/paper_boltzmann_h_theorem_kac_particles/tree/v1",
-          "hexagon_status": "NONE",
+          "hexagon_status": "QUEUED",
           "palomar_id": "",
           "platforms": {
             "mathfolio": {
@@ -5228,7 +5228,7 @@
             },
             "hexagon": {
               "present": false,
-              "status": "NONE",
+              "status": "QUEUED",
               "url": "",
               "id": "",
               "version": "",
@@ -6443,7 +6443,7 @@
           "zenodo_url": "https://zenodo.org/records/25837864",
           "github_tag": "v2",
           "github_tag_url": "https://github.com/david44hello/paper_kac_exponential_relaxation_without_chaos/tree/v2",
-          "hexagon_status": "NONE",
+          "hexagon_status": "QUEUED",
           "palomar_id": "",
           "platforms": {
             "mathfolio": {
@@ -6471,7 +6471,7 @@
             },
             "hexagon": {
               "present": false,
-              "status": "NONE",
+              "status": "QUEUED",
               "url": "",
               "id": "",
               "version": "",
@@ -9941,7 +9941,7 @@
           "zenodo_url": "https://zenodo.org/records/25797174",
           "github_tag": "v1",
           "github_tag_url": "https://github.com/david44hello/paper_hilbert_expansion_every_order/tree/v1",
-          "hexagon_status": "MODERATION",
+          "hexagon_status": "LIVE",
           "palomar_id": "",
           "platforms": {
             "mathfolio": {
@@ -9968,12 +9968,12 @@
               "utc": "2026-12-30 15:30 UTC"
             },
             "hexagon": {
-              "present": false,
-              "status": "MODERATION",
-              "url": "",
-              "id": "",
+              "present": true,
+              "status": "LIVE",
+              "url": "https://hexagonmath.org/2701.00089",
+              "id": "2701.00089",
               "version": "",
-              "utc": ""
+              "utc": "2027-01-01 01:18 UTC"
             },
             "palomar": {
               "present": false,
@@ -10036,10 +10036,10 @@
           "status": "Live (MV1)"
         },
         "hexagon": {
-          "id": "",
-          "version": "",
-          "url": "",
-          "status": "Not on Hexagon"
+          "id": "2701.00089",
+          "version": "MV1",
+          "url": "https://hexagonmath.org/2701.00089",
+          "status": "Live (MV1)"
         },
         "palomar": {
           "id": "",
@@ -10689,7 +10689,7 @@
           "zenodo_url": "https://zenodo.org/records/25790940",
           "github_tag": "v2",
           "github_tag_url": "https://github.com/david44hello/paper_hard_sphere_gas_follows_euler/tree/v2",
-          "hexagon_status": "MODERATION",
+          "hexagon_status": "LIVE",
           "palomar_id": "",
           "platforms": {
             "mathfolio": {
@@ -10716,12 +10716,12 @@
               "utc": "2026-12-30 15:10 UTC"
             },
             "hexagon": {
-              "present": false,
-              "status": "MODERATION",
-              "url": "",
-              "id": "",
+              "present": true,
+              "status": "LIVE",
+              "url": "https://hexagonmath.org/2701.00068",
+              "id": "2701.00068",
               "version": "",
-              "utc": ""
+              "utc": "2027-01-01 00:53 UTC"
             },
             "palomar": {
               "present": false,
@@ -10872,10 +10872,10 @@
           "status": "Live (MV2)"
         },
         "hexagon": {
-          "id": "",
-          "version": "",
-          "url": "",
-          "status": "Not on Hexagon"
+          "id": "2701.00068",
+          "version": "MV2",
+          "url": "https://hexagonmath.org/2701.00068",
+          "status": "Live (MV2)"
         },
         "palomar": {
           "id": "",
@@ -11437,7 +11437,7 @@
           "zenodo_url": "https://zenodo.org/records/25780638",
           "github_tag": "v1",
           "github_tag_url": "https://github.com/david44hello/paper_hard_sphere_gas_between_walls/tree/v1",
-          "hexagon_status": "MODERATION",
+          "hexagon_status": "LIVE",
           "palomar_id": "",
           "platforms": {
             "mathfolio": {
@@ -11464,12 +11464,12 @@
               "utc": "2026-12-30 06:30 UTC"
             },
             "hexagon": {
-              "present": false,
-              "status": "MODERATION",
-              "url": "",
-              "id": "",
+              "present": true,
+              "status": "LIVE",
+              "url": "https://hexagonmath.org/2701.00124",
+              "id": "2701.00124",
               "version": "",
-              "utc": ""
+              "utc": "2027-01-01 02:08 UTC"
             },
             "palomar": {
               "present": false,
@@ -11532,10 +11532,10 @@
           "status": "Live (MV1)"
         },
         "hexagon": {
-          "id": "",
-          "version": "",
-          "url": "",
-          "status": "Not on Hexagon"
+          "id": "2701.00124",
+          "version": "MV1",
+          "url": "https://hexagonmath.org/2701.00124",
+          "status": "Live (MV1)"
         },
         "palomar": {
           "id": "",
@@ -24857,7 +24857,7 @@
           "zenodo_url": "https://zenodo.org/records/25741582",
           "github_tag": "v1",
           "github_tag_url": "https://github.com/david44hello/paper_n_body_meromorphic_first_integrals/tree/v1",
-          "hexagon_status": "MODERATION",
+          "hexagon_status": "LIVE",
           "palomar_id": "",
           "platforms": {
             "mathfolio": {
@@ -24884,12 +24884,12 @@
               "utc": "2026-12-29 06:40 UTC"
             },
             "hexagon": {
-              "present": false,
-              "status": "MODERATION",
-              "url": "",
-              "id": "",
+              "present": true,
+              "status": "LIVE",
+              "url": "https://hexagonmath.org/2701.00110",
+              "id": "2701.00110",
               "version": "",
-              "utc": ""
+              "utc": "2027-01-01 01:43 UTC"
             },
             "palomar": {
               "present": false,
@@ -24952,10 +24952,10 @@
           "status": "Live (MV1)"
         },
         "hexagon": {
-          "id": "",
-          "version": "",
-          "url": "",
-          "status": "Not on Hexagon"
+          "id": "2701.00110",
+          "version": "MV1",
+          "url": "https://hexagonmath.org/2701.00110",
+          "status": "Live (MV1)"
         },
         "palomar": {
           "id": "",
@@ -35478,17 +35478,105 @@
         }
       ],
       "orcid": "0009-0008-7568-1943",
-      "title": "From Dimension Nine On, Every Closed Riemannian Manifold Contains Infinitely Many Minimal Hypersurfaces of Optimal Regularity",
-      "abstract": "We prove that every nonempty closed smooth Riemannian manifold of dimension D ≥ 9 contains infinitely many distinct connected closed minimal hypersurfaces of optimal regularity, that is, smoothly embedded outside a closed singular set of Hausdorff dimension at most D − 8. No curvature, genericity or orientability assumption is made. Together with Song's theorem in dimensions three through seven and our earlier result in dimension eight, this gives the optimal-regularity form of Yau's infinitude conjecture for all smooth metrics in all dimensions at least three. From dimension nine on, singular points need not be isolated. We follow the strategy of Song, but with regions whose boundaries may be singular. A finite cover, defined by the parity of crossings, turns the region between minimal hypersurfaces into a domain in a smooth closed manifold. A one-sided variational scheme with a distance penalty exhausts this domain by smaller regions. A distance comparison shows that, in each such region, the support of every nonzero stationary hypersurface varifold meets the closure of a fixed inner region. Finite warped ends and a variation of the metric near the singular set then recover the full min-max width. This work was done with the assistance of AI tools under the author's supervision and steer; the author takes full responsibility for all contents.",
+      "title": "The Optimal-Regularity Yau (1982) Conjecture Holds in All Dimensions",
+      "abstract": "We prove that every nonempty closed smooth Riemannian manifold of dimension D ≥ 9 contains infinitely many distinct connected closed minimal hypersurfaces of optimal regularity: each is the support of a multiplicity-one stationary integral (D − 1)-varifold, smoothly embedded outside a closed singular set of Hausdorff dimension at most D − 8, with locally stable regular part. No curvature, genericity, or orientability hypothesis is needed. Together with Song's theorem in dimensions three through seven and our earlier theorem in dimension eight, this settles the optimal-regularity form of Yau's infinitude conjecture for every smooth metric on every nonempty closed manifold of dimension at least three. From dimension nine on, singular sets can have positive Hausdorff dimension, so smooth tubular collars and isolated-singularity exhaustions are unavailable in general. Assuming for contradiction that only finitely many such hypersurfaces exist, we follow Song's core and volume-spectrum strategy on domains with singular boundaries. A finite Riemannian cover defined by crossing parity—the crossing-parity cover—places the cut core inside a smooth closed ambient manifold with no hypotheses on tangent cones. We exhaust this core by step-size limits of terminal regions of a one-sided distance-penalized variational scheme at volume-continuity parameters. A spatial distance comparison then forces every nonzero (D − 1)-varifold in each region with generalized mean curvature small relative to its forcing parameter to meet a fixed inner barrier. Finally, we attach finite weakly contracting warped ends to smooth approximations and apply a localized conformal variation over the singular and high-curvature locus; this realizes each positive limiting cylindrical-end width inside the core with no mass loss. Lean source link (when available): https://github.com/david44hello/paper_minimal_hypersurfaces_dimension_nine_and_higher/tree/main/lean This work was done with the assistance of AI tools under the author's supervision and steer; the author takes full responsibility for all contents.",
       "category": "Mathematics",
       "discipline": "Mathematics",
-      "latest_version": "MV1",
-      "version_count": 1,
+      "latest_version": "MV2",
+      "version_count": 2,
       "first_date": "2026-12-27T04:26:37Z",
-      "latest_date": "2026-12-27T04:26:37Z",
+      "latest_date": "2027-01-01T03:47:40Z",
       "published_date": "2026-12-27",
-      "pdf_url": "https://mathpreprints.org/KSFRP.KDWHP/v1.pdf",
+      "pdf_url": "https://mathpreprints.org/KSFRP.KDWHP/v2.pdf",
       "versions": [
+        {
+          "orig_version": "v2",
+          "version": "MV2",
+          "earliest_utc": "2027-01-01 03:47 UTC",
+          "earliest_utc_iso": "2027-01-01T03:47:40Z",
+          "earliest_source": "GitHub",
+          "date": "2027-01-01",
+          "pdf_url": "https://mathpreprints.org/KSFRP.KDWHP/v2.pdf",
+          "lean4": false,
+          "lean4_status": "none",
+          "lean4_url": "",
+          "note": "",
+          "zenodo_record_id": "25857633",
+          "zenodo_url": "https://zenodo.org/records/25857633",
+          "github_tag": "v2",
+          "github_tag_url": "https://github.com/david44hello/paper_minimal_hypersurfaces_dimension_nine_and_higher/tree/v2",
+          "hexagon_status": "NONE",
+          "palomar_id": "",
+          "platforms": {
+            "mathfolio": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://mathpreprints.org/KSFRP.KDWHP/mv2/",
+              "utc": "2027-01-01 04:00 UTC",
+              "has_pdf": true
+            },
+            "github": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://github.com/david44hello/paper_minimal_hypersurfaces_dimension_nine_and_higher/tree/v2",
+              "tag": "v2",
+              "utc": "2027-01-01 03:47 UTC"
+            },
+            "zenodo": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://zenodo.org/records/25857633",
+              "record_id": "25857633",
+              "doi": "10.5281/zenodo.25857633",
+              "version": "v2",
+              "utc": "2027-01-01 04:00 UTC"
+            },
+            "hexagon": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "version": "",
+              "utc": ""
+            },
+            "palomar": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "utc": ""
+            }
+          },
+          "version_slug": "mv2",
+          "authors": [
+            {
+              "name": "Dave Goel",
+              "orcid": "0009-0008-7568-1943",
+              "handle": "davegoel"
+            }
+          ],
+          "pdf_sha256": "4e611573bd5203db3a59ff388b4d4ee77c23ab3e90f4beb533f2ca2ee3d5bbcd",
+          "pdf_bytes": 703221,
+          "proofs": {
+            "has_proofs": true,
+            "sha256sums_url": "https://mathpreprints.org/KSFRP.KDWHP/proofs/v2/SHA256SUMS.txt",
+            "tsr_url": "https://mathpreprints.org/KSFRP.KDWHP/proofs/v2/minimal_hypersurfaces_dimension_nine_and_higher_v2.pdf.tsr",
+            "tsr_sums_url": "https://mathpreprints.org/KSFRP.KDWHP/proofs/v2/SHA256SUMS.txt.tsr",
+            "ots_url": "https://mathpreprints.org/KSFRP.KDWHP/proofs/v2/minimal_hypersurfaces_dimension_nine_and_higher_v2.pdf.ots",
+            "ots_sums_url": "https://mathpreprints.org/KSFRP.KDWHP/proofs/v2/SHA256SUMS.txt.ots",
+            "proof_doc_url": "https://mathpreprints.org/KSFRP.KDWHP/proofs/v2/TIMESTAMP_PROOF.md",
+            "github_timestamps_url": "https://github.com/david44hello/paper_minimal_hypersurfaces_dimension_nine_and_higher/tree/main/timestamps/v2",
+            "files": [
+              "SHA256SUMS.txt",
+              "SHA256SUMS.txt.ots",
+              "SHA256SUMS.txt.tsr",
+              "TIMESTAMP_PROOF.md",
+              "TIMESTAMP_PROOF.txt",
+              "minimal_hypersurfaces_dimension_nine_and_higher_v2.pdf.ots",
+              "minimal_hypersurfaces_dimension_nine_and_higher_v2.pdf.tsr"
+            ]
+          }
+        },
         {
           "orig_version": "v1",
           "version": "MV1",
@@ -35580,24 +35668,24 @@
       ],
       "mirrors": {
         "master": {
-          "version": "MV1",
+          "version": "MV2",
           "url": "https://mathfolio.org/KSFRP.KDWHP",
           "status": "Master",
-          "pdf_url": "https://mathpreprints.org/KSFRP.KDWHP/v1.pdf"
+          "pdf_url": "https://mathpreprints.org/KSFRP.KDWHP/v2.pdf"
         },
         "zenodo": {
-          "version": "MV1",
+          "version": "MV2",
           "doi": "10.5281/zenodo.25675822",
-          "record_id": "25675823",
+          "record_id": "25857633",
           "url": "https://doi.org/10.5281/zenodo.25675822",
-          "status": "Live (MV1)"
+          "status": "Live (MV2)"
         },
         "github": {
           "repo": "david44hello/paper_minimal_hypersurfaces_dimension_nine_and_higher",
-          "version": "MV1",
-          "tag": "v1",
+          "version": "MV2",
+          "tag": "v2",
           "url": "https://github.com/david44hello/paper_minimal_hypersurfaces_dimension_nine_and_higher",
-          "status": "Live (MV1)"
+          "status": "Live (MV2)"
         },
         "hexagon": {
           "id": "",
@@ -56150,7 +56238,7 @@
           "zenodo_url": "https://zenodo.org/records/25680190",
           "github_tag": "v3",
           "github_tag_url": "https://github.com/david44hello/paper_3d-phi4-hard-disk-slow-scattering/tree/v3",
-          "hexagon_status": "MODERATION",
+          "hexagon_status": "LIVE",
           "palomar_id": "",
           "platforms": {
             "mathfolio": {
@@ -56177,12 +56265,12 @@
               "utc": "2026-12-27 09:05 UTC"
             },
             "hexagon": {
-              "present": false,
-              "status": "MODERATION",
-              "url": "",
-              "id": "",
+              "present": true,
+              "status": "LIVE",
+              "url": "https://hexagonmath.org/2701.00166",
+              "id": "2701.00166",
               "version": "",
-              "utc": ""
+              "utc": "2027-01-01 03:23 UTC"
             },
             "palomar": {
               "present": false,
@@ -56421,10 +56509,10 @@
           "status": "Live (MV3)"
         },
         "hexagon": {
-          "id": "",
-          "version": "",
-          "url": "",
-          "status": "Not on Hexagon"
+          "id": "2701.00166",
+          "version": "MV3",
+          "url": "https://hexagonmath.org/2701.00166",
+          "status": "Live (MV3)"
         },
         "palomar": {
           "id": "",
@@ -94725,7 +94813,7 @@
           "zenodo_url": "https://zenodo.org/records/25679946",
           "github_tag": "v4",
           "github_tag_url": "https://github.com/david44hello/paper_farrell-jones-surgery-injectivity-away-from-two/tree/v4",
-          "hexagon_status": "MODERATION",
+          "hexagon_status": "LIVE",
           "palomar_id": "",
           "platforms": {
             "mathfolio": {
@@ -94752,12 +94840,12 @@
               "utc": "2026-12-27 09:00 UTC"
             },
             "hexagon": {
-              "present": false,
-              "status": "MODERATION",
-              "url": "https://hexagonmath.org/2612.04025",
-              "id": "2612.04025",
+              "present": true,
+              "status": "LIVE",
+              "url": "https://hexagonmath.org/2701.00152",
+              "id": "2701.00152",
               "version": "",
-              "utc": ""
+              "utc": "2027-01-01 02:58 UTC"
             },
             "palomar": {
               "present": false,
@@ -94989,7 +95077,7 @@
           "zenodo_url": "https://zenodo.org/records/25437534",
           "github_tag": "v1",
           "github_tag_url": "https://github.com/david44hello/paper_farrell-jones-surgery-injectivity-away-from-two/tree/v1",
-          "hexagon_status": "LIVE",
+          "hexagon_status": "NONE",
           "palomar_id": "",
           "platforms": {
             "mathfolio": {
@@ -95016,11 +95104,11 @@
               "utc": "2026-12-20 03:54 UTC"
             },
             "hexagon": {
-              "present": true,
-              "status": "LIVE",
-              "url": "https://hexagonmath.org/2612.04025v1",
-              "id": "2612.04025",
-              "version": "v1",
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "version": "",
               "utc": ""
             },
             "palomar": {
@@ -95084,10 +95172,10 @@
           "status": "Live (MV4)"
         },
         "hexagon": {
-          "id": "2612.04025",
-          "version": "MV1",
-          "url": "https://hexagonmath.org/2612.04025",
-          "status": "Live (MV1)"
+          "id": "2701.00152",
+          "version": "MV4",
+          "url": "https://hexagonmath.org/2701.00152",
+          "status": "Live (MV4)"
         },
         "palomar": {
           "id": "",
