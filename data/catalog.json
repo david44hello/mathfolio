@@ -1,7 +1,7 @@
 {
   "site_name": "MathPreprints",
   "domain": "mathpreprints.org",
-  "generated_utc": "2027-01-01T05:08:24Z",
+  "generated_utc": "2027-01-01T05:26:24Z",
   "users": [
     {
       "username": "davegoel",
@@ -9,7 +9,7 @@
       "orcid": "0009-0008-7568-1943",
       "affiliation": "Independent",
       "hosting_mode": "hosted",
-      "paper_count": 736,
+      "paper_count": 739,
       "profile_path": "/u/davegoel/",
       "scholar_url": "https://scholar.google.com/citations?user=9O2t-MoAAAAJ",
       "arxiv_url": "https://arxiv.org/a/goel_d_2.html",
@@ -37,8 +37,173 @@
       "external_works": []
     }
   ],
-  "paper_count": 736,
+  "paper_count": 739,
   "papers": [
+    {
+      "master_id": "KPRMF.VXLXR",
+      "user": "davegoel",
+      "lifecycle_state": "ACTIVE",
+      "author": "Dave Goel",
+      "authors": [
+        {
+          "name": "Dave Goel",
+          "orcid": "0009-0008-7568-1943",
+          "handle": "davegoel"
+        }
+      ],
+      "orcid": "0009-0008-7568-1943",
+      "title": "Uniform Exponential Fisher Contraction Holds for Maxwell and Hard-Potential Landau Particles and Mixtures and Can Fail for Boltzmann Gases",
+      "abstract": "We prove prefactor-one uniform exponential contraction of intrinsic Fisher information for the Landau particle system on the sphere of zero momentum and energy dN: for every dimension d ≥ 2, every N ≥ 3, and every collision rate r^γ with 0 ≤ γ ≤ 2, the canonical evolution satisfies i_N(F_t) ≤ exp(−λ_d t)i_N(F₀) from finite initial information, with no additive remainder, no moment hypothesis beyond energy, and without assuming propagation of chaos (assuming permutation symmetry when d = 2 and γ > 1), yielding a uniform spectral gap. Extending the smooth static particle inequality to unequal masses in a fixed positive compact interval—removing planar exchange symmetry through γ = 2—and disintegrating an unconditioned product at a single instant transfers the bound directly to the nonlinear homogeneous Landau system for arbitrary finite mixtures with constant-multiple r^γ rates on all pairs (including self-interactions) and a common positive lower bound, giving an a priori linear dissipation inequality and conditional exponential relative Fisher relaxation for strictly positive solutions continuously differentiable in time with values in Schwartz space on compact positive-time intervals, at a rate independent of entropy, higher moments, number of species, and smallest species fraction; a separate a priori estimate under the entropy inequality and a finite moment of the indicated order continuous at zero yields logarithmic (k = 4) and algebraic (k > 4) decay for planar Coulomb (γ = −2) Landau mixtures on any finite connected graph of at least two species. By contrast, on smooth two-temperature mixtures approaching equilibrium with uniform polynomial moments and stretched-exponential moments in the stated ranges, the ratio of the absolute Boltzmann Fisher derivative to Fisher information (relative Fisher information for the continuum equations) tends to zero while the Landau ratio stays bounded below (and diverges for γ > 0). This dichotomy holds both for the full jump generator on the particle sphere (0 ≤ γ < 2 for bounded cutoff kernels including 2D hard disks and 3D hard spheres, 0 ≤ γ with γ+2s < 2 for non-cutoff power bounds, and γ = 0 for finite angular...",
+      "category": "Mathematics",
+      "discipline": "Mathematics",
+      "latest_version": "MV1",
+      "version_count": 1,
+      "first_date": "2027-01-01T05:22:30Z",
+      "latest_date": "2027-01-01T05:22:30Z",
+      "published_date": "2027-01-01",
+      "pdf_url": "https://mathpreprints.org/KPRMF.VXLXR/v1.pdf",
+      "versions": [
+        {
+          "orig_version": "v1",
+          "version": "MV1",
+          "earliest_utc": "2027-01-01 05:22 UTC",
+          "earliest_utc_iso": "2027-01-01T05:22:30Z",
+          "earliest_source": "GitHub",
+          "date": "2027-01-01",
+          "pdf_url": "https://mathpreprints.org/KPRMF.VXLXR/v1.pdf",
+          "lean4": false,
+          "lean4_status": "none",
+          "lean4_url": "",
+          "note": "",
+          "zenodo_record_id": "25858444",
+          "zenodo_url": "https://zenodo.org/records/25858444",
+          "github_tag": "v1",
+          "github_tag_url": "https://github.com/david44hello/paper_uniform_landau_fisher_contraction/tree/v1",
+          "hexagon_status": "NONE",
+          "palomar_id": "",
+          "platforms": {
+            "mathfolio": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://mathpreprints.org/KPRMF.VXLXR/mv1/",
+              "utc": "2027-01-01 05:25 UTC",
+              "has_pdf": true
+            },
+            "github": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://github.com/david44hello/paper_uniform_landau_fisher_contraction/tree/v1",
+              "tag": "v1",
+              "utc": "2027-01-01 05:22 UTC"
+            },
+            "zenodo": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://zenodo.org/records/25858444",
+              "record_id": "25858444",
+              "doi": "10.5281/zenodo.25858444",
+              "version": "v1",
+              "utc": "2027-01-01 05:25 UTC"
+            },
+            "hexagon": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "version": "",
+              "utc": ""
+            },
+            "palomar": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "utc": ""
+            }
+          },
+          "version_slug": "mv1",
+          "authors": [
+            {
+              "name": "Dave Goel",
+              "orcid": "0009-0008-7568-1943",
+              "handle": "davegoel"
+            }
+          ],
+          "pdf_sha256": "4ab47aa8c01e2fdb06258d7348398773c5163001ad805b4d33a74d50587ba9fd",
+          "pdf_bytes": 1898873,
+          "proofs": {
+            "has_proofs": true,
+            "sha256sums_url": "https://mathpreprints.org/KPRMF.VXLXR/proofs/v1/SHA256SUMS.txt",
+            "tsr_url": "https://mathpreprints.org/KPRMF.VXLXR/proofs/v1/uniform_landau_fisher_contraction_v1.pdf.tsr",
+            "tsr_sums_url": "https://mathpreprints.org/KPRMF.VXLXR/proofs/v1/SHA256SUMS.txt.tsr",
+            "ots_url": "https://mathpreprints.org/KPRMF.VXLXR/proofs/v1/uniform_landau_fisher_contraction_v1.pdf.ots",
+            "ots_sums_url": "https://mathpreprints.org/KPRMF.VXLXR/proofs/v1/SHA256SUMS.txt.ots",
+            "proof_doc_url": "https://mathpreprints.org/KPRMF.VXLXR/proofs/v1/TIMESTAMP_PROOF.md",
+            "github_timestamps_url": "https://github.com/david44hello/paper_uniform_landau_fisher_contraction/tree/main/timestamps/v1",
+            "files": [
+              "SHA256SUMS.txt",
+              "SHA256SUMS.txt.ots",
+              "SHA256SUMS.txt.tsr",
+              "TIMESTAMP_PROOF.md",
+              "TIMESTAMP_PROOF.txt",
+              "uniform_landau_fisher_contraction_v1.pdf.ots",
+              "uniform_landau_fisher_contraction_v1.pdf.tsr"
+            ]
+          }
+        }
+      ],
+      "mirrors": {
+        "master": {
+          "version": "MV1",
+          "url": "https://mathfolio.org/KPRMF.VXLXR",
+          "status": "Master",
+          "pdf_url": "https://mathpreprints.org/KPRMF.VXLXR/v1.pdf"
+        },
+        "zenodo": {
+          "version": "MV1",
+          "doi": "10.5281/zenodo.25858443",
+          "record_id": "25858444",
+          "url": "https://doi.org/10.5281/zenodo.25858443",
+          "status": "Live (MV1)"
+        },
+        "github": {
+          "repo": "david44hello/paper_uniform_landau_fisher_contraction",
+          "version": "MV1",
+          "tag": "v1",
+          "url": "https://github.com/david44hello/paper_uniform_landau_fisher_contraction",
+          "status": "Live (MV1)"
+        },
+        "hexagon": {
+          "id": "",
+          "version": "",
+          "url": "",
+          "status": "Not on Hexagon"
+        },
+        "palomar": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "arxiv": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "lean4": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "summary": "",
+          "url": ""
+        },
+        "lean": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "url": ""
+        }
+      }
+    },
     {
       "master_id": "QHNPD.CKBFB",
       "user": "davegoel",
@@ -141996,9 +142161,9 @@
           "earliest_source": "Zenodo",
           "date": "2026-12-15",
           "pdf_url": "https://mathpreprints.org/IDDYE.KPRHZ/v1.9.pdf",
-          "lean4": true,
-          "lean4_status": "partial",
-          "lean4_url": "https://github.com/david44hello/paper_unrestricted-telescope-conjecture/tree/v1.09",
+          "lean4": false,
+          "lean4_status": "none",
+          "lean4_url": "",
           "note": "",
           "zenodo_record_id": "25226253",
           "zenodo_url": "https://zenodo.org/records/25226253",
@@ -142099,17 +142264,17 @@
           "status": ""
         },
         "lean4": {
-          "status": "PARTIAL",
+          "status": "NONE",
           "verified": false,
-          "label": "Lean 4 (partial)",
-          "summary": "Partial Lean 4 companion (selected steps; see paper footnote)",
-          "url": "https://github.com/david44hello/paper_unrestricted-telescope-conjecture"
+          "label": "",
+          "summary": "",
+          "url": ""
         },
         "lean": {
-          "status": "PARTIAL",
+          "status": "NONE",
           "verified": false,
-          "label": "Partial Lean 4 companion (selected steps; see paper footnote)",
-          "url": "https://github.com/david44hello/paper_unrestricted-telescope-conjecture"
+          "label": "",
+          "url": ""
         }
       }
     },
@@ -169938,9 +170103,9 @@
           "earliest_source": "Zenodo",
           "date": "2026-12-10",
           "pdf_url": "https://mathpreprints.org/WNDGE.ARHSR/v1.26.pdf",
-          "lean4": true,
-          "lean4_status": "partial",
-          "lean4_url": "https://github.com/david44hello/paper_busemann-projection-barrier-hypercubes/tree/v1.26",
+          "lean4": false,
+          "lean4_status": "none",
+          "lean4_url": "",
           "note": "",
           "zenodo_record_id": "25061723",
           "zenodo_url": "https://zenodo.org/records/25061723",
@@ -170041,17 +170206,17 @@
           "status": ""
         },
         "lean4": {
-          "status": "PARTIAL",
+          "status": "NONE",
           "verified": false,
-          "label": "Lean 4 (partial)",
-          "summary": "Partial Lean 4 companion (selected steps; see paper footnote)",
-          "url": "https://github.com/david44hello/paper_busemann-projection-barrier-hypercubes"
+          "label": "",
+          "summary": "",
+          "url": ""
         },
         "lean": {
-          "status": "PARTIAL",
+          "status": "NONE",
           "verified": false,
-          "label": "Partial Lean 4 companion (selected steps; see paper footnote)",
-          "url": "https://github.com/david44hello/paper_busemann-projection-barrier-hypercubes"
+          "label": "",
+          "url": ""
         }
       }
     },
@@ -170236,9 +170401,9 @@
           "earliest_source": "Zenodo",
           "date": "2026-12-10",
           "pdf_url": "https://mathpreprints.org/SUDGF.YVSSC/v1.12.pdf",
-          "lean4": true,
-          "lean4_status": "partial",
-          "lean4_url": "https://github.com/david44hello/paper_mazur-program-b-effective-uniform/tree/v1.12",
+          "lean4": false,
+          "lean4_status": "none",
+          "lean4_url": "",
           "note": "",
           "zenodo_record_id": "25061398",
           "zenodo_url": "https://zenodo.org/records/25061398",
@@ -170339,17 +170504,17 @@
           "status": ""
         },
         "lean4": {
-          "status": "PARTIAL",
+          "status": "NONE",
           "verified": false,
-          "label": "Lean 4 (partial)",
-          "summary": "Partial Lean 4 companion (selected steps; see paper footnote)",
-          "url": "https://github.com/david44hello/paper_mazur-program-b-effective-uniform"
+          "label": "",
+          "summary": "",
+          "url": ""
         },
         "lean": {
-          "status": "PARTIAL",
+          "status": "NONE",
           "verified": false,
-          "label": "Partial Lean 4 companion (selected steps; see paper footnote)",
-          "url": "https://github.com/david44hello/paper_mazur-program-b-effective-uniform"
+          "label": "",
+          "url": ""
         }
       }
     },
@@ -172283,9 +172448,9 @@
           "earliest_source": "Zenodo",
           "date": "2026-12-08",
           "pdf_url": "https://mathpreprints.org/AMKIX.SGINZ/v1.pdf",
-          "lean4": true,
-          "lean4_status": "partial",
-          "lean4_url": "https://github.com/david44hello/paper_handlebody-group-smallest-finite-quotient/tree/v1.00",
+          "lean4": false,
+          "lean4_status": "none",
+          "lean4_url": "",
           "note": "",
           "zenodo_record_id": "24986595",
           "zenodo_url": "https://zenodo.org/records/24986595",
@@ -172386,17 +172551,17 @@
           "status": ""
         },
         "lean4": {
-          "status": "PARTIAL",
+          "status": "NONE",
           "verified": false,
-          "label": "Lean 4 (partial)",
-          "summary": "Partial Lean 4 companion (selected steps; see paper footnote)",
-          "url": "https://github.com/david44hello/paper_handlebody-group-smallest-finite-quotient"
+          "label": "",
+          "summary": "",
+          "url": ""
         },
         "lean": {
-          "status": "PARTIAL",
+          "status": "NONE",
           "verified": false,
-          "label": "Partial Lean 4 companion (selected steps; see paper footnote)",
-          "url": "https://github.com/david44hello/paper_handlebody-group-smallest-finite-quotient"
+          "label": "",
+          "url": ""
         }
       }
     },
@@ -173082,9 +173247,9 @@
           "earliest_source": "Zenodo",
           "date": "2026-12-08",
           "pdf_url": "https://mathpreprints.org/FCOBN.NLPMA/v1.62.pdf",
-          "lean4": true,
-          "lean4_status": "partial",
-          "lean4_url": "https://github.com/david44hello/paper_thurston-earthquake-metric-unbounded-asymmetry/tree/v1.62",
+          "lean4": false,
+          "lean4_status": "none",
+          "lean4_url": "",
           "note": "",
           "zenodo_record_id": "24972923",
           "zenodo_url": "https://zenodo.org/records/24972923",
@@ -173185,17 +173350,17 @@
           "status": ""
         },
         "lean4": {
-          "status": "PARTIAL",
+          "status": "NONE",
           "verified": false,
-          "label": "Lean 4 (partial)",
-          "summary": "Partial Lean 4 companion (selected steps; see paper footnote)",
-          "url": "https://github.com/david44hello/paper_thurston-earthquake-metric-unbounded-asymmetry"
+          "label": "",
+          "summary": "",
+          "url": ""
         },
         "lean": {
-          "status": "PARTIAL",
+          "status": "NONE",
           "verified": false,
-          "label": "Partial Lean 4 companion (selected steps; see paper footnote)",
-          "url": "https://github.com/david44hello/paper_thurston-earthquake-metric-unbounded-asymmetry"
+          "label": "",
+          "url": ""
         }
       }
     },
@@ -173231,9 +173396,9 @@
           "earliest_source": "Zenodo",
           "date": "2026-12-08",
           "pdf_url": "https://mathpreprints.org/DXIQC.LOVZF/v1.2.pdf",
-          "lean4": true,
-          "lean4_status": "partial",
-          "lean4_url": "https://github.com/david44hello/paper_thurston-earthquake-metric-geodesic-convexity/tree/v1.02",
+          "lean4": false,
+          "lean4_status": "none",
+          "lean4_url": "",
           "note": "",
           "zenodo_record_id": "24971790",
           "zenodo_url": "https://zenodo.org/records/24971790",
@@ -173334,17 +173499,17 @@
           "status": ""
         },
         "lean4": {
-          "status": "PARTIAL",
+          "status": "NONE",
           "verified": false,
-          "label": "Lean 4 (partial)",
-          "summary": "Partial Lean 4 companion (selected steps; see paper footnote)",
-          "url": "https://github.com/david44hello/paper_thurston-earthquake-metric-geodesic-convexity"
+          "label": "",
+          "summary": "",
+          "url": ""
         },
         "lean": {
-          "status": "PARTIAL",
+          "status": "NONE",
           "verified": false,
-          "label": "Partial Lean 4 companion (selected steps; see paper footnote)",
-          "url": "https://github.com/david44hello/paper_thurston-earthquake-metric-geodesic-convexity"
+          "label": "",
+          "url": ""
         }
       }
     },
@@ -174190,9 +174355,9 @@
           "earliest_source": "Zenodo",
           "date": "2026-12-08",
           "pdf_url": "https://mathpreprints.org/TBQXG.KBDMQ/v1.1.pdf",
-          "lean4": true,
-          "lean4_status": "partial",
-          "lean4_url": "https://github.com/david44hello/paper_runde-spronk-wiersma-2026-operator-connes-amenability/tree/v1.01",
+          "lean4": false,
+          "lean4_status": "none",
+          "lean4_url": "",
           "note": "",
           "zenodo_record_id": "24959373",
           "zenodo_url": "https://zenodo.org/records/24959373",
@@ -174293,17 +174458,17 @@
           "status": ""
         },
         "lean4": {
-          "status": "PARTIAL",
+          "status": "NONE",
           "verified": false,
-          "label": "Lean 4 (partial)",
-          "summary": "Partial Lean 4 companion (selected steps; see paper footnote)",
-          "url": "https://github.com/david44hello/paper_runde-spronk-wiersma-2026-operator-connes-amenability"
+          "label": "",
+          "summary": "",
+          "url": ""
         },
         "lean": {
-          "status": "PARTIAL",
+          "status": "NONE",
           "verified": false,
-          "label": "Partial Lean 4 companion (selected steps; see paper footnote)",
-          "url": "https://github.com/david44hello/paper_runde-spronk-wiersma-2026-operator-connes-amenability"
+          "label": "",
+          "url": ""
         }
       }
     },
@@ -174339,9 +174504,9 @@
           "earliest_source": "Zenodo",
           "date": "2026-12-07",
           "pdf_url": "https://mathpreprints.org/XSEXL.YEZYB/v1.pdf",
-          "lean4": true,
-          "lean4_status": "partial",
-          "lean4_url": "https://github.com/david44hello/paper_stelzig-2022-refined-betti-frolicher/tree/v1.00",
+          "lean4": false,
+          "lean4_status": "none",
+          "lean4_url": "",
           "note": "",
           "zenodo_record_id": "24952304",
           "zenodo_url": "https://zenodo.org/records/24952304",
@@ -174442,17 +174607,17 @@
           "status": ""
         },
         "lean4": {
-          "status": "PARTIAL",
+          "status": "NONE",
           "verified": false,
-          "label": "Lean 4 (partial)",
-          "summary": "Partial Lean 4 companion (selected steps; see paper footnote)",
-          "url": "https://github.com/david44hello/paper_stelzig-2022-refined-betti-frolicher"
+          "label": "",
+          "summary": "",
+          "url": ""
         },
         "lean": {
-          "status": "PARTIAL",
+          "status": "NONE",
           "verified": false,
-          "label": "Partial Lean 4 companion (selected steps; see paper footnote)",
-          "url": "https://github.com/david44hello/paper_stelzig-2022-refined-betti-frolicher"
+          "label": "",
+          "url": ""
         }
       }
     },
@@ -197726,148 +197891,9 @@
       }
     },
     {
-      "master_id": "QCFTK.DEZDN",
-      "user": "davegoel",
-      "author": "Dave Goel",
-      "authors": [
-        {
-          "name": "Dave Goel",
-          "orcid": "0009-0008-7568-1943",
-          "handle": "davegoel"
-        }
-      ],
-      "orcid": "0009-0008-7568-1943",
-      "title": "The Lee (2026) conjecture on the diameters of order and chain polytopes fails in both directions, and other miscellanea",
-      "abstract": "For a finite poset P, Stanley's order polytope 𝒪(P) and chain polytope 𝒞(P) have the same number of vertices and, by a theorem of Hibi, Li, Sahara and Shikama, the same number of edges. J. Lee recently conjectured that for a connected poset the diameters of their graphs differ by at most 1. We show that this fails in both directions. For every k ≥ 1 we describe a connected poset Bk with 3k elements on three consecutive antidiagonals of the grid ℤ2, for which the graph of 𝒪(Bk) has diameter exactly k, while the graph of 𝒞(Bk) has diameter exactly ⌊2k/3⌋ + 1. Their difference is therefore ⌈k/3⌉ − 1, and their ratio tends to 3/2. Hence no constant bounds diam 𝒪(P) − diam 𝒞(P) on connected posets. In the other direction, for every n ≥ 4 we construct a connected poset Pn with 2n2 + 5n + 1 elements such that diam 𝒪(Pn) = 2 and diam 𝒞(Pn) = 4. We also show that diam 𝒪(P) ≤ 2 implies diam 𝒞(P) ≤ 4 for every finite poset P, so a difference of 2 is the largest possible at order diameter 2.",
-      "category": "math.CO — Combinatorics",
-      "discipline": "Mathematics",
-      "latest_version": "MV1",
-      "version_count": 1,
-      "first_date": "2026-11-24T05:14:12Z",
-      "latest_date": "2026-11-24T05:14:12Z",
-      "published_date": "2026-11-24",
-      "pdf_url": "https://mathpreprints.org/QCFTK.DEZDN/v4.40.pdf",
-      "versions": [
-        {
-          "orig_version": "v4.40",
-          "version": "MV1",
-          "earliest_utc": "2026-11-24 05:14 UTC",
-          "earliest_utc_iso": "2026-11-24T05:14:12Z",
-          "earliest_source": "Zenodo",
-          "date": "2026-11-24",
-          "pdf_url": "https://mathpreprints.org/QCFTK.DEZDN/v4.40.pdf",
-          "lean4": false,
-          "lean4_status": "none",
-          "lean4_url": "",
-          "note": "",
-          "zenodo_record_id": "24489337",
-          "zenodo_url": "https://zenodo.org/records/24489337",
-          "github_tag": "",
-          "github_tag_url": "https://github.com/david44hello/papers_supporting_materials/tree/main/lee-2026-conjecture",
-          "hexagon_status": "LIVE",
-          "palomar_id": "",
-          "platforms": {
-            "mathfolio": {
-              "present": true,
-              "status": "LIVE",
-              "url": "https://mathpreprints.org/QCFTK.DEZDN/mv1/",
-              "utc": "2026-12-21 23:22 UTC",
-              "has_pdf": true
-            },
-            "github": {
-              "present": true,
-              "status": "LIVE",
-              "url": "https://github.com/david44hello/papers_supporting_materials/tree/main/lee-2026-conjecture",
-              "tag": "",
-              "utc": "2026-11-24 05:14 UTC"
-            },
-            "zenodo": {
-              "present": true,
-              "status": "LIVE",
-              "url": "https://zenodo.org/records/24489337",
-              "record_id": "24489337",
-              "doi": "10.5281/zenodo.24489337",
-              "version": "4.40",
-              "utc": "2026-11-24 05:14 UTC"
-            },
-            "hexagon": {
-              "present": true,
-              "status": "LIVE",
-              "url": "https://hexagonmath.org/2611.00525v2",
-              "id": "2611.00525",
-              "version": "v2",
-              "utc": ""
-            },
-            "palomar": {
-              "present": false,
-              "status": "NONE",
-              "url": "",
-              "id": "",
-              "utc": ""
-            }
-          },
-          "version_slug": "mv1",
-          "authors": [
-            {
-              "name": "Dave Goel",
-              "orcid": "0009-0008-7568-1943",
-              "handle": "davegoel"
-            }
-          ],
-          "pdf_sha256": "cfeec39ef545ad37eb252baf073a97d2d62c68610ee15dafac15df9c790d4fce",
-          "pdf_bytes": 559433,
-          "proofs": {
-            "has_proofs": false
-          }
-        }
-      ],
-      "mirrors": {
-        "master": {
-          "version": "MV1",
-          "url": "https://mathfolio.org/QCFTK.DEZDN",
-          "status": "Master",
-          "pdf_url": "https://mathpreprints.org/QCFTK.DEZDN/v4.40.pdf"
-        },
-        "zenodo": {
-          "version": "MV1",
-          "doi": "10.5281/zenodo.23351398",
-          "record_id": "24489337",
-          "url": "https://doi.org/10.5281/zenodo.23351398",
-          "status": "Live (MV1)"
-        },
-        "github": {
-          "repo": "david44hello/papers_supporting_materials",
-          "version": "MV1",
-          "tag": "",
-          "url": "https://github.com/david44hello/papers_supporting_materials/tree/main/lee-2026-conjecture",
-          "status": "Live (MV1)"
-        },
-        "hexagon": {
-          "id": "2611.00525",
-          "version": "MV1",
-          "url": "https://hexagonmath.org/2611.00525",
-          "status": "Live (MV1)"
-        },
-        "palomar": {
-          "id": "",
-          "url": "",
-          "status": ""
-        },
-        "arxiv": {
-          "id": "",
-          "url": "",
-          "status": ""
-        },
-        "lean": {
-          "verified": false,
-          "label": "",
-          "url": ""
-        }
-      }
-    },
-    {
       "master_id": "LYTHZ.QZNNB",
       "user": "davegoel",
+      "lifecycle_state": "ACTIVE",
       "author": "Dave Goel",
       "authors": [
         {
@@ -197998,7 +198024,15 @@
           "url": "",
           "status": ""
         },
+        "lean4": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "summary": "",
+          "url": ""
+        },
         "lean": {
+          "status": "NONE",
           "verified": false,
           "label": "",
           "url": ""
@@ -204067,6 +204101,226 @@
       }
     },
     {
+      "master_id": "HNRJM.STVQP",
+      "user": "davegoel",
+      "lifecycle_state": "ACTIVE",
+      "author": "Dave Goel",
+      "authors": [
+        {
+          "name": "Dave Goel",
+          "orcid": "0009-0008-7568-1943",
+          "handle": "davegoel"
+        }
+      ],
+      "orcid": "0009-0008-7568-1943",
+      "title": "Xia's equations for the Higman–McLaughlin (1961) conjecture: exact solution counts when the norm equation is replaced by its sum, and other miscellanea",
+      "abstract": "Every known finite flag-transitive projective plane is Desarguesian, and it is an old conjecture, first mentioned by Higman and McLaughlin in 1961, that there are no others. By theorems of Kantor and of Thas and Zagier, a counterexample of order n would force p = n2 + n + 1 to be prime and make the subgroup of order n + 1 of Fp× a planar difference set. Then n ≡ 8 (mod 24), and from the difference set Xia derived a further necessary condition: a system of polynomial equations over a field of characteristic 3 has a solution. The system consists of a Frobenius relation, a norm equation, an autocorrelation equation and a doubling equation, and Xia conjectured that it has no solution for n > 8. We completely solve the norm-free system, obtained by replacing the norm equation by its sum over all indices: for every n ≡ 8 (mod 24) and every even divisor σ of n (the shift in the Frobenius relation), the resulting system has exactly 4∏i(3Li − 1) solutions, where the Li are the lengths of explicit Frobenius orbits on roots of unity. So any proof of Xia's conjecture must use the norm equation itself. For σ = 2 we show that, once the Fourier transform of the unknowns is fixed on the (n/2)-th roots of unity, the norm equation becomes two conditions, each involving only one eigenspace of an involution of the remaining parameters. For n = 2e with e ≥ 5 odd the two conditions are not independent: the remaining parameters lie on a conic. Xia's system with σ = 2 has at most 16 (4/3)b 3n/8 solutions (b ≥ 0 is an explicit integer, b = 0 when 16 | n), and at most 16(3n/8 − 1) when n = 2e with e ≥ 5 odd. For 8 | n, the analogous exact count, 4∏i(rLi − 1), holds for the norm-free versions of Xia's systems in every characteristic r with r ∤ pn and r ≢ −1 modulo the 2-part of n. We show that solutions of a special form force every odd prime factor of n to be a base-2 Wieferich prime, and verify by computation that at σ = 2 the system has no solution for n = 32, 56 and 80, and that at n = 128 it has none for any even σ dividing 128. For n = 2e and the system without its Frobenius relation, which Xia conjectures has no solution, a group of n2/4 affine substitutions of the indices acts...",
+      "category": "math.CO — Combinatorics",
+      "discipline": "Mathematics",
+      "latest_version": "MV2",
+      "version_count": 2,
+      "first_date": "2026-11-05T03:30:08Z",
+      "latest_date": "2026-11-23T10:35:22Z",
+      "published_date": "2026-11-05",
+      "pdf_url": "",
+      "versions": [
+        {
+          "orig_version": "v4.20",
+          "version": "MV2",
+          "earliest_utc": "2026-11-23 10:35 UTC",
+          "earliest_utc_iso": "2026-11-23T10:35:22Z",
+          "earliest_source": "Zenodo",
+          "date": "2026-11-23",
+          "pdf_url": "",
+          "lean4": false,
+          "lean4_status": "none",
+          "lean4_url": "",
+          "note": "",
+          "zenodo_record_id": "24461817",
+          "zenodo_url": "https://zenodo.org/records/24461817",
+          "github_tag": "",
+          "github_tag_url": "",
+          "hexagon_status": "NONE",
+          "palomar_id": "",
+          "platforms": {
+            "mathfolio": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://mathpreprints.org/HNRJM.STVQP/mv2/",
+              "utc": "2027-01-01 05:26 UTC",
+              "has_pdf": false
+            },
+            "github": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "tag": "",
+              "utc": ""
+            },
+            "zenodo": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://zenodo.org/records/24461817",
+              "record_id": "24461817",
+              "doi": "10.5281/zenodo.24461817",
+              "version": "4.20",
+              "utc": "2026-11-23 10:35 UTC"
+            },
+            "hexagon": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "version": "",
+              "utc": ""
+            },
+            "palomar": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "utc": ""
+            }
+          },
+          "version_slug": "mv2",
+          "authors": [
+            {
+              "name": "Dave Goel",
+              "orcid": "0009-0008-7568-1943",
+              "handle": "davegoel"
+            }
+          ],
+          "pdf_sha256": "",
+          "pdf_bytes": 0,
+          "proofs": {
+            "has_proofs": false
+          }
+        },
+        {
+          "orig_version": "v3.70",
+          "version": "MV1",
+          "earliest_utc": "2026-11-05 03:30 UTC",
+          "earliest_utc_iso": "2026-11-05T03:30:08Z",
+          "earliest_source": "Zenodo",
+          "date": "2026-11-05",
+          "pdf_url": "",
+          "lean4": false,
+          "lean4_status": "none",
+          "lean4_url": "",
+          "note": "",
+          "zenodo_record_id": "23609693",
+          "zenodo_url": "https://zenodo.org/records/23609693",
+          "github_tag": "v3.70",
+          "github_tag_url": "https://github.com/david44hello/paper_higman-mclaughlin-1961-xia-equations/tree/v3.70",
+          "hexagon_status": "LIVE",
+          "palomar_id": "",
+          "platforms": {
+            "mathfolio": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://mathpreprints.org/HNRJM.STVQP/mv1/",
+              "utc": "2027-01-01 05:26 UTC",
+              "has_pdf": false
+            },
+            "github": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://github.com/david44hello/paper_higman-mclaughlin-1961-xia-equations/tree/v3.70",
+              "tag": "v3.70",
+              "utc": ""
+            },
+            "zenodo": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://zenodo.org/records/23609693",
+              "record_id": "23609693",
+              "doi": "10.5281/zenodo.23609693",
+              "version": "3.70",
+              "utc": "2026-11-05 03:30 UTC"
+            },
+            "hexagon": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://hexagonmath.org/2611.00916v1",
+              "id": "2611.00916",
+              "version": "v1",
+              "utc": ""
+            },
+            "palomar": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "utc": ""
+            }
+          },
+          "version_slug": "mv1",
+          "authors": [
+            {
+              "name": "Dave Goel",
+              "orcid": "0009-0008-7568-1943",
+              "handle": "davegoel"
+            }
+          ],
+          "pdf_sha256": "",
+          "pdf_bytes": 0,
+          "proofs": {
+            "has_proofs": false
+          }
+        }
+      ],
+      "mirrors": {
+        "master": {
+          "version": "MV2",
+          "url": "https://mathfolio.org/HNRJM.STVQP",
+          "status": "Master"
+        },
+        "zenodo": {
+          "version": "MV2",
+          "doi": "10.5281/zenodo.23609692",
+          "record_id": "24461817",
+          "url": "https://doi.org/10.5281/zenodo.23609692",
+          "status": "Live (MV2)"
+        },
+        "github": {
+          "repo": "david44hello/paper_higman-mclaughlin-1961-xia-equations",
+          "version": "MV1",
+          "tag": "v3.70",
+          "url": "https://github.com/david44hello/paper_higman-mclaughlin-1961-xia-equations",
+          "status": "Live (MV1)"
+        },
+        "hexagon": {
+          "id": "2611.00916",
+          "version": "MV1",
+          "url": "https://hexagonmath.org/2611.00916",
+          "status": "Live (MV1)"
+        },
+        "palomar": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "arxiv": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "lean4": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "summary": "",
+          "url": ""
+        },
+        "lean": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "url": ""
+        }
+      }
+    },
+    {
       "master_id": "WUARX.KVABQ",
       "user": "davegoel",
       "lifecycle_state": "ACTIVE",
@@ -204851,6 +205105,298 @@
           "verified": false,
           "label": "Partial Lean 4 companion (selected steps; see paper footnote)",
           "url": "https://github.com/david44hello/paper_gohberg-krupnik-2003-sharpness"
+        }
+      }
+    },
+    {
+      "master_id": "XXMCN.WBLSL",
+      "user": "davegoel",
+      "lifecycle_state": "ACTIVE",
+      "author": "Dave Goel",
+      "authors": [
+        {
+          "name": "Dave Goel",
+          "orcid": "0009-0008-7568-1943",
+          "handle": "davegoel"
+        }
+      ],
+      "orcid": "0009-0008-7568-1943",
+      "title": "The Esperet-Hendrey-Lagoutte-Marseloo-Norin-Steiner (2025) flow reconfiguration problem has a positive answer",
+      "abstract": "For a finite multigraph G and an integer k ≥ 2, let Mk(G) be the graph on the nowhere-zero ℤk-flows of G, and Ik(G) the graph on the integer flows F of G with 1 ≤ |F(e)| ≤ k − 1 on every edge; two flows are adjacent if the support of their difference is a cycle. We prove that Mk(G) and Ik(G) are connected for every finite bridgeless loopless multigraph G if k = 40, if k = 48, or if k is a multiple of 4 with k ≥ 52. This gives a positive answer to Problem 1.2 of Esperet, Hendrey, Lagoutte, Marseloo, Norin and Steiner. The same holds for k = 66, for every prime power pN with N ≥ 6, and for a set of moduli of natural density one; these results do not cover every k ≥ 40. For one fixed graph G it holds for every k above a bound that depends on G, primes included. The main tool is a master theorem for a finite abelian group Γ with a subgroup B and a set of steps. It gives the connectivity of the flow graph F(G, Γ) for every finite abelian group Γ that is not cyclic of prime-power order and has a subgroup of order at least 4 and index at least 10, for example every abelian group of order 40.",
+      "category": "math.CO — Combinatorics",
+      "discipline": "Mathematics",
+      "latest_version": "MV3",
+      "version_count": 3,
+      "first_date": "2026-10-30T23:22:10Z",
+      "latest_date": "2026-11-27T19:45:40Z",
+      "published_date": "2026-10-30",
+      "pdf_url": "",
+      "versions": [
+        {
+          "orig_version": "v3",
+          "version": "MV3",
+          "earliest_utc": "2026-11-27 19:45 UTC",
+          "earliest_utc_iso": "2026-11-27T19:45:40Z",
+          "earliest_source": "Zenodo",
+          "date": "2026-11-27",
+          "pdf_url": "",
+          "lean4": false,
+          "lean4_status": "none",
+          "lean4_url": "",
+          "note": "",
+          "zenodo_record_id": "24602791",
+          "zenodo_url": "https://zenodo.org/records/24602791",
+          "github_tag": "v3",
+          "github_tag_url": "https://github.com/david44hello/paper_esperet-2025-flow-reconfiguration/tree/v3",
+          "hexagon_status": "NONE",
+          "palomar_id": "",
+          "platforms": {
+            "mathfolio": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://mathpreprints.org/XXMCN.WBLSL/mv3/",
+              "utc": "2027-01-01 05:26 UTC",
+              "has_pdf": false
+            },
+            "github": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://github.com/david44hello/paper_esperet-2025-flow-reconfiguration/tree/v3",
+              "tag": "v3",
+              "utc": "2026-12-23 03:24 UTC"
+            },
+            "zenodo": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://zenodo.org/records/24602791",
+              "record_id": "24602791",
+              "doi": "10.5281/zenodo.24602791",
+              "version": "2026-11-27",
+              "utc": "2026-11-27 19:45 UTC"
+            },
+            "hexagon": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "version": "",
+              "utc": ""
+            },
+            "palomar": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "utc": ""
+            }
+          },
+          "version_slug": "mv3",
+          "authors": [
+            {
+              "name": "Dave Goel",
+              "orcid": "0009-0008-7568-1943",
+              "handle": "davegoel"
+            }
+          ],
+          "pdf_sha256": "",
+          "pdf_bytes": 0,
+          "proofs": {
+            "has_proofs": false
+          }
+        },
+        {
+          "orig_version": "v2",
+          "version": "MV2",
+          "earliest_utc": "2026-11-25 18:41 UTC",
+          "earliest_utc_iso": "2026-11-25T18:41:08Z",
+          "earliest_source": "Zenodo",
+          "date": "2026-11-25",
+          "pdf_url": "",
+          "lean4": false,
+          "lean4_status": "none",
+          "lean4_url": "",
+          "note": "",
+          "zenodo_record_id": "24540902",
+          "zenodo_url": "https://zenodo.org/records/24540902",
+          "github_tag": "v2",
+          "github_tag_url": "https://github.com/david44hello/paper_esperet-2025-flow-reconfiguration/tree/v2",
+          "hexagon_status": "LIVE",
+          "palomar_id": "",
+          "platforms": {
+            "mathfolio": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://mathpreprints.org/XXMCN.WBLSL/mv2/",
+              "utc": "2027-01-01 05:26 UTC",
+              "has_pdf": false
+            },
+            "github": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://github.com/david44hello/paper_esperet-2025-flow-reconfiguration/tree/v2",
+              "tag": "v2",
+              "utc": ""
+            },
+            "zenodo": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://zenodo.org/records/24540902",
+              "record_id": "24540902",
+              "doi": "10.5281/zenodo.24540902",
+              "version": "2026-11-25",
+              "utc": "2026-11-25 18:41 UTC"
+            },
+            "hexagon": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://hexagonmath.org/2611.01084v2",
+              "id": "2611.01084",
+              "version": "v2",
+              "utc": ""
+            },
+            "palomar": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "utc": ""
+            }
+          },
+          "version_slug": "mv2",
+          "authors": [
+            {
+              "name": "Dave Goel",
+              "orcid": "0009-0008-7568-1943",
+              "handle": "davegoel"
+            }
+          ],
+          "pdf_sha256": "",
+          "pdf_bytes": 0,
+          "proofs": {
+            "has_proofs": false
+          }
+        },
+        {
+          "orig_version": "v1",
+          "version": "MV1",
+          "earliest_utc": "2026-10-30 23:22 UTC",
+          "earliest_utc_iso": "2026-10-30T23:22:10Z",
+          "earliest_source": "Zenodo",
+          "date": "2026-10-30",
+          "pdf_url": "",
+          "lean4": false,
+          "lean4_status": "none",
+          "lean4_url": "",
+          "note": "",
+          "zenodo_record_id": "23824040",
+          "zenodo_url": "https://zenodo.org/records/23824040",
+          "github_tag": "v1.00",
+          "github_tag_url": "https://github.com/david44hello/paper_esperet-2025-flow-reconfiguration/tree/v1.00",
+          "hexagon_status": "LIVE",
+          "palomar_id": "",
+          "platforms": {
+            "mathfolio": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://mathpreprints.org/XXMCN.WBLSL/mv1/",
+              "utc": "2027-01-01 05:26 UTC",
+              "has_pdf": false
+            },
+            "github": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://github.com/david44hello/paper_esperet-2025-flow-reconfiguration/tree/v1.00",
+              "tag": "v1.00",
+              "utc": ""
+            },
+            "zenodo": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://zenodo.org/records/23824040",
+              "record_id": "23824040",
+              "doi": "10.5281/zenodo.23824040",
+              "version": "2026-10-24",
+              "utc": "2026-10-30 23:22 UTC"
+            },
+            "hexagon": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://hexagonmath.org/2611.01084v1",
+              "id": "2611.01084",
+              "version": "v1",
+              "utc": ""
+            },
+            "palomar": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "utc": ""
+            }
+          },
+          "version_slug": "mv1",
+          "authors": [
+            {
+              "name": "Dave Goel",
+              "orcid": "0009-0008-7568-1943",
+              "handle": "davegoel"
+            }
+          ],
+          "pdf_sha256": "",
+          "pdf_bytes": 0,
+          "proofs": {
+            "has_proofs": false
+          }
+        }
+      ],
+      "mirrors": {
+        "master": {
+          "version": "MV3",
+          "url": "https://mathfolio.org/XXMCN.WBLSL",
+          "status": "Master"
+        },
+        "zenodo": {
+          "version": "MV3",
+          "doi": "10.5281/zenodo.23824039",
+          "record_id": "24602791",
+          "url": "https://doi.org/10.5281/zenodo.23824039",
+          "status": "Live (MV3)"
+        },
+        "github": {
+          "repo": "david44hello/paper_esperet-2025-flow-reconfiguration",
+          "version": "MV3",
+          "tag": "v3",
+          "url": "https://github.com/david44hello/paper_esperet-2025-flow-reconfiguration",
+          "status": "Live (MV3)"
+        },
+        "hexagon": {
+          "id": "2611.01084",
+          "version": "MV2",
+          "url": "https://hexagonmath.org/2611.01084",
+          "status": "Live (MV2)"
+        },
+        "palomar": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "arxiv": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "lean4": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "summary": "",
+          "url": ""
+        },
+        "lean": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "url": ""
         }
       }
     },
@@ -208430,6 +208976,7 @@
     {
       "master_id": "FAMPD.QKPKO",
       "user": "davegoel",
+      "lifecycle_state": "ACTIVE",
       "author": "Dave Goel",
       "authors": [
         {
@@ -208529,7 +209076,7 @@
           "earliest_utc_iso": "2026-10-28T10:48:16Z",
           "earliest_source": "Zenodo",
           "date": "2026-10-28",
-          "pdf_url": "",
+          "pdf_url": "https://zenodo.org/records/23624550/files/Goel_Razmyslov_bound_Nagata_Higman_index_and_other_miscellanea.pdf",
           "lean4": false,
           "lean4_status": "none",
           "lean4_url": "",
@@ -208546,7 +209093,7 @@
               "status": "LIVE",
               "url": "https://mathpreprints.org/FAMPD.QKPKO/mv1/",
               "utc": "2026-12-21 23:22 UTC",
-              "has_pdf": false
+              "has_pdf": true
             },
             "github": {
               "present": false,
@@ -208588,8 +209135,8 @@
               "handle": "davegoel"
             }
           ],
-          "pdf_sha256": "",
-          "pdf_bytes": 0,
+          "pdf_sha256": "24f4d08b7082bcc0a0e755b1a4bacd3920ba006202fb41609fe5cf0f13de71d6",
+          "pdf_bytes": 2096223,
           "proofs": {
             "has_proofs": false
           }
@@ -208632,7 +209179,15 @@
           "url": "",
           "status": ""
         },
+        "lean4": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "summary": "",
+          "url": ""
+        },
         "lean": {
+          "status": "NONE",
           "verified": false,
           "label": "",
           "url": ""
@@ -209206,6 +209761,299 @@
           "status": ""
         },
         "lean": {
+          "verified": false,
+          "label": "",
+          "url": ""
+        }
+      }
+    },
+    {
+      "master_id": "QCFTK.DEZDN",
+      "user": "davegoel",
+      "lifecycle_state": "ACTIVE",
+      "author": "Dave Goel",
+      "authors": [
+        {
+          "name": "Dave Goel",
+          "orcid": "0009-0008-7568-1943",
+          "handle": "davegoel"
+        }
+      ],
+      "orcid": "0009-0008-7568-1943",
+      "title": "The Lee (2026) conjecture on the diameters of order and chain polytopes fails in both directions, and other miscellanea",
+      "abstract": "For a finite poset P, Stanley's order polytope 𝒪(P) and chain polytope 𝒞(P) have the same number of vertices and, by a theorem of Hibi, Li, Sahara and Shikama, the same number of edges. J. Lee recently conjectured that for a connected poset the diameters of their graphs differ by at most 1. We show that this fails in both directions. For every k ≥ 1 we describe a connected poset Bk with 3k elements on three consecutive antidiagonals of the grid ℤ2, for which the graph of 𝒪(Bk) has diameter exactly k, while the graph of 𝒞(Bk) has diameter exactly ⌊2k/3⌋ + 1. Their difference is therefore ⌈k/3⌉ − 1, and their ratio tends to 3/2. Hence no constant bounds diam 𝒪(P) − diam 𝒞(P) on connected posets. In the other direction, for every n ≥ 4 we construct a connected poset Pn with 2n2 + 5n + 1 elements such that diam 𝒪(Pn) = 2 and diam 𝒞(Pn) = 4. We also show that diam 𝒪(P) ≤ 2 implies diam 𝒞(P) ≤ 4 for every finite poset P, so a difference of 2 is the largest possible at order diameter 2.",
+      "category": "math.CO — Combinatorics",
+      "discipline": "Mathematics",
+      "latest_version": "MV3",
+      "version_count": 3,
+      "first_date": "2026-10-23T17:55:51Z",
+      "latest_date": "2026-11-24T05:14:12Z",
+      "published_date": "2026-10-23",
+      "pdf_url": "https://mathpreprints.org/QCFTK.DEZDN/v4.40.pdf",
+      "versions": [
+        {
+          "orig_version": "v4.40",
+          "version": "MV3",
+          "earliest_utc": "2026-11-24 05:14 UTC",
+          "earliest_utc_iso": "2026-11-24T05:14:12Z",
+          "earliest_source": "Zenodo",
+          "date": "2026-11-24",
+          "pdf_url": "https://mathpreprints.org/QCFTK.DEZDN/v4.40.pdf",
+          "lean4": false,
+          "lean4_status": "none",
+          "lean4_url": "",
+          "note": "",
+          "zenodo_record_id": "24489337",
+          "zenodo_url": "https://zenodo.org/records/24489337",
+          "github_tag": "",
+          "github_tag_url": "",
+          "hexagon_status": "NONE",
+          "palomar_id": "",
+          "platforms": {
+            "mathfolio": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://mathpreprints.org/QCFTK.DEZDN/mv3/",
+              "utc": "2026-12-21 23:22 UTC",
+              "has_pdf": true
+            },
+            "github": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "tag": "",
+              "utc": ""
+            },
+            "zenodo": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://zenodo.org/records/24489337",
+              "record_id": "24489337",
+              "doi": "10.5281/zenodo.24489337",
+              "version": "4.40",
+              "utc": "2026-11-24 05:14 UTC"
+            },
+            "hexagon": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "version": "",
+              "utc": ""
+            },
+            "palomar": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "utc": ""
+            }
+          },
+          "version_slug": "mv3",
+          "authors": [
+            {
+              "name": "Dave Goel",
+              "orcid": "0009-0008-7568-1943",
+              "handle": "davegoel"
+            }
+          ],
+          "pdf_sha256": "cfeec39ef545ad37eb252baf073a97d2d62c68610ee15dafac15df9c790d4fce",
+          "pdf_bytes": 559433,
+          "proofs": {
+            "has_proofs": false
+          }
+        },
+        {
+          "orig_version": "v4.30",
+          "version": "MV2",
+          "earliest_utc": "2026-10-28 21:28 UTC",
+          "earliest_utc_iso": "2026-10-28T21:28:09Z",
+          "earliest_source": "Zenodo",
+          "date": "2026-10-28",
+          "pdf_url": "",
+          "lean4": false,
+          "lean4_status": "none",
+          "lean4_url": "",
+          "note": "",
+          "zenodo_record_id": "23716623",
+          "zenodo_url": "https://zenodo.org/records/23716623",
+          "github_tag": "",
+          "github_tag_url": "",
+          "hexagon_status": "LIVE",
+          "palomar_id": "",
+          "platforms": {
+            "mathfolio": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://mathpreprints.org/QCFTK.DEZDN/mv2/",
+              "utc": "2026-12-21 23:22 UTC",
+              "has_pdf": false
+            },
+            "github": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "tag": "",
+              "utc": ""
+            },
+            "zenodo": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://zenodo.org/records/23716623",
+              "record_id": "23716623",
+              "doi": "10.5281/zenodo.23716623",
+              "version": "4.30",
+              "utc": "2026-10-28 21:28 UTC"
+            },
+            "hexagon": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://hexagonmath.org/2611.00525v2",
+              "id": "2611.00525",
+              "version": "v2",
+              "utc": ""
+            },
+            "palomar": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "utc": ""
+            }
+          },
+          "version_slug": "mv2",
+          "authors": [
+            {
+              "name": "Dave Goel",
+              "orcid": "0009-0008-7568-1943",
+              "handle": "davegoel"
+            }
+          ],
+          "pdf_sha256": "",
+          "pdf_bytes": 0,
+          "proofs": {
+            "has_proofs": false
+          }
+        },
+        {
+          "orig_version": "v3",
+          "version": "MV1",
+          "earliest_utc": "2026-10-23 17:55 UTC",
+          "earliest_utc_iso": "2026-10-23T17:55:51Z",
+          "earliest_source": "Zenodo",
+          "date": "2026-10-23",
+          "pdf_url": "",
+          "lean4": false,
+          "lean4_status": "none",
+          "lean4_url": "",
+          "note": "",
+          "zenodo_record_id": "23351399",
+          "zenodo_url": "https://zenodo.org/records/23351399",
+          "github_tag": "v3",
+          "github_tag_url": "https://github.com/david44hello/paper_diameters-order-chain-polytopes/tree/v3",
+          "hexagon_status": "LIVE",
+          "palomar_id": "",
+          "platforms": {
+            "mathfolio": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://mathpreprints.org/QCFTK.DEZDN/mv1/",
+              "utc": "2026-12-21 23:22 UTC",
+              "has_pdf": false
+            },
+            "github": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://github.com/david44hello/paper_diameters-order-chain-polytopes/tree/v3",
+              "tag": "v3",
+              "utc": "2026-12-25 23:47 UTC"
+            },
+            "zenodo": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://zenodo.org/records/23351399",
+              "record_id": "23351399",
+              "doi": "10.5281/zenodo.23351399",
+              "version": "3.00",
+              "utc": "2026-10-23 17:55 UTC"
+            },
+            "hexagon": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://hexagonmath.org/2611.00525v1",
+              "id": "2611.00525",
+              "version": "v1",
+              "utc": ""
+            },
+            "palomar": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "utc": ""
+            }
+          },
+          "version_slug": "mv1",
+          "authors": [
+            {
+              "name": "Dave Goel",
+              "orcid": "0009-0008-7568-1943",
+              "handle": "davegoel"
+            }
+          ],
+          "pdf_sha256": "",
+          "pdf_bytes": 0,
+          "proofs": {
+            "has_proofs": false
+          }
+        }
+      ],
+      "mirrors": {
+        "master": {
+          "version": "MV3",
+          "url": "https://mathfolio.org/QCFTK.DEZDN",
+          "status": "Master",
+          "pdf_url": "https://mathpreprints.org/QCFTK.DEZDN/v4.40.pdf"
+        },
+        "zenodo": {
+          "version": "MV3",
+          "doi": "10.5281/zenodo.23351398",
+          "record_id": "24489337",
+          "url": "https://doi.org/10.5281/zenodo.23351398",
+          "status": "Live (MV3)"
+        },
+        "github": {
+          "repo": "david44hello/papers_supporting_materials",
+          "version": "MV1",
+          "tag": "v3",
+          "url": "https://github.com/david44hello/papers_supporting_materials/tree/main/lee-2026-conjecture",
+          "status": "Live (MV1)"
+        },
+        "hexagon": {
+          "id": "2611.00525",
+          "version": "MV2",
+          "url": "https://hexagonmath.org/2611.00525",
+          "status": "Live (MV2)"
+        },
+        "palomar": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "arxiv": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "lean4": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "summary": "",
+          "url": ""
+        },
+        "lean": {
+          "status": "NONE",
           "verified": false,
           "label": "",
           "url": ""
