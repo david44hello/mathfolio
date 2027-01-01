@@ -1,7 +1,7 @@
 {
   "site_name": "MathPreprints",
   "domain": "mathpreprints.org",
-  "generated_utc": "2027-01-01T03:12:45Z",
+  "generated_utc": "2027-01-01T03:36:22Z",
   "users": [
     {
       "username": "davegoel",
@@ -547,17 +547,105 @@
         }
       ],
       "orcid": "0009-0008-7568-1943",
-      "title": "Fisher Monotonicity for 3D Inverse-Power Boltzmann Collisions Needs No Computer",
+      "title": "Fisher Monotonicity Without a Computer and Instant Smoothing for 3D Boltzmann Gases",
       "abstract": "We advance the Fisher-information theory of Imbert, Silvestre, and Villani for the three-dimensional spatially homogeneous Boltzmann and Landau equations in three directions, completely analytically and with constructive constants. First, for every physical repulsive inverse-power-law potential V(r) ∝ r^(−(q−1)) (q > 2, γ_q = (q−5)/(q−1), s = 1/(q−1)), we prove an explicit two-sided comparison c₁(p) b_(pow,s) ≤ b_(col,q) ≤ C₂(p) b_(pow,s) (p = q−1, under the standard turning-point time-scale normalization) against the heat-subordinated kernel b_(pow,s)(cos θ) = (sin(θ/2))^(−2−2s), certifying Λ_(b_(col,q)) ≥ (25/24)·γ_q²/4 > γ_q²/4 uniformly on q ∈ (2,7/3] and eliminating the three-dimensional numerical verifications of Imbert–Silvestre–Villani and Tabary (including Tabary's unsymmetrized cutoff bridge). Second, Riccati heat subordination on the unit sphere S² yields the superlinear spherical Fisher dissipation bound K_(b_(pow,s))(f) ≥ c_s^(sup) M^(−θ) I_(S²)(f)^(1+θ) for every smooth strictly positive even density f on S² with mass M and every θ ∈ (0,s], with a θ-independent explicit constant (sharp at θ = s; impossible for bounded cutoff kernels). Third, an exact orthogonal covariance decomposition gives the zero-additive-constant coercivity estimate D_(L,0)(f) ≥ (3 − λ_max(Θ_f)) I(f | M) ≥ (2/√3) e^(−H(f|M)) I(f | M) and a unified integrated superlinear Fisher dissipation inequality for smooth Schwartz solutions of non-cutoff Boltzmann (0 < s < 1, −3 < γ ≤ 1) and Landau (s = 1, −3 ≤ γ ≤ 1) whose constants depend only on initial relative entropy H₀ and moments (with no Hᵏ or Lᵐ inputs). Combined with self-contained H₀-only moment bounds, this yields I(f₀)-independent creation-to-decay (O(1/log(1+t)) for Coulomb Landau from five moments; O(t^(−1/s)) creation and O(t^(−(1−s)/s)) decay for soft Boltzmann), global weak (H-)solutions from rough L¹_(q₀) ∩ L log L initial data carrying these quantitative Fisher and L³ bounds without weighted-L^∞ assumptions (Boltzmann γ ∈ (−3,0], including γ+2s ≤ −2; Landau γ ∈ [−3,0]), and explicit polynomial (from a single finite moment) and stretched-exponential (under a stretched-exponential moment envelope, automatic for soft...",
       "category": "Mathematics",
       "discipline": "Mathematics",
-      "latest_version": "MV1",
-      "version_count": 1,
+      "latest_version": "MV2",
+      "version_count": 2,
       "first_date": "2027-01-01T01:52:40Z",
-      "latest_date": "2027-01-01T01:52:40Z",
+      "latest_date": "2027-01-01T03:32:17Z",
       "published_date": "2027-01-01",
-      "pdf_url": "https://mathpreprints.org/JXZWH.NQBKV/v1.pdf",
+      "pdf_url": "https://mathpreprints.org/JXZWH.NQBKV/v2.pdf",
       "versions": [
+        {
+          "orig_version": "v2",
+          "version": "MV2",
+          "earliest_utc": "2027-01-01 03:32 UTC",
+          "earliest_utc_iso": "2027-01-01T03:32:17Z",
+          "earliest_source": "GitHub",
+          "date": "2027-01-01",
+          "pdf_url": "https://mathpreprints.org/JXZWH.NQBKV/v2.pdf",
+          "lean4": false,
+          "lean4_status": "none",
+          "lean4_url": "",
+          "note": "",
+          "zenodo_record_id": "25857000",
+          "zenodo_url": "https://zenodo.org/records/25857000",
+          "github_tag": "v2",
+          "github_tag_url": "https://github.com/david44hello/paper_boltzmann_landau_fisher_relaxation/tree/v2",
+          "hexagon_status": "NONE",
+          "palomar_id": "",
+          "platforms": {
+            "mathfolio": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://mathpreprints.org/JXZWH.NQBKV/mv2/",
+              "utc": "2027-01-01 03:35 UTC",
+              "has_pdf": true
+            },
+            "github": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://github.com/david44hello/paper_boltzmann_landau_fisher_relaxation/tree/v2",
+              "tag": "v2",
+              "utc": "2027-01-01 03:32 UTC"
+            },
+            "zenodo": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://zenodo.org/records/25857000",
+              "record_id": "25857000",
+              "doi": "10.5281/zenodo.25857000",
+              "version": "v2",
+              "utc": "2027-01-01 03:35 UTC"
+            },
+            "hexagon": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "version": "",
+              "utc": ""
+            },
+            "palomar": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "utc": ""
+            }
+          },
+          "version_slug": "mv2",
+          "authors": [
+            {
+              "name": "Dave Goel",
+              "orcid": "0009-0008-7568-1943",
+              "handle": "davegoel"
+            }
+          ],
+          "pdf_sha256": "213530011dcc170e72540db8ce4cf4180f28ca4f28e88b77c0e7c5e4ef531aa2",
+          "pdf_bytes": 838120,
+          "proofs": {
+            "has_proofs": true,
+            "sha256sums_url": "https://mathpreprints.org/JXZWH.NQBKV/proofs/v2/SHA256SUMS.txt",
+            "tsr_url": "https://mathpreprints.org/JXZWH.NQBKV/proofs/v2/boltzmann_landau_fisher_relaxation_v2.pdf.tsr",
+            "tsr_sums_url": "https://mathpreprints.org/JXZWH.NQBKV/proofs/v2/SHA256SUMS.txt.tsr",
+            "ots_url": "https://mathpreprints.org/JXZWH.NQBKV/proofs/v2/boltzmann_landau_fisher_relaxation_v2.pdf.ots",
+            "ots_sums_url": "https://mathpreprints.org/JXZWH.NQBKV/proofs/v2/SHA256SUMS.txt.ots",
+            "proof_doc_url": "https://mathpreprints.org/JXZWH.NQBKV/proofs/v2/TIMESTAMP_PROOF.md",
+            "github_timestamps_url": "https://github.com/david44hello/paper_boltzmann_landau_fisher_relaxation/tree/main/timestamps/v2",
+            "files": [
+              "SHA256SUMS.txt",
+              "SHA256SUMS.txt.ots",
+              "SHA256SUMS.txt.tsr",
+              "TIMESTAMP_PROOF.md",
+              "TIMESTAMP_PROOF.txt",
+              "boltzmann_landau_fisher_relaxation_v2.pdf.ots",
+              "boltzmann_landau_fisher_relaxation_v2.pdf.tsr"
+            ]
+          }
+        },
         {
           "orig_version": "v1",
           "version": "MV1",
@@ -649,24 +737,24 @@
       ],
       "mirrors": {
         "master": {
-          "version": "MV1",
+          "version": "MV2",
           "url": "https://mathfolio.org/JXZWH.NQBKV",
           "status": "Master",
-          "pdf_url": "https://mathpreprints.org/JXZWH.NQBKV/v1.pdf"
+          "pdf_url": "https://mathpreprints.org/JXZWH.NQBKV/v2.pdf"
         },
         "zenodo": {
-          "version": "MV1",
+          "version": "MV2",
           "doi": "10.5281/zenodo.25855912",
-          "record_id": "25855913",
+          "record_id": "25857000",
           "url": "https://doi.org/10.5281/zenodo.25855912",
-          "status": "Live (MV1)"
+          "status": "Live (MV2)"
         },
         "github": {
           "repo": "david44hello/paper_boltzmann_landau_fisher_relaxation",
-          "version": "MV1",
-          "tag": "v1",
+          "version": "MV2",
+          "tag": "v2",
           "url": "https://github.com/david44hello/paper_boltzmann_landau_fisher_relaxation",
-          "status": "Live (MV1)"
+          "status": "Live (MV2)"
         },
         "hexagon": {
           "id": "",
@@ -713,16 +801,88 @@
       ],
       "orcid": "0009-0008-7568-1943",
       "title": "The Croke–Dairbekov–Sharafutdinov (2000) Conjecture Holds for Almost Locally Symmetric Manifolds",
-      "abstract": "Croke, Dairbekov, and Sharafutdinov (2000) conjectured that for negatively curved metrics longer closed geodesics force larger volume, and Burns and Katok (1985) conjectured that the marked length spectrum determines a closed negatively curved manifold up to isometry. Let N be a closed oriented Riemannian manifold of dimension n ≥ 3 satisfying −κ ≤ sec_N ≤ −1 and |∇ R_N| ≤ ε, where ε > 0 depends only on n and κ. We prove that if M is any closed oriented Riemannian manifold with a continuous map f : M → N of degree one such that every closed curve c in M is at least as long as the closed geodesic of N in the free homotopy class of f ∘ c, then vol M ≥ vol N, with equality if and only if f is homotopic to an isometry. No curvature assumption is placed on M, and ε does not depend on the volume or topology of N. Combined with Hamenstädt's volume theorem (for κ < 4) and D'Ambrosio's theorem that equal marked lengths force equal volumes (for general κ), this settles the Burns–Katok conjecture for all such targets N, providing uniform C^3 neighborhoods of rigid metrics around every closed negatively curved rank-one locally symmetric manifold of dimension n ≥ 3 normalized to largest sectional curvature −1. The same method shows that compact domains of arbitrary size in the universal cover of N are strict minimal fillings against all compact fillings (not necessarily orientable or connected), with closeness independent of the domain. Second, for every closed negatively curved rank-one locally symmetric manifold (N_0, g_0) of dimension n ≥ 4, we prove that a negatively curved metric on N_0 that is C^0-close to g_0 with a lower curvature bound, or any closed negatively curved manifold N with π_1(N) ≅ π_1(N_0) having almost minimal volume entropy h(N)^n vol(N) and a lower curvature bound in units of h(N)^2, is determined by its marked length spectrum; we also show that for any closed negatively curved target the universal covers of all negatively curved competitors with the same marked length spectrum form a precompact family in the pointed equivariant Gromov–Hausdorff topology. Third, supplying the closing step for the C^0-close and almost-minimal-entropy rigidity...",
+      "abstract": "Croke, Dairbekov, and Sharafutdinov (2000) conjectured that for negatively curved metrics longer closed geodesics force larger volume, and Burns and Katok (1985) conjectured that the marked length spectrum determines a closed negatively curved manifold up to isometry. Let N be a closed oriented Riemannian manifold of dimension n ≥ 3 satisfying −κ ≤ sec_N ≤ −1 and |∇ R_N| ≤ ε, where ε > 0 depends only on n and κ. We prove that if M is any closed oriented Riemannian manifold with a continuous map f : M → N of degree one such that every closed curve c in M is at least as long as the closed geodesic of N in the free homotopy class of f ∘ c, then vol M ≥ vol N, with equality if and only if f is homotopic to an isometry. No curvature assumption is placed on M, and ε does not depend on the volume or topology of N. Combined with Hamenstädt's volume theorem (for κ < 4) and D'Ambrosio's theorem that equal marked lengths force equal volumes (for general κ), this settles the Burns–Katok conjecture for all such targets N, providing uniform C^3 neighborhoods of rigid metrics around every closed negatively curved rank-one locally symmetric manifold of dimension n ≥ 3 normalized to largest sectional curvature −1. The same method shows that compact domains of arbitrary size in the universal cover of N are strict minimal fillings against all compact fillings (not necessarily orientable or connected), with closeness independent of the domain. Second, for every closed negatively curved rank-one locally symmetric manifold (N_0, g_0) of dimension n ≥ 4, we prove that a negatively curved metric on N_0 that is C^0-close to g_0 with a lower curvature bound, or any closed negatively curved manifold N with π_1(N) ≅ π_1(N_0) having almost minimal volume entropy h(N)^n vol(N) and a lower curvature bound in units of h(N)^2, is determined by its marked length spectrum among all closed negatively curved manifolds, with closeness depending on (N_0, g_0) and on the curvature bound; we also show that for any closed negatively curved target the universal covers of all negatively curved competitors with the same marked length spectrum form a precompact family in the pointed equivariant...",
       "category": "Mathematics",
       "discipline": "Mathematics",
-      "latest_version": "MV1",
-      "version_count": 1,
+      "latest_version": "MV2",
+      "version_count": 2,
       "first_date": "2027-01-01T01:51:51Z",
-      "latest_date": "2027-01-01T01:51:51Z",
+      "latest_date": "2027-01-01T03:27:41Z",
       "published_date": "2027-01-01",
-      "pdf_url": "https://mathpreprints.org/RNVBX.KTJJJ/v1.pdf",
+      "pdf_url": "https://mathpreprints.org/RNVBX.KTJJJ/v2.pdf",
       "versions": [
+        {
+          "orig_version": "v2",
+          "version": "MV2",
+          "earliest_utc": "2027-01-01 03:27 UTC",
+          "earliest_utc_iso": "2027-01-01T03:27:41Z",
+          "earliest_source": "GitHub",
+          "date": "2027-01-01",
+          "pdf_url": "https://mathpreprints.org/RNVBX.KTJJJ/v2.pdf",
+          "lean4": false,
+          "lean4_status": "none",
+          "lean4_url": "",
+          "note": "",
+          "zenodo_record_id": "25857235",
+          "zenodo_url": "https://zenodo.org/records/25857235",
+          "github_tag": "v2",
+          "github_tag_url": "https://github.com/david44hello/paper_almost_symmetric_volume_rigidity/tree/v2",
+          "hexagon_status": "NONE",
+          "palomar_id": "",
+          "platforms": {
+            "mathfolio": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://mathpreprints.org/RNVBX.KTJJJ/mv2/",
+              "utc": "2027-01-01 03:35 UTC",
+              "has_pdf": true
+            },
+            "github": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://github.com/david44hello/paper_almost_symmetric_volume_rigidity/tree/v2",
+              "tag": "v2",
+              "utc": "2027-01-01 03:27 UTC"
+            },
+            "zenodo": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://zenodo.org/records/25857235",
+              "record_id": "25857235",
+              "doi": "10.5281/zenodo.25857235",
+              "version": "v2",
+              "utc": "2027-01-01 03:35 UTC"
+            },
+            "hexagon": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "version": "",
+              "utc": ""
+            },
+            "palomar": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "utc": ""
+            }
+          },
+          "version_slug": "mv2",
+          "authors": [
+            {
+              "name": "Dave Goel",
+              "orcid": "0009-0008-7568-1943",
+              "handle": "davegoel"
+            }
+          ],
+          "pdf_sha256": "90b659e794664b28feb9a6bbd0fb4e80e9abee3e50c9ee6f80e0aeeb62c76931",
+          "pdf_bytes": 666284,
+          "proofs": {
+            "has_proofs": false
+          }
+        },
         {
           "orig_version": "v1",
           "version": "MV1",
@@ -814,24 +974,24 @@
       ],
       "mirrors": {
         "master": {
-          "version": "MV1",
+          "version": "MV2",
           "url": "https://mathfolio.org/RNVBX.KTJJJ",
           "status": "Master",
-          "pdf_url": "https://mathpreprints.org/RNVBX.KTJJJ/v1.pdf"
+          "pdf_url": "https://mathpreprints.org/RNVBX.KTJJJ/v2.pdf"
         },
         "zenodo": {
-          "version": "MV1",
+          "version": "MV2",
           "doi": "10.5281/zenodo.25855933",
-          "record_id": "25855934",
+          "record_id": "25857235",
           "url": "https://doi.org/10.5281/zenodo.25855933",
-          "status": "Live (MV1)"
+          "status": "Live (MV2)"
         },
         "github": {
           "repo": "david44hello/paper_almost_symmetric_volume_rigidity",
-          "version": "MV1",
-          "tag": "v1",
+          "version": "MV2",
+          "tag": "v2",
           "url": "https://github.com/david44hello/paper_almost_symmetric_volume_rigidity",
-          "status": "Live (MV1)"
+          "status": "Live (MV2)"
         },
         "hexagon": {
           "id": "",
@@ -55737,7 +55897,7 @@
           "zenodo_url": "https://zenodo.org/records/25680190",
           "github_tag": "v3",
           "github_tag_url": "https://github.com/david44hello/paper_3d-phi4-hard-disk-slow-scattering/tree/v3",
-          "hexagon_status": "QUEUED",
+          "hexagon_status": "MODERATION",
           "palomar_id": "",
           "platforms": {
             "mathfolio": {
@@ -55765,7 +55925,7 @@
             },
             "hexagon": {
               "present": false,
-              "status": "QUEUED",
+              "status": "MODERATION",
               "url": "",
               "id": "",
               "version": "",
