@@ -1,7 +1,7 @@
 {
   "site_name": "MathPreprints",
   "domain": "mathpreprints.org",
-  "generated_utc": "2027-01-01T23:51:31Z",
+  "generated_utc": "2027-01-01T23:55:55Z",
   "users": [
     {
       "username": "davegoel",
@@ -9,7 +9,7 @@
       "orcid": "0009-0008-7568-1943",
       "affiliation": "Independent",
       "hosting_mode": "hosted",
-      "paper_count": 770,
+      "paper_count": 771,
       "profile_path": "/u/davegoel/",
       "scholar_url": "https://scholar.google.com/citations?user=9O2t-MoAAAAJ",
       "arxiv_url": "https://arxiv.org/a/goel_d_2.html",
@@ -37,8 +37,173 @@
       "external_works": []
     }
   ],
-  "paper_count": 770,
+  "paper_count": 771,
   "papers": [
+    {
+      "master_id": "PFFZL.HPDQF",
+      "user": "davegoel",
+      "lifecycle_state": "ACTIVE",
+      "author": "Dave Goel",
+      "authors": [
+        {
+          "name": "Dave Goel",
+          "orcid": "0009-0008-7568-1943",
+          "handle": "davegoel"
+        }
+      ],
+      "orcid": "0009-0008-7568-1943",
+      "title": "Logarithmic Transfer-Operator Mixing Breaks the Lépingle Barrier for Classical and Noncommutative Multiple Polynomial Ergodic Averages",
+      "abstract": "We introduce transfer-operator peeling, a self-contained operator-analytic framework for pointwise multiple polynomial ergodic theorems, quantitative 2-variation (V²) strictly below the classical Lépingle r > 2 barrier, multilinear ergodic Hilbert transforms, and Wiener–Wintner theorems (all-degree polynomial classically, and linear-phase on polynomial orbits noncommutatively) across nonlinear expanding maps and noncommutative tracial von Neumann algebra endomorphisms. Every result is proved from first principles without filtrations, martingales, or Fourier character invariance. Let (M,τ) be a finite von Neumann algebra with faithful normal trace τ, α:M → M a normal unital τ-preserving *-endomorphism with canonical transfer operator L = α* = α⁻¹ ∘ E_(α(M)), and (B, ‖·‖_B) ⊆ M a unital L-invariant, L-power-bounded Banach *-subalgebra obeying ‖L^t(h − τ(h)1)‖_∞ ≤ Φ(t)‖h‖_B. Our core algebraic mechanism is V-shaped valley peeling: for any admissible polynomial tuple P₁ ≺ ... ≺ P_k and large n > l, the product Fₙ^* F_l of ordered multilinear words Fₙ = α^(P₁(n))(x₁) ⋯ α^(Pₖ(n))(xₖ) is automatically V-shaped in its exponents, allowing two-sided bimodularity of L to peel outer peak exponents without commutativity and yield correlation decay governed solely by Φ. Pairing V-shaped valley peeling with dyadic 2-variation chaining and a bounded Vigier resolvent cutoff, we prove: (i) for Φ(t) = O((log(t+e))^(−γ)) with γ > 1, multiple polynomial Cesàro averages A_N obey finite L² 2-variation ‖V²((A_N)_(N≥1))‖_(L²) < ∞ classically and two-sided almost uniform convergence with quantitative column-and-row 2-variation noncommutatively; (ii) for γ > 2, multilinear ergodic Hilbert transforms H_N (|K₀(n)| ≤ C_K/n) converge pointwise and two-sided almost uniformly with finite 2-variation bounds; (iii) under Φ(t) = O((t+1)^(−α)) (α > 0), Van der Corput differencing gives classical all-degree polynomial Wiener–Wintner convergence with power-law rates and noncommutative linear Wiener–Wintner for k = 1, while already at γ > 1 (for L^p-dense B) sequential Hopf–Birkhoff approximation upgrades classical linear-orbit averages to the full Hölder simplex L^(p₁) × ⋯ × L^(pₖ) (∑ 1/pⱼ ≤ 1);...",
+      "category": "Mathematics",
+      "discipline": "Mathematics",
+      "latest_version": "MV1",
+      "version_count": 1,
+      "first_date": "2027-01-01T23:50:05Z",
+      "latest_date": "2027-01-01T23:50:05Z",
+      "published_date": "2027-01-01",
+      "pdf_url": "https://mathpreprints.org/PFFZL.HPDQF/v1.pdf",
+      "versions": [
+        {
+          "orig_version": "v1",
+          "version": "MV1",
+          "earliest_utc": "2027-01-01 23:50 UTC",
+          "earliest_utc_iso": "2027-01-01T23:50:05Z",
+          "earliest_source": "GitHub",
+          "date": "2027-01-01",
+          "pdf_url": "https://mathpreprints.org/PFFZL.HPDQF/v1.pdf",
+          "lean4": false,
+          "lean4_status": "none",
+          "lean4_url": "",
+          "note": "",
+          "zenodo_record_id": "25882532",
+          "zenodo_url": "https://zenodo.org/records/25882532",
+          "github_tag": "v1",
+          "github_tag_url": "https://github.com/david44hello/paper_transfer_operator_peeling/tree/v1",
+          "hexagon_status": "NONE",
+          "palomar_id": "",
+          "platforms": {
+            "mathfolio": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://mathpreprints.org/PFFZL.HPDQF/mv1/",
+              "utc": "2027-01-01 23:55 UTC",
+              "has_pdf": true
+            },
+            "github": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://github.com/david44hello/paper_transfer_operator_peeling/tree/v1",
+              "tag": "v1",
+              "utc": "2027-01-01 23:50 UTC"
+            },
+            "zenodo": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://zenodo.org/records/25882532",
+              "record_id": "25882532",
+              "doi": "10.5281/zenodo.25882532",
+              "version": "v1",
+              "utc": "2027-01-01 23:53 UTC"
+            },
+            "hexagon": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "version": "",
+              "utc": ""
+            },
+            "palomar": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "utc": ""
+            }
+          },
+          "version_slug": "mv1",
+          "authors": [
+            {
+              "name": "Dave Goel",
+              "orcid": "0009-0008-7568-1943",
+              "handle": "davegoel"
+            }
+          ],
+          "pdf_sha256": "c5e973fc1ff7fd8dc49bc4fe559d16890c723da3ada8d3d785e054876e0677c9",
+          "pdf_bytes": 647041,
+          "proofs": {
+            "has_proofs": true,
+            "sha256sums_url": "https://mathpreprints.org/PFFZL.HPDQF/proofs/v1/SHA256SUMS.txt",
+            "tsr_url": "https://mathpreprints.org/PFFZL.HPDQF/proofs/v1/transfer_operator_peeling_v1.pdf.tsr",
+            "tsr_sums_url": "https://mathpreprints.org/PFFZL.HPDQF/proofs/v1/SHA256SUMS.txt.tsr",
+            "ots_url": "https://mathpreprints.org/PFFZL.HPDQF/proofs/v1/transfer_operator_peeling_v1.pdf.ots",
+            "ots_sums_url": "https://mathpreprints.org/PFFZL.HPDQF/proofs/v1/SHA256SUMS.txt.ots",
+            "proof_doc_url": "https://mathpreprints.org/PFFZL.HPDQF/proofs/v1/TIMESTAMP_PROOF.md",
+            "github_timestamps_url": "https://github.com/david44hello/paper_transfer_operator_peeling/tree/main/timestamps/v1",
+            "files": [
+              "SHA256SUMS.txt",
+              "SHA256SUMS.txt.ots",
+              "SHA256SUMS.txt.tsr",
+              "TIMESTAMP_PROOF.md",
+              "TIMESTAMP_PROOF.txt",
+              "transfer_operator_peeling_v1.pdf.ots",
+              "transfer_operator_peeling_v1.pdf.tsr"
+            ]
+          }
+        }
+      ],
+      "mirrors": {
+        "master": {
+          "version": "MV1",
+          "url": "https://mathfolio.org/PFFZL.HPDQF",
+          "status": "Master",
+          "pdf_url": "https://mathpreprints.org/PFFZL.HPDQF/v1.pdf"
+        },
+        "zenodo": {
+          "version": "MV1",
+          "doi": "10.5281/zenodo.25882531",
+          "record_id": "25882532",
+          "url": "https://doi.org/10.5281/zenodo.25882531",
+          "status": "Live (MV1)"
+        },
+        "github": {
+          "repo": "david44hello/paper_transfer_operator_peeling",
+          "version": "MV1",
+          "tag": "v1",
+          "url": "https://github.com/david44hello/paper_transfer_operator_peeling",
+          "status": "Live (MV1)"
+        },
+        "hexagon": {
+          "id": "",
+          "version": "",
+          "url": "",
+          "status": "Not on Hexagon"
+        },
+        "palomar": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "arxiv": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "lean4": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "summary": "",
+          "url": ""
+        },
+        "lean": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "url": ""
+        }
+      }
+    },
     {
       "master_id": "XSJVM.TMGPD",
       "user": "davegoel",
