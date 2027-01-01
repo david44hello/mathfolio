@@ -1,7 +1,7 @@
 {
   "site_name": "MathPreprints",
   "domain": "mathpreprints.org",
-  "generated_utc": "2027-01-01T13:21:17Z",
+  "generated_utc": "2027-01-01T13:26:21Z",
   "users": [
     {
       "username": "davegoel",
@@ -9,7 +9,7 @@
       "orcid": "0009-0008-7568-1943",
       "affiliation": "Independent",
       "hosting_mode": "hosted",
-      "paper_count": 752,
+      "paper_count": 754,
       "profile_path": "/u/davegoel/",
       "scholar_url": "https://scholar.google.com/citations?user=9O2t-MoAAAAJ",
       "arxiv_url": "https://arxiv.org/a/goel_d_2.html",
@@ -37,8 +37,322 @@
       "external_works": []
     }
   ],
-  "paper_count": 752,
+  "paper_count": 754,
   "papers": [
+    {
+      "master_id": "CXBQG.RGZWV",
+      "user": "davegoel",
+      "lifecycle_state": "ACTIVE",
+      "author": "Dave Goel",
+      "authors": [
+        {
+          "name": "Dave Goel",
+          "orcid": "0009-0008-7568-1943",
+          "handle": "davegoel"
+        }
+      ],
+      "orcid": "0009-0008-7568-1943",
+      "title": "Kasilingam's (2015) Marked-Length Diffeomorphism Problem Is Solved in All Odd Dimensions",
+      "abstract": "Burns and Katok conjectured in 1985 that the marked length spectrum determines a closed negatively curved manifold up to isometry. We show that in all odd dimensions it determines the manifold up to diffeomorphism: equal marked lengths force diffeomorphic manifolds. In these dimensions this answers a question in Kasilingam's survey (2015), and the conjecture becomes a question about two metrics on one manifold. In every dimension n ≥ 5 we show that two closed negatively curved manifolds M and N with the same marked length spectrum are piecewise linearly homeomorphic, and that N is diffeomorphic to the connected sum of M with a homotopy sphere that is divisible by the Euler characteristic χ(M) in the group of homotopy spheres. For n = 4 the products M × S¹ and N × S¹ are diffeomorphic. The same is true if the geodesic flows are orbit equivalent by a C¹ diffeomorphism. So for every n ≥ 6 there are closed manifolds M and N of dimension n that admit metrics of negative curvature and are homeomorphic and not diffeomorphic such that the geodesic flows are orbit equivalent for all negatively curved metrics on M and N, but never by a C¹ diffeomorphism. We also describe what a counterexample to the conjecture would look like. The fundamental group acts diagonally on the product of the universal covers of M and N. We show that this action is convex cocompact if and only if the marked length spectra are proportional. For closed negatively curved manifolds this is the exact condition under which a question of Delzant has a positive answer, and it follows that a conjecture of Dey and Liu (2024) is equivalent to the one of Burns and Katok. If the spectra are equal, then the smallest closed convex invariant set has constant width, its boundary is a union of complete geodesics, and the manifolds are isometric in the given marking if and only if it has no interior points. Finally we consider the Finsler metrics with the same geodesic flow as N. Among them the Riemannian metrics are exactly the minima of an explicit volume functional, and they are its only critical points. We do not prove a new case of the conjecture of Burns and Katok. This work was done with the assistance...",
+      "category": "Mathematics",
+      "discipline": "Mathematics",
+      "latest_version": "MV1",
+      "version_count": 1,
+      "first_date": "2027-01-01T13:21:53Z",
+      "latest_date": "2027-01-01T13:21:53Z",
+      "published_date": "2027-01-01",
+      "pdf_url": "https://mathpreprints.org/CXBQG.RGZWV/v1.pdf",
+      "versions": [
+        {
+          "orig_version": "v1",
+          "version": "MV1",
+          "earliest_utc": "2027-01-01 13:21 UTC",
+          "earliest_utc_iso": "2027-01-01T13:21:53Z",
+          "earliest_source": "GitHub",
+          "date": "2027-01-01",
+          "pdf_url": "https://mathpreprints.org/CXBQG.RGZWV/v1.pdf",
+          "lean4": false,
+          "lean4_status": "none",
+          "lean4_url": "",
+          "note": "",
+          "zenodo_record_id": "25866978",
+          "zenodo_url": "https://zenodo.org/records/25866978",
+          "github_tag": "v1",
+          "github_tag_url": "https://github.com/david44hello/paper_marked_lengths_smooth_structure/tree/v1",
+          "hexagon_status": "NONE",
+          "palomar_id": "",
+          "platforms": {
+            "mathfolio": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://mathpreprints.org/CXBQG.RGZWV/mv1/",
+              "utc": "2027-01-01 13:25 UTC",
+              "has_pdf": true
+            },
+            "github": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://github.com/david44hello/paper_marked_lengths_smooth_structure/tree/v1",
+              "tag": "v1",
+              "utc": "2027-01-01 13:21 UTC"
+            },
+            "zenodo": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://zenodo.org/records/25866978",
+              "record_id": "25866978",
+              "doi": "10.5281/zenodo.25866978",
+              "version": "v1",
+              "utc": "2027-01-01 13:25 UTC"
+            },
+            "hexagon": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "version": "",
+              "utc": ""
+            },
+            "palomar": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "utc": ""
+            }
+          },
+          "version_slug": "mv1",
+          "authors": [
+            {
+              "name": "Dave Goel",
+              "orcid": "0009-0008-7568-1943",
+              "handle": "davegoel"
+            }
+          ],
+          "pdf_sha256": "b443f0d134940e3554083dd7ab509ebc070b005e459f13c3751215647d68f13f",
+          "pdf_bytes": 621849,
+          "proofs": {
+            "has_proofs": true,
+            "sha256sums_url": "https://mathpreprints.org/CXBQG.RGZWV/proofs/v1/SHA256SUMS.txt",
+            "tsr_url": "https://mathpreprints.org/CXBQG.RGZWV/proofs/v1/marked_lengths_smooth_structure_v1.pdf.tsr",
+            "tsr_sums_url": "https://mathpreprints.org/CXBQG.RGZWV/proofs/v1/SHA256SUMS.txt.tsr",
+            "ots_url": "https://mathpreprints.org/CXBQG.RGZWV/proofs/v1/marked_lengths_smooth_structure_v1.pdf.ots",
+            "ots_sums_url": "https://mathpreprints.org/CXBQG.RGZWV/proofs/v1/SHA256SUMS.txt.ots",
+            "proof_doc_url": "https://mathpreprints.org/CXBQG.RGZWV/proofs/v1/TIMESTAMP_PROOF.md",
+            "github_timestamps_url": "https://github.com/david44hello/paper_marked_lengths_smooth_structure/tree/main/timestamps/v1",
+            "files": [
+              "SHA256SUMS.txt",
+              "SHA256SUMS.txt.ots",
+              "SHA256SUMS.txt.tsr",
+              "TIMESTAMP_PROOF.md",
+              "TIMESTAMP_PROOF.txt",
+              "marked_lengths_smooth_structure_v1.pdf.ots",
+              "marked_lengths_smooth_structure_v1.pdf.tsr"
+            ]
+          }
+        }
+      ],
+      "mirrors": {
+        "master": {
+          "version": "MV1",
+          "url": "https://mathfolio.org/CXBQG.RGZWV",
+          "status": "Master",
+          "pdf_url": "https://mathpreprints.org/CXBQG.RGZWV/v1.pdf"
+        },
+        "zenodo": {
+          "version": "MV1",
+          "doi": "10.5281/zenodo.25866977",
+          "record_id": "25866978",
+          "url": "https://doi.org/10.5281/zenodo.25866977",
+          "status": "Live (MV1)"
+        },
+        "github": {
+          "repo": "david44hello/paper_marked_lengths_smooth_structure",
+          "version": "MV1",
+          "tag": "v1",
+          "url": "https://github.com/david44hello/paper_marked_lengths_smooth_structure",
+          "status": "Live (MV1)"
+        },
+        "hexagon": {
+          "id": "",
+          "version": "",
+          "url": "",
+          "status": "Not on Hexagon"
+        },
+        "palomar": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "arxiv": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "lean4": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "summary": "",
+          "url": ""
+        },
+        "lean": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "url": ""
+        }
+      }
+    },
+    {
+      "master_id": "TLXST.DSMWP",
+      "user": "davegoel",
+      "lifecycle_state": "ACTIVE",
+      "author": "Dave Goel",
+      "authors": [
+        {
+          "name": "Dave Goel",
+          "orcid": "0009-0008-7568-1943",
+          "handle": "davegoel"
+        }
+      ],
+      "orcid": "0009-0008-7568-1943",
+      "title": "Multiple Spherical and Geodesic-Prefix Ergodic Averages on Free Groups Reduce Pointwise to the Tail",
+      "abstract": "We cross the amenability barrier in pointwise multiple ergodic theory by introducing free-group spherical peeling for measure-preserving actions of non-amenable free groups F_r (r ≥ 2) along word spheres S_n (g ∈ F_r with |g| = n) and word balls B_n (g ∈ F_r with |g| ≤ n). All results are proved from first principles without standard Borel, separability, or ergodicity hypotheses. First, writing σ_n and β_n for the averages over S_n and B_n and P_n for the spherical Chebyshev polynomials satisfying σ_n = P_n(σ₁), we give an elementary, self-contained proof of the Nevo–Stein L² spherical and ball maximal ergodic inequalities ‖sup_(n ≥ 0) |σ_n f|‖_(L²) ≤ C_r ‖f‖_(L²) and ‖sup_(n ≥ 0) |β_n f|‖_(L²) ≤ C_r ‖f‖_(L²) by combining a finite-product Rota–Doob reverse-martingale dilation for S = σ₁ with the uniform square-function bound sup_(λ ∈ [-1, 1]) ∑_(k=0)^∞ |P_(2k)(λ) − λ^(2⌊κ_r k⌋)|² ≤ C₂ (κ_r = r/(r − 1)). The exponential bound |P_n(λ)| ≤ C₁ exp(-c₁ n(1 − |λ|)) yields by Fourier inversion the universal slab-density decay ω_π(S_n) := max_(m ∈ ℤ) |S_n ∩ π⁻¹(m)| / |S_n| ≤ C_π n^(-1/2) for every non-trivial homomorphism π : F_r → ℤ. Second, for commuting measure-preserving F_r-actions T₁, …, T_k whose product action admits a directed filtration along ∑_(j=1)^k u_j π(g_j) (π : F_r → ℤ surjective, nonzero integers u₁, …, u_k distinct) with tail σ-algebra T, spherical-slab Azuma–Hoeffding concentration and the L² spherical maximal inequality reduce (1/|S_n|) ∑_(g ∈ S_n) w(g) ∏_(j=1)^k f_j(T_j^g x) (and along B_n) pointwise almost everywhere to T for all f_j ∈ L^∞(X, μ) and w ∈ ℓ^∞(F_r), with simultaneous operator-norm Uniform Wiener–Wintner vanishing over all finite-dimensional unitary representations ρ ∈ Hom(F_r, U(d)) (d ≥ 1) and all real polynomial phases exp(2πi P(π(g))) of all degrees. Third, for a single F_r-action on any product of a F_r-Bernoulli shift with an arbitrary F_r-system, we introduce subtree-branch geodesic peeling: along distinct geodesic-prefix ratios 0 < θ₁ < ⋯ < θ_k ≤ 1, exact spherical marginality and double-exponential subtree concentration reduce (1/|S_n|) ∑_(g ∈ S_n) ∏_(j=1)^k f_j(T^(g_[⌊θ_j n⌋]) x) pointwise almost everywhere to the base...",
+      "category": "Mathematics",
+      "discipline": "Mathematics",
+      "latest_version": "MV1",
+      "version_count": 1,
+      "first_date": "2027-01-01T13:20:23Z",
+      "latest_date": "2027-01-01T13:20:23Z",
+      "published_date": "2027-01-01",
+      "pdf_url": "https://mathpreprints.org/TLXST.DSMWP/v1.pdf",
+      "versions": [
+        {
+          "orig_version": "v1",
+          "version": "MV1",
+          "earliest_utc": "2027-01-01 13:20 UTC",
+          "earliest_utc_iso": "2027-01-01T13:20:23Z",
+          "earliest_source": "GitHub",
+          "date": "2027-01-01",
+          "pdf_url": "https://mathpreprints.org/TLXST.DSMWP/v1.pdf",
+          "lean4": false,
+          "lean4_status": "none",
+          "lean4_url": "",
+          "note": "",
+          "zenodo_record_id": "25867437",
+          "zenodo_url": "https://zenodo.org/records/25867437",
+          "github_tag": "v1",
+          "github_tag_url": "https://github.com/david44hello/paper_free_group_spherical_peeling/tree/v1",
+          "hexagon_status": "NONE",
+          "palomar_id": "",
+          "platforms": {
+            "mathfolio": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://mathpreprints.org/TLXST.DSMWP/mv1/",
+              "utc": "2027-01-01 13:25 UTC",
+              "has_pdf": true
+            },
+            "github": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://github.com/david44hello/paper_free_group_spherical_peeling/tree/v1",
+              "tag": "v1",
+              "utc": "2027-01-01 13:20 UTC"
+            },
+            "zenodo": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://zenodo.org/records/25867437",
+              "record_id": "25867437",
+              "doi": "10.5281/zenodo.25867437",
+              "version": "v1",
+              "utc": "2027-01-01 13:25 UTC"
+            },
+            "hexagon": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "version": "",
+              "utc": ""
+            },
+            "palomar": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "utc": ""
+            }
+          },
+          "version_slug": "mv1",
+          "authors": [
+            {
+              "name": "Dave Goel",
+              "orcid": "0009-0008-7568-1943",
+              "handle": "davegoel"
+            }
+          ],
+          "pdf_sha256": "0ffff1fa23ff56e8332102112e69d3e671d3c5e5e703c5b020a68567be9a7ac2",
+          "pdf_bytes": 623359,
+          "proofs": {
+            "has_proofs": false
+          }
+        }
+      ],
+      "mirrors": {
+        "master": {
+          "version": "MV1",
+          "url": "https://mathfolio.org/TLXST.DSMWP",
+          "status": "Master",
+          "pdf_url": "https://mathpreprints.org/TLXST.DSMWP/v1.pdf"
+        },
+        "zenodo": {
+          "version": "MV1",
+          "doi": "10.5281/zenodo.25867436",
+          "record_id": "25867437",
+          "url": "https://doi.org/10.5281/zenodo.25867436",
+          "status": "Live (MV1)"
+        },
+        "github": {
+          "repo": "david44hello/paper_free_group_spherical_peeling",
+          "version": "MV1",
+          "tag": "v1",
+          "url": "https://github.com/david44hello/paper_free_group_spherical_peeling",
+          "status": "Live (MV1)"
+        },
+        "hexagon": {
+          "id": "",
+          "version": "",
+          "url": "",
+          "status": "Not on Hexagon"
+        },
+        "palomar": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "arxiv": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "lean4": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "summary": "",
+          "url": ""
+        },
+        "lean": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "url": ""
+        }
+      }
+    },
     {
       "master_id": "DSQPV.FLLQC",
       "user": "davegoel",
