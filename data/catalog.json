@@ -1,7 +1,7 @@
 {
   "site_name": "MathPreprints",
   "domain": "mathpreprints.org",
-  "generated_utc": "2027-01-01T09:18:18Z",
+  "generated_utc": "2027-01-01T09:28:04Z",
   "users": [
     {
       "username": "davegoel",
@@ -9,7 +9,7 @@
       "orcid": "0009-0008-7568-1943",
       "affiliation": "Independent",
       "hosting_mode": "hosted",
-      "paper_count": 746,
+      "paper_count": 747,
       "profile_path": "/u/davegoel/",
       "scholar_url": "https://scholar.google.com/citations?user=9O2t-MoAAAAJ",
       "arxiv_url": "https://arxiv.org/a/goel_d_2.html",
@@ -37,8 +37,173 @@
       "external_works": []
     }
   ],
-  "paper_count": 746,
+  "paper_count": 747,
   "papers": [
+    {
+      "master_id": "QKLHM.JTDQL",
+      "user": "davegoel",
+      "lifecycle_state": "ACTIVE",
+      "author": "Dave Goel",
+      "authors": [
+        {
+          "name": "Dave Goel",
+          "orcid": "0009-0008-7568-1943",
+          "handle": "davegoel"
+        }
+      ],
+      "orcid": "0009-0008-7568-1943",
+      "title": "Every Largest or Near-Largest Set Avoiding p-Term Progressions Modulo p^2 Omits a Full Residue Class",
+      "abstract": "Halbeisen and Halbeisen (2005) proved that a subset of ℤ/p²ℤ containing no p-term arithmetic progression of nonzero step has size at most (p - 1)² for every prime p. We classify and count all sets attaining this bound: each omits one full residue class modulo p and exactly one point from each of the remaining p - 1 classes, giving exactly p^p maximum sets. Every set of this kind within one point of the maximum omits a residue class modulo p, and for sufficiently large primes the same holds within two points. The proof introduces the Carry-Shift Field Sum over 𝔽_p² together with a formal derivative identity. For every odd prime p and any hitting set H ⊆ ℤ/p²ℤ meeting every p-term arithmetic progression of nonzero step while containing no full residue class modulo p, we prove a carry-intersection stability bound in terms of the intersections of a fiber with its translates. For single-point pinning by a unit set K ⊆ (ℤ/p²ℤ)^× meeting every unit-step p-term progression through 0, we prove |K| ≥ p + 2 for every prime p ≥ 5 under 1 ≤ |K ∩ (x + pℤ/p²ℤ)| ≤ p - 1 (x ∈ 𝔽_p^×), give a multiplicative covering formulation with a Parseval bound, and prove unconditionally (allowing full nonzero fibers as well, provided K meets every nonzero residue class modulo p) the growing excess |K| - p ≥ exp((1/2 - o(1))√(log p log log p)) as p → ∞ via a Surplus Token Graph across multiple step classes and short cycles. Combining carry-intersection stability, single-point pinning, and Wilson's theorem yields the unconditional gap |H| ≥ 2p + 1 for every prime p ≥ 5, while no fiber-free hitting set exists at p = 3. Consequently, in any p-term progression-free subset of ℤ/p³ℤ, every p-coset slice of size (p - 1)² or (p - 1)² - 1 omits an entire residue class modulo p². For p ≥ 11, a polynomial-derivative argument forces any fiber-free hitting set of size 2p + 1 to have a fiber of size p - 1 or p - 2; combined with the growing pinning excess, this improves the unconditional fiber-free bound to |H| ≥ 2p + 2 (equivalently, at most (p - 1)² - 3 points in any progression-free set meeting every residue class modulo p) for all sufficiently large primes p. In the opposite direction, we construct...",
+      "category": "Mathematics",
+      "discipline": "Mathematics",
+      "latest_version": "MV1",
+      "version_count": 1,
+      "first_date": "2027-01-01T09:05:35Z",
+      "latest_date": "2027-01-01T09:05:35Z",
+      "published_date": "2027-01-01",
+      "pdf_url": "https://mathpreprints.org/QKLHM.JTDQL/v1.pdf",
+      "versions": [
+        {
+          "orig_version": "v1",
+          "version": "MV1",
+          "earliest_utc": "2027-01-01 09:05 UTC",
+          "earliest_utc_iso": "2027-01-01T09:05:35Z",
+          "earliest_source": "GitHub",
+          "date": "2027-01-01",
+          "pdf_url": "https://mathpreprints.org/QKLHM.JTDQL/v1.pdf",
+          "lean4": false,
+          "lean4_status": "none",
+          "lean4_url": "",
+          "note": "",
+          "zenodo_record_id": "25862497",
+          "zenodo_url": "https://zenodo.org/records/25862497",
+          "github_tag": "v1",
+          "github_tag_url": "https://github.com/david44hello/paper_prime-square-progression-rigidity/tree/v1",
+          "hexagon_status": "NONE",
+          "palomar_id": "",
+          "platforms": {
+            "mathfolio": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://mathpreprints.org/QKLHM.JTDQL/mv1/",
+              "utc": "2027-01-01 09:27 UTC",
+              "has_pdf": true
+            },
+            "github": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://github.com/david44hello/paper_prime-square-progression-rigidity/tree/v1",
+              "tag": "v1",
+              "utc": "2027-01-01 09:05 UTC"
+            },
+            "zenodo": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://zenodo.org/records/25862497",
+              "record_id": "25862497",
+              "doi": "10.5281/zenodo.25862497",
+              "version": "v1",
+              "utc": "2027-01-01 09:25 UTC"
+            },
+            "hexagon": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "version": "",
+              "utc": ""
+            },
+            "palomar": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "utc": ""
+            }
+          },
+          "version_slug": "mv1",
+          "authors": [
+            {
+              "name": "Dave Goel",
+              "orcid": "0009-0008-7568-1943",
+              "handle": "davegoel"
+            }
+          ],
+          "pdf_sha256": "0553198297e2d38467a2dafb40e756a92cbd9337f4091f4bc2bc07a71b7df304",
+          "pdf_bytes": 536699,
+          "proofs": {
+            "has_proofs": true,
+            "sha256sums_url": "https://mathpreprints.org/QKLHM.JTDQL/proofs/v1/SHA256SUMS.txt",
+            "tsr_url": "https://mathpreprints.org/QKLHM.JTDQL/proofs/v1/prime_square_progression_rigidity_v1.pdf.tsr",
+            "tsr_sums_url": "https://mathpreprints.org/QKLHM.JTDQL/proofs/v1/SHA256SUMS.txt.tsr",
+            "ots_url": "https://mathpreprints.org/QKLHM.JTDQL/proofs/v1/prime_square_progression_rigidity_v1.pdf.ots",
+            "ots_sums_url": "https://mathpreprints.org/QKLHM.JTDQL/proofs/v1/SHA256SUMS.txt.ots",
+            "proof_doc_url": "https://mathpreprints.org/QKLHM.JTDQL/proofs/v1/TIMESTAMP_PROOF.md",
+            "github_timestamps_url": "https://github.com/david44hello/paper_prime-square-progression-rigidity/tree/main/timestamps/v1",
+            "files": [
+              "SHA256SUMS.txt",
+              "SHA256SUMS.txt.ots",
+              "SHA256SUMS.txt.tsr",
+              "TIMESTAMP_PROOF.md",
+              "TIMESTAMP_PROOF.txt",
+              "prime_square_progression_rigidity_v1.pdf.ots",
+              "prime_square_progression_rigidity_v1.pdf.tsr"
+            ]
+          }
+        }
+      ],
+      "mirrors": {
+        "master": {
+          "version": "MV1",
+          "url": "https://mathfolio.org/QKLHM.JTDQL",
+          "status": "Master",
+          "pdf_url": "https://mathpreprints.org/QKLHM.JTDQL/v1.pdf"
+        },
+        "zenodo": {
+          "version": "MV1",
+          "doi": "10.5281/zenodo.25862496",
+          "record_id": "25862497",
+          "url": "https://doi.org/10.5281/zenodo.25862496",
+          "status": "Live (MV1)"
+        },
+        "github": {
+          "repo": "david44hello/paper_prime-square-progression-rigidity",
+          "version": "MV1",
+          "tag": "v1",
+          "url": "https://github.com/david44hello/paper_prime-square-progression-rigidity",
+          "status": "Live (MV1)"
+        },
+        "hexagon": {
+          "id": "",
+          "version": "",
+          "url": "",
+          "status": "Not on Hexagon"
+        },
+        "palomar": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "arxiv": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "lean4": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "summary": "",
+          "url": ""
+        },
+        "lean": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "url": ""
+        }
+      }
+    },
     {
       "master_id": "NDVBJ.WGNPQ",
       "user": "davegoel",
@@ -4723,7 +4888,7 @@
           "earliest_utc_iso": "2026-12-31T15:37:33Z",
           "earliest_source": "GitHub",
           "date": "2026-12-31",
-          "pdf_url": "https://mathpreprints.org/HCRNR.NGLVC/v1.pdf",
+          "pdf_url": "https://zenodo.org/records/25838394/files/unconditional_null_affine_sections_v1.pdf",
           "lean4": false,
           "lean4_status": "none",
           "lean4_url": "",
@@ -7357,16 +7522,104 @@
       ],
       "orcid": "0009-0008-7568-1943",
       "title": "The List Edge Colouring Conjecture Holds for Bipartite or Unicyclic Colour Supports",
-      "abstract": "The list edge colouring conjecture asserts that every finite loopless multigraph admitting a proper k-edge colouring can be properly edge coloured from arbitrary fixed lists of at least k colours per edge. Extending Galvin's method, Fleiner proved that the lists suffice whenever the support of every colour (the subgraph of edges listing it) is bipartite. We prove a comprehensive family of sufficient conditions that settle the conjecture across broad classes of nonbipartite colour supports, together with sharp factor thresholds, obstructions, and a large-girth reduction. First, for every k ≥ 1, the lists suffice if every nonbipartite connected component of each colour support is unicyclic, with arbitrary trees, multiplicities, and overlaps; separate criteria cover ordered cactus supports and marked bipartite attachments. Second, allowing a family of reserved colours with at most two per list while all remaining supports are bipartite, the lists suffice whenever at most two odd cycles of exact-size lists carry a common reserved pair—both on every k-edge-colourable multigraph and on every subgraph of a bridgeless cubic multigraph without assuming 3-edge-colourability—and an Euler-tour parity criterion covers unbounded families. Third, every subcubic multigraph is list-colourable from lists of size at least 3 if each edge lists at least one colour whose support component has maximum degree at most 2. Fourth, using Tan's stable partitions and joint incidence-rank selection, besides arbitrary bipartite supports we handle one unrestricted colour alongside either an ordered family avoiding earlier colours and coverable outside paths on its odd cycles (including all supports with no two odd cycles sharing an edge) or pairwise edge-disjoint exceptional support components each having at most 11 edges or matching number at most 4; the bounds 9 and 3 are proved by hand, whereas the extension to 11 and 4 is computer-assisted via a finite check on reduced configurations of at most 19 vertices specified in full in the text, and we exhibit sharp obstructions for prescribed-rank reductions. Fifth, for even 2 ≤ h < k we determine the exact largest local edge-group size...",
+      "abstract": "The list edge colouring conjecture asserts that every finite loopless multigraph admitting a proper k-edge colouring can be properly edge coloured from arbitrary fixed lists of at least k colours per edge. Extending Galvin's method, Fleiner proved sufficiency whenever every colour support (edges listing that colour) is bipartite. We prove sufficient conditions across broad nonbipartite colour supports, sharp regular-factor thresholds, obstructions, and a large-girth reduction. First, for every k ≥ 1, the lists suffice if every nonbipartite component of each colour support is unicyclic (arbitrary trees, multiplicities of names sharing a core, and cycle overlaps), alongside criteria for ordered cactus supports and marked bipartite attachments. Second, via affine transport, the lists suffice whenever any m ≥ 2 nonbipartite support components lose at most m - 2 dimensions upon adding their rational cycle spaces (allowing arbitrary overlapping supports of unbounded cycle rank), together with a quotient cactus test and a forest-normalized slope criterion for at most two colours per edge outside the forest. Third, combining unicyclic supports with reserved colours via consecutive suppliers, under covered-core hypotheses we preserve incidence-rank bounds after processing unreserved colours and prove for k = 3 with one unrestricted reserved colour and bipartite or unicyclic remaining supports that 3-lists suffice whenever deleting at most one vertex leaves the occurrence digraph on varying covered odd cycles acyclic (covering any two overlapping varying covered cycles plus arbitrary constant ones); separately, with at most two reserved colours per list alongside bipartite supports, at most two odd candidate cycles in total across all reserved pairs suffice (for every k-edge-colourable multigraph, and for k = 3 with lists of size at least 3 and exact-3 candidates on any subgraph of a bridgeless cubic multigraph without assuming 3-edge-colourability), and subcubic multigraphs are 3-list-colourable when each edge lists a colour whose support component has maximum degree at most 2. Fourth, via Tan's stable partitions and joint rank selection, we handle one unrestricted...",
       "category": "Mathematics",
       "discipline": "Mathematics",
-      "latest_version": "MV1",
-      "version_count": 1,
+      "latest_version": "MV2",
+      "version_count": 2,
       "first_date": "2026-12-31T04:30:21Z",
-      "latest_date": "2026-12-31T04:30:21Z",
+      "latest_date": "2027-01-01T09:03:36Z",
       "published_date": "2026-12-31",
-      "pdf_url": "https://mathpreprints.org/LSNFP.ZXJHZ/v1.pdf",
+      "pdf_url": "https://mathpreprints.org/LSNFP.ZXJHZ/v2.pdf",
       "versions": [
+        {
+          "orig_version": "v2",
+          "version": "MV2",
+          "earliest_utc": "2027-01-01 09:03 UTC",
+          "earliest_utc_iso": "2027-01-01T09:03:36Z",
+          "earliest_source": "GitHub",
+          "date": "2027-01-01",
+          "pdf_url": "https://mathpreprints.org/LSNFP.ZXJHZ/v2.pdf",
+          "lean4": false,
+          "lean4_status": "none",
+          "lean4_url": "",
+          "note": "",
+          "zenodo_record_id": "25862467",
+          "zenodo_url": "https://zenodo.org/records/25862467",
+          "github_tag": "v2",
+          "github_tag_url": "https://github.com/david44hello/paper_list_edge_colouring_colour_supports/tree/v2",
+          "hexagon_status": "NONE",
+          "palomar_id": "",
+          "platforms": {
+            "mathfolio": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://mathpreprints.org/LSNFP.ZXJHZ/mv2/",
+              "utc": "2027-01-01 09:20 UTC",
+              "has_pdf": true
+            },
+            "github": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://github.com/david44hello/paper_list_edge_colouring_colour_supports/tree/v2",
+              "tag": "v2",
+              "utc": "2027-01-01 09:03 UTC"
+            },
+            "zenodo": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://zenodo.org/records/25862467",
+              "record_id": "25862467",
+              "doi": "10.5281/zenodo.25862467",
+              "version": "v2",
+              "utc": "2027-01-01 09:20 UTC"
+            },
+            "hexagon": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "version": "",
+              "utc": ""
+            },
+            "palomar": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "utc": ""
+            }
+          },
+          "version_slug": "mv2",
+          "authors": [
+            {
+              "name": "Dave Goel",
+              "orcid": "0009-0008-7568-1943",
+              "handle": "davegoel"
+            }
+          ],
+          "pdf_sha256": "04cdb169503b9b1b248312ea7972bc5685eb7dc52a37d77bf62261e4ff1b00bc",
+          "pdf_bytes": 1109573,
+          "proofs": {
+            "has_proofs": true,
+            "sha256sums_url": "https://mathpreprints.org/LSNFP.ZXJHZ/proofs/v2/SHA256SUMS.txt",
+            "tsr_url": "https://mathpreprints.org/LSNFP.ZXJHZ/proofs/v2/list_edge_colouring_colour_supports_v2.pdf.tsr",
+            "tsr_sums_url": "https://mathpreprints.org/LSNFP.ZXJHZ/proofs/v2/SHA256SUMS.txt.tsr",
+            "ots_url": "https://mathpreprints.org/LSNFP.ZXJHZ/proofs/v2/list_edge_colouring_colour_supports_v2.pdf.ots",
+            "ots_sums_url": "https://mathpreprints.org/LSNFP.ZXJHZ/proofs/v2/SHA256SUMS.txt.ots",
+            "proof_doc_url": "https://mathpreprints.org/LSNFP.ZXJHZ/proofs/v2/TIMESTAMP_PROOF.md",
+            "github_timestamps_url": "https://github.com/david44hello/paper_list_edge_colouring_colour_supports/tree/main/timestamps/v2",
+            "files": [
+              "SHA256SUMS.txt",
+              "SHA256SUMS.txt.ots",
+              "SHA256SUMS.txt.tsr",
+              "TIMESTAMP_PROOF.md",
+              "TIMESTAMP_PROOF.txt",
+              "list_edge_colouring_colour_supports_v2.pdf.ots",
+              "list_edge_colouring_colour_supports_v2.pdf.tsr"
+            ]
+          }
+        },
         {
           "orig_version": "v1",
           "version": "MV1",
@@ -7458,24 +7711,24 @@
       ],
       "mirrors": {
         "master": {
-          "version": "MV1",
+          "version": "MV2",
           "url": "https://mathfolio.org/LSNFP.ZXJHZ",
           "status": "Master",
-          "pdf_url": "https://mathpreprints.org/LSNFP.ZXJHZ/v1.pdf"
+          "pdf_url": "https://mathpreprints.org/LSNFP.ZXJHZ/v2.pdf"
         },
         "zenodo": {
-          "version": "MV1",
+          "version": "MV2",
           "doi": "10.5281/zenodo.25821334",
-          "record_id": "25821335",
+          "record_id": "25862467",
           "url": "https://doi.org/10.5281/zenodo.25821334",
-          "status": "Live (MV1)"
+          "status": "Live (MV2)"
         },
         "github": {
           "repo": "david44hello/paper_list_edge_colouring_colour_supports",
-          "version": "MV1",
-          "tag": "v1",
+          "version": "MV2",
+          "tag": "v2",
           "url": "https://github.com/david44hello/paper_list_edge_colouring_colour_supports",
-          "status": "Live (MV1)"
+          "status": "Live (MV2)"
         },
         "hexagon": {
           "id": "",
