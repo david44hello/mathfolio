@@ -1,7 +1,7 @@
 {
   "site_name": "MathPreprints",
   "domain": "mathpreprints.org",
-  "generated_utc": "2027-01-01T14:46:18Z",
+  "generated_utc": "2027-01-01T15:01:26Z",
   "users": [
     {
       "username": "davegoel",
@@ -9,7 +9,7 @@
       "orcid": "0009-0008-7568-1943",
       "affiliation": "Independent",
       "hosting_mode": "hosted",
-      "paper_count": 763,
+      "paper_count": 764,
       "profile_path": "/u/davegoel/",
       "scholar_url": "https://scholar.google.com/citations?user=9O2t-MoAAAAJ",
       "arxiv_url": "https://arxiv.org/a/goel_d_2.html",
@@ -37,8 +37,173 @@
       "external_works": []
     }
   ],
-  "paper_count": 763,
+  "paper_count": 764,
   "papers": [
+    {
+      "master_id": "MNZVJ.XLCZR",
+      "user": "davegoel",
+      "lifecycle_state": "ACTIVE",
+      "author": "Dave Goel",
+      "authors": [
+        {
+          "name": "Dave Goel",
+          "orcid": "0009-0008-7568-1943",
+          "handle": "davegoel"
+        }
+      ],
+      "orcid": "0009-0008-7568-1943",
+      "title": "From Period Four On, at Least Three Impacts Would Break Down at Every Complex Edge Point of a Nonalgebraic Birkhoff Billiard Band",
+      "abstract": "Suppose that a strictly convex planar billiard table with real analytic boundary of positive curvature is not algebraic, and that it still has an open band of chords on which the billiard map is an analytic translation and the impacts trace the boundary regularly. Whether such a table exists is an open form of the Birkhoff conjecture. We follow its periodic orbits to complex phases, up to the height where the joint continuation of the impacts in phase and rotation stops, and ask how many of the q impacts of an orbit break down there. Let q ≥ 4, and let this height be finite. We call the phases at this height the edge. We prove that at every point of the edge at least three of the q impacts have no meromorphic continuation in phase through that point. Before, only one was known in general. If exactly three fail and q ≥ 6, then they are consecutive. If exactly three fail and q ≥ 5, then the Riesz measure of the height, as a superharmonic function of the complex rotation, has infinite upper linear density at this rotation. So for q ≥ 5 at least four fail wherever this density is finite. Suppose next that the continued boundary has the disk as universal cover and carries a proper exhaustion whose Dirichlet energy grows slowly enough. Then at least q − ⌊q/3⌋ impacts fail at every point of the edge, and no chord line continues through any point of it. For this cover we also bound the dimension of the obstructions at nonreal rotations, and if the energy is finite we count visits to prescribed boundary germs. Finally, for every cover, every q ≥ 3 and every finite height, after any one impact is left out the map from the phase annulus to the remaining boundary germs is still proper. So near the edge at least two impacts are outside any given compact set of germs. The main step recovers missing impacts from their neighbors. This work was done with the assistance of AI tools under the author's supervision and steer; the author takes full responsibility for all contents.",
+      "category": "Mathematics",
+      "discipline": "Mathematics",
+      "latest_version": "MV1",
+      "version_count": 1,
+      "first_date": "2027-01-01T14:56:53Z",
+      "latest_date": "2027-01-01T14:56:53Z",
+      "published_date": "2027-01-01",
+      "pdf_url": "https://mathpreprints.org/MNZVJ.XLCZR/v1.pdf",
+      "versions": [
+        {
+          "orig_version": "v1",
+          "version": "MV1",
+          "earliest_utc": "2027-01-01 14:56 UTC",
+          "earliest_utc_iso": "2027-01-01T14:56:53Z",
+          "earliest_source": "GitHub",
+          "date": "2027-01-01",
+          "pdf_url": "https://mathpreprints.org/MNZVJ.XLCZR/v1.pdf",
+          "lean4": false,
+          "lean4_status": "none",
+          "lean4_url": "",
+          "note": "",
+          "zenodo_record_id": "25868797",
+          "zenodo_url": "https://zenodo.org/records/25868797",
+          "github_tag": "v1",
+          "github_tag_url": "https://github.com/david44hello/paper_billiard_singular_impacts/tree/v1",
+          "hexagon_status": "NONE",
+          "palomar_id": "",
+          "platforms": {
+            "mathfolio": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://mathpreprints.org/MNZVJ.XLCZR/mv1/",
+              "utc": "2027-01-01 15:00 UTC",
+              "has_pdf": true
+            },
+            "github": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://github.com/david44hello/paper_billiard_singular_impacts/tree/v1",
+              "tag": "v1",
+              "utc": "2027-01-01 14:56 UTC"
+            },
+            "zenodo": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://zenodo.org/records/25868797",
+              "record_id": "25868797",
+              "doi": "10.5281/zenodo.25868797",
+              "version": "v1",
+              "utc": "2027-01-01 15:00 UTC"
+            },
+            "hexagon": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "version": "",
+              "utc": ""
+            },
+            "palomar": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "utc": ""
+            }
+          },
+          "version_slug": "mv1",
+          "authors": [
+            {
+              "name": "Dave Goel",
+              "orcid": "0009-0008-7568-1943",
+              "handle": "davegoel"
+            }
+          ],
+          "pdf_sha256": "d6071035947cc1fb258d63bddbfc03f930aecb72e81607335ba9e344ecca77a0",
+          "pdf_bytes": 714179,
+          "proofs": {
+            "has_proofs": true,
+            "sha256sums_url": "https://mathpreprints.org/MNZVJ.XLCZR/proofs/v1/SHA256SUMS.txt",
+            "tsr_url": "https://mathpreprints.org/MNZVJ.XLCZR/proofs/v1/billiard_singular_impacts_v1.pdf.tsr",
+            "tsr_sums_url": "https://mathpreprints.org/MNZVJ.XLCZR/proofs/v1/SHA256SUMS.txt.tsr",
+            "ots_url": "https://mathpreprints.org/MNZVJ.XLCZR/proofs/v1/billiard_singular_impacts_v1.pdf.ots",
+            "ots_sums_url": "https://mathpreprints.org/MNZVJ.XLCZR/proofs/v1/SHA256SUMS.txt.ots",
+            "proof_doc_url": "https://mathpreprints.org/MNZVJ.XLCZR/proofs/v1/TIMESTAMP_PROOF.md",
+            "github_timestamps_url": "https://github.com/david44hello/paper_billiard_singular_impacts/tree/main/timestamps/v1",
+            "files": [
+              "SHA256SUMS.txt",
+              "SHA256SUMS.txt.ots",
+              "SHA256SUMS.txt.tsr",
+              "TIMESTAMP_PROOF.md",
+              "TIMESTAMP_PROOF.txt",
+              "billiard_singular_impacts_v1.pdf.ots",
+              "billiard_singular_impacts_v1.pdf.tsr"
+            ]
+          }
+        }
+      ],
+      "mirrors": {
+        "master": {
+          "version": "MV1",
+          "url": "https://mathfolio.org/MNZVJ.XLCZR",
+          "status": "Master",
+          "pdf_url": "https://mathpreprints.org/MNZVJ.XLCZR/v1.pdf"
+        },
+        "zenodo": {
+          "version": "MV1",
+          "doi": "10.5281/zenodo.25868796",
+          "record_id": "25868797",
+          "url": "https://doi.org/10.5281/zenodo.25868796",
+          "status": "Live (MV1)"
+        },
+        "github": {
+          "repo": "david44hello/paper_billiard_singular_impacts",
+          "version": "MV1",
+          "tag": "v1",
+          "url": "https://github.com/david44hello/paper_billiard_singular_impacts",
+          "status": "Live (MV1)"
+        },
+        "hexagon": {
+          "id": "",
+          "version": "",
+          "url": "",
+          "status": "Not on Hexagon"
+        },
+        "palomar": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "arxiv": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "lean4": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "summary": "",
+          "url": ""
+        },
+        "lean": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "url": ""
+        }
+      }
+    },
     {
       "master_id": "QPSBK.QZJZG",
       "user": "davegoel",
