@@ -1,7 +1,7 @@
 {
   "site_name": "MathPreprints",
   "domain": "mathpreprints.org",
-  "generated_utc": "2027-01-02T02:10:57Z",
+  "generated_utc": "2027-01-02T02:18:53Z",
   "users": [
     {
       "username": "davegoel",
@@ -9,7 +9,7 @@
       "orcid": "0009-0008-7568-1943",
       "affiliation": "Independent",
       "hosting_mode": "hosted",
-      "paper_count": 786,
+      "paper_count": 787,
       "profile_path": "/u/davegoel/",
       "scholar_url": "https://scholar.google.com/citations?user=9O2t-MoAAAAJ",
       "arxiv_url": "https://arxiv.org/a/goel_d_2.html",
@@ -37,8 +37,173 @@
       "external_works": []
     }
   ],
-  "paper_count": 786,
+  "paper_count": 787,
   "papers": [
+    {
+      "master_id": "TTNGQ.GPVDB",
+      "user": "davegoel",
+      "lifecycle_state": "ACTIVE",
+      "author": "Dave Goel",
+      "authors": [
+        {
+          "name": "Dave Goel",
+          "orcid": "0009-0008-7568-1943",
+          "handle": "davegoel"
+        }
+      ],
+      "orcid": "0009-0008-7568-1943",
+      "title": "Dyadic Budgets and a Sharp Logarithmic Threshold Govern Where Weighted and Noncommuting Ergodic Averages Diverge",
+      "abstract": "We give a complete necessary and sufficient characterization of the exceptional speeds t, the failure probabilities, and the actual starting-point events of divergence for centered weighted ergodic averages sampled at times nt or ⌊nt+u⌋ (u ∈ [0,1]), in two distinct regimes: arbitrary bounded weights depending on the starting point (t ∈ ℝ, uncapped), and orbit weights g(Dⁿ y) produced by a second probability-preserving automorphism at nonzero speeds (t ≠ 0; at t = 0, orbit-weight averages always converge almost surely by Birkhoff's theorem) subject to a uniform mean-square decay rate O(a_(⌊log₂ M⌋)) with nonincreasing 1 ≥ aⱼ ≥ 2^(−j). For arbitrary starting-point weights, a set of speeds in ℝ is realizable if and only if it is a countable union of G_δ sets admitting nonnegative dyadic weights with level totals at most 1 and infinite chain sums on the set, and speed-indexed failure events E_t on a fair sign shift or its compact metric unit suspension are realizable modulo speed-dependent null sets if and only if they arise as sections of a countable union of G_δ sets in speed-state space whose speed projection satisfies this uncapped dyadic weight condition; every admissible prescription is realized on the fair sign shift with continuous sign weights and on its unit suspension with continuous unit-modulus observation and weights. Under the uniform mean-square rate O(a_(⌊log₂ M⌋)), the dyadic weights must additionally satisfy individual caps w(I) ≤ aⱼ at scale 2^(−j). For orbit weights at nonzero speeds on the four-track fair sign shift, every admissible speed set, failure probability, and non-nested starting-point event prescription—together with simultaneous control of all continuous product tests—is realized by a fixed Bernoulli shift T and a noncommuting conjugate homeomorphism D that are jointly mixing of all orders for signed times and satisfy L² convergence for all bounded pairs. We determine the sharp universal rate threshold: a uniform squared-norm bound of order 1/log N permits every uncapped admissible set of nonzero speeds, whereas any nonincreasing bound with liminf_(N → ∞) b(N) log N = 0 excludes a compact subset of [1,2]. We also prove positive...",
+      "category": "Mathematics",
+      "discipline": "Mathematics",
+      "latest_version": "MV1",
+      "version_count": 1,
+      "first_date": "2027-01-02T02:12:26Z",
+      "latest_date": "2027-01-02T02:12:26Z",
+      "published_date": "2027-01-02",
+      "pdf_url": "https://mathpreprints.org/TTNGQ.GPVDB/v1.pdf",
+      "versions": [
+        {
+          "orig_version": "v1",
+          "version": "MV1",
+          "earliest_utc": "2027-01-02 02:12 UTC",
+          "earliest_utc_iso": "2027-01-02T02:12:26Z",
+          "earliest_source": "GitHub",
+          "date": "2027-01-02",
+          "pdf_url": "https://mathpreprints.org/TTNGQ.GPVDB/v1.pdf",
+          "lean4": false,
+          "lean4_status": "none",
+          "lean4_url": "",
+          "note": "",
+          "zenodo_record_id": "25886595",
+          "zenodo_url": "https://zenodo.org/records/25886595",
+          "github_tag": "v1",
+          "github_tag_url": "https://github.com/david44hello/paper_prescribing_ergodic_divergence/tree/v1",
+          "hexagon_status": "NONE",
+          "palomar_id": "",
+          "platforms": {
+            "mathfolio": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://mathpreprints.org/TTNGQ.GPVDB/mv1/",
+              "utc": "2027-01-02 02:18 UTC",
+              "has_pdf": true
+            },
+            "github": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://github.com/david44hello/paper_prescribing_ergodic_divergence/tree/v1",
+              "tag": "v1",
+              "utc": "2027-01-02 02:12 UTC"
+            },
+            "zenodo": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://zenodo.org/records/25886595",
+              "record_id": "25886595",
+              "doi": "10.5281/zenodo.25886595",
+              "version": "v1",
+              "utc": "2027-01-02 02:16 UTC"
+            },
+            "hexagon": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "version": "",
+              "utc": ""
+            },
+            "palomar": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "utc": ""
+            }
+          },
+          "version_slug": "mv1",
+          "authors": [
+            {
+              "name": "Dave Goel",
+              "orcid": "0009-0008-7568-1943",
+              "handle": "davegoel"
+            }
+          ],
+          "pdf_sha256": "92c7650814dd9b1733f9489601ff3be7cfe2bfef2a528b6dced3b276c51e5082",
+          "pdf_bytes": 664526,
+          "proofs": {
+            "has_proofs": true,
+            "sha256sums_url": "https://mathpreprints.org/TTNGQ.GPVDB/proofs/v1/SHA256SUMS.txt",
+            "tsr_url": "https://mathpreprints.org/TTNGQ.GPVDB/proofs/v1/prescribing_ergodic_divergence_v1.pdf.tsr",
+            "tsr_sums_url": "https://mathpreprints.org/TTNGQ.GPVDB/proofs/v1/SHA256SUMS.txt.tsr",
+            "ots_url": "https://mathpreprints.org/TTNGQ.GPVDB/proofs/v1/prescribing_ergodic_divergence_v1.pdf.ots",
+            "ots_sums_url": "https://mathpreprints.org/TTNGQ.GPVDB/proofs/v1/SHA256SUMS.txt.ots",
+            "proof_doc_url": "https://mathpreprints.org/TTNGQ.GPVDB/proofs/v1/TIMESTAMP_PROOF.md",
+            "github_timestamps_url": "https://github.com/david44hello/paper_prescribing_ergodic_divergence/tree/main/timestamps/v1",
+            "files": [
+              "SHA256SUMS.txt",
+              "SHA256SUMS.txt.ots",
+              "SHA256SUMS.txt.tsr",
+              "TIMESTAMP_PROOF.md",
+              "TIMESTAMP_PROOF.txt",
+              "prescribing_ergodic_divergence_v1.pdf.ots",
+              "prescribing_ergodic_divergence_v1.pdf.tsr"
+            ]
+          }
+        }
+      ],
+      "mirrors": {
+        "master": {
+          "version": "MV1",
+          "url": "https://mathfolio.org/TTNGQ.GPVDB",
+          "status": "Master",
+          "pdf_url": "https://mathpreprints.org/TTNGQ.GPVDB/v1.pdf"
+        },
+        "zenodo": {
+          "version": "MV1",
+          "doi": "10.5281/zenodo.25886594",
+          "record_id": "25886595",
+          "url": "https://doi.org/10.5281/zenodo.25886594",
+          "status": "Live (MV1)"
+        },
+        "github": {
+          "repo": "david44hello/paper_prescribing_ergodic_divergence",
+          "version": "MV1",
+          "tag": "v1",
+          "url": "https://github.com/david44hello/paper_prescribing_ergodic_divergence",
+          "status": "Live (MV1)"
+        },
+        "hexagon": {
+          "id": "",
+          "version": "",
+          "url": "",
+          "status": "Not on Hexagon"
+        },
+        "palomar": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "arxiv": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "lean4": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "summary": "",
+          "url": ""
+        },
+        "lean": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "url": ""
+        }
+      }
+    },
     {
       "master_id": "THLBF.CRJHQ",
       "user": "davegoel",
