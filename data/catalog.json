@@ -1,7 +1,7 @@
 {
   "site_name": "MathPreprints",
   "domain": "mathpreprints.org",
-  "generated_utc": "2027-01-02T02:06:53Z",
+  "generated_utc": "2027-01-02T02:10:57Z",
   "users": [
     {
       "username": "davegoel",
@@ -9,7 +9,7 @@
       "orcid": "0009-0008-7568-1943",
       "affiliation": "Independent",
       "hosting_mode": "hosted",
-      "paper_count": 785,
+      "paper_count": 786,
       "profile_path": "/u/davegoel/",
       "scholar_url": "https://scholar.google.com/citations?user=9O2t-MoAAAAJ",
       "arxiv_url": "https://arxiv.org/a/goel_d_2.html",
@@ -37,8 +37,173 @@
       "external_works": []
     }
   ],
-  "paper_count": 785,
+  "paper_count": 786,
   "papers": [
+    {
+      "master_id": "THLBF.CRJHQ",
+      "user": "davegoel",
+      "lifecycle_state": "ACTIVE",
+      "author": "Dave Goel",
+      "authors": [
+        {
+          "name": "Dave Goel",
+          "orcid": "0009-0008-7568-1943",
+          "handle": "davegoel"
+        }
+      ],
+      "orcid": "0009-0008-7568-1943",
+      "title": "Vizing's (1975) List Edge Colouring Conjecture Holds Across Common-Palette Three-Site, Vertex-Cover, and Multi-Hub Regimes",
+      "abstract": "The List Edge Colouring Conjecture (Vizing, 1975; Bollobás and Harris, 1985) asks whether every finite loopless multigraph admitting an ordinary proper $k$-edge colouring also admits a proper colouring from arbitrary $k$-element edge lists. We establish a unified theory for graphs partitioned into blocks sharing a common $k$-element list, together with exact nested-list characterizations, vertex-cover and multi-hub network theorems, cycle list edge multicolouring algorithms, and fixed-direction determinant tests. First, we characterize attainable terminal colour pairs along any path of common-list blocks with unrestricted interior sites by at most two inequalities, show that attainable outputs on incidence forests of two-site blocks form bases of a rational linear matroid whose rank function is computable by a polynomial-size linear program, and prove unprescribed block bijections always exist on cacti rooted so every cycle is entered at a site and whenever at most three meeting sites occur. Second, we give a deterministic polynomial-time algorithm for list edge multicolouring of any cycle with arbitrary explicit lists and demands (allowing trees at one vertex), pinpoint sharp complexity thresholds—a $4$-cycle with arbitrary edge demands and unit-demand pendant edges attached at two adjacent vertices is equivalent to bipartite Exact Matching, while an unbounded number of otherwise disjoint cycles of any fixed length $\\ell \\ge 3$ sharing one vertex is NP-complete—and give parameterized algorithms for arbitrary consecutive overlaps. Third, for $D \\ge 1$ pairs of internally disjoint lists of size at least $N = D + a$ ($a \\ge 1$) and two $N$-sets $F, G$ with overlap $s = |F \\cap G| > 0$, we determine the exact sharp safe-entry reservation threshold $D+\\min\\{s,\\lceil a/2\\rceil,N-s\\}$ for selecting distinct representatives with one safe choice per pair and $a$ unused names in each of $F, G$. Fourth, we establish three exact polynomial-time characterizations of nested-list bipartite multigraph edge colouring, and combine paired-row protection, layered bipartite option matching, and pivot absorption to break the $2H \\le k+1$ barrier on unprescribed arbitrary-palette...",
+      "category": "Mathematics",
+      "discipline": "Mathematics",
+      "latest_version": "MV1",
+      "version_count": 1,
+      "first_date": "2027-01-02T02:04:32Z",
+      "latest_date": "2027-01-02T02:04:32Z",
+      "published_date": "2027-01-02",
+      "pdf_url": "https://mathpreprints.org/THLBF.CRJHQ/v1.pdf",
+      "versions": [
+        {
+          "orig_version": "v1",
+          "version": "MV1",
+          "earliest_utc": "2027-01-02 02:04 UTC",
+          "earliest_utc_iso": "2027-01-02T02:04:32Z",
+          "earliest_source": "GitHub",
+          "date": "2027-01-02",
+          "pdf_url": "https://mathpreprints.org/THLBF.CRJHQ/v1.pdf",
+          "lean4": false,
+          "lean4_status": "none",
+          "lean4_url": "",
+          "note": "",
+          "zenodo_record_id": "25886583",
+          "zenodo_url": "https://zenodo.org/records/25886583",
+          "github_tag": "v1",
+          "github_tag_url": "https://github.com/david44hello/paper_common_palettes_multi_hub_list_edge_colouring/tree/v1",
+          "hexagon_status": "NONE",
+          "palomar_id": "",
+          "platforms": {
+            "mathfolio": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://mathpreprints.org/THLBF.CRJHQ/mv1/",
+              "utc": "2027-01-02 02:10 UTC",
+              "has_pdf": true
+            },
+            "github": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://github.com/david44hello/paper_common_palettes_multi_hub_list_edge_colouring/tree/v1",
+              "tag": "v1",
+              "utc": "2027-01-02 02:04 UTC"
+            },
+            "zenodo": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://zenodo.org/records/25886583",
+              "record_id": "25886583",
+              "doi": "10.5281/zenodo.25886583",
+              "version": "v1",
+              "utc": "2027-01-02 02:08 UTC"
+            },
+            "hexagon": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "version": "",
+              "utc": ""
+            },
+            "palomar": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "utc": ""
+            }
+          },
+          "version_slug": "mv1",
+          "authors": [
+            {
+              "name": "Dave Goel",
+              "orcid": "0009-0008-7568-1943",
+              "handle": "davegoel"
+            }
+          ],
+          "pdf_sha256": "f1ba0ac63012ac70d1442de9f21ba8fb5bc4e462c2ebbd0c48255808b2aeda84",
+          "pdf_bytes": 1172310,
+          "proofs": {
+            "has_proofs": true,
+            "sha256sums_url": "https://mathpreprints.org/THLBF.CRJHQ/proofs/v1/SHA256SUMS.txt",
+            "tsr_url": "https://mathpreprints.org/THLBF.CRJHQ/proofs/v1/common_palettes_multi_hub_list_edge_colouring_v1.pdf.tsr",
+            "tsr_sums_url": "https://mathpreprints.org/THLBF.CRJHQ/proofs/v1/SHA256SUMS.txt.tsr",
+            "ots_url": "https://mathpreprints.org/THLBF.CRJHQ/proofs/v1/common_palettes_multi_hub_list_edge_colouring_v1.pdf.ots",
+            "ots_sums_url": "https://mathpreprints.org/THLBF.CRJHQ/proofs/v1/SHA256SUMS.txt.ots",
+            "proof_doc_url": "https://mathpreprints.org/THLBF.CRJHQ/proofs/v1/TIMESTAMP_PROOF.md",
+            "github_timestamps_url": "https://github.com/david44hello/paper_common_palettes_multi_hub_list_edge_colouring/tree/main/timestamps/v1",
+            "files": [
+              "SHA256SUMS.txt",
+              "SHA256SUMS.txt.ots",
+              "SHA256SUMS.txt.tsr",
+              "TIMESTAMP_PROOF.md",
+              "TIMESTAMP_PROOF.txt",
+              "common_palettes_multi_hub_list_edge_colouring_v1.pdf.ots",
+              "common_palettes_multi_hub_list_edge_colouring_v1.pdf.tsr"
+            ]
+          }
+        }
+      ],
+      "mirrors": {
+        "master": {
+          "version": "MV1",
+          "url": "https://mathfolio.org/THLBF.CRJHQ",
+          "status": "Master",
+          "pdf_url": "https://mathpreprints.org/THLBF.CRJHQ/v1.pdf"
+        },
+        "zenodo": {
+          "version": "MV1",
+          "doi": "10.5281/zenodo.25886582",
+          "record_id": "25886583",
+          "url": "https://doi.org/10.5281/zenodo.25886582",
+          "status": "Live (MV1)"
+        },
+        "github": {
+          "repo": "david44hello/paper_common_palettes_multi_hub_list_edge_colouring",
+          "version": "MV1",
+          "tag": "v1",
+          "url": "https://github.com/david44hello/paper_common_palettes_multi_hub_list_edge_colouring",
+          "status": "Live (MV1)"
+        },
+        "hexagon": {
+          "id": "",
+          "version": "",
+          "url": "",
+          "status": "Not on Hexagon"
+        },
+        "palomar": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "arxiv": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "lean4": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "summary": "",
+          "url": ""
+        },
+        "lean": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "url": ""
+        }
+      }
+    },
     {
       "master_id": "FPZCL.HQRFQ",
       "user": "davegoel",
@@ -1643,7 +1808,7 @@
           "earliest_utc_iso": "2027-01-02T00:43:21Z",
           "earliest_source": "GitHub",
           "date": "2027-01-02",
-          "pdf_url": "https://mathpreprints.org/KGVTX.LKNQD/v1.pdf",
+          "pdf_url": "https://zenodo.org/records/25885248/files/common_exceptional_set_subsequential_limits_v1.pdf",
           "lean4": false,
           "lean4_status": "none",
           "lean4_url": "",
@@ -41868,7 +42033,7 @@
           "zenodo_url": "https://zenodo.org/records/25688161",
           "github_tag": "v1",
           "github_tag_url": "https://github.com/david44hello/paper_viscoplastic_yield_law/tree/v1",
-          "hexagon_status": "QUEUED",
+          "hexagon_status": "MODERATION",
           "palomar_id": "",
           "platforms": {
             "mathfolio": {
@@ -41896,7 +42061,7 @@
             },
             "hexagon": {
               "present": false,
-              "status": "QUEUED",
+              "status": "MODERATION",
               "url": "",
               "id": "",
               "version": "",
