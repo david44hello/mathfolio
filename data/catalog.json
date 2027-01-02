@@ -1,7 +1,7 @@
 {
   "site_name": "MathPreprints",
   "domain": "mathpreprints.org",
-  "generated_utc": "2027-01-02T14:03:57Z",
+  "generated_utc": "2027-01-02T14:31:58Z",
   "users": [
     {
       "username": "davegoel",
@@ -731,15 +731,15 @@
           "earliest_source": "GitHub",
           "date": "2027-01-02",
           "pdf_url": "https://mathpreprints.org/MLLXW.TCQQG/v2.pdf",
-          "lean4": false,
-          "lean4_status": "none",
-          "lean4_url": "",
+          "lean4": true,
+          "lean4_status": "partial",
+          "lean4_url": "https://github.com/david44hello/paper_carlsson_rank_three_universal_covers/tree/main/lean",
           "note": "",
           "zenodo_record_id": "25895029",
           "zenodo_url": "https://zenodo.org/records/25895029",
           "github_tag": "v2",
           "github_tag_url": "https://github.com/david44hello/paper_carlsson_rank_three_universal_covers/tree/v2",
-          "hexagon_status": "NONE",
+          "hexagon_status": "QUEUED",
           "palomar_id": "",
           "platforms": {
             "mathfolio": {
@@ -767,7 +767,7 @@
             },
             "hexagon": {
               "present": false,
-              "status": "NONE",
+              "status": "QUEUED",
               "url": "",
               "id": "",
               "version": "",
@@ -938,17 +938,17 @@
           "status": ""
         },
         "lean4": {
-          "status": "NONE",
+          "status": "PARTIAL",
           "verified": false,
-          "label": "",
-          "summary": "",
-          "url": ""
+          "label": "Lean 4 (partial)",
+          "summary": "Partial Lean 4 companion (selected steps; see paper footnote)",
+          "url": "https://github.com/david44hello/paper_carlsson_rank_three_universal_covers/tree/main/lean"
         },
         "lean": {
-          "status": "NONE",
+          "status": "PARTIAL",
           "verified": false,
-          "label": "",
-          "url": ""
+          "label": "Partial Lean 4 companion (selected steps; see paper footnote)",
+          "url": "https://github.com/david44hello/paper_carlsson_rank_three_universal_covers/tree/main/lean"
         }
       }
     },
@@ -984,15 +984,15 @@
           "earliest_source": "GitHub",
           "date": "2027-01-02",
           "pdf_url": "https://mathpreprints.org/JZLSD.RVRDP/v1.pdf",
-          "lean4": false,
-          "lean4_status": "none",
-          "lean4_url": "",
+          "lean4": true,
+          "lean4_status": "verified",
+          "lean4_url": "https://github.com/david44hello/paper_spherical_shell_peeling/tree/main/lean",
           "note": "",
           "zenodo_record_id": "25893628",
           "zenodo_url": "https://zenodo.org/records/25893628",
           "github_tag": "v1",
           "github_tag_url": "https://github.com/david44hello/paper_spherical_shell_peeling/tree/v1",
-          "hexagon_status": "NONE",
+          "hexagon_status": "QUEUED",
           "palomar_id": "",
           "platforms": {
             "mathfolio": {
@@ -1020,7 +1020,7 @@
             },
             "hexagon": {
               "present": false,
-              "status": "NONE",
+              "status": "QUEUED",
               "url": "",
               "id": "",
               "version": "",
@@ -1103,17 +1103,17 @@
           "status": ""
         },
         "lean4": {
-          "status": "NONE",
-          "verified": false,
-          "label": "",
-          "summary": "",
-          "url": ""
+          "status": "VERIFIED",
+          "verified": true,
+          "label": "Lean 4",
+          "summary": "Lean 4 verified (60 checked statements)",
+          "url": "https://github.com/david44hello/paper_spherical_shell_peeling/tree/main/lean"
         },
         "lean": {
-          "status": "NONE",
-          "verified": false,
-          "label": "",
-          "url": ""
+          "status": "VERIFIED",
+          "verified": true,
+          "label": "Lean 4 verified (60 checked statements)",
+          "url": "https://github.com/david44hello/paper_spherical_shell_peeling/tree/main/lean"
         }
       }
     },
@@ -11698,15 +11698,15 @@
           "earliest_source": "GitHub",
           "date": "2027-01-02",
           "pdf_url": "https://mathpreprints.org/MRPZG.DMTVQ/v2.pdf",
-          "lean4": false,
-          "lean4_status": "none",
-          "lean4_url": "",
+          "lean4": true,
+          "lean4_status": "verified",
+          "lean4_url": "https://github.com/david44hello/paper_non_algebraic_peeling_ergodic_averages/tree/main/lean",
           "note": "",
           "zenodo_record_id": "25885042",
           "zenodo_url": "https://zenodo.org/records/25885042",
           "github_tag": "v2",
           "github_tag_url": "https://github.com/david44hello/paper_non_algebraic_peeling_ergodic_averages/tree/v2",
-          "hexagon_status": "NONE",
+          "hexagon_status": "QUEUED",
           "palomar_id": "",
           "platforms": {
             "mathfolio": {
@@ -11734,7 +11734,7 @@
             },
             "hexagon": {
               "present": false,
-              "status": "NONE",
+              "status": "QUEUED",
               "url": "",
               "id": "",
               "version": "",
@@ -11905,17 +11905,17 @@
           "status": ""
         },
         "lean4": {
-          "status": "NONE",
-          "verified": false,
-          "label": "",
-          "summary": "",
-          "url": ""
+          "status": "VERIFIED",
+          "verified": true,
+          "label": "Lean 4",
+          "summary": "Lean 4 verified (20 checked statements)",
+          "url": "https://github.com/david44hello/paper_non_algebraic_peeling_ergodic_averages/tree/main/lean"
         },
         "lean": {
-          "status": "NONE",
-          "verified": false,
-          "label": "",
-          "url": ""
+          "status": "VERIFIED",
+          "verified": true,
+          "label": "Lean 4 verified (20 checked statements)",
+          "url": "https://github.com/david44hello/paper_non_algebraic_peeling_ergodic_averages/tree/main/lean"
         }
       }
     },
@@ -14294,15 +14294,15 @@
           "earliest_source": "GitHub",
           "date": "2026-12-31",
           "pdf_url": "https://mathpreprints.org/WZQGH.RRLLH/v1.pdf",
-          "lean4": false,
-          "lean4_status": "none",
-          "lean4_url": "",
+          "lean4": true,
+          "lean4_status": "verified",
+          "lean4_url": "https://github.com/david44hello/paper_polynomial_gowers_pet_peeling/tree/main/lean",
           "note": "",
           "zenodo_record_id": "25852630",
           "zenodo_url": "https://zenodo.org/records/25852630",
           "github_tag": "v1",
           "github_tag_url": "https://github.com/david44hello/paper_polynomial_gowers_pet_peeling/tree/v1",
-          "hexagon_status": "NONE",
+          "hexagon_status": "QUEUED",
           "palomar_id": "",
           "platforms": {
             "mathfolio": {
@@ -14330,7 +14330,7 @@
             },
             "hexagon": {
               "present": false,
-              "status": "NONE",
+              "status": "QUEUED",
               "url": "",
               "id": "",
               "version": "",
@@ -14413,17 +14413,17 @@
           "status": ""
         },
         "lean4": {
-          "status": "NONE",
-          "verified": false,
-          "label": "",
-          "summary": "",
-          "url": ""
+          "status": "VERIFIED",
+          "verified": true,
+          "label": "Lean 4",
+          "summary": "Lean 4 verified (38 checked statements)",
+          "url": "https://github.com/david44hello/paper_polynomial_gowers_pet_peeling/tree/main/lean"
         },
         "lean": {
-          "status": "NONE",
-          "verified": false,
-          "label": "",
-          "url": ""
+          "status": "VERIFIED",
+          "verified": true,
+          "label": "Lean 4 verified (38 checked statements)",
+          "url": "https://github.com/david44hello/paper_polynomial_gowers_pet_peeling/tree/main/lean"
         }
       }
     },
@@ -17616,15 +17616,15 @@
           "earliest_source": "GitHub",
           "date": "2026-12-31",
           "pdf_url": "https://mathpreprints.org/TWDBM.QQJFT/v1.pdf",
-          "lean4": false,
-          "lean4_status": "none",
-          "lean4_url": "",
+          "lean4": true,
+          "lean4_status": "partial",
+          "lean4_url": "https://github.com/david44hello/paper_three_list_edge_colouring_crossings_cycles/tree/main/lean",
           "note": "",
           "zenodo_record_id": "25821582",
           "zenodo_url": "https://zenodo.org/records/25821582",
           "github_tag": "v1",
           "github_tag_url": "https://github.com/david44hello/paper_three_list_edge_colouring_crossings_cycles/tree/v1",
-          "hexagon_status": "NONE",
+          "hexagon_status": "QUEUED",
           "palomar_id": "",
           "platforms": {
             "mathfolio": {
@@ -17652,7 +17652,7 @@
             },
             "hexagon": {
               "present": false,
-              "status": "NONE",
+              "status": "QUEUED",
               "url": "",
               "id": "",
               "version": "",
@@ -17735,17 +17735,17 @@
           "status": ""
         },
         "lean4": {
-          "status": "NONE",
+          "status": "PARTIAL",
           "verified": false,
-          "label": "",
-          "summary": "",
-          "url": ""
+          "label": "Lean 4 (partial)",
+          "summary": "Partial Lean 4 companion (selected steps; see paper footnote)",
+          "url": "https://github.com/david44hello/paper_three_list_edge_colouring_crossings_cycles/tree/main/lean"
         },
         "lean": {
-          "status": "NONE",
+          "status": "PARTIAL",
           "verified": false,
-          "label": "",
-          "url": ""
+          "label": "Partial Lean 4 companion (selected steps; see paper footnote)",
+          "url": "https://github.com/david44hello/paper_three_list_edge_colouring_crossings_cycles/tree/main/lean"
         }
       }
     },
