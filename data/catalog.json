@@ -1,7 +1,7 @@
 {
   "site_name": "MathPreprints",
   "domain": "mathpreprints.org",
-  "generated_utc": "2027-01-02T01:46:55Z",
+  "generated_utc": "2027-01-02T01:53:42Z",
   "users": [
     {
       "username": "davegoel",
@@ -9,7 +9,7 @@
       "orcid": "0009-0008-7568-1943",
       "affiliation": "Independent",
       "hosting_mode": "hosted",
-      "paper_count": 782,
+      "paper_count": 784,
       "profile_path": "/u/davegoel/",
       "scholar_url": "https://scholar.google.com/citations?user=9O2t-MoAAAAJ",
       "arxiv_url": "https://arxiv.org/a/goel_d_2.html",
@@ -37,8 +37,338 @@
       "external_works": []
     }
   ],
-  "paper_count": 782,
+  "paper_count": 784,
   "papers": [
+    {
+      "master_id": "VVRXX.QDTFF",
+      "user": "davegoel",
+      "lifecycle_state": "ACTIVE",
+      "author": "Dave Goel",
+      "authors": [
+        {
+          "name": "Dave Goel",
+          "orcid": "0009-0008-7568-1943",
+          "handle": "davegoel"
+        }
+      ],
+      "orcid": "0009-0008-7568-1943",
+      "title": "The Uniform Nilsequence Wiener–Wintner Theorem Holds for Commuting Pairs, Alongside All-Order Sated Box-Factor Splitting",
+      "abstract": "We construct a simultaneous all-order $\\Phi$-sated extension that splits arbitrary higher-order mixed box factors with one repeated direction for commuting probability automorphisms, without ergodicity assumptions or Ziegler-type structure theorems: for any standard probability-preserving $\\mathbb{Z}^m$-action $(X,\\mu,T)$ and any collection $\\mathcal{F}$ of ordered tuples $(u; s_1,\\dots,s_r)$ extending to $\\mathbb{Z}$-bases of $\\mathbb{Z}^m$, there exists a standard $\\mathbb{Z}^m$-extension $(X^*,\\mu^*,T^*)$ on which $\\mathcal{Z}_{\\square((T^{*u})^{\\times(d+1)},\\, T^{*s_1},\\dots,T^{*s_r})}(X^*) = \\mathcal{Z}_d(T^{*u}) \\vee \\mathcal{I}(T^{*s_1}) \\vee \\dots \\vee \\mathcal{I}(T^{*s_r})$ simultaneously for all $(u; s_1,\\dots,s_r) \\in \\mathcal{F}$ and all $d \\ge 0$. Independently of this extension, using the commuting pair pointwise ergodic theorem together with direct box-seminorm and quotient nilmanifold Sobolev estimates, we prove a uniform bilinear nilsequence Wiener–Wintner theorem: for commuting invertible measure-preserving maps $T_1,T_2$ with measurable inverses on a probability space $(X,\\mu)$, any fixed nilmanifold $G/\\Gamma$ ($G^\\circ$ simply connected) with $\\Gamma$-rational filtration $G_\\bullet$ of length $l \\ge 0$, and $f_1 \\in L^p(X)$, $f_2 \\in L^q(X)$ with $1/p+1/q \\le 1$, orthogonality $\\mathbb{E}(f_1 \\mid \\mathcal{Z}_{\\square(T_1^{\\times(l+1)}, T_1 T_2^{-1})}) = 0$ yields almost-everywhere convergence to $0$ (on a conull set that may depend on the fixed filtered nilmanifold $(G/\\Gamma, G_\\bullet)$) uniformly over $g \\in P(\\mathbb{Z},G_\\bullet)$ and the unit ball of $W^{k,2^l}(G/\\Gamma)$, with explicit Sobolev order $k$ and sharp repeated-direction count $l+1$. Combining our sated splitting with the commuting pair theorem, we also establish the bilinear commuting generalized nilsequence Wiener–Wintner theorem for all steps simultaneously (Paik and Shmalo proved the ordinary nilsequence case on standard spaces); an independent proof of commuting-pair double return times (already proved with chains on standard spaces in Goel, v1, 2026, Theorems 1.1, 2.1, and 4.2) that identifies $\\mathcal{Z}_{\\square(T_1,T_1,T_1 T_2^{-1})}$ as a pointwise vanishing...",
+      "category": "Mathematics",
+      "discipline": "Mathematics",
+      "latest_version": "MV1",
+      "version_count": 1,
+      "first_date": "2027-01-02T01:48:26Z",
+      "latest_date": "2027-01-02T01:48:26Z",
+      "published_date": "2027-01-02",
+      "pdf_url": "https://mathpreprints.org/VVRXX.QDTFF/v1.pdf",
+      "versions": [
+        {
+          "orig_version": "v1",
+          "version": "MV1",
+          "earliest_utc": "2027-01-02 01:48 UTC",
+          "earliest_utc_iso": "2027-01-02T01:48:26Z",
+          "earliest_source": "GitHub",
+          "date": "2027-01-02",
+          "pdf_url": "https://mathpreprints.org/VVRXX.QDTFF/v1.pdf",
+          "lean4": false,
+          "lean4_status": "none",
+          "lean4_url": "",
+          "note": "",
+          "zenodo_record_id": "25886493",
+          "zenodo_url": "https://zenodo.org/records/25886493",
+          "github_tag": "v1",
+          "github_tag_url": "https://github.com/david44hello/paper_sated_box_splitting_uniform_ww/tree/v1",
+          "hexagon_status": "NONE",
+          "palomar_id": "",
+          "platforms": {
+            "mathfolio": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://mathpreprints.org/VVRXX.QDTFF/mv1/",
+              "utc": "2027-01-02 01:53 UTC",
+              "has_pdf": true
+            },
+            "github": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://github.com/david44hello/paper_sated_box_splitting_uniform_ww/tree/v1",
+              "tag": "v1",
+              "utc": "2027-01-02 01:48 UTC"
+            },
+            "zenodo": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://zenodo.org/records/25886493",
+              "record_id": "25886493",
+              "doi": "10.5281/zenodo.25886493",
+              "version": "v1",
+              "utc": "2027-01-02 01:52 UTC"
+            },
+            "hexagon": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "version": "",
+              "utc": ""
+            },
+            "palomar": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "utc": ""
+            }
+          },
+          "version_slug": "mv1",
+          "authors": [
+            {
+              "name": "Dave Goel",
+              "orcid": "0009-0008-7568-1943",
+              "handle": "davegoel"
+            }
+          ],
+          "pdf_sha256": "2683898ba758942af97dc913c033e99e441b9ed261f7ce64c8ade54d5b9897c7",
+          "pdf_bytes": 740164,
+          "proofs": {
+            "has_proofs": true,
+            "sha256sums_url": "https://mathpreprints.org/VVRXX.QDTFF/proofs/v1/SHA256SUMS.txt",
+            "tsr_url": "https://mathpreprints.org/VVRXX.QDTFF/proofs/v1/sated_box_splitting_uniform_ww_v1.pdf.tsr",
+            "tsr_sums_url": "https://mathpreprints.org/VVRXX.QDTFF/proofs/v1/SHA256SUMS.txt.tsr",
+            "ots_url": "https://mathpreprints.org/VVRXX.QDTFF/proofs/v1/sated_box_splitting_uniform_ww_v1.pdf.ots",
+            "ots_sums_url": "https://mathpreprints.org/VVRXX.QDTFF/proofs/v1/SHA256SUMS.txt.ots",
+            "proof_doc_url": "https://mathpreprints.org/VVRXX.QDTFF/proofs/v1/TIMESTAMP_PROOF.md",
+            "github_timestamps_url": "https://github.com/david44hello/paper_sated_box_splitting_uniform_ww/tree/main/timestamps/v1",
+            "files": [
+              "SHA256SUMS.txt",
+              "SHA256SUMS.txt.ots",
+              "SHA256SUMS.txt.tsr",
+              "TIMESTAMP_PROOF.md",
+              "TIMESTAMP_PROOF.txt",
+              "sated_box_splitting_uniform_ww_v1.pdf.ots",
+              "sated_box_splitting_uniform_ww_v1.pdf.tsr"
+            ]
+          }
+        }
+      ],
+      "mirrors": {
+        "master": {
+          "version": "MV1",
+          "url": "https://mathfolio.org/VVRXX.QDTFF",
+          "status": "Master",
+          "pdf_url": "https://mathpreprints.org/VVRXX.QDTFF/v1.pdf"
+        },
+        "zenodo": {
+          "version": "MV1",
+          "doi": "10.5281/zenodo.25886492",
+          "record_id": "25886493",
+          "url": "https://doi.org/10.5281/zenodo.25886492",
+          "status": "Live (MV1)"
+        },
+        "github": {
+          "repo": "david44hello/paper_sated_box_splitting_uniform_ww",
+          "version": "MV1",
+          "tag": "v1",
+          "url": "https://github.com/david44hello/paper_sated_box_splitting_uniform_ww",
+          "status": "Live (MV1)"
+        },
+        "hexagon": {
+          "id": "",
+          "version": "",
+          "url": "",
+          "status": "Not on Hexagon"
+        },
+        "palomar": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "arxiv": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "lean4": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "summary": "",
+          "url": ""
+        },
+        "lean": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "url": ""
+        }
+      }
+    },
+    {
+      "master_id": "BBXSW.SWVHB",
+      "user": "davegoel",
+      "lifecycle_state": "ACTIVE",
+      "author": "Dave Goel",
+      "authors": [
+        {
+          "name": "Dave Goel",
+          "orcid": "0009-0008-7568-1943",
+          "handle": "davegoel"
+        }
+      ],
+      "orcid": "0009-0008-7568-1943",
+      "title": "The Marked Length Spectrum Determines Laplace Eigenvalues up to a Bounded Error in Negative Curvature",
+      "abstract": "In negative curvature, the eigenvalues of the Laplace operator determine the set of lengths of the closed geodesics. We prove a converse-direction result for marked lengths. If two closed Riemannian manifolds of negative sectional curvature have the same marked length spectrum, then the difference of their $j$-th Laplace eigenvalues is bounded by a constant independent of $j$, with no restriction on the dimension or on curvature pinching. Moreover, along a set of indices of density one, the difference converges to one sixth of the difference of the mean values of the two scalar curvatures. The Burns–Katok (1985) conjecture predicts that the two manifolds are isometric, in which case every eigenvalue difference vanishes. In dimension at least three, we also show that equal marked length spectra are equivalent to the existence of a unitary Fourier integral operator of order zero, associated with the graph of a homogeneous symplectic diffeomorphism, that conjugates the square roots of the two Laplace operators up to a pseudodifferential operator of order $-1$ (or equivalently, order $0$). The proof combines smooth contact-preserving conjugacy of geodesic flows with Weinstein's spectral comparison method; its central new ingredient is the vanishing of the Fredholm index of the Fourier integral operator, established via the Leichtnam–Nest–Tsygan index formula, Novikov's theorem on rational Pontryagin classes, and a topological pullback construction from the shared sphere at infinity. This work was done with the assistance of AI tools under the author's supervision and steer; the author takes full responsibility for all contents.",
+      "category": "Mathematics",
+      "discipline": "Mathematics",
+      "latest_version": "MV1",
+      "version_count": 1,
+      "first_date": "2027-01-02T01:44:19Z",
+      "latest_date": "2027-01-02T01:44:19Z",
+      "published_date": "2027-01-02",
+      "pdf_url": "https://mathpreprints.org/BBXSW.SWVHB/v1.pdf",
+      "versions": [
+        {
+          "orig_version": "v1",
+          "version": "MV1",
+          "earliest_utc": "2027-01-02 01:44 UTC",
+          "earliest_utc_iso": "2027-01-02T01:44:19Z",
+          "earliest_source": "GitHub",
+          "date": "2027-01-02",
+          "pdf_url": "https://mathpreprints.org/BBXSW.SWVHB/v1.pdf",
+          "lean4": false,
+          "lean4_status": "none",
+          "lean4_url": "",
+          "note": "",
+          "zenodo_record_id": "25886485",
+          "zenodo_url": "https://zenodo.org/records/25886485",
+          "github_tag": "v1",
+          "github_tag_url": "https://github.com/david44hello/paper_marked_length_spectrum_laplace_eigenvalues/tree/v1",
+          "hexagon_status": "NONE",
+          "palomar_id": "",
+          "platforms": {
+            "mathfolio": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://mathpreprints.org/BBXSW.SWVHB/mv1/",
+              "utc": "2027-01-02 01:53 UTC",
+              "has_pdf": true
+            },
+            "github": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://github.com/david44hello/paper_marked_length_spectrum_laplace_eigenvalues/tree/v1",
+              "tag": "v1",
+              "utc": "2027-01-02 01:44 UTC"
+            },
+            "zenodo": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://zenodo.org/records/25886485",
+              "record_id": "25886485",
+              "doi": "10.5281/zenodo.25886485",
+              "version": "v1",
+              "utc": "2027-01-02 01:48 UTC"
+            },
+            "hexagon": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "version": "",
+              "utc": ""
+            },
+            "palomar": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "utc": ""
+            }
+          },
+          "version_slug": "mv1",
+          "authors": [
+            {
+              "name": "Dave Goel",
+              "orcid": "0009-0008-7568-1943",
+              "handle": "davegoel"
+            }
+          ],
+          "pdf_sha256": "99c658897eb53bc386b19c08724686c16a463d65334bf9ee4d3255d6ccad0fd1",
+          "pdf_bytes": 450950,
+          "proofs": {
+            "has_proofs": true,
+            "sha256sums_url": "https://mathpreprints.org/BBXSW.SWVHB/proofs/v1/SHA256SUMS.txt",
+            "tsr_url": "https://mathpreprints.org/BBXSW.SWVHB/proofs/v1/marked_length_spectrum_laplace_eigenvalues_v1.pdf.tsr",
+            "tsr_sums_url": "https://mathpreprints.org/BBXSW.SWVHB/proofs/v1/SHA256SUMS.txt.tsr",
+            "ots_url": "https://mathpreprints.org/BBXSW.SWVHB/proofs/v1/marked_length_spectrum_laplace_eigenvalues_v1.pdf.ots",
+            "ots_sums_url": "https://mathpreprints.org/BBXSW.SWVHB/proofs/v1/SHA256SUMS.txt.ots",
+            "proof_doc_url": "https://mathpreprints.org/BBXSW.SWVHB/proofs/v1/TIMESTAMP_PROOF.md",
+            "github_timestamps_url": "https://github.com/david44hello/paper_marked_length_spectrum_laplace_eigenvalues/tree/main/timestamps/v1",
+            "files": [
+              "SHA256SUMS.txt",
+              "SHA256SUMS.txt.ots",
+              "SHA256SUMS.txt.tsr",
+              "TIMESTAMP_PROOF.md",
+              "TIMESTAMP_PROOF.txt",
+              "marked_length_spectrum_laplace_eigenvalues_v1.pdf.ots",
+              "marked_length_spectrum_laplace_eigenvalues_v1.pdf.tsr"
+            ]
+          }
+        }
+      ],
+      "mirrors": {
+        "master": {
+          "version": "MV1",
+          "url": "https://mathfolio.org/BBXSW.SWVHB",
+          "status": "Master",
+          "pdf_url": "https://mathpreprints.org/BBXSW.SWVHB/v1.pdf"
+        },
+        "zenodo": {
+          "version": "MV1",
+          "doi": "10.5281/zenodo.25886484",
+          "record_id": "25886485",
+          "url": "https://doi.org/10.5281/zenodo.25886484",
+          "status": "Live (MV1)"
+        },
+        "github": {
+          "repo": "david44hello/paper_marked_length_spectrum_laplace_eigenvalues",
+          "version": "MV1",
+          "tag": "v1",
+          "url": "https://github.com/david44hello/paper_marked_length_spectrum_laplace_eigenvalues",
+          "status": "Live (MV1)"
+        },
+        "hexagon": {
+          "id": "",
+          "version": "",
+          "url": "",
+          "status": "Not on Hexagon"
+        },
+        "palomar": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "arxiv": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "lean4": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "summary": "",
+          "url": ""
+        },
+        "lean": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "url": ""
+        }
+      }
+    },
     {
       "master_id": "FCTZL.BXBLW",
       "user": "davegoel",
