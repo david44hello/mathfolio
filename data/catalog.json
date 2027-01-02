@@ -1,7 +1,7 @@
 {
   "site_name": "MathPreprints",
   "domain": "mathpreprints.org",
-  "generated_utc": "2027-01-02T12:30:36Z",
+  "generated_utc": "2027-01-02T12:33:19Z",
   "users": [
     {
       "username": "davegoel",
@@ -974,7 +974,7 @@
       "first_date": "2027-01-02T09:30:45Z",
       "latest_date": "2027-01-02T12:12:57Z",
       "published_date": "2027-01-02",
-      "pdf_url": "https://mathpreprints.org/CVWHK.HDTDL/v1.pdf",
+      "pdf_url": "https://mathpreprints.org/CVWHK.HDTDL/v3.pdf",
       "versions": [
         {
           "orig_version": "v3",
@@ -983,7 +983,7 @@
           "earliest_utc_iso": "2027-01-02T12:12:57Z",
           "earliest_source": "GitHub",
           "date": "2027-01-02",
-          "pdf_url": "https://mathpreprints.org/CVWHK.HDTDL/v1.pdf",
+          "pdf_url": "https://mathpreprints.org/CVWHK.HDTDL/v3.pdf",
           "lean4": false,
           "lean4_status": "none",
           "lean4_url": "",
@@ -1042,10 +1042,26 @@
               "handle": "davegoel"
             }
           ],
-          "pdf_sha256": "04d0aadbf723d8ade30ed56ca1b86b8391a462e0dfec55623da2684f05507eb9",
-          "pdf_bytes": 650453,
+          "pdf_sha256": "67943d4c3f81c999ef369015fc762ac10b3178930f0cb3b50427abdac28cec93",
+          "pdf_bytes": 978707,
           "proofs": {
-            "has_proofs": false
+            "has_proofs": true,
+            "sha256sums_url": "https://mathpreprints.org/CVWHK.HDTDL/proofs/v3/SHA256SUMS.txt",
+            "tsr_url": "https://mathpreprints.org/CVWHK.HDTDL/proofs/v3/weyl_frobenius_splitting_v3.pdf.tsr",
+            "tsr_sums_url": "https://mathpreprints.org/CVWHK.HDTDL/proofs/v3/SHA256SUMS.txt.tsr",
+            "ots_url": "https://mathpreprints.org/CVWHK.HDTDL/proofs/v3/weyl_frobenius_splitting_v3.pdf.ots",
+            "ots_sums_url": "https://mathpreprints.org/CVWHK.HDTDL/proofs/v3/SHA256SUMS.txt.ots",
+            "proof_doc_url": "https://mathpreprints.org/CVWHK.HDTDL/proofs/v3/TIMESTAMP_PROOF.md",
+            "github_timestamps_url": "https://github.com/david44hello/paper_chern_class_splitting_polynomial_dim/tree/main/timestamps/v3",
+            "files": [
+              "SHA256SUMS.txt",
+              "SHA256SUMS.txt.ots",
+              "SHA256SUMS.txt.tsr",
+              "TIMESTAMP_PROOF.md",
+              "TIMESTAMP_PROOF.txt",
+              "weyl_frobenius_splitting_v3.pdf.ots",
+              "weyl_frobenius_splitting_v3.pdf.tsr"
+            ]
           }
         },
         {
@@ -1055,7 +1071,7 @@
           "earliest_utc_iso": "2027-01-02T10:10:23Z",
           "earliest_source": "GitHub",
           "date": "2027-01-02",
-          "pdf_url": "https://mathpreprints.org/CVWHK.HDTDL/v2.pdf",
+          "pdf_url": "https://zenodo.org/records/25894521/files/weyl_frobenius_splitting_v2.pdf",
           "lean4": false,
           "lean4_status": "none",
           "lean4_url": "",
@@ -1230,7 +1246,7 @@
           "version": "MV3",
           "url": "https://mathfolio.org/CVWHK.HDTDL",
           "status": "Master",
-          "pdf_url": "https://mathpreprints.org/CVWHK.HDTDL/v1.pdf"
+          "pdf_url": "https://mathpreprints.org/CVWHK.HDTDL/v3.pdf"
         },
         "zenodo": {
           "version": "MV3",
