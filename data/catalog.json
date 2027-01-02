@@ -1,7 +1,7 @@
 {
   "site_name": "MathPreprints",
   "domain": "mathpreprints.org",
-  "generated_utc": "2027-01-02T01:10:10Z",
+  "generated_utc": "2027-01-02T01:16:13Z",
   "users": [
     {
       "username": "davegoel",
@@ -9,7 +9,7 @@
       "orcid": "0009-0008-7568-1943",
       "affiliation": "Independent",
       "hosting_mode": "hosted",
-      "paper_count": 779,
+      "paper_count": 780,
       "profile_path": "/u/davegoel/",
       "scholar_url": "https://scholar.google.com/citations?user=9O2t-MoAAAAJ",
       "arxiv_url": "https://arxiv.org/a/goel_d_2.html",
@@ -37,8 +37,173 @@
       "external_works": []
     }
   ],
-  "paper_count": 779,
+  "paper_count": 780,
   "papers": [
+    {
+      "master_id": "PFQFM.KXKXF",
+      "user": "davegoel",
+      "lifecycle_state": "ACTIVE",
+      "author": "Dave Goel",
+      "authors": [
+        {
+          "name": "Dave Goel",
+          "orcid": "0009-0008-7568-1943",
+          "handle": "davegoel"
+        }
+      ],
+      "orcid": "0009-0008-7568-1943",
+      "title": "Vizing's (1975) List Edge Colouring Conjecture Holds Under Preference-Split, Local-Repair, and Mod-3 Criteria",
+      "abstract": "The list edge colouring conjecture asserts that every finite loopless multigraph admitting an ordinary proper $k$-edge colouring admits a proper edge colouring from arbitrary fixed lists $L(e)$ of at least $k$ colours per edge. We establish exact preference-order splitting criteria, polynomial-time prescribing and switching algorithms, local-partition repair theorems for cubic multigraphs, and modulo-three signed incidence-labelling counts. First, under strict vertex preference orders where $|L(e)|$ exceeds the total number $d^+(e)$ of preferred incidences at the two ends of $e$, any two-part colour partition permits assigning edges to parts while preserving this strict bound whenever the mixed edges contain no directed odd closed trail; absence of such a trail is necessary for a universal guarantee, while at tight lists ($|L(e)|=d^+(e)+1$) failure of a specified partition is characterized by a prefix fixed at a nonintegral half-integer, signed prefix walks bound multi-group slack, and when $G-h$ is bipartite with all other lists satisfying the strict bound, the binary-split size $2d^+(h)+1$ is sharp for $d^+(h)=k-1$ (odd $k\\ge 3$). For $k$-edge-colourable multigraphs with $k$-lists, the lists suffice if deleting a set $S$ in at most two ordinary classes with pairwise disjoint lists leaves a bipartite graph and no odd cycle meeting $S$ once shares two colours; we also give a comparison-tree criterion and extend two-ban signed exchanges on four-cycle incidence graphs. Second, in the tight setting with $n$ incidences and $m$ additional signed prefix inequalities at bounded integer thresholds, we find a feasible split or certify none exists in $O(n^2+nm)$ word operations, characterize unconstrained failure by a directed odd trail with a parity condition, and decompose solution differences into independently switchable levels with exact prefix-difference distance; for paired-rank cubic splits one plus two, at most $\\ell-2$ first prefix bits detect a failing odd cycle of length $\\ell$ (sharp), giving quadratic tests for good splits on triangles and two-middle pentagons, plus three-outcome cubic median-closure and $O(n^4)$ implicit $q$-Horn tests (which may also...",
+      "category": "Mathematics",
+      "discipline": "Mathematics",
+      "latest_version": "MV1",
+      "version_count": 1,
+      "first_date": "2027-01-02T01:11:30Z",
+      "latest_date": "2027-01-02T01:11:30Z",
+      "published_date": "2027-01-02",
+      "pdf_url": "https://mathpreprints.org/PFQFM.KXKXF/v1.pdf",
+      "versions": [
+        {
+          "orig_version": "v1",
+          "version": "MV1",
+          "earliest_utc": "2027-01-02 01:11 UTC",
+          "earliest_utc_iso": "2027-01-02T01:11:30Z",
+          "earliest_source": "GitHub",
+          "date": "2027-01-02",
+          "pdf_url": "https://mathpreprints.org/PFQFM.KXKXF/v1.pdf",
+          "lean4": false,
+          "lean4_status": "none",
+          "lean4_url": "",
+          "note": "",
+          "zenodo_record_id": "25885191",
+          "zenodo_url": "https://zenodo.org/records/25885191",
+          "github_tag": "v1",
+          "github_tag_url": "https://github.com/david44hello/paper_list_edge_colouring_preference_splits/tree/v1",
+          "hexagon_status": "NONE",
+          "palomar_id": "",
+          "platforms": {
+            "mathfolio": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://mathpreprints.org/PFQFM.KXKXF/mv1/",
+              "utc": "2027-01-02 01:15 UTC",
+              "has_pdf": true
+            },
+            "github": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://github.com/david44hello/paper_list_edge_colouring_preference_splits/tree/v1",
+              "tag": "v1",
+              "utc": "2027-01-02 01:11 UTC"
+            },
+            "zenodo": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://zenodo.org/records/25885191",
+              "record_id": "25885191",
+              "doi": "10.5281/zenodo.25885191",
+              "version": "v1",
+              "utc": "2027-01-02 01:15 UTC"
+            },
+            "hexagon": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "version": "",
+              "utc": ""
+            },
+            "palomar": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "utc": ""
+            }
+          },
+          "version_slug": "mv1",
+          "authors": [
+            {
+              "name": "Dave Goel",
+              "orcid": "0009-0008-7568-1943",
+              "handle": "davegoel"
+            }
+          ],
+          "pdf_sha256": "1c7bf217ccd8238ead82ea1544ae29af84ef5530116b6ac838112118ddca81c2",
+          "pdf_bytes": 896708,
+          "proofs": {
+            "has_proofs": true,
+            "sha256sums_url": "https://mathpreprints.org/PFQFM.KXKXF/proofs/v1/SHA256SUMS.txt",
+            "tsr_url": "https://mathpreprints.org/PFQFM.KXKXF/proofs/v1/list_edge_colouring_preference_splits_v1.pdf.tsr",
+            "tsr_sums_url": "https://mathpreprints.org/PFQFM.KXKXF/proofs/v1/SHA256SUMS.txt.tsr",
+            "ots_url": "https://mathpreprints.org/PFQFM.KXKXF/proofs/v1/list_edge_colouring_preference_splits_v1.pdf.ots",
+            "ots_sums_url": "https://mathpreprints.org/PFQFM.KXKXF/proofs/v1/SHA256SUMS.txt.ots",
+            "proof_doc_url": "https://mathpreprints.org/PFQFM.KXKXF/proofs/v1/TIMESTAMP_PROOF.md",
+            "github_timestamps_url": "https://github.com/david44hello/paper_list_edge_colouring_preference_splits/tree/main/timestamps/v1",
+            "files": [
+              "SHA256SUMS.txt",
+              "SHA256SUMS.txt.ots",
+              "SHA256SUMS.txt.tsr",
+              "TIMESTAMP_PROOF.md",
+              "TIMESTAMP_PROOF.txt",
+              "list_edge_colouring_preference_splits_v1.pdf.ots",
+              "list_edge_colouring_preference_splits_v1.pdf.tsr"
+            ]
+          }
+        }
+      ],
+      "mirrors": {
+        "master": {
+          "version": "MV1",
+          "url": "https://mathfolio.org/PFQFM.KXKXF",
+          "status": "Master",
+          "pdf_url": "https://mathpreprints.org/PFQFM.KXKXF/v1.pdf"
+        },
+        "zenodo": {
+          "version": "MV1",
+          "doi": "10.5281/zenodo.25885190",
+          "record_id": "25885191",
+          "url": "https://doi.org/10.5281/zenodo.25885190",
+          "status": "Live (MV1)"
+        },
+        "github": {
+          "repo": "david44hello/paper_list_edge_colouring_preference_splits",
+          "version": "MV1",
+          "tag": "v1",
+          "url": "https://github.com/david44hello/paper_list_edge_colouring_preference_splits",
+          "status": "Live (MV1)"
+        },
+        "hexagon": {
+          "id": "",
+          "version": "",
+          "url": "",
+          "status": "Not on Hexagon"
+        },
+        "palomar": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "arxiv": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "lean4": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "summary": "",
+          "url": ""
+        },
+        "lean": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "url": ""
+        }
+      }
+    },
     {
       "master_id": "LZQBM.SSNBK",
       "user": "davegoel",
