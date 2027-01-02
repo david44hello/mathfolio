@@ -1,7 +1,7 @@
 {
   "site_name": "MathPreprints",
   "domain": "mathpreprints.org",
-  "generated_utc": "2027-01-02T09:22:35Z",
+  "generated_utc": "2027-01-02T09:28:33Z",
   "users": [
     {
       "username": "davegoel",
@@ -132,7 +132,23 @@
           "pdf_sha256": "5829c6821ef6dbc6f8149bc918c030c8c715aa28f655284cdfc167b000bcc33f",
           "pdf_bytes": 648872,
           "proofs": {
-            "has_proofs": false
+            "has_proofs": true,
+            "sha256sums_url": "https://mathpreprints.org/NRKNH.WNQQR/proofs/v1/SHA256SUMS.txt",
+            "tsr_url": "https://mathpreprints.org/NRKNH.WNQQR/proofs/v1/billiard_ray_energy_slow_approach_v1.pdf.tsr",
+            "tsr_sums_url": "https://mathpreprints.org/NRKNH.WNQQR/proofs/v1/SHA256SUMS.txt.tsr",
+            "ots_url": "https://mathpreprints.org/NRKNH.WNQQR/proofs/v1/billiard_ray_energy_slow_approach_v1.pdf.ots",
+            "ots_sums_url": "https://mathpreprints.org/NRKNH.WNQQR/proofs/v1/SHA256SUMS.txt.ots",
+            "proof_doc_url": "https://mathpreprints.org/NRKNH.WNQQR/proofs/v1/TIMESTAMP_PROOF.md",
+            "github_timestamps_url": "https://github.com/david44hello/paper_billiard_ray_energy_slow_approach/tree/main/timestamps/v1",
+            "files": [
+              "SHA256SUMS.txt",
+              "SHA256SUMS.txt.ots",
+              "SHA256SUMS.txt.tsr",
+              "TIMESTAMP_PROOF.md",
+              "TIMESTAMP_PROOF.txt",
+              "billiard_ray_energy_slow_approach_v1.pdf.ots",
+              "billiard_ray_energy_slow_approach_v1.pdf.tsr"
+            ]
           }
         }
       ],
@@ -1540,15 +1556,15 @@
           "earliest_source": "GitHub",
           "date": "2027-01-02",
           "pdf_url": "https://mathpreprints.org/JNDRS.RPRNP/v1.pdf",
-          "lean4": false,
-          "lean4_status": "none",
-          "lean4_url": "",
+          "lean4": true,
+          "lean4_status": "partial",
+          "lean4_url": "https://github.com/david44hello/paper_lyapunov_ball_volumes/tree/main/lean",
           "note": "",
           "zenodo_record_id": "25886587",
           "zenodo_url": "https://zenodo.org/records/25886587",
           "github_tag": "v1",
           "github_tag_url": "https://github.com/david44hello/paper_lyapunov_ball_volumes/tree/v1",
-          "hexagon_status": "NONE",
+          "hexagon_status": "QUEUED",
           "palomar_id": "",
           "platforms": {
             "mathfolio": {
@@ -1576,7 +1592,7 @@
             },
             "hexagon": {
               "present": false,
-              "status": "NONE",
+              "status": "QUEUED",
               "url": "",
               "id": "",
               "version": "",
@@ -1659,17 +1675,17 @@
           "status": ""
         },
         "lean4": {
-          "status": "NONE",
+          "status": "PARTIAL",
           "verified": false,
-          "label": "",
-          "summary": "",
-          "url": ""
+          "label": "Lean 4 (partial)",
+          "summary": "Partial Lean 4 companion (selected steps; see paper footnote)",
+          "url": "https://github.com/david44hello/paper_lyapunov_ball_volumes/tree/main/lean"
         },
         "lean": {
-          "status": "NONE",
+          "status": "PARTIAL",
           "verified": false,
-          "label": "",
-          "url": ""
+          "label": "Partial Lean 4 companion (selected steps; see paper footnote)",
+          "url": "https://github.com/david44hello/paper_lyapunov_ball_volumes/tree/main/lean"
         }
       }
     },
@@ -3590,16 +3606,104 @@
       ],
       "orcid": "0009-0008-7568-1943",
       "title": "Ergodic Averages of Commuting Maps Can Diverge Only If a Limit Law Charges a Single Exceptional Set",
-      "abstract": "Whether multiple ergodic averages for three or more commuting measure-preserving transformations converge almost everywhere is a central open problem originating in the work of Furstenberg (1981) and Bergelson–Leibman (2002), whereas norm convergence holds uniformly over long intervals and specifies an ergodic limiting law λ_x at almost every starting point x. For any k ≥ 2 commuting probability-preserving homeomorphisms of a compact metric space X, we introduce a conditional array construction called Three-Law Column Copying and prove that a single G_δ exceptional set E ⊂ Xᵏ controls every subsequential limit simultaneously. Specifically, E is invariant under all coordinatewise and simultaneous shifts and null under every coupling satisfying flag-ordered simultaneous symmetries for any of the k! slot orderings, and at almost every starting point x, every weak subsequential limit ρ (and barycenter) of the empirical laws satisfies ρ restricted to Eᶜ = ρ(Eᶜ)λₓ. As a consequence, at almost every x, convergence along any x-dependent bounded-gap, bounded-multiplicity sample with bounded separate integer slot shifts forces full convergence to λ_x. We next establish within-system spatial transfer across growing cubes of shifts by any nonempty proper sublist of k - r maps: for almost every start, small empirical errors for the remaining r slots force small full-list errors outside a vanishing fraction of shifts whenever averaging lengths diverge in density with vanishing mean relative adjacent variation, simultaneously over all subintervals of any fixed positive relative length and without assuming a universal shorter pointwise theorem (giving an unconditional r = 2, k = 3 consequence via the commuting-pair theorem). For general length profiles growing in density, a Coin-Flip Partition Density argument shows that the sharp limiting error for abstract arrays satisfying the local scale estimate equals b(c_lab) = sup_Π Pr_Π(F = 0), where Π ranges over stationary local limits of the dyadic scale partition c_lab and F is the almost-sure cube frequency of the origin's class, and transfers b(c_lab) as an upper bound to empirical laws (including arbitrary alternation between...",
+      "abstract": "Whether multiple ergodic averages for three or more commuting measure-preserving transformations converge almost everywhere is a central open problem originating with Furstenberg (1981) and Bergelson–Leibman (2002), whereas uniform moving-interval norm convergence specifies an ergodic limiting law λ_x at almost every starting point x. For any k ≥ 2 commuting probability-preserving homeomorphisms of a compact metric space X, we introduce Three-Law Column Copying and prove that a single G_δ exceptional set E ⊂ Xᵏ—invariant under all coordinatewise and simultaneous shifts and null under every flag-symmetric coupling—controls every subsequential weak limit simultaneously: at almost every x, every cluster law and barycenter ρ satisfies ρ|_{Eᶜ} = ρ(Eᶜ)λ_x, so convergence along any bounded-gap, bounded-multiplicity perturbed sample forces full convergence to λ_x. We next establish within-system spatial transfer across growing cubes of shifts by any proper sublist of k − r maps (giving an unconditional r = 2, k = 3 consequence via the commuting-pair theorem), prove via Coin-Flip Partition Density that the sharp local-scale error bound for general diverging length profiles equals b(c_lab) = sup_Π Pr_Π(F = 0), and show that adjoining any (possibly disconnected) nilrotation (B, R, b) yields a common ergodic joint limit J_{x,b} along every subsequence realizing λ_x, with η|_{Eᶜ × B} = ρ(Eᶜ)J_{x,b}, exact total-variation equality under nilrotation-weighted sampling, single-start Beatty equivalence, and simultaneous all-nilpoints spatial equivalence between ordinary and nilrotation- or Beatty-sampled errors. Finally, pairing E with a self-contained barycentric collapse theorem and Fiber Fourier Rigidity for compact group extensions, we prove that pointwise almost-everywhere convergence P(k) is unconditionally preserved under every compact metrizable group extension (abelian or non-abelian), every general (not necessarily ergodic) isometric extension, every purely atomic extension, every countable transfinite distal-and-atomic tower, and every ℤᵏ-invariant joining (without independence) with an arbitrary distal ℤᵏ-system—yielding broad positive-entropy, non-distal P(k)...",
       "category": "Mathematics",
       "discipline": "Mathematics",
-      "latest_version": "MV2",
-      "version_count": 2,
+      "latest_version": "MV3",
+      "version_count": 3,
       "first_date": "2027-01-02T00:43:21Z",
-      "latest_date": "2027-01-02T02:00:29Z",
+      "latest_date": "2027-01-02T09:20:26Z",
       "published_date": "2027-01-02",
-      "pdf_url": "https://mathpreprints.org/KGVTX.LKNQD/v2.pdf",
+      "pdf_url": "https://mathpreprints.org/KGVTX.LKNQD/v3.pdf",
       "versions": [
+        {
+          "orig_version": "v3",
+          "version": "MV3",
+          "earliest_utc": "2027-01-02 09:20 UTC",
+          "earliest_utc_iso": "2027-01-02T09:20:26Z",
+          "earliest_source": "GitHub",
+          "date": "2027-01-02",
+          "pdf_url": "https://mathpreprints.org/KGVTX.LKNQD/v3.pdf",
+          "lean4": false,
+          "lean4_status": "none",
+          "lean4_url": "",
+          "note": "",
+          "zenodo_record_id": "25893591",
+          "zenodo_url": "https://zenodo.org/records/25893591",
+          "github_tag": "v3",
+          "github_tag_url": "https://github.com/david44hello/paper_common_exceptional_set_subsequential_limits/tree/v3",
+          "hexagon_status": "NONE",
+          "palomar_id": "",
+          "platforms": {
+            "mathfolio": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://mathpreprints.org/KGVTX.LKNQD/mv3/",
+              "utc": "2027-01-02 09:25 UTC",
+              "has_pdf": true
+            },
+            "github": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://github.com/david44hello/paper_common_exceptional_set_subsequential_limits/tree/v3",
+              "tag": "v3",
+              "utc": "2027-01-02 09:20 UTC"
+            },
+            "zenodo": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://zenodo.org/records/25893591",
+              "record_id": "25893591",
+              "doi": "10.5281/zenodo.25893591",
+              "version": "v3",
+              "utc": "2027-01-02 09:25 UTC"
+            },
+            "hexagon": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "version": "",
+              "utc": ""
+            },
+            "palomar": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "utc": ""
+            }
+          },
+          "version_slug": "mv3",
+          "authors": [
+            {
+              "name": "Dave Goel",
+              "orcid": "0009-0008-7568-1943",
+              "handle": "davegoel"
+            }
+          ],
+          "pdf_sha256": "c56a082cfc750b83c6fe0436cd8b4a4bb66d7aefb25d8948e21dad29fb344350",
+          "pdf_bytes": 766841,
+          "proofs": {
+            "has_proofs": true,
+            "sha256sums_url": "https://mathpreprints.org/KGVTX.LKNQD/proofs/v3/SHA256SUMS.txt",
+            "tsr_url": "https://mathpreprints.org/KGVTX.LKNQD/proofs/v3/common_exceptional_set_subsequential_limits_v3.pdf.tsr",
+            "tsr_sums_url": "https://mathpreprints.org/KGVTX.LKNQD/proofs/v3/SHA256SUMS.txt.tsr",
+            "ots_url": "https://mathpreprints.org/KGVTX.LKNQD/proofs/v3/common_exceptional_set_subsequential_limits_v3.pdf.ots",
+            "ots_sums_url": "https://mathpreprints.org/KGVTX.LKNQD/proofs/v3/SHA256SUMS.txt.ots",
+            "proof_doc_url": "https://mathpreprints.org/KGVTX.LKNQD/proofs/v3/TIMESTAMP_PROOF.md",
+            "github_timestamps_url": "https://github.com/david44hello/paper_common_exceptional_set_subsequential_limits/tree/main/timestamps/v3",
+            "files": [
+              "SHA256SUMS.txt",
+              "SHA256SUMS.txt.ots",
+              "SHA256SUMS.txt.tsr",
+              "TIMESTAMP_PROOF.md",
+              "TIMESTAMP_PROOF.txt",
+              "common_exceptional_set_subsequential_limits_v3.pdf.ots",
+              "common_exceptional_set_subsequential_limits_v3.pdf.tsr"
+            ]
+          }
+        },
         {
           "orig_version": "v2",
           "version": "MV2",
@@ -3607,7 +3711,7 @@
           "earliest_utc_iso": "2027-01-02T02:00:29Z",
           "earliest_source": "GitHub",
           "date": "2027-01-02",
-          "pdf_url": "https://mathpreprints.org/KGVTX.LKNQD/v2.pdf",
+          "pdf_url": "https://zenodo.org/records/25886801/files/common_exceptional_set_subsequential_limits_v2.pdf",
           "lean4": false,
           "lean4_status": "none",
           "lean4_url": "",
@@ -3695,7 +3799,7 @@
           "earliest_utc_iso": "2027-01-02T00:43:21Z",
           "earliest_source": "GitHub",
           "date": "2027-01-02",
-          "pdf_url": "https://zenodo.org/records/25885248/files/common_exceptional_set_subsequential_limits_v1.pdf",
+          "pdf_url": "https://mathpreprints.org/KGVTX.LKNQD/v1.pdf",
           "lean4": false,
           "lean4_status": "none",
           "lean4_url": "",
@@ -3779,24 +3883,24 @@
       ],
       "mirrors": {
         "master": {
-          "version": "MV2",
+          "version": "MV3",
           "url": "https://mathfolio.org/KGVTX.LKNQD",
           "status": "Master",
-          "pdf_url": "https://mathpreprints.org/KGVTX.LKNQD/v2.pdf"
+          "pdf_url": "https://mathpreprints.org/KGVTX.LKNQD/v3.pdf"
         },
         "zenodo": {
-          "version": "MV2",
+          "version": "MV3",
           "doi": "10.5281/zenodo.25885247",
-          "record_id": "25886801",
+          "record_id": "25893591",
           "url": "https://doi.org/10.5281/zenodo.25885247",
-          "status": "Live (MV2)"
+          "status": "Live (MV3)"
         },
         "github": {
           "repo": "david44hello/paper_common_exceptional_set_subsequential_limits",
-          "version": "MV2",
-          "tag": "v2",
+          "version": "MV3",
+          "tag": "v3",
           "url": "https://github.com/david44hello/paper_common_exceptional_set_subsequential_limits",
-          "status": "Live (MV2)"
+          "status": "Live (MV3)"
         },
         "hexagon": {
           "id": "",
@@ -6182,15 +6286,15 @@
           "earliest_source": "GitHub",
           "date": "2027-01-01",
           "pdf_url": "https://mathpreprints.org/PCCHK.GMJGR/v1.pdf",
-          "lean4": false,
-          "lean4_status": "none",
-          "lean4_url": "",
+          "lean4": true,
+          "lean4_status": "partial",
+          "lean4_url": "https://github.com/david44hello/paper_song_spherical_plateau_rigidity/tree/main/lean",
           "note": "",
           "zenodo_record_id": "25867864",
           "zenodo_url": "https://zenodo.org/records/25867864",
           "github_tag": "v1",
           "github_tag_url": "https://github.com/david44hello/paper_song_spherical_plateau_rigidity/tree/v1",
-          "hexagon_status": "NONE",
+          "hexagon_status": "QUEUED",
           "palomar_id": "",
           "platforms": {
             "mathfolio": {
@@ -6218,7 +6322,7 @@
             },
             "hexagon": {
               "present": false,
-              "status": "NONE",
+              "status": "QUEUED",
               "url": "",
               "id": "",
               "version": "",
@@ -6301,17 +6405,17 @@
           "status": ""
         },
         "lean4": {
-          "status": "NONE",
+          "status": "PARTIAL",
           "verified": false,
-          "label": "",
-          "summary": "",
-          "url": ""
+          "label": "Lean 4 (partial)",
+          "summary": "Partial Lean 4 companion (selected steps; see paper footnote)",
+          "url": "https://github.com/david44hello/paper_song_spherical_plateau_rigidity/tree/main/lean"
         },
         "lean": {
-          "status": "NONE",
+          "status": "PARTIAL",
           "verified": false,
-          "label": "",
-          "url": ""
+          "label": "Partial Lean 4 companion (selected steps; see paper footnote)",
+          "url": "https://github.com/david44hello/paper_song_spherical_plateau_rigidity/tree/main/lean"
         }
       }
     },
@@ -9251,15 +9355,15 @@
           "earliest_source": "GitHub",
           "date": "2027-01-01",
           "pdf_url": "https://mathpreprints.org/SLJGJ.NGLWN/v1.pdf",
-          "lean4": false,
-          "lean4_status": "none",
-          "lean4_url": "",
+          "lean4": true,
+          "lean4_status": "partial",
+          "lean4_url": "https://github.com/david44hello/paper_carlsson_rank_conjecture_subh3_twofactor/tree/main/lean",
           "note": "",
           "zenodo_record_id": "25861945",
           "zenodo_url": "https://zenodo.org/records/25861945",
           "github_tag": "v1",
           "github_tag_url": "https://github.com/david44hello/paper_carlsson_rank_conjecture_subh3_twofactor/tree/v1",
-          "hexagon_status": "NONE",
+          "hexagon_status": "QUEUED",
           "palomar_id": "",
           "platforms": {
             "mathfolio": {
@@ -9287,7 +9391,7 @@
             },
             "hexagon": {
               "present": false,
-              "status": "NONE",
+              "status": "QUEUED",
               "url": "",
               "id": "",
               "version": "",
@@ -9370,17 +9474,17 @@
           "status": ""
         },
         "lean4": {
-          "status": "NONE",
+          "status": "PARTIAL",
           "verified": false,
-          "label": "",
-          "summary": "",
-          "url": ""
+          "label": "Lean 4 (partial)",
+          "summary": "Partial Lean 4 companion (selected steps; see paper footnote)",
+          "url": "https://github.com/david44hello/paper_carlsson_rank_conjecture_subh3_twofactor/tree/main/lean"
         },
         "lean": {
-          "status": "NONE",
+          "status": "PARTIAL",
           "verified": false,
-          "label": "",
-          "url": ""
+          "label": "Partial Lean 4 companion (selected steps; see paper footnote)",
+          "url": "https://github.com/david44hello/paper_carlsson_rank_conjecture_subh3_twofactor/tree/main/lean"
         }
       }
     },
