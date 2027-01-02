@@ -1,7 +1,7 @@
 {
   "site_name": "MathPreprints",
   "domain": "mathpreprints.org",
-  "generated_utc": "2027-01-02T04:58:16Z",
+  "generated_utc": "2027-01-02T05:26:25Z",
   "users": [
     {
       "username": "davegoel",
@@ -3206,9 +3206,9 @@
           "earliest_source": "GitHub",
           "date": "2027-01-02",
           "pdf_url": "https://mathpreprints.org/KGVTX.LKNQD/v2.pdf",
-          "lean4": false,
-          "lean4_status": "none",
-          "lean4_url": "",
+          "lean4": true,
+          "lean4_status": "partial",
+          "lean4_url": "https://github.com/david44hello/paper_common_exceptional_set_subsequential_limits/tree/main/lean",
           "note": "",
           "zenodo_record_id": "25886801",
           "zenodo_url": "https://zenodo.org/records/25886801",
@@ -3413,17 +3413,17 @@
           "status": ""
         },
         "lean4": {
-          "status": "NONE",
+          "status": "PARTIAL",
           "verified": false,
-          "label": "",
-          "summary": "",
-          "url": ""
+          "label": "Lean 4 (partial)",
+          "summary": "Partial Lean 4 companion (selected steps; see paper footnote)",
+          "url": "https://github.com/david44hello/paper_common_exceptional_set_subsequential_limits/tree/main/lean"
         },
         "lean": {
-          "status": "NONE",
+          "status": "PARTIAL",
           "verified": false,
-          "label": "",
-          "url": ""
+          "label": "Partial Lean 4 companion (selected steps; see paper footnote)",
+          "url": "https://github.com/david44hello/paper_common_exceptional_set_subsequential_limits/tree/main/lean"
         }
       }
     },
@@ -6118,7 +6118,7 @@
           "zenodo_url": "https://zenodo.org/records/25868138",
           "github_tag": "v1",
           "github_tag_url": "https://github.com/david44hello/paper_multilinear_ergodic_singular_integrals/tree/v1",
-          "hexagon_status": "QUEUED",
+          "hexagon_status": "MODERATION",
           "palomar_id": "",
           "platforms": {
             "mathfolio": {
@@ -6146,7 +6146,7 @@
             },
             "hexagon": {
               "present": false,
-              "status": "QUEUED",
+              "status": "MODERATION",
               "url": "",
               "id": "",
               "version": "",
@@ -22356,7 +22356,7 @@
           "earliest_utc_iso": "2026-12-30T05:33:51Z",
           "earliest_source": "GitHub",
           "date": "2026-12-30",
-          "pdf_url": "https://mathpreprints.org/WVHGW.VGHGF/v1.pdf",
+          "pdf_url": "https://zenodo.org/records/25779235/files/free_boundary_minimal_hypersurfaces_v1.pdf",
           "lean4": true,
           "lean4_status": "partial",
           "lean4_url": "https://github.com/david44hello/paper_free_boundary_minimal_hypersurfaces/tree/main/lean",
