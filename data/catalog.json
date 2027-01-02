@@ -1,7 +1,7 @@
 {
   "site_name": "MathPreprints",
   "domain": "mathpreprints.org",
-  "generated_utc": "2027-01-02T00:52:31Z",
+  "generated_utc": "2027-01-02T01:01:58Z",
   "users": [
     {
       "username": "davegoel",
@@ -9,7 +9,7 @@
       "orcid": "0009-0008-7568-1943",
       "affiliation": "Independent",
       "hosting_mode": "hosted",
-      "paper_count": 777,
+      "paper_count": 778,
       "profile_path": "/u/davegoel/",
       "scholar_url": "https://scholar.google.com/citations?user=9O2t-MoAAAAJ",
       "arxiv_url": "https://arxiv.org/a/goel_d_2.html",
@@ -37,8 +37,173 @@
       "external_works": []
     }
   ],
-  "paper_count": 777,
+  "paper_count": 778,
   "papers": [
+    {
+      "master_id": "KPMWX.TVLHK",
+      "user": "davegoel",
+      "lifecycle_state": "ACTIVE",
+      "author": "Dave Goel",
+      "authors": [
+        {
+          "name": "Dave Goel",
+          "orcid": "0009-0008-7568-1943",
+          "handle": "davegoel"
+        }
+      ],
+      "orcid": "0009-0008-7568-1943",
+      "title": "Halperin's (1985) and Carlsson's (1986) Rank Conjectures Hold Through Codimension Ten for Nilpotent Lie Algebras and Aspherical Complexes",
+      "abstract": "Let $p$ be an odd prime and let $Y$ be a connected nonempty finite free $(\\mathbb{Z}/p)^r$-CW complex that is aspherical with nilpotent or metabelian fundamental group of finite Hirsch length $N$, with no bound on the nilpotency class in the nilpotent case. We prove Carlsson's (1986) rank conjecture $\\sum_j \\dim_{\\mathbb{F}_p} H^j(Y;\\mathbb{F}_p) \\ge 2^r$ whenever $N - r \\le 10$ and $p \\ge 13$, whenever $N - r \\le \\min(9, p - 1)$ at any odd prime $p \\ge 3$, and whenever $N - r \\le p - 1$ at $p \\ge 5$ if the induced action on torsion-free integral first homology is nontrivial. For finite-dimensional nilpotent Lie algebras $L$ over a field of characteristic zero or greater than three, we prove the Halperin–Deninger–Singhof toral rank bound $\\dim H^*(L) \\ge 2^{\\dim Z(L)}$ whenever the center $Z(L)$ has codimension at most ten, with no restriction on $\\dim Z(L)$. Beyond bounded codimension, we establish a linear codimension criterion for abelian ideals over any field, a linear criterion for bounded derived length in characteristic zero or greater than the nilpotency class of $L/Z(L)$, a subexponential faithful representation bound $\\exp(O_r(n^{2r/(2r+1)}\\log n))$ for $n$-dimensional nilpotent Lie algebras ($n \\ge 2$) of derived length at most $r+1$ over an algebraically closed field of characteristic zero, and a toral rank criterion for nilpotent metabelian Lie algebras in characteristic zero or greater than three whose derived algebra splits over an algebraic closure into arbitrarily many cyclic modules above explicit dimension thresholds. The proof is theoretical, supplemented in the cyclic-module Lie bound, the center-codimension-ten Lie bound, and the critical gap-nine and gap-ten comparisons at primes $11$, $13$, and $17$ by finite exact integer and rational arithmetic and matrix-rank verifications whose matrices, recurrences, and inputs are specified in full in the paper. The unrestricted odd-prime Carlsson conjecture and the full toral rank conjecture remain open. This work was done with the assistance of AI tools under the author's supervision and steer; the author takes full responsibility for all contents.",
+      "category": "Mathematics",
+      "discipline": "Mathematics",
+      "latest_version": "MV1",
+      "version_count": 1,
+      "first_date": "2027-01-02T00:55:40Z",
+      "latest_date": "2027-01-02T00:55:40Z",
+      "published_date": "2027-01-02",
+      "pdf_url": "https://mathpreprints.org/KPMWX.TVLHK/v1.pdf",
+      "versions": [
+        {
+          "orig_version": "v1",
+          "version": "MV1",
+          "earliest_utc": "2027-01-02 00:55 UTC",
+          "earliest_utc_iso": "2027-01-02T00:55:40Z",
+          "earliest_source": "GitHub",
+          "date": "2027-01-02",
+          "pdf_url": "https://mathpreprints.org/KPMWX.TVLHK/v1.pdf",
+          "lean4": false,
+          "lean4_status": "none",
+          "lean4_url": "",
+          "note": "",
+          "zenodo_record_id": "25885453",
+          "zenodo_url": "https://zenodo.org/records/25885453",
+          "github_tag": "v1",
+          "github_tag_url": "https://github.com/david44hello/paper_carlsson_aspherical_gap_ten/tree/v1",
+          "hexagon_status": "NONE",
+          "palomar_id": "",
+          "platforms": {
+            "mathfolio": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://mathpreprints.org/KPMWX.TVLHK/mv1/",
+              "utc": "2027-01-02 01:01 UTC",
+              "has_pdf": true
+            },
+            "github": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://github.com/david44hello/paper_carlsson_aspherical_gap_ten/tree/v1",
+              "tag": "v1",
+              "utc": "2027-01-02 00:55 UTC"
+            },
+            "zenodo": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://zenodo.org/records/25885453",
+              "record_id": "25885453",
+              "doi": "10.5281/zenodo.25885453",
+              "version": "v1",
+              "utc": "2027-01-02 00:59 UTC"
+            },
+            "hexagon": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "version": "",
+              "utc": ""
+            },
+            "palomar": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "utc": ""
+            }
+          },
+          "version_slug": "mv1",
+          "authors": [
+            {
+              "name": "Dave Goel",
+              "orcid": "0009-0008-7568-1943",
+              "handle": "davegoel"
+            }
+          ],
+          "pdf_sha256": "77e1b9490cb421bb03fd8a1553fdfdec20ad2432eb3a9121809e6076d3255035",
+          "pdf_bytes": 1613816,
+          "proofs": {
+            "has_proofs": true,
+            "sha256sums_url": "https://mathpreprints.org/KPMWX.TVLHK/proofs/v1/SHA256SUMS.txt",
+            "tsr_url": "https://mathpreprints.org/KPMWX.TVLHK/proofs/v1/carlsson_aspherical_gap_ten_v1.pdf.tsr",
+            "tsr_sums_url": "https://mathpreprints.org/KPMWX.TVLHK/proofs/v1/SHA256SUMS.txt.tsr",
+            "ots_url": "https://mathpreprints.org/KPMWX.TVLHK/proofs/v1/carlsson_aspherical_gap_ten_v1.pdf.ots",
+            "ots_sums_url": "https://mathpreprints.org/KPMWX.TVLHK/proofs/v1/SHA256SUMS.txt.ots",
+            "proof_doc_url": "https://mathpreprints.org/KPMWX.TVLHK/proofs/v1/TIMESTAMP_PROOF.md",
+            "github_timestamps_url": "https://github.com/david44hello/paper_carlsson_aspherical_gap_ten/tree/main/timestamps/v1",
+            "files": [
+              "SHA256SUMS.txt",
+              "SHA256SUMS.txt.ots",
+              "SHA256SUMS.txt.tsr",
+              "TIMESTAMP_PROOF.md",
+              "TIMESTAMP_PROOF.txt",
+              "carlsson_aspherical_gap_ten_v1.pdf.ots",
+              "carlsson_aspherical_gap_ten_v1.pdf.tsr"
+            ]
+          }
+        }
+      ],
+      "mirrors": {
+        "master": {
+          "version": "MV1",
+          "url": "https://mathfolio.org/KPMWX.TVLHK",
+          "status": "Master",
+          "pdf_url": "https://mathpreprints.org/KPMWX.TVLHK/v1.pdf"
+        },
+        "zenodo": {
+          "version": "MV1",
+          "doi": "10.5281/zenodo.25885452",
+          "record_id": "25885453",
+          "url": "https://doi.org/10.5281/zenodo.25885452",
+          "status": "Live (MV1)"
+        },
+        "github": {
+          "repo": "david44hello/paper_carlsson_aspherical_gap_ten",
+          "version": "MV1",
+          "tag": "v1",
+          "url": "https://github.com/david44hello/paper_carlsson_aspherical_gap_ten",
+          "status": "Live (MV1)"
+        },
+        "hexagon": {
+          "id": "",
+          "version": "",
+          "url": "",
+          "status": "Not on Hexagon"
+        },
+        "palomar": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "arxiv": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "lean4": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "summary": "",
+          "url": ""
+        },
+        "lean": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "url": ""
+        }
+      }
+    },
     {
       "master_id": "LHCZZ.TCBJD",
       "user": "davegoel",
@@ -8791,7 +8956,7 @@
           "zenodo_url": "https://zenodo.org/records/25844504",
           "github_tag": "v1",
           "github_tag_url": "https://github.com/david44hello/paper_spherical_fisher_coulomb_landau/tree/v1",
-          "hexagon_status": "QUEUED",
+          "hexagon_status": "MODERATION",
           "palomar_id": "",
           "platforms": {
             "mathfolio": {
@@ -8819,7 +8984,7 @@
             },
             "hexagon": {
               "present": false,
-              "status": "QUEUED",
+              "status": "MODERATION",
               "url": "",
               "id": "",
               "version": "",
