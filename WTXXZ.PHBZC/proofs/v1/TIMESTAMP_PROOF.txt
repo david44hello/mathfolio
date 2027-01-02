@@ -11,7 +11,7 @@ Timestamp Status at a Glance
 - Proof Package Generated: 2027-01-02 00:26:12 UTC
 - Manifest (SHA256SUMS.txt) SHA-256: a8b444a4b256d4fded109ab63a7f8e5841f10f0ec50c8ce90e1d6ee98e8ee032
 - RFC 3161 Trusted Timestamp (Instant UTC): VERIFIED — 2027-01-02 00:26:06 UTC (signed by DigiCert, serial 0x6D325A05C6BA631565FDCD8586A84CC7; verified locally with OpenSSL against system CA root bundle)
-- OpenTimestamps (Bitcoin Blockchain): Pending Bitcoin confirmation — submitted 2027-01-02 00:26 UTC (4 public Bitcoin calendar(s) committed; Bitcoin block inclusion typically completes in 1–2 hours; not yet Bitcoin-confirmed)
+- OpenTimestamps (Bitcoin Blockchain): Confirmed in Bitcoin block #982689 at 2027-01-02 00:34:12 UTC (block hash 000000000000000000009a3cbf75314e9191491734825831860bd20a01ceefe4; cryptographically verified merkle root)
 
 Certified Files & Exact SHA-256 Fingerprints
 --------------------------------------------
@@ -24,8 +24,8 @@ Cryptographic Proof Files in This Folder
 ----------------------------------------
 - RFC 3161 (.tsr): SHA256SUMS.txt.tsr certifies SHA256SUMS.txt (SHA-256 a8b444a4b256d4fded109ab63a7f8e5841f10f0ec50c8ce90e1d6ee98e8ee032) at 2027-01-02 00:26:06 UTC via DigiCert (http://timestamp.digicert.com), status: VERIFIED.
 - RFC 3161 (.tsr): carlsson_rank_alternating_contractions_long_odd_products_v1.pdf.tsr certifies carlsson_rank_alternating_contractions_long_odd_products_v1.pdf (SHA-256 8b887ef2866f77f46d93d63f6e53e786ed165f81969a679db5efe483e20aa9b0) at 2027-01-02 00:26:06 UTC via DigiCert (http://timestamp.digicert.com), status: VERIFIED.
-- OpenTimestamps (.ots): SHA256SUMS.txt.ots certifies SHA256SUMS.txt (SHA-256 a8b444a4b256d4fded109ab63a7f8e5841f10f0ec50c8ce90e1d6ee98e8ee032) — Pending Bitcoin confirmation — submitted 2027-01-02 00:26 UTC (calendars: https://alice.btc.calendar.opentimestamps.org, https://bob.btc.calendar.opentimestamps.org, https://btc.calendar.catallaxy.com, https://finney.calendar.eternitywall.com).
-- OpenTimestamps (.ots): carlsson_rank_alternating_contractions_long_odd_products_v1.pdf.ots certifies carlsson_rank_alternating_contractions_long_odd_products_v1.pdf (SHA-256 8b887ef2866f77f46d93d63f6e53e786ed165f81969a679db5efe483e20aa9b0) — Pending Bitcoin confirmation — submitted 2027-01-02 00:26 UTC (calendars: https://alice.btc.calendar.opentimestamps.org, https://bob.btc.calendar.opentimestamps.org, https://btc.calendar.catallaxy.com, https://finney.calendar.eternitywall.com).
+- OpenTimestamps (.ots): SHA256SUMS.txt.ots certifies SHA256SUMS.txt (SHA-256 a8b444a4b256d4fded109ab63a7f8e5841f10f0ec50c8ce90e1d6ee98e8ee032) — Confirmed in Bitcoin block #982689 at 2027-01-02 00:34:12 UTC (block 000000000000000000009a3cbf75314e9191491734825831860bd20a01ceefe4).
+- OpenTimestamps (.ots): carlsson_rank_alternating_contractions_long_odd_products_v1.pdf.ots certifies carlsson_rank_alternating_contractions_long_odd_products_v1.pdf (SHA-256 8b887ef2866f77f46d93d63f6e53e786ed165f81969a679db5efe483e20aa9b0) — Confirmed in Bitcoin block #982689 at 2027-01-02 00:34:12 UTC (block 000000000000000000009a3cbf75314e9191491734825831860bd20a01ceefe4).
 
 Public Links & Third-Party Web Archives
 ---------------------------------------

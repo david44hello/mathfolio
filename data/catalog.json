@@ -1,7 +1,7 @@
 {
   "site_name": "MathPreprints",
   "domain": "mathpreprints.org",
-  "generated_utc": "2027-01-02T01:43:00Z",
+  "generated_utc": "2027-01-02T01:46:55Z",
   "users": [
     {
       "username": "davegoel",
@@ -9,7 +9,7 @@
       "orcid": "0009-0008-7568-1943",
       "affiliation": "Independent",
       "hosting_mode": "hosted",
-      "paper_count": 781,
+      "paper_count": 782,
       "profile_path": "/u/davegoel/",
       "scholar_url": "https://scholar.google.com/citations?user=9O2t-MoAAAAJ",
       "arxiv_url": "https://arxiv.org/a/goel_d_2.html",
@@ -37,8 +37,173 @@
       "external_works": []
     }
   ],
-  "paper_count": 781,
+  "paper_count": 782,
   "papers": [
+    {
+      "master_id": "FCTZL.BXBLW",
+      "user": "davegoel",
+      "lifecycle_state": "ACTIVE",
+      "author": "Dave Goel",
+      "authors": [
+        {
+          "name": "Dave Goel",
+          "orcid": "0009-0008-7568-1943",
+          "handle": "davegoel"
+        }
+      ],
+      "orcid": "0009-0008-7568-1943",
+      "title": "The Birkhoff–Poritsky (1950) Conjecture Holds for Analytic First Integrals Differentially Algebraic on Uncountably Many Pencils",
+      "abstract": "Consider a bounded strictly convex real analytic planar billiard of positive curvature equipped with a nonconstant analytic first integral on a connected invariant open set of directed chords. We prove that unless the boundary is an ellipse, at most countably many points anywhere in the plane admit an open interval of directions on which the first integral along lines through that point satisfies an algebraic differential equation in angle, where both the interval and the equation may depend on the point with no uniform bound on order or degree. More strongly, for every fixed countably generated field of complex-valued meromorphic functions of angle over the complex numbers, the entire array of angular and offset partial derivatives restricted to each pencil is algebraically independent over that field outside a countable set of centers. On an analytic translation band of invariant circles we establish the corresponding algebraic independence for outgoing directions and all their mixed impact-and-leaf derivatives as functions of the leaf parameter at all but countably many boundary points, together with a finite linear-independence test that allows mixing distinct analytic functions of direction. All results apply equally to smooth strictly convex tables of positive curvature admitting a continuously foliated invariant phase band, by an earlier analytic regularity theorem. The proof introduces a derivative-counting mechanism that transfers two-variable derivative independence to one-variable pencil restrictions by contrasting the quadratic growth of independent jets with the linear cost of a single differential relation over separated coefficients. This work was done with the assistance of AI tools under the author's supervision and steer; the author takes full responsibility for all contents.",
+      "category": "Mathematics",
+      "discipline": "Mathematics",
+      "latest_version": "MV1",
+      "version_count": 1,
+      "first_date": "2027-01-02T01:40:39Z",
+      "latest_date": "2027-01-02T01:40:39Z",
+      "published_date": "2027-01-02",
+      "pdf_url": "https://mathpreprints.org/FCTZL.BXBLW/v1.pdf",
+      "versions": [
+        {
+          "orig_version": "v1",
+          "version": "MV1",
+          "earliest_utc": "2027-01-02 01:40 UTC",
+          "earliest_utc_iso": "2027-01-02T01:40:39Z",
+          "earliest_source": "GitHub",
+          "date": "2027-01-02",
+          "pdf_url": "https://mathpreprints.org/FCTZL.BXBLW/v1.pdf",
+          "lean4": false,
+          "lean4_status": "none",
+          "lean4_url": "",
+          "note": "",
+          "zenodo_record_id": "25886251",
+          "zenodo_url": "https://zenodo.org/records/25886251",
+          "github_tag": "v1",
+          "github_tag_url": "https://github.com/david44hello/paper_billiard_exceptional_pencils/tree/v1",
+          "hexagon_status": "NONE",
+          "palomar_id": "",
+          "platforms": {
+            "mathfolio": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://mathpreprints.org/FCTZL.BXBLW/mv1/",
+              "utc": "2027-01-02 01:46 UTC",
+              "has_pdf": true
+            },
+            "github": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://github.com/david44hello/paper_billiard_exceptional_pencils/tree/v1",
+              "tag": "v1",
+              "utc": "2027-01-02 01:40 UTC"
+            },
+            "zenodo": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://zenodo.org/records/25886251",
+              "record_id": "25886251",
+              "doi": "10.5281/zenodo.25886251",
+              "version": "v1",
+              "utc": "2027-01-02 01:44 UTC"
+            },
+            "hexagon": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "version": "",
+              "utc": ""
+            },
+            "palomar": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "utc": ""
+            }
+          },
+          "version_slug": "mv1",
+          "authors": [
+            {
+              "name": "Dave Goel",
+              "orcid": "0009-0008-7568-1943",
+              "handle": "davegoel"
+            }
+          ],
+          "pdf_sha256": "8054dcf4a5191fa873966c3abde05cfde133045a43ca4fe628d72cb67ecad5f5",
+          "pdf_bytes": 378564,
+          "proofs": {
+            "has_proofs": true,
+            "sha256sums_url": "https://mathpreprints.org/FCTZL.BXBLW/proofs/v1/SHA256SUMS.txt",
+            "tsr_url": "https://mathpreprints.org/FCTZL.BXBLW/proofs/v1/billiard_exceptional_pencils_v1.pdf.tsr",
+            "tsr_sums_url": "https://mathpreprints.org/FCTZL.BXBLW/proofs/v1/SHA256SUMS.txt.tsr",
+            "ots_url": "https://mathpreprints.org/FCTZL.BXBLW/proofs/v1/billiard_exceptional_pencils_v1.pdf.ots",
+            "ots_sums_url": "https://mathpreprints.org/FCTZL.BXBLW/proofs/v1/SHA256SUMS.txt.ots",
+            "proof_doc_url": "https://mathpreprints.org/FCTZL.BXBLW/proofs/v1/TIMESTAMP_PROOF.md",
+            "github_timestamps_url": "https://github.com/david44hello/paper_billiard_exceptional_pencils/tree/main/timestamps/v1",
+            "files": [
+              "SHA256SUMS.txt",
+              "SHA256SUMS.txt.ots",
+              "SHA256SUMS.txt.tsr",
+              "TIMESTAMP_PROOF.md",
+              "TIMESTAMP_PROOF.txt",
+              "billiard_exceptional_pencils_v1.pdf.ots",
+              "billiard_exceptional_pencils_v1.pdf.tsr"
+            ]
+          }
+        }
+      ],
+      "mirrors": {
+        "master": {
+          "version": "MV1",
+          "url": "https://mathfolio.org/FCTZL.BXBLW",
+          "status": "Master",
+          "pdf_url": "https://mathpreprints.org/FCTZL.BXBLW/v1.pdf"
+        },
+        "zenodo": {
+          "version": "MV1",
+          "doi": "10.5281/zenodo.25886250",
+          "record_id": "25886251",
+          "url": "https://doi.org/10.5281/zenodo.25886250",
+          "status": "Live (MV1)"
+        },
+        "github": {
+          "repo": "david44hello/paper_billiard_exceptional_pencils",
+          "version": "MV1",
+          "tag": "v1",
+          "url": "https://github.com/david44hello/paper_billiard_exceptional_pencils",
+          "status": "Live (MV1)"
+        },
+        "hexagon": {
+          "id": "",
+          "version": "",
+          "url": "",
+          "status": "Not on Hexagon"
+        },
+        "palomar": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "arxiv": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "lean4": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "summary": "",
+          "url": ""
+        },
+        "lean": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "url": ""
+        }
+      }
+    },
     {
       "master_id": "XFMGH.VRLTX",
       "user": "davegoel",
@@ -2303,7 +2468,7 @@
           "earliest_utc_iso": "2027-01-01T15:21:50Z",
           "earliest_source": "GitHub",
           "date": "2027-01-01",
-          "pdf_url": "https://mathpreprints.org/SKKCH.XSFCH/v1.pdf",
+          "pdf_url": "https://zenodo.org/records/25868990/files/generic_length_spectrum_surfaces_v1.pdf",
           "lean4": false,
           "lean4_status": "none",
           "lean4_url": "",
@@ -44959,7 +45124,7 @@
           "zenodo_url": "https://zenodo.org/records/25679121",
           "github_tag": "v2",
           "github_tag_url": "https://github.com/david44hello/paper_coherent_phase_separation_finite_solids/tree/v2",
-          "hexagon_status": "QUEUED",
+          "hexagon_status": "MODERATION",
           "palomar_id": "",
           "platforms": {
             "mathfolio": {
@@ -44987,7 +45152,7 @@
             },
             "hexagon": {
               "present": false,
-              "status": "QUEUED",
+              "status": "MODERATION",
               "url": "",
               "id": "",
               "version": "",
