@@ -1,7 +1,7 @@
 {
   "site_name": "MathPreprints",
   "domain": "mathpreprints.org",
-  "generated_utc": "2027-01-02T13:39:56Z",
+  "generated_utc": "2027-01-02T14:02:55Z",
   "users": [
     {
       "username": "davegoel",
@@ -9,7 +9,7 @@
       "orcid": "0009-0008-7568-1943",
       "affiliation": "Independent",
       "hosting_mode": "hosted",
-      "paper_count": 805,
+      "paper_count": 806,
       "profile_path": "/u/davegoel/",
       "scholar_url": "https://scholar.google.com/citations?user=9O2t-MoAAAAJ",
       "arxiv_url": "https://arxiv.org/a/goel_d_2.html",
@@ -37,8 +37,173 @@
       "external_works": []
     }
   ],
-  "paper_count": 805,
+  "paper_count": 806,
   "papers": [
+    {
+      "master_id": "DZWHK.TSCJP",
+      "user": "davegoel",
+      "lifecycle_state": "ACTIVE",
+      "author": "Dave Goel",
+      "authors": [
+        {
+          "name": "Dave Goel",
+          "orcid": "0009-0008-7568-1943",
+          "handle": "davegoel"
+        }
+      ],
+      "orcid": "0009-0008-7568-1943",
+      "title": "Birkhoff Rigidity for Open Billiard Bands When the Tangent Angle Differential Extends Meromorphically across the Punctures of a Finitely Punctured Compact Germ Surface",
+      "abstract": "Consider a bounded smooth strictly convex planar billiard of positive curvature admitting an open phase annulus continuously foliated by individually invariant essential circles, with no assumption that the annulus approaches grazing. Let S be the connected Riemann surface of normalized irreducible projective boundary germs containing the real oval, with isotropic coordinates Z = x₁ + i x₂ and W = x₁ − i x₂, tangent slope τ = dZ/dW, and tangent angle differential η = dτ/(2iτ). We prove that if S is conformally a compact Riemann surface with finitely many points removed (possibly none) and η extends meromorphically across the removed points, then the table is an ellipse; neither position coordinate is assumed to extend. Under the same finitely punctured compact surface hypothesis, if instead one nonzero real linear projection of position extends meromorphically over the punctures, then unless the table is an ellipse the spherical areas of τ and of every independent constant linear projection through logarithmic height Y exceed an exponential tower of height proportional to log Y. Without any extension hypothesis across the punctures, we establish quantitative growth and value-distribution obstructions across both finite-area and infinite-area geometries: on any hyperbolic finite-area S, the slope τ has positive lower order in spherical area (infinite lower order if its divisor has finite support), η fails to extend meromorphically across at least one cusp, every pair of single-valued meromorphic functions with distinct meromorphic-coefficient differential directions dF = a dZ + b dW (coefficients extending meromorphically to the compactification, each pair not identically zero) has sum of spherical areas of lower order at least that of τ, and the same lower-order bound holds individually whenever the direction differs from its conjugate; and on any sequence where slope area stays below a fixed finite iterate of the exponential of Y, every fixed nonzero real projection grows at least exponentially; on the flat cylinder S ≅ ℂ× with finite slope divisor, the slope area grows super-exponentially; and on hyperbolic surfaces of at most quadratic or linear volume...",
+      "category": "Mathematics",
+      "discipline": "Mathematics",
+      "latest_version": "MV1",
+      "version_count": 1,
+      "first_date": "2027-01-02T13:25:55Z",
+      "latest_date": "2027-01-02T13:25:55Z",
+      "published_date": "2027-01-02",
+      "pdf_url": "https://mathpreprints.org/DZWHK.TSCJP/v1.pdf",
+      "versions": [
+        {
+          "orig_version": "v1",
+          "version": "MV1",
+          "earliest_utc": "2027-01-02 13:25 UTC",
+          "earliest_utc_iso": "2027-01-02T13:25:55Z",
+          "earliest_source": "GitHub",
+          "date": "2027-01-02",
+          "pdf_url": "https://mathpreprints.org/DZWHK.TSCJP/v1.pdf",
+          "lean4": false,
+          "lean4_status": "none",
+          "lean4_url": "",
+          "note": "",
+          "zenodo_record_id": "25899007",
+          "zenodo_url": "https://zenodo.org/records/25899007",
+          "github_tag": "v1",
+          "github_tag_url": "https://github.com/david44hello/paper_billiard_angle_differential_rigidity_growth/tree/v1",
+          "hexagon_status": "NONE",
+          "palomar_id": "",
+          "platforms": {
+            "mathfolio": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://mathpreprints.org/DZWHK.TSCJP/mv1/",
+              "utc": "2027-01-02 14:01 UTC",
+              "has_pdf": true
+            },
+            "github": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://github.com/david44hello/paper_billiard_angle_differential_rigidity_growth/tree/v1",
+              "tag": "v1",
+              "utc": "2027-01-02 13:25 UTC"
+            },
+            "zenodo": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://zenodo.org/records/25899007",
+              "record_id": "25899007",
+              "doi": "10.5281/zenodo.25899007",
+              "version": "v1",
+              "utc": "2027-01-02 14:00 UTC"
+            },
+            "hexagon": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "version": "",
+              "utc": ""
+            },
+            "palomar": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "utc": ""
+            }
+          },
+          "version_slug": "mv1",
+          "authors": [
+            {
+              "name": "Dave Goel",
+              "orcid": "0009-0008-7568-1943",
+              "handle": "davegoel"
+            }
+          ],
+          "pdf_sha256": "668f9ebed09095e0a1ee9cbc835669453ca8a811c44ae0e56021ecf121b0cade",
+          "pdf_bytes": 708372,
+          "proofs": {
+            "has_proofs": true,
+            "sha256sums_url": "https://mathpreprints.org/DZWHK.TSCJP/proofs/v1/SHA256SUMS.txt",
+            "tsr_url": "https://mathpreprints.org/DZWHK.TSCJP/proofs/v1/billiard_angle_differential_rigidity_growth_v1.pdf.tsr",
+            "tsr_sums_url": "https://mathpreprints.org/DZWHK.TSCJP/proofs/v1/SHA256SUMS.txt.tsr",
+            "ots_url": "https://mathpreprints.org/DZWHK.TSCJP/proofs/v1/billiard_angle_differential_rigidity_growth_v1.pdf.ots",
+            "ots_sums_url": "https://mathpreprints.org/DZWHK.TSCJP/proofs/v1/SHA256SUMS.txt.ots",
+            "proof_doc_url": "https://mathpreprints.org/DZWHK.TSCJP/proofs/v1/TIMESTAMP_PROOF.md",
+            "github_timestamps_url": "https://github.com/david44hello/paper_billiard_angle_differential_rigidity_growth/tree/main/timestamps/v1",
+            "files": [
+              "SHA256SUMS.txt",
+              "SHA256SUMS.txt.ots",
+              "SHA256SUMS.txt.tsr",
+              "TIMESTAMP_PROOF.md",
+              "TIMESTAMP_PROOF.txt",
+              "billiard_angle_differential_rigidity_growth_v1.pdf.ots",
+              "billiard_angle_differential_rigidity_growth_v1.pdf.tsr"
+            ]
+          }
+        }
+      ],
+      "mirrors": {
+        "master": {
+          "version": "MV1",
+          "url": "https://mathfolio.org/DZWHK.TSCJP",
+          "status": "Master",
+          "pdf_url": "https://mathpreprints.org/DZWHK.TSCJP/v1.pdf"
+        },
+        "zenodo": {
+          "version": "MV1",
+          "doi": "10.5281/zenodo.25899006",
+          "record_id": "25899007",
+          "url": "https://doi.org/10.5281/zenodo.25899006",
+          "status": "Live (MV1)"
+        },
+        "github": {
+          "repo": "david44hello/paper_billiard_angle_differential_rigidity_growth",
+          "version": "MV1",
+          "tag": "v1",
+          "url": "https://github.com/david44hello/paper_billiard_angle_differential_rigidity_growth",
+          "status": "Live (MV1)"
+        },
+        "hexagon": {
+          "id": "",
+          "version": "",
+          "url": "",
+          "status": "Not on Hexagon"
+        },
+        "palomar": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "arxiv": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "lean4": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "summary": "",
+          "url": ""
+        },
+        "lean": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "url": ""
+        }
+      }
+    },
     {
       "master_id": "CZPCL.NJRLC",
       "user": "davegoel",
@@ -1325,15 +1490,15 @@
           "earliest_source": "GitHub",
           "date": "2027-01-02",
           "pdf_url": "https://mathpreprints.org/RMRXQ.LZLBB/v1.pdf",
-          "lean4": false,
-          "lean4_status": "none",
-          "lean4_url": "",
+          "lean4": true,
+          "lean4_status": "verified",
+          "lean4_url": "https://github.com/david44hello/paper_subadditive_cocycle_peeling/tree/main/lean",
           "note": "",
           "zenodo_record_id": "25893609",
           "zenodo_url": "https://zenodo.org/records/25893609",
           "github_tag": "v1",
           "github_tag_url": "https://github.com/david44hello/paper_subadditive_cocycle_peeling/tree/v1",
-          "hexagon_status": "NONE",
+          "hexagon_status": "QUEUED",
           "palomar_id": "",
           "platforms": {
             "mathfolio": {
@@ -1361,7 +1526,7 @@
             },
             "hexagon": {
               "present": false,
-              "status": "NONE",
+              "status": "QUEUED",
               "url": "",
               "id": "",
               "version": "",
@@ -1444,17 +1609,17 @@
           "status": ""
         },
         "lean4": {
-          "status": "NONE",
-          "verified": false,
-          "label": "",
-          "summary": "",
-          "url": ""
+          "status": "VERIFIED",
+          "verified": true,
+          "label": "Lean 4",
+          "summary": "Lean 4 verified (64 checked statements)",
+          "url": "https://github.com/david44hello/paper_subadditive_cocycle_peeling/tree/main/lean"
         },
         "lean": {
-          "status": "NONE",
-          "verified": false,
-          "label": "",
-          "url": ""
+          "status": "VERIFIED",
+          "verified": true,
+          "label": "Lean 4 verified (64 checked statements)",
+          "url": "https://github.com/david44hello/paper_subadditive_cocycle_peeling/tree/main/lean"
         }
       }
     },
@@ -6385,15 +6550,15 @@
           "earliest_source": "GitHub",
           "date": "2027-01-01",
           "pdf_url": "https://mathpreprints.org/PFFZL.HPDQF/v1.pdf",
-          "lean4": false,
-          "lean4_status": "none",
-          "lean4_url": "",
+          "lean4": true,
+          "lean4_status": "verified",
+          "lean4_url": "https://github.com/david44hello/paper_transfer_operator_peeling/tree/main/lean",
           "note": "",
           "zenodo_record_id": "25882532",
           "zenodo_url": "https://zenodo.org/records/25882532",
           "github_tag": "v1",
           "github_tag_url": "https://github.com/david44hello/paper_transfer_operator_peeling/tree/v1",
-          "hexagon_status": "NONE",
+          "hexagon_status": "QUEUED",
           "palomar_id": "",
           "platforms": {
             "mathfolio": {
@@ -6421,7 +6586,7 @@
             },
             "hexagon": {
               "present": false,
-              "status": "NONE",
+              "status": "QUEUED",
               "url": "",
               "id": "",
               "version": "",
@@ -6504,17 +6669,17 @@
           "status": ""
         },
         "lean4": {
-          "status": "NONE",
-          "verified": false,
-          "label": "",
-          "summary": "",
-          "url": ""
+          "status": "VERIFIED",
+          "verified": true,
+          "label": "Lean 4",
+          "summary": "Lean 4 verified (16 checked statements)",
+          "url": "https://github.com/david44hello/paper_transfer_operator_peeling/tree/main/lean"
         },
         "lean": {
-          "status": "NONE",
-          "verified": false,
-          "label": "",
-          "url": ""
+          "status": "VERIFIED",
+          "verified": true,
+          "label": "Lean 4 verified (16 checked statements)",
+          "url": "https://github.com/david44hello/paper_transfer_operator_peeling/tree/main/lean"
         }
       }
     },
