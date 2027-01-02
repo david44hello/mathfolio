@@ -9,7 +9,7 @@ Only 32-byte SHA-256 hashes left the author's workstation to obtain these proofs
 - **Proof Package Generated:** `2027-01-02 10:15:36 UTC`
 - **Manifest (`SHA256SUMS.txt`) SHA-256:** `6353d5218ad790be1de6dcf950ef7df6f499f59b0a96fc09fb62977690c1decc`
 - **RFC 3161 Trusted Timestamp (Instant UTC):** **VERIFIED — 2027-01-02 10:15:16 UTC** (signed by DigiCert, serial `0xE73878A594B9AF76D1D068440316F4CC`; verified locally with OpenSSL against system CA root bundle)
-- **OpenTimestamps (Bitcoin Blockchain):** **Pending Bitcoin confirmation — submitted 2027-01-02 10:15 UTC** (4 public Bitcoin calendar(s) committed; Bitcoin block inclusion typically completes in 1–2 hours; not yet Bitcoin-confirmed)
+- **OpenTimestamps (Bitcoin Blockchain):** **Confirmed in Bitcoin block #982754 at 2027-01-02 10:27:37 UTC** (block hash `00000000000000000000a119d752557fef8458305a7f4c9b8e9731ffdc88f0e5`; cryptographically verified merkle root)
 
 ## Certified Files & Exact SHA-256 Fingerprints
 | File | Size (bytes) | SHA-256 |
@@ -21,8 +21,8 @@ Only 32-byte SHA-256 hashes left the author's workstation to obtain these proofs
 ## Cryptographic Proof Files in This Folder
 - **RFC 3161 (`.tsr`):** `SHA256SUMS.txt.tsr` certifies `SHA256SUMS.txt` (SHA-256 `6353d5218ad790be1de6dcf950ef7df6f499f59b0a96fc09fb62977690c1decc`) at **`2027-01-02 10:15:16 UTC`** via DigiCert (`http://timestamp.digicert.com`), status: **VERIFIED**.
 - **RFC 3161 (`.tsr`):** `weyl_frobenius_splitting_v2.pdf.tsr` certifies `weyl_frobenius_splitting_v2.pdf` (SHA-256 `aaed1aa487d327d78e52e8c52ed88a5071759651214e8d81c66327a54d6eea51`) at **`2027-01-02 10:15:16 UTC`** via DigiCert (`http://timestamp.digicert.com`), status: **VERIFIED**.
-- **OpenTimestamps (`.ots`):** `SHA256SUMS.txt.ots` certifies `SHA256SUMS.txt` (SHA-256 `6353d5218ad790be1de6dcf950ef7df6f499f59b0a96fc09fb62977690c1decc`) — **Pending Bitcoin confirmation — submitted 2027-01-02 10:15 UTC** (calendars: `https://alice.btc.calendar.opentimestamps.org`, `https://bob.btc.calendar.opentimestamps.org`, `https://btc.calendar.catallaxy.com`, `https://finney.calendar.eternitywall.com`).
-- **OpenTimestamps (`.ots`):** `weyl_frobenius_splitting_v2.pdf.ots` certifies `weyl_frobenius_splitting_v2.pdf` (SHA-256 `aaed1aa487d327d78e52e8c52ed88a5071759651214e8d81c66327a54d6eea51`) — **Pending Bitcoin confirmation — submitted 2027-01-02 10:15 UTC** (calendars: `https://alice.btc.calendar.opentimestamps.org`, `https://bob.btc.calendar.opentimestamps.org`, `https://btc.calendar.catallaxy.com`, `https://finney.calendar.eternitywall.com`).
+- **OpenTimestamps (`.ots`):** `SHA256SUMS.txt.ots` certifies `SHA256SUMS.txt` (SHA-256 `6353d5218ad790be1de6dcf950ef7df6f499f59b0a96fc09fb62977690c1decc`) — **Confirmed in Bitcoin block #982754 at `2027-01-02 10:27:37 UTC`** (block `00000000000000000000a119d752557fef8458305a7f4c9b8e9731ffdc88f0e5`).
+- **OpenTimestamps (`.ots`):** `weyl_frobenius_splitting_v2.pdf.ots` certifies `weyl_frobenius_splitting_v2.pdf` (SHA-256 `aaed1aa487d327d78e52e8c52ed88a5071759651214e8d81c66327a54d6eea51`) — **Confirmed in Bitcoin block #982754 at `2027-01-02 10:27:37 UTC`** (block `00000000000000000000a119d752557fef8458305a7f4c9b8e9731ffdc88f0e5`).
 
 ## Public Links & Third-Party Web Archives
 - **Zenodo:** https://doi.org/10.5281/zenodo.25894521

@@ -11,7 +11,7 @@ Timestamp Status at a Glance
 - Proof Package Generated: 2027-01-02 09:35:13 UTC
 - Manifest (SHA256SUMS.txt) SHA-256: 08c33a4db435a9b85e08690172b33ea97706308a5e4543ad00f81564f9a3d787
 - RFC 3161 Trusted Timestamp (Instant UTC): VERIFIED — 2027-01-02 09:35:07 UTC (signed by DigiCert, serial 0xDF5DF4A99A9935D9FB17653C346DFD1C; verified locally with OpenSSL against system CA root bundle)
-- OpenTimestamps (Bitcoin Blockchain): Pending Bitcoin confirmation — submitted 2027-01-02 09:35 UTC (4 public Bitcoin calendar(s) committed; Bitcoin block inclusion typically completes in 1–2 hours; not yet Bitcoin-confirmed)
+- OpenTimestamps (Bitcoin Blockchain): Confirmed in Bitcoin block #982751 at 2027-01-02 10:03:37 UTC (block hash 0000000000000000000238942c99fa4600850224279b3a3ae195bc0f1a7b5010; cryptographically verified merkle root)
 
 Certified Files & Exact SHA-256 Fingerprints
 --------------------------------------------
@@ -24,8 +24,8 @@ Cryptographic Proof Files in This Folder
 ----------------------------------------
 - RFC 3161 (.tsr): SHA256SUMS.txt.tsr certifies SHA256SUMS.txt (SHA-256 08c33a4db435a9b85e08690172b33ea97706308a5e4543ad00f81564f9a3d787) at 2027-01-02 09:35:07 UTC via DigiCert (http://timestamp.digicert.com), status: VERIFIED.
 - RFC 3161 (.tsr): weyl_frobenius_splitting_v1.pdf.tsr certifies weyl_frobenius_splitting_v1.pdf (SHA-256 04d0aadbf723d8ade30ed56ca1b86b8391a462e0dfec55623da2684f05507eb9) at 2027-01-02 09:35:07 UTC via DigiCert (http://timestamp.digicert.com), status: VERIFIED.
-- OpenTimestamps (.ots): SHA256SUMS.txt.ots certifies SHA256SUMS.txt (SHA-256 08c33a4db435a9b85e08690172b33ea97706308a5e4543ad00f81564f9a3d787) — Pending Bitcoin confirmation — submitted 2027-01-02 09:35 UTC (calendars: https://alice.btc.calendar.opentimestamps.org, https://bob.btc.calendar.opentimestamps.org, https://btc.calendar.catallaxy.com, https://finney.calendar.eternitywall.com).
-- OpenTimestamps (.ots): weyl_frobenius_splitting_v1.pdf.ots certifies weyl_frobenius_splitting_v1.pdf (SHA-256 04d0aadbf723d8ade30ed56ca1b86b8391a462e0dfec55623da2684f05507eb9) — Pending Bitcoin confirmation — submitted 2027-01-02 09:35 UTC (calendars: https://alice.btc.calendar.opentimestamps.org, https://bob.btc.calendar.opentimestamps.org, https://btc.calendar.catallaxy.com, https://finney.calendar.eternitywall.com).
+- OpenTimestamps (.ots): SHA256SUMS.txt.ots certifies SHA256SUMS.txt (SHA-256 08c33a4db435a9b85e08690172b33ea97706308a5e4543ad00f81564f9a3d787) — Confirmed in Bitcoin block #982751 at 2027-01-02 10:03:37 UTC (block 0000000000000000000238942c99fa4600850224279b3a3ae195bc0f1a7b5010).
+- OpenTimestamps (.ots): weyl_frobenius_splitting_v1.pdf.ots certifies weyl_frobenius_splitting_v1.pdf (SHA-256 04d0aadbf723d8ade30ed56ca1b86b8391a462e0dfec55623da2684f05507eb9) — Confirmed in Bitcoin block #982751 at 2027-01-02 10:03:37 UTC (block 0000000000000000000238942c99fa4600850224279b3a3ae195bc0f1a7b5010).
 
 Public Links & Third-Party Web Archives
 ---------------------------------------
