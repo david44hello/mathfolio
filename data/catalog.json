@@ -1,7 +1,7 @@
 {
   "site_name": "MathPreprints",
   "domain": "mathpreprints.org",
-  "generated_utc": "2027-01-02T02:18:53Z",
+  "generated_utc": "2027-01-02T02:30:52Z",
   "users": [
     {
       "username": "davegoel",
@@ -9,7 +9,7 @@
       "orcid": "0009-0008-7568-1943",
       "affiliation": "Independent",
       "hosting_mode": "hosted",
-      "paper_count": 787,
+      "paper_count": 788,
       "profile_path": "/u/davegoel/",
       "scholar_url": "https://scholar.google.com/citations?user=9O2t-MoAAAAJ",
       "arxiv_url": "https://arxiv.org/a/goel_d_2.html",
@@ -37,8 +37,173 @@
       "external_works": []
     }
   ],
-  "paper_count": 787,
+  "paper_count": 788,
   "papers": [
+    {
+      "master_id": "JNDRS.RPRNP",
+      "user": "davegoel",
+      "lifecycle_state": "ACTIVE",
+      "author": "Dave Goel",
+      "authors": [
+        {
+          "name": "Dave Goel",
+          "orcid": "0009-0008-7568-1943",
+          "handle": "davegoel"
+        }
+      ],
+      "orcid": "0009-0008-7568-1943",
+      "title": "Without Conjugate Points, Locally Symmetric Spaces Uniquely Minimize Average Universal-Cover Ball Volume for Given Lyapunov Exponents",
+      "abstract": "Let M be a complete Riemannian manifold of finite volume and dimension n ≥ 2 without conjugate points, whose sectional curvature is bounded from below. We show that the Lyapunov exponents of its geodesic flow give a sharp lower bound for the average volume of the balls of any given radius r > 0 in the universal cover, with equality for one single radius r if and only if M is locally symmetric. Thus, among these manifolds, locally symmetric spaces are characterized by their Lyapunov exponents and the average volume of the balls of a single radius, and uniquely minimize average ball volume in the universal cover for given exponents. For closed M with Liouville entropy h, the average volume of balls of radius r in the universal cover is at least the volume of a ball of radius r in the simply connected space of constant curvature −(h/(n−1))², with equality for one r only in constant curvature; this strengthens Croke's (1992) Euclidean lower bound and yields a manifold analogue of the Alon–Hoory–Linial (2002) Moore bound for the shortest closed geodesic with the exact model-ball volume. For any M as above, the same method gives a sharp lower bound for the mean logarithm of the sphere density along every closed geodesic in terms of the eigenvalues of its linear Poincaré map. The proof uses flag peeling—bounding the determinant of an integral of unstable Jacobi tensors block by block along the Oseledets flag via Schur complements and concavity of the log-determinant. A second argument, for closed M, uses Liouville's equation along a geodesic (a Liouville-type differential inequality in higher dimensions) to obtain a monotone curvature-scale quantity Q(t) decreasing from the mean negative Ricci curvature ρ to the square a² of the mean Lyapunov exponent, and, without any assumption on conjugate points, a lower bound for average ball volumes up to the injectivity radius that contains theorems of Berger (1980) and Croke (1984) without the Berger–Kazdan inequality. For closed surfaces without conjugate points and fixed area, we establish an exact identity for the mean Poincaré series over all exponents above the volume entropy, showing that metrics of constant curvature...",
+      "category": "Mathematics",
+      "discipline": "Mathematics",
+      "latest_version": "MV1",
+      "version_count": 1,
+      "first_date": "2027-01-02T02:25:03Z",
+      "latest_date": "2027-01-02T02:25:03Z",
+      "published_date": "2027-01-02",
+      "pdf_url": "https://mathpreprints.org/JNDRS.RPRNP/v1.pdf",
+      "versions": [
+        {
+          "orig_version": "v1",
+          "version": "MV1",
+          "earliest_utc": "2027-01-02 02:25 UTC",
+          "earliest_utc_iso": "2027-01-02T02:25:03Z",
+          "earliest_source": "GitHub",
+          "date": "2027-01-02",
+          "pdf_url": "https://mathpreprints.org/JNDRS.RPRNP/v1.pdf",
+          "lean4": false,
+          "lean4_status": "none",
+          "lean4_url": "",
+          "note": "",
+          "zenodo_record_id": "25886587",
+          "zenodo_url": "https://zenodo.org/records/25886587",
+          "github_tag": "v1",
+          "github_tag_url": "https://github.com/david44hello/paper_lyapunov_ball_volumes/tree/v1",
+          "hexagon_status": "NONE",
+          "palomar_id": "",
+          "platforms": {
+            "mathfolio": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://mathpreprints.org/JNDRS.RPRNP/mv1/",
+              "utc": "2027-01-02 02:30 UTC",
+              "has_pdf": true
+            },
+            "github": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://github.com/david44hello/paper_lyapunov_ball_volumes/tree/v1",
+              "tag": "v1",
+              "utc": "2027-01-02 02:25 UTC"
+            },
+            "zenodo": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://zenodo.org/records/25886587",
+              "record_id": "25886587",
+              "doi": "10.5281/zenodo.25886587",
+              "version": "v1",
+              "utc": "2027-01-02 02:28 UTC"
+            },
+            "hexagon": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "version": "",
+              "utc": ""
+            },
+            "palomar": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "utc": ""
+            }
+          },
+          "version_slug": "mv1",
+          "authors": [
+            {
+              "name": "Dave Goel",
+              "orcid": "0009-0008-7568-1943",
+              "handle": "davegoel"
+            }
+          ],
+          "pdf_sha256": "7a5332735e9d911da0be4cd0e05117d22814452dfc995c1d7cb7025d3fa9cff3",
+          "pdf_bytes": 554089,
+          "proofs": {
+            "has_proofs": true,
+            "sha256sums_url": "https://mathpreprints.org/JNDRS.RPRNP/proofs/v1/SHA256SUMS.txt",
+            "tsr_url": "https://mathpreprints.org/JNDRS.RPRNP/proofs/v1/lyapunov_ball_volumes_v1.pdf.tsr",
+            "tsr_sums_url": "https://mathpreprints.org/JNDRS.RPRNP/proofs/v1/SHA256SUMS.txt.tsr",
+            "ots_url": "https://mathpreprints.org/JNDRS.RPRNP/proofs/v1/lyapunov_ball_volumes_v1.pdf.ots",
+            "ots_sums_url": "https://mathpreprints.org/JNDRS.RPRNP/proofs/v1/SHA256SUMS.txt.ots",
+            "proof_doc_url": "https://mathpreprints.org/JNDRS.RPRNP/proofs/v1/TIMESTAMP_PROOF.md",
+            "github_timestamps_url": "https://github.com/david44hello/paper_lyapunov_ball_volumes/tree/main/timestamps/v1",
+            "files": [
+              "SHA256SUMS.txt",
+              "SHA256SUMS.txt.ots",
+              "SHA256SUMS.txt.tsr",
+              "TIMESTAMP_PROOF.md",
+              "TIMESTAMP_PROOF.txt",
+              "lyapunov_ball_volumes_v1.pdf.ots",
+              "lyapunov_ball_volumes_v1.pdf.tsr"
+            ]
+          }
+        }
+      ],
+      "mirrors": {
+        "master": {
+          "version": "MV1",
+          "url": "https://mathfolio.org/JNDRS.RPRNP",
+          "status": "Master",
+          "pdf_url": "https://mathpreprints.org/JNDRS.RPRNP/v1.pdf"
+        },
+        "zenodo": {
+          "version": "MV1",
+          "doi": "10.5281/zenodo.25886586",
+          "record_id": "25886587",
+          "url": "https://doi.org/10.5281/zenodo.25886586",
+          "status": "Live (MV1)"
+        },
+        "github": {
+          "repo": "david44hello/paper_lyapunov_ball_volumes",
+          "version": "MV1",
+          "tag": "v1",
+          "url": "https://github.com/david44hello/paper_lyapunov_ball_volumes",
+          "status": "Live (MV1)"
+        },
+        "hexagon": {
+          "id": "",
+          "version": "",
+          "url": "",
+          "status": "Not on Hexagon"
+        },
+        "palomar": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "arxiv": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "lean4": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "summary": "",
+          "url": ""
+        },
+        "lean": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "url": ""
+        }
+      }
+    },
     {
       "master_id": "TTNGQ.GPVDB",
       "user": "davegoel",
