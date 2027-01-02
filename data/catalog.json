@@ -1,7 +1,7 @@
 {
   "site_name": "MathPreprints",
   "domain": "mathpreprints.org",
-  "generated_utc": "2027-01-02T08:49:54Z",
+  "generated_utc": "2027-01-02T09:22:35Z",
   "users": [
     {
       "username": "davegoel",
@@ -9,7 +9,7 @@
       "orcid": "0009-0008-7568-1943",
       "affiliation": "Independent",
       "hosting_mode": "hosted",
-      "paper_count": 796,
+      "paper_count": 797,
       "profile_path": "/u/davegoel/",
       "scholar_url": "https://scholar.google.com/citations?user=9O2t-MoAAAAJ",
       "arxiv_url": "https://arxiv.org/a/goel_d_2.html",
@@ -37,8 +37,157 @@
       "external_works": []
     }
   ],
-  "paper_count": 796,
+  "paper_count": 797,
   "papers": [
+    {
+      "master_id": "NRKNH.WNQQR",
+      "user": "davegoel",
+      "lifecycle_state": "ACTIVE",
+      "author": "Dave Goel",
+      "authors": [
+        {
+          "name": "Dave Goel",
+          "orcid": "0009-0008-7568-1943",
+          "handle": "davegoel"
+        }
+      ],
+      "orcid": "0009-0008-7568-1943",
+      "title": "Holomorphic Ray Energy Equidistributes at Almost Every Ideal Hit on Finite-Area Hyperbolic Surfaces, with Escape Bounds for Periodic Billiard Lifts",
+      "abstract": "Let a holomorphic map from a strip to the unit disk have an angular limit of modulus one. At almost every such boundary point, the integral of squared hyperbolic speed in logarithmic depth along the perpendicular ray—and, after dividing by 1 + s², uniformly over bounded fixed lateral offsets s—equals the hyperbolic distance D reached, up to an error O(√(D log log D)), with no positive lower bound on the escape rate. On projecting to any fixed complete hyperbolic surface of finite area, the normalized energy on this single ray equidistributes with respect to normalized area; continuous tests may grow up to any fixed nondecreasing function of cusp height y integrable against dy/y², and the envelope itself may have jumps. We also establish an exact integral test for cusp excursions and prove that on an infinite-area surface the fraction of energy in each compact set or fixed standard cusp tends to zero. Separately, for a hypothetical bounded strictly convex planar billiard of positive curvature with nonalgebraic real analytic boundary, an analytic translation band with orientation-preserving diffeomorphic impact projections, and a finite-area surface S of continued boundary germs, we prove that individual lifted periodic impacts approach the ideal boundary slowly at every rational step: letting V = 1 + log(1/d) in terms of edge depth d, each lift has mean hyperbolic distance o(V) whenever the two isotropic coordinate differentials have finitely many zeros and poles on S, improving to O(log(2 + V)) in mean and O_x(log(2 + V) log log(4 + V)) almost everywhere if the tangent slope has finitely many critical points or the squared arclength differential fails to extend meromorphically across the cusps. By stopping all sites at a common cusp height, smoothing harmonic measure, and restarting potential comparisons on escaping boundary exits, we extend sublinear bounds to infinitely many marked points whose count N(Y) up to height Y satisfies log N(Y) = o(Y) (with logarithmic mean bounds under a dyadic summability condition) when either the squared arclength differential or the tangent angle differential has an essential singularity at a cusp with no zeros or poles...",
+      "category": "Mathematics",
+      "discipline": "Mathematics",
+      "latest_version": "MV1",
+      "version_count": 1,
+      "first_date": "2027-01-02T09:00:28Z",
+      "latest_date": "2027-01-02T09:00:28Z",
+      "published_date": "2027-01-02",
+      "pdf_url": "https://mathpreprints.org/NRKNH.WNQQR/v1.pdf",
+      "versions": [
+        {
+          "orig_version": "v1",
+          "version": "MV1",
+          "earliest_utc": "2027-01-02 09:00 UTC",
+          "earliest_utc_iso": "2027-01-02T09:00:28Z",
+          "earliest_source": "GitHub",
+          "date": "2027-01-02",
+          "pdf_url": "https://mathpreprints.org/NRKNH.WNQQR/v1.pdf",
+          "lean4": false,
+          "lean4_status": "none",
+          "lean4_url": "",
+          "note": "",
+          "zenodo_record_id": "25893049",
+          "zenodo_url": "https://zenodo.org/records/25893049",
+          "github_tag": "v1",
+          "github_tag_url": "https://github.com/david44hello/paper_billiard_ray_energy_slow_approach/tree/v1",
+          "hexagon_status": "NONE",
+          "palomar_id": "",
+          "platforms": {
+            "mathfolio": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://mathpreprints.org/NRKNH.WNQQR/mv1/",
+              "utc": "2027-01-02 09:20 UTC",
+              "has_pdf": true
+            },
+            "github": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://github.com/david44hello/paper_billiard_ray_energy_slow_approach/tree/v1",
+              "tag": "v1",
+              "utc": "2027-01-02 09:00 UTC"
+            },
+            "zenodo": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://zenodo.org/records/25893049",
+              "record_id": "25893049",
+              "doi": "10.5281/zenodo.25893049",
+              "version": "v1",
+              "utc": "2027-01-02 09:05 UTC"
+            },
+            "hexagon": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "version": "",
+              "utc": ""
+            },
+            "palomar": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "utc": ""
+            }
+          },
+          "version_slug": "mv1",
+          "authors": [
+            {
+              "name": "Dave Goel",
+              "orcid": "0009-0008-7568-1943",
+              "handle": "davegoel"
+            }
+          ],
+          "pdf_sha256": "5829c6821ef6dbc6f8149bc918c030c8c715aa28f655284cdfc167b000bcc33f",
+          "pdf_bytes": 648872,
+          "proofs": {
+            "has_proofs": false
+          }
+        }
+      ],
+      "mirrors": {
+        "master": {
+          "version": "MV1",
+          "url": "https://mathfolio.org/NRKNH.WNQQR",
+          "status": "Master",
+          "pdf_url": "https://mathpreprints.org/NRKNH.WNQQR/v1.pdf"
+        },
+        "zenodo": {
+          "version": "MV1",
+          "doi": "10.5281/zenodo.25893048",
+          "record_id": "25893049",
+          "url": "https://doi.org/10.5281/zenodo.25893048",
+          "status": "Live (MV1)"
+        },
+        "github": {
+          "repo": "david44hello/paper_billiard_ray_energy_slow_approach",
+          "version": "MV1",
+          "tag": "v1",
+          "url": "https://github.com/david44hello/paper_billiard_ray_energy_slow_approach",
+          "status": "Live (MV1)"
+        },
+        "hexagon": {
+          "id": "",
+          "version": "",
+          "url": "",
+          "status": "Not on Hexagon"
+        },
+        "palomar": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "arxiv": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "lean4": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "summary": "",
+          "url": ""
+        },
+        "lean": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "url": ""
+        }
+      }
+    },
     {
       "master_id": "NVPCC.XCLDS",
       "user": "davegoel",
@@ -2304,15 +2453,15 @@
           "earliest_source": "GitHub",
           "date": "2027-01-02",
           "pdf_url": "https://mathpreprints.org/BBXSW.SWVHB/v1.pdf",
-          "lean4": false,
-          "lean4_status": "none",
-          "lean4_url": "",
+          "lean4": true,
+          "lean4_status": "verified",
+          "lean4_url": "https://github.com/david44hello/paper_marked_length_spectrum_laplace_eigenvalues/tree/main/lean",
           "note": "",
           "zenodo_record_id": "25886485",
           "zenodo_url": "https://zenodo.org/records/25886485",
           "github_tag": "v1",
           "github_tag_url": "https://github.com/david44hello/paper_marked_length_spectrum_laplace_eigenvalues/tree/v1",
-          "hexagon_status": "NONE",
+          "hexagon_status": "QUEUED",
           "palomar_id": "",
           "platforms": {
             "mathfolio": {
@@ -2340,7 +2489,7 @@
             },
             "hexagon": {
               "present": false,
-              "status": "NONE",
+              "status": "QUEUED",
               "url": "",
               "id": "",
               "version": "",
@@ -2423,17 +2572,17 @@
           "status": ""
         },
         "lean4": {
-          "status": "NONE",
-          "verified": false,
-          "label": "",
-          "summary": "",
-          "url": ""
+          "status": "VERIFIED",
+          "verified": true,
+          "label": "Lean 4",
+          "summary": "Lean 4 verified (10 checked statements)",
+          "url": "https://github.com/david44hello/paper_marked_length_spectrum_laplace_eigenvalues/tree/main/lean"
         },
         "lean": {
-          "status": "NONE",
-          "verified": false,
-          "label": "",
-          "url": ""
+          "status": "VERIFIED",
+          "verified": true,
+          "label": "Lean 4 verified (10 checked statements)",
+          "url": "https://github.com/david44hello/paper_marked_length_spectrum_laplace_eigenvalues/tree/main/lean"
         }
       }
     },
@@ -3459,9 +3608,9 @@
           "earliest_source": "GitHub",
           "date": "2027-01-02",
           "pdf_url": "https://mathpreprints.org/KGVTX.LKNQD/v2.pdf",
-          "lean4": true,
-          "lean4_status": "partial",
-          "lean4_url": "https://github.com/david44hello/paper_common_exceptional_set_subsequential_limits/tree/main/lean",
+          "lean4": false,
+          "lean4_status": "none",
+          "lean4_url": "",
           "note": "",
           "zenodo_record_id": "25886801",
           "zenodo_url": "https://zenodo.org/records/25886801",
@@ -3666,17 +3815,17 @@
           "status": ""
         },
         "lean4": {
-          "status": "PARTIAL",
+          "status": "NONE",
           "verified": false,
-          "label": "Lean 4 (partial)",
-          "summary": "Partial Lean 4 companion (selected steps; see paper footnote)",
-          "url": "https://github.com/david44hello/paper_common_exceptional_set_subsequential_limits/tree/main/lean"
+          "label": "",
+          "summary": "",
+          "url": ""
         },
         "lean": {
-          "status": "PARTIAL",
+          "status": "NONE",
           "verified": false,
-          "label": "Partial Lean 4 companion (selected steps; see paper footnote)",
-          "url": "https://github.com/david44hello/paper_common_exceptional_set_subsequential_limits/tree/main/lean"
+          "label": "",
+          "url": ""
         }
       }
     },
@@ -4867,15 +5016,15 @@
           "earliest_source": "GitHub",
           "date": "2027-01-02",
           "pdf_url": "https://mathpreprints.org/SKKCH.XSFCH/v2.pdf",
-          "lean4": false,
-          "lean4_status": "none",
-          "lean4_url": "",
+          "lean4": true,
+          "lean4_status": "partial",
+          "lean4_url": "https://github.com/david44hello/paper_generic_length_spectrum_surfaces/tree/main/lean",
           "note": "",
           "zenodo_record_id": "25886596",
           "zenodo_url": "https://zenodo.org/records/25886596",
           "github_tag": "v2",
           "github_tag_url": "https://github.com/david44hello/paper_generic_length_spectrum_surfaces/tree/v2",
-          "hexagon_status": "NONE",
+          "hexagon_status": "QUEUED",
           "palomar_id": "",
           "platforms": {
             "mathfolio": {
@@ -4903,7 +5052,7 @@
             },
             "hexagon": {
               "present": false,
-              "status": "NONE",
+              "status": "QUEUED",
               "url": "",
               "id": "",
               "version": "",
@@ -5074,17 +5223,17 @@
           "status": ""
         },
         "lean4": {
-          "status": "NONE",
+          "status": "PARTIAL",
           "verified": false,
-          "label": "",
-          "summary": "",
-          "url": ""
+          "label": "Lean 4 (partial)",
+          "summary": "Partial Lean 4 companion (selected steps; see paper footnote)",
+          "url": "https://github.com/david44hello/paper_generic_length_spectrum_surfaces/tree/main/lean"
         },
         "lean": {
-          "status": "NONE",
+          "status": "PARTIAL",
           "verified": false,
-          "label": "",
-          "url": ""
+          "label": "Partial Lean 4 companion (selected steps; see paper footnote)",
+          "url": "https://github.com/david44hello/paper_generic_length_spectrum_surfaces/tree/main/lean"
         }
       }
     },
@@ -7526,7 +7675,7 @@
           "zenodo_url": "https://zenodo.org/records/25867437",
           "github_tag": "v1",
           "github_tag_url": "https://github.com/david44hello/paper_free_group_spherical_peeling/tree/v1",
-          "hexagon_status": "QUEUED",
+          "hexagon_status": "MODERATION",
           "palomar_id": "",
           "platforms": {
             "mathfolio": {
@@ -7554,7 +7703,7 @@
             },
             "hexagon": {
               "present": false,
-              "status": "QUEUED",
+              "status": "MODERATION",
               "url": "",
               "id": "",
               "version": "",
@@ -13191,7 +13340,7 @@
           "zenodo_url": "https://zenodo.org/records/25839156",
           "github_tag": "v1",
           "github_tag_url": "https://github.com/david44hello/paper_stationary_words_commuting_ergodic_averages/tree/v1",
-          "hexagon_status": "MODERATION",
+          "hexagon_status": "LIVE",
           "palomar_id": "",
           "platforms": {
             "mathfolio": {
@@ -13218,12 +13367,12 @@
               "utc": "2026-12-31 16:25 UTC"
             },
             "hexagon": {
-              "present": false,
-              "status": "MODERATION",
-              "url": "",
-              "id": "",
+              "present": true,
+              "status": "LIVE",
+              "url": "https://hexagonmath.org/2701.01396",
+              "id": "2701.01396",
               "version": "",
-              "utc": ""
+              "utc": "2027-01-02 04:39 UTC"
             },
             "palomar": {
               "present": false,
@@ -13286,10 +13435,10 @@
           "status": "Live (MV1)"
         },
         "hexagon": {
-          "id": "",
-          "version": "",
-          "url": "",
-          "status": "Not on Hexagon"
+          "id": "2701.01396",
+          "version": "MV1",
+          "url": "https://hexagonmath.org/2701.01396",
+          "status": "Live (MV1)"
         },
         "palomar": {
           "id": "",
@@ -16175,15 +16324,15 @@
           "earliest_source": "GitHub",
           "date": "2027-01-01",
           "pdf_url": "https://mathpreprints.org/KFHJW.RJZTK/v2.pdf",
-          "lean4": false,
-          "lean4_status": "none",
-          "lean4_url": "",
+          "lean4": true,
+          "lean4_status": "partial",
+          "lean4_url": "https://github.com/david44hello/paper_marked_lengths_anosov_rigidity/tree/main/lean",
           "note": "",
           "zenodo_record_id": "25856008",
           "zenodo_url": "https://zenodo.org/records/25856008",
           "github_tag": "v2",
           "github_tag_url": "https://github.com/david44hello/paper_marked_lengths_anosov_rigidity/tree/v2",
-          "hexagon_status": "NONE",
+          "hexagon_status": "QUEUED",
           "palomar_id": "",
           "platforms": {
             "mathfolio": {
@@ -16211,7 +16360,7 @@
             },
             "hexagon": {
               "present": false,
-              "status": "NONE",
+              "status": "QUEUED",
               "url": "",
               "id": "",
               "version": "",
@@ -16382,17 +16531,17 @@
           "status": ""
         },
         "lean4": {
-          "status": "NONE",
+          "status": "PARTIAL",
           "verified": false,
-          "label": "",
-          "summary": "",
-          "url": ""
+          "label": "Lean 4 (partial)",
+          "summary": "Partial Lean 4 companion (selected steps; see paper footnote)",
+          "url": "https://github.com/david44hello/paper_marked_lengths_anosov_rigidity/tree/main/lean"
         },
         "lean": {
-          "status": "NONE",
+          "status": "PARTIAL",
           "verified": false,
-          "label": "",
-          "url": ""
+          "label": "Partial Lean 4 companion (selected steps; see paper footnote)",
+          "url": "https://github.com/david44hello/paper_marked_lengths_anosov_rigidity/tree/main/lean"
         }
       }
     },
@@ -17517,15 +17666,15 @@
           "earliest_source": "GitHub",
           "date": "2026-12-31",
           "pdf_url": "https://mathpreprints.org/HDDRH.WRMLR/v1.pdf",
-          "lean4": false,
-          "lean4_status": "none",
-          "lean4_url": "",
+          "lean4": true,
+          "lean4_status": "partial",
+          "lean4_url": "https://github.com/david44hello/paper_analytic_conjugacy_equal_marked_lengths/tree/main/lean",
           "note": "",
           "zenodo_record_id": "25811427",
           "zenodo_url": "https://zenodo.org/records/25811427",
           "github_tag": "v1",
           "github_tag_url": "https://github.com/david44hello/paper_analytic_conjugacy_equal_marked_lengths/tree/v1",
-          "hexagon_status": "NONE",
+          "hexagon_status": "QUEUED",
           "palomar_id": "",
           "platforms": {
             "mathfolio": {
@@ -17553,7 +17702,7 @@
             },
             "hexagon": {
               "present": false,
-              "status": "NONE",
+              "status": "QUEUED",
               "url": "",
               "id": "",
               "version": "",
@@ -17636,17 +17785,17 @@
           "status": ""
         },
         "lean4": {
-          "status": "NONE",
+          "status": "PARTIAL",
           "verified": false,
-          "label": "",
-          "summary": "",
-          "url": ""
+          "label": "Lean 4 (partial)",
+          "summary": "Partial Lean 4 companion (selected steps; see paper footnote)",
+          "url": "https://github.com/david44hello/paper_analytic_conjugacy_equal_marked_lengths/tree/main/lean"
         },
         "lean": {
-          "status": "NONE",
+          "status": "PARTIAL",
           "verified": false,
-          "label": "",
-          "url": ""
+          "label": "Partial Lean 4 companion (selected steps; see paper footnote)",
+          "url": "https://github.com/david44hello/paper_analytic_conjugacy_equal_marked_lengths/tree/main/lean"
         }
       }
     },
