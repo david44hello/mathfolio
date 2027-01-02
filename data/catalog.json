@@ -1,7 +1,7 @@
 {
   "site_name": "MathPreprints",
   "domain": "mathpreprints.org",
-  "generated_utc": "2027-01-02T04:26:21Z",
+  "generated_utc": "2027-01-02T04:35:54Z",
   "users": [
     {
       "username": "davegoel",
@@ -9,7 +9,7 @@
       "orcid": "0009-0008-7568-1943",
       "affiliation": "Independent",
       "hosting_mode": "hosted",
-      "paper_count": 792,
+      "paper_count": 793,
       "profile_path": "/u/davegoel/",
       "scholar_url": "https://scholar.google.com/citations?user=9O2t-MoAAAAJ",
       "arxiv_url": "https://arxiv.org/a/goel_d_2.html",
@@ -37,8 +37,173 @@
       "external_works": []
     }
   ],
-  "paper_count": 792,
+  "paper_count": 793,
   "papers": [
+    {
+      "master_id": "LZXFV.HGDNS",
+      "user": "davegoel",
+      "lifecycle_state": "ACTIVE",
+      "author": "Dave Goel",
+      "authors": [
+        {
+          "name": "Dave Goel",
+          "orcid": "0009-0008-7568-1943",
+          "handle": "davegoel"
+        }
+      ],
+      "orcid": "0009-0008-7568-1943",
+      "title": "Exact Entropy and Shear Thresholds Decide When One Noncommuting Pair Breaks Pointwise Multiple Ergodic Averages",
+      "abstract": "We establish three sharp boundaries for pointwise convergence of multiple ergodic averages at a common starting point, pairing positive cancellation criteria with metabelian counterexamples that fail commutation in only one exterior pair. First, in column-preserving extensions of independent arrays with d ≥ 1 central shifts and two transverse maps T,V, we characterize exactly which asymptotic upper bounds β_l on the normalized Shannon entropy J_(2^l) or logarithmic covering numbers H_(2^l)(ε) of commutator observation lists force almost sure cancellation for every centered bounded central input: the necessary and sufficient condition is ∑_(l≥1) inf_(s≥l) 2^(s−l) β_s < ∞. When this fails, we construct k = d+2 Bernoulli maps generating a metabelian group with only T,V noncommuting, all pairwise ratios mixing, almost sure product limits on every proper subtuple, and L² convergence uniform over translated intervals of positive indices for each fixed bounded tuple, yet almost sure divergence for one tuple of signs; we also classify all nonconstant integer polynomial times on the square model, construct a singular spectral variant, and prove a sharp dyadic mutual-information maximal bound. Second, for commuting maps S,R with a polynomial shear f(Sⁿ R^(⌊P_α(n)⌋) x) multiplied by bounded observations along arbitrary other maps, we show almost sure cancellation for centered L^p inputs (1 < p < ∞, and p = 1 in degree one) on an independent array factor of S,R—and more generally in the L^p closed span of pair-moment inputs under a moment/net exponent condition b < r—outside a common exceptional parameter set of Hausdorff dimension zero, and characterize exactly which parameter sets are admissible (contained in a failure set), which parameter probability laws make the exceptional set null, and which Euclidean Hausdorff gauges ψ force zero Hausdorff ψ measure, namely ∑_(l≥1) inf_(s≥l) 2^(∑_(j=1..d)(s−jl)₊) ψ(2^(−s)) < ∞; every admissible failure set is realized with one noncommuting exterior pair while preserving almost sure pair limits at each fixed parameter and L² convergence for each fixed bounded triple uniformly over parameters and translated intervals of positive...",
+      "category": "Mathematics",
+      "discipline": "Mathematics",
+      "latest_version": "MV1",
+      "version_count": 1,
+      "first_date": "2027-01-02T04:26:39Z",
+      "latest_date": "2027-01-02T04:26:39Z",
+      "published_date": "2027-01-02",
+      "pdf_url": "https://mathpreprints.org/LZXFV.HGDNS/v1.pdf",
+      "versions": [
+        {
+          "orig_version": "v1",
+          "version": "MV1",
+          "earliest_utc": "2027-01-02 04:26 UTC",
+          "earliest_utc_iso": "2027-01-02T04:26:39Z",
+          "earliest_source": "GitHub",
+          "date": "2027-01-02",
+          "pdf_url": "https://mathpreprints.org/LZXFV.HGDNS/v1.pdf",
+          "lean4": false,
+          "lean4_status": "none",
+          "lean4_url": "",
+          "note": "",
+          "zenodo_record_id": "25888552",
+          "zenodo_url": "https://zenodo.org/records/25888552",
+          "github_tag": "v1",
+          "github_tag_url": "https://github.com/david44hello/paper_commutator_entropy_ergodic_averages/tree/v1",
+          "hexagon_status": "NONE",
+          "palomar_id": "",
+          "platforms": {
+            "mathfolio": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://mathpreprints.org/LZXFV.HGDNS/mv1/",
+              "utc": "2027-01-02 04:33 UTC",
+              "has_pdf": true
+            },
+            "github": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://github.com/david44hello/paper_commutator_entropy_ergodic_averages/tree/v1",
+              "tag": "v1",
+              "utc": "2027-01-02 04:26 UTC"
+            },
+            "zenodo": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://zenodo.org/records/25888552",
+              "record_id": "25888552",
+              "doi": "10.5281/zenodo.25888552",
+              "version": "v1",
+              "utc": "2027-01-02 04:31 UTC"
+            },
+            "hexagon": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "version": "",
+              "utc": ""
+            },
+            "palomar": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "utc": ""
+            }
+          },
+          "version_slug": "mv1",
+          "authors": [
+            {
+              "name": "Dave Goel",
+              "orcid": "0009-0008-7568-1943",
+              "handle": "davegoel"
+            }
+          ],
+          "pdf_sha256": "8e5c7e4be55cd73ae04e34b6b3f57cd615cdeb7553ba1218601e6f29b06268ea",
+          "pdf_bytes": 722418,
+          "proofs": {
+            "has_proofs": true,
+            "sha256sums_url": "https://mathpreprints.org/LZXFV.HGDNS/proofs/v1/SHA256SUMS.txt",
+            "tsr_url": "https://mathpreprints.org/LZXFV.HGDNS/proofs/v1/commutator_entropy_ergodic_averages_v1.pdf.tsr",
+            "tsr_sums_url": "https://mathpreprints.org/LZXFV.HGDNS/proofs/v1/SHA256SUMS.txt.tsr",
+            "ots_url": "https://mathpreprints.org/LZXFV.HGDNS/proofs/v1/commutator_entropy_ergodic_averages_v1.pdf.ots",
+            "ots_sums_url": "https://mathpreprints.org/LZXFV.HGDNS/proofs/v1/SHA256SUMS.txt.ots",
+            "proof_doc_url": "https://mathpreprints.org/LZXFV.HGDNS/proofs/v1/TIMESTAMP_PROOF.md",
+            "github_timestamps_url": "https://github.com/david44hello/paper_commutator_entropy_ergodic_averages/tree/main/timestamps/v1",
+            "files": [
+              "SHA256SUMS.txt",
+              "SHA256SUMS.txt.ots",
+              "SHA256SUMS.txt.tsr",
+              "TIMESTAMP_PROOF.md",
+              "TIMESTAMP_PROOF.txt",
+              "commutator_entropy_ergodic_averages_v1.pdf.ots",
+              "commutator_entropy_ergodic_averages_v1.pdf.tsr"
+            ]
+          }
+        }
+      ],
+      "mirrors": {
+        "master": {
+          "version": "MV1",
+          "url": "https://mathfolio.org/LZXFV.HGDNS",
+          "status": "Master",
+          "pdf_url": "https://mathpreprints.org/LZXFV.HGDNS/v1.pdf"
+        },
+        "zenodo": {
+          "version": "MV1",
+          "doi": "10.5281/zenodo.25888551",
+          "record_id": "25888552",
+          "url": "https://doi.org/10.5281/zenodo.25888551",
+          "status": "Live (MV1)"
+        },
+        "github": {
+          "repo": "david44hello/paper_commutator_entropy_ergodic_averages",
+          "version": "MV1",
+          "tag": "v1",
+          "url": "https://github.com/david44hello/paper_commutator_entropy_ergodic_averages",
+          "status": "Live (MV1)"
+        },
+        "hexagon": {
+          "id": "",
+          "version": "",
+          "url": "",
+          "status": "Not on Hexagon"
+        },
+        "palomar": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "arxiv": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "lean4": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "summary": "",
+          "url": ""
+        },
+        "lean": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "url": ""
+        }
+      }
+    },
     {
       "master_id": "WCJQT.BSZJH",
       "user": "davegoel",
@@ -4354,16 +4519,88 @@
       ],
       "orcid": "0009-0008-7568-1943",
       "title": "Constant-Degree and Large-Prime Cases of Carlsson's (1986) Rank Conjecture Hold",
-      "abstract": "Let p ≥ 3 be an odd prime, h ≥ 4, and E = (ℤ/p)^h act freely on a connected nonempty finite E-CW complex X with ordinary mod-p cohomology M = H*(X; k) over the algebraic closure k of 𝔽_p. Carlsson's (1986) rank conjecture predicts dim_k M ≥ 2^h without dimension, Poincaré duality, or trivial-action hypotheses. Across earlier higher-codimension Chow-obstruction results at odd transgression degrees n = 2d₀ − 1 ≥ 1, every degree threshold for arbitrary generic homology rank a ≥ 1 grew at least linearly in the cyclic norm rank B = b_max(M) (from n ≥ 2p^(B−1) + 1 down to n ≥ 2.89 B), while every root-confinement obstruction stopped at n ≥ 3 and the trivial-norm collapse required p ≥ 2^h − 1. We break both barriers by introducing three self-contained mechanisms: (1) dual-bundle Segre generating duality and lacunary hook-Schur Pringsheim confinement for globally generated rank-t₁ dual pairs (F, G = F^∨(δ)) on ℙ^m_k (m ≥ t₁), establishing universal Segre–Chern caps and t₁-independent complex-root confinement |z₀| < R(m/t₁) δ with R(α) → 1 as α → ∞, together with exact minimal-dimension elimination of all odd n ≥ 3 for t₁ = 1, 2, 3 and dual sharpness at t₁ = 4, m = 4 and in codimension t₁ for every even t₁ ≥ 2; (2) ambient-restriction Chow decoupling, restricting L₀ ≅ ℙ^(t₁) ⊆ M₀ ≅ ℙ^m ⊆ ℙ(V₀) ∖ Z_drop to deliver m-th order Segre positivity at zero extra dim W₀ = t₁ + 1 cost in both single-stage and singular multi-stage nonlinear towers—slashing the degree threshold for all a ≥ 1, all B ≥ 1, and all p | d₀ to O(1) (n ≥ 11 for m ≥ t₁, n ≥ 7 for m ≥ 2t₁, n ≥ 5 for m ≥ (5/2)t₁, and all odd n ≥ 3 for m ≥ 5t₁ under the subspace, ker_E, and rank-drop codimension hypotheses)—alongside a rank-floor codimension barrier eliminating scalar-factor-divisible norm matrices at all odd n ≥ 1 whenever the restricted transgression height is at least 2; and (3) parity-Euler total-norm-rank collapse, using χ(M) = 0 and T(M; u) ≤ ⌊(2^h − 2)/p⌋ to prove H*(M, m_y) = 0 whenever P_y|_(V₀) ≢ 0 for p ≥ 2^(h−1) (yielding unconditional c₁(X) ≥ r₁(X) at n = 1 with zero hypotheses on X), to eliminate components of codimension 2 ≤ c < r_eff at all n ≥ 1 and c = 1 at all n ≥ 3 with zero rank-drop...",
+      "abstract": "Let p ≥ 3 be an odd prime, h ≥ 4, and E = (ℤ/p)^h act freely on a connected nonempty finite E-CW complex X with ordinary mod-p cohomology M = H*(X; k) over the algebraic closure k of 𝔽_p. Carlsson's (1986) rank conjecture predicts dim_k M ≥ 2^h without dimension, Poincaré duality, or trivial-action hypotheses. Across earlier higher-codimension Chow-obstruction results at odd transgression degrees n = 2d₀ − 1 ≥ 1, every degree threshold for arbitrary generic homology rank a ≥ 1 grew at least linearly in the cyclic norm rank B = b_max(M) (from n ≥ 2p^(B−1) + 1 down to n ≥ 2.89 B), every polynomial-root obstruction stopped at n ≥ 3, blowup-free bundle methods required dim V₀, dim W₀, codim(Z_drop) ≥ t₁ + 1, and the trivial-norm prime threshold stood at p ≥ 2^h − 1. We break all four barriers via interlocking geometric and modular-representation-theoretic mechanisms: (1) dual-bundle Segre generating duality, lacunary hook-Schur Pringsheim confinement (with an alternating-parity hook-Schur refinement), and ambient-restriction Chow decoupling on L₀ ≅ ℙ^(t₁) ⊆ M₀ ≅ ℙ^m ⊆ ℙ(V₀) ∖ Z_drop, slashing the arbitrary-a degree threshold to O(1) across single-stage and singular multi-stage nonlinear towers (n ≥ 11 for m ≥ t₁, n ≥ 7 for m ≥ 2t₁, n ≥ 5 for m ≥ (5/2)t₁, and all odd n ≥ 3 for m ≥ 5t₁ or t₁ ≤ 3) alongside dual sharpness at t₁ = m = 4 (including a golden-ratio pentagonal extremizer) and in codimension t₁; (2) exact acyclic Betti Chern resolution, dual-bundle boundary rigidity (c_(t₁)(G) = 0), and finite-m right-half-plane confinement, penetrating the n = 1 barrier across all odd primes p ≥ 3, all a ≥ 1, and all t₁ ≥ 1 (eliminating τ_low < a for t₁ ≤ 2, τ_low ≤ a/2 for t₁ = 3, and arbitrary-rank τ_low ≤ θa for any θ < 1 once m ≥ α(θ)t₁, e.g. m ≥ 5t₁ for τ_low ≤ 0 and m ≥ 11, 16, 21 for t₁ = 4, 5, 6, while forcing universal tail Betti floors ≥ 4 / ≥ 5 and c_(t₁)(G) = 0 at a = 1); (3) characteristic-free incidence extraction and the exact cyclic and graded multi-vector norm-support dimension theorems over k(ℤ/p)^r (dim_k N ≥ p + r − 1 for all r ≥ 2, sharp dim_k N ≥ 1 + r(p − 1) for r = 2, 3, 4 at every prime p ≥ 2 and for r = 5, p = 3, and graded multi-vector bound...",
       "category": "Mathematics",
       "discipline": "Mathematics",
-      "latest_version": "MV1",
-      "version_count": 1,
+      "latest_version": "MV2",
+      "version_count": 2,
       "first_date": "2027-01-01T15:12:21Z",
-      "latest_date": "2027-01-01T15:12:21Z",
+      "latest_date": "2027-01-02T04:30:29Z",
       "published_date": "2027-01-01",
-      "pdf_url": "https://mathpreprints.org/ZBDXQ.WFVNP/v1.pdf",
+      "pdf_url": "https://mathpreprints.org/ZBDXQ.WFVNP/v2.pdf",
       "versions": [
+        {
+          "orig_version": "v2",
+          "version": "MV2",
+          "earliest_utc": "2027-01-02 04:30 UTC",
+          "earliest_utc_iso": "2027-01-02T04:30:29Z",
+          "earliest_source": "GitHub",
+          "date": "2027-01-02",
+          "pdf_url": "https://mathpreprints.org/ZBDXQ.WFVNP/v2.pdf",
+          "lean4": false,
+          "lean4_status": "none",
+          "lean4_url": "",
+          "note": "",
+          "zenodo_record_id": "25888808",
+          "zenodo_url": "https://zenodo.org/records/25888808",
+          "github_tag": "v2",
+          "github_tag_url": "https://github.com/david44hello/paper_carlsson_const_deg_large_p/tree/v2",
+          "hexagon_status": "NONE",
+          "palomar_id": "",
+          "platforms": {
+            "mathfolio": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://mathpreprints.org/ZBDXQ.WFVNP/mv2/",
+              "utc": "2027-01-02 04:34 UTC",
+              "has_pdf": true
+            },
+            "github": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://github.com/david44hello/paper_carlsson_const_deg_large_p/tree/v2",
+              "tag": "v2",
+              "utc": "2027-01-02 04:30 UTC"
+            },
+            "zenodo": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://zenodo.org/records/25888808",
+              "record_id": "25888808",
+              "doi": "10.5281/zenodo.25888808",
+              "version": "v2",
+              "utc": "2027-01-02 04:34 UTC"
+            },
+            "hexagon": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "version": "",
+              "utc": ""
+            },
+            "palomar": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "utc": ""
+            }
+          },
+          "version_slug": "mv2",
+          "authors": [
+            {
+              "name": "Dave Goel",
+              "orcid": "0009-0008-7568-1943",
+              "handle": "davegoel"
+            }
+          ],
+          "pdf_sha256": "032b6f7e2b944d4960918c5a0a3cd61d62f966b6567d8930513d42a149537c2d",
+          "pdf_bytes": 944634,
+          "proofs": {
+            "has_proofs": false
+          }
+        },
         {
           "orig_version": "v1",
           "version": "MV1",
@@ -4455,24 +4692,24 @@
       ],
       "mirrors": {
         "master": {
-          "version": "MV1",
+          "version": "MV2",
           "url": "https://mathfolio.org/ZBDXQ.WFVNP",
           "status": "Master",
-          "pdf_url": "https://mathpreprints.org/ZBDXQ.WFVNP/v1.pdf"
+          "pdf_url": "https://mathpreprints.org/ZBDXQ.WFVNP/v2.pdf"
         },
         "zenodo": {
-          "version": "MV1",
+          "version": "MV2",
           "doi": "10.5281/zenodo.25869365",
-          "record_id": "25869366",
+          "record_id": "25888808",
           "url": "https://doi.org/10.5281/zenodo.25869365",
-          "status": "Live (MV1)"
+          "status": "Live (MV2)"
         },
         "github": {
           "repo": "david44hello/paper_carlsson_const_deg_large_p",
-          "version": "MV1",
-          "tag": "v1",
+          "version": "MV2",
+          "tag": "v2",
           "url": "https://github.com/david44hello/paper_carlsson_const_deg_large_p",
-          "status": "Live (MV1)"
+          "status": "Live (MV2)"
         },
         "hexagon": {
           "id": "",

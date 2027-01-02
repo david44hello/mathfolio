@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Lean 4 Proof, Given Cited Results: Pólya&#x27;s Conjecture at High Frequencies for Finite-Perimeter Drums · Lean Blog · MathPreprints</title>
+  <meta name="description" content="Given cited inputs, we proved high-frequency Pólya bounds for finite-perimeter drums, strict bounds at every positive frequency for sufficiently stretched finite-perimeter planar drums, bounds for convex bodies and stacks, and a direct directional translation estimate in Lean 4, checked by Lean 4, nanoda, and lake comparator.">
+  <link rel="canonical" href="https://mathpreprints.org/u/davegoel/lean/polya-conjecture-finite-perimeter-drums-lean4/">
+  <link rel="alternate" type="application/rss+xml" title="Dave Goel — Lean Blog RSS" href="https://mathpreprints.org/u/davegoel/lean/feed.xml">
+  <meta property="og:site_name" content="MathPreprints">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Lean 4 Proof, Given Cited Results: Pólya&#x27;s Conjecture at High Frequencies for Finite-Perimeter Drums · Lean Blog · MathPreprints">
+  <meta property="og:description" content="Given cited inputs, we proved high-frequency Pólya bounds for finite-perimeter drums, strict bounds at every positive frequency for sufficiently stretched finite-perimeter planar drums, bounds for convex bodies and stacks, and a direct directional translation estimate in Lean 4, checked by Lean 4, nanoda, and lake comparator.">
+  <meta property="og:url" content="https://mathpreprints.org/u/davegoel/lean/polya-conjecture-finite-perimeter-drums-lean4/">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Lean 4 Proof, Given Cited Results: Pólya&#x27;s Conjecture at High Frequencies for Finite-Perimeter Drums · Lean Blog · MathPreprints">
+  <meta name="twitter:description" content="Given cited inputs, we proved high-frequency Pólya bounds for finite-perimeter drums, strict bounds at every positive frequency for sufficiently stretched finite-perimeter planar drums, bounds for convex bodies and stacks, and a direct directional translation estimate in Lean 4, checked by Lean 4, nanoda, and lake comparator.">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","headline":"Lean 4 Proof, Given Cited Results: Pólya's Conjecture at High Frequencies for Finite-Perimeter Drums","description":"Given cited inputs, we proved high-frequency Pólya bounds for finite-perimeter drums, strict bounds at every positive frequency for sufficiently stretched finite-perimeter planar drums, bounds for convex bodies and stacks, and a direct directional translation estimate in Lean 4, checked by Lean 4, nanoda, and lake comparator.","datePublished":"2027-01-02","dateModified":"2027-01-02","url":"https://mathpreprints.org/u/davegoel/lean/polya-conjecture-finite-perimeter-drums-lean4/","mainEntityOfPage":{"@type":"WebPage","@id":"https://mathpreprints.org/u/davegoel/lean/polya-conjecture-finite-perimeter-drums-lean4/"},"author":{"@type":"Person","name":"Dave Goel","url":"https://mathpreprints.org/u/davegoel/"},"publisher":{"@type":"Organization","name":"MathPreprints","url":"https://mathpreprints.org/"},"keywords":"lean4, spectral-geometry, pde, polya-conjecture, dirichlet-eigenvalues","about":{"@type":"ScholarlyArticle","name":"Every Drum of Finite Perimeter Obeys Pólya's (1954) Conjecture at High Enough Pitch, and Planar Ones at Every Pitch Once Stretched Enough","url":"https://mathpreprints.org/CFSWV.JFFWN/"}}</script>
+  <link rel="icon" href="../../../../assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../../../../assets/style.css?v=9f2be6d3">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="shell site-header-inner">
+      <a class="wordmark" href="../../../../" aria-label="MathPreprints home">
+        <span>MATHPREPRINTS</span><span class="wordmark-accent">.org</span>
+      </a>
+      <nav class="site-nav" aria-label="Primary navigation">
+        <a href="../../../../">Researchers</a>
+        <a href="../../../../u/davegoel/">Dave Goel</a>
+        <a href="../../../../u/davegoel/lean/" aria-current="page">Lean Blog</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="record-page" id="main-content" tabindex="-1">
+    <div class="shell">
+      <div class="up-nav-row">
+        <a class="btn-up" href="../../../../u/davegoel/lean/">↑ Back to Lean Blog</a>
+        <nav class="breadcrumbs" aria-label="Breadcrumb">
+          <a href="../../../../">MathPreprints</a>
+          <span class="sep">/</span>
+          <a href="../../../../u/davegoel/">Dave Goel</a>
+          <span class="sep">/</span>
+          <a href="../../../../u/davegoel/lean/">Lean Blog</a>
+          <span class="sep">/</span>
+          <span>polya-conjecture-finite-perimeter-drums-lean4</span>
+        </nav>
+      </div>
+
+      <article class="lean-article-shell">
+        <header class="record-header-card">
+          <div class="master-id-bar">
+            <div class="lean-post-badges">
+              <span class="pill pill-live"><span class="pill-dot" aria-hidden="true"></span>Verified Proof</span><span class="pill pill-lean">Lean 4 Proof, Given Cited Results</span>
+            </div>
+            <div class="master-id-actions">
+              <button class="btn btn-sm" type="button" data-copy-text="https://mathpreprints.org/u/davegoel/lean/polya-conjecture-finite-perimeter-drums-lean4/">Copy Post URL</button>
+              <a class="btn btn-sm" href="../../../../u/davegoel/lean/feed.xml">RSS</a>
+            </div>
+          </div>
+
+          <h1>Lean 4 Proof, Given Cited Results: Pólya&#x27;s Conjecture at High Frequencies for Finite-Perimeter Drums</h1>
+
+          <div class="tag-row">
+            <span class="tag">lean4</span><span class="tag">spectral-geometry</span><span class="tag">pde</span><span class="tag">polya-conjecture</span><span class="tag">dirichlet-eigenvalues</span>
+          </div>
+
+          <p class="record-meta-line">Published <strong>Jan 2, 2027</strong> <span aria-hidden="true">·</span> Paper by Dave Goel <span aria-hidden="true">·</span> Lean 4, nanoda 0.4.32 · lake comparator</p>
+        </header>
+
+        <div class="record-layout">
+          <div class="record-primary">
+            <section class="paper-card lean-article-card">
+              <nav class="action-bar" aria-label="Proof and paper links">
+                <a class="btn btn-primary" href="../../../../CFSWV.JFFWN/">MathPreprints Paper (CFSWV.JFFWN)</a>
+<a class="btn" href="https://github.com/david44hello/paper_polya_lipschitz_high_frequency/tree/main/lean" target="_blank" rel="noopener noreferrer">Lean 4 Repository ↗</a>
+              </nav>
+
+              <div class="lean-article-body">
+                <p>Given cited inputs—including convex geometry, Frank–Larson Riesz-mean and collapse estimates, Tang–Wang planar counting, and BV slicing and perimeter facts—we proved all four parts of the main theorem of <a href="https://mathpreprints.org/CFSWV.JFFWN/" target="_blank" rel="noopener noreferrer">our v2 preprint</a> in Lean 4 with no custom Lean axioms and no original proof step left as a hypothesis: high-frequency Pólya bounds for finite-perimeter drums, strict all-frequency bounds for sufficiently stretched finite-perimeter planar drums, bounds for convex bodies and stacks, and a direct directional translation estimate (12 compared statements: 1 direct, 11 conditional). Two independent proof checkers (<code>Lean 4</code> and <code>nanoda</code>) and <code>lake comparator</code> passed. See the <a href="https://mathpreprints.org/CFSWV.JFFWN/" target="_blank" rel="noopener noreferrer">paper</a>, <a href="https://github.com/david44hello/paper_polya_lipschitz_high_frequency/blob/main/lean/README.md" target="_blank" rel="noopener noreferrer">Lean README</a>, and <a href="https://github.com/david44hello/paper_polya_lipschitz_high_frequency/blob/main/lean/WHAT_TO_READ.md" target="_blank" rel="noopener noreferrer">reading guide</a> for scope, omissions, and assumptions.</p>
+              </div>
+            </section>
+          </div>
+
+          <aside class="record-sidebar">
+            <section class="side-card">
+              <h2>Verification Details</h2>
+              <dl class="identifier-list">
+                <div class="identifier-row"><dt>Published</dt><dd>Jan 2, 2027 (2027-01-02)</dd></div>
+<div class="identifier-row"><dt>Scope</dt><dd><strong>Lean 4 Proof, Given Cited Results</strong></dd></div>
+<div class="identifier-row"><dt>Paper</dt><dd><a href="../../../../CFSWV.JFFWN/">Every Drum of Finite Perimeter Obeys Pólya&#x27;s (1954) Conjecture at High Enough Pitch, and Planar Ones at Every Pitch Once Stretched Enough</a></dd></div>
+<div class="identifier-row"><dt>Master ID</dt><dd><a href="../../../../CFSWV.JFFWN/">CFSWV.JFFWN</a></dd></div>
+<div class="identifier-row"><dt>Paper Authors</dt><dd>Dave Goel</dd></div>
+<div class="identifier-row"><dt>Lean 4 Code</dt><dd><a href="https://github.com/david44hello/paper_polya_lipschitz_high_frequency/tree/main/lean" target="_blank" rel="noopener noreferrer">david44hello/paper_polya_lipschitz_high_frequency ↗</a></dd></div>
+<div class="identifier-row"><dt>Verification</dt><dd>Lean 4, nanoda 0.4.32 · lake comparator</dd></div>
+              </dl>
+              <div class="citation-actions">
+                <button class="btn btn-primary btn-sm" type="button" data-copy-text="https://mathpreprints.org/u/davegoel/lean/polya-conjecture-finite-perimeter-drums-lean4/">Copy Post URL</button>
+                <a class="btn btn-sm" href="../../../../u/davegoel/lean/">All Lean Posts</a>
+              </div>
+            </section>
+          </aside>
+        </div>
+      </article>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="shell site-footer-inner">
+      <span>Permanent URL: <a href="https://mathpreprints.org/u/davegoel/lean/polya-conjecture-finite-perimeter-drums-lean4/">https://mathpreprints.org/u/davegoel/lean/polya-conjecture-finite-perimeter-drums-lean4/</a></span>
+      <span><a href="../../../../u/davegoel/lean/feed.xml">RSS Feed</a> · Updated Jan 2, 2027</span>
+    </div>
+  </footer>
+
+  <script src="../../../../assets/app.js?v=147c16ac" defer></script>
+</body>
+</html>
