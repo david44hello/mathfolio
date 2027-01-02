@@ -1,7 +1,7 @@
 {
   "site_name": "MathPreprints",
   "domain": "mathpreprints.org",
-  "generated_utc": "2027-01-02T01:54:52Z",
+  "generated_utc": "2027-01-02T02:06:53Z",
   "users": [
     {
       "username": "davegoel",
@@ -9,7 +9,7 @@
       "orcid": "0009-0008-7568-1943",
       "affiliation": "Independent",
       "hosting_mode": "hosted",
-      "paper_count": 784,
+      "paper_count": 785,
       "profile_path": "/u/davegoel/",
       "scholar_url": "https://scholar.google.com/citations?user=9O2t-MoAAAAJ",
       "arxiv_url": "https://arxiv.org/a/goel_d_2.html",
@@ -37,8 +37,173 @@
       "external_works": []
     }
   ],
-  "paper_count": 784,
+  "paper_count": 785,
   "papers": [
+    {
+      "master_id": "FPZCL.HQRFQ",
+      "user": "davegoel",
+      "lifecycle_state": "ACTIVE",
+      "author": "Dave Goel",
+      "authors": [
+        {
+          "name": "Dave Goel",
+          "orcid": "0009-0008-7568-1943",
+          "handle": "davegoel"
+        }
+      ],
+      "orcid": "0009-0008-7568-1943",
+      "title": "Multiparameter, Local Multilinear, and Filtered Multiple Ergodic Averages Converge on Finite von Neumann Algebras, with a Sharp One-Sided p = 2 Phase Transition",
+      "abstract": "We introduce operator-tower peeling, a self-contained constructive framework for noncommutative L^p and Orlicz (L(log L)^α) pointwise ergodic theory, multiparameter strong differentiation, and unbounded bilinear and k-linear ergodic convergence on arbitrary finite von Neumann algebras (M,τ), proved from first principles in Sections 2–6 without separability, hyperfiniteness, commutativity, or real-interpolation arguments. From a direct proof of Yeadon's weak-(1,1) maximal inequality and weighted Cauchy–Schwarz chaining over a dyadic projection tower qₖ = ⋀_(j ≥ k) eⱼ (pₖ = qₖ−qₖ₋₁), we construct for any normal positive sub-tracial contraction Φ (or strongly continuous positive sub-tracial semigroup (S_t)_(t ≥ 0)) and x ∈ L¹₊(M,τ) an explicit affiliated operator majorant A_δ(x):=ζ(1+δ)∑_(k = 0)^∞(k+1)^(1+δ)2ᵏ pₖ dominating every Cesàro average in the operator order, with Orlicz tower bounds τ(φᵣ(A_δ(x))) ≤ C_(r,δ)(1+τ(φ_(r+2+δ)(x))) (φ_α(t):=t(log(e+t))^α), homogeneous L^p → L^q bounds (1 ≤ q < p < ∞), and weak-(s,s) maximal inequalities (1 ≤ s < ∞). Iterating A_δ d−1 times without assuming commutativity yields d-parameter strong maximal inequalities on L(log L)^(2+δ)(d−1)(M,τ) (bilaterally) and L²(log L)^(2+δ)(d−1)(M,τ) (two-sided, for Schwarz maps), giving unrestricted d-parameter Dunford–Schwartz convergence (minᵢ Nᵢ → ∞) for commuting contractions and strong local differentiation (maxᵢ tᵢ → 0⁺) for commuting semigroups. Combining operator Cauchy–Schwarz, Douglas factorization, operator-tower majorants, and reverse-order middle-factor conjugation for normal sub-tracial Schwarz contractions or semigroups, we obtain: (i) k-linear weak-(p₁,pₖ) → (r,∞) maximal inequalities on L^(p₁) × Mᵏ⁻² × L^(pₖ) ((1/r) = (1/p₁)+(1/pₖ), endpoint L² × Mᵏ⁻² × L² → L^(1,∞)), simultaneous factorizations A_N = A^(1/2)b_N B^(1/2) (p₁,pₖ > 2 or L²(log L)^(2+δ)), and d-parameter extensions; (ii) a noncommutative k-linear local ergodic theorem (1/t)∫₀^t S_s¹(x₁) ⋯ S_sᵏ(xₖ) ds → x₁ ⋯ xₖ bilaterally a.u. on L² × Mᵏ⁻² × L² without commutativity (plus commuting d-parameter extensions); and (iii) on filtered finite von Neumann systems with dense A₀, unbounded multiple linear-orbit ergodic...",
+      "category": "Mathematics",
+      "discipline": "Mathematics",
+      "latest_version": "MV1",
+      "version_count": 1,
+      "first_date": "2027-01-02T01:56:22Z",
+      "latest_date": "2027-01-02T01:56:22Z",
+      "published_date": "2027-01-02",
+      "pdf_url": "https://mathpreprints.org/FPZCL.HQRFQ/v1.pdf",
+      "versions": [
+        {
+          "orig_version": "v1",
+          "version": "MV1",
+          "earliest_utc": "2027-01-02 01:56 UTC",
+          "earliest_utc_iso": "2027-01-02T01:56:22Z",
+          "earliest_source": "GitHub",
+          "date": "2027-01-02",
+          "pdf_url": "https://mathpreprints.org/FPZCL.HQRFQ/v1.pdf",
+          "lean4": false,
+          "lean4_status": "none",
+          "lean4_url": "",
+          "note": "",
+          "zenodo_record_id": "25886517",
+          "zenodo_url": "https://zenodo.org/records/25886517",
+          "github_tag": "v1",
+          "github_tag_url": "https://github.com/david44hello/paper_operator_tower_peeling/tree/v1",
+          "hexagon_status": "NONE",
+          "palomar_id": "",
+          "platforms": {
+            "mathfolio": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://mathpreprints.org/FPZCL.HQRFQ/mv1/",
+              "utc": "2027-01-02 02:06 UTC",
+              "has_pdf": true
+            },
+            "github": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://github.com/david44hello/paper_operator_tower_peeling/tree/v1",
+              "tag": "v1",
+              "utc": "2027-01-02 01:56 UTC"
+            },
+            "zenodo": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://zenodo.org/records/25886517",
+              "record_id": "25886517",
+              "doi": "10.5281/zenodo.25886517",
+              "version": "v1",
+              "utc": "2027-01-02 02:00 UTC"
+            },
+            "hexagon": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "version": "",
+              "utc": ""
+            },
+            "palomar": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "utc": ""
+            }
+          },
+          "version_slug": "mv1",
+          "authors": [
+            {
+              "name": "Dave Goel",
+              "orcid": "0009-0008-7568-1943",
+              "handle": "davegoel"
+            }
+          ],
+          "pdf_sha256": "1c8523cc60f1fa6420854d9e385d53a3016b1bcc8299315d2d4b700a071f087f",
+          "pdf_bytes": 721649,
+          "proofs": {
+            "has_proofs": true,
+            "sha256sums_url": "https://mathpreprints.org/FPZCL.HQRFQ/proofs/v1/SHA256SUMS.txt",
+            "tsr_url": "https://mathpreprints.org/FPZCL.HQRFQ/proofs/v1/operator_tower_peeling_v1.pdf.tsr",
+            "tsr_sums_url": "https://mathpreprints.org/FPZCL.HQRFQ/proofs/v1/SHA256SUMS.txt.tsr",
+            "ots_url": "https://mathpreprints.org/FPZCL.HQRFQ/proofs/v1/operator_tower_peeling_v1.pdf.ots",
+            "ots_sums_url": "https://mathpreprints.org/FPZCL.HQRFQ/proofs/v1/SHA256SUMS.txt.ots",
+            "proof_doc_url": "https://mathpreprints.org/FPZCL.HQRFQ/proofs/v1/TIMESTAMP_PROOF.md",
+            "github_timestamps_url": "https://github.com/david44hello/paper_operator_tower_peeling/tree/main/timestamps/v1",
+            "files": [
+              "SHA256SUMS.txt",
+              "SHA256SUMS.txt.ots",
+              "SHA256SUMS.txt.tsr",
+              "TIMESTAMP_PROOF.md",
+              "TIMESTAMP_PROOF.txt",
+              "operator_tower_peeling_v1.pdf.ots",
+              "operator_tower_peeling_v1.pdf.tsr"
+            ]
+          }
+        }
+      ],
+      "mirrors": {
+        "master": {
+          "version": "MV1",
+          "url": "https://mathfolio.org/FPZCL.HQRFQ",
+          "status": "Master",
+          "pdf_url": "https://mathpreprints.org/FPZCL.HQRFQ/v1.pdf"
+        },
+        "zenodo": {
+          "version": "MV1",
+          "doi": "10.5281/zenodo.25886516",
+          "record_id": "25886517",
+          "url": "https://doi.org/10.5281/zenodo.25886516",
+          "status": "Live (MV1)"
+        },
+        "github": {
+          "repo": "david44hello/paper_operator_tower_peeling",
+          "version": "MV1",
+          "tag": "v1",
+          "url": "https://github.com/david44hello/paper_operator_tower_peeling",
+          "status": "Live (MV1)"
+        },
+        "hexagon": {
+          "id": "",
+          "version": "",
+          "url": "",
+          "status": "Not on Hexagon"
+        },
+        "palomar": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "arxiv": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "lean4": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "summary": "",
+          "url": ""
+        },
+        "lean": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "url": ""
+        }
+      }
+    },
     {
       "master_id": "VVRXX.QDTFF",
       "user": "davegoel",
@@ -1373,16 +1538,104 @@
       ],
       "orcid": "0009-0008-7568-1943",
       "title": "Ergodic Averages of Commuting Maps Can Diverge Only If a Limit Law Charges a Single Exceptional Set",
-      "abstract": "Whether multiple ergodic averages for three or more commuting measure-preserving transformations converge almost everywhere is a central open problem originating in the work of Furstenberg (1981) and Bergelson–Leibman (2002), whereas norm convergence holds uniformly over long intervals and specifies an ergodic limiting law λ_x at almost every starting point x. For any k ≥ 2 commuting probability-preserving homeomorphisms of a compact metric space X, we introduce a conditional array construction called Three-Law Column Copying and prove that a single G_δ exceptional set E ⊂ Xᵏ controls every subsequential limit simultaneously. Specifically, E is invariant under all coordinatewise and simultaneous shifts and null under every coupling satisfying flag-ordered simultaneous symmetries for any of the k! slot orderings, and at almost every starting point x, every weak subsequential limit ρ (and barycenter) of the empirical laws satisfies ρ restricted to Eᶜ = ρ(Eᶜ)λₓ. As a consequence, at almost every x, convergence of the empirical laws along any x-dependent bounded-gap, bounded-multiplicity sample with bounded separate integer slot shifts forces full convergence to λ_x. At almost every x, along every subsequence of lengths realizing λ_x, adjoining any (possibly disconnected) nilrotation point (B,R,b) yields the same ergodic joint limit, with centered cancellation against all bounded complex weights of sublinear variation; the proof includes an explicit side-group derivation of the nilmanifold order bound using the side-group compactness lemmas of Host and Kra. Almost surely, ordinary convergence is equivalent to convergence along any single Beatty speed c > 0 with separate real rounding offsets v ∈ ℝᵏ, and implies convergence for all (c,v) simultaneously, uniformly on compact offset boxes for each fixed c. Unrestricted pointwise convergence for k ≥ 3 commuting maps remains open, as cluster laws are not precluded from charging E. This work was done with the assistance of AI tools under the author's supervision and steer; the author takes full responsibility for all contents.",
+      "abstract": "Whether multiple ergodic averages for three or more commuting measure-preserving transformations converge almost everywhere is a central open problem originating in the work of Furstenberg (1981) and Bergelson–Leibman (2002), whereas norm convergence holds uniformly over long intervals and specifies an ergodic limiting law λ_x at almost every starting point x. For any k ≥ 2 commuting probability-preserving homeomorphisms of a compact metric space X, we introduce a conditional array construction called Three-Law Column Copying and prove that a single G_δ exceptional set E ⊂ Xᵏ controls every subsequential limit simultaneously. Specifically, E is invariant under all coordinatewise and simultaneous shifts and null under every coupling satisfying flag-ordered simultaneous symmetries for any of the k! slot orderings, and at almost every starting point x, every weak subsequential limit ρ (and barycenter) of the empirical laws satisfies ρ restricted to Eᶜ = ρ(Eᶜ)λₓ. As a consequence, at almost every x, convergence along any x-dependent bounded-gap, bounded-multiplicity sample with bounded separate integer slot shifts forces full convergence to λ_x. We next establish within-system spatial transfer across growing cubes of shifts by any nonempty proper sublist of k - r maps: for almost every start, small empirical errors for the remaining r slots force small full-list errors outside a vanishing fraction of shifts whenever averaging lengths diverge in density with vanishing mean relative adjacent variation, simultaneously over all subintervals of any fixed positive relative length and without assuming a universal shorter pointwise theorem (giving an unconditional r = 2, k = 3 consequence via the commuting-pair theorem). For general length profiles growing in density, a Coin-Flip Partition Density argument shows that the sharp limiting error for abstract arrays satisfying the local scale estimate equals b(c_lab) = sup_Π Pr_Π(F = 0), where Π ranges over stationary local limits of the dyadic scale partition c_lab and F is the almost-sure cube frequency of the origin's class, and transfers b(c_lab) as an upper bound to empirical laws (including arbitrary alternation between...",
       "category": "Mathematics",
       "discipline": "Mathematics",
-      "latest_version": "MV1",
-      "version_count": 1,
+      "latest_version": "MV2",
+      "version_count": 2,
       "first_date": "2027-01-02T00:43:21Z",
-      "latest_date": "2027-01-02T00:43:21Z",
+      "latest_date": "2027-01-02T02:00:29Z",
       "published_date": "2027-01-02",
-      "pdf_url": "https://mathpreprints.org/KGVTX.LKNQD/v1.pdf",
+      "pdf_url": "https://mathpreprints.org/KGVTX.LKNQD/v2.pdf",
       "versions": [
+        {
+          "orig_version": "v2",
+          "version": "MV2",
+          "earliest_utc": "2027-01-02 02:00 UTC",
+          "earliest_utc_iso": "2027-01-02T02:00:29Z",
+          "earliest_source": "GitHub",
+          "date": "2027-01-02",
+          "pdf_url": "https://mathpreprints.org/KGVTX.LKNQD/v2.pdf",
+          "lean4": false,
+          "lean4_status": "none",
+          "lean4_url": "",
+          "note": "",
+          "zenodo_record_id": "25886801",
+          "zenodo_url": "https://zenodo.org/records/25886801",
+          "github_tag": "v2",
+          "github_tag_url": "https://github.com/david44hello/paper_common_exceptional_set_subsequential_limits/tree/v2",
+          "hexagon_status": "NONE",
+          "palomar_id": "",
+          "platforms": {
+            "mathfolio": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://mathpreprints.org/KGVTX.LKNQD/mv2/",
+              "utc": "2027-01-02 02:04 UTC",
+              "has_pdf": true
+            },
+            "github": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://github.com/david44hello/paper_common_exceptional_set_subsequential_limits/tree/v2",
+              "tag": "v2",
+              "utc": "2027-01-02 02:00 UTC"
+            },
+            "zenodo": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://zenodo.org/records/25886801",
+              "record_id": "25886801",
+              "doi": "10.5281/zenodo.25886801",
+              "version": "v2",
+              "utc": "2027-01-02 02:04 UTC"
+            },
+            "hexagon": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "version": "",
+              "utc": ""
+            },
+            "palomar": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "utc": ""
+            }
+          },
+          "version_slug": "mv2",
+          "authors": [
+            {
+              "name": "Dave Goel",
+              "orcid": "0009-0008-7568-1943",
+              "handle": "davegoel"
+            }
+          ],
+          "pdf_sha256": "82a15c3fb37c720017ec79d40ce51ad73f6e3e3381522dcafaf25a68ef95f680",
+          "pdf_bytes": 553469,
+          "proofs": {
+            "has_proofs": true,
+            "sha256sums_url": "https://mathpreprints.org/KGVTX.LKNQD/proofs/v2/SHA256SUMS.txt",
+            "tsr_url": "https://mathpreprints.org/KGVTX.LKNQD/proofs/v2/common_exceptional_set_subsequential_limits_v2.pdf.tsr",
+            "tsr_sums_url": "https://mathpreprints.org/KGVTX.LKNQD/proofs/v2/SHA256SUMS.txt.tsr",
+            "ots_url": "https://mathpreprints.org/KGVTX.LKNQD/proofs/v2/common_exceptional_set_subsequential_limits_v2.pdf.ots",
+            "ots_sums_url": "https://mathpreprints.org/KGVTX.LKNQD/proofs/v2/SHA256SUMS.txt.ots",
+            "proof_doc_url": "https://mathpreprints.org/KGVTX.LKNQD/proofs/v2/TIMESTAMP_PROOF.md",
+            "github_timestamps_url": "https://github.com/david44hello/paper_common_exceptional_set_subsequential_limits/tree/main/timestamps/v2",
+            "files": [
+              "SHA256SUMS.txt",
+              "SHA256SUMS.txt.ots",
+              "SHA256SUMS.txt.tsr",
+              "TIMESTAMP_PROOF.md",
+              "TIMESTAMP_PROOF.txt",
+              "common_exceptional_set_subsequential_limits_v2.pdf.ots",
+              "common_exceptional_set_subsequential_limits_v2.pdf.tsr"
+            ]
+          }
+        },
         {
           "orig_version": "v1",
           "version": "MV1",
@@ -1474,24 +1727,24 @@
       ],
       "mirrors": {
         "master": {
-          "version": "MV1",
+          "version": "MV2",
           "url": "https://mathfolio.org/KGVTX.LKNQD",
           "status": "Master",
-          "pdf_url": "https://mathpreprints.org/KGVTX.LKNQD/v1.pdf"
+          "pdf_url": "https://mathpreprints.org/KGVTX.LKNQD/v2.pdf"
         },
         "zenodo": {
-          "version": "MV1",
+          "version": "MV2",
           "doi": "10.5281/zenodo.25885247",
-          "record_id": "25885248",
+          "record_id": "25886801",
           "url": "https://doi.org/10.5281/zenodo.25885247",
-          "status": "Live (MV1)"
+          "status": "Live (MV2)"
         },
         "github": {
           "repo": "david44hello/paper_common_exceptional_set_subsequential_limits",
-          "version": "MV1",
-          "tag": "v1",
+          "version": "MV2",
+          "tag": "v2",
           "url": "https://github.com/david44hello/paper_common_exceptional_set_subsequential_limits",
-          "status": "Live (MV1)"
+          "status": "Live (MV2)"
         },
         "hexagon": {
           "id": "",
