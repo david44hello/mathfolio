@@ -1,7 +1,7 @@
 {
   "site_name": "MathPreprints",
   "domain": "mathpreprints.org",
-  "generated_utc": "2027-01-02T04:35:54Z",
+  "generated_utc": "2027-01-02T04:38:54Z",
   "users": [
     {
       "username": "davegoel",
@@ -4598,7 +4598,23 @@
           "pdf_sha256": "032b6f7e2b944d4960918c5a0a3cd61d62f966b6567d8930513d42a149537c2d",
           "pdf_bytes": 944634,
           "proofs": {
-            "has_proofs": false
+            "has_proofs": true,
+            "sha256sums_url": "https://mathpreprints.org/ZBDXQ.WFVNP/proofs/v2/SHA256SUMS.txt",
+            "tsr_url": "https://mathpreprints.org/ZBDXQ.WFVNP/proofs/v2/carlsson_const_deg_large_p_v2.pdf.tsr",
+            "tsr_sums_url": "https://mathpreprints.org/ZBDXQ.WFVNP/proofs/v2/SHA256SUMS.txt.tsr",
+            "ots_url": "https://mathpreprints.org/ZBDXQ.WFVNP/proofs/v2/carlsson_const_deg_large_p_v2.pdf.ots",
+            "ots_sums_url": "https://mathpreprints.org/ZBDXQ.WFVNP/proofs/v2/SHA256SUMS.txt.ots",
+            "proof_doc_url": "https://mathpreprints.org/ZBDXQ.WFVNP/proofs/v2/TIMESTAMP_PROOF.md",
+            "github_timestamps_url": "https://github.com/david44hello/paper_carlsson_const_deg_large_p/tree/main/timestamps/v2",
+            "files": [
+              "SHA256SUMS.txt",
+              "SHA256SUMS.txt.ots",
+              "SHA256SUMS.txt.tsr",
+              "TIMESTAMP_PROOF.md",
+              "TIMESTAMP_PROOF.txt",
+              "carlsson_const_deg_large_p_v2.pdf.ots",
+              "carlsson_const_deg_large_p_v2.pdf.tsr"
+            ]
           }
         },
         {
@@ -4608,7 +4624,7 @@
           "earliest_utc_iso": "2027-01-01T15:12:21Z",
           "earliest_source": "GitHub",
           "date": "2027-01-01",
-          "pdf_url": "https://mathpreprints.org/ZBDXQ.WFVNP/v1.pdf",
+          "pdf_url": "https://zenodo.org/records/25869366/files/carlsson_const_deg_large_p_v1.pdf",
           "lean4": false,
           "lean4_status": "none",
           "lean4_url": "",
