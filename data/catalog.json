@@ -1,7 +1,7 @@
 {
   "site_name": "MathPreprints",
   "domain": "mathpreprints.org",
-  "generated_utc": "2027-01-02T00:50:20Z",
+  "generated_utc": "2027-01-02T00:52:31Z",
   "users": [
     {
       "username": "davegoel",
@@ -9,7 +9,7 @@
       "orcid": "0009-0008-7568-1943",
       "affiliation": "Independent",
       "hosting_mode": "hosted",
-      "paper_count": 776,
+      "paper_count": 777,
       "profile_path": "/u/davegoel/",
       "scholar_url": "https://scholar.google.com/citations?user=9O2t-MoAAAAJ",
       "arxiv_url": "https://arxiv.org/a/goel_d_2.html",
@@ -37,8 +37,173 @@
       "external_works": []
     }
   ],
-  "paper_count": 776,
+  "paper_count": 777,
   "papers": [
+    {
+      "master_id": "LHCZZ.TCBJD",
+      "user": "davegoel",
+      "lifecycle_state": "ACTIVE",
+      "author": "Dave Goel",
+      "authors": [
+        {
+          "name": "Dave Goel",
+          "orcid": "0009-0008-7568-1943",
+          "handle": "davegoel"
+        }
+      ],
+      "orcid": "0009-0008-7568-1943",
+      "title": "Halperin's (1985) Toral Rank and Carlsson's (1986) Rank Conjectures Hold in New Nilpotent, Metabelian, and Odd-Prime Aspherical Regimes",
+      "abstract": "We establish new families of cases of both Carlsson's (1986) rank conjecture for free elementary abelian group actions on connected nonempty finite aspherical CW complexes and Halperin's (1985) / Deninger–Singhof's (1988) toral rank conjecture for finite-dimensional nilpotent Lie algebras. On the Lie algebra side, writing $b(L)$ for the total Chevalley–Eilenberg cohomology dimension of a finite-dimensional nilpotent Lie algebra $L$ with center $Z(L)$ and central quotient $H=L/Z(L)$, we prove in characteristic zero or greater than three the toral rank bound $b(L)\\ge 2^{\\dim Z(L)}$ without any restriction on dimension or nilpotency class whenever $[L,L]$ is abelian and the second lower central layer $\\gamma_2 H/\\gamma_3 H$ is one-dimensional; the proof of this theorem includes a computer-assisted finite verification in exact integer and rational arithmetic, specified completely in Section 9. Over a field of characteristic zero or greater than three, we also prove $b(L)\\ge 2^{\\dim Z(L)}$ in nilpotency class at most four whenever $\\dim H\\le 36$, $\\dim[H,H]\\le 12$ (or $\\le 18$ when $[L,L]$ is abelian), or $\\dim(\\gamma_2 H/\\gamma_3 H)\\le 4$; in arbitrary nilpotency class whenever $\\dim H\\le 8$ or $\\dim[H,H]\\le 4$, as well as whenever $\\dim H$ exceeds an explicit linear threshold in $\\dim[H,H]$ at fixed class (which holds in characteristic zero or any odd characteristic); and for metabelian nilpotent Lie algebras of arbitrary class whenever $\\dim[H,H]\\ge 512^{e+1}$, where $e=\\dim(\\gamma_2 H/\\gamma_3 H)\\ge 1$. On the topological side, for any odd prime $p$ and any connected nonempty aspherical finite free $(\\mathbb{Z}/p)^r$-CW complex $Y$ with Hirsch length $N$ and total ordinary mod-$p$ Betti number $b_p(Y)$, we prove the Carlsson bound $b_p(Y)\\ge 2^r$: (i) at every odd prime $p$ when $\\pi_1(Y)$ is nilpotent of class at most two or is a semidirect product of a finite-rank free abelian group by an infinite cyclic group (including torus mapping tori); (ii) in nilpotency class at most three with the explicit gain $b_p(Y)\\ge 2^r(9/8)^{(N-r)/4}$ for $p\\ge 7$ and $2(N-r)+3<p$; (iii) in nilpotency class at most four for $p>112$ and $N-r\\le 36$; (iv) for arbitrary-class...",
+      "category": "Mathematics",
+      "discipline": "Mathematics",
+      "latest_version": "MV1",
+      "version_count": 1,
+      "first_date": "2027-01-02T00:47:35Z",
+      "latest_date": "2027-01-02T00:47:35Z",
+      "published_date": "2027-01-02",
+      "pdf_url": "https://mathpreprints.org/LHCZZ.TCBJD/v1.pdf",
+      "versions": [
+        {
+          "orig_version": "v1",
+          "version": "MV1",
+          "earliest_utc": "2027-01-02 00:47 UTC",
+          "earliest_utc_iso": "2027-01-02T00:47:35Z",
+          "earliest_source": "GitHub",
+          "date": "2027-01-02",
+          "pdf_url": "https://mathpreprints.org/LHCZZ.TCBJD/v1.pdf",
+          "lean4": false,
+          "lean4_status": "none",
+          "lean4_url": "",
+          "note": "",
+          "zenodo_record_id": "25884610",
+          "zenodo_url": "https://zenodo.org/records/25884610",
+          "github_tag": "v1",
+          "github_tag_url": "https://github.com/david44hello/paper_carlsson_toral_rank_nilpotent_metabelian/tree/v1",
+          "hexagon_status": "NONE",
+          "palomar_id": "",
+          "platforms": {
+            "mathfolio": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://mathpreprints.org/LHCZZ.TCBJD/mv1/",
+              "utc": "2027-01-02 00:51 UTC",
+              "has_pdf": true
+            },
+            "github": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://github.com/david44hello/paper_carlsson_toral_rank_nilpotent_metabelian/tree/v1",
+              "tag": "v1",
+              "utc": "2027-01-02 00:47 UTC"
+            },
+            "zenodo": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://zenodo.org/records/25884610",
+              "record_id": "25884610",
+              "doi": "10.5281/zenodo.25884610",
+              "version": "v1",
+              "utc": "2027-01-02 00:51 UTC"
+            },
+            "hexagon": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "version": "",
+              "utc": ""
+            },
+            "palomar": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "utc": ""
+            }
+          },
+          "version_slug": "mv1",
+          "authors": [
+            {
+              "name": "Dave Goel",
+              "orcid": "0009-0008-7568-1943",
+              "handle": "davegoel"
+            }
+          ],
+          "pdf_sha256": "9cda8c97faba5a75d8b6c2f413f48f603438965641c3f55a62755a4bb756127a",
+          "pdf_bytes": 1232169,
+          "proofs": {
+            "has_proofs": true,
+            "sha256sums_url": "https://mathpreprints.org/LHCZZ.TCBJD/proofs/v1/SHA256SUMS.txt",
+            "tsr_url": "https://mathpreprints.org/LHCZZ.TCBJD/proofs/v1/carlsson_toral_rank_nilpotent_metabelian_v1.pdf.tsr",
+            "tsr_sums_url": "https://mathpreprints.org/LHCZZ.TCBJD/proofs/v1/SHA256SUMS.txt.tsr",
+            "ots_url": "https://mathpreprints.org/LHCZZ.TCBJD/proofs/v1/carlsson_toral_rank_nilpotent_metabelian_v1.pdf.ots",
+            "ots_sums_url": "https://mathpreprints.org/LHCZZ.TCBJD/proofs/v1/SHA256SUMS.txt.ots",
+            "proof_doc_url": "https://mathpreprints.org/LHCZZ.TCBJD/proofs/v1/TIMESTAMP_PROOF.md",
+            "github_timestamps_url": "https://github.com/david44hello/paper_carlsson_toral_rank_nilpotent_metabelian/tree/main/timestamps/v1",
+            "files": [
+              "SHA256SUMS.txt",
+              "SHA256SUMS.txt.ots",
+              "SHA256SUMS.txt.tsr",
+              "TIMESTAMP_PROOF.md",
+              "TIMESTAMP_PROOF.txt",
+              "carlsson_toral_rank_nilpotent_metabelian_v1.pdf.ots",
+              "carlsson_toral_rank_nilpotent_metabelian_v1.pdf.tsr"
+            ]
+          }
+        }
+      ],
+      "mirrors": {
+        "master": {
+          "version": "MV1",
+          "url": "https://mathfolio.org/LHCZZ.TCBJD",
+          "status": "Master",
+          "pdf_url": "https://mathpreprints.org/LHCZZ.TCBJD/v1.pdf"
+        },
+        "zenodo": {
+          "version": "MV1",
+          "doi": "10.5281/zenodo.25884609",
+          "record_id": "25884610",
+          "url": "https://doi.org/10.5281/zenodo.25884609",
+          "status": "Live (MV1)"
+        },
+        "github": {
+          "repo": "david44hello/paper_carlsson_toral_rank_nilpotent_metabelian",
+          "version": "MV1",
+          "tag": "v1",
+          "url": "https://github.com/david44hello/paper_carlsson_toral_rank_nilpotent_metabelian",
+          "status": "Live (MV1)"
+        },
+        "hexagon": {
+          "id": "",
+          "version": "",
+          "url": "",
+          "status": "Not on Hexagon"
+        },
+        "palomar": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "arxiv": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "lean4": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "summary": "",
+          "url": ""
+        },
+        "lean": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "url": ""
+        }
+      }
+    },
     {
       "master_id": "KGVTX.LKNQD",
       "user": "davegoel",
