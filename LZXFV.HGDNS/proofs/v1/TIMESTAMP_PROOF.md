@@ -9,7 +9,7 @@ Only 32-byte SHA-256 hashes left the author's workstation to obtain these proofs
 - **Proof Package Generated:** `2027-01-02 04:31:19 UTC`
 - **Manifest (`SHA256SUMS.txt`) SHA-256:** `d1426df51349567aab85f61f11536d762d377c825cc5d294eddf85f92f47198a`
 - **RFC 3161 Trusted Timestamp (Instant UTC):** **VERIFIED — 2027-01-02 04:31:09 UTC** (signed by DigiCert, serial `0x27680870478633AF0CE7FA65DEF4649B`; verified locally with OpenSSL against system CA root bundle)
-- **OpenTimestamps (Bitcoin Blockchain):** **Pending Bitcoin confirmation — submitted 2027-01-02 04:31 UTC** (4 public Bitcoin calendar(s) committed; Bitcoin block inclusion typically completes in 1–2 hours; not yet Bitcoin-confirmed)
+- **OpenTimestamps (Bitcoin Blockchain):** **Confirmed in Bitcoin block #982715 at 2027-01-02 05:07:09 UTC** (block hash `00000000000000000000cb52a64790e0504eb530558b7a2b77b10bc6c2e13d03`; cryptographically verified merkle root)
 
 ## Certified Files & Exact SHA-256 Fingerprints
 | File | Size (bytes) | SHA-256 |
@@ -21,8 +21,8 @@ Only 32-byte SHA-256 hashes left the author's workstation to obtain these proofs
 ## Cryptographic Proof Files in This Folder
 - **RFC 3161 (`.tsr`):** `SHA256SUMS.txt.tsr` certifies `SHA256SUMS.txt` (SHA-256 `d1426df51349567aab85f61f11536d762d377c825cc5d294eddf85f92f47198a`) at **`2027-01-02 04:31:09 UTC`** via DigiCert (`http://timestamp.digicert.com`), status: **VERIFIED**.
 - **RFC 3161 (`.tsr`):** `commutator_entropy_ergodic_averages_v1.pdf.tsr` certifies `commutator_entropy_ergodic_averages_v1.pdf` (SHA-256 `8e5c7e4be55cd73ae04e34b6b3f57cd615cdeb7553ba1218601e6f29b06268ea`) at **`2027-01-02 04:31:09 UTC`** via DigiCert (`http://timestamp.digicert.com`), status: **VERIFIED**.
-- **OpenTimestamps (`.ots`):** `SHA256SUMS.txt.ots` certifies `SHA256SUMS.txt` (SHA-256 `d1426df51349567aab85f61f11536d762d377c825cc5d294eddf85f92f47198a`) — **Pending Bitcoin confirmation — submitted 2027-01-02 04:31 UTC** (calendars: `https://alice.btc.calendar.opentimestamps.org`, `https://bob.btc.calendar.opentimestamps.org`, `https://btc.calendar.catallaxy.com`, `https://finney.calendar.eternitywall.com`).
-- **OpenTimestamps (`.ots`):** `commutator_entropy_ergodic_averages_v1.pdf.ots` certifies `commutator_entropy_ergodic_averages_v1.pdf` (SHA-256 `8e5c7e4be55cd73ae04e34b6b3f57cd615cdeb7553ba1218601e6f29b06268ea`) — **Pending Bitcoin confirmation — submitted 2027-01-02 04:31 UTC** (calendars: `https://alice.btc.calendar.opentimestamps.org`, `https://bob.btc.calendar.opentimestamps.org`, `https://btc.calendar.catallaxy.com`, `https://finney.calendar.eternitywall.com`).
+- **OpenTimestamps (`.ots`):** `SHA256SUMS.txt.ots` certifies `SHA256SUMS.txt` (SHA-256 `d1426df51349567aab85f61f11536d762d377c825cc5d294eddf85f92f47198a`) — **Confirmed in Bitcoin block #982715 at `2027-01-02 05:07:09 UTC`** (block `00000000000000000000cb52a64790e0504eb530558b7a2b77b10bc6c2e13d03`).
+- **OpenTimestamps (`.ots`):** `commutator_entropy_ergodic_averages_v1.pdf.ots` certifies `commutator_entropy_ergodic_averages_v1.pdf` (SHA-256 `8e5c7e4be55cd73ae04e34b6b3f57cd615cdeb7553ba1218601e6f29b06268ea`) — **Confirmed in Bitcoin block #982715 at `2027-01-02 05:07:09 UTC`** (block `00000000000000000000cb52a64790e0504eb530558b7a2b77b10bc6c2e13d03`).
 
 ## Public Links & Third-Party Web Archives
 - **Zenodo:** https://doi.org/10.5281/zenodo.25888552
