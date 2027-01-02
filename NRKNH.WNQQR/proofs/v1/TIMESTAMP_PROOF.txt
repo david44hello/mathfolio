@@ -11,7 +11,7 @@ Timestamp Status at a Glance
 - Proof Package Generated: 2027-01-02 09:05:14 UTC
 - Manifest (SHA256SUMS.txt) SHA-256: 6a912f904113da2ae094fbd9f197065ad036eb8ac79435f73d6b394af033fa46
 - RFC 3161 Trusted Timestamp (Instant UTC): VERIFIED — 2027-01-02 09:05:08 UTC (signed by DigiCert, serial 0xB394A87C16B08A302570B37EDDB6360C; verified locally with OpenSSL against system CA root bundle)
-- OpenTimestamps (Bitcoin Blockchain): Pending Bitcoin confirmation — submitted 2027-01-02 09:05 UTC (4 public Bitcoin calendar(s) committed; Bitcoin block inclusion typically completes in 1–2 hours; not yet Bitcoin-confirmed)
+- OpenTimestamps (Bitcoin Blockchain): Confirmed in Bitcoin block #982748 at 2027-01-02 09:22:11 UTC (block hash 00000000000000000000267b6043f025a0e3ad45354fcba2eb754b1e789d24f1; cryptographically verified merkle root)
 
 Certified Files & Exact SHA-256 Fingerprints
 --------------------------------------------
@@ -24,8 +24,8 @@ Cryptographic Proof Files in This Folder
 ----------------------------------------
 - RFC 3161 (.tsr): SHA256SUMS.txt.tsr certifies SHA256SUMS.txt (SHA-256 6a912f904113da2ae094fbd9f197065ad036eb8ac79435f73d6b394af033fa46) at 2027-01-02 09:05:08 UTC via DigiCert (http://timestamp.digicert.com), status: VERIFIED.
 - RFC 3161 (.tsr): billiard_ray_energy_slow_approach_v1.pdf.tsr certifies billiard_ray_energy_slow_approach_v1.pdf (SHA-256 5829c6821ef6dbc6f8149bc918c030c8c715aa28f655284cdfc167b000bcc33f) at 2027-01-02 09:05:08 UTC via DigiCert (http://timestamp.digicert.com), status: VERIFIED.
-- OpenTimestamps (.ots): SHA256SUMS.txt.ots certifies SHA256SUMS.txt (SHA-256 6a912f904113da2ae094fbd9f197065ad036eb8ac79435f73d6b394af033fa46) — Pending Bitcoin confirmation — submitted 2027-01-02 09:05 UTC (calendars: https://alice.btc.calendar.opentimestamps.org, https://bob.btc.calendar.opentimestamps.org, https://btc.calendar.catallaxy.com, https://finney.calendar.eternitywall.com).
-- OpenTimestamps (.ots): billiard_ray_energy_slow_approach_v1.pdf.ots certifies billiard_ray_energy_slow_approach_v1.pdf (SHA-256 5829c6821ef6dbc6f8149bc918c030c8c715aa28f655284cdfc167b000bcc33f) — Pending Bitcoin confirmation — submitted 2027-01-02 09:05 UTC (calendars: https://alice.btc.calendar.opentimestamps.org, https://bob.btc.calendar.opentimestamps.org, https://btc.calendar.catallaxy.com, https://finney.calendar.eternitywall.com).
+- OpenTimestamps (.ots): SHA256SUMS.txt.ots certifies SHA256SUMS.txt (SHA-256 6a912f904113da2ae094fbd9f197065ad036eb8ac79435f73d6b394af033fa46) — Confirmed in Bitcoin block #982748 at 2027-01-02 09:22:11 UTC (block 00000000000000000000267b6043f025a0e3ad45354fcba2eb754b1e789d24f1).
+- OpenTimestamps (.ots): billiard_ray_energy_slow_approach_v1.pdf.ots certifies billiard_ray_energy_slow_approach_v1.pdf (SHA-256 5829c6821ef6dbc6f8149bc918c030c8c715aa28f655284cdfc167b000bcc33f) — Confirmed in Bitcoin block #982748 at 2027-01-02 09:22:11 UTC (block 00000000000000000000267b6043f025a0e3ad45354fcba2eb754b1e789d24f1).
 
 Public Links & Third-Party Web Archives
 ---------------------------------------

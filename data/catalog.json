@@ -1,7 +1,7 @@
 {
   "site_name": "MathPreprints",
   "domain": "mathpreprints.org",
-  "generated_utc": "2027-01-02T10:28:50Z",
+  "generated_utc": "2027-01-02T10:59:12Z",
   "users": [
     {
       "username": "davegoel",
@@ -9,7 +9,7 @@
       "orcid": "0009-0008-7568-1943",
       "affiliation": "Independent",
       "hosting_mode": "hosted",
-      "paper_count": 802,
+      "paper_count": 803,
       "profile_path": "/u/davegoel/",
       "scholar_url": "https://scholar.google.com/citations?user=9O2t-MoAAAAJ",
       "arxiv_url": "https://arxiv.org/a/goel_d_2.html",
@@ -37,8 +37,173 @@
       "external_works": []
     }
   ],
-  "paper_count": 802,
+  "paper_count": 803,
   "papers": [
+    {
+      "master_id": "CKXDG.SHMRM",
+      "user": "davegoel",
+      "lifecycle_state": "ACTIVE",
+      "author": "Dave Goel",
+      "authors": [
+        {
+          "name": "Dave Goel",
+          "orcid": "0009-0008-7568-1943",
+          "handle": "davegoel"
+        }
+      ],
+      "orcid": "0009-0008-7568-1943",
+      "title": "Detailed-Balance Quantum Markov Semigroups and Multiparameter Ergodic Averages Converge Almost Uniformly on Type III von Neumann Algebras",
+      "abstract": "We introduce modular KMS peeling, a self-contained framework for non-tracial pointwise ergodic theory on arbitrary $\\sigma$-finite Type $\\mathrm{III}$ von Neumann algebras $(\\mathcal{M},\\varphi)$ equipped with a faithful normal state $\\varphi$, operating directly inside the GNS Hilbert space without traces, Kaplansky projection subadditivity, Tomita–Takesaki modular theory, Rota dilation, or Haagerup–Kosaki $L^p$ interpolation. First, simultaneous commutant-order optimization on $[0,\\mathbf{1}]_{\\mathcal{M}'}$ with countable static operator-majorant slots yields the simultaneous non-tracial Goldstein–Yeadon weak-$(1,1)$ maximal inequality with exact constant $4$ for arbitrary normal positive $\\varphi$-subpreserving contractions (discrete or continuous-time, without modular-commutation, hyperfiniteness, or separability hypotheses); for $\\varphi$-preserving normal UCP maps and semigroups, pairing this with uniformly bounded Cesàro coboundaries gives a unique $\\varphi$-preserving normal UCP ergodic projection $E_\\Phi$ and two-sided almost uniform (a.u.) convergence $M_N^\\Phi(x)\\to E_\\Phi(x)$ for every $x\\in\\mathcal{M}$. Second, simultaneous dyadic-layer commutant-order peeling yields $d$-parameter non-tracial maximal inequalities and unrestricted ($\\min_j N_j\\to\\infty$) two-sided a.u. convergence $M_{N_d}^{\\Phi_d}\\cdots M_{N_1}^{\\Phi_1}(x)\\to E_{\\Phi_d}\\cdots E_{\\Phi_1}(x)$ without commutativity. Third, we derive the KMS inner product and its positivity directly from the KMS strip axiom and show that detailed balance (GNS-symmetry) implies KMS-symmetry and modular commutation; via continuous-time $k$-fold multiplicative boxcar peeling and operator AM–GM majorants, we prove for every strongly continuous detailed-balance quantum Markov semigroup $(T_t)_{t\\ge 0}$: dilation-free non-tracial Stein maximal inequalities ($1<p<\\infty$ bilateral, $p=2$ two-sided) and global/local two-sided a.u. convergence; $2$-variation transfer majorants for $T_t(x)-M_t^T(x)$ below Lépingle's $q>2$ threshold, together with direct $2$-variation majorants on $t\\ge 1$ and quantitative exponential two-sided a.u. rates under a GNS spectral gap $\\gamma>0$; and two-sided a.u. convergence (in...",
+      "category": "Mathematics",
+      "discipline": "Mathematics",
+      "latest_version": "MV1",
+      "version_count": 1,
+      "first_date": "2027-01-02T10:19:57Z",
+      "latest_date": "2027-01-02T10:19:57Z",
+      "published_date": "2027-01-02",
+      "pdf_url": "https://mathpreprints.org/CKXDG.SHMRM/v1.pdf",
+      "versions": [
+        {
+          "orig_version": "v1",
+          "version": "MV1",
+          "earliest_utc": "2027-01-02 10:19 UTC",
+          "earliest_utc_iso": "2027-01-02T10:19:57Z",
+          "earliest_source": "GitHub",
+          "date": "2027-01-02",
+          "pdf_url": "https://mathpreprints.org/CKXDG.SHMRM/v1.pdf",
+          "lean4": false,
+          "lean4_status": "none",
+          "lean4_url": "",
+          "note": "",
+          "zenodo_record_id": "25894985",
+          "zenodo_url": "https://zenodo.org/records/25894985",
+          "github_tag": "v1",
+          "github_tag_url": "https://github.com/david44hello/paper_modular_kms_peeling/tree/v1",
+          "hexagon_status": "NONE",
+          "palomar_id": "",
+          "platforms": {
+            "mathfolio": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://mathpreprints.org/CKXDG.SHMRM/mv1/",
+              "utc": "2027-01-02 10:58 UTC",
+              "has_pdf": true
+            },
+            "github": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://github.com/david44hello/paper_modular_kms_peeling/tree/v1",
+              "tag": "v1",
+              "utc": "2027-01-02 10:19 UTC"
+            },
+            "zenodo": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://zenodo.org/records/25894985",
+              "record_id": "25894985",
+              "doi": "10.5281/zenodo.25894985",
+              "version": "v1",
+              "utc": "2027-01-02 10:45 UTC"
+            },
+            "hexagon": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "version": "",
+              "utc": ""
+            },
+            "palomar": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "utc": ""
+            }
+          },
+          "version_slug": "mv1",
+          "authors": [
+            {
+              "name": "Dave Goel",
+              "orcid": "0009-0008-7568-1943",
+              "handle": "davegoel"
+            }
+          ],
+          "pdf_sha256": "433a8218c0016fcc133a966c86acd6b7dc2f97adec1cfecea6d526564234da16",
+          "pdf_bytes": 665721,
+          "proofs": {
+            "has_proofs": true,
+            "sha256sums_url": "https://mathpreprints.org/CKXDG.SHMRM/proofs/v1/SHA256SUMS.txt",
+            "tsr_url": "https://mathpreprints.org/CKXDG.SHMRM/proofs/v1/modular_kms_peeling_v1.pdf.tsr",
+            "tsr_sums_url": "https://mathpreprints.org/CKXDG.SHMRM/proofs/v1/SHA256SUMS.txt.tsr",
+            "ots_url": "https://mathpreprints.org/CKXDG.SHMRM/proofs/v1/modular_kms_peeling_v1.pdf.ots",
+            "ots_sums_url": "https://mathpreprints.org/CKXDG.SHMRM/proofs/v1/SHA256SUMS.txt.ots",
+            "proof_doc_url": "https://mathpreprints.org/CKXDG.SHMRM/proofs/v1/TIMESTAMP_PROOF.md",
+            "github_timestamps_url": "https://github.com/david44hello/paper_modular_kms_peeling/tree/main/timestamps/v1",
+            "files": [
+              "SHA256SUMS.txt",
+              "SHA256SUMS.txt.ots",
+              "SHA256SUMS.txt.tsr",
+              "TIMESTAMP_PROOF.md",
+              "TIMESTAMP_PROOF.txt",
+              "modular_kms_peeling_v1.pdf.ots",
+              "modular_kms_peeling_v1.pdf.tsr"
+            ]
+          }
+        }
+      ],
+      "mirrors": {
+        "master": {
+          "version": "MV1",
+          "url": "https://mathfolio.org/CKXDG.SHMRM",
+          "status": "Master",
+          "pdf_url": "https://mathpreprints.org/CKXDG.SHMRM/v1.pdf"
+        },
+        "zenodo": {
+          "version": "MV1",
+          "doi": "10.5281/zenodo.25894984",
+          "record_id": "25894985",
+          "url": "https://doi.org/10.5281/zenodo.25894984",
+          "status": "Live (MV1)"
+        },
+        "github": {
+          "repo": "david44hello/paper_modular_kms_peeling",
+          "version": "MV1",
+          "tag": "v1",
+          "url": "https://github.com/david44hello/paper_modular_kms_peeling",
+          "status": "Live (MV1)"
+        },
+        "hexagon": {
+          "id": "",
+          "version": "",
+          "url": "",
+          "status": "Not on Hexagon"
+        },
+        "palomar": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "arxiv": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "lean4": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "summary": "",
+          "url": ""
+        },
+        "lean": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "url": ""
+        }
+      }
+    },
     {
       "master_id": "MLLXW.TCQQG",
       "user": "davegoel",
@@ -53,16 +218,104 @@
       ],
       "orcid": "0009-0008-7568-1943",
       "title": "At Every Odd Prime, Carlsson's (1986) Rank Conjecture Holds in Rank Three and Beyond Asphericity",
-      "abstract": "Let p be an odd prime, k = 𝔽_p, and E = (ℤ/p)^r. Let X be a nonempty connected finite free E-CW complex with free abelian fundamental group Γ = π_1 X ≅ ℤ^n. Set G = π_1(X/E), B = C_G(Γ) = L ⊕ T (an adapted splitting with Γ ⊆ L ≅ ℤ^n and T = tors(B)), t = dim_k(G/B), z = dim_k T, q = dim_k(Γ/pL) = n − r + t + z, let f be the largest rank of a finite subgroup of G, and let V_0 be the generalized trivial kB-summand of H*(X̃; k) when H*(X̃; k) is finite-dimensional. We prove Carlsson's (1986) rank bound b(X) = ∑_j dim_k H^j(X; k) ≥ 2^r across broad non-aspherical universal covers X̃, without assuming fibration structure: (i) for every odd p when X̃ is a mod-p sphere or V_0 is an exterior algebra on 2 or 3 odd-degree generators (arbitrary distinct or repeated degrees and arbitrary G- and L-actions); (ii) for arbitrarily many odd-degree exterior (or separated sphere) generators under degree-separation, regrouping, or < p-dimensional kF-splitting hypotheses with trivial L-action (plus a p = 3 adjacent-degree pair with generator degrees m_1 ≤ ⋯ ≤ m_d < m_1 + m_2, derived splitting, and endpoint multiplicity one), and for equal-degree exterior algebras in odd degree a ≥ 3 carrying c independent 2 × 2 shears (same < p splitting and either c = 1 with p ≥ 5, a ≥ 5, or nontrivial π_1(X)-action, or c ≤ a − 2 shears linearly independent on π_1(X)); (iii) without cup products, dim V_0 ≥ 2^f whenever dim V_0 ≤ 7 (or ≤ 8 at p = 3) or χ(V_0) ≠ 0, while for graded algebra factorizations V_0 ≅ A ⊗_k Λ(x_1, ..., x_d) (χ(A) ≠ 0) under degree separation we prove f ≤ d + v_p(χ(A)), yielding b(X) ≥ 2^r under explicit spacing and unipotent action bounds (including nontrivial L-actions with trivial π_1(X)-action, and nontrivial cyclic π_1(X)-actions on even-degree or gap-≥ 2 covers with χ(V_0) ≠ 0 when pL acts trivially, for high-action Loewy lengths ℓ_w^high satisfying ∑_w (ℓ_w^high − 1) ≤ p − 2 at p ≥ 5 or ℓ_w^high ≤ 2 at p ≥ 7); and (iv) with no cup-product or spacing hypothesis, whenever localized cellular homology of X̃ is finite-dimensional and the nilpotence-index sum of b_i − 1 over homology degrees is ≤ p for each high basis direction b_i (i > q) of an adapted basis of L, we...",
+      "abstract": "Let p be an odd prime, k = 𝔽ₚ, and E = (ℤ/p)ʳ. For a nonempty connected finite free E-CW complex X with Γ = π₁X, deck group G = π₁(X/E), maximum elementary abelian p-subgroup rank f in G, and finite-dimensional H*(X̃; k), we settle the rank-three algebraic Carlsson conjecture at every odd prime and prove Carlsson's (1986) rank bound b(X) = ∑ⱼ dimₖ Hʲ(X; k) ≥ 2ʳ across broad non-aspherical universal covers over both free abelian and non-abelian fundamental groups, without assuming equivariant fibration structure. Algebraically, every bounded finite free k(ℤ/p)ᶠ-complex with 0 < dimₖ H* ≤ 7 has f ≤ 2 (f ≤ 1 at dimension 4 with non-nested parities), yielding b(X) ≥ 2ʳ unconditionally for all nonempty finite free (ℤ/p)ʳ-CW complexes of rank r ≤ 3. For Γ ≅ ℤⁿ (B = C(G, Γ) = L ⊕ T, q = n − r + t + z, generalized trivial kB-summand V₀), we prove b(X) ≥ 2ʳ: (i) at every odd p for spherical X̃ and 2- or 3-generator odd exterior V₀ (arbitrary degrees/actions), and for arbitrarily many exterior or mixed even/odd block-tail sphere generators under separation, regrouping, <p-dimensional kF-splitting, p = 3 adjacent-pair, or homotopy-pushout Frobenius self-duality hypotheses (removing m(k₀+1) from the additive gap to give m(k₀+2) > max(m(k₀+1), 2s(k₀))); (ii) for arbitrary-rank nontrivial π₁(X)-actions (Nocc ≥ 2ᶠ, Δ ≥ ν + 1 at p ≥ 5 or Δ ≥ ν + 2 at p = 3; arbitrary exponent when U = U(Γ)), including c ≤ a − 2 independent 2 × 2 shears in odd degree a ≥ 3, cyclic actions on χ(V₀) = 0 mixed covers, and rank-2 actions with arbitrary vₚ(χ(V₀)); and (iii) without cup products, via b(X) ≥ 2^(n−q) p^(q/(p−1)) under nilpotence-sum ≤ p, via f ≤ d + vₚ(χ(A)) for V₀ ≅ A ⊗ₖ Λ(x₁, …, x_d), and via a narrow-band Tate inequality giving dim V₀ ≥ 2ᶠ at every odd p and b(X) ≥ 2ʳ across explicit Betti ranges for (a − 1)-connected covers (#g(S³ × S⁴), g ≤ 104; #g(S⁴ × S⁵), g ≤ 1000), simply connected 6-manifolds / Calabi–Yau threefolds (b₂ ≤ 11 or 15 ≤ b₂ ≤ 17), and 2-connected 8-manifolds (b₃ ≤ 61 or 64 ≤ b₃ ≤ 93). Beyond abelian π₁X, universal minimal free kF-models, nilpotent p-unipotent splitting, the poly-ℤ bound r + (p − 2)t ≤ D + f, and maximal-rank central splitting yield b(X) ≥ 2ʳ for...",
       "category": "Mathematics",
       "discipline": "Mathematics",
-      "latest_version": "MV1",
-      "version_count": 1,
+      "latest_version": "MV2",
+      "version_count": 2,
       "first_date": "2027-01-02T10:00:31Z",
-      "latest_date": "2027-01-02T10:00:31Z",
+      "latest_date": "2027-01-02T10:30:31Z",
       "published_date": "2027-01-02",
-      "pdf_url": "https://mathpreprints.org/MLLXW.TCQQG/v1.pdf",
+      "pdf_url": "https://mathpreprints.org/MLLXW.TCQQG/v2.pdf",
       "versions": [
+        {
+          "orig_version": "v2",
+          "version": "MV2",
+          "earliest_utc": "2027-01-02 10:30 UTC",
+          "earliest_utc_iso": "2027-01-02T10:30:31Z",
+          "earliest_source": "GitHub",
+          "date": "2027-01-02",
+          "pdf_url": "https://mathpreprints.org/MLLXW.TCQQG/v2.pdf",
+          "lean4": false,
+          "lean4_status": "none",
+          "lean4_url": "",
+          "note": "",
+          "zenodo_record_id": "25895029",
+          "zenodo_url": "https://zenodo.org/records/25895029",
+          "github_tag": "v2",
+          "github_tag_url": "https://github.com/david44hello/paper_carlsson_rank_three_universal_covers/tree/v2",
+          "hexagon_status": "NONE",
+          "palomar_id": "",
+          "platforms": {
+            "mathfolio": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://mathpreprints.org/MLLXW.TCQQG/mv2/",
+              "utc": "2027-01-02 10:35 UTC",
+              "has_pdf": true
+            },
+            "github": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://github.com/david44hello/paper_carlsson_rank_three_universal_covers/tree/v2",
+              "tag": "v2",
+              "utc": "2027-01-02 10:30 UTC"
+            },
+            "zenodo": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://zenodo.org/records/25895029",
+              "record_id": "25895029",
+              "doi": "10.5281/zenodo.25895029",
+              "version": "v2",
+              "utc": "2027-01-02 10:35 UTC"
+            },
+            "hexagon": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "version": "",
+              "utc": ""
+            },
+            "palomar": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "utc": ""
+            }
+          },
+          "version_slug": "mv2",
+          "authors": [
+            {
+              "name": "Dave Goel",
+              "orcid": "0009-0008-7568-1943",
+              "handle": "davegoel"
+            }
+          ],
+          "pdf_sha256": "a05e664a8ba6020e8cb83a007a10d90975bc7675df8243ef2bb20cebfb891969",
+          "pdf_bytes": 1176201,
+          "proofs": {
+            "has_proofs": true,
+            "sha256sums_url": "https://mathpreprints.org/MLLXW.TCQQG/proofs/v2/SHA256SUMS.txt",
+            "tsr_url": "https://mathpreprints.org/MLLXW.TCQQG/proofs/v2/carlsson_universal_cover_v2.pdf.tsr",
+            "tsr_sums_url": "https://mathpreprints.org/MLLXW.TCQQG/proofs/v2/SHA256SUMS.txt.tsr",
+            "ots_url": "https://mathpreprints.org/MLLXW.TCQQG/proofs/v2/carlsson_universal_cover_v2.pdf.ots",
+            "ots_sums_url": "https://mathpreprints.org/MLLXW.TCQQG/proofs/v2/SHA256SUMS.txt.ots",
+            "proof_doc_url": "https://mathpreprints.org/MLLXW.TCQQG/proofs/v2/TIMESTAMP_PROOF.md",
+            "github_timestamps_url": "https://github.com/david44hello/paper_carlsson_rank_three_universal_covers/tree/main/timestamps/v2",
+            "files": [
+              "SHA256SUMS.txt",
+              "SHA256SUMS.txt.ots",
+              "SHA256SUMS.txt.tsr",
+              "TIMESTAMP_PROOF.md",
+              "TIMESTAMP_PROOF.txt",
+              "carlsson_universal_cover_v2.pdf.ots",
+              "carlsson_universal_cover_v2.pdf.tsr"
+            ]
+          }
+        },
         {
           "orig_version": "v1",
           "version": "MV1",
@@ -154,24 +407,24 @@
       ],
       "mirrors": {
         "master": {
-          "version": "MV1",
+          "version": "MV2",
           "url": "https://mathfolio.org/MLLXW.TCQQG",
           "status": "Master",
-          "pdf_url": "https://mathpreprints.org/MLLXW.TCQQG/v1.pdf"
+          "pdf_url": "https://mathpreprints.org/MLLXW.TCQQG/v2.pdf"
         },
         "zenodo": {
-          "version": "MV1",
+          "version": "MV2",
           "doi": "10.5281/zenodo.25894283",
-          "record_id": "25894284",
+          "record_id": "25895029",
           "url": "https://doi.org/10.5281/zenodo.25894283",
-          "status": "Live (MV1)"
+          "status": "Live (MV2)"
         },
         "github": {
           "repo": "david44hello/paper_carlsson_rank_three_universal_covers",
-          "version": "MV1",
-          "tag": "v1",
+          "version": "MV2",
+          "tag": "v2",
           "url": "https://github.com/david44hello/paper_carlsson_rank_three_universal_covers",
-          "status": "Live (MV1)"
+          "status": "Live (MV2)"
         },
         "hexagon": {
           "id": "",
@@ -15856,15 +16109,15 @@
           "earliest_source": "GitHub",
           "date": "2026-12-31",
           "pdf_url": "https://mathpreprints.org/FWQJD.DZXMN/v1.pdf",
-          "lean4": false,
-          "lean4_status": "none",
-          "lean4_url": "",
+          "lean4": true,
+          "lean4_status": "partial",
+          "lean4_url": "https://github.com/david44hello/paper_maxwell_entropic_relaxation_without_chaos/tree/main/lean",
           "note": "",
           "zenodo_record_id": "25835372",
           "zenodo_url": "https://zenodo.org/records/25835372",
           "github_tag": "v1",
           "github_tag_url": "https://github.com/david44hello/paper_maxwell_entropic_relaxation_without_chaos/tree/v1",
-          "hexagon_status": "NONE",
+          "hexagon_status": "QUEUED",
           "palomar_id": "",
           "platforms": {
             "mathfolio": {
@@ -15892,7 +16145,7 @@
             },
             "hexagon": {
               "present": false,
-              "status": "NONE",
+              "status": "QUEUED",
               "url": "",
               "id": "",
               "version": "",
@@ -15975,17 +16228,17 @@
           "status": ""
         },
         "lean4": {
-          "status": "NONE",
+          "status": "PARTIAL",
           "verified": false,
-          "label": "",
-          "summary": "",
-          "url": ""
+          "label": "Lean 4 (partial)",
+          "summary": "Partial Lean 4 companion (selected steps; see paper footnote)",
+          "url": "https://github.com/david44hello/paper_maxwell_entropic_relaxation_without_chaos/tree/main/lean"
         },
         "lean": {
-          "status": "NONE",
+          "status": "PARTIAL",
           "verified": false,
-          "label": "",
-          "url": ""
+          "label": "Partial Lean 4 companion (selected steps; see paper footnote)",
+          "url": "https://github.com/david44hello/paper_maxwell_entropic_relaxation_without_chaos/tree/main/lean"
         }
       }
     },
@@ -17847,15 +18100,15 @@
           "earliest_source": "GitHub",
           "date": "2027-01-01",
           "pdf_url": "https://mathpreprints.org/LSNFP.ZXJHZ/v2.pdf",
-          "lean4": false,
-          "lean4_status": "none",
-          "lean4_url": "",
+          "lean4": true,
+          "lean4_status": "partial",
+          "lean4_url": "https://github.com/david44hello/paper_list_edge_colouring_colour_supports/tree/main/lean",
           "note": "",
           "zenodo_record_id": "25862467",
           "zenodo_url": "https://zenodo.org/records/25862467",
           "github_tag": "v2",
           "github_tag_url": "https://github.com/david44hello/paper_list_edge_colouring_colour_supports/tree/v2",
-          "hexagon_status": "NONE",
+          "hexagon_status": "QUEUED",
           "palomar_id": "",
           "platforms": {
             "mathfolio": {
@@ -17883,7 +18136,7 @@
             },
             "hexagon": {
               "present": false,
-              "status": "NONE",
+              "status": "QUEUED",
               "url": "",
               "id": "",
               "version": "",
@@ -18054,17 +18307,17 @@
           "status": ""
         },
         "lean4": {
-          "status": "NONE",
+          "status": "PARTIAL",
           "verified": false,
-          "label": "",
-          "summary": "",
-          "url": ""
+          "label": "Lean 4 (partial)",
+          "summary": "Partial Lean 4 companion (selected steps; see paper footnote)",
+          "url": "https://github.com/david44hello/paper_list_edge_colouring_colour_supports/tree/main/lean"
         },
         "lean": {
-          "status": "NONE",
+          "status": "PARTIAL",
           "verified": false,
-          "label": "",
-          "url": ""
+          "label": "Partial Lean 4 companion (selected steps; see paper footnote)",
+          "url": "https://github.com/david44hello/paper_list_edge_colouring_colour_supports/tree/main/lean"
         }
       }
     },
@@ -65549,7 +65802,7 @@
           "zenodo_url": "https://zenodo.org/records/25679256",
           "github_tag": "v2",
           "github_tag_url": "https://github.com/david44hello/paper_superconductor_current_law/tree/v2",
-          "hexagon_status": "MODERATION",
+          "hexagon_status": "LIVE",
           "palomar_id": "",
           "platforms": {
             "mathfolio": {
@@ -65576,12 +65829,12 @@
               "utc": "2026-12-27 08:15 UTC"
             },
             "hexagon": {
-              "present": false,
-              "status": "MODERATION",
-              "url": "",
-              "id": "",
+              "present": true,
+              "status": "LIVE",
+              "url": "https://hexagonmath.org/2701.01466",
+              "id": "2701.01466",
               "version": "",
-              "utc": ""
+              "utc": "2027-01-02 06:44 UTC"
             },
             "palomar": {
               "present": false,
@@ -65732,10 +65985,10 @@
           "status": "Live (MV2)"
         },
         "hexagon": {
-          "id": "",
-          "version": "",
-          "url": "",
-          "status": "Not on Hexagon"
+          "id": "2701.01466",
+          "version": "MV2",
+          "url": "https://hexagonmath.org/2701.01466",
+          "status": "Live (MV2)"
         },
         "palomar": {
           "id": "",
