@@ -1,7 +1,7 @@
 {
   "site_name": "MathPreprints",
   "domain": "mathpreprints.org",
-  "generated_utc": "2027-01-02T00:35:41Z",
+  "generated_utc": "2027-01-02T00:46:08Z",
   "users": [
     {
       "username": "davegoel",
@@ -9,7 +9,7 @@
       "orcid": "0009-0008-7568-1943",
       "affiliation": "Independent",
       "hosting_mode": "hosted",
-      "paper_count": 774,
+      "paper_count": 775,
       "profile_path": "/u/davegoel/",
       "scholar_url": "https://scholar.google.com/citations?user=9O2t-MoAAAAJ",
       "arxiv_url": "https://arxiv.org/a/goel_d_2.html",
@@ -37,8 +37,173 @@
       "external_works": []
     }
   ],
-  "paper_count": 774,
+  "paper_count": 775,
   "papers": [
+    {
+      "master_id": "VWKQN.NTMVZ",
+      "user": "davegoel",
+      "lifecycle_state": "ACTIVE",
+      "author": "Dave Goel",
+      "authors": [
+        {
+          "name": "Dave Goel",
+          "orcid": "0009-0008-7568-1943",
+          "handle": "davegoel"
+        }
+      ],
+      "orcid": "0009-0008-7568-1943",
+      "title": "The List Edge Colouring Conjecture Holds Under Star-Omission and Vertex-Ban Criteria",
+      "abstract": "The list edge colouring conjecture asserts that every finite loopless multigraph admitting an ordinary proper $k$-edge colouring admits a proper edge colouring from arbitrary fixed lists of at least $k$ colours per edge. We prove sufficient conditions when colours are omitted on parts of vertex stars or forbidden at vertices from a common palette, together with a matroid missing-colour theorem and odd-cycle preference criteria. First, on finite simple $k$-edge-colourable graphs with arbitrary lists of size at least $k$, the lists suffice whenever $k+1$ distinct colours each have all edges omitting them incident to one vertex (varying with the colour), with all other colours unrestricted. In the announced-absence model on loopless multigraphs, where vertices forbid subsets of a common palette and every edge retains at least $k$ permitted colours, the lists suffice if every colour is forbidden at most once except one colour forbidden at two vertices; on simple graphs that exceptional colour may be forbidden on any vertex set. Second, for any proper $m$-edge colouring and any finite matroid of rank at most $m$ whose elements specify vertices, recolouring yields distinct missing colours on a basis whenever every subset sees at least twice its deletion rank loss minus one missing incidences (counting each distinct physical vertex once). With palette size $k+s$ and one unrestricted forbidden colour, let $T$ be the graph of tight edges joining two positive non-exceptional ban counts summing to $s$; the lists suffice when $T$ becomes a forest after suppressing parallel copies, or a cactus whose odd-cycle components have only single links, or when $T$ is bipartite with one side of degree at most two (counting multiplicities), or (for $s=2$) when $T$ is simple of maximum degree at most four. Third, for $k$ palette names omitted on stars (zero surplus), the lists suffice on loopless multigraphs when the centres induce a simple cactus, a simple graph of maximum degree at most three, a simple graph with a vertex cover of size at most two, a star forest of arbitrary multiplicities, or (on simple graphs) a $2$-degenerate graph; for pairwise disjoint forbidden sets $F(v)$...",
+      "category": "Mathematics",
+      "discipline": "Mathematics",
+      "latest_version": "MV1",
+      "version_count": 1,
+      "first_date": "2027-01-02T00:39:37Z",
+      "latest_date": "2027-01-02T00:39:37Z",
+      "published_date": "2027-01-02",
+      "pdf_url": "https://mathpreprints.org/VWKQN.NTMVZ/v1.pdf",
+      "versions": [
+        {
+          "orig_version": "v1",
+          "version": "MV1",
+          "earliest_utc": "2027-01-02 00:39 UTC",
+          "earliest_utc_iso": "2027-01-02T00:39:37Z",
+          "earliest_source": "GitHub",
+          "date": "2027-01-02",
+          "pdf_url": "https://mathpreprints.org/VWKQN.NTMVZ/v1.pdf",
+          "lean4": false,
+          "lean4_status": "none",
+          "lean4_url": "",
+          "note": "",
+          "zenodo_record_id": "25884442",
+          "zenodo_url": "https://zenodo.org/records/25884442",
+          "github_tag": "v1",
+          "github_tag_url": "https://github.com/david44hello/paper_list_edge_colouring_forbidden_colours/tree/v1",
+          "hexagon_status": "NONE",
+          "palomar_id": "",
+          "platforms": {
+            "mathfolio": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://mathpreprints.org/VWKQN.NTMVZ/mv1/",
+              "utc": "2027-01-02 00:45 UTC",
+              "has_pdf": true
+            },
+            "github": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://github.com/david44hello/paper_list_edge_colouring_forbidden_colours/tree/v1",
+              "tag": "v1",
+              "utc": "2027-01-02 00:39 UTC"
+            },
+            "zenodo": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://zenodo.org/records/25884442",
+              "record_id": "25884442",
+              "doi": "10.5281/zenodo.25884442",
+              "version": "v1",
+              "utc": "2027-01-02 00:43 UTC"
+            },
+            "hexagon": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "version": "",
+              "utc": ""
+            },
+            "palomar": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "utc": ""
+            }
+          },
+          "version_slug": "mv1",
+          "authors": [
+            {
+              "name": "Dave Goel",
+              "orcid": "0009-0008-7568-1943",
+              "handle": "davegoel"
+            }
+          ],
+          "pdf_sha256": "89b1c2cc1d4b6776d06f30e0479559ac7f2caad44824e8403c9f3d14f5e70bcd",
+          "pdf_bytes": 1029140,
+          "proofs": {
+            "has_proofs": true,
+            "sha256sums_url": "https://mathpreprints.org/VWKQN.NTMVZ/proofs/v1/SHA256SUMS.txt",
+            "tsr_url": "https://mathpreprints.org/VWKQN.NTMVZ/proofs/v1/list_edge_colouring_forbidden_colours_v1.pdf.tsr",
+            "tsr_sums_url": "https://mathpreprints.org/VWKQN.NTMVZ/proofs/v1/SHA256SUMS.txt.tsr",
+            "ots_url": "https://mathpreprints.org/VWKQN.NTMVZ/proofs/v1/list_edge_colouring_forbidden_colours_v1.pdf.ots",
+            "ots_sums_url": "https://mathpreprints.org/VWKQN.NTMVZ/proofs/v1/SHA256SUMS.txt.ots",
+            "proof_doc_url": "https://mathpreprints.org/VWKQN.NTMVZ/proofs/v1/TIMESTAMP_PROOF.md",
+            "github_timestamps_url": "https://github.com/david44hello/paper_list_edge_colouring_forbidden_colours/tree/main/timestamps/v1",
+            "files": [
+              "SHA256SUMS.txt",
+              "SHA256SUMS.txt.ots",
+              "SHA256SUMS.txt.tsr",
+              "TIMESTAMP_PROOF.md",
+              "TIMESTAMP_PROOF.txt",
+              "list_edge_colouring_forbidden_colours_v1.pdf.ots",
+              "list_edge_colouring_forbidden_colours_v1.pdf.tsr"
+            ]
+          }
+        }
+      ],
+      "mirrors": {
+        "master": {
+          "version": "MV1",
+          "url": "https://mathfolio.org/VWKQN.NTMVZ",
+          "status": "Master",
+          "pdf_url": "https://mathpreprints.org/VWKQN.NTMVZ/v1.pdf"
+        },
+        "zenodo": {
+          "version": "MV1",
+          "doi": "10.5281/zenodo.25884441",
+          "record_id": "25884442",
+          "url": "https://doi.org/10.5281/zenodo.25884441",
+          "status": "Live (MV1)"
+        },
+        "github": {
+          "repo": "david44hello/paper_list_edge_colouring_forbidden_colours",
+          "version": "MV1",
+          "tag": "v1",
+          "url": "https://github.com/david44hello/paper_list_edge_colouring_forbidden_colours",
+          "status": "Live (MV1)"
+        },
+        "hexagon": {
+          "id": "",
+          "version": "",
+          "url": "",
+          "status": "Not on Hexagon"
+        },
+        "palomar": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "arxiv": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "lean4": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "summary": "",
+          "url": ""
+        },
+        "lean": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "url": ""
+        }
+      }
+    },
     {
       "master_id": "WTXXZ.PHBZC",
       "user": "davegoel",
@@ -4343,16 +4508,88 @@
       ],
       "orcid": "0009-0008-7568-1943",
       "title": "Every Largest or Near-Largest Set Avoiding p-Term Progressions Modulo p^2 Omits a Full Residue Class",
-      "abstract": "Halbeisen and Halbeisen (2005) proved that a subset of ℤ/p²ℤ containing no p-term arithmetic progression of nonzero step has size at most (p - 1)² for every prime p. We classify and count all sets attaining this bound: each omits one full residue class modulo p and exactly one point from each of the remaining p - 1 classes, giving exactly p^p maximum sets. Every set of this kind within one point of the maximum omits a residue class modulo p, and for sufficiently large primes the same holds within two points. The proof introduces the Carry-Shift Field Sum over 𝔽_p² together with a formal derivative identity. For every odd prime p and any hitting set H ⊆ ℤ/p²ℤ meeting every p-term arithmetic progression of nonzero step while containing no full residue class modulo p, we prove a carry-intersection stability bound in terms of the intersections of a fiber with its translates. For single-point pinning by a unit set K ⊆ (ℤ/p²ℤ)^× meeting every unit-step p-term progression through 0, we prove |K| ≥ p + 2 for every prime p ≥ 5 under 1 ≤ |K ∩ (x + pℤ/p²ℤ)| ≤ p - 1 (x ∈ 𝔽_p^×) and give a multiplicative covering formulation with a Parseval bound. Allowing full nonzero fibers as well (provided K meets every nonzero residue class modulo p), we establish an explicit finite inequality yielding the subpolynomial excess |K| - p ≥ exp((1/2 - o(1))√(log p log log p)) via a Surplus Token Graph across multiple step classes, and strengthen this asymptotically to the power lower bound |K| ≥ p + c p^(1/7) (log p)^(-8/7) for an absolute constant c > 0 and all sufficiently large primes p via a Prime-Separated Four-Cycle in a bipartite graph of wrapped prime-scale moves. Combining carry-intersection stability, single-point pinning, and Wilson's theorem yields the unconditional gap |H| ≥ 2p + 1 for every prime p ≥ 5, while no fiber-free hitting set exists at p = 3. Consequently, in any p-term progression-free subset of ℤ/p³ℤ, every p-coset slice of size (p - 1)² or (p - 1)² - 1 omits an entire residue class modulo p². For p ≥ 11, a polynomial-derivative argument forces any fiber-free hitting set of size 2p + 1 to have a fiber of size p - 1 or p - 2; combined with the growing pinning...",
+      "abstract": "Halbeisen and Halbeisen (2005) proved that a subset of ℤ/p²ℤ containing no p-term arithmetic progression of nonzero step has size at most (p - 1)² for every prime p. Using the Carry-Shift Field Sum over 𝔽_p² and a formal derivative identity, we classify and count all sets attaining this bound: each omits one full residue class modulo p and one point from each remaining class, giving p^p maximum sets. Every p-term progression-free subset of ℤ/p²ℤ within one point of the maximum omits a residue class modulo p, and for every prime p ≥ 120000 the same holds within two points. For any fiber-free hitting set H ⊆ ℤ/p²ℤ meeting every p-term progression of nonzero step while containing no full class modulo p, we prove carry-intersection stability bounds for every odd prime p. For single-point pinning by a unit set K ⊆ (ℤ/p²ℤ)^× meeting every unit-step p-term progression through 0, we prove |K| ≥ p + 2 for p ≥ 5 (with 1 to p - 1 points per nonzero class) and a multiplicative Parseval bound; allowing full fibers when every nonzero class is occupied, we obtain an explicit finite inequality giving excess exp((1/2 - o(1))√(log p log log p)) via a Surplus Token Graph, and asymptotically |K| ≥ p + c p^(1/7) (log p)^(-8/7) (for an absolute constant c > 0 and large p) via a Prime-Separated Four-Cycle. Strengthening this via Nearest Hit Pairs, we prove for every prime p that a unit set K with |K| < p + √p / 1000 pins zero (allowing empty classes) if and only if it contains a full nonzero class, giving |K| ≥ p + √p / 1000 (p ≥ 3) when all nonzero classes are occupied. Combining stability, pinning, and Wilson's theorem gives |H| ≥ 2p + 1 for all p ≥ 5 (no fiber-free set exists at p = 3), forcing every p-coset slice of size (p - 1)² or (p - 1)² - 1 in a p-term progression-free subset of ℤ/p³ℤ to omit a p²-coset. Polynomial-derivative elimination (p ≥ 11) forces |H| = 2p + 1 to have a fiber of size p - 1 or p - 2, giving |H| ≥ 2p + 2 asymptotically and, by counting repeated rational representations directly, for all p ≥ 120000. With a fiber containing more than p/2 points of H, we prove |H| ≥ 2p + √p / 5000 for all p ≥ 5 and |H| ≥ 2p + 3 for all p ≥ 120000. Without a majority, for...",
       "category": "Mathematics",
       "discipline": "Mathematics",
-      "latest_version": "MV2",
-      "version_count": 2,
+      "latest_version": "MV3",
+      "version_count": 3,
       "first_date": "2027-01-01T09:05:35Z",
-      "latest_date": "2027-01-01T13:27:07Z",
+      "latest_date": "2027-01-02T00:34:07Z",
       "published_date": "2027-01-01",
-      "pdf_url": "https://mathpreprints.org/QKLHM.JTDQL/v2.pdf",
+      "pdf_url": "https://mathpreprints.org/QKLHM.JTDQL/v3.pdf",
       "versions": [
+        {
+          "orig_version": "v3",
+          "version": "MV3",
+          "earliest_utc": "2027-01-02 00:34 UTC",
+          "earliest_utc_iso": "2027-01-02T00:34:07Z",
+          "earliest_source": "GitHub",
+          "date": "2027-01-02",
+          "pdf_url": "https://mathpreprints.org/QKLHM.JTDQL/v3.pdf",
+          "lean4": false,
+          "lean4_status": "none",
+          "lean4_url": "",
+          "note": "",
+          "zenodo_record_id": "25884782",
+          "zenodo_url": "https://zenodo.org/records/25884782",
+          "github_tag": "v3",
+          "github_tag_url": "https://github.com/david44hello/paper_prime-square-progression-rigidity/tree/v3",
+          "hexagon_status": "NONE",
+          "palomar_id": "",
+          "platforms": {
+            "mathfolio": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://mathpreprints.org/QKLHM.JTDQL/mv3/",
+              "utc": "2027-01-02 00:38 UTC",
+              "has_pdf": true
+            },
+            "github": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://github.com/david44hello/paper_prime-square-progression-rigidity/tree/v3",
+              "tag": "v3",
+              "utc": "2027-01-02 00:34 UTC"
+            },
+            "zenodo": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://zenodo.org/records/25884782",
+              "record_id": "25884782",
+              "doi": "10.5281/zenodo.25884782",
+              "version": "v3",
+              "utc": "2027-01-02 00:38 UTC"
+            },
+            "hexagon": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "version": "",
+              "utc": ""
+            },
+            "palomar": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "utc": ""
+            }
+          },
+          "version_slug": "mv3",
+          "authors": [
+            {
+              "name": "Dave Goel",
+              "orcid": "0009-0008-7568-1943",
+              "handle": "davegoel"
+            }
+          ],
+          "pdf_sha256": "b404d646da7bde4067e715d8c68a0b2b38941fa2ca27a42f3182071235542536",
+          "pdf_bytes": 668651,
+          "proofs": {
+            "has_proofs": false
+          }
+        },
         {
           "orig_version": "v2",
           "version": "MV2",
@@ -4360,7 +4597,7 @@
           "earliest_utc_iso": "2027-01-01T13:27:07Z",
           "earliest_source": "GitHub",
           "date": "2027-01-01",
-          "pdf_url": "https://mathpreprints.org/QKLHM.JTDQL/v2.pdf",
+          "pdf_url": "https://zenodo.org/records/25867438/files/prime_square_progression_rigidity_v2.pdf",
           "lean4": false,
           "lean4_status": "none",
           "lean4_url": "",
@@ -4448,7 +4685,7 @@
           "earliest_utc_iso": "2027-01-01T09:05:35Z",
           "earliest_source": "GitHub",
           "date": "2027-01-01",
-          "pdf_url": "https://zenodo.org/records/25862497/files/prime_square_progression_rigidity_v1.pdf",
+          "pdf_url": "https://mathpreprints.org/QKLHM.JTDQL/v1.pdf",
           "lean4": false,
           "lean4_status": "none",
           "lean4_url": "",
@@ -4532,24 +4769,24 @@
       ],
       "mirrors": {
         "master": {
-          "version": "MV2",
+          "version": "MV3",
           "url": "https://mathfolio.org/QKLHM.JTDQL",
           "status": "Master",
-          "pdf_url": "https://mathpreprints.org/QKLHM.JTDQL/v2.pdf"
+          "pdf_url": "https://mathpreprints.org/QKLHM.JTDQL/v3.pdf"
         },
         "zenodo": {
-          "version": "MV2",
+          "version": "MV3",
           "doi": "10.5281/zenodo.25862496",
-          "record_id": "25867438",
+          "record_id": "25884782",
           "url": "https://doi.org/10.5281/zenodo.25862496",
-          "status": "Live (MV2)"
+          "status": "Live (MV3)"
         },
         "github": {
           "repo": "david44hello/paper_prime-square-progression-rigidity",
-          "version": "MV2",
-          "tag": "v2",
+          "version": "MV3",
+          "tag": "v3",
           "url": "https://github.com/david44hello/paper_prime-square-progression-rigidity",
-          "status": "Live (MV2)"
+          "status": "Live (MV3)"
         },
         "hexagon": {
           "id": "",
@@ -4604,7 +4841,7 @@
       "first_date": "2027-01-01T09:04:25Z",
       "latest_date": "2027-01-02T00:31:11Z",
       "published_date": "2027-01-01",
-      "pdf_url": "https://mathpreprints.org/ZBTNQ.WRPBS/v1.pdf",
+      "pdf_url": "https://mathpreprints.org/ZBTNQ.WRPBS/v2.pdf",
       "versions": [
         {
           "orig_version": "v2",
@@ -4613,7 +4850,7 @@
           "earliest_utc_iso": "2027-01-02T00:31:11Z",
           "earliest_source": "GitHub",
           "date": "2027-01-02",
-          "pdf_url": "https://mathpreprints.org/ZBTNQ.WRPBS/v1.pdf",
+          "pdf_url": "https://mathpreprints.org/ZBTNQ.WRPBS/v2.pdf",
           "lean4": false,
           "lean4_status": "none",
           "lean4_url": "",
@@ -4672,8 +4909,8 @@
               "handle": "davegoel"
             }
           ],
-          "pdf_sha256": "e45472a9b4ede8af8fee59b23ff715e9706b7b5a2ace0da431a27caffaac2037",
-          "pdf_bytes": 930596,
+          "pdf_sha256": "4163bf96ddd379bf6dee27a3bd6610bfdfb1a11a7d991c4c3a285231158ff1cb",
+          "pdf_bytes": 1597819,
           "proofs": {
             "has_proofs": false
           }
@@ -4772,7 +5009,7 @@
           "version": "MV2",
           "url": "https://mathfolio.org/ZBTNQ.WRPBS",
           "status": "Master",
-          "pdf_url": "https://mathpreprints.org/ZBTNQ.WRPBS/v1.pdf"
+          "pdf_url": "https://mathpreprints.org/ZBTNQ.WRPBS/v2.pdf"
         },
         "zenodo": {
           "version": "MV2",
@@ -5328,16 +5565,88 @@
       ],
       "orcid": "0009-0008-7568-1943",
       "title": "Martingale Peeling Reduces Non-Algebraic and Indicable Amenable Multiple Ergodic Averages Pointwise to the Pinsker Factor",
-      "abstract": "We establish a non-algebraic martingale-peeling framework proving pointwise reduction of multiple ergodic averages to the zero-entropy Pinsker factor, pointwise Gowers uniformity, and unconditional pointwise convergence on K-systems across two settings where algebraic van der Corput and PET differencing fail: non-algebraic ℤ^d-trajectories (Part I) and tempered Følner averages of countable indicable amenable group actions (Part II). In Part I, we introduce monotone-cube peeling, a transference principle showing that for any measure-preserving ℤ^d-action and any tuple of trajectories with a directional peeling order and dyadically summable pairwise collision densities, single-term weak-L^p maximal ergodic bounds alone imply all-order pointwise Gowers U^q([1, N]) uniformity (q ≥ 1), simultaneous cancellation against all real polynomial phases (and all finite-step nilsequences under uniformly growing increments), and almost-everywhere vanishing against arbitrary fixed bounded weights relative to the Pinsker factor. We prove self-contained weak-(1, 1) maximal bounds for sublinear concave regular-variation sequences, Beatty sequences, and eventually monotone bounded-multiplicity positive-density sequences, and combine the principle with classical single-term L^2 maximal theorems (Bourgain, Wierdl, and Boshernitzan–Kolesnik–Quas–Wierdl) to handle arbitrary separated mixtures of polynomials, primes, fractional powers ±⌊c n^α⌋ (α > 0, α ∉ ℤ), polynomial-growth Hardy-field sequences meeting the Boshernitzan–Kolesnik–Quas–Wierdl L^2 criterion with |φ(t)|/(log t)^γ → ∞ (γ > 2), sublinear concave sequences, and Beatty sequences, as well as arbitrary (even identical) sequences along commuting maps. In Part II, we introduce Følner-slab peeling, a completely self-contained framework with zero external load-bearing citations for countable indicable amenable groups G (admitting a surjective homomorphism π : G → ℤ, without standard Borel, separability, ergodicity, finite-entropy, orderability, or torsion-free hypotheses). Proving from scratch (i) a short randomized backward-selection proof of Lindenstrauss's tempered weak-(1, 1) maximal inequality with explicit constant 4(C +...",
+      "abstract": "We establish a non-algebraic martingale-peeling framework proving pointwise reduction of multiple ergodic averages to the zero-entropy Pinsker factor, pointwise Gowers uniformity, universal Hilbert-space unitary-cocycle return times, and multi-stage Rudolph iteration across three settings where algebraic van der Corput and PET differencing fail: non-algebraic $\\mathbb{Z}^d$-trajectories (Part I), tempered Følner averages of countable indicable amenable group actions (Part II), and universal cocycle-twisted return times and Parseval–Gowers transference (Part III). In Part I, monotone-cube peeling transfers single-term weak-$L^p$ maximal bounds and dyadically summable pairwise collision densities along peeled $\\mathbb{Z}^d$-trajectories into all-order pointwise Gowers $U^q([1,N])$ uniformity ($q\\ge 1$), simultaneous polynomial-phase (and, under uniformly growing increments, finite-step nilsequence) cancellation, and pointwise Pinsker reduction for separated mixtures of polynomials, primes, fractional powers, Hardy-field sequences, sublinear concave regular-variation sequences, Beatty sequences, and commuting maps. In Part II, Følner-slab peeling (self-contained, proving from scratch a randomized Lindenstrauss tempered weak-$(1,1)$ constant $\\frac{4(C+2)}{3}$, conditional Shearer amenable entropy and slab-tail-to-Pinsker collapse, and an orbit-exit slab bound) yields—along tempered left Følner sequences with quantitative slab decay—pointwise Pinsker reduction, non-abelian $U^2$-uniformity, and (for finitely generated $G$ with $\\sigma_t(F_N)\\log(\\mathrm{rad}_S(F_N)+2)\\to 0$) matrix-valued Uniform Wiener–Wintner vanishing over $\\operatorname{Hom}(G,U(r))$ for commuting indicable amenable actions and for non-commuting distinct nonzero power averages $T^{A^{m_1}},\\ldots,T^{A^{m_k}}$ on weighted boxes of $\\mathrm{UT}_n(\\mathbb{Z})$ ($n\\ge 2$). In Part III, we develop slab-correlation peeling (self-contained, without standard Borel, separability, ergodicity, finite-entropy, or left-orderability hypotheses): (i) along any tempered left Følner sequence $(F_N)$ of a countable amenable group $G$, a deterministic Hilbert-space cocycle-twisted BFKO criterion...",
       "category": "Mathematics",
       "discipline": "Mathematics",
-      "latest_version": "MV1",
-      "version_count": 1,
+      "latest_version": "MV2",
+      "version_count": 2,
       "first_date": "2027-01-01T08:19:41Z",
-      "latest_date": "2027-01-01T08:19:41Z",
+      "latest_date": "2027-01-02T00:37:00Z",
       "published_date": "2027-01-01",
-      "pdf_url": "https://mathpreprints.org/MRPZG.DMTVQ/v1.pdf",
+      "pdf_url": "https://mathpreprints.org/MRPZG.DMTVQ/v2.pdf",
       "versions": [
+        {
+          "orig_version": "v2",
+          "version": "MV2",
+          "earliest_utc": "2027-01-02 00:37 UTC",
+          "earliest_utc_iso": "2027-01-02T00:37:00Z",
+          "earliest_source": "GitHub",
+          "date": "2027-01-02",
+          "pdf_url": "https://mathpreprints.org/MRPZG.DMTVQ/v2.pdf",
+          "lean4": false,
+          "lean4_status": "none",
+          "lean4_url": "",
+          "note": "",
+          "zenodo_record_id": "25885042",
+          "zenodo_url": "https://zenodo.org/records/25885042",
+          "github_tag": "v2",
+          "github_tag_url": "https://github.com/david44hello/paper_non_algebraic_peeling_ergodic_averages/tree/v2",
+          "hexagon_status": "NONE",
+          "palomar_id": "",
+          "platforms": {
+            "mathfolio": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://mathpreprints.org/MRPZG.DMTVQ/mv2/",
+              "utc": "2027-01-02 00:41 UTC",
+              "has_pdf": true
+            },
+            "github": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://github.com/david44hello/paper_non_algebraic_peeling_ergodic_averages/tree/v2",
+              "tag": "v2",
+              "utc": "2027-01-02 00:37 UTC"
+            },
+            "zenodo": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://zenodo.org/records/25885042",
+              "record_id": "25885042",
+              "doi": "10.5281/zenodo.25885042",
+              "version": "v2",
+              "utc": "2027-01-02 00:41 UTC"
+            },
+            "hexagon": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "version": "",
+              "utc": ""
+            },
+            "palomar": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "utc": ""
+            }
+          },
+          "version_slug": "mv2",
+          "authors": [
+            {
+              "name": "Dave Goel",
+              "orcid": "0009-0008-7568-1943",
+              "handle": "davegoel"
+            }
+          ],
+          "pdf_sha256": "4e4cd2829bae524ed6537ba745c3a04dddc3e46c3d1101253bf147c3437a8e4a",
+          "pdf_bytes": 1102807,
+          "proofs": {
+            "has_proofs": false
+          }
+        },
         {
           "orig_version": "v1",
           "version": "MV1",
@@ -5429,24 +5738,24 @@
       ],
       "mirrors": {
         "master": {
-          "version": "MV1",
+          "version": "MV2",
           "url": "https://mathfolio.org/MRPZG.DMTVQ",
           "status": "Master",
-          "pdf_url": "https://mathpreprints.org/MRPZG.DMTVQ/v1.pdf"
+          "pdf_url": "https://mathpreprints.org/MRPZG.DMTVQ/v2.pdf"
         },
         "zenodo": {
-          "version": "MV1",
+          "version": "MV2",
           "doi": "10.5281/zenodo.25861467",
-          "record_id": "25861468",
+          "record_id": "25885042",
           "url": "https://doi.org/10.5281/zenodo.25861467",
-          "status": "Live (MV1)"
+          "status": "Live (MV2)"
         },
         "github": {
           "repo": "david44hello/paper_non_algebraic_peeling_ergodic_averages",
-          "version": "MV1",
-          "tag": "v1",
+          "version": "MV2",
+          "tag": "v2",
           "url": "https://github.com/david44hello/paper_non_algebraic_peeling_ergodic_averages",
-          "status": "Live (MV1)"
+          "status": "Live (MV2)"
         },
         "hexagon": {
           "id": "",
