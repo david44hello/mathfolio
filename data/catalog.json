@@ -1,7 +1,7 @@
 {
   "site_name": "MathPreprints",
   "domain": "mathpreprints.org",
-  "generated_utc": "2027-01-02T09:55:45Z",
+  "generated_utc": "2027-01-02T10:06:24Z",
   "users": [
     {
       "username": "davegoel",
@@ -9,7 +9,7 @@
       "orcid": "0009-0008-7568-1943",
       "affiliation": "Independent",
       "hosting_mode": "hosted",
-      "paper_count": 801,
+      "paper_count": 802,
       "profile_path": "/u/davegoel/",
       "scholar_url": "https://scholar.google.com/citations?user=9O2t-MoAAAAJ",
       "arxiv_url": "https://arxiv.org/a/goel_d_2.html",
@@ -37,8 +37,156 @@
       "external_works": []
     }
   ],
-  "paper_count": 801,
+  "paper_count": 802,
   "papers": [
+    {
+      "master_id": "MLLXW.TCQQG",
+      "user": "davegoel",
+      "lifecycle_state": "ACTIVE",
+      "author": "Dave Goel",
+      "authors": [
+        {
+          "name": "Dave Goel",
+          "orcid": "0009-0008-7568-1943",
+          "handle": "davegoel"
+        }
+      ],
+      "orcid": "0009-0008-7568-1943",
+      "title": "At Every Odd Prime, Carlsson's (1986) Rank Conjecture Holds in Rank Three and Beyond Asphericity",
+      "abstract": "Let p be an odd prime, k = 𝔽_p, and E = (ℤ/p)^r. Let X be a nonempty connected finite free E-CW complex with free abelian fundamental group Γ = π_1 X ≅ ℤ^n. Set G = π_1(X/E), B = C_G(Γ) = L ⊕ T (an adapted splitting with Γ ⊆ L ≅ ℤ^n and T = tors(B)), t = dim_k(G/B), z = dim_k T, q = dim_k(Γ/pL) = n − r + t + z, let f be the largest rank of a finite subgroup of G, and let V_0 be the generalized trivial kB-summand of H*(X̃; k) when H*(X̃; k) is finite-dimensional. We prove Carlsson's (1986) rank bound b(X) = ∑_j dim_k H^j(X; k) ≥ 2^r across broad non-aspherical universal covers X̃, without assuming fibration structure: (i) for every odd p when X̃ is a mod-p sphere or V_0 is an exterior algebra on 2 or 3 odd-degree generators (arbitrary distinct or repeated degrees and arbitrary G- and L-actions); (ii) for arbitrarily many odd-degree exterior (or separated sphere) generators under degree-separation, regrouping, or < p-dimensional kF-splitting hypotheses with trivial L-action (plus a p = 3 adjacent-degree pair with generator degrees m_1 ≤ ⋯ ≤ m_d < m_1 + m_2, derived splitting, and endpoint multiplicity one), and for equal-degree exterior algebras in odd degree a ≥ 3 carrying c independent 2 × 2 shears (same < p splitting and either c = 1 with p ≥ 5, a ≥ 5, or nontrivial π_1(X)-action, or c ≤ a − 2 shears linearly independent on π_1(X)); (iii) without cup products, dim V_0 ≥ 2^f whenever dim V_0 ≤ 7 (or ≤ 8 at p = 3) or χ(V_0) ≠ 0, while for graded algebra factorizations V_0 ≅ A ⊗_k Λ(x_1, ..., x_d) (χ(A) ≠ 0) under degree separation we prove f ≤ d + v_p(χ(A)), yielding b(X) ≥ 2^r under explicit spacing and unipotent action bounds (including nontrivial L-actions with trivial π_1(X)-action, and nontrivial cyclic π_1(X)-actions on even-degree or gap-≥ 2 covers with χ(V_0) ≠ 0 when pL acts trivially, for high-action Loewy lengths ℓ_w^high satisfying ∑_w (ℓ_w^high − 1) ≤ p − 2 at p ≥ 5 or ℓ_w^high ≤ 2 at p ≥ 7); and (iv) with no cup-product or spacing hypothesis, whenever localized cellular homology of X̃ is finite-dimensional and the nilpotence-index sum of b_i − 1 over homology degrees is ≤ p for each high basis direction b_i (i > q) of an adapted basis of L, we...",
+      "category": "Mathematics",
+      "discipline": "Mathematics",
+      "latest_version": "MV1",
+      "version_count": 1,
+      "first_date": "2027-01-02T10:00:31Z",
+      "latest_date": "2027-01-02T10:00:31Z",
+      "published_date": "2027-01-02",
+      "pdf_url": "",
+      "versions": [
+        {
+          "orig_version": "v1",
+          "version": "MV1",
+          "earliest_utc": "2027-01-02 10:00 UTC",
+          "earliest_utc_iso": "2027-01-02T10:00:31Z",
+          "earliest_source": "GitHub",
+          "date": "2027-01-02",
+          "pdf_url": "",
+          "lean4": false,
+          "lean4_status": "none",
+          "lean4_url": "",
+          "note": "",
+          "zenodo_record_id": "25894284",
+          "zenodo_url": "https://zenodo.org/records/25894284",
+          "github_tag": "v1",
+          "github_tag_url": "https://github.com/david44hello/paper_carlsson_rank_three_universal_covers/tree/v1",
+          "hexagon_status": "NONE",
+          "palomar_id": "",
+          "platforms": {
+            "mathfolio": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://mathpreprints.org/MLLXW.TCQQG/mv1/",
+              "utc": "2027-01-02 10:06 UTC",
+              "has_pdf": false
+            },
+            "github": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://github.com/david44hello/paper_carlsson_rank_three_universal_covers/tree/v1",
+              "tag": "v1",
+              "utc": "2027-01-02 10:00 UTC"
+            },
+            "zenodo": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://zenodo.org/records/25894284",
+              "record_id": "25894284",
+              "doi": "10.5281/zenodo.25894284",
+              "version": "v1",
+              "utc": "2027-01-02 10:05 UTC"
+            },
+            "hexagon": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "version": "",
+              "utc": ""
+            },
+            "palomar": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "utc": ""
+            }
+          },
+          "version_slug": "mv1",
+          "authors": [
+            {
+              "name": "Dave Goel",
+              "orcid": "0009-0008-7568-1943",
+              "handle": "davegoel"
+            }
+          ],
+          "pdf_sha256": "",
+          "pdf_bytes": 0,
+          "proofs": {
+            "has_proofs": false
+          }
+        }
+      ],
+      "mirrors": {
+        "master": {
+          "version": "MV1",
+          "url": "https://mathfolio.org/MLLXW.TCQQG",
+          "status": "Master"
+        },
+        "zenodo": {
+          "version": "MV1",
+          "doi": "10.5281/zenodo.25894283",
+          "record_id": "25894284",
+          "url": "https://doi.org/10.5281/zenodo.25894283",
+          "status": "Live (MV1)"
+        },
+        "github": {
+          "repo": "david44hello/paper_carlsson_rank_three_universal_covers",
+          "version": "MV1",
+          "tag": "v1",
+          "url": "https://github.com/david44hello/paper_carlsson_rank_three_universal_covers",
+          "status": "Live (MV1)"
+        },
+        "hexagon": {
+          "id": "",
+          "version": "",
+          "url": "",
+          "status": "Not on Hexagon"
+        },
+        "palomar": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "arxiv": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "lean4": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "summary": "",
+          "url": ""
+        },
+        "lean": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "url": ""
+        }
+      }
+    },
     {
       "master_id": "JZLSD.RVRDP",
       "user": "davegoel",
@@ -132,7 +280,23 @@
           "pdf_sha256": "533007f42416750ae8ad2586b49479069e3c2eb4175f47b43ce47295856bc6ab",
           "pdf_bytes": 692230,
           "proofs": {
-            "has_proofs": false
+            "has_proofs": true,
+            "sha256sums_url": "https://mathpreprints.org/JZLSD.RVRDP/proofs/v1/SHA256SUMS.txt",
+            "tsr_url": "https://mathpreprints.org/JZLSD.RVRDP/proofs/v1/spherical_shell_peeling_v1.pdf.tsr",
+            "tsr_sums_url": "https://mathpreprints.org/JZLSD.RVRDP/proofs/v1/SHA256SUMS.txt.tsr",
+            "ots_url": "https://mathpreprints.org/JZLSD.RVRDP/proofs/v1/spherical_shell_peeling_v1.pdf.ots",
+            "ots_sums_url": "https://mathpreprints.org/JZLSD.RVRDP/proofs/v1/SHA256SUMS.txt.ots",
+            "proof_doc_url": "https://mathpreprints.org/JZLSD.RVRDP/proofs/v1/TIMESTAMP_PROOF.md",
+            "github_timestamps_url": "https://github.com/david44hello/paper_spherical_shell_peeling/tree/main/timestamps/v1",
+            "files": [
+              "SHA256SUMS.txt",
+              "SHA256SUMS.txt.ots",
+              "SHA256SUMS.txt.tsr",
+              "TIMESTAMP_PROOF.md",
+              "TIMESTAMP_PROOF.txt",
+              "spherical_shell_peeling_v1.pdf.ots",
+              "spherical_shell_peeling_v1.pdf.tsr"
+            ]
           }
         }
       ],
@@ -1540,15 +1704,15 @@
           "earliest_source": "GitHub",
           "date": "2027-01-02",
           "pdf_url": "https://mathpreprints.org/WCJQT.BSZJH/v1.pdf",
-          "lean4": false,
-          "lean4_status": "none",
-          "lean4_url": "",
+          "lean4": true,
+          "lean4_status": "partial",
+          "lean4_url": "https://github.com/david44hello/paper_real_speed_ergodic_sampling/tree/main/lean",
           "note": "",
           "zenodo_record_id": "25888503",
           "zenodo_url": "https://zenodo.org/records/25888503",
           "github_tag": "v1",
           "github_tag_url": "https://github.com/david44hello/paper_real_speed_ergodic_sampling/tree/v1",
-          "hexagon_status": "NONE",
+          "hexagon_status": "QUEUED",
           "palomar_id": "",
           "platforms": {
             "mathfolio": {
@@ -1576,7 +1740,7 @@
             },
             "hexagon": {
               "present": false,
-              "status": "NONE",
+              "status": "QUEUED",
               "url": "",
               "id": "",
               "version": "",
@@ -1659,17 +1823,17 @@
           "status": ""
         },
         "lean4": {
-          "status": "NONE",
+          "status": "PARTIAL",
           "verified": false,
-          "label": "",
-          "summary": "",
-          "url": ""
+          "label": "Lean 4 (partial)",
+          "summary": "Partial Lean 4 companion (selected steps; see paper footnote)",
+          "url": "https://github.com/david44hello/paper_real_speed_ergodic_sampling/tree/main/lean"
         },
         "lean": {
-          "status": "NONE",
+          "status": "PARTIAL",
           "verified": false,
-          "label": "",
-          "url": ""
+          "label": "Partial Lean 4 companion (selected steps; see paper footnote)",
+          "url": "https://github.com/david44hello/paper_real_speed_ergodic_sampling/tree/main/lean"
         }
       }
     },
@@ -4774,15 +4938,15 @@
           "earliest_source": "GitHub",
           "date": "2027-01-02",
           "pdf_url": "https://mathpreprints.org/WTXXZ.PHBZC/v1.pdf",
-          "lean4": false,
-          "lean4_status": "none",
-          "lean4_url": "",
+          "lean4": true,
+          "lean4_status": "partial",
+          "lean4_url": "https://github.com/david44hello/paper_carlsson_rank_alternating_contractions_long_odd_products/tree/main/lean",
           "note": "",
           "zenodo_record_id": "25885003",
           "zenodo_url": "https://zenodo.org/records/25885003",
           "github_tag": "v1",
           "github_tag_url": "https://github.com/david44hello/paper_carlsson_rank_alternating_contractions_long_odd_products/tree/v1",
-          "hexagon_status": "NONE",
+          "hexagon_status": "QUEUED",
           "palomar_id": "",
           "platforms": {
             "mathfolio": {
@@ -4810,7 +4974,7 @@
             },
             "hexagon": {
               "present": false,
-              "status": "NONE",
+              "status": "QUEUED",
               "url": "",
               "id": "",
               "version": "",
@@ -4893,17 +5057,17 @@
           "status": ""
         },
         "lean4": {
-          "status": "NONE",
+          "status": "PARTIAL",
           "verified": false,
-          "label": "",
-          "summary": "",
-          "url": ""
+          "label": "Lean 4 (partial)",
+          "summary": "Partial Lean 4 companion (selected steps; see paper footnote)",
+          "url": "https://github.com/david44hello/paper_carlsson_rank_alternating_contractions_long_odd_products/tree/main/lean"
         },
         "lean": {
-          "status": "NONE",
+          "status": "PARTIAL",
           "verified": false,
-          "label": "",
-          "url": ""
+          "label": "Partial Lean 4 companion (selected steps; see paper footnote)",
+          "url": "https://github.com/david44hello/paper_carlsson_rank_alternating_contractions_long_odd_products/tree/main/lean"
         }
       }
     },
@@ -6366,7 +6530,7 @@
           "zenodo_url": "https://zenodo.org/records/25869239",
           "github_tag": "v1",
           "github_tag_url": "https://github.com/david44hello/paper_lacunary_spectral_peeling_tori/tree/v1",
-          "hexagon_status": "MODERATION",
+          "hexagon_status": "LIVE",
           "palomar_id": "",
           "platforms": {
             "mathfolio": {
@@ -6393,12 +6557,12 @@
               "utc": "2027-01-01 15:10 UTC"
             },
             "hexagon": {
-              "present": false,
-              "status": "MODERATION",
-              "url": "",
-              "id": "",
+              "present": true,
+              "status": "LIVE",
+              "url": "https://hexagonmath.org/2701.01421",
+              "id": "2701.01421",
               "version": "",
-              "utc": ""
+              "utc": "2027-01-02 05:29 UTC"
             },
             "palomar": {
               "present": false,
@@ -6461,10 +6625,10 @@
           "status": "Live (MV1)"
         },
         "hexagon": {
-          "id": "",
-          "version": "",
-          "url": "",
-          "status": "Not on Hexagon"
+          "id": "2701.01421",
+          "version": "MV1",
+          "url": "https://hexagonmath.org/2701.01421",
+          "status": "Live (MV1)"
         },
         "palomar": {
           "id": "",
@@ -14506,7 +14670,7 @@
           "zenodo_url": "https://zenodo.org/records/25839070",
           "github_tag": "v1",
           "github_tag_url": "https://github.com/david44hello/paper_pointwise_gowers_commuting_averages/tree/v1",
-          "hexagon_status": "QUEUED",
+          "hexagon_status": "MODERATION",
           "palomar_id": "",
           "platforms": {
             "mathfolio": {
@@ -14534,7 +14698,7 @@
             },
             "hexagon": {
               "present": false,
-              "status": "QUEUED",
+              "status": "MODERATION",
               "url": "",
               "id": "",
               "version": "",
@@ -30896,7 +31060,7 @@
           "zenodo_url": "https://zenodo.org/records/25769930",
           "github_tag": "v1",
           "github_tag_url": "https://github.com/david44hello/paper_viscous_flow_obstacles_lamb_oseen_vortex/tree/v1",
-          "hexagon_status": "MODERATION",
+          "hexagon_status": "LIVE",
           "palomar_id": "",
           "platforms": {
             "mathfolio": {
@@ -30923,12 +31087,12 @@
               "utc": "2026-12-29 21:50 UTC"
             },
             "hexagon": {
-              "present": false,
-              "status": "MODERATION",
-              "url": "",
-              "id": "",
+              "present": true,
+              "status": "LIVE",
+              "url": "https://hexagonmath.org/2701.01451",
+              "id": "2701.01451",
               "version": "",
-              "utc": ""
+              "utc": "2027-01-02 05:54 UTC"
             },
             "palomar": {
               "present": false,
@@ -30991,10 +31155,10 @@
           "status": "Live (MV1)"
         },
         "hexagon": {
-          "id": "",
-          "version": "",
-          "url": "",
-          "status": "Not on Hexagon"
+          "id": "2701.01451",
+          "version": "MV1",
+          "url": "https://hexagonmath.org/2701.01451",
+          "status": "Live (MV1)"
         },
         "palomar": {
           "id": "",
