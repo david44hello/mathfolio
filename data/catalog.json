@@ -1,7 +1,7 @@
 {
   "site_name": "MathPreprints",
   "domain": "mathpreprints.org",
-  "generated_utc": "2027-01-02T04:38:54Z",
+  "generated_utc": "2027-01-02T04:50:11Z",
   "users": [
     {
       "username": "davegoel",
@@ -9,7 +9,7 @@
       "orcid": "0009-0008-7568-1943",
       "affiliation": "Independent",
       "hosting_mode": "hosted",
-      "paper_count": 793,
+      "paper_count": 795,
       "profile_path": "/u/davegoel/",
       "scholar_url": "https://scholar.google.com/citations?user=9O2t-MoAAAAJ",
       "arxiv_url": "https://arxiv.org/a/goel_d_2.html",
@@ -37,8 +37,322 @@
       "external_works": []
     }
   ],
-  "paper_count": 793,
+  "paper_count": 795,
   "papers": [
+    {
+      "master_id": "LWZQZ.XWMMF",
+      "user": "davegoel",
+      "lifecycle_state": "ACTIVE",
+      "author": "Dave Goel",
+      "authors": [
+        {
+          "name": "Dave Goel",
+          "orcid": "0009-0008-7568-1943",
+          "handle": "davegoel"
+        }
+      ],
+      "orcid": "0009-0008-7568-1943",
+      "title": "Compact-Group Polynomial Chains Extend Bourgain's (1988) Return Times Theorem Without Independence",
+      "abstract": "Let a lattice act by continuous commuting invertible affine transformations preserving Haar probability on an arbitrary compact metrizable group. Take any finite product of bounded measurable observations sampled along integer-valued vector polynomials of this action, and multiply it by two arbitrary bounded observations at linear times on a common probability extension on which only those two linear directions are required to lift as commuting probability automorphisms, with no independence assumed between the extension and the compact group. We prove that the ergodic averages from a common starting point converge almost surely, simultaneously against all nilsequences of arbitrary finite step; for general d ≥ 1 additional linear observations, this conclusion is equivalent to the unweighted pointwise ergodic theorem for d commuting transformations. We further establish exact uniform maximal cancellation criteria over all stationary couplings on compact abelian groups under group automorphisms, on profinite groups, and on compact group fibers with an auxiliary second copy. Extending Bourgain's (1988) return times theorem, we prove that such coupled source sequences (with bounded observations and invertible probability automorphisms, unconditionally for d = 1,2 and under the unweighted d-map theorem in general) are universal return-times weights along finite chains of successively chosen systems in which every stage may carry both finitely many powers of one transformation and new polynomial observations on a compact group without independence within each coupled stage, converging almost surely and simultaneously against all nilsequences. For any fixed list of distinct nonzero lattice directions, we classify the bounded numerical weights (good weights for the direction list) preserved by compact-group polynomial insertions on each compact group: all good weights survive for profinite affine actions and for automorphisms with central identity component, whereas in every other case the exact extra condition is goodness after multiplication by every fixed polynomial phase, with nilsequence and polynomial-phase multipliers each forming a strictly strengthening...",
+      "category": "Mathematics",
+      "discipline": "Mathematics",
+      "latest_version": "MV1",
+      "version_count": 1,
+      "first_date": "2027-01-02T04:42:32Z",
+      "latest_date": "2027-01-02T04:42:32Z",
+      "published_date": "2027-01-02",
+      "pdf_url": "https://mathpreprints.org/LWZQZ.XWMMF/v1.pdf",
+      "versions": [
+        {
+          "orig_version": "v1",
+          "version": "MV1",
+          "earliest_utc": "2027-01-02 04:42 UTC",
+          "earliest_utc_iso": "2027-01-02T04:42:32Z",
+          "earliest_source": "GitHub",
+          "date": "2027-01-02",
+          "pdf_url": "https://mathpreprints.org/LWZQZ.XWMMF/v1.pdf",
+          "lean4": false,
+          "lean4_status": "none",
+          "lean4_url": "",
+          "note": "",
+          "zenodo_record_id": "25888709",
+          "zenodo_url": "https://zenodo.org/records/25888709",
+          "github_tag": "v1",
+          "github_tag_url": "https://github.com/david44hello/paper_compact_polynomial_return_times/tree/v1",
+          "hexagon_status": "NONE",
+          "palomar_id": "",
+          "platforms": {
+            "mathfolio": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://mathpreprints.org/LWZQZ.XWMMF/mv1/",
+              "utc": "2027-01-02 04:49 UTC",
+              "has_pdf": true
+            },
+            "github": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://github.com/david44hello/paper_compact_polynomial_return_times/tree/v1",
+              "tag": "v1",
+              "utc": "2027-01-02 04:42 UTC"
+            },
+            "zenodo": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://zenodo.org/records/25888709",
+              "record_id": "25888709",
+              "doi": "10.5281/zenodo.25888709",
+              "version": "v1",
+              "utc": "2027-01-02 04:47 UTC"
+            },
+            "hexagon": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "version": "",
+              "utc": ""
+            },
+            "palomar": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "utc": ""
+            }
+          },
+          "version_slug": "mv1",
+          "authors": [
+            {
+              "name": "Dave Goel",
+              "orcid": "0009-0008-7568-1943",
+              "handle": "davegoel"
+            }
+          ],
+          "pdf_sha256": "cd4c229be920b6ce2b34a3cda1b649fe448ecaaffd4340326c6d73cb8961c0d4",
+          "pdf_bytes": 774280,
+          "proofs": {
+            "has_proofs": true,
+            "sha256sums_url": "https://mathpreprints.org/LWZQZ.XWMMF/proofs/v1/SHA256SUMS.txt",
+            "tsr_url": "https://mathpreprints.org/LWZQZ.XWMMF/proofs/v1/compact_polynomial_return_times_v1.pdf.tsr",
+            "tsr_sums_url": "https://mathpreprints.org/LWZQZ.XWMMF/proofs/v1/SHA256SUMS.txt.tsr",
+            "ots_url": "https://mathpreprints.org/LWZQZ.XWMMF/proofs/v1/compact_polynomial_return_times_v1.pdf.ots",
+            "ots_sums_url": "https://mathpreprints.org/LWZQZ.XWMMF/proofs/v1/SHA256SUMS.txt.ots",
+            "proof_doc_url": "https://mathpreprints.org/LWZQZ.XWMMF/proofs/v1/TIMESTAMP_PROOF.md",
+            "github_timestamps_url": "https://github.com/david44hello/paper_compact_polynomial_return_times/tree/main/timestamps/v1",
+            "files": [
+              "SHA256SUMS.txt",
+              "SHA256SUMS.txt.ots",
+              "SHA256SUMS.txt.tsr",
+              "TIMESTAMP_PROOF.md",
+              "TIMESTAMP_PROOF.txt",
+              "compact_polynomial_return_times_v1.pdf.ots",
+              "compact_polynomial_return_times_v1.pdf.tsr"
+            ]
+          }
+        }
+      ],
+      "mirrors": {
+        "master": {
+          "version": "MV1",
+          "url": "https://mathfolio.org/LWZQZ.XWMMF",
+          "status": "Master",
+          "pdf_url": "https://mathpreprints.org/LWZQZ.XWMMF/v1.pdf"
+        },
+        "zenodo": {
+          "version": "MV1",
+          "doi": "10.5281/zenodo.25888708",
+          "record_id": "25888709",
+          "url": "https://doi.org/10.5281/zenodo.25888708",
+          "status": "Live (MV1)"
+        },
+        "github": {
+          "repo": "david44hello/paper_compact_polynomial_return_times",
+          "version": "MV1",
+          "tag": "v1",
+          "url": "https://github.com/david44hello/paper_compact_polynomial_return_times",
+          "status": "Live (MV1)"
+        },
+        "hexagon": {
+          "id": "",
+          "version": "",
+          "url": "",
+          "status": "Not on Hexagon"
+        },
+        "palomar": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "arxiv": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "lean4": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "summary": "",
+          "url": ""
+        },
+        "lean": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "url": ""
+        }
+      }
+    },
+    {
+      "master_id": "QJSRN.NRNGP",
+      "user": "davegoel",
+      "lifecycle_state": "ACTIVE",
+      "author": "Dave Goel",
+      "authors": [
+        {
+          "name": "Dave Goel",
+          "orcid": "0009-0008-7568-1943",
+          "handle": "davegoel"
+        }
+      ],
+      "orcid": "0009-0008-7568-1943",
+      "title": "Weighted Ergodic Averages Decouple Pointwise Without Commutation Outside a Codimension-One Speed Set",
+      "abstract": "We establish sharp Hausdorff dimension bounds and, across the scalar, distal, and entropy-reduced regimes, exact Hausdorff gauge criteria for exceptional speed vectors of weighted multiple pointwise ergodic averages along independent real speeds or rounded integer iterates, with no commutation assumed between the actions. For any probability space, any uniformly bounded sequence of measurable weights that may depend arbitrarily on the entire starting point, and products of r observations fᵢ ∈ L^(pᵢ)(μ) (∑_(i=1..r) 1/p_i ≤ 1) along jointly measurable flows or invertible automorphisms, the weighted averages of the difference from the product of invariant projections converge to zero almost surely, uniformly in rounding offsets in [0,1]^r, outside a set of speeds of Hausdorff dimension at most r−1 and zero measure for every gauge δ^(r−1) (log(1/δ))^(−p) with p > 2; in particular, an integrable observation at times ⌊nt+u⌋ can be adjoined to a product of bounded observations along two commuting maps outside a zero-dimensional set of speeds, uniformly in u ∈ [0,1]. For one speed and scalar weights, we establish an exact criterion: a regular Hausdorff gauge h gives measure zero to every exceptional set if and only if ∑_(j=1..∞) h(2^(−j)) < ∞, with unit-speed circle flow and irrational circle rotation (at offset zero) examples forcing divergence at every starting point on a set of positive H^h measure for every nonsummable h. On standard probability spaces with arbitrary start-dependent weights, the same sharp product gauge criterion δ^(r−1) h(δ) holds whenever almost all ergodic components in each slot are distal, and in full generality the upper bound reduces modulo such a null set to the Pinsker (zero-entropy) factors. Finally, for one speed on standard spaces whose Pinsker projection comes from a factor with almost all ergodic components distal, we characterize all subsets of exceptional sets by nonnegative dyadic-interval weights of total mass at most one per level: for compact sets (and countable unions of compact sets) this coincides with nullity for every regular summable gauge, whereas we construct a dense G_δ subset of [0,1] that is null for every regular...",
+      "category": "Mathematics",
+      "discipline": "Mathematics",
+      "latest_version": "MV1",
+      "version_count": 1,
+      "first_date": "2027-01-02T04:35:06Z",
+      "latest_date": "2027-01-02T04:35:06Z",
+      "published_date": "2027-01-02",
+      "pdf_url": "https://mathpreprints.org/QJSRN.NRNGP/v1.pdf",
+      "versions": [
+        {
+          "orig_version": "v1",
+          "version": "MV1",
+          "earliest_utc": "2027-01-02 04:35 UTC",
+          "earliest_utc_iso": "2027-01-02T04:35:06Z",
+          "earliest_source": "GitHub",
+          "date": "2027-01-02",
+          "pdf_url": "https://mathpreprints.org/QJSRN.NRNGP/v1.pdf",
+          "lean4": false,
+          "lean4_status": "none",
+          "lean4_url": "",
+          "note": "",
+          "zenodo_record_id": "25888616",
+          "zenodo_url": "https://zenodo.org/records/25888616",
+          "github_tag": "v1",
+          "github_tag_url": "https://github.com/david44hello/paper_exceptional_speeds_sharp_gauges/tree/v1",
+          "hexagon_status": "NONE",
+          "palomar_id": "",
+          "platforms": {
+            "mathfolio": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://mathpreprints.org/QJSRN.NRNGP/mv1/",
+              "utc": "2027-01-02 04:49 UTC",
+              "has_pdf": true
+            },
+            "github": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://github.com/david44hello/paper_exceptional_speeds_sharp_gauges/tree/v1",
+              "tag": "v1",
+              "utc": "2027-01-02 04:35 UTC"
+            },
+            "zenodo": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://zenodo.org/records/25888616",
+              "record_id": "25888616",
+              "doi": "10.5281/zenodo.25888616",
+              "version": "v1",
+              "utc": "2027-01-02 04:39 UTC"
+            },
+            "hexagon": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "version": "",
+              "utc": ""
+            },
+            "palomar": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "utc": ""
+            }
+          },
+          "version_slug": "mv1",
+          "authors": [
+            {
+              "name": "Dave Goel",
+              "orcid": "0009-0008-7568-1943",
+              "handle": "davegoel"
+            }
+          ],
+          "pdf_sha256": "1e993b04f6a3925df1e70e5aadcd8a361c6f53188790f102391e387d7028b1f8",
+          "pdf_bytes": 501342,
+          "proofs": {
+            "has_proofs": false
+          }
+        }
+      ],
+      "mirrors": {
+        "master": {
+          "version": "MV1",
+          "url": "https://mathfolio.org/QJSRN.NRNGP",
+          "status": "Master",
+          "pdf_url": "https://mathpreprints.org/QJSRN.NRNGP/v1.pdf"
+        },
+        "zenodo": {
+          "version": "MV1",
+          "doi": "10.5281/zenodo.25888615",
+          "record_id": "25888616",
+          "url": "https://doi.org/10.5281/zenodo.25888615",
+          "status": "Live (MV1)"
+        },
+        "github": {
+          "repo": "david44hello/paper_exceptional_speeds_sharp_gauges",
+          "version": "MV1",
+          "tag": "v1",
+          "url": "https://github.com/david44hello/paper_exceptional_speeds_sharp_gauges",
+          "status": "Live (MV1)"
+        },
+        "hexagon": {
+          "id": "",
+          "version": "",
+          "url": "",
+          "status": "Not on Hexagon"
+        },
+        "palomar": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "arxiv": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "lean4": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "summary": "",
+          "url": ""
+        },
+        "lean": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "url": ""
+        }
+      }
+    },
     {
       "master_id": "LZXFV.HGDNS",
       "user": "davegoel",
@@ -4790,15 +5104,15 @@
           "earliest_source": "GitHub",
           "date": "2027-01-01",
           "pdf_url": "https://mathpreprints.org/MVKGK.PCFWG/v1.pdf",
-          "lean4": false,
-          "lean4_status": "none",
-          "lean4_url": "",
+          "lean4": true,
+          "lean4_status": "verified",
+          "lean4_url": "https://github.com/david44hello/paper_lacunary_spectral_peeling_tori/tree/main/lean",
           "note": "",
           "zenodo_record_id": "25869239",
           "zenodo_url": "https://zenodo.org/records/25869239",
           "github_tag": "v1",
           "github_tag_url": "https://github.com/david44hello/paper_lacunary_spectral_peeling_tori/tree/v1",
-          "hexagon_status": "NONE",
+          "hexagon_status": "QUEUED",
           "palomar_id": "",
           "platforms": {
             "mathfolio": {
@@ -4826,7 +5140,7 @@
             },
             "hexagon": {
               "present": false,
-              "status": "NONE",
+              "status": "QUEUED",
               "url": "",
               "id": "",
               "version": "",
@@ -4909,17 +5223,17 @@
           "status": ""
         },
         "lean4": {
-          "status": "NONE",
-          "verified": false,
-          "label": "",
-          "summary": "",
-          "url": ""
+          "status": "VERIFIED",
+          "verified": true,
+          "label": "Lean 4",
+          "summary": "Lean 4 verified (14 checked statements)",
+          "url": "https://github.com/david44hello/paper_lacunary_spectral_peeling_tori/tree/main/lean"
         },
         "lean": {
-          "status": "NONE",
-          "verified": false,
-          "label": "",
-          "url": ""
+          "status": "VERIFIED",
+          "verified": true,
+          "label": "Lean 4 verified (14 checked statements)",
+          "url": "https://github.com/david44hello/paper_lacunary_spectral_peeling_tori/tree/main/lean"
         }
       }
     },
@@ -5780,15 +6094,15 @@
           "earliest_source": "GitHub",
           "date": "2027-01-01",
           "pdf_url": "https://mathpreprints.org/KKDTR.VNQKF/v1.pdf",
-          "lean4": false,
-          "lean4_status": "none",
-          "lean4_url": "",
+          "lean4": true,
+          "lean4_status": "verified",
+          "lean4_url": "https://github.com/david44hello/paper_multilinear_ergodic_singular_integrals/tree/main/lean",
           "note": "",
           "zenodo_record_id": "25868138",
           "zenodo_url": "https://zenodo.org/records/25868138",
           "github_tag": "v1",
           "github_tag_url": "https://github.com/david44hello/paper_multilinear_ergodic_singular_integrals/tree/v1",
-          "hexagon_status": "NONE",
+          "hexagon_status": "QUEUED",
           "palomar_id": "",
           "platforms": {
             "mathfolio": {
@@ -5816,7 +6130,7 @@
             },
             "hexagon": {
               "present": false,
-              "status": "NONE",
+              "status": "QUEUED",
               "url": "",
               "id": "",
               "version": "",
@@ -5899,17 +6213,17 @@
           "status": ""
         },
         "lean4": {
-          "status": "NONE",
-          "verified": false,
-          "label": "",
-          "summary": "",
-          "url": ""
+          "status": "VERIFIED",
+          "verified": true,
+          "label": "Lean 4",
+          "summary": "Lean 4 verified (13 checked statements)",
+          "url": "https://github.com/david44hello/paper_multilinear_ergodic_singular_integrals/tree/main/lean"
         },
         "lean": {
-          "status": "NONE",
-          "verified": false,
-          "label": "",
-          "url": ""
+          "status": "VERIFIED",
+          "verified": true,
+          "label": "Lean 4 verified (13 checked statements)",
+          "url": "https://github.com/david44hello/paper_multilinear_ergodic_singular_integrals/tree/main/lean"
         }
       }
     },
@@ -12608,7 +12922,7 @@
           "zenodo_url": "https://zenodo.org/records/25839156",
           "github_tag": "v1",
           "github_tag_url": "https://github.com/david44hello/paper_stationary_words_commuting_ergodic_averages/tree/v1",
-          "hexagon_status": "QUEUED",
+          "hexagon_status": "MODERATION",
           "palomar_id": "",
           "platforms": {
             "mathfolio": {
@@ -12636,7 +12950,7 @@
             },
             "hexagon": {
               "present": false,
-              "status": "QUEUED",
+              "status": "MODERATION",
               "url": "",
               "id": "",
               "version": "",
