@@ -1,7 +1,7 @@
 {
   "site_name": "MathPreprints",
   "domain": "mathpreprints.org",
-  "generated_utc": "2027-01-02T09:29:43Z",
+  "generated_utc": "2027-01-02T09:37:59Z",
   "users": [
     {
       "username": "davegoel",
@@ -9,7 +9,7 @@
       "orcid": "0009-0008-7568-1943",
       "affiliation": "Independent",
       "hosting_mode": "hosted",
-      "paper_count": 797,
+      "paper_count": 799,
       "profile_path": "/u/davegoel/",
       "scholar_url": "https://scholar.google.com/citations?user=9O2t-MoAAAAJ",
       "arxiv_url": "https://arxiv.org/a/goel_d_2.html",
@@ -37,8 +37,338 @@
       "external_works": []
     }
   ],
-  "paper_count": 797,
+  "paper_count": 799,
   "papers": [
+    {
+      "master_id": "CVWHK.HDTDL",
+      "user": "davegoel",
+      "lifecycle_state": "ACTIVE",
+      "author": "Dave Goel",
+      "authors": [
+        {
+          "name": "Dave Goel",
+          "orcid": "0009-0008-7568-1943",
+          "handle": "davegoel"
+        }
+      ],
+      "orcid": "0009-0008-7568-1943",
+      "title": "Polynomial Dimension Forces Integer Chern-Class Splitting for Globally Generated Bundles on Projective Space over Every Field",
+      "abstract": "A central problem linking algebraic geometry, modular representation theory, and Carlsson's (1986) rank conjecture asks whether globally generated rank-t vector bundles F on P^m_k over an arbitrary field k (hyperplane class H = c_1(O(1))) must have completely split integer total Chern class c(F) = ∏_a (1 + aH)^{m_a} (m_a ∈ ℤ_{≥ 0}). Classical extendibility theorems of Schwarzenberger (1961) and Barth–Van de Ven (1974) apply only over ℂ and only as m → ∞ or at non-effective thresholds exponential in the unknown Chern-root imaginary parts, while characteristic-free positivity previously gave only disk bounds. We resolve this problem at explicit polynomial thresholds over every field k (char k ≥ 0) in two stages. First, via an exact Weyl–Frobenius Schur dilation identity paired with Pascal–Lindström–Gessel–Viennot strict perturbation and the Hurwitz staircase identity, every globally generated rank-t bundle F on P^m_k has all nonzero Chern roots α_i ∈ ℂ confined to |arg(α_i)| ≤ π/(2d) whenever m ≥ (2d − 1) C(t, 2) (t ≥ 3, d ≥ 1), alongside π/(m + 1) at t = 2 (m ≥ 2, sharp in SP_m(2); 0 at m = 1) and π/(r + 1) at t = 3 (m ≥ 3r, sharp in SP_{3r}(3) for r ≤ 4). For t ≤ m < C(t, 2), positivity of r × r minors of the consecutive-row Toeplitz matrix (and PF_r of the full Toeplitz matrix at m ≥ rt) recovers Schoenberg's (1955) bound (t − 1)π/(t + r − 1) at m ≥ max(t, r(t − 1)), which Weyl–Frobenius dilation improves by 2(t − 1)/t → 2 (t ≥ 3); conversely, θ_SP(m, t) ≥ π/(⌊m/(t − 1)⌋ + 1). Second, coupling sector confinement with Grothendieck–Riemann–Roch integrality via Euler–sine backward-difference annihilation and a falling-factorial Vandermonde determinant proves c(F) = ∏_{a=0}^c (1 + aH)^{m_a} over any field for c = c_1(F) ≥ 1 and m ≥ M(t, c) = O(c t²) (with O^{t−c} ↪ F for t > c over infinite k or k̄), while for dual pairs (F, F∨(δ)) (δ ≥ 1, incl. constant-rank-t degree-δ matrices) dual sector diamond pinching drops the threshold (up to t-fold) to M(t, δ) = O(δ t²)—asymptotically O(t² + δ t² / ln t) (t ≥ 20, δ ≥ 2), sharp at t = 2, c_1 = δ = 1 (m ≥ 3, via T_{P²}(−1)). Over k = F̄_p, Carlson–Friedlander–Pevtsova image bundles I_j(M) (1 ≤ j ≤ p − 1, rank t ≥ 2) of...",
+      "category": "Mathematics",
+      "discipline": "Mathematics",
+      "latest_version": "MV1",
+      "version_count": 1,
+      "first_date": "2027-01-02T09:30:45Z",
+      "latest_date": "2027-01-02T09:30:45Z",
+      "published_date": "2027-01-02",
+      "pdf_url": "https://mathpreprints.org/CVWHK.HDTDL/v1.pdf",
+      "versions": [
+        {
+          "orig_version": "v1",
+          "version": "MV1",
+          "earliest_utc": "2027-01-02 09:30 UTC",
+          "earliest_utc_iso": "2027-01-02T09:30:45Z",
+          "earliest_source": "GitHub",
+          "date": "2027-01-02",
+          "pdf_url": "https://mathpreprints.org/CVWHK.HDTDL/v1.pdf",
+          "lean4": false,
+          "lean4_status": "none",
+          "lean4_url": "",
+          "note": "",
+          "zenodo_record_id": "25893665",
+          "zenodo_url": "https://zenodo.org/records/25893665",
+          "github_tag": "v1",
+          "github_tag_url": "https://github.com/david44hello/paper_chern_class_splitting_polynomial_dim/tree/v1",
+          "hexagon_status": "NONE",
+          "palomar_id": "",
+          "platforms": {
+            "mathfolio": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://mathpreprints.org/CVWHK.HDTDL/mv1/",
+              "utc": "2027-01-02 09:37 UTC",
+              "has_pdf": true
+            },
+            "github": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://github.com/david44hello/paper_chern_class_splitting_polynomial_dim/tree/v1",
+              "tag": "v1",
+              "utc": "2027-01-02 09:30 UTC"
+            },
+            "zenodo": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://zenodo.org/records/25893665",
+              "record_id": "25893665",
+              "doi": "10.5281/zenodo.25893665",
+              "version": "v1",
+              "utc": "2027-01-02 09:35 UTC"
+            },
+            "hexagon": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "version": "",
+              "utc": ""
+            },
+            "palomar": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "utc": ""
+            }
+          },
+          "version_slug": "mv1",
+          "authors": [
+            {
+              "name": "Dave Goel",
+              "orcid": "0009-0008-7568-1943",
+              "handle": "davegoel"
+            }
+          ],
+          "pdf_sha256": "04d0aadbf723d8ade30ed56ca1b86b8391a462e0dfec55623da2684f05507eb9",
+          "pdf_bytes": 650453,
+          "proofs": {
+            "has_proofs": true,
+            "sha256sums_url": "https://mathpreprints.org/CVWHK.HDTDL/proofs/v1/SHA256SUMS.txt",
+            "tsr_url": "https://mathpreprints.org/CVWHK.HDTDL/proofs/v1/weyl_frobenius_splitting_v1.pdf.tsr",
+            "tsr_sums_url": "https://mathpreprints.org/CVWHK.HDTDL/proofs/v1/SHA256SUMS.txt.tsr",
+            "ots_url": "https://mathpreprints.org/CVWHK.HDTDL/proofs/v1/weyl_frobenius_splitting_v1.pdf.ots",
+            "ots_sums_url": "https://mathpreprints.org/CVWHK.HDTDL/proofs/v1/SHA256SUMS.txt.ots",
+            "proof_doc_url": "https://mathpreprints.org/CVWHK.HDTDL/proofs/v1/TIMESTAMP_PROOF.md",
+            "github_timestamps_url": "https://github.com/david44hello/paper_chern_class_splitting_polynomial_dim/tree/main/timestamps/v1",
+            "files": [
+              "SHA256SUMS.txt",
+              "SHA256SUMS.txt.ots",
+              "SHA256SUMS.txt.tsr",
+              "TIMESTAMP_PROOF.md",
+              "TIMESTAMP_PROOF.txt",
+              "weyl_frobenius_splitting_v1.pdf.ots",
+              "weyl_frobenius_splitting_v1.pdf.tsr"
+            ]
+          }
+        }
+      ],
+      "mirrors": {
+        "master": {
+          "version": "MV1",
+          "url": "https://mathfolio.org/CVWHK.HDTDL",
+          "status": "Master",
+          "pdf_url": "https://mathpreprints.org/CVWHK.HDTDL/v1.pdf"
+        },
+        "zenodo": {
+          "version": "MV1",
+          "doi": "10.5281/zenodo.25893664",
+          "record_id": "25893665",
+          "url": "https://doi.org/10.5281/zenodo.25893664",
+          "status": "Live (MV1)"
+        },
+        "github": {
+          "repo": "david44hello/paper_chern_class_splitting_polynomial_dim",
+          "version": "MV1",
+          "tag": "v1",
+          "url": "https://github.com/david44hello/paper_chern_class_splitting_polynomial_dim",
+          "status": "Live (MV1)"
+        },
+        "hexagon": {
+          "id": "",
+          "version": "",
+          "url": "",
+          "status": "Not on Hexagon"
+        },
+        "palomar": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "arxiv": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "lean4": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "summary": "",
+          "url": ""
+        },
+        "lean": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "url": ""
+        }
+      }
+    },
+    {
+      "master_id": "RMRXQ.LZLBB",
+      "user": "davegoel",
+      "lifecycle_state": "ACTIVE",
+      "author": "Dave Goel",
+      "authors": [
+        {
+          "name": "Dave Goel",
+          "orcid": "0009-0008-7568-1943",
+          "handle": "davegoel"
+        }
+      ],
+      "orcid": "0009-0008-7568-1943",
+      "title": "Subadditive and Lyapunov Theorems Hold on Finite von Neumann Algebras, and Positive Matrix Orbits Split into Three Regimes",
+      "abstract": "We introduce subadditive and multiplicative cocycle peeling, a self-contained framework unifying noncommutative and classical subadditive ergodic theory, multiparameter strong subadditive convergence, Oseledets and von Neumann Lyapunov spectra, and orbital matrix-cocycle Lyapunov exponents along nonlinear and sublinear time scales on arbitrary finite von Neumann algebras $(\\mathcal{M},\\tau)$. First, pairing a GNS Radon–Nikodym proof of Takesaki's normal–singular decomposition with recursive singular peeling $\\omega_{r+1}:=\\sigma_r\\circ\\Phi_*$, we establish the exact Noncommutative Kingman Decomposition $S_n=\\sum_{j=0}^{n-1}\\Phi^j(h)+R_n$ and Noncommutative Kingman Subadditive Ergodic Theorem ($\\frac{1}{n}S_n\\to P_{\\mathrm{Fix}}(h)$ bilaterally almost uniformly and in $L^1$) for any normal positive unital trace-preserving (PUTP) contraction $\\Phi$ on an arbitrary finite von Neumann algebra, upgrading to two-sided a.u. and $L^p$ convergence for bounded Schwarz processes, together with a continuous-time semigroup Kingman theorem. Second, introducing the $d$-dimensional Möbius defect $W_{\\mathbf{k}}$ and iterating a constructive operator-tower majorant $A_\\delta$ alongside an Orlicz automatic-normality lemma, we prove unrestricted ($\\min_i N_i\\to\\infty$) b.a.u. and $L^1$ convergence $\\frac{1}{N_1\\cdots N_d}S_{\\mathbf{N}}\\to P_{\\mathrm{Fix}}(h)$ on $L(\\log L)^{(2+\\delta)(d-1)}(\\mathcal{M},\\tau)$ for strong $d$-parameter subadditive processes with uniformly Orlicz-bounded Möbius defects, plus a general coordinate-wise b.a.u. $\\limsup$ bound without Möbius positivity. Third, we give a self-contained proof of the full classical two-sided Oseledets Multiplicative Ergodic Theorem (via gap induction) and establish deterministic and quenched $\\mu$-a.e. Noncommutative Von Neumann Factor Lyapunov Spectra $\\nu_{\\mathrm{Lyap}}$ via a corner-projection proof of Fack–Kosaki log-singular-value subadditivity from Fuglede–Kadison determinant multiplicativity. Fourth, for positive-cone cocycles $A:X\\to[m,M]^{r\\times r}$, we prove sub-Gaussian finite-time Lyapunov concentration for finite-range Bernoulli products $A^{(N)}$ and establish a sharp Three-Regime Orbital Lyapunov Phase...",
+      "category": "Mathematics",
+      "discipline": "Mathematics",
+      "latest_version": "MV1",
+      "version_count": 1,
+      "first_date": "2027-01-02T09:27:30Z",
+      "latest_date": "2027-01-02T09:27:30Z",
+      "published_date": "2027-01-02",
+      "pdf_url": "https://mathpreprints.org/RMRXQ.LZLBB/v1.pdf",
+      "versions": [
+        {
+          "orig_version": "v1",
+          "version": "MV1",
+          "earliest_utc": "2027-01-02 09:27 UTC",
+          "earliest_utc_iso": "2027-01-02T09:27:30Z",
+          "earliest_source": "GitHub",
+          "date": "2027-01-02",
+          "pdf_url": "https://mathpreprints.org/RMRXQ.LZLBB/v1.pdf",
+          "lean4": false,
+          "lean4_status": "none",
+          "lean4_url": "",
+          "note": "",
+          "zenodo_record_id": "25893609",
+          "zenodo_url": "https://zenodo.org/records/25893609",
+          "github_tag": "v1",
+          "github_tag_url": "https://github.com/david44hello/paper_subadditive_cocycle_peeling/tree/v1",
+          "hexagon_status": "NONE",
+          "palomar_id": "",
+          "platforms": {
+            "mathfolio": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://mathpreprints.org/RMRXQ.LZLBB/mv1/",
+              "utc": "2027-01-02 09:37 UTC",
+              "has_pdf": true
+            },
+            "github": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://github.com/david44hello/paper_subadditive_cocycle_peeling/tree/v1",
+              "tag": "v1",
+              "utc": "2027-01-02 09:27 UTC"
+            },
+            "zenodo": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://zenodo.org/records/25893609",
+              "record_id": "25893609",
+              "doi": "10.5281/zenodo.25893609",
+              "version": "v1",
+              "utc": "2027-01-02 09:35 UTC"
+            },
+            "hexagon": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "version": "",
+              "utc": ""
+            },
+            "palomar": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "utc": ""
+            }
+          },
+          "version_slug": "mv1",
+          "authors": [
+            {
+              "name": "Dave Goel",
+              "orcid": "0009-0008-7568-1943",
+              "handle": "davegoel"
+            }
+          ],
+          "pdf_sha256": "f07071c1cfdf0e44575918fcef9ca5694c547a136f18760c36fb84d002dcaa0d",
+          "pdf_bytes": 719940,
+          "proofs": {
+            "has_proofs": true,
+            "sha256sums_url": "https://mathpreprints.org/RMRXQ.LZLBB/proofs/v1/SHA256SUMS.txt",
+            "tsr_url": "https://mathpreprints.org/RMRXQ.LZLBB/proofs/v1/subadditive_cocycle_peeling_v1.pdf.tsr",
+            "tsr_sums_url": "https://mathpreprints.org/RMRXQ.LZLBB/proofs/v1/SHA256SUMS.txt.tsr",
+            "ots_url": "https://mathpreprints.org/RMRXQ.LZLBB/proofs/v1/subadditive_cocycle_peeling_v1.pdf.ots",
+            "ots_sums_url": "https://mathpreprints.org/RMRXQ.LZLBB/proofs/v1/SHA256SUMS.txt.ots",
+            "proof_doc_url": "https://mathpreprints.org/RMRXQ.LZLBB/proofs/v1/TIMESTAMP_PROOF.md",
+            "github_timestamps_url": "https://github.com/david44hello/paper_subadditive_cocycle_peeling/tree/main/timestamps/v1",
+            "files": [
+              "SHA256SUMS.txt",
+              "SHA256SUMS.txt.ots",
+              "SHA256SUMS.txt.tsr",
+              "TIMESTAMP_PROOF.md",
+              "TIMESTAMP_PROOF.txt",
+              "subadditive_cocycle_peeling_v1.pdf.ots",
+              "subadditive_cocycle_peeling_v1.pdf.tsr"
+            ]
+          }
+        }
+      ],
+      "mirrors": {
+        "master": {
+          "version": "MV1",
+          "url": "https://mathfolio.org/RMRXQ.LZLBB",
+          "status": "Master",
+          "pdf_url": "https://mathpreprints.org/RMRXQ.LZLBB/v1.pdf"
+        },
+        "zenodo": {
+          "version": "MV1",
+          "doi": "10.5281/zenodo.25893608",
+          "record_id": "25893609",
+          "url": "https://doi.org/10.5281/zenodo.25893608",
+          "status": "Live (MV1)"
+        },
+        "github": {
+          "repo": "david44hello/paper_subadditive_cocycle_peeling",
+          "version": "MV1",
+          "tag": "v1",
+          "url": "https://github.com/david44hello/paper_subadditive_cocycle_peeling",
+          "status": "Live (MV1)"
+        },
+        "hexagon": {
+          "id": "",
+          "version": "",
+          "url": "",
+          "status": "Not on Hexagon"
+        },
+        "palomar": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "arxiv": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "lean4": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "summary": "",
+          "url": ""
+        },
+        "lean": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "url": ""
+        }
+      }
+    },
     {
       "master_id": "NRKNH.WNQQR",
       "user": "davegoel",
@@ -1721,15 +2051,15 @@
           "earliest_source": "GitHub",
           "date": "2027-01-02",
           "pdf_url": "https://mathpreprints.org/TTNGQ.GPVDB/v1.pdf",
-          "lean4": false,
-          "lean4_status": "none",
-          "lean4_url": "",
+          "lean4": true,
+          "lean4_status": "partial",
+          "lean4_url": "https://github.com/david44hello/paper_prescribing_ergodic_divergence/tree/main/lean",
           "note": "",
           "zenodo_record_id": "25886595",
           "zenodo_url": "https://zenodo.org/records/25886595",
           "github_tag": "v1",
           "github_tag_url": "https://github.com/david44hello/paper_prescribing_ergodic_divergence/tree/v1",
-          "hexagon_status": "NONE",
+          "hexagon_status": "QUEUED",
           "palomar_id": "",
           "platforms": {
             "mathfolio": {
@@ -1757,7 +2087,7 @@
             },
             "hexagon": {
               "present": false,
-              "status": "NONE",
+              "status": "QUEUED",
               "url": "",
               "id": "",
               "version": "",
@@ -1840,17 +2170,17 @@
           "status": ""
         },
         "lean4": {
-          "status": "NONE",
+          "status": "PARTIAL",
           "verified": false,
-          "label": "",
-          "summary": "",
-          "url": ""
+          "label": "Lean 4 (partial)",
+          "summary": "Partial Lean 4 companion (selected steps; see paper footnote)",
+          "url": "https://github.com/david44hello/paper_prescribing_ergodic_divergence/tree/main/lean"
         },
         "lean": {
-          "status": "NONE",
+          "status": "PARTIAL",
           "verified": false,
-          "label": "",
-          "url": ""
+          "label": "Partial Lean 4 companion (selected steps; see paper footnote)",
+          "url": "https://github.com/david44hello/paper_prescribing_ergodic_divergence/tree/main/lean"
         }
       }
     },
@@ -2304,15 +2634,15 @@
           "earliest_source": "GitHub",
           "date": "2027-01-02",
           "pdf_url": "https://mathpreprints.org/VVRXX.QDTFF/v1.pdf",
-          "lean4": false,
-          "lean4_status": "none",
-          "lean4_url": "",
+          "lean4": true,
+          "lean4_status": "partial",
+          "lean4_url": "https://github.com/david44hello/paper_sated_box_splitting_uniform_ww/tree/main/lean",
           "note": "",
           "zenodo_record_id": "25886493",
           "zenodo_url": "https://zenodo.org/records/25886493",
           "github_tag": "v1",
           "github_tag_url": "https://github.com/david44hello/paper_sated_box_splitting_uniform_ww/tree/v1",
-          "hexagon_status": "NONE",
+          "hexagon_status": "QUEUED",
           "palomar_id": "",
           "platforms": {
             "mathfolio": {
@@ -2340,7 +2670,7 @@
             },
             "hexagon": {
               "present": false,
-              "status": "NONE",
+              "status": "QUEUED",
               "url": "",
               "id": "",
               "version": "",
@@ -2423,17 +2753,17 @@
           "status": ""
         },
         "lean4": {
-          "status": "NONE",
+          "status": "PARTIAL",
           "verified": false,
-          "label": "",
-          "summary": "",
-          "url": ""
+          "label": "Lean 4 (partial)",
+          "summary": "Partial Lean 4 companion (selected steps; see paper footnote)",
+          "url": "https://github.com/david44hello/paper_sated_box_splitting_uniform_ww/tree/main/lean"
         },
         "lean": {
-          "status": "NONE",
+          "status": "PARTIAL",
           "verified": false,
-          "label": "",
-          "url": ""
+          "label": "Partial Lean 4 companion (selected steps; see paper footnote)",
+          "url": "https://github.com/david44hello/paper_sated_box_splitting_uniform_ww/tree/main/lean"
         }
       }
     },
@@ -4955,15 +5285,15 @@
           "earliest_source": "GitHub",
           "date": "2027-01-01",
           "pdf_url": "https://mathpreprints.org/TZMDL.RNTWZ/v1.pdf",
-          "lean4": false,
-          "lean4_status": "none",
-          "lean4_url": "",
+          "lean4": true,
+          "lean4_status": "verified",
+          "lean4_url": "https://github.com/david44hello/paper_semistable_bundles_typical_surfaces/tree/main/lean",
           "note": "",
           "zenodo_record_id": "25875425",
           "zenodo_url": "https://zenodo.org/records/25875425",
           "github_tag": "v1",
           "github_tag_url": "https://github.com/david44hello/paper_semistable_bundles_typical_surfaces/tree/v1",
-          "hexagon_status": "NONE",
+          "hexagon_status": "QUEUED",
           "palomar_id": "",
           "platforms": {
             "mathfolio": {
@@ -4991,7 +5321,7 @@
             },
             "hexagon": {
               "present": false,
-              "status": "NONE",
+              "status": "QUEUED",
               "url": "",
               "id": "",
               "version": "",
@@ -5074,17 +5404,17 @@
           "status": ""
         },
         "lean4": {
-          "status": "NONE",
-          "verified": false,
-          "label": "",
-          "summary": "",
-          "url": ""
+          "status": "VERIFIED",
+          "verified": true,
+          "label": "Lean 4",
+          "summary": "Lean 4 verified (19 checked statements)",
+          "url": "https://github.com/david44hello/paper_semistable_bundles_typical_surfaces/tree/main/lean"
         },
         "lean": {
-          "status": "NONE",
-          "verified": false,
-          "label": "",
-          "url": ""
+          "status": "VERIFIED",
+          "verified": true,
+          "label": "Lean 4 verified (19 checked statements)",
+          "url": "https://github.com/david44hello/paper_semistable_bundles_typical_surfaces/tree/main/lean"
         }
       }
     },
@@ -5355,16 +5685,104 @@
       ],
       "orcid": "0009-0008-7568-1943",
       "title": "Constant-Degree and Large-Prime Cases of Carlsson's (1986) Rank Conjecture Hold",
-      "abstract": "Let p ≥ 3 be an odd prime, h ≥ 4, and E = (ℤ/p)^h act freely on a connected nonempty finite E-CW complex X with ordinary mod-p cohomology M = H*(X; k) over the algebraic closure k of 𝔽_p. Carlsson's (1986) rank conjecture predicts dim_k M ≥ 2^h without dimension, Poincaré duality, or trivial-action hypotheses. Across earlier higher-codimension Chow-obstruction results at odd transgression degrees n = 2d₀ − 1 ≥ 1, every degree threshold for arbitrary generic homology rank a ≥ 1 grew at least linearly in the cyclic norm rank B = b_max(M) (from n ≥ 2p^(B−1) + 1 down to n ≥ 2.89 B), every polynomial-root obstruction stopped at n ≥ 3, blowup-free bundle methods required dim V₀, dim W₀, codim(Z_drop) ≥ t₁ + 1, and the trivial-norm prime threshold stood at p ≥ 2^h − 1. We break all four barriers via interlocking geometric and modular-representation-theoretic mechanisms: (1) dual-bundle Segre generating duality, lacunary hook-Schur Pringsheim confinement (with an alternating-parity hook-Schur refinement), and ambient-restriction Chow decoupling on L₀ ≅ ℙ^(t₁) ⊆ M₀ ≅ ℙ^m ⊆ ℙ(V₀) ∖ Z_drop, slashing the arbitrary-a degree threshold to O(1) across single-stage and singular multi-stage nonlinear towers (n ≥ 11 for m ≥ t₁, n ≥ 7 for m ≥ 2t₁, n ≥ 5 for m ≥ (5/2)t₁, and all odd n ≥ 3 for m ≥ 5t₁ or t₁ ≤ 3) alongside dual sharpness at t₁ = m = 4 (including a golden-ratio pentagonal extremizer) and in codimension t₁; (2) exact acyclic Betti Chern resolution, dual-bundle boundary rigidity (c_(t₁)(G) = 0), and finite-m right-half-plane confinement, penetrating the n = 1 barrier across all odd primes p ≥ 3, all a ≥ 1, and all t₁ ≥ 1 (eliminating τ_low < a for t₁ ≤ 2, τ_low ≤ a/2 for t₁ = 3, and arbitrary-rank τ_low ≤ θa for any θ < 1 once m ≥ α(θ)t₁, e.g. m ≥ 5t₁ for τ_low ≤ 0 and m ≥ 11, 16, 21 for t₁ = 4, 5, 6, while forcing universal tail Betti floors ≥ 4 / ≥ 5 and c_(t₁)(G) = 0 at a = 1); (3) characteristic-free incidence extraction and the exact cyclic and graded multi-vector norm-support dimension theorems over k(ℤ/p)^r (dim_k N ≥ p + r − 1 for all r ≥ 2, sharp dim_k N ≥ 1 + r(p − 1) for r = 2, 3, 4 at every prime p ≥ 2 and for r = 5, p = 3, and graded multi-vector bound...",
+      "abstract": "Let p ≥ 3 be an odd prime, h ≥ 4, and E = (ℤ/p)^h act freely on a connected nonempty finite E-CW complex X with ordinary mod-p cohomology M = H*(X; k) over k = F̄_p. Carlsson's (1986) rank conjecture predicts dim_k M ≥ 2^h without dimension, Poincaré duality, or trivial-action hypotheses. Across earlier Chow-obstruction results at odd transgression degrees n = 2d_0 − 1 ≥ 1, every degree threshold for arbitrary generic homology rank a ≥ 1 grew at least linearly in B = b_max(M), every polynomial-root obstruction stopped at n ≥ 3, blowup-free bundle methods required dim V_0, dim W_0, codim(Z_drop) ≥ t_1 + 1, and every prime-threshold collapse weakened at small primes (stopping at p ≥ 2^h − 1). We break all five barriers via six interlocking mechanisms: (1) dual-bundle Segre generating duality, lacunary hook-Schur Pringsheim confinement (with an alternating-parity refinement), and ambient-restriction Chow decoupling, slashing the arbitrary-a degree threshold to O(1) across single- and multi-stage nonlinear towers (n ≥ 11 for m ≥ t_1, 7 for 2t_1, 5 for (5/2)t_1, and all odd n ≥ 3 for m ≥ 5t_1 or t_1 ≤ 3) with dual sharpness at t_1 = m = 4; (2) acyclic Betti Chern resolution, dual-bundle boundary rigidity, and the Characteristic-Free Schur–Hurwitz Half-Plane and Dual Strip Theorem (over any algebraically closed field of arbitrary characteristic, m ≥ max(t, C(t,2)) forces Re(α_i) ≥ 0 and dual-pair strip 0 ≤ Re(α_i), Re(β_i) ≤ δ, sharp at m = t ≥ 4 via T_{P^t}(−1) and at t = 4, m = 5, with |β_i| ≤ δ at t = m = 2 and ≤ √2 δ at t = m = 3), eliminating all τ_low(D', d) ≤ a (including r_1 = 0) across all odd n ≥ 1, t_1, a ≥ 1, and odd p ≥ 3 at m ≥ max(t_1, C(t_1,2)) (d_0 ≤ a) plus τ_low ≤ θa (θ < 1) at linear m ≥ α(θ) t_1; (3) Kronecker–Schur small-prime bundle collapse and characteristic-free Porteous multi-vector extraction: whenever |β_i| < p (unconditional at t_1 = m = 2 for all odd p ≥ 3, t_1 = m = 3 at p = 3, and m ≥ α_KS(p) t_1 with α_KS(3) = 10), the n = 1 Chow factor collapses to Q_a(γ) = γ^a, forcing τ_low(M, d) ≥ 2a, c_{t_1−a+1}(G) = ⋯ = c_{t_1}(G) = 0, and an a-dimensional simultaneous norm-support subspace V_sub ⊆ M^{d+1}; (4) exact cyclic and multi-vector...",
       "category": "Mathematics",
       "discipline": "Mathematics",
-      "latest_version": "MV2",
-      "version_count": 2,
+      "latest_version": "MV3",
+      "version_count": 3,
       "first_date": "2027-01-01T15:12:21Z",
-      "latest_date": "2027-01-02T04:30:29Z",
+      "latest_date": "2027-01-02T09:25:41Z",
       "published_date": "2027-01-01",
-      "pdf_url": "https://mathpreprints.org/ZBDXQ.WFVNP/v2.pdf",
+      "pdf_url": "https://mathpreprints.org/ZBDXQ.WFVNP/v3.pdf",
       "versions": [
+        {
+          "orig_version": "v3",
+          "version": "MV3",
+          "earliest_utc": "2027-01-02 09:25 UTC",
+          "earliest_utc_iso": "2027-01-02T09:25:41Z",
+          "earliest_source": "GitHub",
+          "date": "2027-01-02",
+          "pdf_url": "https://mathpreprints.org/ZBDXQ.WFVNP/v3.pdf",
+          "lean4": true,
+          "lean4_status": "partial",
+          "lean4_url": "https://github.com/david44hello/paper_carlsson_const_deg_large_p/tree/main/lean",
+          "note": "",
+          "zenodo_record_id": "25893654",
+          "zenodo_url": "https://zenodo.org/records/25893654",
+          "github_tag": "v3",
+          "github_tag_url": "https://github.com/david44hello/paper_carlsson_const_deg_large_p/tree/v3",
+          "hexagon_status": "NONE",
+          "palomar_id": "",
+          "platforms": {
+            "mathfolio": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://mathpreprints.org/ZBDXQ.WFVNP/mv3/",
+              "utc": "2027-01-02 09:30 UTC",
+              "has_pdf": true
+            },
+            "github": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://github.com/david44hello/paper_carlsson_const_deg_large_p/tree/v3",
+              "tag": "v3",
+              "utc": "2027-01-02 09:25 UTC"
+            },
+            "zenodo": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://zenodo.org/records/25893654",
+              "record_id": "25893654",
+              "doi": "10.5281/zenodo.25893654",
+              "version": "v3",
+              "utc": "2027-01-02 09:30 UTC"
+            },
+            "hexagon": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "version": "",
+              "utc": ""
+            },
+            "palomar": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "utc": ""
+            }
+          },
+          "version_slug": "mv3",
+          "authors": [
+            {
+              "name": "Dave Goel",
+              "orcid": "0009-0008-7568-1943",
+              "handle": "davegoel"
+            }
+          ],
+          "pdf_sha256": "f54098d1b0f08e6c06b257d478ae6301d9d6aae7442f30c9b0ed332457aa978a",
+          "pdf_bytes": 1082190,
+          "proofs": {
+            "has_proofs": true,
+            "sha256sums_url": "https://mathpreprints.org/ZBDXQ.WFVNP/proofs/v3/SHA256SUMS.txt",
+            "tsr_url": "https://mathpreprints.org/ZBDXQ.WFVNP/proofs/v3/carlsson_const_deg_large_p_v3.pdf.tsr",
+            "tsr_sums_url": "https://mathpreprints.org/ZBDXQ.WFVNP/proofs/v3/SHA256SUMS.txt.tsr",
+            "ots_url": "https://mathpreprints.org/ZBDXQ.WFVNP/proofs/v3/carlsson_const_deg_large_p_v3.pdf.ots",
+            "ots_sums_url": "https://mathpreprints.org/ZBDXQ.WFVNP/proofs/v3/SHA256SUMS.txt.ots",
+            "proof_doc_url": "https://mathpreprints.org/ZBDXQ.WFVNP/proofs/v3/TIMESTAMP_PROOF.md",
+            "github_timestamps_url": "https://github.com/david44hello/paper_carlsson_const_deg_large_p/tree/main/timestamps/v3",
+            "files": [
+              "SHA256SUMS.txt",
+              "SHA256SUMS.txt.ots",
+              "SHA256SUMS.txt.tsr",
+              "TIMESTAMP_PROOF.md",
+              "TIMESTAMP_PROOF.txt",
+              "carlsson_const_deg_large_p_v3.pdf.ots",
+              "carlsson_const_deg_large_p_v3.pdf.tsr"
+            ]
+          }
+        },
         {
           "orig_version": "v2",
           "version": "MV2",
@@ -5372,7 +5790,7 @@
           "earliest_utc_iso": "2027-01-02T04:30:29Z",
           "earliest_source": "GitHub",
           "date": "2027-01-02",
-          "pdf_url": "https://mathpreprints.org/ZBDXQ.WFVNP/v2.pdf",
+          "pdf_url": "https://zenodo.org/records/25888808/files/carlsson_const_deg_large_p_v2.pdf",
           "lean4": true,
           "lean4_status": "partial",
           "lean4_url": "https://github.com/david44hello/paper_carlsson_const_deg_large_p/tree/main/lean",
@@ -5460,7 +5878,7 @@
           "earliest_utc_iso": "2027-01-01T15:12:21Z",
           "earliest_source": "GitHub",
           "date": "2027-01-01",
-          "pdf_url": "https://zenodo.org/records/25869366/files/carlsson_const_deg_large_p_v1.pdf",
+          "pdf_url": "https://mathpreprints.org/ZBDXQ.WFVNP/v1.pdf",
           "lean4": false,
           "lean4_status": "none",
           "lean4_url": "",
@@ -5544,24 +5962,24 @@
       ],
       "mirrors": {
         "master": {
-          "version": "MV2",
+          "version": "MV3",
           "url": "https://mathfolio.org/ZBDXQ.WFVNP",
           "status": "Master",
-          "pdf_url": "https://mathpreprints.org/ZBDXQ.WFVNP/v2.pdf"
+          "pdf_url": "https://mathpreprints.org/ZBDXQ.WFVNP/v3.pdf"
         },
         "zenodo": {
-          "version": "MV2",
+          "version": "MV3",
           "doi": "10.5281/zenodo.25869365",
-          "record_id": "25888808",
+          "record_id": "25893654",
           "url": "https://doi.org/10.5281/zenodo.25869365",
-          "status": "Live (MV2)"
+          "status": "Live (MV3)"
         },
         "github": {
           "repo": "david44hello/paper_carlsson_const_deg_large_p",
-          "version": "MV2",
-          "tag": "v2",
+          "version": "MV3",
+          "tag": "v3",
           "url": "https://github.com/david44hello/paper_carlsson_const_deg_large_p",
-          "status": "Live (MV2)"
+          "status": "Live (MV3)"
         },
         "hexagon": {
           "id": "",
@@ -7276,15 +7694,15 @@
           "earliest_source": "GitHub",
           "date": "2027-01-01",
           "pdf_url": "https://mathpreprints.org/XPSDG.XXRBV/v1.pdf",
-          "lean4": false,
-          "lean4_status": "none",
-          "lean4_url": "",
+          "lean4": true,
+          "lean4_status": "verified",
+          "lean4_url": "https://github.com/david44hello/paper_modular_martingale_peeling/tree/main/lean",
           "note": "",
           "zenodo_record_id": "25867500",
           "zenodo_url": "https://zenodo.org/records/25867500",
           "github_tag": "v1",
           "github_tag_url": "https://github.com/david44hello/paper_modular_martingale_peeling/tree/v1",
-          "hexagon_status": "NONE",
+          "hexagon_status": "QUEUED",
           "palomar_id": "",
           "platforms": {
             "mathfolio": {
@@ -7312,7 +7730,7 @@
             },
             "hexagon": {
               "present": false,
-              "status": "NONE",
+              "status": "QUEUED",
               "url": "",
               "id": "",
               "version": "",
@@ -7395,17 +7813,17 @@
           "status": ""
         },
         "lean4": {
-          "status": "NONE",
-          "verified": false,
-          "label": "",
-          "summary": "",
-          "url": ""
+          "status": "VERIFIED",
+          "verified": true,
+          "label": "Lean 4",
+          "summary": "Lean 4 verified (26 checked statements)",
+          "url": "https://github.com/david44hello/paper_modular_martingale_peeling/tree/main/lean"
         },
         "lean": {
-          "status": "NONE",
-          "verified": false,
-          "label": "",
-          "url": ""
+          "status": "VERIFIED",
+          "verified": true,
+          "label": "Lean 4 verified (26 checked statements)",
+          "url": "https://github.com/david44hello/paper_modular_martingale_peeling/tree/main/lean"
         }
       }
     },
@@ -12116,15 +12534,15 @@
           "earliest_source": "GitHub",
           "date": "2026-12-31",
           "pdf_url": "https://mathpreprints.org/BNTFL.MBLPG/v1.pdf",
-          "lean4": false,
-          "lean4_status": "none",
-          "lean4_url": "",
+          "lean4": true,
+          "lean4_status": "partial",
+          "lean4_url": "https://github.com/david44hello/paper_carlsson_rank_multiscale_even_unconditional/tree/main/lean",
           "note": "",
           "zenodo_record_id": "25852632",
           "zenodo_url": "https://zenodo.org/records/25852632",
           "github_tag": "v1",
           "github_tag_url": "https://github.com/david44hello/paper_carlsson_rank_multiscale_even_unconditional/tree/v1",
-          "hexagon_status": "NONE",
+          "hexagon_status": "QUEUED",
           "palomar_id": "",
           "platforms": {
             "mathfolio": {
@@ -12152,7 +12570,7 @@
             },
             "hexagon": {
               "present": false,
-              "status": "NONE",
+              "status": "QUEUED",
               "url": "",
               "id": "",
               "version": "",
@@ -12235,17 +12653,17 @@
           "status": ""
         },
         "lean4": {
-          "status": "NONE",
+          "status": "PARTIAL",
           "verified": false,
-          "label": "",
-          "summary": "",
-          "url": ""
+          "label": "Lean 4 (partial)",
+          "summary": "Partial Lean 4 companion (selected steps; see paper footnote)",
+          "url": "https://github.com/david44hello/paper_carlsson_rank_multiscale_even_unconditional/tree/main/lean"
         },
         "lean": {
-          "status": "NONE",
+          "status": "PARTIAL",
           "verified": false,
-          "label": "",
-          "url": ""
+          "label": "Partial Lean 4 companion (selected steps; see paper footnote)",
+          "url": "https://github.com/david44hello/paper_carlsson_rank_multiscale_even_unconditional/tree/main/lean"
         }
       }
     },
