@@ -270,6 +270,11 @@ main {
   font-weight: 700;
 }
 
+.stat-chip-note {
+  color: var(--subtle);
+  font-size: 12px;
+}
+
 /* ─── Index (Users Directory) ─────────────────────────────────────────────── */
 
 .section-band {
@@ -789,6 +794,12 @@ a.pill:hover {
   border-color: var(--indigo-line);
 }
 
+.pill-highlight {
+  background: var(--amber-pale);
+  color: var(--amber);
+  border-color: var(--amber-line);
+}
+
 .pill-muted {
   background: var(--slate-pale);
   color: var(--subtle);
@@ -935,6 +946,23 @@ a.tag:hover {
 .chip-btn:hover {
   border-color: var(--navy-mid);
   color: var(--navy);
+}
+
+.chip-btn-highlight {
+  border-color: var(--amber-line);
+  color: var(--amber);
+  background: var(--amber-pale);
+}
+
+.chip-btn-highlight:hover {
+  border-color: var(--amber);
+  color: var(--amber);
+}
+
+.chip-btn-highlight.is-active {
+  background: var(--navy);
+  border-color: var(--navy);
+  color: #ffffff;
 }
 
 .chip-btn.is-active {

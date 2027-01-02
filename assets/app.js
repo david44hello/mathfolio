@@ -668,13 +668,29 @@
     var resetBtn = document.getElementById("lean-reset-btn");
     var activeSource = "all";
 
+    function syncBlogUrlParam() {
+      if (!window.history || !window.history.replaceState) return;
+      try {
+        var url = new URL(window.location.href);
+        if (activeSource === "highlights") {
+          url.searchParams.set("view", "highlights");
+        } else {
+          url.searchParams.delete("view");
+        }
+        window.history.replaceState(null, "", url.pathname + url.search + (activeSource === "highlights" ? "" : url.hash));
+      } catch (e) {}
+    }
+
     function applyBlogFilters() {
       var q = searchInput ? searchInput.value.trim().toLowerCase() : "";
       var shown = 0;
       cards.forEach(function (card) {
         var src = card.getAttribute("data-source") || "ours";
+        var isHi = card.getAttribute("data-highlight") === "1";
         var hay = card.getAttribute("data-search") || "";
-        var okSrc = activeSource === "all" || src === activeSource;
+        var okSrc =
+          activeSource === "all" ||
+          (activeSource === "highlights" ? isHi : src === activeSource);
         var okQ = !q || hay.indexOf(q) !== -1;
         var visible = okSrc && okQ;
         card.hidden = !visible;
@@ -683,8 +699,14 @@
       if (countEl) {
         if (isOwnerStatsEnabled()) {
           countEl.textContent = "Showing " + shown + " of " + cards.length + (cards.length === 1 ? " post" : " posts");
+        } else if (shown === 0) {
+          countEl.textContent = "No matching announcements";
+        } else if (activeSource === "highlights" && !q) {
+          countEl.textContent = "Highlighted proofs";
+        } else if (q || activeSource !== "all") {
+          countEl.textContent = "Filtered announcements";
         } else {
-          countEl.textContent = shown === 0 ? "No matching announcements" : (q || activeSource !== "all" ? "Filtered announcements" : "Latest announcements");
+          countEl.textContent = "Latest announcements";
         }
       }
       if (emptyEl) emptyEl.hidden = shown !== 0;
@@ -701,6 +723,7 @@
           b.classList.toggle("is-active", isAct);
           b.setAttribute("aria-pressed", isAct ? "true" : "false");
         });
+        syncBlogUrlParam();
         applyBlogFilters();
       });
     });
@@ -713,9 +736,25 @@
           b.classList.toggle("is-active", isAll);
           b.setAttribute("aria-pressed", isAll ? "true" : "false");
         });
+        syncBlogUrlParam();
         applyBlogFilters();
       });
     }
+    try {
+      var initView = new URLSearchParams(window.location.search).get("view");
+      if (initView === "highlights" || window.location.hash === "#highlights") {
+        var hiBtn = chipBtns.find(function (b) { return b.getAttribute("data-source-filter") === "highlights"; });
+        if (hiBtn) {
+          activeSource = "highlights";
+          chipBtns.forEach(function (b) {
+            var isAct = b === hiBtn;
+            b.classList.toggle("is-active", isAct);
+            b.setAttribute("aria-pressed", isAct ? "true" : "false");
+          });
+          applyBlogFilters();
+        }
+      }
+    } catch (e) {}
     document.addEventListener("keydown", function (ev) {
       if (!searchInput) return;
       var tag = (ev.target && ev.target.tagName) ? ev.target.tagName.toLowerCase() : "";
