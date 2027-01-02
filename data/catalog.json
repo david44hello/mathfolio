@@ -1,7 +1,7 @@
 {
   "site_name": "MathPreprints",
   "domain": "mathpreprints.org",
-  "generated_utc": "2027-01-02T01:01:58Z",
+  "generated_utc": "2027-01-02T01:10:10Z",
   "users": [
     {
       "username": "davegoel",
@@ -9,7 +9,7 @@
       "orcid": "0009-0008-7568-1943",
       "affiliation": "Independent",
       "hosting_mode": "hosted",
-      "paper_count": 778,
+      "paper_count": 779,
       "profile_path": "/u/davegoel/",
       "scholar_url": "https://scholar.google.com/citations?user=9O2t-MoAAAAJ",
       "arxiv_url": "https://arxiv.org/a/goel_d_2.html",
@@ -37,8 +37,173 @@
       "external_works": []
     }
   ],
-  "paper_count": 778,
+  "paper_count": 779,
   "papers": [
+    {
+      "master_id": "LZQBM.SSNBK",
+      "user": "davegoel",
+      "lifecycle_state": "ACTIVE",
+      "author": "Dave Goel",
+      "authors": [
+        {
+          "name": "Dave Goel",
+          "orcid": "0009-0008-7568-1943",
+          "handle": "davegoel"
+        }
+      ],
+      "orcid": "0009-0008-7568-1943",
+      "title": "Filtered Multiple Ergodic Averages Converge Beyond log n, Hilbert Transforms Only Beyond (log n)^2",
+      "abstract": "We introduce collision-energy peeling (built on block-level predictable peeling), a self-contained classical and noncommutative framework for weighted multiple ergodic averages, simultaneous all-degree polynomial Uniform Wiener–Wintner theorems, universal return times, multilinear ergodic Hilbert transforms, L² r-variation (r > 2), and polynomial Carleson operators along arbitrary separated sublinear, Hardy-field, fractional-power, and polynomial orbits a₁(n),…,aₖ(n) (including arithmetic weights and singular kernels) on filtered probability-preserving systems and filtered finite von Neumann algebras (M,τ,α,(M_m)_(m ∈ ℤ)) with possibly non-trivial tail T = ⋂_(m ∈ ℤ) M_m. Grouping multilinear sums by the top-speed orbit coordinate collapses unbounded level-collision blocks into predictable martingale increments governed by two elementary invariants: the normalized collision energy E_N(w;a) and the Hilbert collision energy H(K;a). On the logarithmic Hardy-field scale aⱼ(n) = ⌊(log(n+2))^(βⱼ)⌋, this exposes a sharp two-regime phase transition for tail-centered multiple products Δₙ: weighted multiple ergodic averages converge two-sided almost uniformly (classically almost everywhere) to 0 on the uniformly tail-approximable space A₀(M) whenever E_N(w;aⱼ) log log S_N(w) → 0—covering all βⱼ > 1, (log(n+2))(log log(n+16))^(γⱼ) (γⱼ > 1), all fractional powers ⌊n^(cⱼ)⌋, all nonconstant polynomials, and (along fractional-power and polynomial tuples) prime, von Mangoldt, and Möbius weights—while at β = 1 (a(n) = ⌊log₂ n⌋) Rademacher Bernoulli averages oscillate by at least 2/3 almost everywhere; by contrast, for eventually monotone orbits and observables in the adapted Dini space A_(a,K)(M) (containing A_(Dini)(M)), multilinear ergodic Hilbert transforms converge two-sided almost uniformly and in L² with finite classical L² r-variation (r > 2) whenever H(K;aⱼ) < ∞—covering all βⱼ > 2, fractional powers, polynomials, and (along fractional-power and polynomial tuples) prime-weighted singular kernels Λ(|n|)/n—yet diverge both in L² and almost everywhere across the entire intermediate window 1 < β ≤ 2. In addition, a multiplicity-doubling maximal domination inequality...",
+      "category": "Mathematics",
+      "discipline": "Mathematics",
+      "latest_version": "MV1",
+      "version_count": 1,
+      "first_date": "2027-01-02T01:03:27Z",
+      "latest_date": "2027-01-02T01:03:27Z",
+      "published_date": "2027-01-02",
+      "pdf_url": "https://mathpreprints.org/LZQBM.SSNBK/v1.pdf",
+      "versions": [
+        {
+          "orig_version": "v1",
+          "version": "MV1",
+          "earliest_utc": "2027-01-02 01:03 UTC",
+          "earliest_utc_iso": "2027-01-02T01:03:27Z",
+          "earliest_source": "GitHub",
+          "date": "2027-01-02",
+          "pdf_url": "https://mathpreprints.org/LZQBM.SSNBK/v1.pdf",
+          "lean4": false,
+          "lean4_status": "none",
+          "lean4_url": "",
+          "note": "",
+          "zenodo_record_id": "25885401",
+          "zenodo_url": "https://zenodo.org/records/25885401",
+          "github_tag": "v1",
+          "github_tag_url": "https://github.com/david44hello/paper_collision_energy_peeling/tree/v1",
+          "hexagon_status": "NONE",
+          "palomar_id": "",
+          "platforms": {
+            "mathfolio": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://mathpreprints.org/LZQBM.SSNBK/mv1/",
+              "utc": "2027-01-02 01:09 UTC",
+              "has_pdf": true
+            },
+            "github": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://github.com/david44hello/paper_collision_energy_peeling/tree/v1",
+              "tag": "v1",
+              "utc": "2027-01-02 01:03 UTC"
+            },
+            "zenodo": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://zenodo.org/records/25885401",
+              "record_id": "25885401",
+              "doi": "10.5281/zenodo.25885401",
+              "version": "v1",
+              "utc": "2027-01-02 01:07 UTC"
+            },
+            "hexagon": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "version": "",
+              "utc": ""
+            },
+            "palomar": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "utc": ""
+            }
+          },
+          "version_slug": "mv1",
+          "authors": [
+            {
+              "name": "Dave Goel",
+              "orcid": "0009-0008-7568-1943",
+              "handle": "davegoel"
+            }
+          ],
+          "pdf_sha256": "b54783dfa8fa240449ee368d9c20271ec478e892b9c5ff1634ab1d68e29550aa",
+          "pdf_bytes": 738651,
+          "proofs": {
+            "has_proofs": true,
+            "sha256sums_url": "https://mathpreprints.org/LZQBM.SSNBK/proofs/v1/SHA256SUMS.txt",
+            "tsr_url": "https://mathpreprints.org/LZQBM.SSNBK/proofs/v1/collision_energy_peeling_v1.pdf.tsr",
+            "tsr_sums_url": "https://mathpreprints.org/LZQBM.SSNBK/proofs/v1/SHA256SUMS.txt.tsr",
+            "ots_url": "https://mathpreprints.org/LZQBM.SSNBK/proofs/v1/collision_energy_peeling_v1.pdf.ots",
+            "ots_sums_url": "https://mathpreprints.org/LZQBM.SSNBK/proofs/v1/SHA256SUMS.txt.ots",
+            "proof_doc_url": "https://mathpreprints.org/LZQBM.SSNBK/proofs/v1/TIMESTAMP_PROOF.md",
+            "github_timestamps_url": "https://github.com/david44hello/paper_collision_energy_peeling/tree/main/timestamps/v1",
+            "files": [
+              "SHA256SUMS.txt",
+              "SHA256SUMS.txt.ots",
+              "SHA256SUMS.txt.tsr",
+              "TIMESTAMP_PROOF.md",
+              "TIMESTAMP_PROOF.txt",
+              "collision_energy_peeling_v1.pdf.ots",
+              "collision_energy_peeling_v1.pdf.tsr"
+            ]
+          }
+        }
+      ],
+      "mirrors": {
+        "master": {
+          "version": "MV1",
+          "url": "https://mathfolio.org/LZQBM.SSNBK",
+          "status": "Master",
+          "pdf_url": "https://mathpreprints.org/LZQBM.SSNBK/v1.pdf"
+        },
+        "zenodo": {
+          "version": "MV1",
+          "doi": "10.5281/zenodo.25885400",
+          "record_id": "25885401",
+          "url": "https://doi.org/10.5281/zenodo.25885400",
+          "status": "Live (MV1)"
+        },
+        "github": {
+          "repo": "david44hello/paper_collision_energy_peeling",
+          "version": "MV1",
+          "tag": "v1",
+          "url": "https://github.com/david44hello/paper_collision_energy_peeling",
+          "status": "Live (MV1)"
+        },
+        "hexagon": {
+          "id": "",
+          "version": "",
+          "url": "",
+          "status": "Not on Hexagon"
+        },
+        "palomar": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "arxiv": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "lean4": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "summary": "",
+          "url": ""
+        },
+        "lean": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "url": ""
+        }
+      }
+    },
     {
       "master_id": "KPMWX.TVLHK",
       "user": "davegoel",
