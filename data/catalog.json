@@ -1,7 +1,7 @@
 {
   "site_name": "MathPreprints",
   "domain": "mathpreprints.org",
-  "generated_utc": "2027-01-02T02:47:58Z",
+  "generated_utc": "2027-01-02T02:51:58Z",
   "users": [
     {
       "username": "davegoel",
@@ -9,7 +9,7 @@
       "orcid": "0009-0008-7568-1943",
       "affiliation": "Independent",
       "hosting_mode": "hosted",
-      "paper_count": 789,
+      "paper_count": 790,
       "profile_path": "/u/davegoel/",
       "scholar_url": "https://scholar.google.com/citations?user=9O2t-MoAAAAJ",
       "arxiv_url": "https://arxiv.org/a/goel_d_2.html",
@@ -37,8 +37,173 @@
       "external_works": []
     }
   ],
-  "paper_count": 789,
+  "paper_count": 790,
   "papers": [
+    {
+      "master_id": "FBVJP.MZQBN",
+      "user": "davegoel",
+      "lifecycle_state": "ACTIVE",
+      "author": "Dave Goel",
+      "authors": [
+        {
+          "name": "Dave Goel",
+          "orcid": "0009-0008-7568-1943",
+          "handle": "davegoel"
+        }
+      ],
+      "orcid": "0009-0008-7568-1943",
+      "title": "At Least Two Periodic Impact Lifts Would Lack Finite Angular Derivatives Almost Everywhere in a Nonalgebraic Billiard Band with Finite-Area Continuation",
+      "abstract": "Consider a strictly convex planar billiard table with nonalgebraic real analytic boundary of positive curvature, an open analytic translation band with diffeomorphic impact projections, and a finite-area hyperbolic surface of continued boundary germs. At any rational rotation of period $q\\ge3$, follow the $q$ periodic impacts to the edge of joint continuation in phase; we prove that at almost every edge phase with $m$ ideal boundary hits, the upper logarithmic approach rate of the product of inverse distances to their respective ideal limits at those $m$ hits is at most $m-2$, so at least two hits lack finite angular derivative. Under a finite system of cusp-corrected diagonal intersection inequalities admitting no probability-vector solution, at least half the period rounded up of the sites are hits lacking finite angular derivative. For $q\\ge5$ we establish strict losses below $m-2$: pointwise almost everywhere whenever at least two sites are interior, and for one interior site when the deck group equals its commensurator. On the all-hit set ($m=q$), equality of the deck group with its commensurator—or a numerical condition for larger commensurators—yields a uniform strict gap below $q-2$ in the upper limit of means over every fixed positive-length set, and hence in the pointwise lower limit almost everywhere; under equality with the commensurator, cube-root control of the circular mean height drop or cusp decay of a curvature sextic differential further yields a uniform strict gap in the pointwise upper limit almost everywhere. Under the weaker single-coset coincidence test on the all-hit set, we obtain a uniform strict gap in the pointwise upper limit almost everywhere if the continued surface has any pole, any critical point of an isotropic coordinate or of the tangent slope, nonzero critical values of the logarithmic derivative of curvature radius in tangent angle bounded away from zero near the cusps, finite growth order of both coordinates at every cusp, or cube-root control of the circular mean height drop on a set of step radii of positive lower logarithmic density; under the same single-coset test without those extra geometric or density...",
+      "category": "Mathematics",
+      "discipline": "Mathematics",
+      "latest_version": "MV1",
+      "version_count": 1,
+      "first_date": "2027-01-02T02:45:25Z",
+      "latest_date": "2027-01-02T02:45:25Z",
+      "published_date": "2027-01-02",
+      "pdf_url": "https://mathpreprints.org/FBVJP.MZQBN/v1.pdf",
+      "versions": [
+        {
+          "orig_version": "v1",
+          "version": "MV1",
+          "earliest_utc": "2027-01-02 02:45 UTC",
+          "earliest_utc_iso": "2027-01-02T02:45:25Z",
+          "earliest_source": "GitHub",
+          "date": "2027-01-02",
+          "pdf_url": "https://mathpreprints.org/FBVJP.MZQBN/v1.pdf",
+          "lean4": false,
+          "lean4_status": "none",
+          "lean4_url": "",
+          "note": "",
+          "zenodo_record_id": "25886689",
+          "zenodo_url": "https://zenodo.org/records/25886689",
+          "github_tag": "v1",
+          "github_tag_url": "https://github.com/david44hello/paper_billiard_approach_rates/tree/v1",
+          "hexagon_status": "NONE",
+          "palomar_id": "",
+          "platforms": {
+            "mathfolio": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://mathpreprints.org/FBVJP.MZQBN/mv1/",
+              "utc": "2027-01-02 02:51 UTC",
+              "has_pdf": true
+            },
+            "github": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://github.com/david44hello/paper_billiard_approach_rates/tree/v1",
+              "tag": "v1",
+              "utc": "2027-01-02 02:45 UTC"
+            },
+            "zenodo": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://zenodo.org/records/25886689",
+              "record_id": "25886689",
+              "doi": "10.5281/zenodo.25886689",
+              "version": "v1",
+              "utc": "2027-01-02 02:49 UTC"
+            },
+            "hexagon": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "version": "",
+              "utc": ""
+            },
+            "palomar": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "utc": ""
+            }
+          },
+          "version_slug": "mv1",
+          "authors": [
+            {
+              "name": "Dave Goel",
+              "orcid": "0009-0008-7568-1943",
+              "handle": "davegoel"
+            }
+          ],
+          "pdf_sha256": "5fbf5f3950bd39c1dd9a32898571c4b8b89b989e4842a193fdd0eab2aeb0e7c4",
+          "pdf_bytes": 692134,
+          "proofs": {
+            "has_proofs": true,
+            "sha256sums_url": "https://mathpreprints.org/FBVJP.MZQBN/proofs/v1/SHA256SUMS.txt",
+            "tsr_url": "https://mathpreprints.org/FBVJP.MZQBN/proofs/v1/billiard_approach_rates_v1.pdf.tsr",
+            "tsr_sums_url": "https://mathpreprints.org/FBVJP.MZQBN/proofs/v1/SHA256SUMS.txt.tsr",
+            "ots_url": "https://mathpreprints.org/FBVJP.MZQBN/proofs/v1/billiard_approach_rates_v1.pdf.ots",
+            "ots_sums_url": "https://mathpreprints.org/FBVJP.MZQBN/proofs/v1/SHA256SUMS.txt.ots",
+            "proof_doc_url": "https://mathpreprints.org/FBVJP.MZQBN/proofs/v1/TIMESTAMP_PROOF.md",
+            "github_timestamps_url": "https://github.com/david44hello/paper_billiard_approach_rates/tree/main/timestamps/v1",
+            "files": [
+              "SHA256SUMS.txt",
+              "SHA256SUMS.txt.ots",
+              "SHA256SUMS.txt.tsr",
+              "TIMESTAMP_PROOF.md",
+              "TIMESTAMP_PROOF.txt",
+              "billiard_approach_rates_v1.pdf.ots",
+              "billiard_approach_rates_v1.pdf.tsr"
+            ]
+          }
+        }
+      ],
+      "mirrors": {
+        "master": {
+          "version": "MV1",
+          "url": "https://mathfolio.org/FBVJP.MZQBN",
+          "status": "Master",
+          "pdf_url": "https://mathpreprints.org/FBVJP.MZQBN/v1.pdf"
+        },
+        "zenodo": {
+          "version": "MV1",
+          "doi": "10.5281/zenodo.25886688",
+          "record_id": "25886689",
+          "url": "https://doi.org/10.5281/zenodo.25886688",
+          "status": "Live (MV1)"
+        },
+        "github": {
+          "repo": "david44hello/paper_billiard_approach_rates",
+          "version": "MV1",
+          "tag": "v1",
+          "url": "https://github.com/david44hello/paper_billiard_approach_rates",
+          "status": "Live (MV1)"
+        },
+        "hexagon": {
+          "id": "",
+          "version": "",
+          "url": "",
+          "status": "Not on Hexagon"
+        },
+        "palomar": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "arxiv": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "lean4": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "summary": "",
+          "url": ""
+        },
+        "lean": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "url": ""
+        }
+      }
+    },
     {
       "master_id": "FSZSL.LLPZR",
       "user": "davegoel",
