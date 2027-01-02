@@ -1,7 +1,7 @@
 {
   "site_name": "MathPreprints",
   "domain": "mathpreprints.org",
-  "generated_utc": "2027-01-02T00:27:28Z",
+  "generated_utc": "2027-01-02T00:35:41Z",
   "users": [
     {
       "username": "davegoel",
@@ -462,7 +462,23 @@
           "pdf_sha256": "ea80393bf14fbebf460fe224fbdae42b19b8888350cf28384c4720f54c628cb4",
           "pdf_bytes": 708510,
           "proofs": {
-            "has_proofs": false
+            "has_proofs": true,
+            "sha256sums_url": "https://mathpreprints.org/ZBWVZ.TQVZL/proofs/v1/SHA256SUMS.txt",
+            "tsr_url": "https://mathpreprints.org/ZBWVZ.TQVZL/proofs/v1/quantum_markov_peeling_v1.pdf.tsr",
+            "tsr_sums_url": "https://mathpreprints.org/ZBWVZ.TQVZL/proofs/v1/SHA256SUMS.txt.tsr",
+            "ots_url": "https://mathpreprints.org/ZBWVZ.TQVZL/proofs/v1/quantum_markov_peeling_v1.pdf.ots",
+            "ots_sums_url": "https://mathpreprints.org/ZBWVZ.TQVZL/proofs/v1/SHA256SUMS.txt.ots",
+            "proof_doc_url": "https://mathpreprints.org/ZBWVZ.TQVZL/proofs/v1/TIMESTAMP_PROOF.md",
+            "github_timestamps_url": "https://github.com/david44hello/paper_quantum_markov_peeling/tree/main/timestamps/v1",
+            "files": [
+              "SHA256SUMS.txt",
+              "SHA256SUMS.txt.ots",
+              "SHA256SUMS.txt.tsr",
+              "TIMESTAMP_PROOF.md",
+              "TIMESTAMP_PROOF.txt",
+              "quantum_markov_peeling_v1.pdf.ots",
+              "quantum_markov_peeling_v1.pdf.tsr"
+            ]
           }
         }
       ],
@@ -4580,16 +4596,88 @@
       ],
       "orcid": "0009-0008-7568-1943",
       "title": "Two-Label Cubic Multigraphs with Repeated Triples Satisfy the List Edge Colouring Conjecture Under Circuit Criteria",
-      "abstract": "The list edge colouring conjecture asserts that every finite loopless multigraph admitting a proper ordinary k-edge colouring admits a proper edge colouring from arbitrary fixed lists of k colours on its edges. We study k = 3 in the repeated-triple regime: let G be a finite loopless cubic multigraph admitting a proper ordinary three-edge colouring, with a fixed list of three distinct colours on each edge such that exactly two distinct triples occur at every vertex. Each connected component of the edges of one triple is a path or cycle, called a piece; at a vertex whose two triples share two colours, record that unordered pair as its label, and assume that each piece sees at most two distinct labels. For each label, join the two incident pieces at every vertex carrying that label, record at each piece its two maximum counts of edge-disjoint circuits through it for its labels (padded with zeros if fewer than two labels occur on it), and delete bridges; form a multigraph R on the resulting components by linking the two components of each piece lying on circuits for two labels. When R is a forest, we prove that the lists suffice if any one of the following holds: (1) in some ordinary three-edge colouring, one matching class has at most seven odd distances between consecutive occurrences around every odd cycle piece (with no length or order bound); (2) G has at most 156 vertices; (3) every odd cycle piece has length at most 29; or (4) at every odd cycle piece at least one of its two padded circuit counts is at most 1, or their sum is at most 9. Without the forest hypothesis, we prove a local cut and circuit-count obstruction theorem showing in particular that the lists suffice at arbitrary order whenever every odd cycle piece has at least one padded circuit count at most 1; we also prove sufficiency whenever on every odd cycle piece some colour of its triple is absent from all exterior lists along it, establish weighted edge-disjoint circuit criteria, short-piece criteria allowing all three labels, and an order bound of 88 vertices with no forest or circuit restriction, and independently show via a lifted matching (whose complementary cycles need not be even) that...",
+      "abstract": "The list edge colouring conjecture asserts that every finite loopless multigraph admitting a proper ordinary $k$-edge colouring admits a proper edge colouring from arbitrary fixed lists of $k$ colours on its edges. We study $k=3$ in the repeated-triple regime: let $G$ be a finite loopless cubic multigraph admitting a proper ordinary three-edge colouring, with a fixed list of three distinct colours on each edge such that exactly two distinct triples occur at every vertex. Each connected component of one triple is a piece (path or cycle); record an unordered shared pair of two colours at a vertex as its label, and assume each piece sees at most two distinct labels. For each label, join the two incident pieces at every vertex of that label, record each piece's two maximum counts of edge-disjoint circuits through it for its labels (padded with zeros), and delete bridges; form a multigraph $R$ on the remaining components by linking the two components of each piece lying on circuits for two labels (including path pieces and parallel links), with capacity equal to the smaller circuit count at that piece. We prove entirely by hand that the lists suffice whenever every link of $R$ from an odd cycle piece is a bridge of $R$ (even if other links lie on cycles); in particular, any forest $R$ suffices with no bound on order, piece lengths, odd distances, or circuit counts. Without the bridge hypothesis, we prove by hand that failure forces, in each matching class, an odd cycle piece $P$ with both circuit counts at least $2$, residual cut capacity $\\kappa(P)\\ge 1$ after deleting its link, and constrained unpaired odd distances after pairing disjoint adjacent threes among distances at least $3$ between consecutive matching edges: $\\kappa(P)=1$ forces exactly one unpaired odd distance (with a distinguished odd distance having equal endpoint labels, a distinguished even distance of the opposite label, and structured intervening runs each containing an even number of long distances), minimum circuit count $2$ forces at most three, and minimum circuit count at most $3$ with $\\kappa(P)\\le 2$ forces at most five. Without any forest or circuit restriction, we prove entirely by...",
       "category": "Mathematics",
       "discipline": "Mathematics",
-      "latest_version": "MV1",
-      "version_count": 1,
+      "latest_version": "MV2",
+      "version_count": 2,
       "first_date": "2027-01-01T09:04:25Z",
-      "latest_date": "2027-01-01T09:04:25Z",
+      "latest_date": "2027-01-02T00:31:11Z",
       "published_date": "2027-01-01",
       "pdf_url": "https://mathpreprints.org/ZBTNQ.WRPBS/v1.pdf",
       "versions": [
+        {
+          "orig_version": "v2",
+          "version": "MV2",
+          "earliest_utc": "2027-01-02 00:31 UTC",
+          "earliest_utc_iso": "2027-01-02T00:31:11Z",
+          "earliest_source": "GitHub",
+          "date": "2027-01-02",
+          "pdf_url": "https://mathpreprints.org/ZBTNQ.WRPBS/v1.pdf",
+          "lean4": false,
+          "lean4_status": "none",
+          "lean4_url": "",
+          "note": "",
+          "zenodo_record_id": "25884635",
+          "zenodo_url": "https://zenodo.org/records/25884635",
+          "github_tag": "v2",
+          "github_tag_url": "https://github.com/david44hello/paper_list_edge_colouring_repeated_triples/tree/v2",
+          "hexagon_status": "NONE",
+          "palomar_id": "",
+          "platforms": {
+            "mathfolio": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://mathpreprints.org/ZBTNQ.WRPBS/mv2/",
+              "utc": "2027-01-02 00:35 UTC",
+              "has_pdf": true
+            },
+            "github": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://github.com/david44hello/paper_list_edge_colouring_repeated_triples/tree/v2",
+              "tag": "v2",
+              "utc": "2027-01-02 00:31 UTC"
+            },
+            "zenodo": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://zenodo.org/records/25884635",
+              "record_id": "25884635",
+              "doi": "10.5281/zenodo.25884635",
+              "version": "v2",
+              "utc": "2027-01-02 00:35 UTC"
+            },
+            "hexagon": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "version": "",
+              "utc": ""
+            },
+            "palomar": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "utc": ""
+            }
+          },
+          "version_slug": "mv2",
+          "authors": [
+            {
+              "name": "Dave Goel",
+              "orcid": "0009-0008-7568-1943",
+              "handle": "davegoel"
+            }
+          ],
+          "pdf_sha256": "e45472a9b4ede8af8fee59b23ff715e9706b7b5a2ace0da431a27caffaac2037",
+          "pdf_bytes": 930596,
+          "proofs": {
+            "has_proofs": false
+          }
+        },
         {
           "orig_version": "v1",
           "version": "MV1",
@@ -4681,24 +4769,24 @@
       ],
       "mirrors": {
         "master": {
-          "version": "MV1",
+          "version": "MV2",
           "url": "https://mathfolio.org/ZBTNQ.WRPBS",
           "status": "Master",
           "pdf_url": "https://mathpreprints.org/ZBTNQ.WRPBS/v1.pdf"
         },
         "zenodo": {
-          "version": "MV1",
+          "version": "MV2",
           "doi": "10.5281/zenodo.25862476",
-          "record_id": "25862477",
+          "record_id": "25884635",
           "url": "https://doi.org/10.5281/zenodo.25862476",
-          "status": "Live (MV1)"
+          "status": "Live (MV2)"
         },
         "github": {
           "repo": "david44hello/paper_list_edge_colouring_repeated_triples",
-          "version": "MV1",
-          "tag": "v1",
+          "version": "MV2",
+          "tag": "v2",
           "url": "https://github.com/david44hello/paper_list_edge_colouring_repeated_triples",
-          "status": "Live (MV1)"
+          "status": "Live (MV2)"
         },
         "hexagon": {
           "id": "",
@@ -33261,7 +33349,7 @@
           "zenodo_url": "https://zenodo.org/records/25737038",
           "github_tag": "v1",
           "github_tag_url": "https://github.com/david44hello/paper_generic_single_point_blowup/tree/v1",
-          "hexagon_status": "QUEUED",
+          "hexagon_status": "MODERATION",
           "palomar_id": "",
           "platforms": {
             "mathfolio": {
@@ -33289,7 +33377,7 @@
             },
             "hexagon": {
               "present": false,
-              "status": "QUEUED",
+              "status": "MODERATION",
               "url": "",
               "id": "",
               "version": "",

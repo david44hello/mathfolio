@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Lean 4 Proof, Given Cited Results: Uniform Relaxation of the 3D Coulomb Landau System · Lean Blog · MathPreprints</title>
+  <meta name="description" content="Given 19 named background hypotheses drawn from the cited literature, we proved all five main theorems—including uniform relaxation in particle number for the 3D Coulomb Landau system—in Lean 4, checked across five distinct kernel implementations and lake comparator.">
+  <link rel="canonical" href="https://mathpreprints.org/u/davegoel/lean/3d-coulomb-landau-uniform-relaxation-lean4/">
+  <link rel="alternate" type="application/rss+xml" title="Dave Goel — Lean Blog RSS" href="https://mathpreprints.org/u/davegoel/lean/feed.xml">
+  <meta property="og:site_name" content="MathPreprints">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Lean 4 Proof, Given Cited Results: Uniform Relaxation of the 3D Coulomb Landau System · Lean Blog · MathPreprints">
+  <meta property="og:description" content="Given 19 named background hypotheses drawn from the cited literature, we proved all five main theorems—including uniform relaxation in particle number for the 3D Coulomb Landau system—in Lean 4, checked across five distinct kernel implementations and lake comparator.">
+  <meta property="og:url" content="https://mathpreprints.org/u/davegoel/lean/3d-coulomb-landau-uniform-relaxation-lean4/">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Lean 4 Proof, Given Cited Results: Uniform Relaxation of the 3D Coulomb Landau System · Lean Blog · MathPreprints">
+  <meta name="twitter:description" content="Given 19 named background hypotheses drawn from the cited literature, we proved all five main theorems—including uniform relaxation in particle number for the 3D Coulomb Landau system—in Lean 4, checked across five distinct kernel implementations and lake comparator.">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","headline":"Lean 4 Proof, Given Cited Results: Uniform Relaxation of the 3D Coulomb Landau System","description":"Given 19 named background hypotheses drawn from the cited literature, we proved all five main theorems—including uniform relaxation in particle number for the 3D Coulomb Landau system—in Lean 4, checked across five distinct kernel implementations and lake comparator.","datePublished":"2027-01-02","dateModified":"2027-01-02","url":"https://mathpreprints.org/u/davegoel/lean/3d-coulomb-landau-uniform-relaxation-lean4/","mainEntityOfPage":{"@type":"WebPage","@id":"https://mathpreprints.org/u/davegoel/lean/3d-coulomb-landau-uniform-relaxation-lean4/"},"author":{"@type":"Person","name":"Dave Goel","url":"https://mathpreprints.org/u/davegoel/"},"publisher":{"@type":"Organization","name":"MathPreprints","url":"https://mathpreprints.org/"},"keywords":"lean4, pde, kinetic-theory, landau-equation, coulomb-landau","about":{"@type":"ScholarlyArticle","name":"The 3D Coulomb Landau System Relaxes Uniformly in Particle Number","url":"https://mathpreprints.org/LLCHQ.WNKFD/"}}</script>
+  <link rel="icon" href="../../../../assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../../../../assets/style.css?v=97e7b35f">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="shell site-header-inner">
+      <a class="wordmark" href="../../../../" aria-label="MathPreprints home">
+        <span>MATHPREPRINTS</span><span class="wordmark-accent">.org</span>
+      </a>
+      <nav class="site-nav" aria-label="Primary navigation">
+        <a href="../../../../">Researchers</a>
+        <a href="../../../../u/davegoel/">Dave Goel</a>
+        <a href="../../../../u/davegoel/lean/" aria-current="page">Lean Blog</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="record-page" id="main-content" tabindex="-1">
+    <div class="shell">
+      <div class="up-nav-row">
+        <a class="btn-up" href="../../../../u/davegoel/lean/">↑ Back to Lean Blog</a>
+        <nav class="breadcrumbs" aria-label="Breadcrumb">
+          <a href="../../../../">MathPreprints</a>
+          <span class="sep">/</span>
+          <a href="../../../../u/davegoel/">Dave Goel</a>
+          <span class="sep">/</span>
+          <a href="../../../../u/davegoel/lean/">Lean Blog</a>
+          <span class="sep">/</span>
+          <span>3d-coulomb-landau-uniform-relaxation-lean4</span>
+        </nav>
+      </div>
+
+      <article class="lean-article-shell">
+        <header class="record-header-card">
+          <div class="master-id-bar">
+            <div class="lean-post-badges">
+              <span class="pill pill-live"><span class="pill-dot" aria-hidden="true"></span>Verified Proof</span><span class="pill pill-lean">Lean 4 Proof, Given Cited Results</span>
+            </div>
+            <div class="master-id-actions">
+              <button class="btn btn-sm" type="button" data-copy-text="https://mathpreprints.org/u/davegoel/lean/3d-coulomb-landau-uniform-relaxation-lean4/">Copy Post URL</button>
+              <a class="btn btn-sm" href="../../../../u/davegoel/lean/feed.xml">RSS</a>
+            </div>
+          </div>
+
+          <h1>Lean 4 Proof, Given Cited Results: Uniform Relaxation of the 3D Coulomb Landau System</h1>
+
+          <div class="tag-row">
+            <span class="tag">lean4</span><span class="tag">pde</span><span class="tag">kinetic-theory</span><span class="tag">landau-equation</span><span class="tag">coulomb-landau</span>
+          </div>
+
+          <p class="record-meta-line">Published <strong>Jan 2, 2027</strong> <span aria-hidden="true">·</span> Paper by Dave Goel <span aria-hidden="true">·</span> Lean 4, leanchecker-paranoid, lean4lean, con-leche, con-ron, nanoda 0.4.32 · lake comparator</p>
+        </header>
+
+        <div class="record-layout">
+          <div class="record-primary">
+            <section class="paper-card lean-article-card">
+              <nav class="action-bar" aria-label="Proof and paper links">
+                <a class="btn btn-primary" href="../../../../LLCHQ.WNKFD/">MathPreprints Paper (LLCHQ.WNKFD)</a>
+<a class="btn" href="https://github.com/david44hello/paper_spherical_fisher_coulomb_landau/tree/main/lean" target="_blank" rel="noopener noreferrer">Lean 4 Repository ↗</a>
+              </nav>
+
+              <div class="lean-article-body">
+                <p>Given 19 named background hypotheses drawn from the cited literature (spherical inequalities, shell projections, Markov semigroups, parabolic regularity, and Sobolev inequalities and duality), we proved all five main theorems of <a href="https://mathpreprints.org/LLCHQ.WNKFD/" target="_blank" rel="noopener noreferrer"><em>The 3D Coulomb Landau System Relaxes Uniformly in Particle Number</em></a> in Lean 4 with no custom axioms or paper proof steps assumed: uniform-in-N spherical Fisher monotonicity, marginal regularity, Maxwell shell bounds, static inequalities, and Coulomb relaxation rates. All seven checker runs passed across five distinct kernel implementations (<code>Lean 4</code> in default and <code>leanchecker-paranoid</code> modes, <code>lean4lean</code>, <code>con-leche</code>, <code>con-ron</code>, and <code>nanoda</code>), and <code>lake comparator</code> matched 15 Lean statements (3 direct supporting results, 12 conditional including all five main theorems). See the <a href="https://mathpreprints.org/LLCHQ.WNKFD/" target="_blank" rel="noopener noreferrer">paper</a>, <a href="https://github.com/david44hello/paper_spherical_fisher_coulomb_landau/blob/main/lean/README.md" target="_blank" rel="noopener noreferrer">Lean README</a>, and <a href="https://github.com/david44hello/paper_spherical_fisher_coulomb_landau/blob/main/lean/WHAT_TO_READ.md" target="_blank" rel="noopener noreferrer">reading guide</a> for exact scope and assumptions.</p>
+              </div>
+            </section>
+          </div>
+
+          <aside class="record-sidebar">
+            <section class="side-card">
+              <h2>Verification Details</h2>
+              <dl class="identifier-list">
+                <div class="identifier-row"><dt>Published</dt><dd>Jan 2, 2027 (2027-01-02)</dd></div>
+<div class="identifier-row"><dt>Scope</dt><dd><strong>Lean 4 Proof, Given Cited Results</strong></dd></div>
+<div class="identifier-row"><dt>Paper</dt><dd><a href="../../../../LLCHQ.WNKFD/">The 3D Coulomb Landau System Relaxes Uniformly in Particle Number</a></dd></div>
+<div class="identifier-row"><dt>Master ID</dt><dd><a href="../../../../LLCHQ.WNKFD/">LLCHQ.WNKFD</a></dd></div>
+<div class="identifier-row"><dt>Paper Authors</dt><dd>Dave Goel</dd></div>
+<div class="identifier-row"><dt>Lean 4 Code</dt><dd><a href="https://github.com/david44hello/paper_spherical_fisher_coulomb_landau/tree/main/lean" target="_blank" rel="noopener noreferrer">david44hello/paper_spherical_fisher_coulomb_landau ↗</a></dd></div>
+<div class="identifier-row"><dt>Verification</dt><dd>Lean 4, leanchecker-paranoid, lean4lean, con-leche, con-ron, nanoda 0.4.32 · lake comparator</dd></div>
+              </dl>
+              <div class="citation-actions">
+                <button class="btn btn-primary btn-sm" type="button" data-copy-text="https://mathpreprints.org/u/davegoel/lean/3d-coulomb-landau-uniform-relaxation-lean4/">Copy Post URL</button>
+                <a class="btn btn-sm" href="../../../../u/davegoel/lean/">All Lean Posts</a>
+              </div>
+            </section>
+          </aside>
+        </div>
+      </article>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="shell site-footer-inner">
+      <span>Permanent URL: <a href="https://mathpreprints.org/u/davegoel/lean/3d-coulomb-landau-uniform-relaxation-lean4/">https://mathpreprints.org/u/davegoel/lean/3d-coulomb-landau-uniform-relaxation-lean4/</a></span>
+      <span><a href="../../../../u/davegoel/lean/feed.xml">RSS Feed</a> · Updated Jan 2, 2027</span>
+    </div>
+  </footer>
+
+  <script src="../../../../assets/app.js?v=56f8e504" defer></script>
+</body>
+</html>
