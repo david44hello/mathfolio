@@ -1,7 +1,7 @@
 {
   "site_name": "MathPreprints",
   "domain": "mathpreprints.org",
-  "generated_utc": "2027-01-02T14:45:15Z",
+  "generated_utc": "2027-01-02T14:49:10Z",
   "users": [
     {
       "username": "davegoel",
@@ -9,7 +9,7 @@
       "orcid": "0009-0008-7568-1943",
       "affiliation": "Independent",
       "hosting_mode": "hosted",
-      "paper_count": 806,
+      "paper_count": 807,
       "profile_path": "/u/davegoel/",
       "scholar_url": "https://scholar.google.com/citations?user=9O2t-MoAAAAJ",
       "arxiv_url": "https://arxiv.org/a/goel_d_2.html",
@@ -37,8 +37,173 @@
       "external_works": []
     }
   ],
-  "paper_count": 806,
+  "paper_count": 807,
   "papers": [
+    {
+      "master_id": "PMSHG.BFPZK",
+      "user": "davegoel",
+      "lifecycle_state": "ACTIVE",
+      "author": "Dave Goel",
+      "authors": [
+        {
+          "name": "Dave Goel",
+          "orcid": "0009-0008-7568-1943",
+          "handle": "davegoel"
+        }
+      ],
+      "orcid": "0009-0008-7568-1943",
+      "title": "Newton's Laws Yield Landau's (1936) Nonlinear Coulomb Equation and Fluid Limits for Debye-Screened Potentials",
+      "abstract": "The Landau equation of 1936 describes a gas or plasma in which particles undergo many weak grazing collisions. Existing rigorous derivations of the Landau equation from deterministic Newtonian dynamics cover linearized equilibrium fluctuations or test-particle models. We derive the full spatially inhomogeneous nonlinear Landau equation with the Coulomb kernel from Newton's laws in three dimensions, for both smooth and singular Debye-screened radial repulsive finite-range pair potentials $\\phi(r) = \\psi(r) r^{-s}$ with $0 \\le s \\le 1$, including the physical screened Coulomb singularity $s = 1$. In the slow intermediate regime between the Boltzmann–Grad and weak-coupling limits where the collision rate $\\alpha$ tends slowly to infinity with the inverse interaction range $\\delta^{-1}$ and the potential strength scales as $\\lambda = \\alpha^{-1/2}$ for $0 \\le s < 1$ and as $\\alpha = (\\lambda^2 |\\log\\lambda|)^{-1}$ for $s = 1$ (yielding the exact Coulomb logarithm), we prove that for initial configurations drawn from the grand-canonical ensemble with pairwise exclusion and a smooth initial probability density having spatially summable Gaussian velocity decay together with its spatial gradient—arbitrarily far from equilibrium and varying in space—all fixed-order rescaled factorial marginals converge in $L^1$, uniformly over deterministic observation times $t \\in [0, T]$ on every finite interval $[0, T]$ on which the nonlinear Coulomb Landau equation admits a smooth nonnegative probability-density solution with Gaussian bounds on its velocity derivatives up to third order, to tensor powers of that Landau solution. The core analytical step is a nonlinear, far-from-equilibrium grazing-collision limit for the inhomogeneous Boltzmann equation with true finite-range two-body scattering, closing a Gaussian-weighted supremum comparison without uniform diffusion coercivity via an exact second-order cancellation in the outgoing-velocity radial flux Jacobian (which we call outgoing Jacobian cancellation) and azimuthal averaging. Combining this stability theorem with a finite-mass spatial localization argument on expanding balls in $\\mathbb{R}^3$, along selected diagonal...",
+      "category": "Mathematics",
+      "discipline": "Mathematics",
+      "latest_version": "MV1",
+      "version_count": 1,
+      "first_date": "2027-01-02T14:16:27Z",
+      "latest_date": "2027-01-02T14:16:27Z",
+      "published_date": "2027-01-02",
+      "pdf_url": "https://mathpreprints.org/PMSHG.BFPZK/v1.pdf",
+      "versions": [
+        {
+          "orig_version": "v1",
+          "version": "MV1",
+          "earliest_utc": "2027-01-02 14:16 UTC",
+          "earliest_utc_iso": "2027-01-02T14:16:27Z",
+          "earliest_source": "GitHub",
+          "date": "2027-01-02",
+          "pdf_url": "https://mathpreprints.org/PMSHG.BFPZK/v1.pdf",
+          "lean4": false,
+          "lean4_status": "none",
+          "lean4_url": "",
+          "note": "",
+          "zenodo_record_id": "25900175",
+          "zenodo_url": "https://zenodo.org/records/25900175",
+          "github_tag": "v1",
+          "github_tag_url": "https://github.com/david44hello/paper_coulomb_landau_from_newton/tree/v1",
+          "hexagon_status": "NONE",
+          "palomar_id": "",
+          "platforms": {
+            "mathfolio": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://mathpreprints.org/PMSHG.BFPZK/mv1/",
+              "utc": "2027-01-02 14:48 UTC",
+              "has_pdf": true
+            },
+            "github": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://github.com/david44hello/paper_coulomb_landau_from_newton/tree/v1",
+              "tag": "v1",
+              "utc": "2027-01-02 14:16 UTC"
+            },
+            "zenodo": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://zenodo.org/records/25900175",
+              "record_id": "25900175",
+              "doi": "10.5281/zenodo.25900175",
+              "version": "v1",
+              "utc": "2027-01-02 14:45 UTC"
+            },
+            "hexagon": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "version": "",
+              "utc": ""
+            },
+            "palomar": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "utc": ""
+            }
+          },
+          "version_slug": "mv1",
+          "authors": [
+            {
+              "name": "Dave Goel",
+              "orcid": "0009-0008-7568-1943",
+              "handle": "davegoel"
+            }
+          ],
+          "pdf_sha256": "e2bf087e9f309bd0b8d8faf77c70ff51c4a66fb6adc0d64bbb5555d5bd48e1a4",
+          "pdf_bytes": 911512,
+          "proofs": {
+            "has_proofs": true,
+            "sha256sums_url": "https://mathpreprints.org/PMSHG.BFPZK/proofs/v1/SHA256SUMS.txt",
+            "tsr_url": "https://mathpreprints.org/PMSHG.BFPZK/proofs/v1/coulomb_landau_from_newton_v1.pdf.tsr",
+            "tsr_sums_url": "https://mathpreprints.org/PMSHG.BFPZK/proofs/v1/SHA256SUMS.txt.tsr",
+            "ots_url": "https://mathpreprints.org/PMSHG.BFPZK/proofs/v1/coulomb_landau_from_newton_v1.pdf.ots",
+            "ots_sums_url": "https://mathpreprints.org/PMSHG.BFPZK/proofs/v1/SHA256SUMS.txt.ots",
+            "proof_doc_url": "https://mathpreprints.org/PMSHG.BFPZK/proofs/v1/TIMESTAMP_PROOF.md",
+            "github_timestamps_url": "https://github.com/david44hello/paper_coulomb_landau_from_newton/tree/main/timestamps/v1",
+            "files": [
+              "SHA256SUMS.txt",
+              "SHA256SUMS.txt.ots",
+              "SHA256SUMS.txt.tsr",
+              "TIMESTAMP_PROOF.md",
+              "TIMESTAMP_PROOF.txt",
+              "coulomb_landau_from_newton_v1.pdf.ots",
+              "coulomb_landau_from_newton_v1.pdf.tsr"
+            ]
+          }
+        }
+      ],
+      "mirrors": {
+        "master": {
+          "version": "MV1",
+          "url": "https://mathfolio.org/PMSHG.BFPZK",
+          "status": "Master",
+          "pdf_url": "https://mathpreprints.org/PMSHG.BFPZK/v1.pdf"
+        },
+        "zenodo": {
+          "version": "MV1",
+          "doi": "10.5281/zenodo.25900174",
+          "record_id": "25900175",
+          "url": "https://doi.org/10.5281/zenodo.25900174",
+          "status": "Live (MV1)"
+        },
+        "github": {
+          "repo": "david44hello/paper_coulomb_landau_from_newton",
+          "version": "MV1",
+          "tag": "v1",
+          "url": "https://github.com/david44hello/paper_coulomb_landau_from_newton",
+          "status": "Live (MV1)"
+        },
+        "hexagon": {
+          "id": "",
+          "version": "",
+          "url": "",
+          "status": "Not on Hexagon"
+        },
+        "palomar": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "arxiv": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "lean4": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "summary": "",
+          "url": ""
+        },
+        "lean": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "url": ""
+        }
+      }
+    },
     {
       "master_id": "DZWHK.TSCJP",
       "user": "davegoel",
@@ -1149,15 +1314,15 @@
           "earliest_source": "GitHub",
           "date": "2027-01-02",
           "pdf_url": "https://mathpreprints.org/CVWHK.HDTDL/v3.pdf",
-          "lean4": false,
-          "lean4_status": "none",
-          "lean4_url": "",
+          "lean4": true,
+          "lean4_status": "partial",
+          "lean4_url": "https://github.com/david44hello/paper_chern_class_splitting_polynomial_dim/tree/main/lean",
           "note": "",
           "zenodo_record_id": "25897357",
           "zenodo_url": "https://zenodo.org/records/25897357",
           "github_tag": "v3",
           "github_tag_url": "https://github.com/david44hello/paper_chern_class_splitting_polynomial_dim/tree/v3",
-          "hexagon_status": "NONE",
+          "hexagon_status": "QUEUED",
           "palomar_id": "",
           "platforms": {
             "mathfolio": {
@@ -1185,7 +1350,7 @@
             },
             "hexagon": {
               "present": false,
-              "status": "NONE",
+              "status": "QUEUED",
               "url": "",
               "id": "",
               "version": "",
@@ -1444,17 +1609,17 @@
           "status": ""
         },
         "lean4": {
-          "status": "NONE",
+          "status": "PARTIAL",
           "verified": false,
-          "label": "",
-          "summary": "",
-          "url": ""
+          "label": "Lean 4 (partial)",
+          "summary": "Partial Lean 4 companion (selected steps; see paper footnote)",
+          "url": "https://github.com/david44hello/paper_chern_class_splitting_polynomial_dim/tree/main/lean"
         },
         "lean": {
-          "status": "NONE",
+          "status": "PARTIAL",
           "verified": false,
-          "label": "",
-          "url": ""
+          "label": "Partial Lean 4 companion (selected steps; see paper footnote)",
+          "url": "https://github.com/david44hello/paper_chern_class_splitting_polynomial_dim/tree/main/lean"
         }
       }
     },
@@ -25789,15 +25954,15 @@
           "earliest_source": "GitHub",
           "date": "2026-12-31",
           "pdf_url": "https://mathpreprints.org/NDCRC.FQQTP/v2.pdf",
-          "lean4": false,
-          "lean4_status": "none",
-          "lean4_url": "",
+          "lean4": true,
+          "lean4_status": "partial",
+          "lean4_url": "https://github.com/david44hello/paper_moving_polynomial_phases_ergodic_averages/tree/main/lean",
           "note": "",
           "zenodo_record_id": "25821078",
           "zenodo_url": "https://zenodo.org/records/25821078",
           "github_tag": "v2",
           "github_tag_url": "https://github.com/david44hello/paper_moving_polynomial_phases_ergodic_averages/tree/v2",
-          "hexagon_status": "NONE",
+          "hexagon_status": "QUEUED",
           "palomar_id": "",
           "platforms": {
             "mathfolio": {
@@ -25825,7 +25990,7 @@
             },
             "hexagon": {
               "present": false,
-              "status": "NONE",
+              "status": "QUEUED",
               "url": "",
               "id": "",
               "version": "",
@@ -25996,17 +26161,17 @@
           "status": ""
         },
         "lean4": {
-          "status": "NONE",
+          "status": "PARTIAL",
           "verified": false,
-          "label": "",
-          "summary": "",
-          "url": ""
+          "label": "Lean 4 (partial)",
+          "summary": "Partial Lean 4 companion (selected steps; see paper footnote)",
+          "url": "https://github.com/david44hello/paper_moving_polynomial_phases_ergodic_averages/tree/main/lean"
         },
         "lean": {
-          "status": "NONE",
+          "status": "PARTIAL",
           "verified": false,
-          "label": "",
-          "url": ""
+          "label": "Partial Lean 4 companion (selected steps; see paper footnote)",
+          "url": "https://github.com/david44hello/paper_moving_polynomial_phases_ergodic_averages/tree/main/lean"
         }
       }
     },
