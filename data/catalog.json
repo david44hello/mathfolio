@@ -1,7 +1,7 @@
 {
   "site_name": "MathPreprints",
   "domain": "mathpreprints.org",
-  "generated_utc": "2027-01-01T23:55:55Z",
+  "generated_utc": "2027-01-02T00:12:28Z",
   "users": [
     {
       "username": "davegoel",
@@ -9,7 +9,7 @@
       "orcid": "0009-0008-7568-1943",
       "affiliation": "Independent",
       "hosting_mode": "hosted",
-      "paper_count": 771,
+      "paper_count": 773,
       "profile_path": "/u/davegoel/",
       "scholar_url": "https://scholar.google.com/citations?user=9O2t-MoAAAAJ",
       "arxiv_url": "https://arxiv.org/a/goel_d_2.html",
@@ -37,8 +37,322 @@
       "external_works": []
     }
   ],
-  "paper_count": 771,
+  "paper_count": 773,
   "papers": [
+    {
+      "master_id": "RKGNM.NXDVF",
+      "user": "davegoel",
+      "lifecycle_state": "ACTIVE",
+      "author": "Dave Goel",
+      "authors": [
+        {
+          "name": "Dave Goel",
+          "orcid": "0009-0008-7568-1943",
+          "handle": "davegoel"
+        }
+      ],
+      "orcid": "0009-0008-7568-1943",
+      "title": "Tail-Regular Multiple Ergodic Averages Rarely Jump Across All Polynomial Phases in Classical, Free-Group, and Noncommutative Systems",
+      "abstract": "We introduce variational martingale peeling and an elementary Banach-space dyadic variation domination lemma to establish quantitative $r$-variation ($V^r$) and disjoint $\\lambda$-jump ($J_\\lambda$) inequalities across classical $\\mathbb{Z}$-actions, non-amenable free groups $\\mathbb{F}_{r_0}$ ($r_0\\ge 2$), and arbitrary finite von Neumann algebras $(\\mathcal{M},\\tau)$, together with constructive Tao metastability for multiple $\\mathbb{Z}$-averages. Every result is proved directly from first principles, without standard Borel, separability, or ergodicity hypotheses. First, we give a self-contained proof of Lépingle's weak-$(1,1)$ and strong-$(p,p)$ ($1<p<4$, in particular $p=2$) $r$-variation inequalities ($r>2$) for finite discrete martingales, combining an optional-stopping jump bound with a predictable-stopping Doob-compensator decomposition and Marcinkiewicz interpolation. Paired with a finite-product Rota dilation, this yields the Rota–Lépingle $L^2$ $r$-variation inequality for even and odd powers of finite-support symmetric group-action convolution operators, from which we derive from scratch both Bourgain's $L^2$ $r$-variation inequality $\\|V^r((A_N f)_{N\\ge 1})\\|_{L^2}\\le B_r\\|f\\|_{L^2}$ ($r>2$) on $\\mathbb{Z}$ and the Nevo–Stein $L^2$ $r$-variation inequalities for even/odd word spheres $\\sigma_{2k},\\sigma_{2k+1}$ and Cesàro spherical averages $M_N$ on $\\mathbb{F}_{r_0}$ ($r_0\\ge 2$). Second, pairing Banach-space dyadic variation domination with multiscale logarithmic-Dini tail peeling for commuting $\\mathbb{Z}$-actions $T_1,\\ldots,T_k$ admitting a $\\pi_{\\mathbf{u}}$-directed filtration with tail $\\mathcal{T}$, we prove all-$q$ ($1\\le q<\\infty$) finiteness of the simultaneous degree-$p$ polynomial-phase Wiener–Wintner Banach-space $r$-variation ($r>2$) in $C_b(\\mathcal{P}_p;\\mathbb{C})$ for tail-subtracted multiple averages $\\prod_{j=1}^k f_j(T_j^n x)-\\prod_{j=1}^k\\mathbb{E}[f_j\\mid\\mathcal{T}](T_j^n x)$ of observables $f_1,\\ldots,f_k\\in\\mathcal{A}_{\\mathrm{Dini}}$ ($\\|f_j\\|_\\infty\\le 1$), yielding explicit $\\lambda$-jump moments, fixed-weight variation bounds, and constructive Tao metastability rates. Third, we extend variational martingale peeling...",
+      "category": "Mathematics",
+      "discipline": "Mathematics",
+      "latest_version": "MV1",
+      "version_count": 1,
+      "first_date": "2027-01-02T00:06:13Z",
+      "latest_date": "2027-01-02T00:06:13Z",
+      "published_date": "2027-01-02",
+      "pdf_url": "https://mathpreprints.org/RKGNM.NXDVF/v1.pdf",
+      "versions": [
+        {
+          "orig_version": "v1",
+          "version": "MV1",
+          "earliest_utc": "2027-01-02 00:06 UTC",
+          "earliest_utc_iso": "2027-01-02T00:06:13Z",
+          "earliest_source": "GitHub",
+          "date": "2027-01-02",
+          "pdf_url": "https://mathpreprints.org/RKGNM.NXDVF/v1.pdf",
+          "lean4": false,
+          "lean4_status": "none",
+          "lean4_url": "",
+          "note": "",
+          "zenodo_record_id": "25884416",
+          "zenodo_url": "https://zenodo.org/records/25884416",
+          "github_tag": "v1",
+          "github_tag_url": "https://github.com/david44hello/paper_variational_martingale_peeling/tree/v1",
+          "hexagon_status": "NONE",
+          "palomar_id": "",
+          "platforms": {
+            "mathfolio": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://mathpreprints.org/RKGNM.NXDVF/mv1/",
+              "utc": "2027-01-02 00:11 UTC",
+              "has_pdf": true
+            },
+            "github": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://github.com/david44hello/paper_variational_martingale_peeling/tree/v1",
+              "tag": "v1",
+              "utc": "2027-01-02 00:06 UTC"
+            },
+            "zenodo": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://zenodo.org/records/25884416",
+              "record_id": "25884416",
+              "doi": "10.5281/zenodo.25884416",
+              "version": "v1",
+              "utc": "2027-01-02 00:09 UTC"
+            },
+            "hexagon": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "version": "",
+              "utc": ""
+            },
+            "palomar": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "utc": ""
+            }
+          },
+          "version_slug": "mv1",
+          "authors": [
+            {
+              "name": "Dave Goel",
+              "orcid": "0009-0008-7568-1943",
+              "handle": "davegoel"
+            }
+          ],
+          "pdf_sha256": "33d59830e6ffadd3192a4d033bf510306982d0876bf7177bf0d09a6a592ce442",
+          "pdf_bytes": 657230,
+          "proofs": {
+            "has_proofs": true,
+            "sha256sums_url": "https://mathpreprints.org/RKGNM.NXDVF/proofs/v1/SHA256SUMS.txt",
+            "tsr_url": "https://mathpreprints.org/RKGNM.NXDVF/proofs/v1/variational_martingale_peeling_v1.pdf.tsr",
+            "tsr_sums_url": "https://mathpreprints.org/RKGNM.NXDVF/proofs/v1/SHA256SUMS.txt.tsr",
+            "ots_url": "https://mathpreprints.org/RKGNM.NXDVF/proofs/v1/variational_martingale_peeling_v1.pdf.ots",
+            "ots_sums_url": "https://mathpreprints.org/RKGNM.NXDVF/proofs/v1/SHA256SUMS.txt.ots",
+            "proof_doc_url": "https://mathpreprints.org/RKGNM.NXDVF/proofs/v1/TIMESTAMP_PROOF.md",
+            "github_timestamps_url": "https://github.com/david44hello/paper_variational_martingale_peeling/tree/main/timestamps/v1",
+            "files": [
+              "SHA256SUMS.txt",
+              "SHA256SUMS.txt.ots",
+              "SHA256SUMS.txt.tsr",
+              "TIMESTAMP_PROOF.md",
+              "TIMESTAMP_PROOF.txt",
+              "variational_martingale_peeling_v1.pdf.ots",
+              "variational_martingale_peeling_v1.pdf.tsr"
+            ]
+          }
+        }
+      ],
+      "mirrors": {
+        "master": {
+          "version": "MV1",
+          "url": "https://mathfolio.org/RKGNM.NXDVF",
+          "status": "Master",
+          "pdf_url": "https://mathpreprints.org/RKGNM.NXDVF/v1.pdf"
+        },
+        "zenodo": {
+          "version": "MV1",
+          "doi": "10.5281/zenodo.25884415",
+          "record_id": "25884416",
+          "url": "https://doi.org/10.5281/zenodo.25884415",
+          "status": "Live (MV1)"
+        },
+        "github": {
+          "repo": "david44hello/paper_variational_martingale_peeling",
+          "version": "MV1",
+          "tag": "v1",
+          "url": "https://github.com/david44hello/paper_variational_martingale_peeling",
+          "status": "Live (MV1)"
+        },
+        "hexagon": {
+          "id": "",
+          "version": "",
+          "url": "",
+          "status": "Not on Hexagon"
+        },
+        "palomar": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "arxiv": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "lean4": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "summary": "",
+          "url": ""
+        },
+        "lean": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "url": ""
+        }
+      }
+    },
+    {
+      "master_id": "ZBWVZ.TQVZL",
+      "user": "davegoel",
+      "lifecycle_state": "ACTIVE",
+      "author": "Dave Goel",
+      "authors": [
+        {
+          "name": "Dave Goel",
+          "orcid": "0009-0008-7568-1943",
+          "handle": "davegoel"
+        }
+      ],
+      "orcid": "0009-0008-7568-1943",
+      "title": "Open Quantum Dynamics and Multiple Ballistic Channels Obey Pointwise Ergodic Convergence Without Factorizability",
+      "abstract": "We establish a self-contained framework for pointwise (two-sided and bilateral almost uniform) ergodic theory of irreversible open quantum dynamics—completely positive unital trace-preserving (CPUTP) quantum channels, normal sub-tracial Schwarz contractions, and continuous-time Lindblad/GKSL quantum Markov semigroups—without separability, hyperfiniteness, Type I, or factorizability assumptions. The exposition is self-contained, with full proofs given from basic operator-algebraic principles. First, on an arbitrary finite von Neumann algebra $(\\mathcal{M},\\tau)$, an elementary variational proof of Yeadon's weak-$(1,1)$ maximal ergodic theorem paired with the Kadison–Schwarz inequality yields two-sided weak-$(2,2)$ maximal bounds on $L^2(\\mathcal{M},\\tau)$, establishing discrete and continuous-time $L^2$ Dunford–Schwartz convergence ($n,t\\to\\infty$) and the noncommutative Wiener local ergodic theorem ($M_t(x)\\to x$ as $t\\to 0^+$) for arbitrary (not necessarily self-adjoint) strongly continuous normal sub-tracial Schwarz semigroups. Second, via a bounded Vigier resolvent domination lemma, dyadic-mesh operator Cauchy–Schwarz, and $L^2$-spectral calculus, we prove the noncommutative Stein–Rota maximal inequality, global convergence ($\\Phi^{2n}(x)\\to P_{\\operatorname{Fix}(\\Phi^2)}(x)$ and $S_t(x)\\to P_{\\operatorname{Fix}(S)}(x)$), and local differentiation ($S_t(x)\\to x$ as $t\\to 0^+$) two-sided almost uniformly for all $x\\in L^2(\\mathcal{M},\\tau)$ and every self-adjoint normal sub-tracial Schwarz contraction or strongly continuous semigroup—without factorizability or Rota Markov dilations, thereby covering non-mixed-unitary extreme channels such as the Landau–Streater channel and its tensor extensions. Third, on any filtered tracial $W^*$-shift $(\\mathcal{M},\\tau,\\alpha,\\mathcal{M}_0)$, we introduce wavepacket Markov peeling—combining Bernstein truncation at diffusive width $W_N\\asymp\\sqrt{N\\log N}$ with scale-dependent thinning mod $L_N\\asymp\\sqrt{N\\log N}$ and dimension-free tracial Azuma–Hoeffding concentration—to prove simultaneous all-degree polynomial-phase bilateral almost uniform convergence for arbitrary $x_1,x_k\\in\\mathcal{M}$ and interior...",
+      "category": "Mathematics",
+      "discipline": "Mathematics",
+      "latest_version": "MV1",
+      "version_count": 1,
+      "first_date": "2027-01-01T23:57:57Z",
+      "latest_date": "2027-01-01T23:57:57Z",
+      "published_date": "2027-01-01",
+      "pdf_url": "https://mathpreprints.org/ZBWVZ.TQVZL/v1.pdf",
+      "versions": [
+        {
+          "orig_version": "v1",
+          "version": "MV1",
+          "earliest_utc": "2027-01-01 23:57 UTC",
+          "earliest_utc_iso": "2027-01-01T23:57:57Z",
+          "earliest_source": "GitHub",
+          "date": "2027-01-01",
+          "pdf_url": "https://mathpreprints.org/ZBWVZ.TQVZL/v1.pdf",
+          "lean4": false,
+          "lean4_status": "none",
+          "lean4_url": "",
+          "note": "",
+          "zenodo_record_id": "25884068",
+          "zenodo_url": "https://zenodo.org/records/25884068",
+          "github_tag": "v1",
+          "github_tag_url": "https://github.com/david44hello/paper_quantum_markov_peeling/tree/v1",
+          "hexagon_status": "NONE",
+          "palomar_id": "",
+          "platforms": {
+            "mathfolio": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://mathpreprints.org/ZBWVZ.TQVZL/mv1/",
+              "utc": "2027-01-02 00:11 UTC",
+              "has_pdf": true
+            },
+            "github": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://github.com/david44hello/paper_quantum_markov_peeling/tree/v1",
+              "tag": "v1",
+              "utc": "2027-01-01 23:57 UTC"
+            },
+            "zenodo": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://zenodo.org/records/25884068",
+              "record_id": "25884068",
+              "doi": "10.5281/zenodo.25884068",
+              "version": "v1",
+              "utc": "2027-01-02 00:01 UTC"
+            },
+            "hexagon": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "version": "",
+              "utc": ""
+            },
+            "palomar": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "utc": ""
+            }
+          },
+          "version_slug": "mv1",
+          "authors": [
+            {
+              "name": "Dave Goel",
+              "orcid": "0009-0008-7568-1943",
+              "handle": "davegoel"
+            }
+          ],
+          "pdf_sha256": "ea80393bf14fbebf460fe224fbdae42b19b8888350cf28384c4720f54c628cb4",
+          "pdf_bytes": 708510,
+          "proofs": {
+            "has_proofs": false
+          }
+        }
+      ],
+      "mirrors": {
+        "master": {
+          "version": "MV1",
+          "url": "https://mathfolio.org/ZBWVZ.TQVZL",
+          "status": "Master",
+          "pdf_url": "https://mathpreprints.org/ZBWVZ.TQVZL/v1.pdf"
+        },
+        "zenodo": {
+          "version": "MV1",
+          "doi": "10.5281/zenodo.25884067",
+          "record_id": "25884068",
+          "url": "https://doi.org/10.5281/zenodo.25884067",
+          "status": "Live (MV1)"
+        },
+        "github": {
+          "repo": "david44hello/paper_quantum_markov_peeling",
+          "version": "MV1",
+          "tag": "v1",
+          "url": "https://github.com/david44hello/paper_quantum_markov_peeling",
+          "status": "Live (MV1)"
+        },
+        "hexagon": {
+          "id": "",
+          "version": "",
+          "url": "",
+          "status": "Not on Hexagon"
+        },
+        "palomar": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "arxiv": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "lean4": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "summary": "",
+          "url": ""
+        },
+        "lean": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "url": ""
+        }
+      }
+    },
     {
       "master_id": "PFFZL.HPDQF",
       "user": "davegoel",
@@ -6110,15 +6424,15 @@
           "earliest_source": "GitHub",
           "date": "2027-01-01",
           "pdf_url": "https://mathpreprints.org/JXZWH.NQBKV/v2.pdf",
-          "lean4": false,
-          "lean4_status": "none",
-          "lean4_url": "",
+          "lean4": true,
+          "lean4_status": "verified",
+          "lean4_url": "https://github.com/david44hello/paper_boltzmann_landau_fisher_relaxation/tree/main/lean",
           "note": "",
           "zenodo_record_id": "25857000",
           "zenodo_url": "https://zenodo.org/records/25857000",
           "github_tag": "v2",
           "github_tag_url": "https://github.com/david44hello/paper_boltzmann_landau_fisher_relaxation/tree/v2",
-          "hexagon_status": "NONE",
+          "hexagon_status": "QUEUED",
           "palomar_id": "",
           "platforms": {
             "mathfolio": {
@@ -6146,7 +6460,7 @@
             },
             "hexagon": {
               "present": false,
-              "status": "NONE",
+              "status": "QUEUED",
               "url": "",
               "id": "",
               "version": "",
@@ -6317,17 +6631,17 @@
           "status": ""
         },
         "lean4": {
-          "status": "NONE",
-          "verified": false,
-          "label": "",
-          "summary": "",
-          "url": ""
+          "status": "VERIFIED",
+          "verified": true,
+          "label": "Lean 4",
+          "summary": "Lean 4 verified (76 checked statements)",
+          "url": "https://github.com/david44hello/paper_boltzmann_landau_fisher_relaxation/tree/main/lean"
         },
         "lean": {
-          "status": "NONE",
-          "verified": false,
-          "label": "",
-          "url": ""
+          "status": "VERIFIED",
+          "verified": true,
+          "label": "Lean 4 verified (76 checked statements)",
+          "url": "https://github.com/david44hello/paper_boltzmann_landau_fisher_relaxation/tree/main/lean"
         }
       }
     },
@@ -8032,7 +8346,7 @@
           "zenodo_url": "https://zenodo.org/records/25839863",
           "github_tag": "v1",
           "github_tag_url": "https://github.com/david44hello/paper_coulomb_maxwell_landau_relaxation/tree/v1",
-          "hexagon_status": "QUEUED",
+          "hexagon_status": "MODERATION",
           "palomar_id": "",
           "platforms": {
             "mathfolio": {
@@ -8060,7 +8374,7 @@
             },
             "hexagon": {
               "present": false,
-              "status": "QUEUED",
+              "status": "MODERATION",
               "url": "",
               "id": "",
               "version": "",
