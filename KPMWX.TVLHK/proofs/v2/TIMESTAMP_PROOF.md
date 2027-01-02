@@ -9,7 +9,7 @@ Only 32-byte SHA-256 hashes left the author's workstation to obtain these proofs
 - **Proof Package Generated:** `2027-01-02 11:57:55 UTC`
 - **Manifest (`SHA256SUMS.txt`) SHA-256:** `d753029c9d32f95662e8251c3d9c35f62c7afa67ce026c6be8e1cf53c499a7e2`
 - **RFC 3161 Trusted Timestamp (Instant UTC):** **VERIFIED — 2027-01-02 11:57:49 UTC** (signed by DigiCert, serial `0x2E6D0A5984515F229140D038B2165BC9`; verified locally with OpenSSL against system CA root bundle)
-- **OpenTimestamps (Bitcoin Blockchain):** **Pending Bitcoin confirmation — submitted 2027-01-02 11:57 UTC** (4 public Bitcoin calendar(s) committed; Bitcoin block inclusion typically completes in 1–2 hours; not yet Bitcoin-confirmed)
+- **OpenTimestamps (Bitcoin Blockchain):** **Confirmed in Bitcoin block #982762 at 2027-01-02 12:21:20 UTC** (block hash `000000000000000000003e23c0d25859de28a36b03bae903f5e5ea20690c9dfd`; cryptographically verified merkle root)
 
 ## Certified Files & Exact SHA-256 Fingerprints
 | File | Size (bytes) | SHA-256 |
@@ -21,8 +21,8 @@ Only 32-byte SHA-256 hashes left the author's workstation to obtain these proofs
 ## Cryptographic Proof Files in This Folder
 - **RFC 3161 (`.tsr`):** `SHA256SUMS.txt.tsr` certifies `SHA256SUMS.txt` (SHA-256 `d753029c9d32f95662e8251c3d9c35f62c7afa67ce026c6be8e1cf53c499a7e2`) at **`2027-01-02 11:57:49 UTC`** via DigiCert (`http://timestamp.digicert.com`), status: **VERIFIED**.
 - **RFC 3161 (`.tsr`):** `carlsson_aspherical_gap_ten_v2.pdf.tsr` certifies `carlsson_aspherical_gap_ten_v2.pdf` (SHA-256 `db970d7974e64463ee1ce1c0d98f93d2cfb37dbb09d0e88d938c113b0ec4d2f1`) at **`2027-01-02 11:57:49 UTC`** via DigiCert (`http://timestamp.digicert.com`), status: **VERIFIED**.
-- **OpenTimestamps (`.ots`):** `SHA256SUMS.txt.ots` certifies `SHA256SUMS.txt` (SHA-256 `d753029c9d32f95662e8251c3d9c35f62c7afa67ce026c6be8e1cf53c499a7e2`) — **Pending Bitcoin confirmation — submitted 2027-01-02 11:57 UTC** (calendars: `https://alice.btc.calendar.opentimestamps.org`, `https://bob.btc.calendar.opentimestamps.org`, `https://btc.calendar.catallaxy.com`, `https://finney.calendar.eternitywall.com`).
-- **OpenTimestamps (`.ots`):** `carlsson_aspherical_gap_ten_v2.pdf.ots` certifies `carlsson_aspherical_gap_ten_v2.pdf` (SHA-256 `db970d7974e64463ee1ce1c0d98f93d2cfb37dbb09d0e88d938c113b0ec4d2f1`) — **Pending Bitcoin confirmation — submitted 2027-01-02 11:57 UTC** (calendars: `https://alice.btc.calendar.opentimestamps.org`, `https://bob.btc.calendar.opentimestamps.org`, `https://btc.calendar.catallaxy.com`, `https://finney.calendar.eternitywall.com`).
+- **OpenTimestamps (`.ots`):** `SHA256SUMS.txt.ots` certifies `SHA256SUMS.txt` (SHA-256 `d753029c9d32f95662e8251c3d9c35f62c7afa67ce026c6be8e1cf53c499a7e2`) — **Confirmed in Bitcoin block #982762 at `2027-01-02 12:21:20 UTC`** (block `000000000000000000003e23c0d25859de28a36b03bae903f5e5ea20690c9dfd`).
+- **OpenTimestamps (`.ots`):** `carlsson_aspherical_gap_ten_v2.pdf.ots` certifies `carlsson_aspherical_gap_ten_v2.pdf` (SHA-256 `db970d7974e64463ee1ce1c0d98f93d2cfb37dbb09d0e88d938c113b0ec4d2f1`) — **Confirmed in Bitcoin block #982762 at `2027-01-02 12:21:20 UTC`** (block `000000000000000000003e23c0d25859de28a36b03bae903f5e5ea20690c9dfd`).
 
 ## Public Links & Third-Party Web Archives
 - **Zenodo:** https://doi.org/10.5281/zenodo.25895472
