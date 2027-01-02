@@ -1,7 +1,7 @@
 {
   "site_name": "MathPreprints",
   "domain": "mathpreprints.org",
-  "generated_utc": "2027-01-02T09:28:33Z",
+  "generated_utc": "2027-01-02T09:29:43Z",
   "users": [
     {
       "username": "davegoel",
@@ -3799,7 +3799,7 @@
           "earliest_utc_iso": "2027-01-02T00:43:21Z",
           "earliest_source": "GitHub",
           "date": "2027-01-02",
-          "pdf_url": "https://mathpreprints.org/KGVTX.LKNQD/v1.pdf",
+          "pdf_url": "https://zenodo.org/records/25885248/files/common_exceptional_set_subsequential_limits_v1.pdf",
           "lean4": false,
           "lean4_status": "none",
           "lean4_url": "",
@@ -18265,15 +18265,15 @@
           "earliest_source": "GitHub",
           "date": "2026-12-30",
           "pdf_url": "https://mathpreprints.org/MVFFW.BNQDQ/v2.pdf",
-          "lean4": false,
-          "lean4_status": "none",
-          "lean4_url": "",
+          "lean4": true,
+          "lean4_status": "partial",
+          "lean4_url": "https://github.com/david44hello/paper_marked_length_local_recovery/tree/main/lean",
           "note": "",
           "zenodo_record_id": "25814543",
           "zenodo_url": "https://zenodo.org/records/25814543",
           "github_tag": "v2",
           "github_tag_url": "https://github.com/david44hello/paper_marked_length_local_recovery/tree/v2",
-          "hexagon_status": "NONE",
+          "hexagon_status": "QUEUED",
           "palomar_id": "",
           "platforms": {
             "mathfolio": {
@@ -18301,7 +18301,7 @@
             },
             "hexagon": {
               "present": false,
-              "status": "NONE",
+              "status": "QUEUED",
               "url": "",
               "id": "",
               "version": "",
@@ -18472,17 +18472,17 @@
           "status": ""
         },
         "lean4": {
-          "status": "NONE",
+          "status": "PARTIAL",
           "verified": false,
-          "label": "",
-          "summary": "",
-          "url": ""
+          "label": "Lean 4 (partial)",
+          "summary": "Partial Lean 4 companion (selected steps; see paper footnote)",
+          "url": "https://github.com/david44hello/paper_marked_length_local_recovery/tree/main/lean"
         },
         "lean": {
-          "status": "NONE",
+          "status": "PARTIAL",
           "verified": false,
-          "label": "",
-          "url": ""
+          "label": "Partial Lean 4 companion (selected steps; see paper footnote)",
+          "url": "https://github.com/david44hello/paper_marked_length_local_recovery/tree/main/lean"
         }
       }
     },
