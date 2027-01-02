@@ -1,7 +1,7 @@
 {
   "site_name": "MathPreprints",
   "domain": "mathpreprints.org",
-  "generated_utc": "2027-01-02T09:37:59Z",
+  "generated_utc": "2027-01-02T09:55:45Z",
   "users": [
     {
       "username": "davegoel",
@@ -9,7 +9,7 @@
       "orcid": "0009-0008-7568-1943",
       "affiliation": "Independent",
       "hosting_mode": "hosted",
-      "paper_count": 799,
+      "paper_count": 801,
       "profile_path": "/u/davegoel/",
       "scholar_url": "https://scholar.google.com/citations?user=9O2t-MoAAAAJ",
       "arxiv_url": "https://arxiv.org/a/goel_d_2.html",
@@ -37,8 +37,157 @@
       "external_works": []
     }
   ],
-  "paper_count": 799,
+  "paper_count": 801,
   "papers": [
+    {
+      "master_id": "JZLSD.RVRDP",
+      "user": "davegoel",
+      "lifecycle_state": "ACTIVE",
+      "author": "Dave Goel",
+      "authors": [
+        {
+          "name": "Dave Goel",
+          "orcid": "0009-0008-7568-1943",
+          "handle": "davegoel"
+        }
+      ],
+      "orcid": "0009-0008-7568-1943",
+      "title": "Noncommutative Spherical and Paraboloid Averages Converge Down to the Sharp Stein Exponent Above Two Dimensions",
+      "abstract": "We introduce spherical-shell peeling, a self-contained framework for classical and noncommutative pointwise ergodic theory along spheres, paraboloids, thin spherical shells, and higher-dimensional singular integrals on arbitrary finite von Neumann algebras $(\\mathcal{M},\\tau)$—requiring no separability, hyperfiniteness, noncommutative real interpolation, Besicovitch covering, or Bessel-function asymptotics. First, combining surface-measure Fourier decay $|\\widehat{\\sigma}_d(\\boldsymbol{\\xi})|\\le C_d(1+|\\boldsymbol{\\xi}|)^{-(d-1)/2}$ ($d\\ge 2$), a Taylor-matched Gaussian Littlewood–Paley telescoping decomposition, an operator AM–GM dyadic majorant, and heat-semigroup Cesàro domination of Euclidean balls, we construct an explicit positive affiliated operator $M_{\\mathrm{sph}}(x)\\in L^1_+(\\mathcal{M},\\tau)$ dominating $|S_r(x)-B_r(x)|^2$ simultaneously across all continuous radii $r>0$ for every $d\\ge 3$ and every strongly continuous $\\mathbb{R}^d$-action on $(\\mathcal{M},\\tau)$. Spectral height splitting then establishes the noncommutative and classical weak-$(p,p)$ spherical maximal inequality and both global ($r\\to\\infty$) and local ($r\\to 0^+$) bilateral almost uniform ergodic theorems on $L^p(\\mathcal{M},\\tau)$ down to the sharp Stein exponent $p>\\frac{d}{d-1}$ for all $d\\ge 3$ (two-sided on $L^2$), together with lacunary-radii convergence for every $d\\ge 2$ down to $p>\\frac{d+1}{d}$ ($p>\\frac{3}{2}$ at $d=2$). Second, using a closed-form Gaussian-weighted paraboloid Fourier transform and the anisotropic heat–Poisson Markov semigroup $Q_t=G_t\\otimes P_t$, we prove the identical maximal and global/local ergodic theorems along dilated shifted paraboloids $(r\\mathbf{u},r^2(1-|\\mathbf{u}|^2))$ down to $p>\\frac{d}{d-1}$ ($d\\ge 3$) and lacunary $p>\\frac{d+1}{d}$ ($d\\ge 2$). Third, for arbitrary $\\mathbb{R}^d$-actions ($d\\ge 2$), the same operator majorant yields two-sided weak-$(2,2)$ maximal bounds and two-sided almost uniform convergence as $\\varepsilon\\to 0^+,R\\to\\infty$ for sharply truncated noncommutative ergodic Riesz transforms and mean-zero polynomial spherical singular integrals on $L^2(\\mathcal{M},\\tau)$. Fourth, on lattice-filtered $\\mathbb{Z}^d$...",
+      "category": "Mathematics",
+      "discipline": "Mathematics",
+      "latest_version": "MV1",
+      "version_count": 1,
+      "first_date": "2027-01-02T09:38:30Z",
+      "latest_date": "2027-01-02T09:38:30Z",
+      "published_date": "2027-01-02",
+      "pdf_url": "https://mathpreprints.org/JZLSD.RVRDP/v1.pdf",
+      "versions": [
+        {
+          "orig_version": "v1",
+          "version": "MV1",
+          "earliest_utc": "2027-01-02 09:38 UTC",
+          "earliest_utc_iso": "2027-01-02T09:38:30Z",
+          "earliest_source": "GitHub",
+          "date": "2027-01-02",
+          "pdf_url": "https://mathpreprints.org/JZLSD.RVRDP/v1.pdf",
+          "lean4": false,
+          "lean4_status": "none",
+          "lean4_url": "",
+          "note": "",
+          "zenodo_record_id": "25893628",
+          "zenodo_url": "https://zenodo.org/records/25893628",
+          "github_tag": "v1",
+          "github_tag_url": "https://github.com/david44hello/paper_spherical_shell_peeling/tree/v1",
+          "hexagon_status": "NONE",
+          "palomar_id": "",
+          "platforms": {
+            "mathfolio": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://mathpreprints.org/JZLSD.RVRDP/mv1/",
+              "utc": "2027-01-02 09:54 UTC",
+              "has_pdf": true
+            },
+            "github": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://github.com/david44hello/paper_spherical_shell_peeling/tree/v1",
+              "tag": "v1",
+              "utc": "2027-01-02 09:38 UTC"
+            },
+            "zenodo": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://zenodo.org/records/25893628",
+              "record_id": "25893628",
+              "doi": "10.5281/zenodo.25893628",
+              "version": "v1",
+              "utc": "2027-01-02 09:43 UTC"
+            },
+            "hexagon": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "version": "",
+              "utc": ""
+            },
+            "palomar": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "utc": ""
+            }
+          },
+          "version_slug": "mv1",
+          "authors": [
+            {
+              "name": "Dave Goel",
+              "orcid": "0009-0008-7568-1943",
+              "handle": "davegoel"
+            }
+          ],
+          "pdf_sha256": "533007f42416750ae8ad2586b49479069e3c2eb4175f47b43ce47295856bc6ab",
+          "pdf_bytes": 692230,
+          "proofs": {
+            "has_proofs": false
+          }
+        }
+      ],
+      "mirrors": {
+        "master": {
+          "version": "MV1",
+          "url": "https://mathfolio.org/JZLSD.RVRDP",
+          "status": "Master",
+          "pdf_url": "https://mathpreprints.org/JZLSD.RVRDP/v1.pdf"
+        },
+        "zenodo": {
+          "version": "MV1",
+          "doi": "10.5281/zenodo.25893627",
+          "record_id": "25893628",
+          "url": "https://doi.org/10.5281/zenodo.25893627",
+          "status": "Live (MV1)"
+        },
+        "github": {
+          "repo": "david44hello/paper_spherical_shell_peeling",
+          "version": "MV1",
+          "tag": "v1",
+          "url": "https://github.com/david44hello/paper_spherical_shell_peeling",
+          "status": "Live (MV1)"
+        },
+        "hexagon": {
+          "id": "",
+          "version": "",
+          "url": "",
+          "status": "Not on Hexagon"
+        },
+        "palomar": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "arxiv": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "lean4": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "summary": "",
+          "url": ""
+        },
+        "lean": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "url": ""
+        }
+      }
+    },
     {
       "master_id": "CVWHK.HDTDL",
       "user": "davegoel",
@@ -336,6 +485,171 @@
           "version": "MV1",
           "tag": "v1",
           "url": "https://github.com/david44hello/paper_subadditive_cocycle_peeling",
+          "status": "Live (MV1)"
+        },
+        "hexagon": {
+          "id": "",
+          "version": "",
+          "url": "",
+          "status": "Not on Hexagon"
+        },
+        "palomar": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "arxiv": {
+          "id": "",
+          "url": "",
+          "status": ""
+        },
+        "lean4": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "summary": "",
+          "url": ""
+        },
+        "lean": {
+          "status": "NONE",
+          "verified": false,
+          "label": "",
+          "url": ""
+        }
+      }
+    },
+    {
+      "master_id": "XBPTL.SWWJW",
+      "user": "davegoel",
+      "lifecycle_state": "ACTIVE",
+      "author": "Dave Goel",
+      "authors": [
+        {
+          "name": "Dave Goel",
+          "orcid": "0009-0008-7568-1943",
+          "handle": "davegoel"
+        }
+      ],
+      "orcid": "0009-0008-7568-1943",
+      "title": "Heisenberg Ergodic Averages, Universal Return Times, and Singular Integrals Converge on Finite von Neumann Algebras",
+      "abstract": "We introduce Heisenberg-group peeling, a self-contained framework for pointwise and noncommutative ergodic theory, harmonic analysis, and singular integrals on the discrete and continuous Heisenberg groups $\\mathbb{H}_{2m+1}(\\mathbb{Z})$ and $\\mathbb{H}_{2m+1}(\\mathbb{R})$ of every dimension $m\\ge 1$ (homogeneous dimension $Q=2m+2$). First, on $\\mathbb{H}_{2m+1}(\\mathbb{R})$ with an exact symmetric dilation-homogeneous metric $\\|\\cdot\\|_{\\mathbb{H}}$, we construct an explicit self-similar unit-volume Borel tile $T_\\infty$ at base $b=3m+1$ with vertical cross-term $0\\le\\Psi(x,y)\\le\\frac{m}{3m+2}<\\frac{1}{3}$ and $3^{2m+1}$ shifted nested martingales covering every Carnot–Carathéodory ball with uniform volume ratio. Paired with Cuculescu's noncommutative martingale inequality and a $2\\times 2$ Schur-complement weak-$*$ passage, this yields noncommutative weak-$(1,1)$ and two-sided weak-$(2,2)$ Carnot–Carathéodory maximal ergodic inequalities, bilateral almost uniform convergence on $L^1(\\mathcal{M},\\tau)$, and two-sided almost uniform convergence on $L^2(\\mathcal{M},\\tau)$ for arbitrary trace-preserving $\\mathbb{H}_{2m+1}(\\mathbb{Z})$-actions on finite von Neumann algebras (without hyperfiniteness, separability, or filtration assumptions), plus classical sharp $L(\\log L)^{2m}$ and noncommutative $L(\\log L)^{(2+\\delta)\\cdot 2m}$ / $L^2(\\log L)^{(2+\\delta)\\cdot 2m}$ anisotropic strong differentiation. Second, on filtered $\\mathbb{H}_{2m+1}(\\mathbb{Z})$-systems, Carnot-shell peeling with conflict-graph coloring and tracial Azuma–Hoeffding establishes two-sided almost uniform convergence on $\\mathcal{A}_0(\\mathcal{M})$ for multiple group-power averages over Carnot balls and distinct polynomial curves (including von Mangoldt and Möbius weights), together with classical Hölder-simplex and noncommutative $L^2\\times\\mathcal{A}_0^{k-2}\\times L^2$ upgrades. Third, we prove simultaneous polynomial-phase and Heisenberg-nilmanifold Wiener–Wintner theorems on $L^2(\\mathcal{M},\\tau)$ (classically $L^1$), and via amenable $\\ell^2$-transference and $TT^*$ Carnot-tube peeling prove without Bochner or Kirillov Plancherel theory a quantitative universal unitary-representation...",
+      "category": "Mathematics",
+      "discipline": "Mathematics",
+      "latest_version": "MV1",
+      "version_count": 1,
+      "first_date": "2027-01-02T09:19:19Z",
+      "latest_date": "2027-01-02T09:19:19Z",
+      "published_date": "2027-01-02",
+      "pdf_url": "https://mathpreprints.org/XBPTL.SWWJW/v1.pdf",
+      "versions": [
+        {
+          "orig_version": "v1",
+          "version": "MV1",
+          "earliest_utc": "2027-01-02 09:19 UTC",
+          "earliest_utc_iso": "2027-01-02T09:19:19Z",
+          "earliest_source": "GitHub",
+          "date": "2027-01-02",
+          "pdf_url": "https://mathpreprints.org/XBPTL.SWWJW/v1.pdf",
+          "lean4": false,
+          "lean4_status": "none",
+          "lean4_url": "",
+          "note": "",
+          "zenodo_record_id": "25893715",
+          "zenodo_url": "https://zenodo.org/records/25893715",
+          "github_tag": "v1",
+          "github_tag_url": "https://github.com/david44hello/paper_heisenberg_group_peeling/tree/v1",
+          "hexagon_status": "NONE",
+          "palomar_id": "",
+          "platforms": {
+            "mathfolio": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://mathpreprints.org/XBPTL.SWWJW/mv1/",
+              "utc": "2027-01-02 09:54 UTC",
+              "has_pdf": true
+            },
+            "github": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://github.com/david44hello/paper_heisenberg_group_peeling/tree/v1",
+              "tag": "v1",
+              "utc": "2027-01-02 09:19 UTC"
+            },
+            "zenodo": {
+              "present": true,
+              "status": "LIVE",
+              "url": "https://zenodo.org/records/25893715",
+              "record_id": "25893715",
+              "doi": "10.5281/zenodo.25893715",
+              "version": "v1",
+              "utc": "2027-01-02 09:51 UTC"
+            },
+            "hexagon": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "version": "",
+              "utc": ""
+            },
+            "palomar": {
+              "present": false,
+              "status": "NONE",
+              "url": "",
+              "id": "",
+              "utc": ""
+            }
+          },
+          "version_slug": "mv1",
+          "authors": [
+            {
+              "name": "Dave Goel",
+              "orcid": "0009-0008-7568-1943",
+              "handle": "davegoel"
+            }
+          ],
+          "pdf_sha256": "ca1d06e9c0a6509418715a23035ce262a9f1d084e6e3f089c1a2224d318a07fc",
+          "pdf_bytes": 755695,
+          "proofs": {
+            "has_proofs": true,
+            "sha256sums_url": "https://mathpreprints.org/XBPTL.SWWJW/proofs/v1/SHA256SUMS.txt",
+            "tsr_url": "https://mathpreprints.org/XBPTL.SWWJW/proofs/v1/heisenberg_group_peeling_v1.pdf.tsr",
+            "tsr_sums_url": "https://mathpreprints.org/XBPTL.SWWJW/proofs/v1/SHA256SUMS.txt.tsr",
+            "ots_url": "https://mathpreprints.org/XBPTL.SWWJW/proofs/v1/heisenberg_group_peeling_v1.pdf.ots",
+            "ots_sums_url": "https://mathpreprints.org/XBPTL.SWWJW/proofs/v1/SHA256SUMS.txt.ots",
+            "proof_doc_url": "https://mathpreprints.org/XBPTL.SWWJW/proofs/v1/TIMESTAMP_PROOF.md",
+            "github_timestamps_url": "https://github.com/david44hello/paper_heisenberg_group_peeling/tree/main/timestamps/v1",
+            "files": [
+              "SHA256SUMS.txt",
+              "SHA256SUMS.txt.ots",
+              "SHA256SUMS.txt.tsr",
+              "TIMESTAMP_PROOF.md",
+              "TIMESTAMP_PROOF.txt",
+              "heisenberg_group_peeling_v1.pdf.ots",
+              "heisenberg_group_peeling_v1.pdf.tsr"
+            ]
+          }
+        }
+      ],
+      "mirrors": {
+        "master": {
+          "version": "MV1",
+          "url": "https://mathfolio.org/XBPTL.SWWJW",
+          "status": "Master",
+          "pdf_url": "https://mathpreprints.org/XBPTL.SWWJW/v1.pdf"
+        },
+        "zenodo": {
+          "version": "MV1",
+          "doi": "10.5281/zenodo.25893714",
+          "record_id": "25893715",
+          "url": "https://doi.org/10.5281/zenodo.25893714",
+          "status": "Live (MV1)"
+        },
+        "github": {
+          "repo": "david44hello/paper_heisenberg_group_peeling",
+          "version": "MV1",
+          "tag": "v1",
+          "url": "https://github.com/david44hello/paper_heisenberg_group_peeling",
           "status": "Live (MV1)"
         },
         "hexagon": {
@@ -4790,15 +5104,15 @@
           "earliest_source": "GitHub",
           "date": "2027-01-01",
           "pdf_url": "https://mathpreprints.org/ZBWVZ.TQVZL/v1.pdf",
-          "lean4": false,
-          "lean4_status": "none",
-          "lean4_url": "",
+          "lean4": true,
+          "lean4_status": "verified",
+          "lean4_url": "https://github.com/david44hello/paper_quantum_markov_peeling/tree/main/lean",
           "note": "",
           "zenodo_record_id": "25884068",
           "zenodo_url": "https://zenodo.org/records/25884068",
           "github_tag": "v1",
           "github_tag_url": "https://github.com/david44hello/paper_quantum_markov_peeling/tree/v1",
-          "hexagon_status": "NONE",
+          "hexagon_status": "QUEUED",
           "palomar_id": "",
           "platforms": {
             "mathfolio": {
@@ -4826,7 +5140,7 @@
             },
             "hexagon": {
               "present": false,
-              "status": "NONE",
+              "status": "QUEUED",
               "url": "",
               "id": "",
               "version": "",
@@ -4909,17 +5223,17 @@
           "status": ""
         },
         "lean4": {
-          "status": "NONE",
-          "verified": false,
-          "label": "",
-          "summary": "",
-          "url": ""
+          "status": "VERIFIED",
+          "verified": true,
+          "label": "Lean 4",
+          "summary": "Lean 4 verified (51 checked statements)",
+          "url": "https://github.com/david44hello/paper_quantum_markov_peeling/tree/main/lean"
         },
         "lean": {
-          "status": "NONE",
-          "verified": false,
-          "label": "",
-          "url": ""
+          "status": "VERIFIED",
+          "verified": true,
+          "label": "Lean 4 verified (51 checked statements)",
+          "url": "https://github.com/david44hello/paper_quantum_markov_peeling/tree/main/lean"
         }
       }
     },
@@ -5711,7 +6025,7 @@
           "zenodo_url": "https://zenodo.org/records/25893654",
           "github_tag": "v3",
           "github_tag_url": "https://github.com/david44hello/paper_carlsson_const_deg_large_p/tree/v3",
-          "hexagon_status": "NONE",
+          "hexagon_status": "QUEUED",
           "palomar_id": "",
           "platforms": {
             "mathfolio": {
@@ -5739,7 +6053,7 @@
             },
             "hexagon": {
               "present": false,
-              "status": "NONE",
+              "status": "QUEUED",
               "url": "",
               "id": "",
               "version": "",
@@ -5799,7 +6113,7 @@
           "zenodo_url": "https://zenodo.org/records/25888808",
           "github_tag": "v2",
           "github_tag_url": "https://github.com/david44hello/paper_carlsson_const_deg_large_p/tree/v2",
-          "hexagon_status": "QUEUED",
+          "hexagon_status": "NONE",
           "palomar_id": "",
           "platforms": {
             "mathfolio": {
@@ -5827,7 +6141,7 @@
             },
             "hexagon": {
               "present": false,
-              "status": "QUEUED",
+              "status": "NONE",
               "url": "",
               "id": "",
               "version": "",
@@ -5878,7 +6192,7 @@
           "earliest_utc_iso": "2027-01-01T15:12:21Z",
           "earliest_source": "GitHub",
           "date": "2027-01-01",
-          "pdf_url": "https://mathpreprints.org/ZBDXQ.WFVNP/v1.pdf",
+          "pdf_url": "https://zenodo.org/records/25869366/files/carlsson_const_deg_large_p_v1.pdf",
           "lean4": false,
           "lean4_status": "none",
           "lean4_url": "",
@@ -7702,7 +8016,7 @@
           "zenodo_url": "https://zenodo.org/records/25867500",
           "github_tag": "v1",
           "github_tag_url": "https://github.com/david44hello/paper_modular_martingale_peeling/tree/v1",
-          "hexagon_status": "QUEUED",
+          "hexagon_status": "MODERATION",
           "palomar_id": "",
           "platforms": {
             "mathfolio": {
@@ -7730,7 +8044,7 @@
             },
             "hexagon": {
               "present": false,
-              "status": "QUEUED",
+              "status": "MODERATION",
               "url": "",
               "id": "",
               "version": "",
@@ -8024,15 +8338,15 @@
           "earliest_source": "GitHub",
           "date": "2027-01-01",
           "pdf_url": "https://mathpreprints.org/CXBQG.RGZWV/v1.pdf",
-          "lean4": false,
-          "lean4_status": "none",
-          "lean4_url": "",
+          "lean4": true,
+          "lean4_status": "partial",
+          "lean4_url": "https://github.com/david44hello/paper_marked_lengths_smooth_structure/tree/main/lean",
           "note": "",
           "zenodo_record_id": "25866978",
           "zenodo_url": "https://zenodo.org/records/25866978",
           "github_tag": "v1",
           "github_tag_url": "https://github.com/david44hello/paper_marked_lengths_smooth_structure/tree/v1",
-          "hexagon_status": "NONE",
+          "hexagon_status": "QUEUED",
           "palomar_id": "",
           "platforms": {
             "mathfolio": {
@@ -8060,7 +8374,7 @@
             },
             "hexagon": {
               "present": false,
-              "status": "NONE",
+              "status": "QUEUED",
               "url": "",
               "id": "",
               "version": "",
@@ -8143,17 +8457,17 @@
           "status": ""
         },
         "lean4": {
-          "status": "NONE",
+          "status": "PARTIAL",
           "verified": false,
-          "label": "",
-          "summary": "",
-          "url": ""
+          "label": "Lean 4 (partial)",
+          "summary": "Partial Lean 4 companion (selected steps; see paper footnote)",
+          "url": "https://github.com/david44hello/paper_marked_lengths_smooth_structure/tree/main/lean"
         },
         "lean": {
-          "status": "NONE",
+          "status": "PARTIAL",
           "verified": false,
-          "label": "",
-          "url": ""
+          "label": "Partial Lean 4 companion (selected steps; see paper footnote)",
+          "url": "https://github.com/david44hello/paper_marked_lengths_smooth_structure/tree/main/lean"
         }
       }
     },
@@ -10939,15 +11253,15 @@
           "earliest_source": "GitHub",
           "date": "2027-01-01",
           "pdf_url": "https://mathpreprints.org/FQDTH.HJGBM/v1.pdf",
-          "lean4": false,
-          "lean4_status": "none",
-          "lean4_url": "",
+          "lean4": true,
+          "lean4_status": "verified",
+          "lean4_url": "https://github.com/david44hello/paper_exponential_box_peeling_solvable/tree/main/lean",
           "note": "",
           "zenodo_record_id": "25856655",
           "zenodo_url": "https://zenodo.org/records/25856655",
           "github_tag": "v1",
           "github_tag_url": "https://github.com/david44hello/paper_exponential_box_peeling_solvable/tree/v1",
-          "hexagon_status": "NONE",
+          "hexagon_status": "QUEUED",
           "palomar_id": "",
           "platforms": {
             "mathfolio": {
@@ -10975,7 +11289,7 @@
             },
             "hexagon": {
               "present": false,
-              "status": "NONE",
+              "status": "QUEUED",
               "url": "",
               "id": "",
               "version": "",
@@ -11058,17 +11372,17 @@
           "status": ""
         },
         "lean4": {
-          "status": "NONE",
-          "verified": false,
-          "label": "",
-          "summary": "",
-          "url": ""
+          "status": "VERIFIED",
+          "verified": true,
+          "label": "Lean 4",
+          "summary": "Lean 4 verified (27 checked statements)",
+          "url": "https://github.com/david44hello/paper_exponential_box_peeling_solvable/tree/main/lean"
         },
         "lean": {
-          "status": "NONE",
-          "verified": false,
-          "label": "",
-          "url": ""
+          "status": "VERIFIED",
+          "verified": true,
+          "label": "Lean 4 verified (27 checked statements)",
+          "url": "https://github.com/david44hello/paper_exponential_box_peeling_solvable/tree/main/lean"
         }
       }
     },
@@ -12864,15 +13178,15 @@
           "earliest_source": "GitHub",
           "date": "2026-12-31",
           "pdf_url": "https://mathpreprints.org/PSTRP.FZWZF/v1.pdf",
-          "lean4": false,
-          "lean4_status": "none",
-          "lean4_url": "",
+          "lean4": true,
+          "lean4_status": "partial",
+          "lean4_url": "https://github.com/david44hello/paper_soft_potential_boltzmann_fisher/tree/main/lean",
           "note": "",
           "zenodo_record_id": "25848485",
           "zenodo_url": "https://zenodo.org/records/25848485",
           "github_tag": "v1",
           "github_tag_url": "https://github.com/david44hello/paper_soft_potential_boltzmann_fisher/tree/v1",
-          "hexagon_status": "NONE",
+          "hexagon_status": "QUEUED",
           "palomar_id": "",
           "platforms": {
             "mathfolio": {
@@ -12900,7 +13214,7 @@
             },
             "hexagon": {
               "present": false,
-              "status": "NONE",
+              "status": "QUEUED",
               "url": "",
               "id": "",
               "version": "",
@@ -12983,17 +13297,17 @@
           "status": ""
         },
         "lean4": {
-          "status": "NONE",
+          "status": "PARTIAL",
           "verified": false,
-          "label": "",
-          "summary": "",
-          "url": ""
+          "label": "Lean 4 (partial)",
+          "summary": "Partial Lean 4 companion (selected steps; see paper footnote)",
+          "url": "https://github.com/david44hello/paper_soft_potential_boltzmann_fisher/tree/main/lean"
         },
         "lean": {
-          "status": "NONE",
+          "status": "PARTIAL",
           "verified": false,
-          "label": "",
-          "url": ""
+          "label": "Partial Lean 4 companion (selected steps; see paper footnote)",
+          "url": "https://github.com/david44hello/paper_soft_potential_boltzmann_fisher/tree/main/lean"
         }
       }
     },
@@ -19937,15 +20251,15 @@
           "earliest_source": "GitHub",
           "date": "2026-12-30",
           "pdf_url": "https://mathpreprints.org/XCKTW.MNSKG/v1.pdf",
-          "lean4": false,
-          "lean4_status": "none",
-          "lean4_url": "",
+          "lean4": true,
+          "lean4_status": "partial",
+          "lean4_url": "https://github.com/david44hello/paper_neumann_perimeter_bound/tree/main/lean",
           "note": "",
           "zenodo_record_id": "25810877",
           "zenodo_url": "https://zenodo.org/records/25810877",
           "github_tag": "v1",
           "github_tag_url": "https://github.com/david44hello/paper_neumann_perimeter_bound/tree/v1",
-          "hexagon_status": "NONE",
+          "hexagon_status": "QUEUED",
           "palomar_id": "",
           "platforms": {
             "mathfolio": {
@@ -19973,7 +20287,7 @@
             },
             "hexagon": {
               "present": false,
-              "status": "NONE",
+              "status": "QUEUED",
               "url": "",
               "id": "",
               "version": "",
@@ -20056,17 +20370,17 @@
           "status": ""
         },
         "lean4": {
-          "status": "NONE",
+          "status": "PARTIAL",
           "verified": false,
-          "label": "",
-          "summary": "",
-          "url": ""
+          "label": "Lean 4 (partial)",
+          "summary": "Partial Lean 4 companion (selected steps; see paper footnote)",
+          "url": "https://github.com/david44hello/paper_neumann_perimeter_bound/tree/main/lean"
         },
         "lean": {
-          "status": "NONE",
+          "status": "PARTIAL",
           "verified": false,
-          "label": "",
-          "url": ""
+          "label": "Partial Lean 4 companion (selected steps; see paper footnote)",
+          "url": "https://github.com/david44hello/paper_neumann_perimeter_bound/tree/main/lean"
         }
       }
     },
@@ -25602,15 +25916,15 @@
           "earliest_source": "GitHub",
           "date": "2026-12-30",
           "pdf_url": "https://mathpreprints.org/CWDJJ.LWVZG/v1.pdf",
-          "lean4": false,
-          "lean4_status": "none",
-          "lean4_url": "",
+          "lean4": true,
+          "lean4_status": "verified",
+          "lean4_url": "https://github.com/david44hello/paper_planetary_induction_bounds/tree/main/lean",
           "note": "",
           "zenodo_record_id": "25774885",
           "zenodo_url": "https://zenodo.org/records/25774885",
           "github_tag": "v1",
           "github_tag_url": "https://github.com/david44hello/paper_planetary_induction_bounds/tree/v1",
-          "hexagon_status": "NONE",
+          "hexagon_status": "QUEUED",
           "palomar_id": "",
           "platforms": {
             "mathfolio": {
@@ -25638,7 +25952,7 @@
             },
             "hexagon": {
               "present": false,
-              "status": "NONE",
+              "status": "QUEUED",
               "url": "",
               "id": "",
               "version": "",
@@ -25721,17 +26035,17 @@
           "status": ""
         },
         "lean4": {
-          "status": "NONE",
-          "verified": false,
-          "label": "",
-          "summary": "",
-          "url": ""
+          "status": "VERIFIED",
+          "verified": true,
+          "label": "Lean 4",
+          "summary": "Lean 4 verified (38 checked statements)",
+          "url": "https://github.com/david44hello/paper_planetary_induction_bounds/tree/main/lean"
         },
         "lean": {
-          "status": "NONE",
-          "verified": false,
-          "label": "",
-          "url": ""
+          "status": "VERIFIED",
+          "verified": true,
+          "label": "Lean 4 verified (38 checked statements)",
+          "url": "https://github.com/david44hello/paper_planetary_induction_bounds/tree/main/lean"
         }
       }
     },
